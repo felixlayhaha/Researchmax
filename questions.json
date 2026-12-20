@@ -1,0 +1,1892 @@
+[
+    {
+        "id":  "geo-001",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which river flows through the city of Baghdad?",
+        "options":  [
+                        "Nile",
+                        "Tigris",
+                        "Euphrates",
+                        "Jordan"
+                    ],
+        "answer":  1,
+        "explanation":  "Baghdad sits on the Tigris. The Euphrates runs roughly parallel to the west, and together the two rivers define Mesopotamia (\u0027the land between the rivers\u0027).",
+        "source":  "https://en.wikipedia.org/wiki/Baghdad",
+        "checked":  true
+    },
+    {
+        "id":  "sci-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which gas makes up the largest share of Earth\u0027s atmosphere?",
+        "options":  [
+                        "Oxygen",
+                        "Carbon dioxide",
+                        "Nitrogen",
+                        "Argon"
+                    ],
+        "answer":  2,
+        "explanation":  "Nitrogen is about 78% of the air. Oxygen is about 21%, and argon is just under 1%.",
+        "source":  "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+        "checked":  true
+    },
+    {
+        "id":  "his-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The Rosetta Stone was key to deciphering which writing system?",
+        "options":  [
+                        "Cuneiform",
+                        "Linear B",
+                        "Egyptian hieroglyphs",
+                        "Mayan glyphs"
+                    ],
+        "answer":  2,
+        "explanation":  "The stone carries one decree in hieroglyphs, Demotic and Greek. Champollion announced his breakthrough in 1822, using the readable Greek text as a guide.",
+        "source":  "https://en.wikipedia.org/wiki/Rosetta_Stone",
+        "checked":  true
+    },
+    {
+        "id":  "ent-001",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who directed the 2019 film Parasite?",
+        "options":  [
+                        "Park Chan-wook",
+                        "Bong Joon-ho",
+                        "Hirokazu Kore-eda",
+                        "Ang Lee"
+                    ],
+        "answer":  1,
+        "explanation":  "Bong Joon-ho directed it. It was the first non-English-language film to win the Academy Award for Best Picture.",
+        "source":  "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-002",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora Film",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Touki Bouki (1973), a landmark of African modernist cinema, comes from which country?",
+        "options":  [
+                        "Senegal",
+                        "Nigeria",
+                        "Egypt",
+                        "South Africa"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Senegalese film directed by Djibril Diop Mambety, about two young lovers who dream of leaving Dakar for Paris.",
+        "source":  "https://en.wikipedia.org/wiki/Touki_Bouki",
+        "checked":  true
+    },
+    {
+        "id":  "geo-002",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "What is the capital of Australia?",
+        "options":  [
+                        "Sydney",
+                        "Canberra",
+                        "Melbourne",
+                        "Perth"
+                    ],
+        "answer":  1,
+        "explanation":  "Canberra is a purpose-built capital. The Constitution required it to be in New South Wales but at least 100 miles from Sydney, a compromise that kept it clear of both Sydney and Melbourne.",
+        "source":  "https://en.wikipedia.org/wiki/Canberra",
+        "checked":  true
+    },
+    {
+        "id":  "geo-003",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Mount Kilimanjaro, the highest peak in Africa, is in which country?",
+        "options":  [
+                        "Kenya",
+                        "Tanzania",
+                        "Uganda",
+                        "Ethiopia"
+                    ],
+        "answer":  1,
+        "explanation":  "Kilimanjaro stands in Tanzania and rises to about 5,895 metres. It is often seen from Kenya, which causes the mix-up.",
+        "source":  "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+        "checked":  true
+    },
+    {
+        "id":  "geo-004",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which is the smallest country in the world by area?",
+        "options":  [
+                        "Monaco",
+                        "Vatican City",
+                        "San Marino",
+                        "Liechtenstein"
+                    ],
+        "answer":  1,
+        "explanation":  "Vatican City covers roughly 0.44 square kilometres, smaller than Monaco.",
+        "source":  "https://en.wikipedia.org/wiki/Vatican_City",
+        "checked":  true
+    },
+    {
+        "id":  "geo-005",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which strait separates Asia from North America?",
+        "options":  [
+                        "Bering Strait",
+                        "Strait of Malacca",
+                        "Strait of Hormuz",
+                        "Strait of Gibraltar"
+                    ],
+        "answer":  0,
+        "explanation":  "The Bering Strait lies between Russia (Chukotka) and Alaska. Its narrowest point is about 82 km wide, though some sources round it to 85 km.",
+        "source":  "https://en.wikipedia.org/wiki/Bering_Strait",
+        "checked":  true
+    },
+    {
+        "id":  "sci-002",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Roughly how fast does light travel in a vacuum?",
+        "options":  [
+                        "3,000 km/s",
+                        "30,000 km/s",
+                        "300,000 km/s",
+                        "3,000,000 km/s"
+                    ],
+        "answer":  2,
+        "explanation":  "About 299,792 km per second, close enough to 300,000 for most purposes.",
+        "source":  "https://en.wikipedia.org/wiki/Speed_of_light",
+        "checked":  true
+    },
+    {
+        "id":  "sci-003",
+        "section":  "knowledge",
+        "genre":  "Chemistry",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "What is the chemical symbol for gold?",
+        "options":  [
+                        "Ag",
+                        "Au",
+                        "Gd",
+                        "Go"
+                    ],
+        "answer":  1,
+        "explanation":  "Au comes from the Latin aurum. Ag is silver.",
+        "source":  "https://en.wikipedia.org/wiki/Gold",
+        "checked":  true
+    },
+    {
+        "id":  "sci-004",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which planet is home to the Great Red Spot, a giant storm?",
+        "options":  [
+                        "Saturn",
+                        "Mars",
+                        "Jupiter",
+                        "Neptune"
+                    ],
+        "answer":  2,
+        "explanation":  "The Great Red Spot is a storm on Jupiter that has been observed for well over a century.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Red_Spot",
+        "checked":  true
+    },
+    {
+        "id":  "sci-005",
+        "section":  "knowledge",
+        "genre":  "Life Sciences",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which part of a cell is often called its powerhouse?",
+        "options":  [
+                        "Nucleus",
+                        "Ribosome",
+                        "Mitochondrion",
+                        "Golgi apparatus"
+                    ],
+        "answer":  2,
+        "explanation":  "Mitochondria produce most of the cell\u0027s ATP, its usable energy.",
+        "source":  "https://en.wikipedia.org/wiki/Mitochondrion",
+        "checked":  true
+    },
+    {
+        "id":  "sci-006",
+        "section":  "knowledge",
+        "genre":  "Earth Science",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which natural mineral is the hardest on the Mohs scale?",
+        "options":  [
+                        "Quartz",
+                        "Diamond",
+                        "Topaz",
+                        "Corundum"
+                    ],
+        "answer":  1,
+        "explanation":  "Diamond scores 10 on the Mohs scale. Hardness is not toughness: a diamond can still shatter.",
+        "source":  "https://en.wikipedia.org/wiki/Mohs_scale_of_mineral_hardness",
+        "checked":  true
+    },
+    {
+        "id":  "his-002",
+        "section":  "knowledge",
+        "genre":  "Modern History",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "In which year did the Berlin Wall fall?",
+        "options":  [
+                        "1961",
+                        "1979",
+                        "1989",
+                        "1991"
+                    ],
+        "answer":  2,
+        "explanation":  "The wall opened on 9 November 1989. It had been built in 1961.",
+        "source":  "https://en.wikipedia.org/wiki/Berlin_Wall",
+        "checked":  true
+    },
+    {
+        "id":  "his-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who became the first emperor of a unified China in 221 BCE?",
+        "options":  [
+                        "Emperor Wu of Han",
+                        "Qin Shi Huang",
+                        "Kublai Khan",
+                        "Sun Yat-sen"
+                    ],
+        "answer":  1,
+        "explanation":  "Qin Shi Huang unified the warring states and standardised writing, weights and measures.",
+        "source":  "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
+        "checked":  true
+    },
+    {
+        "id":  "his-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In what year was Magna Carta sealed?",
+        "options":  [
+                        "1066",
+                        "1215",
+                        "1415",
+                        "1588"
+                    ],
+        "answer":  1,
+        "explanation":  "King John agreed to it at Runnymede in June 1215 (traditionally 15 June), limiting royal power over the barons.",
+        "source":  "https://en.wikipedia.org/wiki/Magna_Carta",
+        "checked":  true
+    },
+    {
+        "id":  "his-005",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which civilisation built Machu Picchu?",
+        "options":  [
+                        "Aztec",
+                        "Maya",
+                        "Inca",
+                        "Olmec"
+                    ],
+        "answer":  2,
+        "explanation":  "The Inca built it in the 15th century in the Andes of Peru.",
+        "source":  "https://en.wikipedia.org/wiki/Machu_Picchu",
+        "checked":  true
+    },
+    {
+        "id":  "mat-001",
+        "section":  "knowledge",
+        "genre":  "Math \u0026 Logic",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "What number comes next in the sequence 1, 1, 2, 3, 5, 8, ...?",
+        "options":  [
+                        "11",
+                        "12",
+                        "13",
+                        "15"
+                    ],
+        "answer":  2,
+        "explanation":  "Each number is the sum of the previous two: 5 + 8 = 13. This is the Fibonacci sequence.",
+        "source":  "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+        "checked":  true
+    },
+    {
+        "id":  "mat-002",
+        "section":  "knowledge",
+        "genre":  "Math \u0026 Logic",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who proved Fermat\u0027s Last Theorem, finishing the proof in the 1990s?",
+        "options":  [
+                        "Andrew Wiles",
+                        "Grigori Perelman",
+                        "Terence Tao",
+                        "John Nash"
+                    ],
+        "answer":  0,
+        "explanation":  "Andrew Wiles announced a proof in 1993, repaired a gap, and published the final version in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/Fermat\u0027s_Last_Theorem",
+        "checked":  true
+    },
+    {
+        "id":  "eco-001",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The 17th-century Dutch tulip mania is often cited as an early example of what?",
+        "options":  [
+                        "A stock split",
+                        "A speculative bubble",
+                        "A trade embargo",
+                        "A currency union"
+                    ],
+        "answer":  1,
+        "explanation":  "Tulip prices soared in the 1630s and then crashed, and it is the classic textbook bubble. Historians such as Anne Goldgar argue the real scale and damage were much smaller than the legend.",
+        "source":  "https://en.wikipedia.org/wiki/Tulip_mania",
+        "checked":  true
+    },
+    {
+        "id":  "psy-001",
+        "section":  "knowledge",
+        "genre":  "Psychology",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which psychologist led the 1971 Stanford prison experiment?",
+        "options":  [
+                        "Stanley Milgram",
+                        "Philip Zimbardo",
+                        "B. F. Skinner",
+                        "Ivan Pavlov"
+                    ],
+        "answer":  1,
+        "explanation":  "Philip Zimbardo ran it. The study is now widely criticised for its methods and conclusions.",
+        "source":  "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
+        "checked":  true
+    },
+    {
+        "id":  "psy-002",
+        "section":  "knowledge",
+        "genre":  "Psychology",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which animal did Ivan Pavlov famously use in his conditioning experiments?",
+        "options":  [
+                        "Rats",
+                        "Pigeons",
+                        "Dogs",
+                        "Monkeys"
+                    ],
+        "answer":  2,
+        "explanation":  "Pavlov studied dogs and found they salivated at a signal paired with food.",
+        "source":  "https://en.wikipedia.org/wiki/Classical_conditioning",
+        "checked":  true
+    },
+    {
+        "id":  "phi-001",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who wrote the line \"I think, therefore I am\"?",
+        "options":  [
+                        "Immanuel Kant",
+                        "Rene Descartes",
+                        "Friedrich Nietzsche",
+                        "David Hume"
+                    ],
+        "answer":  1,
+        "explanation":  "Descartes, in Latin: cogito, ergo sum.",
+        "source":  "https://en.wikipedia.org/wiki/Cogito,_ergo_sum",
+        "checked":  true
+    },
+    {
+        "id":  "lit-001",
+        "section":  "knowledge",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who wrote One Hundred Years of Solitude?",
+        "options":  [
+                        "Mario Vargas Llosa",
+                        "Gabriel Garcia Marquez",
+                        "Jorge Luis Borges",
+                        "Isabel Allende"
+                    ],
+        "answer":  1,
+        "explanation":  "The Colombian author published it in 1967. It is a landmark of magical realism.",
+        "source":  "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+        "checked":  true
+    },
+    {
+        "id":  "lit-002",
+        "section":  "knowledge",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who wrote The Tale of Genji, often called the world\u0027s first novel?",
+        "options":  [
+                        "Sei Shonagon",
+                        "Murasaki Shikibu",
+                        "Matsuo Basho",
+                        "Natsume Soseki"
+                    ],
+        "answer":  1,
+        "explanation":  "Murasaki Shikibu wrote it in the early 11th century (estimates range from about 1008 to 1021) while serving at the Heian court. It is widely regarded as the world\u0027s first novel.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+        "checked":  true
+    },
+    {
+        "id":  "art-001",
+        "section":  "knowledge",
+        "genre":  "Visual Arts",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who painted The Starry Night?",
+        "options":  [
+                        "Claude Monet",
+                        "Vincent van Gogh",
+                        "Edvard Munch",
+                        "Georges Seurat"
+                    ],
+        "answer":  1,
+        "explanation":  "Van Gogh painted it in 1889 while staying at an asylum in Saint-Remy.",
+        "source":  "https://en.wikipedia.org/wiki/The_Starry_Night",
+        "checked":  true
+    },
+    {
+        "id":  "lan-001",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which language has the most native speakers in the world?",
+        "options":  [
+                        "English",
+                        "Spanish",
+                        "Mandarin Chinese",
+                        "Hindi"
+                    ],
+        "answer":  2,
+        "explanation":  "Mandarin has the most native speakers. English has the most speakers overall when second-language users are counted.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
+        "checked":  true
+    },
+    {
+        "id":  "rel-001",
+        "section":  "knowledge",
+        "genre":  "Religion \u0026 Myth",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "In which city is the Kaaba located?",
+        "options":  [
+                        "Medina",
+                        "Mecca",
+                        "Jerusalem",
+                        "Najaf"
+                    ],
+        "answer":  1,
+        "explanation":  "The Kaaba stands within the Great Mosque of Mecca and is the direction Muslims face in prayer.",
+        "source":  "https://en.wikipedia.org/wiki/Kaaba",
+        "checked":  true
+    },
+    {
+        "id":  "soc-001",
+        "section":  "knowledge",
+        "genre":  "Society \u0026 Culture",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In which country did the earliest form of chess develop?",
+        "options":  [
+                        "Persia",
+                        "China",
+                        "India",
+                        "Greece"
+                    ],
+        "answer":  2,
+        "explanation":  "Chess descends from chaturanga, played in India by about the 6th century CE.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_chess",
+        "checked":  true
+    },
+    {
+        "id":  "ent-003",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who directed Seven Samurai (1954)?",
+        "options":  [
+                        "Yasujiro Ozu",
+                        "Akira Kurosawa",
+                        "Kenji Mizoguchi",
+                        "Takeshi Kitano"
+                    ],
+        "answer":  1,
+        "explanation":  "Kurosawa directed it. It inspired the American western The Magnificent Seven.",
+        "source":  "https://en.wikipedia.org/wiki/Seven_Samurai",
+        "checked":  true
+    },
+    {
+        "id":  "ent-004",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who directed Pather Panchali (1955)?",
+        "options":  [
+                        "Satyajit Ray",
+                        "Ritwik Ghatak",
+                        "Mani Ratnam",
+                        "Guru Dutt"
+                    ],
+        "answer":  0,
+        "explanation":  "Satyajit Ray made it his debut. It began the Apu Trilogy.",
+        "source":  "https://en.wikipedia.org/wiki/Pather_Panchali_(film)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-005",
+        "section":  "entertainment",
+        "genre":  "Animation",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who directed Princess Mononoke (1997)?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Isao Takahata",
+                        "Makoto Shinkai",
+                        "Mamoru Hosoda"
+                    ],
+        "answer":  0,
+        "explanation":  "Hayao Miyazaki of Studio Ghibli directed it. It is a story of nature and industry in conflict.",
+        "source":  "https://en.wikipedia.org/wiki/Princess_Mononoke",
+        "checked":  true
+    },
+    {
+        "id":  "ent-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Squid Game (2021) comes from which country?",
+        "options":  [
+                        "Japan",
+                        "South Korea",
+                        "China",
+                        "Thailand"
+                    ],
+        "answer":  1,
+        "explanation":  "It is a South Korean series created by Hwang Dong-hyuk.",
+        "source":  "https://en.wikipedia.org/wiki/Squid_Game",
+        "checked":  true
+    },
+    {
+        "id":  "ent-007",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Uncle Boonmee Who Can Recall His Past Lives won the 2010 Palme d\u0027Or. Which country is the film from?",
+        "options":  [
+                        "Thailand",
+                        "Philippines",
+                        "Indonesia",
+                        "Vietnam"
+                    ],
+        "answer":  0,
+        "explanation":  "It is Thai, directed by Apichatpong Weerasethakul.",
+        "source":  "https://en.wikipedia.org/wiki/Uncle_Boonmee_Who_Can_Recall_His_Past_Lives",
+        "checked":  true
+    },
+    {
+        "id":  "ent-008",
+        "section":  "entertainment",
+        "genre":  "African Film",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Nollywood is the film industry of which country?",
+        "options":  [
+                        "Ghana",
+                        "Nigeria",
+                        "Kenya",
+                        "South Africa"
+                    ],
+        "answer":  1,
+        "explanation":  "Nollywood is centred in Lagos, Nigeria, and is among the world\u0027s largest film industries by output.",
+        "source":  "https://en.wikipedia.org/wiki/Cinema_of_Nigeria",
+        "checked":  true
+    },
+    {
+        "id":  "ent-009",
+        "section":  "entertainment",
+        "genre":  "Comics \u0026 Graphic Novels",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who wrote and drew the graphic memoir Persepolis?",
+        "options":  [
+                        "Marjane Satrapi",
+                        "Azar Nafisi",
+                        "Orhan Pamuk",
+                        "Khaled Hosseini"
+                    ],
+        "answer":  0,
+        "explanation":  "Marjane Satrapi tells of her childhood in Iran during the Islamic Revolution.",
+        "source":  "https://en.wikipedia.org/wiki/Persepolis_(comics)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-010",
+        "section":  "entertainment",
+        "genre":  "World Literature",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Who wrote Things Fall Apart (1958)?",
+        "options":  [
+                        "Ngugi wa Thiong\u0027o",
+                        "Chinua Achebe",
+                        "Wole Soyinka",
+                        "Chimamanda Ngozi Adichie"
+                    ],
+        "answer":  1,
+        "explanation":  "Chinua Achebe wrote it about an Igbo village before and during colonisation.",
+        "source":  "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+        "checked":  true
+    },
+    {
+        "id":  "ent-011",
+        "section":  "entertainment",
+        "genre":  "World Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who wrote Midnight\u0027s Children, which won the 1981 Booker Prize?",
+        "options":  [
+                        "Arundhati Roy",
+                        "Salman Rushdie",
+                        "Vikram Seth",
+                        "Amitav Ghosh"
+                    ],
+        "answer":  1,
+        "explanation":  "Salman Rushdie\u0027s novel follows children born at the moment of India\u0027s independence.",
+        "source":  "https://en.wikipedia.org/wiki/Midnight\u0027s_Children",
+        "checked":  true
+    },
+    {
+        "id":  "ent-012",
+        "section":  "entertainment",
+        "genre":  "World Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who wrote the novel My Name Is Red?",
+        "options":  [
+                        "Orhan Pamuk",
+                        "Yasar Kemal",
+                        "Elif Shafak",
+                        "Nazim Hikmet"
+                    ],
+        "answer":  0,
+        "explanation":  "Orhan Pamuk wrote it; he won the Nobel Prize in Literature in 2006.",
+        "source":  "https://en.wikipedia.org/wiki/My_Name_Is_Red",
+        "checked":  true
+    },
+    {
+        "id":  "ent-013",
+        "section":  "entertainment",
+        "genre":  "World Literature",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Who wrote Convenience Store Woman (2016)?",
+        "options":  [
+                        "Banana Yoshimoto",
+                        "Sayaka Murata",
+                        "Haruki Murakami",
+                        "Yoko Ogawa"
+                    ],
+        "answer":  1,
+        "explanation":  "Sayaka Murata wrote it and won Japan\u0027s Akutagawa Prize for it.",
+        "source":  "https://en.wikipedia.org/wiki/Convenience_Store_Woman",
+        "checked":  true
+    },
+    {
+        "id":  "ent-014",
+        "section":  "entertainment",
+        "genre":  "MENA Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Umm Kulthum, the \"Star of the East\", was a singer from which country?",
+        "options":  [
+                        "Lebanon",
+                        "Egypt",
+                        "Syria",
+                        "Iraq"
+                    ],
+        "answer":  1,
+        "explanation":  "She was Egyptian, and her concerts were broadcast across the Arab world.",
+        "source":  "https://en.wikipedia.org/wiki/Umm_Kulthum",
+        "checked":  true
+    },
+    {
+        "id":  "ent-015",
+        "section":  "entertainment",
+        "genre":  "African Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Fela Kuti pioneered which genre?",
+        "options":  [
+                        "Highlife",
+                        "Afrobeat",
+                        "Soukous",
+                        "Mbalax"
+                    ],
+        "answer":  1,
+        "explanation":  "Afrobeat blends West African rhythms with jazz and funk, and Fela used it for political protest.",
+        "source":  "https://en.wikipedia.org/wiki/Fela_Kuti",
+        "checked":  true
+    },
+    {
+        "id":  "ent-016",
+        "section":  "entertainment",
+        "genre":  "Latin Music",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Bossa nova originated in which country?",
+        "options":  [
+                        "Argentina",
+                        "Cuba",
+                        "Brazil",
+                        "Portugal"
+                    ],
+        "answer":  2,
+        "explanation":  "It emerged in Brazil in the late 1950s. Joao Gilberto\u0027s Chega de Saudade (1959) is a defining record.",
+        "source":  "https://en.wikipedia.org/wiki/Bossa_nova",
+        "checked":  true
+    },
+    {
+        "id":  "ent-017",
+        "section":  "entertainment",
+        "genre":  "Latin Music",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Bad Bunny, whose Un Verano Sin Ti topped charts in 2022, is from which place?",
+        "options":  [
+                        "Dominican Republic",
+                        "Cuba",
+                        "Puerto Rico",
+                        "Colombia"
+                    ],
+        "answer":  2,
+        "explanation":  "He was born in Puerto Rico and is a leading reggaeton and Latin trap artist.",
+        "source":  "https://en.wikipedia.org/wiki/Bad_Bunny",
+        "checked":  true
+    },
+    {
+        "id":  "ent-018",
+        "section":  "entertainment",
+        "genre":  "South Asian Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Nusrat Fateh Ali Khan was a master of which devotional music genre?",
+        "options":  [
+                        "Qawwali",
+                        "Ghazal",
+                        "Thumri",
+                        "Bhangra"
+                    ],
+        "answer":  0,
+        "explanation":  "Qawwali is a Sufi devotional form from South Asia, and Nusrat brought it to world audiences.",
+        "source":  "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
+        "checked":  true
+    },
+    {
+        "id":  "ent-019",
+        "section":  "entertainment",
+        "genre":  "East Asian Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "City pop, a smooth genre of the late 1970s and 1980s, comes from which country?",
+        "options":  [
+                        "South Korea",
+                        "Japan",
+                        "Taiwan",
+                        "Hong Kong"
+                    ],
+        "answer":  1,
+        "explanation":  "City pop is Japanese. Mariya Takeuchi\u0027s Plastic Love found a new audience online decades later.",
+        "source":  "https://en.wikipedia.org/wiki/City_pop",
+        "checked":  true
+    },
+    {
+        "id":  "ent-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which studio developed The Witcher 3: Wild Hunt?",
+        "options":  [
+                        "Bethesda",
+                        "CD Projekt Red",
+                        "BioWare",
+                        "Ubisoft"
+                    ],
+        "answer":  1,
+        "explanation":  "It was made by CD Projekt Red of Poland and released in 2015.",
+        "source":  "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+        "checked":  true
+    },
+    {
+        "id":  "ent-021",
+        "section":  "entertainment",
+        "genre":  "Japanese Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who created the original Pokemon games?",
+        "options":  [
+                        "Shigeru Miyamoto",
+                        "Satoshi Tajiri",
+                        "Hironobu Sakaguchi",
+                        "Hideo Kojima"
+                    ],
+        "answer":  1,
+        "explanation":  "Satoshi Tajiri, whose childhood bug-collecting inspired the idea. The first games came out in 1996.",
+        "source":  "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
+        "checked":  true
+    },
+    {
+        "id":  "ent-022",
+        "section":  "entertainment",
+        "genre":  "Indie Games",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Hollow Knight (2017) was developed by a small studio in which country?",
+        "options":  [
+                        "Australia",
+                        "Canada",
+                        "Sweden",
+                        "United Kingdom"
+                    ],
+        "answer":  0,
+        "explanation":  "Team Cherry, based in Adelaide, Australia, made it.",
+        "source":  "https://en.wikipedia.org/wiki/Hollow_Knight",
+        "checked":  true
+    },
+    {
+        "id":  "ent-023",
+        "section":  "entertainment",
+        "genre":  "Tabletop Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Catan, the trading and settling board game, was designed by Klaus Teuber of which country?",
+        "options":  [
+                        "France",
+                        "Germany",
+                        "United States",
+                        "Italy"
+                    ],
+        "answer":  1,
+        "explanation":  "Teuber was German. The game first came out in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/Catan",
+        "checked":  true
+    },
+    {
+        "id":  "ent-024",
+        "section":  "entertainment",
+        "genre":  "Tabletop Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The strategy board game Go originated in which country?",
+        "options":  [
+                        "Japan",
+                        "Korea",
+                        "China",
+                        "India"
+                    ],
+        "answer":  2,
+        "explanation":  "Go began in China. Tradition puts it at 2,500 or more years old, but the earliest surviving boards date to the Han dynasty (about 2,000 years ago). It later spread to Korea and Japan.",
+        "source":  "https://en.wikipedia.org/wiki/Go_(game)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-025",
+        "section":  "entertainment",
+        "genre":  "Comics \u0026 Graphic Novels",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Art Spiegelman\u0027s graphic novel Maus tells the story of which historical event through his father\u0027s experience?",
+        "options":  [
+                        "The Armenian genocide",
+                        "The Holocaust",
+                        "The Cambodian genocide",
+                        "The Partition of India"
+                    ],
+        "answer":  1,
+        "explanation":  "It is about the Holocaust and won a special Pulitzer Prize in 1992.",
+        "source":  "https://en.wikipedia.org/wiki/Maus",
+        "checked":  true
+    },
+    {
+        "id":  "ent-026",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which jazz musician recorded the 1959 album Kind of Blue?",
+        "options":  [
+                        "John Coltrane",
+                        "Miles Davis",
+                        "Thelonious Monk",
+                        "Charlie Parker"
+                    ],
+        "answer":  1,
+        "explanation":  "Miles Davis led the sessions. It is often named the best-selling jazz album.",
+        "source":  "https://en.wikipedia.org/wiki/Kind_of_Blue",
+        "checked":  true
+    },
+    {
+        "id":  "ent-027",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which band released the 1997 album OK Computer?",
+        "options":  [
+                        "Blur",
+                        "Radiohead",
+                        "Oasis",
+                        "Coldplay"
+                    ],
+        "answer":  1,
+        "explanation":  "Radiohead released it, an album about technology and alienation.",
+        "source":  "https://en.wikipedia.org/wiki/OK_Computer",
+        "checked":  true
+    },
+    {
+        "id":  "geo-006",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which lake is the deepest in the world?",
+        "options":  [
+                        "Lake Tanganyika",
+                        "Lake Superior",
+                        "Lake Baikal",
+                        "Lake Titicaca"
+                    ],
+        "answer":  2,
+        "explanation":  "Lake Baikal in Siberia reaches a maximum depth of about 1,642 m. Lake Tanganyika is usually ranked second at roughly 1,470 m.",
+        "source":  "https://en.wikipedia.org/wiki/Lake_Baikal",
+        "checked":  true
+    },
+    {
+        "id":  "geo-007",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "By the most commonly cited count, which country has the most islands?",
+        "options":  [
+                        "Indonesia",
+                        "Norway",
+                        "Philippines",
+                        "Sweden"
+                    ],
+        "answer":  3,
+        "explanation":  "Sweden is usually credited with about 267,000 islands, only around 1,000 of them inhabited. Norway is a close second, and exact counts vary with how an \u0027island\u0027 is defined.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_islands",
+        "checked":  true
+    },
+    {
+        "id":  "geo-008",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Which sea is bounded by ocean currents instead of by any coastline?",
+        "options":  [
+                        "Sargasso Sea",
+                        "Coral Sea",
+                        "Sea of Japan",
+                        "Sulu Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "The Sargasso Sea, in the North Atlantic, is edged by the Gulf Stream and other currents of the North Atlantic gyre. NOAA calls it the only sea with no land boundary, and its edges shift with the seasons.",
+        "source":  "https://en.wikipedia.org/wiki/Sargasso_Sea",
+        "checked":  true
+    },
+    {
+        "id":  "geo-009",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which city is the capital of Bhutan, a capital with no airport of its own?",
+        "options":  [
+                        "Paro",
+                        "Punakha",
+                        "Thimphu",
+                        "Phuentsholing"
+                    ],
+        "answer":  2,
+        "explanation":  "Thimphu sits at about 2,300 m. Flights serve it through Paro Airport. The government moved there from Punakha in the 1950s, and it was formally declared the capital in 1961.",
+        "source":  "https://en.wikipedia.org/wiki/Thimphu",
+        "checked":  true
+    },
+    {
+        "id":  "geo-010",
+        "section":  "knowledge",
+        "genre":  "Geography",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which desert in Chile is considered the driest non-polar desert on Earth?",
+        "options":  [
+                        "Namib",
+                        "Atacama",
+                        "Gobi",
+                        "Sonoran"
+                    ],
+        "answer":  1,
+        "explanation":  "The Atacama is the driest non-polar desert. Parts of the Antarctic McMurdo Dry Valleys are drier, but those are a polar desert.",
+        "source":  "https://en.wikipedia.org/wiki/Atacama_Desert",
+        "checked":  true
+    },
+    {
+        "id":  "his-006",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Mansa Musa made a famous pilgrimage to Mecca in 1324. Which empire did he rule?",
+        "options":  [
+                        "Songhai Empire",
+                        "Ghana Empire",
+                        "Kanem-Bornu Empire",
+                        "Mali Empire"
+                    ],
+        "answer":  3,
+        "explanation":  "Musa ruled the Mali Empire, whose wealth came largely from taxing the salt and gold trades. Popular claims that he was the richest person ever (figures like $400 billion) are guesses, because scholars cannot put a reliable number on his wealth.",
+        "source":  "https://en.wikipedia.org/wiki/Mansa_Musa",
+        "checked":  true
+    },
+    {
+        "id":  "his-007",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "The Battle of Talas in 751 was fought between which two powers?",
+        "options":  [
+                        "Abbasid Caliphate and Tang China",
+                        "Byzantine Empire and Sasanian Persia",
+                        "Mongols and the Khwarazmian Empire",
+                        "Umayyad Caliphate and the Franks"
+                    ],
+        "answer":  0,
+        "explanation":  "The Abbasids defeated the Tang on the Talas River in Central Asia. A popular tale says Chinese prisoners carried papermaking west afterwards, but paper is now thought to have reached Samarkand before the battle.",
+        "source":  "https://en.wikipedia.org/wiki/Battle_of_Talas",
+        "checked":  true
+    },
+    {
+        "id":  "his-008",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In which year did the Meiji Restoration return ruling power to the Japanese emperor?",
+        "options":  [
+                        "1853",
+                        "1889",
+                        "1868",
+                        "1905"
+                    ],
+        "answer":  2,
+        "explanation":  "The emperor\u0027s declaration came on 3 January 1868. Some historians date the start to 1867, when the shogunate handed back power, and the Meiji era name began in October 1868.",
+        "source":  "https://en.wikipedia.org/wiki/Meiji_Restoration",
+        "checked":  true
+    },
+    {
+        "id":  "his-009",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which 1648 settlement ended the Thirty Years\u0027 War?",
+        "options":  [
+                        "Peace of Augsburg",
+                        "Treaty of Utrecht",
+                        "Congress of Vienna",
+                        "Peace of Westphalia"
+                    ],
+        "answer":  3,
+        "explanation":  "The Peace of Westphalia was two treaties, signed at Osnabrück and Münster. It did not end every conflict: France and Spain kept fighting until 1659.",
+        "source":  "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+        "checked":  true
+    },
+    {
+        "id":  "his-010",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The death of Cleopatra VII in 30 BCE ended the rule of which dynasty in Egypt?",
+        "options":  [
+                        "Ptolemaic",
+                        "Achaemenid",
+                        "Ramesside",
+                        "Seleucid"
+                    ],
+        "answer":  0,
+        "explanation":  "Cleopatra was the last active ruler of the Ptolemaic Kingdom. After her death Egypt became a Roman province.",
+        "source":  "https://en.wikipedia.org/wiki/Cleopatra",
+        "checked":  true
+    },
+    {
+        "id":  "his-011",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which 1526 battle marked the start of Mughal rule in India?",
+        "options":  [
+                        "Battle of Plassey",
+                        "First Battle of Panipat",
+                        "Battle of Haldighati",
+                        "Battle of Talikota"
+                    ],
+        "answer":  1,
+        "explanation":  "Babur defeated Ibrahim Lodi, the Sultan of Delhi, at Panipat in April 1526. His use of gunpowder weapons was a major factor.",
+        "source":  "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+        "checked":  true
+    },
+    {
+        "id":  "his-012",
+        "section":  "knowledge",
+        "genre":  "History",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which was the first self-governing country to give all adult women the vote in national elections?",
+        "options":  [
+                        "United Kingdom",
+                        "Finland",
+                        "United States",
+                        "New Zealand"
+                    ],
+        "answer":  3,
+        "explanation":  "New Zealand did so in 1893. Some smaller territories, such as the Isle of Man, had enfranchised some women earlier, which is why the wording says \u0027self-governing country\u0027.",
+        "source":  "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand",
+        "checked":  true
+    },
+    {
+        "id":  "sci-007",
+        "section":  "knowledge",
+        "genre":  "Science",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which metal has the highest melting point of any pure metal?",
+        "options":  [
+                        "Iron",
+                        "Tungsten",
+                        "Platinum",
+                        "Titanium"
+                    ],
+        "answer":  1,
+        "explanation":  "Tungsten melts at 3,422 °C. Carbon survives hotter, but it sublimes instead of melting at normal pressure.",
+        "source":  "https://en.wikipedia.org/wiki/Tungsten",
+        "checked":  true
+    },
+    {
+        "id":  "sci-008",
+        "section":  "knowledge",
+        "genre":  "Science",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In a 2007 European Space Agency experiment, which tiny animals survived exposure to the vacuum of open space?",
+        "options":  [
+                        "Brine shrimp",
+                        "Fruit flies",
+                        "Tardigrades",
+                        "Springtails"
+                    ],
+        "answer":  2,
+        "explanation":  "Dried-out tardigrades (water bears) flew on the FOTON-M3 capsule. Many survived the vacuum, but far fewer survived vacuum combined with solar UV radiation.",
+        "source":  "https://en.wikipedia.org/wiki/Tardigrades_in_space",
+        "checked":  true
+    },
+    {
+        "id":  "sci-009",
+        "section":  "knowledge",
+        "genre":  "Science",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Which element is the most abundant in the universe?",
+        "options":  [
+                        "Hydrogen",
+                        "Helium",
+                        "Oxygen",
+                        "Carbon"
+                    ],
+        "answer":  0,
+        "explanation":  "Hydrogen is about three-quarters of ordinary matter by mass, with helium second. Together they make up the overwhelming majority.",
+        "source":  "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+        "checked":  true
+    },
+    {
+        "id":  "sci-010",
+        "section":  "knowledge",
+        "genre":  "Science",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Whose equations showed that light is an electromagnetic wave?",
+        "options":  [
+                        "Michael Faraday",
+                        "James Clerk Maxwell",
+                        "Heinrich Hertz",
+                        "André-Marie Ampère"
+                    ],
+        "answer":  1,
+        "explanation":  "Maxwell\u0027s equations unified electricity and magnetism and predicted waves travelling at the speed of light. Hertz later generated and detected such waves in the lab.",
+        "source":  "https://en.wikipedia.org/wiki/Maxwell%27s_equations",
+        "checked":  true
+    },
+    {
+        "id":  "mat-003",
+        "section":  "knowledge",
+        "genre":  "Mathematics",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which five constants appear in Euler\u0027s identity, e^(iπ) + 1 = 0?",
+        "options":  [
+                        "1, 2, π, e and i",
+                        "0, 1, π, φ and i",
+                        "0, 1, π, e and √2",
+                        "0, 1, π, e and i"
+                    ],
+        "answer":  3,
+        "explanation":  "The identity ties together 0, 1, π, e and i. Euler may never have written it in exactly this form, but it follows from his formula e^(ix) = cos x + i sin x.",
+        "source":  "https://en.wikipedia.org/wiki/Euler%27s_identity",
+        "checked":  true
+    },
+    {
+        "id":  "mat-004",
+        "section":  "knowledge",
+        "genre":  "Mathematics",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Euler\u0027s 1736 solution to which puzzle is regarded as the origin of graph theory?",
+        "options":  [
+                        "The Four Colour Problem",
+                        "The Towers of Hanoi",
+                        "The Seven Bridges of Königsberg",
+                        "The Travelling Salesman Problem"
+                    ],
+        "answer":  2,
+        "explanation":  "Euler showed that no walk can cross each of Königsberg\u0027s seven bridges exactly once, by reducing the map to nodes and edges.",
+        "source":  "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+        "checked":  true
+    },
+    {
+        "id":  "psy-003",
+        "section":  "knowledge",
+        "genre":  "Psychology",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which psychologist proposed cognitive dissonance theory in his 1957 book?",
+        "options":  [
+                        "Leon Festinger",
+                        "Stanley Milgram",
+                        "Solomon Asch",
+                        "B. F. Skinner"
+                    ],
+        "answer":  0,
+        "explanation":  "Festinger argued that holding inconsistent beliefs creates discomfort that people are driven to reduce. The idea first appeared in When Prophecy Fails (1956), co-written with others.",
+        "source":  "https://en.wikipedia.org/wiki/Leon_Festinger",
+        "checked":  true
+    },
+    {
+        "id":  "phi-002",
+        "section":  "knowledge",
+        "genre":  "Philosophy",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which philosopher published the Critique of Pure Reason in 1781?",
+        "options":  [
+                        "David Hume",
+                        "Immanuel Kant",
+                        "G. W. F. Hegel",
+                        "Arthur Schopenhauer"
+                    ],
+        "answer":  1,
+        "explanation":  "Kant\u0027s first Critique asks how synthetic a priori judgments are possible. A second edition followed in 1787.",
+        "source":  "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason",
+        "checked":  true
+    },
+    {
+        "id":  "eco-002",
+        "section":  "knowledge",
+        "genre":  "Economics",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Which economist\u0027s 1942 book Capitalism, Socialism and Democracy popularised the idea of \u0027creative destruction\u0027?",
+        "options":  [
+                        "John Maynard Keynes",
+                        "Friedrich Hayek",
+                        "Joseph Schumpeter",
+                        "Thorstein Veblen"
+                    ],
+        "answer":  2,
+        "explanation":  "Schumpeter described innovation as the engine of capitalism, constantly making old industries obsolete. The phrase itself is credited to Werner Sombart in 1913.",
+        "source":  "https://en.wikipedia.org/wiki/Creative_destruction",
+        "checked":  true
+    },
+    {
+        "id":  "lan-002",
+        "section":  "knowledge",
+        "genre":  "Language",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which European language is a language isolate, with no established relatives?",
+        "options":  [
+                        "Finnish",
+                        "Hungarian",
+                        "Albanian",
+                        "Basque"
+                    ],
+        "answer":  3,
+        "explanation":  "Basque is generally treated as Europe\u0027s only living language isolate. Finnish and Hungarian are Uralic, and Albanian is its own branch of Indo-European.",
+        "source":  "https://en.wikipedia.org/wiki/Basque_language",
+        "checked":  true
+    },
+    {
+        "id":  "lan-003",
+        "section":  "knowledge",
+        "genre":  "Language",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who published the first book introducing Esperanto in 1887?",
+        "options":  [
+                        "Johann Martin Schleyer",
+                        "L. L. Zamenhof",
+                        "C. K. Ogden",
+                        "Otto Jespersen"
+                    ],
+        "answer":  1,
+        "explanation":  "Zamenhof published it under the pseudonym \u0027Dr. Esperanto\u0027, and the language took its name from that. Esperanto Day on 26 July marks the book\u0027s publication.",
+        "source":  "https://en.wikipedia.org/wiki/Unua_Libro",
+        "checked":  true
+    },
+    {
+        "id":  "rel-002",
+        "section":  "knowledge",
+        "genre":  "Religion",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "In Shinto, Amaterasu is the goddess of what?",
+        "options":  [
+                        "The sun",
+                        "The sea",
+                        "Harvest",
+                        "The moon"
+                    ],
+        "answer":  0,
+        "explanation":  "Amaterasu Ōmikami is the sun goddess, and Ise Grand Shrine is dedicated to her. Her sacred symbol there is a mirror.",
+        "source":  "https://en.wikipedia.org/wiki/Amaterasu",
+        "checked":  true
+    },
+    {
+        "id":  "art-002",
+        "section":  "knowledge",
+        "genre":  "Arts",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In which German city did Walter Gropius found the Bauhaus school in 1919?",
+        "options":  [
+                        "Dessau",
+                        "Berlin",
+                        "Weimar",
+                        "Munich"
+                    ],
+        "answer":  2,
+        "explanation":  "Gropius merged two existing Weimar schools in 1919. The Bauhaus later moved to Dessau and then Berlin, and the Nazis closed it in 1933.",
+        "source":  "https://en.wikipedia.org/wiki/Bauhaus",
+        "checked":  true
+    },
+    {
+        "id":  "art-003",
+        "section":  "knowledge",
+        "genre":  "Arts",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Gamelan, a percussion-led ensemble of gongs and metallophones, is the traditional music of which country?",
+        "options":  [
+                        "Thailand",
+                        "Indonesia",
+                        "Cambodia",
+                        "Philippines"
+                    ],
+        "answer":  1,
+        "explanation":  "Gamelan is the traditional ensemble music of Java and Bali in Indonesia. Javanese styles are usually slower and more meditative, and Balinese ones faster and more interlocking.",
+        "source":  "https://en.wikipedia.org/wiki/Gamelan",
+        "checked":  true
+    },
+    {
+        "id":  "ent-028",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Which Malian film by Souleymane Cissé won the Jury Prize at Cannes in 1987?",
+        "options":  [
+                        "Xala",
+                        "Touki Bouki",
+                        "Timbuktu",
+                        "Yeelen"
+                    ],
+        "answer":  3,
+        "explanation":  "Yeelen shared the Jury Prize that year with Shinran: Path to Purity. Some sources call it the first African film to win a Cannes prize, but Algeria\u0027s Chronicle of the Years of Fire had won the Palme d\u0027Or in 1975, so that claim needs a qualifier.",
+        "source":  "https://en.wikipedia.org/wiki/Yeelen",
+        "checked":  true
+    },
+    {
+        "id":  "ent-029",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who directed Black Girl (La Noire de…, 1966), often called the first feature film by a sub-Saharan African filmmaker?",
+        "options":  [
+                        "Ousmane Sembène",
+                        "Djibril Diop Mambéty",
+                        "Souleymane Cissé",
+                        "Med Hondo"
+                    ],
+        "answer":  0,
+        "explanation":  "It was Sembène\u0027s directorial debut and won the Jean Vigo Prize. \u0027First\u0027 is a qualified claim: he had already made a short, Borom Sarret, in 1963.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-030",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which Dakar-set film by Mati Diop won the Grand Prix at Cannes in 2019?",
+        "options":  [
+                        "Capernaum",
+                        "Atlantics",
+                        "Timbuktu",
+                        "Parasite"
+                    ],
+        "answer":  1,
+        "explanation":  "Atlantics (Atlantique) is about young men leaving Senegal for Europe and the women they leave behind. Diop was the first Black woman director in competition for the top prize at Cannes.",
+        "source":  "https://en.wikipedia.org/wiki/Atlantics_(film)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-031",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which South African film won the Oscar for Best Foreign Language Film at the March 2006 ceremony?",
+        "options":  [
+                        "District 9",
+                        "Yesterday",
+                        "Hotel Rwanda",
+                        "Tsotsi"
+                    ],
+        "answer":  3,
+        "explanation":  "Gavin Hood\u0027s Tsotsi, about a Johannesburg gang leader, won at the 78th Academy Awards. Some lists call it the 2005 award, since that was the film\u0027s year.",
+        "source":  "https://en.wikipedia.org/wiki/Tsotsi",
+        "checked":  true
+    },
+    {
+        "id":  "ent-032",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which Kenyan film by Wanuri Kahiu was banned in Kenya in 2018 yet screened at Cannes?",
+        "options":  [
+                        "Supa Modo",
+                        "Kati Kati",
+                        "Rafiki",
+                        "Softie"
+                    ],
+        "answer":  2,
+        "explanation":  "The Kenya Film Classification Board banned Rafiki over its lesbian love story. The legal fight over the ban continued for years.",
+        "source":  "https://en.wikipedia.org/wiki/Rafiki_(film)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-033",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The Indonesian martial-arts film The Raid (2011) was written and directed by a filmmaker from which country?",
+        "options":  [
+                        "Indonesia",
+                        "Wales",
+                        "Australia",
+                        "United States"
+                    ],
+        "answer":  1,
+        "explanation":  "Gareth Evans is Welsh. He went to Indonesia in 2007 to shoot a documentary on the martial art pencak silat, which led to the film.",
+        "source":  "https://en.wikipedia.org/wiki/The_Raid_(2011_film)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-034",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which Singaporean film by Anthony Chen won the Caméra d\u0027Or at Cannes in 2013?",
+        "options":  [
+                        "881",
+                        "Eating Air",
+                        "Singapore Dreaming",
+                        "Ilo Ilo"
+                    ],
+        "answer":  3,
+        "explanation":  "Ilo Ilo follows a Filipina domestic helper and a boy in Singapore during the late-1990s Asian financial crisis. The Caméra d\u0027Or goes to the best first feature.",
+        "source":  "https://en.wikipedia.org/wiki/Ilo_Ilo",
+        "checked":  true
+    },
+    {
+        "id":  "ent-035",
+        "section":  "entertainment",
+        "genre":  "Anime",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Studio Ghibli\u0027s Kiki\u0027s Delivery Service (1989) is based on a 1985 children\u0027s novel by whom?",
+        "options":  [
+                        "Eiko Kadono",
+                        "Kenji Miyazawa",
+                        "Banana Yoshimoto",
+                        "Natsume Sōseki"
+                    ],
+        "answer":  0,
+        "explanation":  "Eiko Kadono wrote the novel, illustrated by Akiko Hayashi, and won the Hans Christian Andersen Award in 2018. It grew into a series of eight books.",
+        "source":  "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service_(novel)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-036",
+        "section":  "entertainment",
+        "genre":  "Video Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In the 2013 game Papers, Please, you work as an inspector at the border of which fictional country?",
+        "options":  [
+                        "Kolechia",
+                        "Obristan",
+                        "Arstotzka",
+                        "Republia"
+                    ],
+        "answer":  2,
+        "explanation":  "Lucas Pope\u0027s game is set in 1982 Arstotzka, which has just ended a war with neighbouring Kolechia. You check documents while trying to feed your family on your wages.",
+        "source":  "https://en.wikipedia.org/wiki/Papers,_Please",
+        "checked":  true
+    },
+    {
+        "id":  "ent-037",
+        "section":  "entertainment",
+        "genre":  "Video Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who created the 2015 indie RPG Undertale and composed its soundtrack?",
+        "options":  [
+                        "Lucas Pope",
+                        "Toby Fox",
+                        "Jonathan Blow",
+                        "Eric Barone"
+                    ],
+        "answer":  1,
+        "explanation":  "Toby Fox built the game over about 32 months and funded it through Kickstarter. Lucas Pope made Papers, Please, and Eric Barone made Stardew Valley.",
+        "source":  "https://en.wikipedia.org/wiki/Undertale",
+        "checked":  true
+    },
+    {
+        "id":  "ent-038",
+        "section":  "entertainment",
+        "genre":  "Video Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which studio developed the roguelike Hades (2020)?",
+        "options":  [
+                        "Team Cherry",
+                        "Motion Twin",
+                        "Klei Entertainment",
+                        "Supergiant Games"
+                    ],
+        "answer":  3,
+        "explanation":  "Supergiant Games is an independent studio founded in 2009. Hades left early access on 17 September 2020.",
+        "source":  "https://en.wikipedia.org/wiki/Hades_(video_game)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-039",
+        "section":  "entertainment",
+        "genre":  "Board Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The board game Azul takes its theme from which decorative craft?",
+        "options":  [
+                        "Roman mosaics",
+                        "Delft pottery",
+                        "Portuguese azulejo tiles",
+                        "Persian carpets"
+                    ],
+        "answer":  2,
+        "explanation":  "Azul was designed by Michael Kiesling and won the 2018 Spiel des Jahres. Players decorate the walls of the Royal Palace of Évora, and the name comes from the Portuguese tiles.",
+        "source":  "https://en.wikipedia.org/wiki/Azul_(board_game)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-040",
+        "section":  "entertainment",
+        "genre":  "Board Games",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Who designed the cooperative board game Pandemic (2008)?",
+        "options":  [
+                        "Reiner Knizia",
+                        "Uwe Rosenberg",
+                        "Klaus Teuber",
+                        "Matt Leacock"
+                    ],
+        "answer":  3,
+        "explanation":  "Matt Leacock began designing it in 2004. Players work together against four spreading diseases. The 2003 SARS outbreak was part of the inspiration.",
+        "source":  "https://en.wikipedia.org/wiki/Pandemic_(board_game)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-041",
+        "section":  "entertainment",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In Italo Calvino\u0027s Invisible Cities (1972), who describes imaginary cities to Kublai Khan?",
+        "options":  [
+                        "Ibn Battuta",
+                        "Marco Polo",
+                        "Vasco da Gama",
+                        "Zheng He"
+                    ],
+        "answer":  1,
+        "explanation":  "Marco Polo describes 55 cities to the emperor. The book deliberately takes apart the genre of travel writing that The Travels of Marco Polo belongs to.",
+        "source":  "https://en.wikipedia.org/wiki/Invisible_Cities",
+        "checked":  true
+    },
+    {
+        "id":  "ent-042",
+        "section":  "entertainment",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In Bulgakov\u0027s The Master and Margarita, what name does the Devil use in 1930s Moscow?",
+        "options":  [
+                        "Behemoth",
+                        "Koroviev",
+                        "Azazello",
+                        "Woland"
+                    ],
+        "answer":  3,
+        "explanation":  "Professor Woland arrives in Moscow with a retinue and sets up a show at the Variety Theatre. The novel was published in censored form in the magazine Moskva in 1966–67.",
+        "source":  "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
+        "checked":  true
+    },
+    {
+        "id":  "ent-043",
+        "section":  "entertainment",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  3,
+        "question":  "Juan Rulfo\u0027s 1955 novel Pedro Páramo is set in which half-ghostly Mexican town?",
+        "options":  [
+                        "Macondo",
+                        "Santa María",
+                        "Comala",
+                        "Yoknapatawpha"
+                    ],
+        "answer":  2,
+        "explanation":  "Juan Preciado travels to Comala to find his father, Pedro Páramo. Macondo is Gabriel García Márquez\u0027s town, and García Márquez said he read Rulfo\u0027s novel repeatedly.",
+        "source":  "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo",
+        "checked":  true
+    },
+    {
+        "id":  "ent-044",
+        "section":  "entertainment",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Tayeb Salih\u0027s Season of Migration to the North comes from which country?",
+        "options":  [
+                        "Egypt",
+                        "Sudan",
+                        "Lebanon",
+                        "Morocco"
+                    ],
+        "answer":  1,
+        "explanation":  "Salih was Sudanese. The novel was serialised in the Beirut magazine Hiwar in 1966 and is often read as a postcolonial answer to Heart of Darkness.",
+        "source":  "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North",
+        "checked":  true
+    },
+    {
+        "id":  "ent-045",
+        "section":  "entertainment",
+        "genre":  "Literature",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Min Jin Lee\u0027s novel Pachinko follows a Korean family across four generations. Where do they end up living?",
+        "options":  [
+                        "Japan",
+                        "China",
+                        "United States",
+                        "Russia"
+                    ],
+        "answer":  0,
+        "explanation":  "The story starts in 1910 near Busan under Japanese rule and follows Sunja\u0027s family to Osaka. It draws on the history of Zainichi Koreans, the ethnic Korean community in Japan.",
+        "source":  "https://en.wikipedia.org/wiki/Pachinko_(novel)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-046",
+        "section":  "entertainment",
+        "genre":  "Comics",
+        "type":  "evergreen",
+        "difficulty":  1,
+        "question":  "Katsuhiro Otomo\u0027s manga Akira, first serialised in 1982, is set in which city?",
+        "options":  [
+                        "Metro City",
+                        "Neo-Tokyo",
+                        "Neo-Seoul",
+                        "Sector Tokyo"
+                    ],
+        "answer":  1,
+        "explanation":  "After an explosion destroys Tokyo and triggers World War III, a new city, Neo-Tokyo, is built on artificial islands in Tokyo Bay. The story is set in 2030.",
+        "source":  "https://en.wikipedia.org/wiki/Akira_(manga)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-047",
+        "section":  "entertainment",
+        "genre":  "Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which late-1960s Brazilian movement, led by Caetano Veloso and Gilberto Gil, mixed rock with Brazilian forms?",
+        "options":  [
+                        "Bossa nova",
+                        "Mangue beat",
+                        "Tropicália",
+                        "Samba-canção"
+                    ],
+        "answer":  2,
+        "explanation":  "Tropicália challenged Brazil\u0027s military dictatorship, and Veloso and Gil were arrested and exiled at the end of 1968. Its collective album is Tropicália: ou Panis et Circencis (1968).",
+        "source":  "https://en.wikipedia.org/wiki/Tropic%C3%A1lia_(movement)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-048",
+        "section":  "entertainment",
+        "genre":  "Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Which Chilean singer-songwriter wrote \u0027Gracias a la vida\u0027?",
+        "options":  [
+                        "Mercedes Sosa",
+                        "Víctor Jara",
+                        "Violeta Parra",
+                        "Joan Baez"
+                    ],
+        "answer":  2,
+        "explanation":  "Violeta Parra wrote it for her 1966 album Las últimas composiciones, the last she released before her death in 1967. Joan Baez and many others later covered it.",
+        "source":  "https://en.wikipedia.org/wiki/Gracias_a_la_vida",
+        "checked":  true
+    },
+    {
+        "id":  "ent-049",
+        "section":  "entertainment",
+        "genre":  "Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "Tinariwen, a Tuareg collective and pioneers of \u0027desert blues\u0027, come from which country?",
+        "options":  [
+                        "Mali",
+                        "Morocco",
+                        "Egypt",
+                        "Ethiopia"
+                    ],
+        "answer":  0,
+        "explanation":  "Tinariwen formed in 1979 and are associated with northern Mali. Their guitar-driven style, called assouf, can mean longing or nostalgia.",
+        "source":  "https://en.wikipedia.org/wiki/Tinariwen",
+        "checked":  true
+    },
+    {
+        "id":  "ent-050",
+        "section":  "entertainment",
+        "genre":  "Music",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "The 1997 album Buena Vista Social Club, produced by Ry Cooder, was recorded in which city?",
+        "options":  [
+                        "Mexico City",
+                        "Havana",
+                        "San Juan",
+                        "Kingston"
+                    ],
+        "answer":  1,
+        "explanation":  "It was recorded in Havana in March 1996 and released in September 1997. Wim Wenders later made a documentary about the musicians.",
+        "source":  "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)",
+        "checked":  true
+    },
+    {
+        "id":  "ent-051",
+        "section":  "entertainment",
+        "genre":  "Performance",
+        "type":  "evergreen",
+        "difficulty":  2,
+        "question":  "In Javanese wayang kulit shadow puppet theatre, what is the master puppeteer called?",
+        "options":  [
+                        "Wali",
+                        "Gamelan",
+                        "Dalang",
+                        "Dukun"
+                    ],
+        "answer":  2,
+        "explanation":  "The dalang works the leather puppets behind a lit screen and leads the performance. UNESCO inscribed Indonesian wayang on its intangible heritage list in 2008.",
+        "source":  "https://en.wikipedia.org/wiki/Wayang_kulit",
+        "checked":  true
+    }
+]
