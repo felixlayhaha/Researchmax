@@ -1993,5 +1993,632 @@
         "source":  "https://en.wikipedia.org/wiki/Wayang_kulit",
         "checked":  true,
         "batch":  2
+    },
+    {
+        "id":  "k3-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What process scatters sunlight in the atmosphere and makes the daytime sky look blue?",
+        "options":  [
+                        "Rayleigh scattering",
+                        "Reflection from the oceans",
+                        "Absorption by ozone",
+                        "Refraction by clouds"
+                    ],
+        "answer":  0,
+        "explanation":  "Air molecules scatter short (blue) wavelengths far more than long (red) ones. The sky is not violet because sunlight has less violet to begin with and our eyes are less sensitive to it.",
+        "source":  "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-002",
+        "section":  "knowledge",
+        "genre":  "Life Sciences",
+        "difficulty":  2,
+        "question":  "In 2007 an ESA experiment flew tardigrades into orbit. In which state were they when exposed to space?",
+        "options":  [
+                        "Frozen solid in ice",
+                        "Dried out and dormant (a \u0027tun\u0027)",
+                        "Fully active and hydrated",
+                        "Inside a pressurised cabin"
+                    ],
+        "answer":  1,
+        "explanation":  "They were dry and dormant. Vacuum alone was tolerated well, but full solar ultraviolet radiation killed most of them, and only a minority recovered.",
+        "source":  "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Research/Tiny_animals_survive_exposure_to_space",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-003",
+        "section":  "knowledge",
+        "genre":  "Math \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which Indian mathematician wrote down rules for arithmetic with zero as a number in 628 CE?",
+        "options":  [
+                        "Aryabhata",
+                        "Brahmagupta",
+                        "Bhaskara II",
+                        "Ramanujan"
+                    ],
+        "answer":  1,
+        "explanation":  "Brahmagupta\u0027s Brahmasphutasiddhanta (628 CE) treats zero as a number in its own right. His rule for dividing by zero was not the one we use today.",
+        "source":  "https://en.wikipedia.org/wiki/Brahmagupta",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-004",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "The best-documented \u0027cobra effect\u0027 style case involved bounties on rat tails in which colonial city, in 1902?",
+        "options":  [
+                        "Hanoi",
+                        "Delhi",
+                        "Manila",
+                        "Batavia"
+                    ],
+        "answer":  0,
+        "explanation":  "Historian Michael Vann found that Hanoi\u0027s rat-tail bounty led people to cut off tails and release the rats. The Delhi cobra story is often retold but has little historical evidence.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Hanoi_Rat_Massacre",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-005",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which 17th-century philosopher added a \u0027second ship\u0027 built from the discarded planks to the Ship of Theseus puzzle?",
+        "options":  [
+                        "John Locke",
+                        "Thomas Hobbes",
+                        "René Descartes",
+                        "David Hume"
+                    ],
+        "answer":  1,
+        "explanation":  "Hobbes raised the second-ship twist in De Corpore (1655). The original puzzle comes from Plutarch\u0027s Life of Theseus.",
+        "source":  "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-006",
+        "section":  "knowledge",
+        "genre":  "Literature",
+        "difficulty":  1,
+        "question":  "Which novel grew out of a ghost-story contest at Villa Diodati in 1816?",
+        "options":  [
+                        "Dracula",
+                        "Frankenstein",
+                        "The Strange Case of Dr Jekyll and Mr Hyde",
+                        "The Castle of Otranto"
+                    ],
+        "answer":  1,
+        "explanation":  "Mary Shelley began Frankenstein during the 1816 summer with Byron, Percy Shelley and John Polidori. Polidori\u0027s story The Vampyre came from the same gathering.",
+        "source":  "https://en.wikipedia.org/wiki/Villa_Diodati",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-007",
+        "section":  "knowledge",
+        "genre":  "Visual Arts",
+        "difficulty":  1,
+        "question":  "In the Japanese craft of kintsugi, broken pottery is mended with lacquer dusted with what?",
+        "options":  [
+                        "Powdered gold (or silver or platinum)",
+                        "Crushed shell",
+                        "Red clay",
+                        "Ink"
+                    ],
+        "answer":  0,
+        "explanation":  "Kintsugi means \u0027joining with gold\u0027. The seams are traced in precious-metal powder on urushi lacquer, so the repair is deliberately visible.",
+        "source":  "https://en.wikipedia.org/wiki/Kintsugi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-008",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern",
+        "difficulty":  2,
+        "question":  "The Inca recorded numbers on knotted cords called quipus. What number system did the knots use?",
+        "options":  [
+                        "Base 10 (decimal)",
+                        "Base 12",
+                        "Base 20",
+                        "Base 60"
+                    ],
+        "answer":  0,
+        "explanation":  "Knots at different distances from the main cord stand for ones, tens, hundreds and so on. Scholars can read the numbers; what most of them counted is still unclear.",
+        "source":  "https://en.wikipedia.org/wiki/Quipu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-009",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In which country is Göbekli Tepe, the site of huge carved pillars dated to around 9500 BCE?",
+        "options":  [
+                        "Iraq",
+                        "Egypt",
+                        "Turkey",
+                        "Greece"
+                    ],
+        "answer":  2,
+        "explanation":  "Göbekli Tepe lies in south-eastern Turkey near Şanlıurfa. Whether it was a temple or a settlement is still debated.",
+        "source":  "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-010",
+        "section":  "knowledge",
+        "genre":  "Life Sciences",
+        "difficulty":  2,
+        "question":  "Which group of organisms caused the Great Oxidation Event by releasing oxygen through photosynthesis?",
+        "options":  [
+                        "Cyanobacteria",
+                        "Early plants",
+                        "Algae-eating worms",
+                        "Volcanic fungi"
+                    ],
+        "answer":  0,
+        "explanation":  "Cyanobacteria\u0027s oxygen first rusted dissolved iron in the oceans, forming banded iron formations, before it began to build up in the air around 2.4 billion years ago.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Oxidation_Event",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-011",
+        "section":  "knowledge",
+        "genre":  "Math \u0026 Logic",
+        "difficulty":  2,
+        "question":  "In many real-world data sets, which digit does Benford\u0027s law say is the most common first digit?",
+        "options":  [
+                        "5",
+                        "9",
+                        "1",
+                        "7"
+                    ],
+        "answer":  2,
+        "explanation":  "About 30% of numbers start with 1, falling to about 4.6% for 9. It is used as a screen for fraud, but a mismatch is a flag, not proof.",
+        "source":  "https://en.wikipedia.org/wiki/Benford%27s_law",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-012",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  3,
+        "question":  "Edmund Gettier\u0027s 1963 paper challenged which definition of knowledge?",
+        "options":  [
+                        "Knowledge is justified true belief",
+                        "Knowledge is whatever science proves",
+                        "Knowledge is belief held with certainty",
+                        "Knowledge is what everyone agrees on"
+                    ],
+        "answer":  0,
+        "explanation":  "Gettier gave cases where someone has a justified, true belief that is true only by luck, so it does not seem to count as knowledge.",
+        "source":  "https://iep.utm.edu/gettier/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-013",
+        "section":  "knowledge",
+        "genre":  "Earth Science",
+        "difficulty":  2,
+        "question":  "The 1908 Tunguska event flattened about 2,000 square kilometres of forest but left no crater. In which part of the world did it happen?",
+        "options":  [
+                        "Siberia",
+                        "Alaska",
+                        "Patagonia",
+                        "The Sahara"
+                    ],
+        "answer":  0,
+        "explanation":  "Most scientists think an asteroid exploded in the air several kilometres up, so there was an airburst but no impact crater.",
+        "source":  "https://en.wikipedia.org/wiki/Tunguska_event",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-014",
+        "section":  "knowledge",
+        "genre":  "Modern History",
+        "difficulty":  2,
+        "question":  "Ada Lovelace, who wrote notes on Babbage\u0027s Analytical Engine, was the daughter of which famous poet?",
+        "options":  [
+                        "Lord Byron",
+                        "Percy Bysshe Shelley",
+                        "John Keats",
+                        "William Wordsworth"
+                    ],
+        "answer":  0,
+        "explanation":  "Lovelace was Byron\u0027s only legitimate child. Her 1843 Note G, a method for computing Bernoulli numbers, is often called the first published computer program, though that label is debated.",
+        "source":  "https://en.wikipedia.org/wiki/Ada_Lovelace",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-015",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "According to the most widely accepted theory, where was Proto-Indo-European spoken?",
+        "options":  [
+                        "The Pontic-Caspian steppe",
+                        "The Indus Valley",
+                        "The Arabian peninsula",
+                        "The Amazon basin"
+                    ],
+        "answer":  0,
+        "explanation":  "The steppe theory places speakers north of the Black and Caspian Seas around 4500-2500 BCE, supported by ancient DNA. A rival view puts the origin with early farmers in Anatolia.",
+        "source":  "https://en.wikipedia.org/wiki/Proto-Indo-European_language",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-016",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "The Mpemba effect, the claim that hot water can freeze faster than cold, is named after whom?",
+        "options":  [
+                        "A Tanzanian schoolboy",
+                        "A Victorian physicist",
+                        "A Greek philosopher",
+                        "An Indian chemist"
+                    ],
+        "answer":  0,
+        "explanation":  "Erasto Mpemba noticed it with ice-cream mix in 1963 in Tanganyika. A careful 2016 Cambridge study found no evidence for the simple claim, so the effect remains disputed.",
+        "source":  "https://en.wikipedia.org/wiki/Mpemba_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "k3-017",
+        "section":  "knowledge",
+        "genre":  "Psychology",
+        "difficulty":  2,
+        "question":  "Dunbar\u0027s number, the supposed limit on stable relationships, is roughly how big?",
+        "options":  [
+                        "15",
+                        "50",
+                        "150",
+                        "1,500"
+                    ],
+        "answer":  2,
+        "explanation":  "Robin Dunbar extrapolated it from the link between brain size and group size in primates. The figure is contested and best treated as a rough rule of thumb.",
+        "source":  "https://en.wikipedia.org/wiki/Dunbar%27s_number",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-001",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "difficulty":  2,
+        "question":  "In the German film The Lives of Others (2006), the main character is an officer of which organisation?",
+        "options":  [
+                        "The Stasi",
+                        "The KGB",
+                        "The Gestapo",
+                        "The Bundespolizei"
+                    ],
+        "answer":  0,
+        "explanation":  "Captain Wiesler is a Stasi officer in East Berlin in 1984. The film won the Oscar for Best Foreign Language Film.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lives_of_Others",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-002",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Tokyo Story (1953), which topped the directors\u0027 poll in Sight \u0026 Sound\u0027s 2012 greatest films list?",
+        "options":  [
+                        "Akira Kurosawa",
+                        "Yasujiro Ozu",
+                        "Kenji Mizoguchi",
+                        "Hirokazu Kore-eda"
+                    ],
+        "answer":  1,
+        "explanation":  "Ozu\u0027s quiet family drama came third in the critics\u0027 poll and first in the directors\u0027 poll, voted by 358 directors.",
+        "source":  "https://en.wikipedia.org/wiki/Tokyo_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-003",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Pather Panchali (1955), the first film of the Apu Trilogy?",
+        "options":  [
+                        "Satyajit Ray",
+                        "Ritwik Ghatak",
+                        "Raj Kapoor",
+                        "Mrinal Sen"
+                    ],
+        "answer":  0,
+        "explanation":  "It was Ray\u0027s first film. It won the \u0027Best Human Document\u0027 prize at Cannes in 1956, and Ravi Shankar composed the music.",
+        "source":  "https://en.wikipedia.org/wiki/Pather_Panchali_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-004",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "difficulty":  2,
+        "question":  "Who directed Pan\u0027s Labyrinth (2006), set in Franco\u0027s Spain?",
+        "options":  [
+                        "Alejandro Amenábar",
+                        "Pedro Almodóvar",
+                        "Guillermo del Toro",
+                        "Alfonso Cuarón"
+                    ],
+        "answer":  2,
+        "explanation":  "Del Toro is Mexican; the film is a Spanish-language fairy tale for adults and won three Oscars, for cinematography, art direction and make-up.",
+        "source":  "https://en.wikipedia.org/wiki/Pan%27s_Labyrinth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-005",
+        "section":  "entertainment",
+        "genre":  "African Film",
+        "difficulty":  3,
+        "question":  "Who directed Timbuktu (2014), nominated for the Oscar for Best Foreign Language Film?",
+        "options":  [
+                        "Abderrahmane Sissako",
+                        "Ousmane Sembène",
+                        "Souleymane Cissé",
+                        "Mahamat-Saleh Haroun"
+                    ],
+        "answer":  0,
+        "explanation":  "Sissako is Mauritanian. The film was shot mostly in Mauritania and won seven César Awards in France, including Best Film.",
+        "source":  "https://en.wikipedia.org/wiki/Timbuktu_(2014_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-006",
+        "section":  "entertainment",
+        "genre":  "Video Games",
+        "difficulty":  2,
+        "question":  "In Disco Elysium, how do your character\u0027s skills such as Logic and Empathy mostly show up?",
+        "options":  [
+                        "As voices that speak and argue in your head",
+                        "As weapons you equip",
+                        "As party members who follow you",
+                        "As cards in a deck"
+                    ],
+        "answer":  0,
+        "explanation":  "The game has very little combat. Most of it is conversation, and each skill interrupts with its own opinion.",
+        "source":  "https://en.wikipedia.org/wiki/Disco_Elysium",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-007",
+        "section":  "entertainment",
+        "genre":  "Japanese Games",
+        "difficulty":  2,
+        "question":  "How many giant colossi must the hero defeat in Shadow of the Colossus?",
+        "options":  [
+                        "8",
+                        "12",
+                        "16",
+                        "24"
+                    ],
+        "answer":  2,
+        "explanation":  "There are sixteen. The game was created by Fumito Ueda, released in 2005 on PlayStation 2 and remade by Bluepoint in 2018.",
+        "source":  "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-008",
+        "section":  "entertainment",
+        "genre":  "World Literature",
+        "difficulty":  1,
+        "question":  "One Hundred Years of Solitude by Gabriel García Márquez follows the Buendía family in which invented town?",
+        "options":  [
+                        "Macondo",
+                        "Comala",
+                        "Santa María",
+                        "Yoknapatawpha"
+                    ],
+        "answer":  0,
+        "explanation":  "Macondo is the fictional town at the centre of the 1967 novel. García Márquez, from Colombia, won the Nobel Prize in Literature in 1982.",
+        "source":  "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-009",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Which trumpeter led the recording of the 1959 jazz album Kind of Blue?",
+        "options":  [
+                        "Louis Armstrong",
+                        "Miles Davis",
+                        "Dizzy Gillespie",
+                        "Chet Baker"
+                    ],
+        "answer":  1,
+        "explanation":  "Davis recorded it in two sessions in 1959 with Coltrane, Adderley and Bill Evans. It is a landmark of modal jazz.",
+        "source":  "https://en.wikipedia.org/wiki/Kind_of_Blue",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-010",
+        "section":  "entertainment",
+        "genre":  "Animation",
+        "difficulty":  2,
+        "question":  "Spirited Away won the Oscar for Best Animated Feature. Which studio made it?",
+        "options":  [
+                        "Studio Ghibli",
+                        "Toei Animation",
+                        "Madhouse",
+                        "Pixar"
+                    ],
+        "answer":  0,
+        "explanation":  "Hayao Miyazaki\u0027s 2001 film also shared the Golden Bear in Berlin in 2002, the first animated film to win that prize.",
+        "source":  "https://en.wikipedia.org/wiki/Spirited_Away",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-011",
+        "section":  "entertainment",
+        "genre":  "Board Games",
+        "difficulty":  1,
+        "question":  "What is the theme of the 2019 board game Wingspan?",
+        "options":  [
+                        "Birds",
+                        "Railways",
+                        "Medieval castles",
+                        "Space trading"
+                    ],
+        "answer":  0,
+        "explanation":  "Designer Elizabeth Hargrave, a birdwatcher, built an engine-building game about attracting birds to a reserve. It won the 2019 Kennerspiel des Jahres.",
+        "source":  "https://en.wikipedia.org/wiki/Wingspan_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-012",
+        "section":  "entertainment",
+        "genre":  "Comics \u0026 Graphic Novels",
+        "difficulty":  2,
+        "question":  "Who wrote and drew the graphic memoir Persepolis about growing up in Iran?",
+        "options":  [
+                        "Marjane Satrapi",
+                        "Art Spiegelman",
+                        "Alison Bechdel",
+                        "Riad Sattouf"
+                    ],
+        "answer":  0,
+        "explanation":  "Satrapi also co-directed the 2007 animated film, which shared the Jury Prize at Cannes.",
+        "source":  "https://en.wikipedia.org/wiki/Persepolis_(comics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-013",
+        "section":  "entertainment",
+        "genre":  "Latin Music",
+        "difficulty":  2,
+        "question":  "Which American guitarist produced the 1997 album Buena Vista Social Club in Havana?",
+        "options":  [
+                        "Ry Cooder",
+                        "Carlos Santana",
+                        "Eric Clapton",
+                        "Mark Knopfler"
+                    ],
+        "answer":  0,
+        "explanation":  "Cooder and Nick Gold of World Circuit first planned a Mali-Cuba collaboration. When the African musicians could not get visas, they recorded Cuban musicians instead.",
+        "source":  "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-014",
+        "section":  "entertainment",
+        "genre":  "Anime",
+        "difficulty":  2,
+        "question":  "Who composed the jazz-heavy soundtrack of the anime Cowboy Bebop?",
+        "options":  [
+                        "Yoko Kanno",
+                        "Joe Hisaishi",
+                        "Ryuichi Sakamoto",
+                        "Hiroyuki Sawano"
+                    ],
+        "answer":  0,
+        "explanation":  "Kanno wrote the music with her band the Seatbelts. The series, directed by Shinichiro Watanabe, first aired in 1998.",
+        "source":  "https://en.wikipedia.org/wiki/Cowboy_Bebop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-015",
+        "section":  "entertainment",
+        "genre":  "Literature",
+        "difficulty":  2,
+        "question":  "What was the original title of Jane Austen\u0027s Pride and Prejudice when she first drafted it?",
+        "options":  [
+                        "First Impressions",
+                        "Sense and Sensibility",
+                        "Elinor and Marianne",
+                        "Susan"
+                    ],
+        "answer":  0,
+        "explanation":  "She revised it heavily years later and sold the rights to Thomas Egerton for 110 pounds. It was published in January 1813.",
+        "source":  "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
+    },
+    {
+        "id":  "e3-016",
+        "section":  "entertainment",
+        "genre":  "Latin Music",
+        "difficulty":  2,
+        "question":  "Which song from the 1964 album Getz/Gilberto became a worldwide hit?",
+        "options":  [
+                        "The Girl from Ipanema",
+                        "Corcovado",
+                        "Desafinado",
+                        "Aquarela do Brasil"
+                    ],
+        "answer":  0,
+        "explanation":  "Astrud Gilberto\u0027s English vocal made the song famous. The album won the 1965 Grammy for Album of the Year.",
+        "source":  "https://en.wikipedia.org/wiki/Getz/Gilberto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  3
     }
 ]
