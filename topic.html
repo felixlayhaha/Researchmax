@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Today's topic</title>
+<style>
+  :root { --bg:#faf7f2; --ink:#2a2622; --muted:#7a7268; --card:#fff; --accent:#c4563a; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Georgia,'Times New Roman',serif; background:var(--bg); color:var(--ink); }
+  main { max-width:680px; margin:0 auto; padding:24px 16px 64px; }
+  nav { display:flex; gap:16px; font-family:system-ui,sans-serif; font-size:.95rem; margin-bottom:20px; }
+  nav a { color:var(--muted); text-decoration:none; padding-bottom:2px; }
+  nav a.here { color:var(--ink); border-bottom:2px solid var(--accent); }
+  .meta { font-family:system-ui,sans-serif; font-size:.8rem; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+  h1 { font-size:1.9rem; line-height:1.25; margin:6px 0 12px; }
+  .hook { font-size:1.15rem; line-height:1.5; font-style:italic; color:#4a443d; margin:0 0 20px; }
+  article p { font-size:1.05rem; line-height:1.7; margin:0 0 16px; }
+  .box { background:var(--card); border-radius:12px; padding:16px 20px; box-shadow:0 1px 4px rgba(0,0,0,.08); margin-top:24px; font-family:system-ui,sans-serif; }
+  .box h2 { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:0 0 8px; }
+  .box ul { margin:0; padding-left:20px; line-height:1.55; }
+  .box li { margin:6px 0; }
+  .ask { border-left:4px solid var(--accent); }
+  .ask p { margin:0; font-size:1.05rem; line-height:1.5; }
+  .pager { display:flex; justify-content:space-between; align-items:center; margin-top:28px; font-family:system-ui,sans-serif; font-size:.9rem; color:var(--muted); }
+  .pager button { border:1px solid #d9d2c7; background:#fff; border-radius:8px; padding:8px 14px; font:inherit; cursor:pointer; }
+  .pager button:disabled { opacity:.4; cursor:default; }
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="topic.html" class="here">Today's topic</a>
+    <a href="index.html">Quiz</a>
+  </nav>
+  <div id="view">Loading…</div>
+  <div class="pager">
+    <button id="prev">← Earlier</button>
+    <span id="when"></span>
+    <button id="next">Later →</button>
+  </div>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+let topics = [], offset = 0; // offset 0 = today; negative = earlier days
+
+function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+// tiny inline markdown: **bold** and *italic*, after escaping
+function inline(s) {
+  return esc(s)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>');
+}
+
+// Same date -> same topic for everyone. Uses the viewer's local calendar date.
+function dayNumber(offsetDays) {
+  const n = new Date();
+  return Math.floor(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 86400000) + offsetDays;
+}
+function topicFor(day) {
+  const i = ((day % topics.length) + topics.length) % topics.length;
+  return topics[i];
+}
+function dateLabel(offsetDays) {
+  const d = new Date(dayNumber(offsetDays) * 86400000);
+  return d.toLocaleDateString(undefined, { weekday:'long', year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
+}
+
+function render() {
+  const t = topicFor(dayNumber(offset));
+  $('view').innerHTML =
+    '<div class="meta">' + esc(t.genre) + ' · ' + t.minutes + ' min read</div>' +
+    '<h1>' + inline(t.title) + '</h1>' +
+    '<p class="hook">' + inline(t.hook) + '</p>' +
+    '<article>' + t.body.map(p => '<p>' + inline(p) + '</p>').join('') + '</article>' +
+    '<div class="box"><h2>Follow up</h2><ul>' + t.pointers.map(p => '<li>' + inline(p) + '</li>').join('') + '</ul></div>' +
+    '<div class="box ask"><h2>Ask each other</h2><p>' + inline(t.ask) + '</p></div>';
+  $('when').textContent = offset === 0 ? 'Today · ' + dateLabel(0) : dateLabel(offset);
+  $('next').disabled = offset >= 0;
+  window.scrollTo(0, 0);
+}
+
+$('prev').onclick = () => { offset--; render(); };
+$('next').onclick = () => { if (offset < 0) { offset++; render(); } };
+
+fetch('topics.json')
+  .then(r => r.json())
+  .then(data => { topics = data; render(); })
+  .catch(() => { $('view').textContent = 'Could not load topics.json. Open this page through GitHub Pages or a local server.'; });
+</script>
+</body>
+</html>

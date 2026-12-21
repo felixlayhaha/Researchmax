@@ -1,0 +1,112 @@
+[
+    {
+        "id":  "top-001",
+        "title":  "Monty Hall: the puzzle that made mathematicians angry",
+        "genre":  "Mathematics",
+        "hook":  "In 1990 a magazine columnist gave a probability answer so counterintuitive that thousands of readers, many of them with PhDs, wrote in to tell her she was wrong. She wasn\u0027t.",
+        "body":  [
+                     "You\u0027re on a game show. There are three doors: behind one is a car, behind the other two are goats. You pick door 1. The host, who knows where the car is, opens door 3 and shows you a goat. He then offers you a choice: stay with door 1, or switch to door 2. What should you do?",
+                     "Most people say it doesn\u0027t matter. Two doors are left, so it feels like fifty-fifty. The correct answer is to switch, which wins the car two times out of three.",
+                     "The puzzle is named after Monty Hall, the host of the American TV show *Let\u0027s Make a Deal*. Its modern fame comes from Marilyn vos Savant, who answered a reader\u0027s question about it in her *Parade* magazine column in 1990. She said switching was right. Readers disagreed furiously: by one count about 10,000 wrote in, nearly 1,000 of them with PhDs, and most said she was wrong. The problem itself had appeared in print years earlier, in 1975 letters to *The American Statistician* by the biostatistician Steve Selvin.",
+                     "**Why switching works.** When you first pick, you have a one-in-three chance of being right. That chance doesn\u0027t change when the host opens a door, because he was always going to open a goat door. The other two-thirds of probability, which sat on the two doors you didn\u0027t pick, is now squeezed onto the one door he left closed.",
+                     "Another way to see it: imagine 100 doors. You pick one, and the host opens 98 goat doors, leaving yours and one other. Would you still say it\u0027s fifty-fifty? Your first pick was a long shot, and the host has just pointed at the one door he carefully avoided opening.",
+                     "**The hidden rules matter.** The answer depends on assumptions the puzzle often leaves unstated. The host must know where the car is. He must always open a door with a goat. And he must always make the offer. If he opened a random door and just happened to reveal a goat, switching and staying would be equally good. If he only offered the switch when you\u0027d picked the car, switching would be a trap. Many arguments about the puzzle are really arguments about which of these rules apply.",
+                     "**It\u0027s a lesson in how we update beliefs.** The puzzle is a clean example of conditional probability: new information changes the odds, but only in ways that depend on how the information was produced. This is the same thinking behind medical test results and courtroom evidence. A positive test means different things depending on how common the disease is, and that is the same shape of reasoning.",
+                     "The great mathematician Paul Erdős is said to have resisted the answer too. According to his friend Andrew Vázsonyi, who told the story himself, Erdős was only grudgingly persuaded after seeing a computer simulation, and a few days later a colleague, Ron Graham, explained it to him properly. It shows how stubborn the intuition is, even for experts.",
+                     "**Try it yourselves.** You only need three playing cards: one ace and two others. One of you plays the host, the other plays the contestant. Run it 20 times always switching, then 20 times always staying. Switching should win about two-thirds of the time. It\u0027s slightly eerie to watch it happen."
+                 ],
+        "pointers":  [
+                         "Read Marilyn vos Savant\u0027s original column and the replies it drew, which are collected online. The letters are half the fun.",
+                         "Andrew Vázsonyi\u0027s essay \"Erdős, Cars and Goats, and Bayes\u0027 Theorem\" tells the Erdős story in his own words.",
+                         "Search for \"Monty Hall simulator\" and run a few hundred rounds. Then change the host\u0027s rules and watch the answer change."
+                     ],
+        "ask":  "Can you think of a time your gut said \"fifty-fifty\" and the real odds were different?",
+        "minutes":  3
+    },
+    {
+        "id":  "top-002",
+        "title":  "1816: the year without a summer",
+        "genre":  "History / Earth science",
+        "hook":  "A volcanic eruption on an Indonesian island helped inspire *Frankenstein*, ruined harvests across continents, and may have changed how people got around.",
+        "body":  [
+                     "In April 1815, Mount Tambora, on the island of Sumbawa in what is now Indonesia, erupted. It was the largest volcanic eruption in recorded history. The blast was heard hundreds of miles away. Estimates put the toll in the region at 71,000 or more, with about 11,000–12,000 killed directly by the eruption and the rest by ash fall, tsunamis and the hunger that followed.",
+                     "The effects didn\u0027t stay local. The eruption threw enormous amounts of sulphur into the upper atmosphere, where it formed a haze of tiny droplets that reflected sunlight back to space. The following year, 1816, northern-hemisphere summer temperatures dipped by roughly half a degree Celsius on average. That sounds small, but in Europe and North America the weather turned strange and cold: rain through the summer, late frosts, failed crops.",
+                     "**A summer of frost.** In New England, about six inches of snow fell around 6 June 1816, and frosts damaged crops through the summer. The year became known there by the folk nickname \"Eighteen Hundred and Froze to Death,\" and many failed farmers moved west. In Europe, wet weather and poor harvests pushed up bread prices and led to hunger, unrest and migration. Further afield, the climate disruption has been linked to crop failures and famine in parts of China, though the exact causes are harder to untangle.",
+                     "**Ghosts by the lake.** In June 1816 a group of friends were holed up in a villa near Lake Geneva: the poet Lord Byron, his physician John Polidori, Mary Godwin (later Mary Shelley), Percy Shelley, and Mary\u0027s stepsister Claire Clairmont. The weather was so dreary that they stayed indoors. Byron proposed that each of them write a ghost story. Mary\u0027s contribution grew into *Frankenstein*, published in 1818. Polidori later built \"The Vampyre\" out of a fragment Byron left, an early forerunner of the modern vampire story. It was published in 1819, at first wrongly attributed to Byron. The gloomy skies didn\u0027t cause these works, but they gave a group of writers a long, dark summer with little else to do.",
+                     "**Skies and inventions.** Volcanic haze makes sunsets redder, and a study of paintings in London galleries found more red in the skies of J. M. W. Turner\u0027s work after major eruptions, Tambora among them. The researchers themselves noted that fading paint and the painter\u0027s mood add uncertainty, so treat it as a fascinating hint, not proof. A more famous claim is that the poor harvests caused a shortage of horse feed, which prompted Karl Drais to invent a rider-powered two-wheeled \"running machine\" in 1817, an ancestor of the bicycle. Oat prices did soar, but one study argues the Tambora link is weaker than usually claimed: the harvest in Baden was only about 16% down, and war damage and troop occupation also strained the supply of horses. Historians are split.",
+                     "**What it teaches us.** The episode shows how a single event can ripple through climate, food supply, politics and culture. It\u0027s also a reminder of how interconnected the world already was in 1815. It\u0027s a favourite example for scientists studying how volcanoes affect climate, and for people thinking about how fragile food systems can be. Records from tree rings, ice cores and diaries let researchers reconstruct what happened, which is a nice example of different kinds of evidence confirming one another."
+                 ],
+        "pointers":  [
+                         "*The Year Without a Summer* by William and Nicholas Klingaman is a readable book-length account.",
+                         "Read the introduction Mary Shelley wrote for the 1831 edition of *Frankenstein*, where she describes the ghost-story contest in her own words.",
+                         "Look up ice core records of volcanic sulphate to see how scientists detect ancient eruptions."
+                     ],
+        "ask":  "What\u0027s a small event in your own life that turned out to ripple outward in a way you didn\u0027t expect?",
+        "minutes":  2
+    },
+    {
+        "id":  "top-003",
+        "title":  "Silbo Gomero: a language you can whistle across a canyon",
+        "genre":  "Language",
+        "hook":  "On one small Canary Island, people carry full conversations in whistles that carry across whole valleys.",
+        "body":  [
+                     "La Gomera is a steep, rugged island in Spain\u0027s Canary archipelago, cut by deep ravines. Crossing a ravine on foot can take hours, but a voice can\u0027t carry across it. A whistle can. So, over generations, the islanders developed Silbo Gomero, a whistled version of Spanish.",
+                     "It isn\u0027t a code or a simple set of signals. It\u0027s Spanish itself, reshaped into whistled sounds, and a skilled whistler can express any sentence. A whistle can carry for miles across a ravine, far further than a shout.",
+                     "**How it works.** Whistling can\u0027t reproduce all the sounds of speech, so Silbo boils Spanish down to a few whistled contrasts. In the usual description, two pitches stand in for the five Spanish vowels, and four kinds of whistle stand in for consonants, marked by how the pitch glides, breaks or changes in loudness. Descriptions differ in the details. Listeners fill in the rest from context, as we do on a bad phone line. That means Silbo is a transformed version of an existing language, not an independent one.",
+                     "**The brain.** The best-known brain study was done not on Silbo but on whistled Turkish from Kuşköy. Researchers at Ruhr University Bochum found that listeners seem to use both sides of the brain for whistled speech, whereas ordinary speech leans heavily on the left. The likely reason is that whistles are made of pitch and melody, which the right side handles well. It\u0027s a nice hint that the brain\u0027s language machinery adapts to very different signals.",
+                     "**Near extinction, then revival.** As roads, then telephones, arrived in the 20th century, fewer people needed to whistle across valleys, and Silbo declined. It has been taught in schools on La Gomera since 1999, and in 2009 UNESCO inscribed it on its Representative List of the Intangible Cultural Heritage of Humanity. UNESCO calls it the only whistled language that is fully developed and practised by a large community, with more than 22,000 inhabitants on the island.",
+                     "**Not the only one.** Whistled languages turn up in other mountainous or forested places, and the pattern repeats: where terrain makes shouting useless, people arrived at whistling independently. Kuşköy in northern Turkey has its \"bird language\". The village of Antia on the Greek island of Euboea has a whistled speech called *sfyria*; in 1982 the whole village knew it, but only a handful of whistlers remain. Mazatec and Chinantec speakers in Mexico have whistled forms too. Counts of whistled languages vary from about 70 to several hundred depending on how you count, and many are endangered.",
+                     "**A question of survival.** Silbo\u0027s story prompts an interesting question: should a language be kept alive when its practical use has vanished? Supporters say it holds a unique piece of human history and ingenuity. Others say that forced teaching can turn a living tradition into a museum piece. There\u0027s no neutral answer here, and it\u0027s a good example of how language policy involves values as well as linguistics."
+                 ],
+        "pointers":  [
+                         "Watch a short documentary clip of Silbo being whistled on La Gomera and try to hear the word boundaries.",
+                         "Read UNESCO\u0027s entry on Silbo Gomero for its official description.",
+                         "Search for \"whistled languages\" and compare Silbo with the Turkish and Greek examples."
+                     ],
+        "ask":  "If you could instantly learn one fading tradition or language, which would you pick?",
+        "minutes":  2
+    },
+    {
+        "id":  "top-004",
+        "title":  "Elinor Ostrom and the \"tragedy of the commons\"",
+        "genre":  "Economics / Politics",
+        "hook":  "For decades the textbook answer was that shared resources are doomed. Then a political scientist went and looked at how people actually manage them.",
+        "body":  [
+                     "In 1968 the ecologist Garrett Hardin published an essay called \"The Tragedy of the Commons\". His picture was a shared pasture open to all herders. Each herder gains from adding one more animal, but the cost of overgrazing is shared by everyone. So each adds animals, and the pasture is ruined. Hardin\u0027s essay became hugely influential, and was often taken to mean that shared resources must be either privatised or controlled by the state.",
+                     "**What Ostrom found.** Elinor Ostrom, a political scientist at Indiana University, thought the story was missing something: real communities. She collected case studies of fisheries, forests, irrigation systems and meadows around the world, including alpine villages in Switzerland, communal forests in Japan, irrigation in Spain, and others. Her cases also included fisheries in Maine and Indonesia and irrigation in Nepal. Many of these communities had managed shared resources successfully, in some cases for centuries, without a central government or private ownership.",
+                     "Her 1990 book *Governing the Commons* argued that Hardin\u0027s scenario describes an open-access resource with no rules, not a true commons with a defined community. Where people could talk to each other, set rules, monitor use and punish cheating, they often avoided the tragedy.",
+                     "**Design principles.** From the case studies, Ostrom and her colleagues drew out a set of features that tended to appear in long-lasting commons. Examples include clearly defined boundaries (who can use the resource), rules that fit local conditions, and a way for users to take part in changing the rules. There are also monitoring, graduated penalties for rule-breaking, and cheap ways to resolve disputes. The exact list is debated. Critics question how precise the principles are, and a review of 112 studies concluded they work better as tendencies than as strict rules. Still, it remains a widely used framework.",
+                     "**A prize and a first.** In 2009 Ostrom shared the Nobel Memorial Prize in Economic Sciences with Oliver Williamson, \"for her analysis of economic governance, especially the commons\". She was the first woman to win it, and she was a political scientist, not a trained economist.",
+                     "**Where people disagree.** The topic touches live debates, and different people draw different lessons. Some read Ostrom as support for local, community-led management and wariness of top-down control. Others point out that her cases tend to be small, stable communities, and that global problems such as climate change involve huge numbers of strangers with no shared history, where her conditions are much harder to meet. Some argue she shows that markets and states aren\u0027t the only options, not that they should be abandoned. Her own view was that there\u0027s no single solution that fits every situation, which she called a polycentric approach: many overlapping centres of decision-making.",
+                     "**Why it matters now.** The same questions appear in debates over fisheries, groundwater, open-source software and online communities. Wikipedia, for example, can be seen as a knowledge commons with its own rules and enforcement."
+                 ],
+        "pointers":  [
+                         "Read Hardin\u0027s original 1968 essay, which is short and freely available, then Ostrom\u0027s Nobel lecture.",
+                         "*Governing the Commons* by Elinor Ostrom is the main book, though it\u0027s academic.",
+                         "Look up the Swiss alpine village of Törbel, one of the long-running commons she studied, in Robert Netting\u0027s book *Balancing on an Alp*."
+                     ],
+        "ask":  "What\u0027s a \"commons\" in your own life, such as a shared flat, a group chat or a neighbourhood, and what unwritten rules keep it working?",
+        "minutes":  2
+    },
+    {
+        "id":  "top-005",
+        "title":  "Mono no aware: the gentle sadness of passing things",
+        "genre":  "Philosophy / Aesthetics",
+        "hook":  "Japan has a phrase for the bittersweet feeling you get watching cherry blossoms fall, knowing that their brevity is part of why they move you.",
+        "body":  [
+                     "*Mono no aware* (物の哀れ) is usually translated as \"the pathos of things\" or \"a sensitivity to ephemera\". It names a quiet awareness that everything passes, combined with a deep appreciation of beauty because it doesn\u0027t last. It isn\u0027t despair. It\u0027s closer to tenderness.",
+                     "**Where it comes from.** The phrase appears in classical Japanese literature, including *The Tale of Genji*, the early 11th-century novel by Murasaki Shikibu. The theory behind it was developed by the scholar Motoori Norinaga (1730–1801), who spent decades studying *Genji*. He argued that the heart of the book, and of Japanese poetry more broadly, is not moral instruction but the capacity to be moved by things: to feel their beauty and sorrow directly. For Norinaga, understanding *mono no aware* meant being emotionally responsive to the world, and he saw this as more important than judging whether a character behaves well.",
+                     "**The cherry blossom.** The most familiar symbol is sakura, the cherry blossom. The flowers bloom for only a week or so before the petals fall. The Japanese custom of *hanami*, gathering to view the blossoms, is partly a celebration and partly a meditation on time. People picnic under the trees, while knowing the show will be over soon.",
+                     "**How it differs from similar ideas.** It\u0027s often grouped with *wabi-sabi*, the appreciation of imperfection and age, but they aren\u0027t the same. *Wabi-sabi* is mostly about the look and feel of worn, humble things. *Mono no aware* is about the emotional response to impermanence itself.",
+                     "**You can see it in film and story.** Critics often point to the director Yasujirō Ozu, whose films such as *Late Spring* (1949) quietly follow family life as it changes, with a father letting go of a grown daughter. Nothing dramatic happens, and the ache comes from time passing. Fans of Studio Ghibli sometimes note the same mood in some of its quieter scenes. Be a little careful with these links, though: applying a historical aesthetic term to modern works is an interpretation, and not everyone agrees with it.",
+                     "**A caution about \"untranslatable\" words.** Terms like this are often presented as uniquely Japanese. That can be misleading. The idea that beauty is bound up with loss shows up elsewhere too, for example in the old European tradition of *memento mori* and *carpe diem*, and in Persian and Arabic poetry about the fleeting rose. What\u0027s distinctive about *mono no aware* is how central the feeling became to a whole literary and aesthetic tradition, not that no one else has felt it."
+                 ],
+        "pointers":  [
+                         "Read a few chapters of *The Tale of Genji* in a modern translation, or a good summary of Norinaga\u0027s reading of it.",
+                         "Watch Ozu\u0027s *Late Spring* and notice what is left unsaid.",
+                         "Look up \"hanami\" traditions and the way cherry blossom forecasts are followed in the news in Japan."
+                     ],
+        "ask":  "What\u0027s something in your shared life that you love partly because it won\u0027t last?",
+        "minutes":  2
+    }
+]
