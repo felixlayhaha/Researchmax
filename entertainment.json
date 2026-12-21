@@ -1183,5 +1183,185 @@
         "start":  "The manga is available in English in six volumes, read right to left. The film is about 124 minutes, with a subtitled or dubbed version.",
         "together":  "Watch the film first, then read the manga and compare how they differ.",
         "ask":  "Is Tetsuo a villain or a victim?"
+    },
+    {
+        "id":  "ent-pick-076",
+        "theme":  "e1",
+        "title":  "The Shawshank Redemption",
+        "medium":  "Film · USA · 1994",
+        "hook":  "A banker convicted of a murder he says he did not commit finds a way to survive prison, and to keep hope alive.",
+        "body":  [
+                     "*The Shawshank Redemption* was written and directed by Frank Darabont, from a Stephen King novella from the collection *Different Seasons*. Andy Dufresne (Tim Robbins), a quiet banker, is sent to Shawshank State Penitentiary in Maine for the murder of his wife and her lover. He insists he is innocent. Inside, he befriends Red (Morgan Freeman), a prisoner who can get you almost anything, and who narrates the story.",
+                     "It is a slow, patient film, and it is as much about friendship and time as about prison. Andy keeps his dignity by doing small things: he helps the guards with their taxes, builds a library, and plays opera over the loudspeakers. Darabont keeps the story simple and lets the details of prison life, and some unexpected turns, do the work.",
+                     "It did poorly in cinemas in 1994 and was nominated for seven Oscars, including Best Picture, without winning any. Then it found its audience on video and television, and over the years it climbed to the top of the IMDb ranking of the highest-rated films, where it has stayed for a long time. It is an unusual case of a film that was loved first by viewers and recognised later by everyone else."
+                 ],
+        "start":  "Widely available to rent or stream, about 142 minutes. It is violent in places, but mostly in a restrained way.",
+        "together":  "Watch for what Andy does with his hands and his time, and talk about which of his small acts matters most.",
+        "ask":  "What is the thing you would try to hold onto if you were shut away for twenty years?"
+    },
+    {
+        "id":  "ent-pick-077",
+        "theme":  "e2",
+        "title":  "Amélie",
+        "medium":  "Film · France · 2001",
+        "hook":  "A shy waitress in Paris secretly changes the lives of the people around her, and then has to decide whether to change her own.",
+        "body":  [
+                     "*Amélie* (French: *Le Fabuleux Destin d\u0027Amélie Poulain*) was directed by Jean-Pierre Jeunet and stars Audrey Tautou as Amélie Poulain, who lives in Montmartre and works in a café. Lonely since her strange childhood, she begins to do small, anonymous good deeds for people around her: she returns a lost box of childhood treasures, matchmakes two colleagues, and gets even with a bullying shopkeeper.",
+                     "Then she notices a young man, Nino (Mathieu Kassovitz), who collects discarded photographs from photo booths, and she finds that she is much better at arranging other people\u0027s happiness than her own. The film is a love story, but also a fable, with a narrator who tells us odd little facts about everyone.",
+                     "It is known for its bright reds and greens, its inventive camerawork and the accordion-and-piano score by Yann Tiersen. It won several César awards, France\u0027s top film prizes, and was nominated for five Oscars, including Best Foreign Language Film. Some find it too sweet, but it is a good-humoured and generous film, and it leaves most people with a smile."
+                 ],
+        "start":  "French with subtitles, about two hours. Widely available to rent or stream.",
+        "together":  "Each of you should think of one small anonymous kindness you could do for someone this week, and then do it.",
+        "ask":  "What small thing has someone done for you that you still remember?"
+    },
+    {
+        "id":  "ent-pick-078",
+        "theme":  "e3",
+        "title":  "Train to Busan",
+        "medium":  "Film · South Korea · 2016",
+        "hook":  "A zombie outbreak breaks out as a high-speed train races from Seoul to Busan, and a distant father has to protect his daughter.",
+        "body":  [
+                     "*Train to Busan*, directed by Yeon Sang-ho, begins as a drama about a workaholic fund manager, Seok-woo (Gong Yoo), who takes his young daughter Su-an (Kim Su-an) on a train to see her mother in Busan. Just as the train leaves Seoul, a passenger who has been infected boards it, and the outbreak spreads from carriage to carriage.",
+                     "The setting is clever: the train is a narrow, moving space with nowhere to go. It brings together a mixed group of survivors, including a pregnant woman and her husband (Ma Dong-seok), a high-school baseball team, and a selfish company executive, whose behaviour shows a darker kind of danger. The film works as an action horror, but also as a story about how people treat each other when they are afraid.",
+                     "It premiered at the Cannes Film Festival in 2016 in the Midnight Screenings section and was a huge hit in South Korea and across Asia. Director Yeon Sang-ho also made an animated prequel, *Seoul Station*, in the same year. If you are not usually a horror fan, this may be an easy way in, because it is fast, emotional and surprisingly moving."
+                 ],
+        "start":  "Korean with subtitles, about two hours. There is gore and tension, so not for a quiet night.",
+        "together":  "Decide in advance which carriage you would want to be in, and then compare notes at the end.",
+        "ask":  "Would you rather be the person who takes care of the group, or the one who takes care of one person?"
+    },
+    {
+        "id":  "ent-pick-079",
+        "theme":  "e4",
+        "title":  "Sholay",
+        "medium":  "Film · India · 1975",
+        "hook":  "Two small-time crooks are hired to catch a ruthless bandit in what became one of the most beloved Indian films of all time.",
+        "body":  [
+                     "*Sholay* (which means \u0027Embers\u0027) was directed by Ramesh Sippy and written by the duo Salim–Javed. A retired police officer (Sanjeev Kumar) hires two petty criminals, the cheerful Veeru (Dharmendra) and the quiet, wry Jai (Amitabh Bachchan), to capture the bandit Gabbar Singh (Amjad Khan), who terrorises a village. It is an action adventure with comedy, romance and songs, set in a rocky, dusty landscape, and sometimes called a curry western.",
+                     "It borrows from several places, including Kurosawa\u0027s *Seven Samurai* and Hollywood westerns, but makes something of its own. Gabbar Singh, with his sneering laugh, became one of the most famous villains in Indian cinema, and lines from the film are still quoted today. The friendship of the two heroes, and the song \u0027Yeh Dosti\u0027, remain part of popular memory.",
+                     "The film was released in 1975, one of the first Indian films shot in 70mm, and was at first received poorly by critics, and the opening weeks were disappointing. Then word of mouth turned it into a huge success. It is long, at about three and a half hours, and has an intermission, but it moves along cheerfully. It is also a good way to see how Bollywood mixes genres."
+                 ],
+        "start":  "Hindi with subtitles, about 200 minutes with an intermission. Watch it in two sittings if you prefer.",
+        "together":  "Pick which of the two friends you each most resemble, and see whether you agree.",
+        "ask":  "What is the best friendship you have seen in a film, and why?"
+    },
+    {
+        "id":  "ent-pick-080",
+        "theme":  "e5",
+        "title":  "Wadjda",
+        "medium":  "Film · Saudi Arabia · 2012",
+        "hook":  "A ten-year-old girl in Riyadh is determined to buy a green bicycle, in a country where girls are not supposed to ride.",
+        "body":  [
+                     "*Wadjda* was written and directed by Haifaa al-Mansour and is widely described as the first feature film shot entirely in Saudi Arabia, and the first made by a Saudi woman. It follows Wadjda (Waad Mohammed), a lively ten-year-old in Riyadh who wears sneakers, listens to pop music and dreams of having a bicycle to race a boy from her neighbourhood. Her mother disapproves, saying cycling is for boys, and a bicycle costs more than she can save.",
+                     "Wadjda decides to raise the money herself, by selling friendship bracelets and then entering a Quran-reciting competition at her school, with a cash prize. The story is told with warmth and humour, but it also shows the rules that shape the lives of women and girls, and how they find ways around them.",
+                     "Because women were not supposed to mix with men in public, al-Mansour often directed from inside a van, using a monitor and a walkie-talkie, while the crew worked outside. The film was Saudi Arabia\u0027s first submission for the Oscar for Best Foreign Language Film. It is a gentle, funny film that avoids lecturing, and it leaves you rooting for a girl and a bicycle."
+                 ],
+        "start":  "Arabic with subtitles, about 98 minutes. Suitable for most ages.",
+        "together":  "Afterwards, talk about the smallest rule in the film that bothered you most, and why.",
+        "ask":  "What is something you wanted badly as a child, and what did you do to get it?"
+    },
+    {
+        "id":  "ent-pick-081",
+        "theme":  "e6",
+        "title":  "City of God",
+        "medium":  "Film · Brazil · 2002",
+        "hook":  "Two boys grow up in a Rio favela, one hoping to become a photographer, the other a gangster.",
+        "body":  [
+                     "*City of God* (Portuguese: *Cidade de Deus*) was directed by Fernando Meirelles, with Kátia Lund as co-director, and was adapted from the 1997 novel by Paulo Lins, who grew up in the housing estate of the title. It follows several decades of life in a poor part of Rio de Janeiro. The narrator, Rocket, is a boy who hopes to escape through photography, while his childhood neighbour, Li\u0027l Zé, becomes a ruthless drug lord.",
+                     "The film is fast and energetic, with restless camerawork, jump cuts and a story that jumps back and forth in time. Much of the cast were non-professionals, many from the favelas, which gives it its authenticity. It is violent, and many of the children in it carry guns, which makes it hard to watch at times.",
+                     "It was nominated for four Oscars, for directing, adapted screenplay, cinematography and film editing, but did not win. It had a big influence on world cinema, and made international stars of several of its cast and crew. The film shows a place that is often ignored, and shows how violence can seem like the only career available."
+                 ],
+        "start":  "Portuguese with subtitles, about 130 minutes. Strong violence, including children, so choose your mood.",
+        "together":  "Pay attention to how the film uses time, with its flashbacks and chapters, and discuss why it tells the story in that order.",
+        "ask":  "How much of who we become is choice, and how much is the place where we grew up?"
+    },
+    {
+        "id":  "ent-pick-082",
+        "theme":  "e8",
+        "title":  "Whale Rider",
+        "medium":  "Film · New Zealand · 2002",
+        "hook":  "A twelve-year-old Māori girl wants to become the chief of her people, though tradition says only a boy can.",
+        "body":  [
+                     "*Whale Rider*, written and directed by Niki Caro, is based on the novel by Witi Ihimaera. Pai (Keisha Castle-Hughes) is a twelve-year-old girl in a Māori community on the coast of New Zealand\u0027s North Island, who is descended from Paikea, the legendary ancestor said to have arrived on the back of a whale. Her grandfather Koro (Rawiri Paratene), the tribe\u0027s chief, is looking for a male heir to lead the people, and does not see that the person he needs may be Pai.",
+                     "It is a quiet, moving film about tradition and change, about how a community can honour the old ways without shutting out the future. Much of its strength comes from its young star. Castle-Hughes had never acted before, and was chosen after auditions with thousands of girls.",
+                     "She was nominated for the Academy Award for Best Actress at only thirteen, at the time the youngest nominee ever in that category. The film was shown at the Toronto International Film Festival in 2002, and won audience awards around the world. It is a gentle film, but with a powerful final sequence that many viewers find unforgettable."
+                 ],
+        "start":  "English and Māori with subtitles, about 100 minutes. Suitable for most ages.",
+        "together":  "Talk about which traditions in your own families you would want to keep, and which you would change.",
+        "ask":  "Who in your life made room for you when others did not?"
+    },
+    {
+        "id":  "ent-pick-083",
+        "theme":  "e9",
+        "title":  "Fawlty Towers",
+        "medium":  "TV series · UK · 1975-1979",
+        "hook":  "A hotel manager with a short temper and big ambitions is defeated, twelve times, by everyday disasters.",
+        "body":  [
+                     "*Fawlty Towers* was written by John Cleese and Connie Booth, who were married at the time, and ran for only two series of six episodes each on BBC Two, in 1975 and 1979. It is set in a run-down hotel in the English seaside town of Torquay, run by the snobbish and explosive Basil Fawlty (Cleese), with his sharp-tongued wife Sybil (Prunella Scales), the sensible chambermaid Polly (Booth), and the well-meaning but confused Spanish waiter Manuel (Andrew Sachs).",
+                     "The comedy comes from the way small problems snowball into total disaster: a misunderstanding about a bill, a hidden dead guest, a rat in the kitchen. Basil tries desperately to impress his guests, and ruins everything. Episodes such as \u0027The Germans\u0027, \u0027Communication Problems\u0027 and \u0027Basil the Rat\u0027 are often named among the funniest in British television, and the series is often placed at the top of lists of the best British sitcoms.",
+                     "With only twelve episodes, it is easy to watch all of it in a weekend. Some of the humour is of its time, and a few jokes have dated, but the farce is precisely built and holds up well, because the character at the centre, a man who cannot stop himself, never goes out of fashion."
+                 ],
+        "start":  "Check where it streams in your country. Each episode is about 30 minutes.",
+        "together":  "Watch an episode and count how many things go wrong before the end, and guess which will be the worst.",
+        "ask":  "What is the most embarrassing thing that has gone wrong when you were trying to impress someone?"
+    },
+    {
+        "id":  "ent-pick-084",
+        "theme":  "e10",
+        "title":  "Fullmetal Alchemist: Brotherhood",
+        "medium":  "Anime series · Japan · 2009-2010",
+        "hook":  "Two brothers try to use forbidden alchemy to bring back their mother, and pay a terrible price.",
+        "body":  [
+                     "*Fullmetal Alchemist: Brotherhood* is an anime made by the studio Bones, based on the manga by Hiromu Arakawa. It follows the Elric brothers, Edward and Alphonse, who live in a world where alchemy is a science. After their mother dies, the boys try to bring her back, which is forbidden, and fail. Edward loses an arm and a leg, and Alphonse loses his body, and his soul is bound to a suit of armour. The brothers set out to find the Philosopher\u0027s Stone, which they believe can restore them.",
+                     "The world is built on a rule: equivalent exchange, that to gain something, something of equal value must be lost. The story explores this idea through war, politics, loss and friendship. It runs for sixty-four episodes, and follows the whole manga, unlike the earlier 2003 series of the same name, which departed from the story partway through.",
+                     "It is considered one of the best anime ever made, for its structure, its large and well-drawn cast, and the way it brings its many plot lines to a complete ending. It is long, but it is easy to get into, and mixes humour, action and some very emotional scenes."
+                 ],
+        "start":  "Japanese with subtitles, or an English dub. 64 episodes of about 24 minutes. Watch the first few episodes; the pace picks up.",
+        "together":  "Pick a rule for the evening: three episodes, then talk about who your favourite character is.",
+        "ask":  "Do you think everything really has a price, and what would you pay it for?"
+    },
+    {
+        "id":  "ent-pick-085",
+        "theme":  "e13",
+        "title":  "Super Mario Bros.",
+        "medium":  "Video game · Japan · 1985",
+        "hook":  "A plumber runs and jumps through a kingdom to rescue a princess, and shows what a video game could be.",
+        "body":  [
+                     "*Super Mario Bros.* was designed by Shigeru Miyamoto and released by Nintendo in 1985, first for the Famicom in Japan and then, as the Nintendo Entertainment System, in North America. You play Mario, or a second player plays his brother Luigi, running and jumping from left to right across eight worlds, stamping on enemies and collecting coins, to rescue Princess Peach from the villain Bowser.",
+                     "What made it special was how good it felt to play. Mario\u0027s jump had weight and could be controlled precisely, and the first level teaches you everything you need, without a word of instruction. The music by Koji Kondo is among the best-known game tunes ever composed. It sold more than forty million copies, and is often credited with helping to revive the video game industry in North America after the crash of 1983.",
+                     "You can play the original on modern Nintendo consoles, and newer Mario games follow the same basic idea. The original is short and hard in places, but it is very fun played with two people, taking turns. It is a good way to see where much of modern gaming began."
+                 ],
+        "start":  "Available through Nintendo\u0027s online services and compilations. The original takes about an hour to finish if you are good, and much longer if not.",
+        "together":  "Play in two-player mode, taking turns, and see who gets furthest in World 1.",
+        "ask":  "What is the first video game you remember loving, and what made it special?"
+    },
+    {
+        "id":  "ent-pick-086",
+        "theme":  "e15",
+        "title":  "The Hobbit",
+        "medium":  "Novel · UK · 1937",
+        "hook":  "A comfortable homebody is swept into a quest to steal treasure from a dragon.",
+        "body":  [
+                     "*The Hobbit* was written by J. R. R. Tolkien, a professor at Oxford, who began telling the story to his children. It was published by George Allen \u0026 Unwin on 21 September 1937. The publisher is said to have decided to print it after the ten-year-old son of the company\u0027s head, Rayner Unwin, read the manuscript and gave a good report. The first print run was only 1,500 copies, and it had sold out by Christmas.",
+                     "Bilbo Baggins is a hobbit, a small person who likes quiet, comfort and good food. One day the wizard Gandalf arrives at his door with thirteen dwarves, led by Thorin, who are going to take back their lost treasure from the dragon Smaug. They need a burglar, and Gandalf has chosen Bilbo. Along the way he meets trolls, goblins and giant spiders, and wins a game of riddles in the dark against the creature Gollum, and finds a ring.",
+                     "It is a children\u0027s book in tone, with a friendly narrator who speaks to the reader directly, and it is warm, funny and exciting. But it also has a serious side, about greed, courage and the cost of war. It was the start of Tolkien\u0027s much bigger story, *The Lord of the Rings*. You do not need to know anything before starting."
+                 ],
+        "start":  "A short read, about 300 pages. A library copy or a second-hand paperback is fine.",
+        "together":  "Read it aloud, a chapter at a time, and try the riddles in the dark before the answer is given.",
+        "ask":  "Would you have said yes to the adventure, or stayed at home?"
+    },
+    {
+        "id":  "ent-pick-087",
+        "theme":  "e18",
+        "title":  "Thriller",
+        "medium":  "Album · USA · 1982",
+        "hook":  "The album that took pop music to a new scale, with a song and a video that everyone knows.",
+        "body":  [
+                     "*Thriller* is Michael Jackson\u0027s sixth solo album. It was released on 29 November 1982 and produced by Quincy Jones, who had worked with Jackson on the earlier *Off the Wall*. It mixes pop, rock, funk and soul, and includes \u0027Billie Jean\u0027, \u0027Beat It\u0027, \u0027Wanna Be Startin\u0027 Somethin\u0027\u0027 and the title track, with a spoken part by the horror actor Vincent Price.",
+                     "It became the best-selling album of all time, with estimates from about seventy million to over a hundred million copies, and won a record eight Grammy Awards in 1984, including Album of the Year. Several of its songs were hits, and \u0027Beat It\u0027 even features a guitar solo by Eddie Van Halen. The music video for \u0027Thriller\u0027, directed by John Landis and released in December 1983, was a short horror film with zombie dancing, and changed what a music video could be.",
+                     "Whatever you think of Jackson\u0027s later life, which has been the subject of serious accusations and controversy, the record itself is a masterclass in pop craft: tight, danceable and carefully built, with hardly a weak track. It is a good album to listen to all the way through."
+                 ],
+        "start":  "On all the major music services. It runs about 42 minutes, so it fits in one sitting.",
+        "together":  "Listen to it start to finish, and each pick your top two songs before you compare.",
+        "ask":  "Which album do you think everyone should hear at least once?"
     }
 ]

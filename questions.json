@@ -6116,5 +6116,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  8
+    },
+    {
+        "id":  "k9-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which Chinese emperor is the Terracotta Army buried to guard?",
+        "options":  [
+                        "Kublai Khan",
+                        "Qin Shi Huang",
+                        "Emperor Wu of Han",
+                        "Puyi"
+                    ],
+        "answer":  1,
+        "explanation":  "Qin Shi Huang united China in 221 BCE and became its first emperor. His tomb complex near Xi\u0027an holds the army.",
+        "source":  "https://en.wikipedia.org/wiki/Terracotta_Army",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Who found the Terracotta Army in 1974?",
+        "options":  [
+                        "Farmers digging a well",
+                        "British archaeologists",
+                        "A military survey team",
+                        "Treasure hunters"
+                    ],
+        "answer":  0,
+        "explanation":  "Local farmers digging a well near Xi\u0027an hit pottery fragments, and archaeologists followed.",
+        "source":  "https://www.history.com/articles/5-things-you-may-not-know-about-the-terra-cotta-army",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Constantinople fell to the Ottomans in which year?",
+        "options":  [
+                        "1204",
+                        "1346",
+                        "1453",
+                        "1526"
+                    ],
+        "answer":  2,
+        "explanation":  "On 29 May 1453 the armies of Sultan Mehmed II broke into the city after a siege of about seven weeks.",
+        "source":  "https://www.worldhistory.org/article/1180/the-1453-fall-of-constantinople/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "How did Mehmed II get his ships past the chain blocking the Golden Horn?",
+        "options":  [
+                        "He dragged them over land",
+                        "He sailed through a storm",
+                        "He cut the chain with divers",
+                        "He built a bridge of boats"
+                    ],
+        "answer":  0,
+        "explanation":  "About seventy ships were hauled overland on rollers and launched behind the chain.",
+        "source":  "https://www.worldhistory.org/article/1180/the-1453-fall-of-constantinople/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which element, found in 1875, matched Mendeleev\u0027s predicted \u0027eka-aluminium\u0027?",
+        "options":  [
+                        "Germanium",
+                        "Scandium",
+                        "Gallium",
+                        "Polonium"
+                    ],
+        "answer":  2,
+        "explanation":  "Lecoq de Boisbaudran discovered gallium, which matched Mendeleev\u0027s predicted properties closely.",
+        "source":  "https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "In 1913 Henry Moseley showed the periodic table should be ordered by what?",
+        "options":  [
+                        "Atomic weight",
+                        "Atomic number",
+                        "Melting point",
+                        "Date of discovery"
+                    ],
+        "answer":  1,
+        "explanation":  "Moseley\u0027s X-ray work showed that the number of protons, the atomic number, is the true ordering principle.",
+        "source":  "https://en.wikipedia.org/wiki/Henry_Moseley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "The Aral Sea shrank mainly because the rivers feeding it were diverted to irrigate which crop?",
+        "options":  [
+                        "Rice",
+                        "Wheat",
+                        "Cotton",
+                        "Tobacco"
+                    ],
+        "answer":  2,
+        "explanation":  "Soviet irrigation of cotton fields took the water of the Amu Darya and Syr Darya before it reached the sea.",
+        "source":  "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "What was the name of the dam finished in 2005 that helped the North Aral Sea recover?",
+        "options":  [
+                        "Kokaral dike",
+                        "Aswan dam",
+                        "Tarbela dam",
+                        "Kariba dam"
+                    ],
+        "answer":  0,
+        "explanation":  "The Kokaral dike in Kazakhstan kept Syr Darya water in the northern part, and fishing returned.",
+        "source":  "https://science.nasa.gov/earth/earth-observatory/north-aral-sea-recovery-7645",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "The first image of a black hole, released in 2019, showed the black hole in which galaxy?",
+        "options":  [
+                        "Andromeda",
+                        "The Milky Way",
+                        "Messier 87",
+                        "The Large Magellanic Cloud"
+                    ],
+        "answer":  2,
+        "explanation":  "The Event Horizon Telescope imaged M87, about 55 million light-years away. The Milky Way\u0027s own black hole followed in 2022.",
+        "source":  "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What is the black hole at the centre of our own galaxy called?",
+        "options":  [
+                        "Cygnus X-1",
+                        "Sagittarius A-star",
+                        "Messier 87-star",
+                        "Orion B"
+                    ],
+        "answer":  1,
+        "explanation":  "Sagittarius A-star, with a mass of about four million Suns, was imaged in 2022.",
+        "source":  "https://www.nsf.gov/news/we-got-it-astronomers-reveal-first-image-black-hole-heart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Monarch butterflies that spend the winter in Mexico mostly live in which type of forest?",
+        "options":  [
+                        "Mangrove",
+                        "Oyamel fir",
+                        "Pine savanna",
+                        "Rainforest"
+                    ],
+        "answer":  1,
+        "explanation":  "They cluster in high-altitude oyamel fir forests in Michoacán and the State of Mexico.",
+        "source":  "https://en.wikipedia.org/wiki/Monarch_butterfly",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "How can a monarch butterfly migrate to Mexico without ever having been there before?",
+        "options":  [
+                        "It follows older butterflies",
+                        "It follows rivers",
+                        "It is an inherited ability using the Sun as a compass",
+                        "It is carried by winds"
+                    ],
+        "answer":  2,
+        "explanation":  "The butterflies making the trip are several generations removed from the previous ones and use a time-compensated Sun compass.",
+        "source":  "https://www.amnh.org/content/download/439452/6443903/file/monarch-migration.pdf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-013",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which mathematician solved the Seven Bridges of Königsberg puzzle?",
+        "options":  [
+                        "Leonhard Euler",
+                        "Carl Gauss",
+                        "Isaac Newton",
+                        "Blaise Pascal"
+                    ],
+        "answer":  0,
+        "explanation":  "Euler showed in 1735-36 that no such walk exists, and in doing so started graph theory.",
+        "source":  "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-014",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "What is Königsberg called today?",
+        "options":  [
+                        "Gdansk",
+                        "Kaliningrad",
+                        "Vilnius",
+                        "Riga"
+                    ],
+        "answer":  1,
+        "explanation":  "The city became part of the Soviet Union in 1945 and is now Kaliningrad in Russia.",
+        "source":  "https://en.wikipedia.org/wiki/Kaliningrad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "If GPS satellites did not correct for relativity, their positions would drift by roughly how much per day?",
+        "options":  [
+                        "About 10 metres",
+                        "About 10 kilometres",
+                        "About 1,000 kilometres",
+                        "Not at all"
+                    ],
+        "answer":  1,
+        "explanation":  "The net clock error of about 38 microseconds a day would add up to roughly 10 kilometres of error per day.",
+        "source":  "https://courses.ems.psu.edu/geog862/node/1714",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What is the minimum number of satellites a GPS receiver normally uses to fix its position and clock?",
+        "options":  [
+                        "Two",
+                        "Three",
+                        "Four",
+                        "Twelve"
+                    ],
+        "answer":  2,
+        "explanation":  "Three give a position, and the fourth lets the receiver correct the error in its own cheap clock.",
+        "source":  "https://en.wikipedia.org/wiki/Global_Positioning_System",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which Scottish thinker wrote The Wealth of Nations in 1776?",
+        "options":  [
+                        "David Hume",
+                        "Adam Smith",
+                        "John Stuart Mill",
+                        "Karl Marx"
+                    ],
+        "answer":  1,
+        "explanation":  "Adam Smith\u0027s book is often seen as the founding work of modern economics.",
+        "source":  "https://www.gla.ac.uk/explore/adamsmith300/explorelearn/ideas/keyworks/wealthofnations/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Smith used which small product to illustrate the division of labour?",
+        "options":  [
+                        "Pins",
+                        "Nails",
+                        "Buttons",
+                        "Needles for sewing"
+                    ],
+        "answer":  0,
+        "explanation":  "He described a pin factory in which dividing the work into specialised steps raised output many times over.",
+        "source":  "https://www.econlib.org/library/Smith/smWN.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-019",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In ancient Athens, what was written on a potsherd during an ostracism?",
+        "options":  [
+                        "A law to repeal",
+                        "The name of a citizen to banish",
+                        "A tax payment",
+                        "A military oath"
+                    ],
+        "answer":  1,
+        "explanation":  "Citizens scratched on a potsherd, an ostrakon, the name of someone they wanted sent away for ten years.",
+        "source":  "https://www.worldhistory.org/ostracism/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-020",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "Which politician\u0027s ostracism around 417 BCE backfired and is often seen as the last?",
+        "options":  [
+                        "Themistocles",
+                        "Pericles",
+                        "Hyperbolus",
+                        "Cleon"
+                    ],
+        "answer":  2,
+        "explanation":  "Hyperbolus hoped to banish a rival but the rivals joined forces and he was banished instead.",
+        "source":  "https://en.wikipedia.org/wiki/Hyperbolus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-021",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Which Yale psychologist ran the famous obedience experiments with fake electric shocks?",
+        "options":  [
+                        "Stanley Milgram",
+                        "Philip Zimbardo",
+                        "B. F. Skinner",
+                        "Solomon Asch"
+                    ],
+        "answer":  0,
+        "explanation":  "Milgram began the experiments in 1961.",
+        "source":  "https://en.wikipedia.org/wiki/Milgram_experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-022",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In Milgram\u0027s original experiment, about what share of participants went on to the maximum 450 volts?",
+        "options":  [
+                        "About 5 per cent",
+                        "About 25 per cent",
+                        "About 65 per cent",
+                        "About 95 per cent"
+                    ],
+        "answer":  2,
+        "explanation":  "About two-thirds went all the way in the first main version, though later critics questioned details of the study.",
+        "source":  "https://www.apa.org/monitor/2009/03/milgram",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-023",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "In Plato\u0027s Allegory of the Cave, what do the prisoners see on the wall?",
+        "options":  [
+                        "Shadows",
+                        "Paintings",
+                        "Stars",
+                        "Words"
+                    ],
+        "answer":  0,
+        "explanation":  "The prisoners see only shadows cast by a fire of objects carried behind them.",
+        "source":  "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "k9-024",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "In which of Plato\u0027s works does the Allegory of the Cave appear?",
+        "options":  [
+                        "The Republic",
+                        "The Symposium",
+                        "The Apology",
+                        "The Laws"
+                    ],
+        "answer":  0,
+        "explanation":  "It appears at the start of Book VII of the Republic, told by Socrates to Glaucon.",
+        "source":  "https://en.wikipedia.org/wiki/Republic_(Plato)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which author wrote the novella that The Shawshank Redemption is based on?",
+        "options":  [
+                        "Dean Koontz",
+                        "Stephen King",
+                        "John Grisham",
+                        "Michael Crichton"
+                    ],
+        "answer":  1,
+        "explanation":  "It is based on King\u0027s novella Rita Hayworth and Shawshank Redemption from the collection Different Seasons.",
+        "source":  "https://en.wikipedia.org/wiki/The_Shawshank_Redemption",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many Oscars did The Shawshank Redemption win from its seven nominations?",
+        "options":  [
+                        "None",
+                        "One",
+                        "Three",
+                        "Seven"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated for seven, including Best Picture, and won none, but became hugely popular afterwards.",
+        "source":  "https://en.wikipedia.org/wiki/The_Shawshank_Redemption",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "In which Paris district does Amélie live and work?",
+        "options":  [
+                        "Montmartre",
+                        "Le Marais",
+                        "Montparnasse",
+                        "Belleville"
+                    ],
+        "answer":  0,
+        "explanation":  "Amélie works in a café in Montmartre.",
+        "source":  "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which composer wrote the score for Amélie?",
+        "options":  [
+                        "Yann Tiersen",
+                        "Ludovico Einaudi",
+                        "Michel Legrand",
+                        "Maurice Jarre"
+                    ],
+        "answer":  0,
+        "explanation":  "Yann Tiersen\u0027s accordion-and-piano score won a César.",
+        "source":  "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "In Train to Busan, the story takes place mostly on what?",
+        "options":  [
+                        "A ship",
+                        "A high-speed train",
+                        "A bus",
+                        "A plane"
+                    ],
+        "answer":  1,
+        "explanation":  "The film is set on a KTX train from Seoul to Busan during a zombie outbreak.",
+        "source":  "https://en.wikipedia.org/wiki/Train_to_Busan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  3,
+        "question":  "What is the name of the animated prequel director Yeon Sang-ho made in 2016?",
+        "options":  [
+                        "Seoul Station",
+                        "Busan Rising",
+                        "The Last Train",
+                        "Outbreak Seoul"
+                    ],
+        "answer":  0,
+        "explanation":  "Seoul Station, an animated film, depicts the start of the outbreak.",
+        "source":  "https://en.wikipedia.org/wiki/Seoul_Station_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who plays the villain Gabbar Singh in Sholay?",
+        "options":  [
+                        "Amjad Khan",
+                        "Amitabh Bachchan",
+                        "Dharmendra",
+                        "Sanjeev Kumar"
+                    ],
+        "answer":  0,
+        "explanation":  "Amjad Khan\u0027s Gabbar Singh became one of Indian cinema\u0027s best-known villains.",
+        "source":  "https://en.wikipedia.org/wiki/Sholay",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which Japanese film was a loose inspiration for Sholay\u0027s plot?",
+        "options":  [
+                        "Rashomon",
+                        "Seven Samurai",
+                        "Tokyo Story",
+                        "Ikiru"
+                    ],
+        "answer":  1,
+        "explanation":  "Sholay borrows from Kurosawa\u0027s Seven Samurai, and from Hollywood westerns.",
+        "source":  "https://en.wikipedia.org/wiki/Sholay",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "What does the girl Wadjda want to buy in the film Wadjda?",
+        "options":  [
+                        "A mobile phone",
+                        "A bicycle",
+                        "A guitar",
+                        "A pair of shoes"
+                    ],
+        "answer":  1,
+        "explanation":  "She wants a green bicycle, and enters a Quran recitation contest to pay for it.",
+        "source":  "https://en.wikipedia.org/wiki/Wadjda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Wadjda is widely described as the first feature film shot entirely in which country?",
+        "options":  [
+                        "Saudi Arabia",
+                        "Iran",
+                        "Egypt",
+                        "Jordan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Haifaa al-Mansour, the first Saudi woman to direct a feature.",
+        "source":  "https://www.pbs.org/newshour/arts/three-firsts-for-saudi-arabia-first-feature-film-first-oscar-submission-first-female-director",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which Brazilian city is City of God set?",
+        "options":  [
+                        "Sao Paulo",
+                        "Rio de Janeiro",
+                        "Brasilia",
+                        "Salvador"
+                    ],
+        "answer":  1,
+        "explanation":  "It is set in a housing estate in Rio de Janeiro that gives the film its name.",
+        "source":  "https://en.wikipedia.org/wiki/City_of_God_(2002_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "City of God was based on a novel by which author?",
+        "options":  [
+                        "Paulo Coelho",
+                        "Paulo Lins",
+                        "Jorge Amado",
+                        "Machado de Assis"
+                    ],
+        "answer":  1,
+        "explanation":  "Paulo Lins grew up in Cidade de Deus and wrote the 1997 novel.",
+        "source":  "https://en.wikipedia.org/wiki/City_of_God_(2002_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "In Whale Rider, which animal is central to the legend of the ancestor Paikea?",
+        "options":  [
+                        "A shark",
+                        "A whale",
+                        "A dolphin",
+                        "An eagle"
+                    ],
+        "answer":  1,
+        "explanation":  "Paikea is said to have arrived in New Zealand on the back of a whale.",
+        "source":  "https://en.wikipedia.org/wiki/Whale_Rider",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which young actress was nominated for the Best Actress Oscar for Whale Rider?",
+        "options":  [
+                        "Keisha Castle-Hughes",
+                        "Anna Paquin",
+                        "Quvenzhane Wallis",
+                        "Saoirse Ronan"
+                    ],
+        "answer":  0,
+        "explanation":  "Keisha Castle-Hughes was nominated aged thirteen for her first role.",
+        "source":  "https://en.wikipedia.org/wiki/Keisha_Castle-Hughes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which comedian co-wrote and starred in Fawlty Towers?",
+        "options":  [
+                        "Rowan Atkinson",
+                        "John Cleese",
+                        "Michael Palin",
+                        "Eric Idle"
+                    ],
+        "answer":  1,
+        "explanation":  "John Cleese played Basil Fawlty and co-wrote the series with Connie Booth.",
+        "source":  "https://en.wikipedia.org/wiki/Fawlty_Towers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "How many episodes of Fawlty Towers were made?",
+        "options":  [
+                        "6",
+                        "12",
+                        "24",
+                        "40"
+                    ],
+        "answer":  1,
+        "explanation":  "Two series of six episodes were made, in 1975 and 1979.",
+        "source":  "https://en.wikipedia.org/wiki/Fawlty_Towers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "In Fullmetal Alchemist, what are the names of the two brothers?",
+        "options":  [
+                        "Edward and Alphonse",
+                        "Light and Ryuk",
+                        "Naruto and Sasuke",
+                        "Goku and Gohan"
+                    ],
+        "answer":  0,
+        "explanation":  "Edward and Alphonse Elric try to restore their bodies after a failed alchemical ritual.",
+        "source":  "https://en.wikipedia.org/wiki/Fullmetal_Alchemist",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "What is the first law of alchemy in Fullmetal Alchemist?",
+        "options":  [
+                        "Equivalent exchange",
+                        "Eternal return",
+                        "Cause and effect",
+                        "The law of balance of power"
+                    ],
+        "answer":  0,
+        "explanation":  "Equivalent exchange says that to gain something, something of equal value must be lost.",
+        "source":  "https://en.wikipedia.org/wiki/Fullmetal_Alchemist",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-019",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which designer created Super Mario Bros.?",
+        "options":  [
+                        "Shigeru Miyamoto",
+                        "Hideo Kojima",
+                        "Satoru Iwata",
+                        "Gunpei Yokoi"
+                    ],
+        "answer":  0,
+        "explanation":  "Miyamoto designed the game, and Koji Kondo composed its music.",
+        "source":  "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-020",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Who is the villain Mario fights in Super Mario Bros.?",
+        "options":  [
+                        "Bowser",
+                        "Donkey Kong",
+                        "Wario",
+                        "Ganon"
+                    ],
+        "answer":  0,
+        "explanation":  "Bowser has kidnapped Princess Peach, and Mario has to rescue her.",
+        "source":  "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Hobbit?",
+        "options":  [
+                        "C. S. Lewis",
+                        "J. R. R. Tolkien",
+                        "Roald Dahl",
+                        "T. H. White"
+                    ],
+        "answer":  1,
+        "explanation":  "Tolkien, an Oxford professor, published it in 1937.",
+        "source":  "https://en.wikipedia.org/wiki/The_Hobbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Whose opinion is said to have persuaded the publisher to publish The Hobbit?",
+        "options":  [
+                        "Ten-year-old Rayner Unwin",
+                        "C. S. Lewis",
+                        "Tolkien\u0027s wife",
+                        "The Queen"
+                    ],
+        "answer":  0,
+        "explanation":  "The publisher\u0027s ten-year-old son Rayner Unwin read it and gave a favourable report.",
+        "source":  "https://en.wikipedia.org/wiki/The_Hobbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who produced Michael Jackson\u0027s Thriller?",
+        "options":  [
+                        "Quincy Jones",
+                        "Phil Spector",
+                        "Rick Rubin",
+                        "George Martin"
+                    ],
+        "answer":  0,
+        "explanation":  "Quincy Jones also produced Off the Wall and Bad.",
+        "source":  "https://en.wikipedia.org/wiki/Thriller_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
+    },
+    {
+        "id":  "e9-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "How many Grammy Awards did Thriller win at the 1984 ceremony?",
+        "options":  [
+                        "Three",
+                        "Five",
+                        "Eight",
+                        "Eleven"
+                    ],
+        "answer":  2,
+        "explanation":  "It won a record eight, including Album of the Year.",
+        "source":  "https://www.ktvu.com/news/michael-jackson-thriller-grammy-awards-1984-40th-anniversary",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  9
     }
 ]
