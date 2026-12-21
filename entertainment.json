@@ -5143,5 +5143,185 @@
         "start":  "Listen to the whole thing in the dark, with no talking until the last note fades.",
         "together":  "Afterwards, each say in one word what the album felt like, then compare.",
         "ask":  "Is music that is made as a prayer still a prayer when it is played for others?"
+    },
+    {
+        "id":  "ent-pick-340",
+        "theme":  "e1",
+        "title":  "Goodfellas",
+        "hook":  "From the moment he was a boy, he wanted to be a gangster, and Scorsese shows both the glamour and the cost.",
+        "medium":  "Film · USA · 1990",
+        "body":  [
+                     "Directed by Martin Scorsese and written by Scorsese and Nicholas Pileggi, Goodfellas is based on Pileggi\u0027s 1986 book Wiseguy, which tells the true story of the mobster turned informant Henry Hill. Ray Liotta plays Hill, and the cast includes Robert De Niro as Jimmy Conway, Joe Pesci as Tommy DeVito, and Lorraine Bracco as Karen, Henry\u0027s wife. The project was first called Wise Guys, but the title was changed because of other works with similar names.",
+                     "The film follows Hill from his teenage years as a runner for a New York crime family through to his arrest and decision to testify. It includes a recreation of the 1978 Lufthansa heist at Kennedy Airport, in which nearly six million dollars were stolen. A long, unbroken Steadicam shot, in which Henry takes Karen into the Copacabana nightclub through the kitchen, is studied in film classes as a classic piece of filmmaking.",
+                     "At the Academy Awards, Joe Pesci won Best Supporting Actor, and the film earned several other nominations, including one for Bracco, who lost to Whoopi Goldberg for Ghost. It runs for about two and a half hours, and it is violent and has strong language, so it is for adults."
+                 ],
+        "start":  "Watch it on a weekend night, with a long evening ahead.",
+        "together":  "Talk about the moment where you each noticed the film stopped being fun.",
+        "ask":  "Why do stories about criminals make crime look so attractive, and is that the point?"
+    },
+    {
+        "id":  "ent-pick-341",
+        "theme":  "e2",
+        "title":  "Nosferatu",
+        "hook":  "A silent vampire film that was ordered destroyed, and survived to become one of the most influential horror films ever made.",
+        "medium":  "Film · Germany · 1922",
+        "body":  [
+                     "Nosferatu, subtitled A Symphony of Horror, was directed by F. W. Murnau, and stars Max Schreck as Count Orlok, a pale, rat-like vampire. It is an unofficial adaptation of Bram Stoker\u0027s novel Dracula, with the names changed, and it is one of the best-known works of German Expressionism, the movement that used strange shadows and distorted shapes to show states of mind.",
+                     "The production did not get permission from the Stoker estate. Florence Stoker, the author\u0027s widow, took the makers to court, and in July 1925 a German court ruled that the film had infringed the copyright of the novel. The reports say that it ordered all copies to be destroyed. Sources differ on how far the order was carried out, but some prints survived, because copies had already gone abroad or were kept by collectors. The studio, Prana Film, went bankrupt.",
+                     "It is silent, with printed title cards and a musical score added when it is shown. It runs for about an hour and a half. It is slow compared with modern horror, but the images are striking, especially the shadow of the vampire climbing the stairs."
+                 ],
+        "start":  "Watch it late in the evening with the lights off and the volume up for the score.",
+        "together":  "Each choose the single image you think is the scariest, and compare.",
+        "ask":  "Is a copy that was made without permission still a work of art?"
+    },
+    {
+        "id":  "ent-pick-342",
+        "theme":  "e3",
+        "title":  "Battle Royale",
+        "hook":  "A class of Japanese teenagers are sent to an island and told that only one can leave alive.",
+        "medium":  "Film · Japan · 2000",
+        "body":  [
+                     "Directed by Kinji Fukasaku from a screenplay by his son Kenta Fukasaku, Battle Royale is based on the 1999 novel of the same name by Koushun Takami. In the story, the government of a near-future Japan, facing social chaos, passes a law under which a randomly chosen class of students is made to fight to the death on an island. Takeshi Kitano, credited as Beat Takeshi, plays the former teacher who runs the game.",
+                     "The film caused a major controversy. Members of the Japanese parliament, or Diet, criticised it for being harmful to teenagers, and they questioned the self-regulated ratings system of the film industry. Fukasaku dropped his appeal against the restricted rating in an effort to calm matters. It was also banned or kept out of distribution in several countries, while becoming a commercial success. Fukasaku said that the novel reminded him of his own teenage years as a worker in a munitions factory in the Second World War. He died in 2003 while preparing a sequel.",
+                     "It is violent and disturbing, and it is for adults only. It is also a dark satire, and not simply a thriller, which makes it a conversation piece."
+                 ],
+        "start":  "Pick this only if you both have a strong stomach for violence.",
+        "together":  "Pause halfway and say which character you think will last the longest, and why.",
+        "ask":  "Does a film about cruelty need to be cruel to make its point?"
+    },
+    {
+        "id":  "ent-pick-343",
+        "theme":  "e4",
+        "title":  "Nayakan",
+        "hook":  "A boy from a Bombay slum becomes a don, in a Tamil film that took its cue from The Godfather.",
+        "medium":  "Film · India · 1987",
+        "body":  [
+                     "Nayakan, which means The Hero or The Leader, was written and directed by Mani Ratnam and produced by Muktha Films. It stars Kamal Haasan as Velu Naicker, who rises from an ordinary slum dweller to a respected underworld figure in Bombay. The film is loosely based on the life of Varadarajan Mudaliar, a Bombay underworld don, and on the American film The Godfather. It was released on 21 October 1987, on the day of Diwali.",
+                     "It was a critical and commercial success, running in cinemas for well over a hundred days, and sources give figures of more than 175 or more than 200 days. It is the only film that Ratnam and Haasan made together. Its place in the history of Indian cinema is high, and it was included in Time magazine\u0027s 2005 list of the all-time 100 movies.",
+                     "It is a Tamil-language film with subtitles, and it runs for about two and a half hours. It has violence and some adult themes. It makes a good double bill with The Godfather for anyone who wants to see how a story can be moved to a new place."
+                 ],
+        "start":  "Watch it at the weekend, when you have time for a long film.",
+        "together":  "Talk about the moment when Velu stops being a victim and becomes a leader.",
+        "ask":  "What does it mean to do right by your community when the law fails it?"
+    },
+    {
+        "id":  "ent-pick-344",
+        "theme":  "e6",
+        "title":  "A Fantastic Woman",
+        "hook":  "A young trans singer in Santiago is shut out of her lover\u0027s life and funeral, and refuses to disappear.",
+        "medium":  "Film · Chile · 2017",
+        "body":  [
+                     "Directed by Sebastián Lelio, who wrote the script with Gonzalo Maza, A Fantastic Woman, or Una mujer fantástica, stars Daniela Vega as Marina Vidal, a transgender woman and aspiring singer who lives in Santiago. When her older partner, Orlando, played by Francisco Reyes, dies suddenly, she faces suspicion and scorn from his family and the authorities. It was produced by Juan de Dios Larraín and Pablo Larraín.",
+                     "Vega was first hired as a consultant, and the director then decided that she should play the lead role. The film premiered at the Berlin International Film Festival in 2017, where it won the Teddy Award. At the 90th Academy Awards, in 2018, it won the Oscar for Best Foreign Language Film, which was the first Chilean film to win in the category. It was reported as the first Oscar winner to feature an openly trans actor in a lead role, and Vega became the first openly trans person to present at the ceremony.",
+                     "It runs for about an hour and forty minutes, in Spanish with subtitles. It is moving and sometimes tense, and it is a good starting point for a conversation about dignity."
+                 ],
+        "start":  "Watch it in the evening, with nothing else planned.",
+        "together":  "Share which scene you found hardest to watch, and why.",
+        "ask":  "What is the difference between tolerance and respect?"
+    },
+    {
+        "id":  "ent-pick-345",
+        "theme":  "e9",
+        "title":  "The Office (UK)",
+        "hook":  "A middle manager in a Slough paper company believes he is a great boss, and the cameras are always rolling.",
+        "medium":  "TV series · UK · 2001–2003",
+        "body":  [
+                     "The Office was created, written and directed by Ricky Gervais and Stephen Merchant, and Gervais plays David Brent, the regional manager of the paper merchant Wernham Hogg, in Slough. It is a mockumentary, which means it is shot as if a film crew were following the staff around. The first series began in mid-2001, and the second started on 30 September 2002, so the series is dated as 2001 to 2003.",
+                     "The humour is based on awkwardness. Brent wants to be liked and to be seen as funny, and he constantly embarrasses himself. Around him are a salesman, Gareth, a receptionist, Dawn, and a young sales rep, Tim, played by Martin Freeman. The show was a pioneer of cringe comedy, and it spawned remakes in other countries, the best known being the American version.",
+                     "There are two series of six episodes each, and a Christmas special that finishes the story. It is short enough to watch in one weekend."
+                 ],
+        "start":  "Start with the first episode and notice how little happens, and how funny it is.",
+        "together":  "Each name the person at work who reminds you of David Brent, but only to yourself.",
+        "ask":  "Why is it so funny to watch someone embarrass themselves, and so painful to do it?"
+    },
+    {
+        "id":  "ent-pick-346",
+        "theme":  "e10",
+        "title":  "Ghost in the Shell",
+        "hook":  "A cyborg agent starts to wonder whether anything of her is human, in an anime that helped shape modern science fiction.",
+        "medium":  "Film · Japan · 1995",
+        "body":  [
+                     "Directed by Mamoru Oshii, from a screenplay by Kazunori Ito, Ghost in the Shell is based on a manga by Masamune Shirow, first published in 1989. It follows Major Motoko Kusanagi, a cyborg who works for a government security unit in a future in which people can upgrade their bodies and connect their minds to networks. She is hunting a hacker called the Puppet Master, and as she does, she starts to question her own identity.",
+                     "The film is known for its quiet, thoughtful tone and for a score by Kenji Kawai, which mixes traditional Japanese music with electronic sounds. The character designer, Hiroyuki Okiura, made the Major more mature and serious than she is in the manga. The film is often cited as an influence on the Wachowskis, who made The Matrix in 1999, though some critics point out that the two films are quite different.",
+                     "It runs for under an hour and a half, in Japanese with subtitles, or dubbed. It is violent in places and has some nudity, so it is for adults. It is slow and meditative, so it is a good choice for an evening when you want to think."
+                 ],
+        "start":  "Watch it in the dark, and give the opening sequence your full attention.",
+        "together":  "Discuss which parts of you, if replaced, would make you stop being you.",
+        "ask":  "If your memories could be copied, would the copy be you?"
+    },
+    {
+        "id":  "ent-pick-347",
+        "theme":  "e12",
+        "title":  "God of War",
+        "hook":  "A hard, angry warrior and his young son travel through a Norse world, in a game about fatherhood.",
+        "medium":  "Video game · USA · 2018",
+        "body":  [
+                     "God of War was made by Santa Monica Studio, published by Sony Interactive Entertainment for the PlayStation 4, and directed by Cory Barlog. It was released in 2018, with sources giving March or April, and a version for Windows came out in January 2022. It is a reboot of an older series, in which the hero Kratos, once a Greek god-killer, now lives in the world of Norse myth, and travels with his young son, Atreus, to scatter his wife\u0027s ashes.",
+                     "The game was a critical success. It won Game of the Year at The Game Awards in December 2018, beating Red Dead Redemption 2, Marvel\u0027s Spider-Man and others, and it won several DICE Awards. It was also a commercial success, and Sony said in 2019 that it had sold ten million copies in about a year. Its combat is physical and close, and the story is about an emotionally closed-off father learning to connect.",
+                     "It takes around twenty to thirty hours to play, and it is violent. It is best for one player at a time, so it works well as a game for one of you to play while the other watches and comments."
+                 ],
+        "start":  "Take turns with the controller at the end of each chapter.",
+        "together":  "Pause at the end to talk about whether Kratos is a good father.",
+        "ask":  "What do we pass on to the people who learn from us, even when we do not mean to?"
+    },
+    {
+        "id":  "ent-pick-348",
+        "theme":  "e15",
+        "title":  "Great Expectations",
+        "hook":  "An orphan in the Kent marshes is given a mysterious fortune, and learns what it costs.",
+        "medium":  "Novel · UK · 1861",
+        "body":  [
+                     "Charles Dickens wrote Great Expectations as a weekly serial in his magazine All the Year Round, from December 1860 to August 1861, and it was published as a book in three volumes in October 1861. The narrator is Pip, a poor orphan who is helped by a convict he meets in a graveyard, and who later receives money from an unknown benefactor, which takes him to London. Characters include the strange Miss Havisham, who sits in her wedding dress in a decaying house, and the beautiful and cold Estella.",
+                     "The book has two endings. In the first version, Pip and Estella meet briefly in London, and they part. Dickens showed the late chapters to his friend the novelist Edward Bulwer-Lytton, who found the ending too sad and urged him to change it. The published version suggests that the two may be reconciled. Critics still argue over which is better, and some modern editions print both. The sources disagree about how far Bulwer-Lytton was the only cause of the change.",
+                     "It is long, but it is also one of the most readable of Dickens\u0027s novels. It works well when read aloud in short chapters, and the opening scene in the graveyard is among the best he wrote."
+                 ],
+        "start":  "Read the first chapter aloud and see if you want more.",
+        "together":  "Decide which ending you prefer, then see if you agree.",
+        "ask":  "What would you do with a fortune that came with a secret attached?"
+    },
+    {
+        "id":  "ent-pick-349",
+        "theme":  "e18",
+        "title":  "The Velvet Underground and Nico",
+        "hook":  "An album that sold few copies in 1967, and was said to have inspired a band in the life of everyone who bought it.",
+        "medium":  "Album · USA · 1967",
+        "body":  [
+                     "The Velvet Underground and Nico was released on Verve Records in March 1967. The band was Lou Reed, John Cale, Sterling Morrison and Maureen Tucker, with the German singer Nico on several tracks, and the artist Andy Warhol was their manager and the producer in name. The cover is a Warhol design, with a banana that could be peeled back as a sticker, and the special manufacturing process was one of the causes of the delay in its release.",
+                     "The songs deal with subjects not often found on records at the time, among them drug addiction in Heroin and the search for a dealer in I\u0027m Waiting for the Man, but also gentler ones such as Sunday Morning. The album sold poorly at first, with figures varying, one headline saying about ten thousand copies, and Lou Reed was reported as saying thirty thousand in the first five years. Its reputation grew over time, and a line often attributed to Brian Eno says that few people bought it, but everyone who did started a band.",
+                     "It runs for about forty-eight minutes, and it can be listened to in one sitting. It can sound rough, and there is much variety, from gentle to noisy. It makes a good evening for listening on a record or with good headphones."
+                 ],
+        "start":  "Play it start to finish with the cover in front of you.",
+        "together":  "Choose the song that you each think was ahead of its time, and why.",
+        "ask":  "Does an album need to be popular to be important?"
+    },
+    {
+        "id":  "ent-pick-350",
+        "theme":  "e19",
+        "title":  "Gracias a la Vida, by Mercedes Sosa",
+        "hook":  "A song written by a Chilean songwriter, sung by an Argentine voice, which became an anthem across Latin America.",
+        "medium":  "Song · Chile and Argentina · 1966 and 1971",
+        "body":  [
+                     "Gracias a la Vida, which means Thanks to Life, was written by the Chilean songwriter and folklorist Violeta Parra. She composed it in La Paz, Bolivia, in 1966, and it appeared on her album Las ultimas composiciones, which was the last album she released before her death in 1967. It is a song of gratitude, in which she thanks life for her eyes, her ears, her voice, her feet, and for sorrow as well as joy.",
+                     "The Argentine singer Mercedes Sosa recorded it in 1971, on her album Homenaje a Violeta Parra, and her version carried it across the Spanish-speaking world. Many people believe that it is her own song, but it is Parra\u0027s. It has since been recorded by many others, including Joan Baez, Raphael and Placido Domingo, and it is one of the most widely recorded Latin American songs. In times of political repression, it came to stand for resilience.",
+                     "It is just a few minutes long, so it is easy to listen to several versions in a row. You do not need to know Spanish, although it helps to read a translation of the words."
+                 ],
+        "start":  "Listen to Parra\u0027s own version, then Sosa\u0027s, and compare.",
+        "together":  "Write down three things that you would thank life for, as in the song.",
+        "ask":  "Why is it sometimes easier to sing about gratitude than to say it?"
+    },
+    {
+        "id":  "ent-pick-351",
+        "theme":  "e20",
+        "title":  "Waiting for Godot",
+        "hook":  "Two men wait by a tree for someone who never comes, in the play that changed what theatre could be.",
+        "medium":  "Play · France and Ireland · 1953",
+        "body":  [
+                     "Waiting for Godot was written by Samuel Beckett, an Irish writer living in Paris, who first wrote it in French, as En attendant Godot, and later translated it himself into English. It was first performed on 5 January 1953 at the Theatre de Babylone in Paris, directed by Roger Blin, who also played Pozzo in the first production. The English-language premiere took place in London in 1955.",
+                     "The play has two acts and only a few characters. Vladimir and Estragon wait by a leafless tree for a man named Godot, who has told them to meet him there. While they wait, they are visited by Pozzo, a domineering man, and Lucky, his servant, who is led around on a rope. Godot never arrives, and it is never said who he is, which has led to many interpretations.",
+                     "It is regarded as a central work of what has been called the Theatre of the Absurd. It is funny and sad in turns, and it can be read aloud as well as watched. It takes about two hours on stage, and recorded productions are available."
+                 ],
+        "start":  "Read the first ten pages aloud, taking one voice each.",
+        "together":  "Decide who or what you think Godot is, then swap guesses.",
+        "ask":  "What do you do when you are waiting, and how do you know when to stop?"
     }
 ]

@@ -26180,5 +26180,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  30
+    },
+    {
+        "id":  "k31-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which Spartan king led the Greek force at Thermopylae?",
+        "options":  [
+                        "Leonidas",
+                        "Pericles",
+                        "Themistocles",
+                        "Agamemnon"
+                    ],
+        "answer":  0,
+        "explanation":  "He took a personal guard of 300 Spartans.",
+        "source":  "https://www.worldhistory.org/thermopylae/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Who is said to have shown the Persians the mountain path around the Greek position?",
+        "options":  [
+                        "Ephialtes",
+                        "Herodotus",
+                        "Demaratus",
+                        "Mardonius"
+                    ],
+        "answer":  0,
+        "explanation":  "The track was called the Anopaia path.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/betrayal-crushed-spartas-last-stand-at-the-battle-of-thermopylae",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "On which day in the year 800 was Charlemagne crowned emperor in Rome?",
+        "options":  [
+                        "Christmas Day",
+                        "Easter Sunday",
+                        "New Year\u0027s Day",
+                        "Midsummer Day"
+                    ],
+        "answer":  0,
+        "explanation":  "Pope Leo III placed the crown on his head.",
+        "source":  "https://courses.lumenlearning.com/suny-worldhistory/chapter/the-coronation-of-800-ce/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which English scholar advised Charlemagne and helped lead his court school?",
+        "options":  [
+                        "Alcuin of York",
+                        "Bede",
+                        "Anselm",
+                        "Thomas Becket"
+                    ],
+        "answer":  0,
+        "explanation":  "He travelled with the king to Rome in 800.",
+        "source":  "https://www.livescience.com/charlemagne-emperor-of-europe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What was the destination of Gandhi\u0027s 1930 march?",
+        "options":  [
+                        "Dandi",
+                        "Delhi",
+                        "Calcutta",
+                        "Bombay"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a village on the Arabian Sea.",
+        "source":  "https://www.history.com/news/gandhi-salt-march-india-british-colonial-rule",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Roughly how many followers set out with Gandhi on the Salt March?",
+        "options":  [
+                        "78",
+                        "7",
+                        "780",
+                        "7,800"
+                    ],
+        "answer":  0,
+        "explanation":  "The group grew as the march went on.",
+        "source":  "https://southasia.ucla.edu/history-politics/gandhi/dandi-march",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What kind of flask did Pasteur use to disprove spontaneous generation?",
+        "options":  [
+                        "A swan-neck flask",
+                        "A round flat dish",
+                        "A sealed jar",
+                        "A test tube"
+                    ],
+        "answer":  0,
+        "explanation":  "The long curved neck trapped dust and germs.",
+        "source":  "https://www.sciencehistory.org/education/scientific-biographies/louis-pasteur/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "In 1885 Pasteur treated a boy bitten by a dog with a vaccine against which disease?",
+        "options":  [
+                        "Rabies",
+                        "Anthrax",
+                        "Smallpox",
+                        "Cholera"
+                    ],
+        "answer":  0,
+        "explanation":  "The boy survived.",
+        "source":  "https://www.weforum.org/stories/2022/09/louis-pasteur-scientific-discoveries-19th-century-revolutionized-medicine/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which planet is the hottest in the solar system?",
+        "options":  [
+                        "Venus",
+                        "Mercury",
+                        "Mars",
+                        "Jupiter"
+                    ],
+        "answer":  0,
+        "explanation":  "Its thick atmosphere traps heat.",
+        "source":  "https://science.nasa.gov/venus/facts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which unusual thing is true of a day on Venus?",
+        "options":  [
+                        "It is longer than its year",
+                        "It lasts one hour",
+                        "It is the same as an Earth day",
+                        "It has no night"
+                    ],
+        "answer":  0,
+        "explanation":  "Venus also spins backwards.",
+        "source":  "https://www.space.com/venus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which scientist won the 2022 Nobel Prize in Physiology or Medicine for work on ancient genomes?",
+        "options":  [
+                        "Svante Paabo",
+                        "James Watson",
+                        "Francis Crick",
+                        "Craig Venter"
+                    ],
+        "answer":  0,
+        "explanation":  "His team sequenced the Neanderthal genome.",
+        "source":  "https://www.nobelprize.org/prizes/medicine/2022/press-release/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Roughly what share of the genome of people of European or Asian descent comes from Neanderthals?",
+        "options":  [
+                        "1 to 4 percent",
+                        "20 to 30 percent",
+                        "Under 0.01 percent",
+                        "Around 50 percent"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from interbreeding after modern humans left Africa.",
+        "source":  "https://www.nobelprize.org/prizes/medicine/2022/advanced-information/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-013",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which inventor backed direct current in the war of the currents?",
+        "options":  [
+                        "Thomas Edison",
+                        "George Westinghouse",
+                        "Nikola Tesla",
+                        "Alexander Graham Bell"
+                    ],
+        "answer":  0,
+        "explanation":  "Westinghouse and Tesla backed alternating current.",
+        "source":  "https://www.history.com/articles/what-was-the-war-of-the-currents",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-014",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which world\u0027s fair, held in Chicago in 1893, was lit with Westinghouse\u0027s alternating current?",
+        "options":  [
+                        "The World\u0027s Columbian Exposition",
+                        "The Great Exhibition",
+                        "The Centennial Exhibition",
+                        "The Exposition Universelle"
+                    ],
+        "answer":  0,
+        "explanation":  "Westinghouse underbid General Electric.",
+        "source":  "https://www.energy.gov/node/771966",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "For which event was the Eiffel Tower built?",
+        "options":  [
+                        "The 1889 Exposition Universelle in Paris",
+                        "The 1900 Olympic Games",
+                        "The 1851 Great Exhibition",
+                        "The 1914 Peace Conference"
+                    ],
+        "answer":  0,
+        "explanation":  "It marked the centenary of the French Revolution.",
+        "source":  "https://toureiffel.paris/en/the-monument/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What was originally planned for the Eiffel Tower after about twenty years?",
+        "options":  [
+                        "To be taken down",
+                        "To be painted gold",
+                        "To be moved to Barcelona",
+                        "To be turned into a museum"
+                    ],
+        "answer":  0,
+        "explanation":  "Its use as a radio antenna helped to save it.",
+        "source":  "https://www.livescience.com/29391-eiffel-tower.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-017",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Which Hindu god was Angkor Wat first dedicated to?",
+        "options":  [
+                        "Vishnu",
+                        "Shiva",
+                        "Ganesha",
+                        "Brahma"
+                    ],
+        "answer":  0,
+        "explanation":  "King Suryavarman II built it in the twelfth century.",
+        "source":  "https://www.worldhistory.org/Angkor_Wat/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-018",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which mythical mountain does the central tower of Angkor Wat represent?",
+        "options":  [
+                        "Mount Meru",
+                        "Mount Olympus",
+                        "Mount Fuji",
+                        "Mount Sinai"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the home of the gods in Hindu cosmology.",
+        "source":  "https://en.wikipedia.org/wiki/Ankor_Wat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-019",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which month and year did Lincoln deliver the Gettysburg Address?",
+        "options":  [
+                        "November 1863",
+                        "July 1863",
+                        "April 1865",
+                        "January 1863"
+                    ],
+        "answer":  0,
+        "explanation":  "It was at the dedication of a soldiers\u0027 cemetery.",
+        "source":  "https://www.nps.gov/liho/historyculture/gettysburgaddress.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-020",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Who gave the main two-hour speech at the Gettysburg dedication?",
+        "options":  [
+                        "Edward Everett",
+                        "Frederick Douglass",
+                        "Ulysses S. Grant",
+                        "Daniel Webster"
+                    ],
+        "answer":  0,
+        "explanation":  "Lincoln spoke for about two minutes.",
+        "source":  "https://www.worldhistory.org/Gettysburg_Address/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What did Semmelweis require doctors to use to disinfect their hands?",
+        "options":  [
+                        "Chlorinated lime solution",
+                        "Vinegar",
+                        "Soap and cold water only",
+                        "Alcohol rub"
+                    ],
+        "answer":  0,
+        "explanation":  "He introduced it in Vienna in 1847.",
+        "source":  "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which event prompted Semmelweis to suspect that corpses carried the cause of puerperal fever?",
+        "options":  [
+                        "The death of his colleague Kolletschka",
+                        "A cholera outbreak",
+                        "The discovery of bacteria",
+                        "A visit from Pasteur"
+                    ],
+        "answer":  0,
+        "explanation":  "Kolletschka was cut during an autopsy.",
+        "source":  "https://ebsco.com/research-starters/history/semmelweis-develops-antiseptic-procedures",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-023",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which island did China cede to Britain by the Treaty of Nanking?",
+        "options":  [
+                        "Hong Kong",
+                        "Taiwan",
+                        "Macau",
+                        "Hainan"
+                    ],
+        "answer":  0,
+        "explanation":  "Britain held it until 1997.",
+        "source":  "https://ebsco.com/research-starters/history/opium-wars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "k31-024",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which official destroyed more than 20,000 chests of opium at Humen in 1839?",
+        "options":  [
+                        "Lin Zexu",
+                        "Sun Yat-sen",
+                        "Li Hongzhang",
+                        "Zeng Guofan"
+                    ],
+        "answer":  0,
+        "explanation":  "He had been sent to Canton by the Daoguang Emperor.",
+        "source":  "https://wikipedia.com/wiki/Opium_wars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Goodfellas?",
+        "options":  [
+                        "Martin Scorsese",
+                        "Francis Ford Coppola",
+                        "Brian De Palma",
+                        "Sidney Lumet"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1990.",
+        "source":  "https://www.wikipedia.org/wiki/Goodfellas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who won the Oscar for Best Supporting Actor for Goodfellas?",
+        "options":  [
+                        "Joe Pesci",
+                        "Robert De Niro",
+                        "Ray Liotta",
+                        "Paul Sorvino"
+                    ],
+        "answer":  0,
+        "explanation":  "He played Tommy DeVito.",
+        "source":  "https://tcm.com/articles/afi-top-100/236443/goodfellas-1990",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who played Count Orlok in Nosferatu?",
+        "options":  [
+                        "Max Schreck",
+                        "Bela Lugosi",
+                        "Klaus Kinski",
+                        "Christopher Lee"
+                    ],
+        "answer":  0,
+        "explanation":  "The film was directed by F. W. Murnau.",
+        "source":  "https://www.ebsco.com/research-starters/film/nosferatu-found-have-violated-dracula-copyright",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Whose estate sued the makers of Nosferatu for copyright infringement?",
+        "options":  [
+                        "Bram Stoker\u0027s",
+                        "Mary Shelley\u0027s",
+                        "Robert Louis Stevenson\u0027s",
+                        "Edgar Allan Poe\u0027s"
+                    ],
+        "answer":  0,
+        "explanation":  "His widow, Florence, brought the case.",
+        "source":  "https://www.irishtimes.com/culture/film/nosferatu-and-the-fangs-of-copyright-infringement-1.4814233",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Battle Royale (2000)?",
+        "options":  [
+                        "Kinji Fukasaku",
+                        "Takashi Miike",
+                        "Akira Kurosawa",
+                        "Hirokazu Kore-eda"
+                    ],
+        "answer":  0,
+        "explanation":  "His son Kenta wrote the screenplay.",
+        "source":  "https://www.wikipedia.org/wiki/Battle_Royale_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which actor, credited as Beat Takeshi, plays the teacher in Battle Royale?",
+        "options":  [
+                        "Takeshi Kitano",
+                        "Tadanobu Asano",
+                        "Ken Watanabe",
+                        "Hiroyuki Sanada"
+                    ],
+        "answer":  0,
+        "explanation":  "He is also a director.",
+        "source":  "https://www.variety.com/review/VE1117797143",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which director made Nayakan?",
+        "options":  [
+                        "Mani Ratnam",
+                        "Satyajit Ray",
+                        "Shyam Benegal",
+                        "Ram Gopal Varma"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released on Diwali day in 1987.",
+        "source":  "https://en.wikipedia.org/wiki/Nayakan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which Hollywood film is Nayakan partly inspired by?",
+        "options":  [
+                        "The Godfather",
+                        "Scarface",
+                        "Citizen Kane",
+                        "Casablanca"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also based on a real Bombay don.",
+        "source":  "https://en.wikipedia.org/wiki/Nayakan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-009",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which country is A Fantastic Woman set?",
+        "options":  [
+                        "Chile",
+                        "Argentina",
+                        "Mexico",
+                        "Spain"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Santiago.",
+        "source":  "https://en.wikipedia.com/wiki/A_Fantastic_Woman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-010",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What did A Fantastic Woman win at the 2018 Academy Awards?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Original Screenplay"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first Chilean winner in that category.",
+        "source":  "https://www.nbcnews.com/feature/nbc-out/first-fantastic-woman-wins-oscar-transgender-lead-n853626",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which actor created and played David Brent in the UK version of The Office?",
+        "options":  [
+                        "Ricky Gervais",
+                        "Steve Coogan",
+                        "Simon Pegg",
+                        "Rowan Atkinson"
+                    ],
+        "answer":  0,
+        "explanation":  "He co-created it with Stephen Merchant.",
+        "source":  "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which town is the paper company in the UK Office located?",
+        "options":  [
+                        "Slough",
+                        "Reading",
+                        "Swindon",
+                        "Luton"
+                    ],
+        "answer":  0,
+        "explanation":  "The company is called Wernham Hogg.",
+        "source":  "https://comedy.co.uk/tv/the_office/about",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-013",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who directed the 1995 film Ghost in the Shell?",
+        "options":  [
+                        "Mamoru Oshii",
+                        "Hayao Miyazaki",
+                        "Katsuhiro Otomo",
+                        "Satoshi Kon"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on a manga by Masamune Shirow.",
+        "source":  "https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-014",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Which 1999 film is often said to have been influenced by Ghost in the Shell?",
+        "options":  [
+                        "The Matrix",
+                        "Blade Runner",
+                        "Alien",
+                        "Tron"
+                    ],
+        "answer":  0,
+        "explanation":  "The Wachowskis cited it.",
+        "source":  "https://www.slashfilm.com/778619/the-classic-anime-that-inspired-the-matrix",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-015",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed the 2018 God of War?",
+        "options":  [
+                        "Santa Monica Studio",
+                        "Naughty Dog",
+                        "Rockstar Games",
+                        "Insomniac Games"
+                    ],
+        "answer":  0,
+        "explanation":  "Cory Barlog directed it.",
+        "source":  "https://thegameawards.com/news/god-war-wins-game-year",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-016",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which mythology is the 2018 God of War based on?",
+        "options":  [
+                        "Norse",
+                        "Greek",
+                        "Egyptian",
+                        "Celtic"
+                    ],
+        "answer":  0,
+        "explanation":  "Kratos travels with his son Atreus.",
+        "source":  "https://en.wikipedia.com/wiki/God_of_War_IV",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Great Expectations?",
+        "options":  [
+                        "Charles Dickens",
+                        "Thomas Hardy",
+                        "George Eliot",
+                        "William Thackeray"
+                    ],
+        "answer":  0,
+        "explanation":  "It was serialised in All the Year Round.",
+        "source":  "https://www.charlesdickensinfo.com/?p=336",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which novelist advised Dickens to change the ending of Great Expectations?",
+        "options":  [
+                        "Edward Bulwer-Lytton",
+                        "Wilkie Collins",
+                        "Anthony Trollope",
+                        "Thackeray"
+                    ],
+        "answer":  0,
+        "explanation":  "He found the first ending too depressing.",
+        "source":  "https://victorianweb.org/victorian/authors/dickens/ge/geserialisation.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-019",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which artist designed the banana cover of The Velvet Underground and Nico?",
+        "options":  [
+                        "Andy Warhol",
+                        "Roy Lichtenstein",
+                        "Keith Haring",
+                        "Jackson Pollock"
+                    ],
+        "answer":  0,
+        "explanation":  "The banana was a peelable sticker.",
+        "source":  "https://www.dailyartmagazine.com/the-story-velvet-underground-warhol-cover/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-020",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which German singer appears on The Velvet Underground and Nico?",
+        "options":  [
+                        "Nico",
+                        "Marlene Dietrich",
+                        "Nina Hagen",
+                        "Hildegard Knef"
+                    ],
+        "answer":  0,
+        "explanation":  "The album was released in 1967.",
+        "source":  "https://en.wikipedia.com/wiki/The_Velvet_Underground_and_Nico",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-021",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Who wrote Gracias a la Vida?",
+        "options":  [
+                        "Violeta Parra",
+                        "Mercedes Sosa",
+                        "Joan Baez",
+                        "Victor Jara"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a Chilean songwriter.",
+        "source":  "https://en.wikipedia.org/wiki/Gracias_a_la_vida",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-022",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Which Argentine singer made the song famous with her 1971 recording?",
+        "options":  [
+                        "Mercedes Sosa",
+                        "Gloria Estefan",
+                        "Celia Cruz",
+                        "Shakira"
+                    ],
+        "answer":  0,
+        "explanation":  "The album was Homenaje a Violeta Parra.",
+        "source":  "https://www.wikipedia.org/wiki/Mercedes_Sosa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who wrote Waiting for Godot?",
+        "options":  [
+                        "Samuel Beckett",
+                        "Harold Pinter",
+                        "Tom Stoppard",
+                        "Eugene Ionesco"
+                    ],
+        "answer":  0,
+        "explanation":  "He first wrote it in French.",
+        "source":  "https://en.wikipedia.com/wiki/Waiting_for_Godot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
+    },
+    {
+        "id":  "e31-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In which city did Waiting for Godot premiere in 1953?",
+        "options":  [
+                        "Paris",
+                        "London",
+                        "Dublin",
+                        "New York"
+                    ],
+        "answer":  0,
+        "explanation":  "Roger Blin directed the production.",
+        "source":  "https://www.history.com/this-day-in-history/january-5/beckett-waiting-for-godot-paris-premiere-1953",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  31
     }
 ]
