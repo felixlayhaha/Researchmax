@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Design gallery (draft)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=MedievalSharp&family=Special+Elite&family=Fraunces:wght@700&family=Orbitron:wght@700&family=Space+Grotesk:wght@700&family=Kalam:wght@700&family=Libre+Caslon+Text:wght@700&family=VT323&family=DM+Serif+Display&family=Abril+Fatface&family=Josefin+Sans:wght@700&family=EB+Garamond:wght@700&family=IM+Fell+English&family=Bodoni+Moda:wght@700&family=Righteous&family=Bangers&family=Merriweather:wght@700&family=Uncial+Antiqua&family=Bebas+Neue&family=Limelight&family=Cormorant+Garamond:wght@700&family=Shippori+Mincho:wght@700&family=Yatra+One&family=Rakkas&family=Alfa+Slab+One&family=Bevan&family=Sriracha&family=Anton&family=Dela+Gothic+One&family=Fredoka:wght@600&family=Press+Start+2P&family=DotGothic16&family=Chelsea+Market&family=Libre+Baskerville:wght@700&family=Playfair+Display:wght@700&family=Permanent+Marker&family=Monoton&family=Rubik:wght@700&family=Bowlby+One&family=Source+Serif+4&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#17141a; --ink:#f4efe6; --muted:#a79fb0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,sans-serif; }
+  header { max-width:1100px; margin:0 auto; padding:24px 16px 8px; }
+  header h1 { margin:0 0 4px; font-size:1.5rem; }
+  header p { margin:0 0 14px; color:var(--muted); font-size:.95rem; line-height:1.5; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; }
+  .tabs button { border:1px solid #4a4452; background:transparent; color:var(--ink); border-radius:999px; padding:6px 14px; font:inherit; cursor:pointer; }
+  .tabs button.on { background:var(--ink); color:#17141a; }
+  .grid { max-width:1100px; margin:0 auto; padding:16px; display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:18px; }
+  .card { position:relative; overflow:hidden; border-radius:16px; min-height:240px; padding:22px 20px 18px; display:flex; flex-direction:column; justify-content:flex-end; box-shadow:0 6px 20px rgba(0,0,0,.35); }
+  .card .glyph { position:absolute; right:-8px; top:-6px; font-size:7rem; opacity:.18; line-height:1; pointer-events:none; filter:grayscale(.2); }
+  .card .tag { position:relative; font:600 .7rem/1 system-ui,sans-serif; letter-spacing:.08em; text-transform:uppercase; opacity:.8; margin-bottom:10px; }
+  .card h2 { position:relative; margin:0 0 8px; font-size:1.7rem; line-height:1.15; font-weight:700; }
+  .card p { position:relative; margin:0; font-family:'Source Serif 4',Georgia,serif; font-size:.95rem; line-height:1.45; opacity:.92; }
+  .card .font { position:relative; margin-top:12px; font:.7rem system-ui,sans-serif; opacity:.6; }
+  .sect { max-width:1100px; margin:8px auto 0; padding:0 16px; color:var(--muted); font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; }
+  a.back { color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← Back to site</a>
+  <h1>Design gallery (draft for approval)</h1>
+  <p>Each genre gets its own look and its own heading font. The big title uses the genre font; the smaller line under it is the hook, in a quiet reading font. The topics shown are real entries, used here only as samples. Tell me which cards to change (colour, pattern, font or mood), and by number.</p>
+  <div class="tabs" id="tabs">
+    <button data-s="all" class="on">All 40</button>
+    <button data-s="knowledge">Knowledge (green)</button>
+    <button data-s="entertainment">Entertainment (orange)</button>
+  </div>
+</header>
+<div class="sect" id="label"></div>
+<div class="grid" id="grid"></div>
+
+<script>
+// pattern helpers: c is the pattern colour
+const P = {
+  grid:    c => ({ i:`linear-gradient(${c} 1px,transparent 1px),linear-gradient(90deg,${c} 1px,transparent 1px)`, s:'24px 24px' }),
+  dots:    c => ({ i:`radial-gradient(${c} 1.6px,transparent 2.2px)`, s:'16px 16px' }),
+  stripes: c => ({ i:`repeating-linear-gradient(45deg,${c} 0 2px,transparent 2px 12px)`, s:'auto' }),
+  scan:    c => ({ i:`repeating-linear-gradient(0deg,${c} 0 1px,transparent 1px 4px)`, s:'auto' }),
+  rings:   c => ({ i:`repeating-radial-gradient(circle at 85% 115%,${c} 0 2px,transparent 2px 14px)`, s:'auto' }),
+  check:   c => ({ i:`conic-gradient(${c} 25%,transparent 0 50%,${c} 0 75%,transparent 0)`, s:'30px 30px' }),
+  cross:   c => ({ i:`repeating-linear-gradient(45deg,${c} 0 1px,transparent 1px 10px),repeating-linear-gradient(-45deg,${c} 0 1px,transparent 1px 10px)`, s:'auto' }),
+  stars:   c => ({ i:`radial-gradient(${c} 1px,transparent 1.6px),radial-gradient(${c} 1.4px,transparent 2px)`, s:'37px 37px,61px 61px' }),
+  waves:   c => ({ i:`radial-gradient(circle at 50% 100%,transparent 11px,${c} 12px,${c} 13px,transparent 14px)`, s:'28px 14px' }),
+  half:    c => ({ i:`radial-gradient(${c} 30%,transparent 32%)`, s:'10px 10px' }),
+  ledger:  c => ({ i:`repeating-linear-gradient(0deg,transparent 0 23px,${c} 23px 24px)`, s:'auto' }),
+  tiles:   c => ({ i:`linear-gradient(${c} 2px,transparent 2px),linear-gradient(90deg,${c} 2px,transparent 2px)`, s:'44px 22px' }),
+  zig:     c => ({ i:`linear-gradient(135deg,${c} 25%,transparent 25%),linear-gradient(225deg,${c} 25%,transparent 25%)`, s:'22px 22px' })
+};
+
+// n, section, genre, font, bg1, bg2, ink, accent, pattern, glyph, sample title, sample hook
+const T = [
+ // ---- Knowledge (20) ----
+ ['knowledge','Ancient & Classical History','Cinzel','#3b2a1a','#6b4a2b','#f3e6c8','#d9a441','tiles','🏛️','Quipu: knots that kept the Inca books','An empire with no writing recorded its counts in coloured strings.'],
+ ['knowledge','Medieval & Early Modern History','MedievalSharp','#2a1f3d','#4b3568','#f0e6d2','#c9a227','cross','🏰','Mansa Musa and the pilgrimage that made Mali famous','A 1324 journey to Mecca put a West African empire on the map.'],
+ ['knowledge','Modern & Contemporary History','Special Elite','#2f2f2c','#55534c','#ece7da','#c4563a','ledger','⏳','The Year Without a Summer','A volcano in Indonesia chilled harvests on the other side of the world.'],
+ ['knowledge','Geography & Places','Fraunces','#0f3b4c','#1b6a7a','#f0f7f4','#f2b94c','waves','🧭','The Sargasso Sea: an ocean with no shores','Its borders are currents, not coastlines.'],
+ ['knowledge','Physics & Space','Orbitron','#0a0a23','#2a1a5e','#e8ecff','#7de3ff','stars','🪐','Maxwell and the wave called light','Four equations tied electricity, magnetism and light together.'],
+ ['knowledge','Chemistry, Earth & Life Science','Space Grotesk','#12332b','#1f6b4f','#eafff4','#b6ff5c','hex','⚗️','Tungsten: the metal that will not melt','No other pure metal holds out against heat like it.'],
+ ['knowledge','Nature & Animals','Kalam','#27401f','#5a7a2e','#f6f1d9','#f2a03d','dots','🐾','Tardigrades: the animals that went to space','Dried-out water bears flew in 2007, and many survived the vacuum.'],
+ ['knowledge','Mathematics & Logic','Libre Caslon Text','#14213d','#2c3e73','#f4f1ea','#fca311','grid','∞','Euler’s identity: five constants, one equation','e to the iπ plus 1 equals 0, and it uses 0, 1, π, e and i.'],
+ ['knowledge','Technology & Computing','VT323','#07150c','#0f3b1d','#b9ffb0','#39ff7a','scan','💾','Moore’s law: a forecast that became a schedule','A 1965 observation about chips that the whole industry then chased.'],
+ ['knowledge','Economics & Business','DM Serif Display','#1d2a22','#344e3d','#f6efdc','#d4af37','ledger','📈','Creative destruction','Schumpeter’s idea that progress means the old has to fail.'],
+ ['knowledge','Politics, Law & Governance','Abril Fatface','#3a0f14','#7a1f27','#fbf3e4','#f0c36a','stripes','🗳️','New Zealand and the vote for women, 1893','The first self-governing country to give all adult women the vote.'],
+ ['knowledge','Psychology & the Mind','Josefin Sans','#2b1a3d','#5d3a85','#f7ecff','#ff9ad5','rings','🧠','Cognitive dissonance','Why two clashing beliefs feel so uncomfortable to hold.'],
+ ['knowledge','Philosophy & Ethics','EB Garamond','#1c1c1c','#3a3a3a','#efe9dc','#b89b5e','dots','🕯️','Kant and the limits of reason','A 1781 book asked what we can know at all.'],
+ ['knowledge','Literature & Storytelling','IM Fell English','#3b1d1d','#6a3030','#f3e7d0','#d9b26f','ledger','📖','Invisible Cities','Marco Polo describes cities to Kublai Khan, and none quite exist.'],
+ ['knowledge','Visual Arts, Architecture & Design','Bodoni Moda','#f1ece2','#ffffff','#1a1a1a','#e63946','zig','🎨','The Bauhaus','A school founded in Weimar in 1919 that reshaped everyday design.'],
+ ['knowledge','Music & Performing Arts','Righteous','#2a0845','#6441a5','#fff2fb','#ffb347','waves','🎶','Gamelan','Gongs and metallophones playing as one ensemble.'],
+ ['knowledge','Pop Culture & Media','Bangers','#ffd23f','#ff8a1f','#1a1a1a','#d62828','half','📺','Monty Hall and the game-show puzzle','A TV host’s name for a probability puzzle that fooled experts.'],
+ ['knowledge','Language & Linguistics','Merriweather','#233d4d','#3f6c83','#fdf6e3','#fe7f2d','check','🗣️','Silbo Gomero','Spanish, whistled across the ravines of La Gomera.'],
+ ['knowledge','Religion, Myth & Folklore','Uncial Antiqua','#2d1b0e','#5a3a1c','#f6e6c4','#e0b04a','cross','🌞','Amaterasu','The Shinto sun goddess, whose retreat into a cave darkened the world.'],
+ ['knowledge','Society, Food, Health & Sport','Bebas Neue','#0b3d2e','#16795a','#f3fff9','#ffd166','stripes','🤝','Ostrom and the commons','How communities shared pastures and waters without anyone owning them.'],
+ // ---- Entertainment (20) ----
+ ['entertainment','Hollywood & Anglophone Film','Limelight','#1a1208','#3d2a0e','#f6e7b4','#e8b923','rings','🎬','Casablanca (1942)','A wartime romance that became one of cinema’s most quoted films.'],
+ ['entertainment','European & Russian Cinema','Cormorant Garamond','#222831','#393e46','#eeeeee','#d9a5a0','ledger','🎞️','Cléo from 5 to 7 (1962)','Agnès Varda follows a singer through an afternoon of waiting in Paris.'],
+ ['entertainment','East Asian Film','Shippori Mincho','#1f1f2e','#42304f','#f5ecdc','#d94f4f','waves','🏯','Rashomon (1950)','Four tellings of one crime, and a phrase named after them.'],
+ ['entertainment','South Asian Film','Yatra One','#4a1040','#a02a5e','#fff1d6','#ffb703','zig','🪷','Pather Panchali (1955)','Satyajit Ray’s debut, a childhood in a Bengal village.'],
+ ['entertainment','Middle East, North Africa & Turkey','Rakkas','#10294a','#1d5d8f','#fdf3d9','#e9c46a','tiles','🌙','A Separation (2011)','An Iranian family drama that won the Oscar for best foreign-language film.'],
+ ['entertainment','Latin American & Iberian','Alfa Slab One','#7a1f1f','#d9531e','#fff3d9','#ffd166','check','🌴','Pan’s Labyrinth (2006)','Guillermo del Toro’s fairy tale set in Franco-era Spain.'],
+ ['entertainment','African & Diaspora','Bevan','#3b2412','#8a4b12','#fff0cf','#f4a300','zig','🥁','Yeelen (1987)','A Malian epic of sorcery, fathers and sons.'],
+ ['entertainment','Southeast Asian & Oceanian','Sriracha','#0e4d4a','#1d8b82','#fff9e8','#ff7b54','waves','🌺','Ilo Ilo (2013)','A Singapore family and their Filipina helper in the late-1990s crisis.'],
+ ['entertainment','Western TV Series','Anton','#101820','#2b3a4a','#fef9ef','#ff5a5f','scan','📺','The Wire (2002–08)','Baltimore seen through the police, the docks, the schools and the streets.'],
+ ['entertainment','East Asian Drama & Anime','Dela Gothic One','#1b1b3a','#693668','#fff0f6','#ff7eb6','half','🧹','Kiki’s Delivery Service','A young witch sets up a delivery business in a seaside city.'],
+ ['entertainment','Animation & Documentary','Fredoka','#16537e','#2a9d8f','#fffdf2','#ffd166','dots','✏️','Waltz with Bashir (2008)','An animated documentary about memory and war.'],
+ ['entertainment','Western Video Games','Press Start 2P','#120d2b','#2d1b69','#d6f5ff','#ff3cac','grid','🎮','Papers, Please','A border inspector in 1982 Arstotzka decides who gets in.'],
+ ['entertainment','Japanese & East Asian Games','DotGothic16','#102a43','#1f5f8b','#fffbea','#ffcb47','check','🗡️','The Legend of Zelda (1986)','A Nintendo adventure that set a template for exploration games.'],
+ ['entertainment','Indie, Global, Mobile & Tabletop Games','Chelsea Market','#33261d','#7a4e2d','#fdf1d8','#42a5f5','tiles','🎲','Azul','Tile-drafting inspired by Portuguese azulejos.'],
+ ['entertainment','Western Literature','Libre Baskerville','#2b2118','#4e3a28','#f5ead6','#c0392b','ledger','📚','The Master and Margarita','The Devil visits 1930s Moscow.'],
+ ['entertainment','World Literature in Translation','Playfair Display','#2e1a2b','#5b2f58','#f9eedc','#e8b55a','dots','🌍','Season of Migration to the North','A Sudanese classic about return and the colonial shadow.'],
+ ['entertainment','Comics, Manga, Manhwa & Webtoons','Permanent Marker','#fff1a8','#ffc94a','#1b1b1b','#e63946','half','💥','Akira (manga)','Otomo’s 1982 epic of Neo-Tokyo.'],
+ ['entertainment','Western Popular Music','Monoton','#1a0b2e','#40128b','#ffe9f5','#00e5ff','stripes','🎸','Sgt. Pepper’s Lonely Hearts Club Band (1967)','An album the Beatles built as a studio world of its own.'],
+ ['entertainment','Asian, Latin, African & MENA Music','Rubik','#06382f','#0e7a5f','#fff6df','#ff6f59','zig','🪘','Tinariwen','Tuareg desert blues from northern Mali.'],
+ ['entertainment','Podcasts, Stage, Comedy & Local Scenes','Bowlby One','#3d0c11','#8a1c2b','#fff4e0','#ffbe0b','rings','🎭','Wayang kulit','One dalang voices every character behind a lit screen.']
+];
+// 'hex' pattern as inline SVG (kept out of the table above for readability)
+P.hex = c => {
+  const col = encodeURIComponent(c);
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'><path d='M14 0l14 8v16l-14 8L0 24V8zM14 32l14 8v9M14 32L0 40v9' fill='none' stroke='${c}' stroke-width='1'/></svg>`;
+  return { i:`url("data:image/svg+xml,${encodeURIComponent(svg)}")`, s:'28px 49px' };
+};
+
+const grid = document.getElementById('grid');
+function render(filter) {
+  grid.innerHTML = '';
+  T.forEach((t, idx) => {
+    const [sec, genre, font, b1, b2, ink, acc, pat, glyph, title, hook] = t;
+    if (filter !== 'all' && sec !== filter) return;
+    const pc = `color-mix(in srgb, ${acc} 28%, transparent)`;
+    const p = P[pat](pc);
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.style.color = ink;
+    card.style.backgroundImage = `${p.i},linear-gradient(150deg,${b1},${b2})`;
+    card.style.backgroundSize = `${p.s},auto`;
+    const num = idx + 1;
+    card.innerHTML =
+      `<div class="glyph">${glyph}</div>` +
+      `<div class="tag" style="color:${acc}">#${num} · ${sec === 'knowledge' ? 'Knowledge' : 'Entertainment'} · ${genre}</div>` +
+      `<h2 style="font-family:'${font}',serif">${title}</h2>` +
+      `<p>${hook}</p>` +
+      `<div class="font">Font: ${font} · pattern: ${pat}</div>`;
+    grid.appendChild(card);
+  });
+  document.getElementById('label').textContent = filter === 'all' ? 'All genres' : (filter === 'knowledge' ? 'Knowledge: green section' : 'Entertainment: orange section');
+}
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.remove('on'));
+  b.classList.add('on');
+  render(b.dataset.s);
+});
+render('all');
+</script>
+</body>
+</html>
