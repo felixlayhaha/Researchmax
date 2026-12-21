@@ -21,7 +21,8 @@
                          "Search for \"Monty Hall simulator\" and run a few hundred rounds. Then change the host\u0027s rules and watch the answer change."
                      ],
         "ask":  "Can you think of a time your gut said \"fifty-fifty\" and the real odds were different?",
-        "minutes":  3
+        "minutes":  3,
+        "theme":  "k8"
     },
     {
         "id":  "top-002",
@@ -42,7 +43,8 @@
                          "Look up ice core records of volcanic sulphate to see how scientists detect ancient eruptions."
                      ],
         "ask":  "What\u0027s a small event in your own life that turned out to ripple outward in a way you didn\u0027t expect?",
-        "minutes":  2
+        "minutes":  2,
+        "theme":  "k3"
     },
     {
         "id":  "top-003",
@@ -64,7 +66,8 @@
                          "Search for \"whistled languages\" and compare Silbo with the Turkish and Greek examples."
                      ],
         "ask":  "If you could instantly learn one fading tradition or language, which would you pick?",
-        "minutes":  2
+        "minutes":  2,
+        "theme":  "k18"
     },
     {
         "id":  "top-004",
@@ -86,7 +89,8 @@
                          "Look up the Swiss alpine village of Törbel, one of the long-running commons she studied, in Robert Netting\u0027s book *Balancing on an Alp*."
                      ],
         "ask":  "What\u0027s a \"commons\" in your own life, such as a shared flat, a group chat or a neighbourhood, and what unwritten rules keep it working?",
-        "minutes":  2
+        "minutes":  2,
+        "theme":  "k10"
     },
     {
         "id":  "top-005",
@@ -107,6 +111,7 @@
                          "Look up \"hanami\" traditions and the way cherry blossom forecasts are followed in the news in Japan."
                      ],
         "ask":  "What\u0027s something in your shared life that you love partly because it won\u0027t last?",
-        "minutes":  2
+        "minutes":  2,
+        "theme":  "k13"
     }
 ]

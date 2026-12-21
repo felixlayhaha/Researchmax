@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Today's pick</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+  <a class="home" href="index.html">← Home</a>
+  <div id="view">Loading…</div>
+  <div class="pager">
+    <button id="prev">← Earlier</button>
+    <span id="when"></span>
+    <button id="next">Later →</button>
+  </div>
+</main>
+<script src="site.js"></script>
+<script>
+const T = window.Together, $ = id => document.getElementById(id);
+let list = [], offset = 0;
+
+function render() {
+  const t = T.pickFor(list, T.dayNumber(offset));
+  const th = T.THEMES[t.theme] || T.THEMES.e1;
+  $('view').innerHTML =
+    '<div class="hero" id="hero"><div class="glyph">' + th.glyph + '</div>' +
+    '<div class="tag" style="color:' + th.acc + '">' + T.esc(th.genre) + ' · ' + T.esc(t.medium) + '</div>' +
+    '<h1 style="font-family:\'' + th.font + '\',serif">' + T.inline(t.title) + '</h1>' +
+    '<p class="hook">' + T.inline(t.hook) + '</p></div>' +
+    '<div class="paper">' + t.body.map(p => '<p>' + T.inline(p) + '</p>').join('') + '</div>' +
+    '<div class="box"><h2>Where to start</h2><p>' + T.inline(t.start) + '</p></div>' +
+    '<div class="box"><h2>Enjoy it together</h2><p>' + T.inline(t.together) + '</p></div>' +
+    '<div class="box ask" style="--accent:' + th.acc + '"><h2>Ask each other</h2><p>' + T.inline(t.ask) + '</p></div>';
+  T.applyTheme($('hero'), th);
+  $('when').textContent = offset === 0 ? 'Today · ' + T.dateLabel(0) : T.dateLabel(offset);
+  $('next').disabled = offset >= 0;
+  window.scrollTo(0, 0);
+}
+$('prev').onclick = () => { offset--; render(); };
+$('next').onclick = () => { if (offset < 0) { offset++; render(); } };
+
+fetch('entertainment.json').then(r => r.json()).then(d => { list = d; render(); })
+  .catch(() => { $('view').textContent = 'Could not load entertainment.json. Open this page through GitHub Pages or a local server.'; });
+</script>
+</body>
+</html>
