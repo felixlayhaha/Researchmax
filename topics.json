@@ -1962,5 +1962,263 @@
                          "Read it aloud to each other, and compare what you think each part stands for."
                      ],
         "ask":  "What is something you believed completely, until you were shown a different view?"
+    },
+    {
+        "id":  "top-088",
+        "title":  "Roman concrete: why the Pantheon is still standing",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "Modern concrete cracks within decades, but Roman concrete has lasted two thousand years, and may have been healing itself the whole time.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "The Pantheon in Rome, rebuilt under the emperor Hadrian and dedicated around 128 CE, has a dome 43 metres across, and it is still the largest unreinforced concrete dome in the world. There is no steel inside it. Nearly two thousand years of earthquakes, floods and fires have passed without bringing it down. Meanwhile, modern concrete structures, many of them reinforced with steel, often need serious repairs after fifty or a hundred years. What did the Romans know that we have forgotten?",
+                     "Concrete is a mixture of a binder, which acts as glue, and a filler, called aggregate, such as stones or broken brick. The Romans used lime, made by burning limestone, as the binder, and added volcanic ash, which they called pozzolana, from the region around Pozzuoli on the Bay of Naples. The Roman writer Vitruvius described the recipe. The volcanic ash reacts chemically with lime and water, and produces a strong, stable material that sets even underwater, which allowed the Romans to build harbours, piers and breakwaters out of concrete, and to shape huge domes and vaults. The Colosseum, aqueducts and countless buildings also depend on it.",
+                     "For a long time, the volcanic ash was given most of the credit. Then, in 2023, a team led by Admir Masic at the Massachusetts Institute of Technology published a study that pointed to something that had been overlooked. Roman concrete is full of small, white lumps of lime, called lime clasts. Researchers had assumed that they were signs of sloppy mixing or poor materials. Masic\u0027s team argued that they were the secret.",
+                     "Their idea was that the Romans used a method called hot mixing: they added quicklime, which is lime that has been heated but not yet mixed with water, directly into the mix, rather than first slaking it with water. The reaction gives off heat, and it leaves the concrete full of reactive lumps of lime. When a crack forms, it tends to run through these weak spots. Then water gets in, and dissolves some of the lime, which flows into the crack and hardens again, sealing it. In their tests, a sample made the Roman way had cracks completely healed within two weeks, and water could no longer pass through. A sample made without quicklime never healed.",
+                     "That may help to explain Roman harbours, which have been battered by seawater for two millennia. Other studies of these marine concretes have found that seawater reacts with the volcanic ash and lime and grows rare, strong minerals inside the material, such as tobermorite, so that the concrete may even get stronger over time. The picture is not yet fully settled, and scientists are still debating how much of the effect was deliberate and how much was luck, but the findings are an excellent case of ancient engineering that has something to teach us.",
+                     "There is a modern reason to care. Making cement, the binder in today\u0027s concrete, is responsible for several percent of the world\u0027s carbon dioxide emissions, and because the world builds so much, even small improvements matter. If concrete could last longer and repair itself, it would need to be replaced less often. Several companies and labs are now experimenting with Roman-inspired mixes. It would be a nice twist if the answer to one of today\u0027s most stubborn engineering problems turned out to have been sitting in Rome\u0027s old buildings all along."
+                 ],
+        "pointers":  [
+                         "MIT\u0027s news site has an article and photographs of the lime clasts and the self-healing experiment.",
+                         "Search for photographs of the Pantheon\u0027s coffered dome and the open oculus in the roof."
+                     ],
+        "ask":  "What is something old that has lasted better than its modern replacement, and why do you think it did?"
+    },
+    {
+        "id":  "top-089",
+        "title":  "The Mongol postal relay: how a medieval empire sent messages fast",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "Couriers on galloping horses could cross an empire that stretched from Korea to Hungary far faster than armies could march.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "In the thirteenth century, the Mongols built the largest land empire in history. At its peak it stretched from Korea to the borders of central Europe, across thousands of kilometres of steppe, desert and mountain. Ruling that area from a few places was a huge problem. A decision made in the capital could take months to reach a general or governor. The Mongols solved it with an organisation called the Yam.",
+                     "The Yam was a chain of relay stations strung along the main routes of the empire, usually about 30 to 60 kilometres apart, roughly a day\u0027s hard ride. Each station kept horses, food and lodging. A rider arriving at a station could hand over his message, or switch to a fresh horse and carry on straight away, so that news could travel without stopping. Some sources say that the best riders could cover 200 to 300 kilometres a day, which was many times faster than an army, or a merchant\u0027s caravan, could travel. Those figures vary between sources, and may be best seen as the best case.",
+                     "The system was not entirely a Mongol invention. Earlier Chinese dynasties and other Asian empires had used relay posts. But the Mongols expanded it enormously. Genghis Khan had begun using messengers, and his son and successor, Ögedei, who ruled from 1229 to 1241, put the network on a firmer footing and extended it across the empire. For Mongol rulers, the main point was to know what was going on, so that they could give orders fast, and to keep their armies, spread over huge distances, in touch with each other.",
+                     "The traveller needed a passport, and the Mongols called it a paiza. It was a tablet, usually made of metal or wood, and carried by officials and messengers on state business. Its markings showed the rank of the holder. Whoever carried one could demand horses, food and shelter at any station. Ambassadors, merchants with the right permission, and visitors from other lands could also travel under protection of the system. The Venetian traveller Marco Polo, who spent many years in the Mongol-ruled China of Kublai Khan, wrote admiringly of the posts and the speed of the couriers.",
+                     "There was a darker side. The stations were supplied by the local population, who had to provide horses, fodder and food. Officials sometimes abused the privilege, travelling with large groups, and demanding more than they needed. In many areas, the burden was heavy enough that later Mongol rulers tried to regulate it, with mixed success. The roads were also open to the spread of disease, and some historians have suggested that the same networks which carried messages helped to carry the plague westward in the fourteenth century, though that is debated.",
+                     "Messengers on the Yam were also set apart by how they travelled. According to Marco Polo, the most urgent couriers wore belts hung with bells, so that the next station could hear them coming and have a fresh horse saddled and ready. The story is Polo\u0027s, and historians treat his details with some care, but it fits the picture of a system built around speed above everything else.",
+                     "The Yam helped the Mongol Empire to hold together, and it also helped to make the trade and travel of the so-called Pax Mongolica possible, a period in which it was safer than it had ever been to travel across Asia. Later states, from Russia to China to Persia, borrowed and adapted it. It is a striking example of how, in a world without telegraphs or telephones, speed of information was the real source of power."
+                 ],
+        "pointers":  [
+                         "Search for images of Mongol paiza tablets in museum collections.",
+                         "Marco Polo\u0027s account of the posts is in his Travels, and long extracts are free online."
+                     ],
+        "ask":  "If you could only get one message to the other side of the world quickly, what would you most want to say?"
+    },
+    {
+        "id":  "top-090",
+        "title":  "The Christmas Truce of 1914: what really happened",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "For a few days, soldiers who had been trying to kill each other put down their weapons, and the real story is more complicated than the legend.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "By Christmas 1914, the First World War was five months old, and it was already far worse than anyone had expected. The armies had dug into long lines of trenches across Belgium and France, and the ground between them, called no man\u0027s land, was strewn with the dead. In some places the trenches were less than a hundred metres apart. Then, on Christmas Eve, something unexpected started to happen.",
+                     "In several parts of the line, German soldiers began to put up small Christmas trees, with candles, on the edge of their trenches, and to sing carols. British soldiers heard them and sang back. In some places, men called out to each other across no man\u0027s land, and agreed not to shoot. On Christmas morning, in various sectors, soldiers from both sides climbed out of their trenches and met in the middle, shaking hands. They swapped cigarettes, buttons, food and small gifts, and often used the pause to bury their dead, who had been lying out in the open. Some even took photographs.",
+                     "How widespread was it? The truce was never official, and it was patchy. Historians estimate that about a hundred thousand men were involved at some level, and a leading study says that the cessation of fighting covered more than two-thirds of the British part of the front, with similar events in French and Belgian sectors. But in other places fighting went on, and men were killed on Christmas Day. Some of the truces lasted a few hours, some until New Year.",
+                     "The most famous part of the story is the football match. It is a lovely image, but the evidence is thinner than the legend suggests. There are letters and diaries from soldiers who mention kickabouts in no man\u0027s land, and some accounts of up to fifteen informal games, often with improvised balls such as tins. But there is little proof of an organised, full-scale game between the two sides, and the best-known claims, such as a 3–2 German win, appear in only a few sources. A monument at Ploegsteert, in Belgium, commemorates the truce.",
+                     "The high command on both sides was furious. Commanders feared that fraternising would weaken fighting spirit, and they gave orders to stop it from happening again. Some soldiers who took part were afraid that they would be punished. In 1915, there were a few smaller attempts, but nothing on the scale of the first Christmas, and by then the war had become even more bitter, with the use of poison gas and heavier shelling.",
+                     "The mood of that morning comes through in the letters soldiers sent home. They wrote of Germans calling out Merry Christmas in English, of small trees and lanterns glowing along the parapets, and of men who had been shooting at each other a day earlier comparing photographs of their families. Some wrote that it felt strange, even shameful, to be enemies again when the truce ended.",
+                     "Why does the story have such appeal? Partly because it shows that ordinary soldiers on opposing sides could see each other as people, even in the middle of a war. It is also true that it was an exception, and that most of the men who shook hands that morning went on fighting, and many were killed in the years that followed. The truce did not stop the war, but it is a small, true reminder that even in the worst circumstances, some humanity survives."
+                 ],
+        "pointers":  [
+                         "The Imperial War Museum website has letters and photographs from the truce.",
+                         "Search for the Ploegsteert monument in Belgium, which was put up in 2008."
+                     ],
+        "ask":  "What would it take for you to put down your weapons first?"
+    },
+    {
+        "id":  "top-091",
+        "title":  "Surtsey: the island that was born in front of us",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "In 1963 a new island rose out of the sea off Iceland, and scientists have been watching life arrive ever since.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "On the morning of 14 November 1963, fishermen off the south coast of Iceland noticed a column of dark smoke rising from the sea. At first, they thought it was a ship on fire. It was actually a volcano. An eruption that had begun about 130 metres below the surface had finally broken through the waves. It continued for more than three years, until June 1967, and by the time it stopped, it had built a brand new island, about 2.7 square kilometres in size. It was named Surtsey, after Surtr, a fire giant in Norse mythology.",
+                     "Few people have ever been able to watch the birth of an island from start to finish. Icelanders recognised straight away that this was a precious chance for science. In 1965, only two years after it appeared, the island was declared a nature reserve, and it has stayed closed to the public ever since. Only a small number of scientists are allowed to visit, with permits, and they take care not to bring in seeds or soil on their boots, which might contaminate the experiment.",
+                     "The result is a unique natural laboratory. Surtsey started as bare, sterile lava and ash, and nothing could live on it. Then life began to arrive. The first plants came as seeds carried on the ocean currents, and the first flowering plant was found in 1965, a sea rocket growing on the beach. Birds followed. Over the decades, seeds were brought in the droppings of birds, in the wind, and on the tides. By 2004, scientists had recorded around sixty species of flowering plants and ferns on the island, along with mosses, lichens and fungi, and more than three hundred kinds of invertebrates. Some eighty-nine species of bird have been seen there.",
+                     "One of the most surprising lessons came from the seabirds. In the 1980s, gulls started to nest on the southern end of the island. Their droppings fertilised the poor soil, and plants grew much faster in and around the colony than elsewhere. In other words, life on Surtsey did not simply spread outward; it has been helped along by particular species that changed the conditions for the others, a process ecologists call facilitation.",
+                     "The island has also been shrinking. Waves, wind and rain have worn away its loose volcanic ash, and it is now smaller than it was just after the eruption, though it is still growing in other ways. Scientists use it to study erosion as well as the arrival of life. The island has become more of a hard rock core with a protective cap, and the cliffs are retreating on the exposed side.",
+                     "Iceland sits on the Mid-Atlantic Ridge, where two tectonic plates are slowly pulling apart, which is why eruptions are so common there. In 1973, another eruption began on Heimaey, in the same Westman Islands group as Surtsey, and the town\u0027s whole population of about five thousand people was evacuated by boat in a single night. Surtsey, by contrast, had nobody to evacuate.",
+                     "In 2008, UNESCO added Surtsey to the World Heritage List, because of its importance as a place where natural processes can unfold without human interference. It is a rare example of nature starting from scratch. And it raises a tantalising question for everyone who cares about the environment: if you want to know how an ecosystem builds itself, sometimes the best thing you can do is leave it alone."
+                 ],
+        "pointers":  [
+                         "The Surtsey Research Society website has photographs of the eruption and the island today.",
+                         "Search for the footage of the eruption in 1963; it is dramatic."
+                     ],
+        "ask":  "If you could keep one place completely untouched so that scientists could study it for a hundred years, which would it be?"
+    },
+    {
+        "id":  "top-092",
+        "title":  "Why Pluto stopped being a planet",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "In 2006 a room of astronomers voted Pluto out of the planets, and people are still arguing about it.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "For seventy-six years, schoolchildren learned that there were nine planets, and Pluto was the last. It had been discovered in 1930 by Clyde Tombaugh, a young astronomer at the Lowell Observatory in Arizona, who found it by comparing photographs of the sky taken weeks apart and spotting a tiny speck that moved. Its name was suggested by an eleven-year-old English girl, Venetia Burney. Astronomers thought they had found the ninth planet that they had been looking for.",
+                     "From the start, though, Pluto was odd. It was much smaller than the other planets, in fact smaller than Earth\u0027s Moon. Its orbit was tilted and stretched out, so that for part of its path it came closer to the Sun than Neptune. It is so far away that it takes about 248 years to go once around the Sun, which means that it has not yet completed one orbit since its discovery. And over the years, astronomers found that it was not alone. Beyond Neptune lay a whole belt of small icy bodies, now called the Kuiper Belt, and Pluto was one of the biggest of them.",
+                     "The crisis came in 2005, when a team led by Mike Brown found Eris, an object in the outer solar system that appeared to be about the same size as Pluto, and in fact, a little more massive. If Pluto was a planet, then surely Eris was one too, and who knew how many more might be found? The astronomers had to decide what the word planet really meant.",
+                     "In August 2006, at a meeting of the International Astronomical Union in Prague, they voted. A planet, they decided, must do three things: orbit the Sun, be massive enough for its own gravity to pull it into a nearly round shape, and have cleared the neighbourhood around its orbit of other objects. Pluto met the first two conditions, but not the third, since it shares its region with many other icy bodies. So it was moved to a new category, the dwarf planets, together with Eris and Ceres, the largest object in the asteroid belt.",
+                     "The decision caused an outcry. Many people felt that Pluto had been unfairly demoted, and some astronomers, including Alan Stern, who led the New Horizons mission to Pluto, argued that the definition was flawed. They pointed out that no planet fully clears its orbit, since Earth, for instance, shares its path with thousands of asteroids. Others, including Mike Brown, who jokingly describes himself as the man who killed Pluto, think that the decision makes sense scientifically.",
+                     "Tombaugh died in 1997, and part of his ashes were placed aboard New Horizons, which launched in January 2006, the same year that Pluto was reclassified. So the probe carrying his remains was already on its way to a world that, in the meantime, had been given a new label.",
+                     "Pluto itself, meanwhile, has proved to be far more interesting than anyone had thought. In July 2015, the New Horizons spacecraft flew past it, after a journey of nine years, and sent back sharp pictures. They showed mountains of water ice, a smooth heart-shaped plain of frozen nitrogen, and a thin blue haze of atmosphere. Whether you call it a planet or not, it turned out to be a living, changing world. The debate shows something about science: that the names we give to things are tools, and that sometimes the discoveries that make us change the names are the most exciting."
+                 ],
+        "pointers":  [
+                         "NASA\u0027s New Horizons website has the best images of Pluto, including the heart-shaped region.",
+                         "Mike Brown wrote a book, How I Killed Pluto and Why It Had It Coming."
+                     ],
+        "ask":  "Do you think Pluto should be a planet, and does it change anything if it is not?"
+    },
+    {
+        "id":  "top-093",
+        "title":  "Rosalind Franklin and the shape of DNA",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "An X-ray photograph taken in 1952 was a key to the double helix, and the woman behind it never shared the Nobel Prize.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Every living thing carries a set of instructions, written in a molecule called DNA. By the early 1950s, scientists knew that DNA carried heredity, but nobody knew its shape, and without that nobody could explain how it worked. Several groups were racing to find out. In Cambridge, a young American, James Watson, and the British physicist Francis Crick were building models. In London, at King\u0027s College, Maurice Wilkins and Rosalind Franklin were taking X-ray photographs of DNA.",
+                     "Rosalind Franklin was an expert in X-ray crystallography, a technique in which X-rays are fired through a crystal, and the pattern they make on film gives clues to the arrangement of the atoms inside it. She had trained in Cambridge and worked in Paris before joining King\u0027s College in 1951. She was a rigorous and independent scientist, and her work on DNA was done with her student, Raymond Gosling. By carefully controlling the amount of moisture in the DNA fibres, she found that DNA could exist in two forms, a drier form and a wetter one, and she photographed both.",
+                     "In May 1952, her lab took a photograph of the wet form which became known as Photograph 51. It showed a striking X-shaped pattern, which told an expert that the molecule was a helix, and gave clues to its dimensions. It was the clearest picture of DNA anyone had yet made.",
+                     "In early 1953, Wilkins showed Photograph 51 to Watson, apparently without Franklin\u0027s knowledge, though accounts differ about how it was passed on and with what permission. Watson later said that when he saw it his mouth fell open and his pulse began to race. Combined with other data from a King\u0027s College report, which Crick had been given, it helped Watson and Crick to build the correct model, a double helix with the bases paired inside. They published it in the journal Nature in April 1953, in the same issue as papers from Wilkins\u0027s group, and from Franklin and Gosling, which supported the model.",
+                     "Franklin left King\u0027s for Birkbeck College in London in 1953, where she did excellent work on the structure of viruses, such as the tobacco mosaic virus and polio. In 1958, she died of ovarian cancer, at only thirty-seven. In 1962, Watson, Crick and Wilkins shared the Nobel Prize in Physiology or Medicine for the discovery of the structure of DNA. The prize is not given after death, and cannot be shared by more than three people, so Franklin could not have been included. Historians still argue about what would have happened if she had lived.",
+                     "Franklin\u0027s earlier work was on coal and carbon. In Paris in the late 1940s she studied how carbon changes when it is heated, which led to important insights into the structure of coal and graphite. The same careful, patient style is what made her DNA photographs so sharp, and it is why her colleagues respected her results even when they argued with her.",
+                     "Watson\u0027s book The Double Helix, in 1968, painted Franklin in an unflattering way, and for many years her part in the story was underplayed. Since then, historians and scientists have worked to correct the record, and she is now widely recognised as a central figure. At the same time, most accounts agree that the discovery was a collective effort, and that Watson, Crick and Wilkins themselves acknowledged that they could not have solved the structure without her data. It is a story about science at its best and worst, and about how credit is given, and withheld."
+                 ],
+        "pointers":  [
+                         "King\u0027s College London has a page on Photograph 51 and Franklin\u0027s work.",
+                         "Brenda Maddox\u0027s biography Rosalind Franklin: The Dark Lady of DNA is a careful account."
+                     ],
+        "ask":  "How should credit be shared in a discovery that depends on several people\u0027s work?"
+    },
+    {
+        "id":  "top-094",
+        "title":  "Slime mould: the brainless blob that solves mazes",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A single yellow cell with no brain or nerves can find the shortest route through a maze, and design a network like Tokyo\u0027s railways.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "In a damp forest, on a rotting log, you might spot a bright yellow, spreading patch that looks a bit like spilled scrambled eggs. It is a slime mould, and one species, called Physarum polycephalum, has become a star of science. It is not a plant, an animal or a fungus. It is a single-celled organism, an amoeba-like creature that can grow to cover many square centimetres, with one giant cell containing many nuclei. It has no brain, no nerves, and no eyes, and yet it does things that look remarkably like thinking.",
+                     "In 2000, a team led by the Japanese scientist Toshiyuki Nakagaki published a paper in Nature, which described an experiment with a maze. They cut a slime mould into pieces and placed them in a maze, and let them spread and fill every corridor. Then they put food, oat flakes, at the entrance and exit. The slime mould pulled back from the dead ends, and thickened the tubes along the shortest path between the two bits of food, so that in the end a single tube connected them by the shortest route. It had solved the maze, with no central control, just by growing and shrinking.",
+                     "A decade later, in 2010, Nakagaki and colleagues, including Atsushi Tero, published an even stranger result in Science. They laid out a map of the area around Tokyo, with oat flakes marking the positions of major cities, and placed a slime mould at the position of Tokyo. Over about a day the organism built a network of tubes between the food sources. When compared to the real Tokyo rail network, which was designed by teams of engineers over decades, the slime mould\u0027s network was similar in efficiency, cost and its ability to carry on working if one link was broken.",
+                     "How does it work? The slime mould is made of tubes full of flowing liquid. When food is found, the flow of liquid in the tubes that connect to it becomes stronger, and the tubes that carry more flow become wider, while those with little flow shrink and disappear. It is a simple feedback loop, and it finds good solutions without any single part of the organism knowing the overall plan. Scientists have since used the idea to create computer methods for designing networks, including road and communication networks.",
+                     "It also seems to have a sort of memory. Researchers found that, when exploring, the slime mould leaves a trail of slime behind it, and avoids moving into areas that it has already covered, a kind of outside memory that stops it from searching the same spot twice. In another experiment, slime moulds learned to ignore a harmless but bitter substance, caffeine, that they had at first avoided to reach food, a simple form of learning called habituation. Some of these results are still debated, and scientists are cautious about using words like intelligence for a creature without a brain.",
+                     "Slime moulds can also fuse together, and a slime mould cut into pieces will heal itself. In 2019, the Paris Zoological Park put one on show, under the name the Blob. What the slime mould teaches us is that complex-looking behaviour does not always need a brain, and that problem-solving can arise from simple rules followed by many parts at once. It is an idea that also applies to ant colonies, to flocks of birds, and, some say, to markets and cities."
+                 ],
+        "pointers":  [
+                         "Search for time-lapse videos of Physarum solving a maze or spreading across a map; they are mesmerising.",
+                         "The 2010 Science paper, Rules for Biologically Inspired Adaptive Network Design, is available to read online."
+                     ],
+        "ask":  "What is an example of a complicated result that comes from simple rules followed by lots of people?"
+    },
+    {
+        "id":  "top-095",
+        "title":  "Gödel\u0027s incompleteness theorems: the limits of proof",
+        "genre":  "Mathematics \u0026 Logic",
+        "hook":  "In 1931 a young logician proved that any system of mathematics powerful enough to do arithmetic has true statements it cannot prove.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "At the start of the twentieth century, mathematics was in a state of crisis. Paradoxes had been found in the foundations of the subject, and mathematicians wanted to put it on a completely firm footing. The great German mathematician David Hilbert proposed a programme: to find a finite set of rules, called axioms, from which all of mathematics could be proved, and to show, by methods that no one could doubt, that this system could never lead to a contradiction. It was an ambitious dream, a kind of final guarantee that mathematics was complete and consistent.",
+                     "In 1931, a twenty-five-year-old Austrian logician named Kurt Gödel published a paper that changed the picture. He was born in Brno, now in the Czech Republic, and studied in Vienna. His paper contained two results, now known as the incompleteness theorems. The first says, roughly, that in any consistent system of axioms that is powerful enough to express basic arithmetic, there will always be statements that are true but that cannot be proved within the system. The system is incomplete.",
+                     "How did he show it? His idea was a kind of clever self-reference. Gödel found a way to give every statement and every proof in the system a unique number, so that statements about numbers could also be statements about statements. Using this code, he built a sentence that, in effect, says: this sentence cannot be proved in this system. If the sentence could be proved, it would be false, and the system would be proving something false, which means it is inconsistent. If it cannot be proved, then it is true, which means there is a true statement that cannot be proved. It is a mathematical cousin of the old liar paradox, this sentence is false, but rather than producing a contradiction, it produces a limit.",
+                     "The second theorem is in some ways even more striking. It says that a consistent system of this kind cannot prove its own consistency. In other words, any system powerful enough to do arithmetic cannot be used to show that it will never produce a contradiction. This is the result that really damaged Hilbert\u0027s programme, since the whole point was to prove consistency, using methods that were more secure than the system itself.",
+                     "Some things need to be said about what the theorems do not mean. They do not say that mathematics is broken, or that we can never know anything for certain. The statements that cannot be proved are usually very artificial, and ordinary mathematics goes on as before. Nor do they show that human minds are different from machines, or that truth is relative, which are claims that people sometimes try to draw from them. They are precise results about formal systems, and they are best understood in that way.",
+                     "Their influence has been huge. They helped to shape the idea of computation: just a few years later, Alan Turing showed, in his work on what became the computer, that there are problems no program can solve, which echoes Gödel\u0027s argument. Gödel moved to the United States, joined the Institute for Advanced Study in Princeton in the 1940s, and became a close friend of Albert Einstein, with whom he liked to walk home. He is now seen as one of the greatest logicians of all time, with a proof that is as much about the limits of knowledge as about what we do know."
+                 ],
+        "pointers":  [
+                         "Search for Douglas Hofstadter\u0027s book Gödel, Escher, Bach, a famous, playful exploration of the ideas.",
+                         "The Stanford Encyclopedia of Philosophy has a detailed article on the incompleteness theorems."
+                     ],
+        "ask":  "Do you think there are questions that can never be answered, even in principle?"
+    },
+    {
+        "id":  "top-096",
+        "title":  "Y2K: the disaster that did not happen, and why",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "The world spent a fortune fixing a computer bug, and then nothing much happened, which left everyone arguing about whether it was real.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "In the 1960s and 1970s, computer memory was expensive, and programmers saved space wherever they could. One common shortcut was to write the year with only two digits, so 1975 became 75. It worked fine, as long as everybody understood that 75 meant 1975. But what would happen when the year 2000 arrived, and 00 could mean 1900 as easily as 2000? Programs that calculated the time between two dates might produce nonsense, or crash.",
+                     "By the late 1990s, the problem had a name, the Year 2000 problem, or Y2K, and it had become a source of worry around the world. The fear was that computers controlling banks, power stations, aeroplanes, hospitals and the telephone system might fail at midnight on 31 December 1999. Much of the old software had been written in languages such as COBOL, and there were few people who still understood it. Some people stockpiled food and water, and some predicted collapse.",
+                     "Governments and companies responded with a huge effort. Programmers worked through millions of lines of code, looking for dates, and fixing or replacing them. Testing teams simulated the date change. Cost estimates varied widely, and sources disagree, with figures such as about a hundred billion dollars for the United States alone often quoted, and some estimates for the world as a whole running to several hundred billion. In the United States, the government appointed John Koskinen to lead a national effort.",
+                     "Then midnight came, and almost nothing happened. The lights stayed on, planes stayed in the air, and the banks opened as usual. There were some glitches. Some US spy satellites reportedly lost the ability to process data for a few days, a German opera house\u0027s system went back to 1900, and a number of minor errors turned up in billing and record systems, but nothing was serious. Many people concluded that it had been an overreaction, a fuss about nothing.",
+                     "Was it? Experts are still divided. Those who worked on the problem say that it did not happen precisely because of the work, and that without the fixes there would have been serious failures. They point out that the problem was real, and that it had been found early enough to fix. Sceptics note that some countries which did much less preparation, including parts of Italy, Russia and South Korea, also had few problems, which suggests that the danger might have been exaggerated. The truth is probably somewhere in between: a real problem, which was dealt with by enormous effort, but which would also have been less catastrophic than the worst predictions.",
+                     "The fix itself was usually unglamorous. Programmers could expand two-digit years to four, or use a trick called windowing, in which numbers below a chosen cutoff, such as 30, were read as 20xx and the rest as 19xx. Windowing was cheap, but it only moved the problem into the future, and some systems patched that way may still be running today.",
+                     "The episode left some useful lessons, such as the importance of keeping inventory of software, of documenting the systems we depend on, and of planning for failure. It also left a warning. Another date problem is coming: many systems store time as a count of seconds since 1970 in a 32-bit number, which will run out in January 2038. Engineers are already working on it, and many modern systems have been fixed. With luck, if they do their job well, we will have another non-event."
+                 ],
+        "pointers":  [
+                         "Search for Y2K retrospectives, such as those in the Computerworld archive, to hear from programmers who were there.",
+                         "Look up the Year 2038 problem to see how a similar bug works."
+                     ],
+        "ask":  "When is a disaster that did not happen proof that the warning was right, and when is it proof that it was wrong?"
+    },
+    {
+        "id":  "top-097",
+        "title":  "The South Sea Bubble: a market mania from 1720",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "Even Isaac Newton got caught up when a company with a monopoly and no profits saw its shares soar and then collapse.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "In 1711, the British government was heavily in debt after years of war, and it came up with a scheme. A new company, called the South Sea Company, was formed to take on a large part of the national debt. In exchange, its shareholders were promised regular interest payments, and the company was given a monopoly on trade with Spanish South America. It sounded like a promising deal. In practice, the trade came to very little, since Spain permitted only limited commerce, and the company began to behave more like a bank.",
+                     "In 1719, the company proposed a larger plan: to take over more of the national debt, by persuading the holders of government debt to swap it for company shares. For this to work, the share price had to be high, because the higher it was, the fewer shares had to be given in exchange. The directors set about making sure of that. They spread exciting rumours about the riches of South America, and they lent money to buyers, so that people could buy shares on credit.",
+                     "The shares took off. In January 1720, they were worth about 128 pounds each. By June, they had risen to around a thousand, an increase of roughly eight times in half a year. All sorts of people rushed to buy, from the nobility to servants. The coffee houses of Exchange Alley in London were crowded with buyers and sellers. Other promoters launched new companies in the same spirit, some of them absurd. One famously advertised itself as a company for carrying on an undertaking of great advantage, but nobody to know what it is.",
+                     "Parliament passed the Bubble Act in June 1720, which made it illegal to set up a company without a royal charter or an act of Parliament. It was meant to stop imitators, but the South Sea Company itself backed it, to remove its competitors. It also helped to prick the bubble, as investors started to sell. By September, the price had fallen to a fraction of its peak, and by the end of the year it was around a hundred and fifty. Thousands of people were ruined, and some lost everything.",
+                     "Even the great scientist Isaac Newton, then Master of the Royal Mint, was involved. Accounts differ about the details. One version says he made a good profit by selling early, but then bought back in near the top, and lost a large sum, reportedly as much as twenty thousand pounds. Others say the evidence is unclear. He is often quoted as having said that he could calculate the motions of the heavenly bodies, but not the madness of men, but there is no good evidence that he said it.",
+                     "There was an outcry, and the public wanted somebody to blame. Robert Walpole, who would later be regarded as Britain\u0027s first prime minister, was brought in to restore calm. He arranged a rescue plan that rearranged the company\u0027s finances, and was accused of protecting powerful people from investigation. The company survived for decades, though it never became a real trading power. The episode has become the standard example of a financial bubble, and each time a new boom seems to be in full flight, someone will recall it as a warning about how easy it is for clever people to be carried away by the crowd."
+                 ],
+        "pointers":  [
+                         "The Newton Project at Oxford has an article on Newton and the South Sea Bubble.",
+                         "The National Archives blog has a good account with period images and satirical prints."
+                     ],
+        "ask":  "Why do clever people join in when a crowd is buying something that seems too good to be true?"
+    },
+    {
+        "id":  "top-098",
+        "title":  "The Nuremberg trials: putting a regime on trial",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "After the Second World War, four victorious countries decided to try Nazi leaders in a court rather than shoot them without trial.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "When the Second World War ended in Europe in May 1945, the Allies faced a question. What should be done with the leaders of Nazi Germany, responsible for a war that had killed tens of millions of people, and for the Holocaust? Some, including Winston Churchill at one stage, had favoured simply executing top Nazis. Others, especially the United States, argued for a trial, so that the evidence would be recorded for the world, and the process would be seen to be fair.",
+                     "The decision was taken by the four main Allied powers, the United States, Britain, the Soviet Union and France. Together, in August 1945, they signed a charter in London that set up an International Military Tribunal. It would sit in Nuremberg, in the American zone of Germany, a city that had been the site of Nazi party rallies, and that had a large courthouse that had survived the bombing. Each of the four powers provided a judge and a prosecution team. The chief American prosecutor was Robert Jackson, a justice of the US Supreme Court.",
+                     "The charges were of four kinds: conspiracy to wage war, crimes against peace, which meant planning and waging aggressive war, war crimes, and crimes against humanity, a new idea that covered the persecution and extermination of civilians. Twenty-four people were indicted, and the trial began in November 1945. Of the defendants, one, Robert Ley, killed himself before it began, and another, Martin Bormann, was tried in his absence. Among the others were Hermann Göring, Hitler\u0027s designated successor, and several other leading figures.",
+                     "The trial lasted almost a year. The prosecution relied heavily on the Nazis\u0027 own documents, which had been captured in huge quantities, and on film footage of the camps. The defendants were allowed lawyers and could speak in their own defence. A new system of simultaneous translation, into four languages, was used so that proceedings could carry on without long delays. On 30 September and 1 October 1946, the verdicts were read. Twelve defendants were sentenced to death, three to life imprisonment, and four to terms of between ten and twenty years. Three were acquitted. Göring killed himself in his cell, a few hours before his scheduled execution, and the others were hanged on 16 October.",
+                     "The trials were controversial. Critics said that this was victors\u0027 justice, since the Allies were judging the losers, and that some of the charges, especially crimes against peace and crimes against humanity, were applied to acts that had not been defined as crimes at the time. The Soviet Union\u0027s presence on the bench, since it had its own record of aggression and atrocities, was another complaint. Supporters answered that the acts were so horrific that they must be answered, and that the trial was conducted with care for evidence and fairness.",
+                     "The legacy has been vast. The principle that individuals, including heads of state and officials, can be held responsible for war crimes and crimes against humanity, and cannot hide behind orders from above, became a part of international law. The Nuremberg principles were followed by the Genocide Convention of 1948 and, decades later, by tribunals for Yugoslavia and Rwanda and the International Criminal Court. Further trials were held in Nuremberg in the following years, including trials of doctors, judges and industrialists. They are a reminder of how much the idea of international justice was built from the ruins of that war."
+                 ],
+        "pointers":  [
+                         "The US Holocaust Memorial Museum website has a detailed history of the trials, with film clips.",
+                         "Nuremberg\u0027s Memorium Nuremberg Trials museum is in the original courthouse; its website has a virtual tour."
+                     ],
+        "ask":  "Is it fair to judge people for acts that were not yet crimes when they committed them?"
+    },
+    {
+        "id":  "top-099",
+        "title":  "The placebo effect: how much of healing is in the mind",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "A sugar pill can sometimes relieve pain, and recent studies show that it can work even when patients are told it is a sugar pill.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "The word placebo is Latin for I shall please. In medicine, it means a treatment that has no active ingredient, such as a sugar pill, a saline injection, or a sham procedure. Doctors have long known that patients can improve after taking a placebo, and that this has to be taken into account when testing new drugs. That is why modern trials compare a new treatment with a placebo, often in a way where neither the patient nor the doctor knows who is getting which.",
+                     "The placebo effect is real, but it is easy to misunderstand. When people get better after taking a placebo, it is not always because of the placebo. Many illnesses improve by themselves over time, and people tend to seek treatment when their symptoms are at their worst, so they are likely to improve anyway, a statistical effect called regression to the mean. A well-designed trial has to separate these from the actual effect of the placebo, and when this is done, the real effect turns out to be smaller than the popular picture suggests.",
+                     "Even so, there is clear evidence that expectation can change how people feel. The placebo effect is strongest for symptoms that depend on how the brain processes sensations, such as pain, nausea, fatigue and anxiety. Brain imaging studies have found that placebos can trigger the release of the body\u0027s natural painkillers, the endorphins. There are also reports that bigger pills work better than small ones, that injections work better than pills, and that expensive or branded pills seem to work better than cheap ones, and a doctor\u0027s attention and manner can have a measurable effect. A placebo does not shrink tumours or cure infections.",
+                     "The opposite effect also exists, called the nocebo effect. If people expect to feel side effects, they are more likely to do so. In trials, people taking a sugar pill commonly report headaches, nausea or tiredness, and some stop taking it because of them. Knowing the risks of a treatment is important, but how they are explained can affect what people experience.",
+                     "A surprising line of research has asked whether placebos need deception at all. In a trial published in 2010 by Ted Kaptchuk and colleagues at Harvard Medical School, eighty people with irritable bowel syndrome were divided into two groups. One got no treatment. The other was given a bottle of pills, honestly described as placebo pills, like sugar pills, made of an inert substance, and was told that placebos could work through mind-body self-healing. After three weeks, the group with the open placebo reported significantly more improvement. A larger trial in 2021 found that, for the same condition, honestly labelled placebos did about as well as ones given in the usual blind way, and better than nothing.",
+                     "These results are encouraging, but they are early, and they apply to certain symptoms in certain conditions. They are not a reason to replace real medicine with sugar pills. Instead, they suggest that part of what makes treatment work is the ritual of care itself, the attention, the explanation, the hope. For doctors, it is a reminder that how they treat patients matters as well as what they prescribe. And it is one more example of how closely the mind and the body are connected."
+                 ],
+        "pointers":  [
+                         "The Harvard Gazette article Placebos work even without deception describes the 2010 study.",
+                         "Look for the Harvard Program in Placebo Studies for more on the research."
+                     ],
+        "ask":  "Has a doctor\u0027s manner ever made you feel better or worse, regardless of the treatment?"
     }
 ]

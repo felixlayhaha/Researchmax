@@ -7028,5 +7028,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  9
+    },
+    {
+        "id":  "k10-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which Roman building has the largest unreinforced concrete dome in the world?",
+        "options":  [
+                        "The Colosseum",
+                        "The Pantheon",
+                        "The Baths of Caracalla",
+                        "The Forum"
+                    ],
+        "answer":  1,
+        "explanation":  "The Pantheon\u0027s dome, dedicated around 128 CE, is about 43 metres across and has no steel reinforcement.",
+        "source":  "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "According to a 2023 MIT study, what may let Roman concrete heal its own cracks?",
+        "options":  [
+                        "Embedded bacteria",
+                        "Lime clasts made by hot mixing with quicklime",
+                        "Steel fibres",
+                        "Sea salt"
+                    ],
+        "answer":  1,
+        "explanation":  "Researchers argued that reactive lumps of lime, created by mixing in quicklime, dissolve when water enters a crack and then harden again, sealing it.",
+        "source":  "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What was the Mongol paiza?",
+        "options":  [
+                        "A type of horse",
+                        "A tablet that served as a travel pass for officials and messengers",
+                        "A tax on merchants",
+                        "A war banner"
+                    ],
+        "answer":  1,
+        "explanation":  "The paiza, made of metal or wood, let its bearer demand horses, food and lodging at relay stations.",
+        "source":  "https://en.wikipedia.org/wiki/Yam_(route)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which Mongol ruler is generally credited with putting the Yam relay system on a firm footing across the empire?",
+        "options":  [
+                        "Kublai Khan",
+                        "Ögedei",
+                        "Tamerlane",
+                        "Batu"
+                    ],
+        "answer":  1,
+        "explanation":  "Genghis Khan\u0027s son Ögedei, who ruled from 1229 to 1241, gave special attention to the postal system.",
+        "source":  "https://en.wikipedia.org/wiki/Yam_(route)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did the famous Christmas Truce take place on the Western Front?",
+        "options":  [
+                        "1914",
+                        "1915",
+                        "1916",
+                        "1917"
+                    ],
+        "answer":  0,
+        "explanation":  "The unofficial truce happened at Christmas 1914, only five months after the war began.",
+        "source":  "https://www.history.com/articles/christmas-truce-1914-world-war-i",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  3,
+        "question":  "What do historians say about the Christmas Truce football matches?",
+        "options":  [
+                        "A full official match was played with referees",
+                        "Informal kickabouts are reported, but evidence of an organised match is thin",
+                        "No football of any kind was ever mentioned",
+                        "The match was played in 1915 in Paris"
+                    ],
+        "answer":  1,
+        "explanation":  "Letters mention informal games, but evidence for an organised match between the two sides is weak.",
+        "source":  "https://www.nationalgeographic.com/premium/article/christmas-truce-world-war-i",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In which country is the island of Surtsey?",
+        "options":  [
+                        "Norway",
+                        "Iceland",
+                        "Ireland",
+                        "Greenland"
+                    ],
+        "answer":  1,
+        "explanation":  "Surtsey rose off Iceland\u0027s south coast in an eruption that began in 1963.",
+        "source":  "https://whc.unesco.org/en/list/1267",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Why is Surtsey closed to the public?",
+        "options":  [
+                        "It is a military base",
+                        "So scientists can watch life colonise it without interference",
+                        "It is too dangerous to land on",
+                        "It belongs to a private owner"
+                    ],
+        "answer":  1,
+        "explanation":  "Declared a nature reserve in 1965, it is kept as a natural laboratory, and UNESCO listed it in 2008.",
+        "source":  "https://whc.unesco.org/en/list/1267",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which year did the IAU vote to reclassify Pluto as a dwarf planet?",
+        "options":  [
+                        "1996",
+                        "2001",
+                        "2006",
+                        "2015"
+                    ],
+        "answer":  2,
+        "explanation":  "The vote took place in Prague in August 2006.",
+        "source":  "https://en.wikipedia.org/wiki/IAU_definition_of_planet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which criterion did Pluto fail under the IAU\u0027s definition of a planet?",
+        "options":  [
+                        "Orbiting the Sun",
+                        "Being nearly round",
+                        "Clearing its orbital neighbourhood",
+                        "Having a solid surface"
+                    ],
+        "answer":  2,
+        "explanation":  "Pluto shares its region with many other icy bodies, so it has not cleared its neighbourhood.",
+        "source":  "https://en.wikipedia.org/wiki/IAU_definition_of_planet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What was the name of the famous 1952 X-ray image of DNA taken in Rosalind Franklin\u0027s lab?",
+        "options":  [
+                        "Photograph 51",
+                        "Image Alpha",
+                        "Picture 1953",
+                        "Plate 7"
+                    ],
+        "answer":  0,
+        "explanation":  "Photograph 51 showed an X-shaped pattern that indicated a helix.",
+        "source":  "https://en.wikipedia.org/wiki/Photo_51",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Why could Rosalind Franklin not share the 1962 Nobel Prize for the structure of DNA?",
+        "options":  [
+                        "She refused it",
+                        "She had died in 1958, and Nobel prizes are not given after death",
+                        "She had left science",
+                        "The prize is only for men"
+                    ],
+        "answer":  1,
+        "explanation":  "Franklin died of ovarian cancer at 37, and the Nobel is not awarded posthumously.",
+        "source":  "https://www.kcl.ac.uk/news/rosalind-franklin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What kind of organism is Physarum polycephalum?",
+        "options":  [
+                        "A fungus",
+                        "A plant",
+                        "A single-celled slime mould",
+                        "A tiny worm"
+                    ],
+        "answer":  2,
+        "explanation":  "It is a single giant cell with many nuclei, with no brain or nerves.",
+        "source":  "https://en.wikipedia.org/wiki/Physarum_polycephalum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "In a 2010 Science study, slime mould grown on a map of Tokyo area cities produced a network comparable to what?",
+        "options":  [
+                        "The Tokyo rail system",
+                        "The Tokyo road map from 1800",
+                        "The Tokyo sewer system",
+                        "The Tokyo telephone grid"
+                    ],
+        "answer":  0,
+        "explanation":  "Researchers found it rivalled the real rail network in efficiency, cost and tolerance of broken links.",
+        "source":  "https://pubmed.ncbi.nlm.nih.gov/20093467/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "In which year did Kurt Gödel publish his incompleteness theorems?",
+        "options":  [
+                        "1901",
+                        "1931",
+                        "1945",
+                        "1969"
+                    ],
+        "answer":  1,
+        "explanation":  "Gödel published the results in 1931, when he was in his mid-twenties.",
+        "source":  "https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "What does Gödel\u0027s second incompleteness theorem say?",
+        "options":  [
+                        "Every statement can be proved",
+                        "A consistent system of this kind cannot prove its own consistency",
+                        "Arithmetic is inconsistent",
+                        "Computers can solve any problem"
+                    ],
+        "answer":  1,
+        "explanation":  "Any consistent theory strong enough to do arithmetic cannot prove its own consistency.",
+        "source":  "https://plato.stanford.edu/entries/goedel/incompleteness-hilbert.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What caused the Y2K problem?",
+        "options":  [
+                        "Computers storing years with only two digits",
+                        "A virus released in 1999",
+                        "A shortage of memory chips",
+                        "A faulty satellite"
+                    ],
+        "answer":  0,
+        "explanation":  "Many systems stored 1975 as 75, so 00 could be read as 1900.",
+        "source":  "https://www.nationalgeographic.org/encyclopedia/Y2K-bug/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "Which date problem is expected to affect systems that count seconds since 1970 in a 32-bit number?",
+        "options":  [
+                        "The year 2038 problem",
+                        "The year 2100 problem",
+                        "The leap second problem",
+                        "The year 3000 problem"
+                    ],
+        "answer":  0,
+        "explanation":  "A 32-bit count of seconds since 1970 runs out in January 2038.",
+        "source":  "https://en.wikipedia.org/wiki/Year_2038_problem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "In which year did the South Sea Bubble burst in Britain?",
+        "options":  [
+                        "1620",
+                        "1720",
+                        "1820",
+                        "1920"
+                    ],
+        "answer":  1,
+        "explanation":  "Shares rose sharply in the first half of 1720 and collapsed by the autumn.",
+        "source":  "https://blog.nationalarchives.gov.uk/the-south-sea-bubble-of-1720",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which famous scientist was caught up in the South Sea Bubble?",
+        "options":  [
+                        "Charles Darwin",
+                        "Isaac Newton",
+                        "Michael Faraday",
+                        "Robert Hooke"
+                    ],
+        "answer":  1,
+        "explanation":  "Newton, Master of the Royal Mint, is said to have lost a large sum, although sources differ on the details.",
+        "source":  "https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which German city were leading Nazis tried after the Second World War?",
+        "options":  [
+                        "Berlin",
+                        "Munich",
+                        "Nuremberg",
+                        "Hamburg"
+                    ],
+        "answer":  2,
+        "explanation":  "The International Military Tribunal sat in Nuremberg from November 1945.",
+        "source":  "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/after-1945/verdicts-international-military-tribunal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which four Allied powers provided the judges at the main Nuremberg trial?",
+        "options":  [
+                        "US, Britain, Soviet Union, France",
+                        "US, Britain, Canada, Australia",
+                        "US, Soviet Union, China, Poland",
+                        "Britain, France, Italy, Belgium"
+                    ],
+        "answer":  0,
+        "explanation":  "Each of the four supplied a judge and a prosecution team.",
+        "source":  "https://www.worldhistory.org/Nuremberg_Trials/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What is the nocebo effect?",
+        "options":  [
+                        "Feeling better after a fake treatment",
+                        "Experiencing side effects because you expect them",
+                        "A drug\u0027s side effects",
+                        "A cure caused by faith"
+                    ],
+        "answer":  1,
+        "explanation":  "If people expect to feel side effects, they are more likely to report them, even from a sugar pill.",
+        "source":  "https://en.wikipedia.org/wiki/Nocebo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "k10-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "What did Ted Kaptchuk\u0027s 2010 trial on irritable bowel syndrome find?",
+        "options":  [
+                        "Placebos only work if patients are deceived",
+                        "Honestly labelled placebos gave more improvement than no treatment",
+                        "Placebos made symptoms worse",
+                        "There was no difference between any groups"
+                    ],
+        "answer":  1,
+        "explanation":  "Patients told they were taking placebo pills reported significantly more improvement than those given nothing.",
+        "source":  "https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who stars as Don Lockwood in Singin\u0027 in the Rain?",
+        "options":  [
+                        "Fred Astaire",
+                        "Gene Kelly",
+                        "Frank Sinatra",
+                        "Bing Crosby"
+                    ],
+        "answer":  1,
+        "explanation":  "Gene Kelly plays the silent-film star, and co-directed with Stanley Donen.",
+        "source":  "https://en.wikipedia.org/wiki/Singin%27_in_the_Rain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What problem faces the silent-film stars in Singin\u0027 in the Rain when the studio switches to talkies?",
+        "options":  [
+                        "Lina Lamont\u0027s voice is unsuitable",
+                        "The cameras are too loud",
+                        "Nobody can remember their lines",
+                        "The studio has no money"
+                    ],
+        "answer":  0,
+        "explanation":  "Jean Hagen\u0027s Lina has a shrill voice, so a young singer secretly provides it.",
+        "source":  "https://www.tcm.com/tcmdb/title/418/singin-in-the-rain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed The 400 Blows?",
+        "options":  [
+                        "Jean-Luc Godard",
+                        "François Truffaut",
+                        "Jean Renoir",
+                        "Éric Rohmer"
+                    ],
+        "answer":  1,
+        "explanation":  "It was Truffaut\u0027s first feature, and won him the best director prize at Cannes in 1959.",
+        "source":  "https://en.wikipedia.org/wiki/The_400_Blows",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "What is the name of the boy at the centre of The 400 Blows?",
+        "options":  [
+                        "Antoine Doinel",
+                        "Pierre Dupont",
+                        "Jean Valjean",
+                        "Michel Poiccard"
+                    ],
+        "answer":  0,
+        "explanation":  "Antoine Doinel was played by Jean-Pierre Léaud, who reprised the role in later films.",
+        "source":  "https://en.wikipedia.org/wiki/The_400_Blows",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Rashomon?",
+        "options":  [
+                        "Yasujiro Ozu",
+                        "Akira Kurosawa",
+                        "Hayao Miyazaki",
+                        "Kenji Mizoguchi"
+                    ],
+        "answer":  1,
+        "explanation":  "Kurosawa\u0027s film won the Golden Lion at Venice in 1951.",
+        "source":  "https://en.wikipedia.org/wiki/Rashomon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What is the Rashomon effect?",
+        "options":  [
+                        "Different people give conflicting accounts of the same event",
+                        "A lighting technique",
+                        "An audience reacting in unison",
+                        "A film that is shown twice"
+                    ],
+        "answer":  0,
+        "explanation":  "The term is named after the film\u0027s four contradictory versions of a single crime.",
+        "source":  "https://en.wikipedia.org/wiki/Rashomon_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which Mumbai theatre has screened Dilwale Dulhania Le Jayenge daily since 1995?",
+        "options":  [
+                        "Maratha Mandir",
+                        "Regal Cinema",
+                        "Liberty Cinema",
+                        "Eros"
+                    ],
+        "answer":  0,
+        "explanation":  "The film became India\u0027s longest-running, passing a thousand weeks there in 2014.",
+        "source":  "https://www.aljazeera.com/news/2025/10/19/iconic-bollywood-romance-marks-30-years-of-non-stop-run-at-mumbai-theatre",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who are the two lead actors of Dilwale Dulhania Le Jayenge?",
+        "options":  [
+                        "Shah Rukh Khan and Kajol",
+                        "Aamir Khan and Madhuri Dixit",
+                        "Salman Khan and Rani Mukerji",
+                        "Amitabh Bachchan and Rekha"
+                    ],
+        "answer":  0,
+        "explanation":  "The pair played Raj and Simran in Aditya Chopra\u0027s directing debut.",
+        "source":  "https://en.wikipedia.org/wiki/Dilwale_Dulhania_Le_Jayenge",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which prize did the Turkish film Yol share at Cannes in 1982?",
+        "options":  [
+                        "Palme d\u0027Or",
+                        "Grand Prix",
+                        "Jury Prize",
+                        "Camera d\u0027Or"
+                    ],
+        "answer":  0,
+        "explanation":  "It tied for the Palme d\u0027Or with Costa-Gavras\u0027s Missing.",
+        "source":  "https://en.wikipedia.org/wiki/Yol_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  3,
+        "question":  "How was Yol made, given that its writer was in prison?",
+        "options":  [
+                        "He sent detailed instructions to his assistant, who directed it",
+                        "It was filmed inside the prison",
+                        "It was made without a script",
+                        "Another country produced it in secret"
+                    ],
+        "answer":  0,
+        "explanation":  "Yılmaz Güney wrote the script in prison, and Şerif Gören directed according to his instructions.",
+        "source":  "https://en.wikipedia.org/wiki/Yol_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed Y Tu Mamá También?",
+        "options":  [
+                        "Guillermo del Toro",
+                        "Alfonso Cuarón",
+                        "Alejandro González Iñárritu",
+                        "Pedro Almodóvar"
+                    ],
+        "answer":  1,
+        "explanation":  "Cuarón co-wrote it with his brother Carlos.",
+        "source":  "https://en.wikipedia.org/wiki/Y_tu_mam%C3%A1_tambi%C3%A9n",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What was recognised with an Oscar nomination for Y Tu Mamá También?",
+        "options":  [
+                        "Best Original Screenplay",
+                        "Best Director",
+                        "Best Actress",
+                        "Best Cinematography"
+                    ],
+        "answer":  0,
+        "explanation":  "The screenplay was nominated and lost to Talk to Her.",
+        "source":  "https://en.wikipedia.org/wiki/Y_tu_mam%C3%A1_tambi%C3%A9n",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who is the FBI agent investigating the murder in Twin Peaks?",
+        "options":  [
+                        "Dale Cooper",
+                        "Fox Mulder",
+                        "Jack Bauer",
+                        "Dana Scully"
+                    ],
+        "answer":  0,
+        "explanation":  "Kyle MacLachlan plays the coffee-loving Agent Cooper.",
+        "source":  "https://en.wikipedia.org/wiki/Twin_Peaks",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which two people created Twin Peaks?",
+        "options":  [
+                        "David Lynch and Mark Frost",
+                        "Chris Carter and Vince Gilligan",
+                        "J. J. Abrams and Damon Lindelof",
+                        "David Chase and Matthew Weiner"
+                    ],
+        "answer":  0,
+        "explanation":  "Lynch and Frost created the series for ABC in 1990.",
+        "source":  "https://en.wikipedia.org/wiki/Twin_Peaks",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who is the teenage protagonist of Neon Genesis Evangelion?",
+        "options":  [
+                        "Shinji Ikari",
+                        "Light Yagami",
+                        "Spike Spiegel",
+                        "Edward Elric"
+                    ],
+        "answer":  0,
+        "explanation":  "Shinji is summoned by his father to pilot an Eva.",
+        "source":  "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "How many episodes does the original Neon Genesis Evangelion series have?",
+        "options":  [
+                        "13",
+                        "26",
+                        "52",
+                        "100"
+                    ],
+        "answer":  1,
+        "explanation":  "It aired on TV Tokyo from October 1995 to March 1996.",
+        "source":  "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which Hayao Miyazaki film was released on a double bill with Grave of the Fireflies in Japan?",
+        "options":  [
+                        "My Neighbor Totoro",
+                        "Spirited Away",
+                        "Kiki\u0027s Delivery Service",
+                        "Princess Mononoke"
+                    ],
+        "answer":  0,
+        "explanation":  "Both films came out together in April 1988.",
+        "source":  "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Whose short story inspired Grave of the Fireflies?",
+        "options":  [
+                        "Akiyuki Nosaka",
+                        "Haruki Murakami",
+                        "Yasunari Kawabata",
+                        "Osamu Dazai"
+                    ],
+        "answer":  0,
+        "explanation":  "Nosaka\u0027s 1967 semi-autobiographical story draws on the firebombing of Kobe in 1945.",
+        "source":  "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed The Last of Us?",
+        "options":  [
+                        "Naughty Dog",
+                        "Bethesda",
+                        "Rockstar",
+                        "Valve"
+                    ],
+        "answer":  0,
+        "explanation":  "Naughty Dog released it for the PlayStation 3 in 2013.",
+        "source":  "https://en.wikipedia.org/wiki/The_Last_of_Us",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the name of the girl Joel escorts across the country in The Last of Us?",
+        "options":  [
+                        "Ellie",
+                        "Clementine",
+                        "Aloy",
+                        "Zelda"
+                    ],
+        "answer":  0,
+        "explanation":  "Ellie was voiced by Ashley Johnson, with Troy Baker as Joel.",
+        "source":  "https://en.wikipedia.org/wiki/The_Last_of_Us",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the first line of Moby-Dick?",
+        "options":  [
+                        "Call me Ishmael",
+                        "It was the best of times",
+                        "Call me Ahab",
+                        "All happy families are alike"
+                    ],
+        "answer":  0,
+        "explanation":  "Ishmael is the narrator who joins the whaling ship Pequod.",
+        "source":  "https://en.wikipedia.org/wiki/Moby-Dick",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "How was Moby-Dick received when it was published in 1851?",
+        "options":  [
+                        "It sold poorly and had harsh reviews",
+                        "It was an instant bestseller",
+                        "It was banned",
+                        "It won a major prize"
+                    ],
+        "answer":  0,
+        "explanation":  "Melville was largely forgotten at his death, and the book was recognised as a masterpiece only in the 1920s.",
+        "source":  "https://www.history.com/this-day-in-history/moby-dick-published",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-023",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created Calvin and Hobbes?",
+        "options":  [
+                        "Bill Watterson",
+                        "Charles Schulz",
+                        "Gary Larson",
+                        "Jim Davis"
+                    ],
+        "answer":  0,
+        "explanation":  "Watterson drew the strip from 1985 to 1995.",
+        "source":  "https://en.wikipedia.org/wiki/Calvin_and_Hobbes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
+    },
+    {
+        "id":  "e10-024",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is Calvin\u0027s invented game with ever-changing rules called?",
+        "options":  [
+                        "Calvinball",
+                        "Hobbesball",
+                        "Tigerball",
+                        "Snowball Rules"
+                    ],
+        "answer":  0,
+        "explanation":  "In Calvinball the only fixed rule is that the rules can be changed at any moment.",
+        "source":  "https://en.wikipedia.org/wiki/Calvinball",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  10
     }
 ]
