@@ -4603,5 +4603,185 @@
         "start":  "Begin with Adiós Nonino and Libertango, and then explore.",
         "together":  "Listen with your eyes closed, and say what story each piece tells.",
         "ask":  "When does breaking with a tradition honour it?"
+    },
+    {
+        "id":  "ent-pick-304",
+        "theme":  "e1",
+        "title":  "Apocalypse Now",
+        "hook":  "A river journey into the heart of the Vietnam War, made by a director who nearly lost everything making it.",
+        "medium":  "Film · USA · 1979",
+        "body":  [
+                     "Directed by Francis Ford Coppola and written with John Milius, Apocalypse Now moves Joseph Conrad\u0027s 1899 novella Heart of Darkness into the Vietnam War. Captain Willard, played by Martin Sheen, is sent up a river to find Colonel Kurtz, a once-brilliant officer who has gone rogue and set himself up as a god among local people, and to end his command. The cast also includes Robert Duvall, in a famous scene as a surf-loving officer, and Marlon Brando as Kurtz.",
+                     "The production was famously troubled. Coppola funded much of it himself, filming in the Philippines from 1976 over a very long shoot, with typhoons, script rewrites and a heart attack suffered by Sheen. The budget grew to about thirty million dollars. The unfinished film was shown at Cannes in 1979, where it shared the Palme d\u0027Or. Eleanor Coppola, the director\u0027s wife, kept a diary of the shoot, and the later documentary Hearts of Darkness: A Filmmaker\u0027s Apocalypse draws on it.",
+                     "There are several versions. The 2001 Redux cut adds about 49 minutes, and the 2019 Final Cut, at about 183 minutes, is the version Coppola prefers. It contains scenes of war violence and is long and intense, so it is best watched when you both have the energy for it."
+                 ],
+        "start":  "Start with the original cut, and keep the second sitting for the documentary about its making.",
+        "together":  "After the film, decide which scene felt most like a dream and which felt most like a nightmare.",
+        "ask":  "Can a film about a terrible war ever be a good night in?"
+    },
+    {
+        "id":  "ent-pick-305",
+        "theme":  "e2",
+        "title":  "Cléo from 5 to 7",
+        "hook":  "Ninety minutes of Paris in real time, as a singer waits for the result of a medical test.",
+        "medium":  "Film · France · 1962",
+        "body":  [
+                     "Written and directed by Agnès Varda, Cléo from 5 to 7 follows a young pop singer named Cléo, played by Corinne Marchand, over two hours of an evening in Paris. She is waiting to hear the result of a biopsy, and she is afraid that it will bring bad news. The film takes place more or less in real time, and it is divided into chapters named after the times of the hour, which counts the minutes as she walks, shops, visits friends and watches herself in mirrors.",
+                     "The film is part of the French New Wave, the movement of the late 1950s and 1960s in which young directors broke with older, more studio-bound styles and filmed in the streets. Varda is sometimes called the grandmother of the New Wave, and she belonged to the Left Bank circle of filmmakers who were friends of writers and artists. The score is by Michel Legrand, who also appears on screen as a pianist. Sources date the film to 1961 or 1962, with most favouring 1962.",
+                     "It runs for about ninety minutes. It is quiet and thoughtful, and it handles fear and vanity with a light touch. It is a good choice for an evening when you want to walk through a city without leaving the sofa."
+                 ],
+        "start":  "Watch it in the late afternoon and notice how often the clock appears.",
+        "together":  "Pick the street scene you would most like to step into, and say why.",
+        "ask":  "What would you do with two hours if you were waiting for news that could change your life?"
+    },
+    {
+        "id":  "ent-pick-306",
+        "theme":  "e3",
+        "title":  "Still Walking",
+        "hook":  "One summer day, one family house, and a loss that no one will name.",
+        "medium":  "Film · Japan · 2008",
+        "body":  [
+                     "Directed by Hirokazu Kore-eda, who also wrote the screenplay and adapted it into a novel, Still Walking is about a family that gathers for a yearly reunion. They meet to remember the eldest son, who drowned while saving a stranger\u0027s child. His younger brother, played by Hiroshi Abe, comes home with his new wife and her young son, and has to face his parents. His mother, played by Kirin Kiki, is warm on the surface but sharp underneath, and his father, a retired doctor, is stiff and distant.",
+                     "Almost nothing happens in a conventional sense. The film takes place over a single day, much of it around the table and in the kitchen, and the drama is in small remarks, in what is left unsaid, and in the old habits that families fall into. Kore-eda has said that it was partly inspired by the deaths of his own parents. Sources differ on how many years have passed since the death, with some saying twelve and others fifteen, and the film is unconcerned with such precision.",
+                     "It runs for under two hours and has no violence. It is a gentle film, but it can be affecting for anyone who has lost a person or who has felt unable to speak to a parent. Food is shown beautifully, so you may want to cook something first."
+                 ],
+        "start":  "Cook something simple before you start and eat it while you watch.",
+        "together":  "Talk about a family tradition you each have that nobody ever explained.",
+        "ask":  "Why is it often easier to be kind to strangers than to family?"
+    },
+    {
+        "id":  "ent-pick-307",
+        "theme":  "e4",
+        "title":  "Kahaani",
+        "hook":  "A pregnant woman arrives in Kolkata to find her missing husband, and nobody has heard of him.",
+        "medium":  "Film · India · 2012",
+        "body":  [
+                     "Directed by Sujoy Ghosh, Kahaani, which means story in Hindi, stars Vidya Balan as Vidya Bagchi, who travels from London to Kolkata, heavily pregnant, to search for her husband. He went missing after a business trip, and the records at the hotel and the office do not show any trace of him. With the help of a young police officer, she searches the city during the festival of Durga Puja, and the search soon attracts the attention of dangerous people.",
+                     "The film is a thriller that makes good use of its location, with narrow streets, crowded markets and the festival lights. It has a twist at the end which critics compared to the Hollywood film Taking Lives, and which has been much discussed, so it is worth not reading about the film beforehand. It won three National Film Awards and five Filmfare Awards, including Filmfare awards for Ghosh as best director and for Balan as best actress.",
+                     "It runs for about two hours and is mostly in Hindi, with some Bengali. It contains some violence, but most of the suspense comes from atmosphere. It is a good one to watch together, since you will want to compare your theories."
+                 ],
+        "start":  "Avoid trailers and reviews, and go in knowing only the first paragraph above.",
+        "together":  "Write down who you think is behind the disappearance at the halfway point, then compare at the end.",
+        "ask":  "Does a twist ending improve a film on a second viewing, or spoil it?"
+    },
+    {
+        "id":  "ent-pick-308",
+        "theme":  "e5",
+        "title":  "A Girl Walks Home Alone at Night",
+        "hook":  "A lonely vampire, a ghost-town called Bad City, and a black-and-white film in Persian shot in California.",
+        "medium":  "Film · USA/Iran · 2014",
+        "body":  [
+                     "Written and directed by Ana Lily Amirpour, A Girl Walks Home Alone at Night is a Persian-language vampire film, which Sundance described as the first Iranian vampire western. It is set in Bad City, a fictional Iranian town of dusty streets and oil derricks, where a lone vampire in a chador, played by Sheila Vand, glides through the night. She stalks men who deserve it, and she begins an unusual relationship with a young man played by Arash Marandi.",
+                     "The film was shot in black and white in Taft, California, which stood in for Iran, and it premiered in the Next programme at the Sundance Film Festival in January 2014. Its look draws on spaghetti westerns, the horror films of earlier decades, and graphic novels, with a soundtrack of Iranian pop and rock, and music from other genres. Critics praised its originality, and it has attracted a cult following.",
+                     "It runs for about an hour and a half, and has slow stretches and some violence. Because the dialogue is in Persian, you will need subtitles, which tend to slow the experience down in a good way."
+                 ],
+        "start":  "Turn off the lights and put your phones in another room.",
+        "together":  "Pick one image from the film and try to describe it to each other without naming it.",
+        "ask":  "Why do you think the vampire story keeps coming back in new forms?"
+    },
+    {
+        "id":  "ent-pick-309",
+        "theme":  "e6",
+        "title":  "Memories of Underdevelopment",
+        "hook":  "A comfortable man watches the Cuban Revolution from his balcony and cannot decide which side he is on.",
+        "medium":  "Film · Cuba · 1968",
+        "body":  [
+                     "Directed by Tomás Gutiérrez Alea and co-written with Edmundo Desnoes, on whose novel it is based, Memories of Underdevelopment is set in Havana in the early 1960s. Sergio, a bourgeois intellectual, stays in Cuba after his wife and family leave for Miami. He wanders around the city, observes his neighbours through a telescope on his balcony, and drifts into relationships with women, while the Bay of Pigs invasion and the Cuban Missile Crisis happen in the background.",
+                     "The film mixes fiction with newsreel footage, still photographs and documentary sequences, which gives it an unusual, restless style. It won a prize at the Karlovy Vary festival in 1968, and the Criterion Collection calls it the most renowned work in the history of Cuban cinema. Sources differ about the date of the novel, with some saying 1962 and others 1965.",
+                     "It runs for about an hour and a half and is in Spanish. It is clever and sometimes uncomfortable, since Sergio is not a hero. It is an interesting way to see a revolution from the point of view of someone who did not take part in it."
+                 ],
+        "start":  "Read a short summary of the Cuban Revolution first so the references land.",
+        "together":  "Decide whether you trust Sergio\u0027s view of things, and say what makes you doubt it.",
+        "ask":  "Is it possible to be a neutral observer in the middle of historic change?"
+    },
+    {
+        "id":  "ent-pick-310",
+        "theme":  "e9",
+        "title":  "Frasier",
+        "hook":  "A snobbish Seattle psychiatrist, his stubborn father, and a series of dinner parties that always go wrong.",
+        "medium":  "TV series · USA · 1993–2004",
+        "body":  [
+                     "Frasier is a sitcom starring Kelsey Grammer as Dr Frasier Crane, a character he had first played in Cheers, the long-running series from which this one was spun off. After moving from Boston to Seattle, Frasier works as a radio psychiatrist, and he shares his flat with his retired police officer father, Martin, played by John Mahoney. His younger brother, Niles, played by David Hyde Pierce, is another fussy psychiatrist, and his father\u0027s carer is a Manchester-born woman named Daphne.",
+                     "The series ran for eleven seasons. It won an extraordinary number of Emmy Awards, with one count giving thirty-seven, and it was the first show to win five consecutive Emmys as outstanding comedy series. Kelsey Grammer won four Emmys for lead actor and two Golden Globes for the role. David Hyde Pierce is the most decorated of the cast, with four Emmys. Sources give different totals, and 37 is the most commonly cited. A revival began in 2023.",
+                     "The humour is based on farce, wordplay and misunderstanding, and episodes tend to be self-contained, so you can start anywhere. There are over two hundred episodes, so you will not run out. It is also a very good show for a regular evening routine."
+                 ],
+        "start":  "Begin with the first episode of season one and give it three before you decide.",
+        "together":  "Pick a favourite character, then take turns choosing which one you each resemble.",
+        "ask":  "What makes a comedy still funny years after it ended?"
+    },
+    {
+        "id":  "ent-pick-311",
+        "theme":  "e11",
+        "title":  "The Triplets of Belleville",
+        "hook":  "A grandmother, a bicycle, and a trio of elderly singers, in an animated film that barely uses words.",
+        "medium":  "Film · France/Belgium/Canada/UK · 2003",
+        "body":  [
+                     "Written and directed by Sylvain Chomet in his first feature, The Triplets of Belleville tells the story of Madame Souza, an elderly woman who raises her grandson Champion and trains him to be a cyclist. When he is kidnapped during a bicycle race, she sets off with her faithful dog Bruno to find him, and they come across the triplets, a trio of singers who were once famous in the music halls of the 1930s and who now survive in odd ways.",
+                     "The film has almost no dialogue, and its meaning is carried by images, music and sound effects. Chomet draws on Jacques Tati, the cartoons of the 1930s and other influences, and the look is highly exaggerated, with characters that have strange proportions. The film received two Oscar nominations in 2004, for Best Animated Feature, which went to Finding Nemo, and Best Original Song for Belleville Rendez-vous. The song also won a César.",
+                     "It runs for about eighty minutes. It is whimsical and strange rather than childish, and contains some darkness. In some countries it is released under the title Belleville Rendez-vous."
+                 ],
+        "start":  "Watch it with the sound turned up; the music does half of the storytelling.",
+        "together":  "Tell each other the story of a scene without using any words, just sounds.",
+        "ask":  "How much dialogue does a good story really need?"
+    },
+    {
+        "id":  "ent-pick-312",
+        "theme":  "e12",
+        "title":  "Baldur\u0027s Gate 3",
+        "hook":  "A role-playing game with so many choices that two people can play it and never see the same story.",
+        "medium":  "Video game · Belgium · 2023",
+        "body":  [
+                     "Baldur\u0027s Gate 3 is a role-playing game from the Belgian studio Larian, based on the rules of Dungeons and Dragons. You create a character, or choose a ready-made one, who is infected with a parasite that will turn them into a monstrous being, and you must find a cure while dealing with a band of companions who have their own histories, desires and secrets. Combat is turn-based, and many problems can be solved by talking, sneaking or cleverness.",
+                     "The game spent about three years in early access, where it sold around 2.5 million copies, before its full release in 2023. It won Game of the Year at The Game Awards in December 2023, as well as other prizes, and became the first game to win gold at all five major Game of the Year awards, according to GamesRadar. Sales are reported at over 15 million by late 2024, and Larian later said that it had passed 20 million. Neil Newbon\u0027s performance as the companion Astarion won an award.",
+                     "It is very long, with a first playthrough often taking a hundred hours or more, and it contains adult themes and violence. It can be played with one other person in co-op, and the story is designed to change according to your choices."
+                 ],
+        "start":  "Play co-op, and agree to make decisions as a team for the first hour.",
+        "together":  "Choose your characters by picking the opposite of what you would normally play.",
+        "ask":  "Does a game with endless choices make a better story or a worse one?"
+    },
+    {
+        "id":  "ent-pick-313",
+        "theme":  "e15",
+        "title":  "Frankenstein",
+        "hook":  "A teenage author, a rainy summer and a story that invented a whole genre.",
+        "medium":  "Novel · UK · 1818",
+        "body":  [
+                     "Mary Shelley began Frankenstein, or The Modern Prometheus in the summer of 1816, when she was eighteen, during a trip to Switzerland with her future husband, the poet Percy Bysshe Shelley. The weather was cold and wet, and the group, which included Lord Byron, amused themselves by telling ghost stories. The story is about Victor Frankenstein, a young scientist who creates a living being from dead matter and then abandons it in horror, with tragic consequences.",
+                     "The novel first appeared anonymously in 1818, with a preface by Percy Shelley. Her name was added to later editions. Sources give a London second edition of 1823 with the name Mary W. Shelley on the title page, though some date the first appearance of her name to a Paris edition of 1821. In 1831 she published a heavily revised one-volume edition with a new preface, and many scholars prefer the 1818 text. The group is often said to have stayed near the Villa Diodati, a detail that is widely told but that sources do not always agree on.",
+                     "The book is shorter and more thoughtful than most film versions suggest. The creature is not a mindless monster, but an articulate being who feels rejected. It is a good book to read aloud together, a chapter at a time, and to discuss as you go."
+                 ],
+        "start":  "Read the first letters aloud together and then decide whether to keep going.",
+        "together":  "Take turns reading chapters and argue about whether the creature or his maker is to blame.",
+        "ask":  "Who is responsible for what a creation does, the maker or the made?"
+    },
+    {
+        "id":  "ent-pick-314",
+        "theme":  "e18",
+        "title":  "Born to Run",
+        "hook":  "An album made by a performer who was afraid he would not get another chance.",
+        "medium":  "Album · USA · 1975",
+        "body":  [
+                     "Born to Run is the third album by Bruce Springsteen and the E Street Band, released on Columbia Records on 25 August 1975. It was recorded over many months, with Springsteen perfecting each song, and with his new co-producer, the critic Jon Landau. It was a make-or-break record, because his first two albums had earned good reviews but modest sales. The tracks include Thunder Road, Born to Run and the long, cinematic Jungleland.",
+                     "The album was a major success, and on 27 October 1975 Springsteen appeared on the covers of both Time and Newsweek in the same week, reportedly the first rock star to do so. The Time cover called him Rock\u0027s New Sensation, and Newsweek called its story the Making of a Rock Star. He later said that the sudden fame was hard to handle. The earlier manager, Mike Appel, has been linked to the publicity, though accounts vary on who did what.",
+                     "It runs for about thirty-nine minutes, in eight songs, so it is easy to listen to in one go. The lyrics are about cars, streets, escape and young love, and they are best heard loud."
+                 ],
+        "start":  "Listen to it start to finish, with no skipping and no phones.",
+        "together":  "Pick the line you would most like to have said yourself and share it.",
+        "ask":  "Is the dream of escaping a place something you grow out of?"
+    },
+    {
+        "id":  "ent-pick-315",
+        "theme":  "e20",
+        "title":  "Les Misérables (the musical)",
+        "hook":  "A stage version of Victor Hugo\u0027s giant novel, which started in Paris and has been running in London for decades.",
+        "medium":  "Stage musical · France/UK · 1980 and 1985",
+        "body":  [
+                     "The musical Les Misérables is based on Victor Hugo\u0027s novel of 1862, which follows the convict Jean Valjean, who is released from prison and tries to live an honest life, while the policeman Javert pursues him across the years. The music is by Claude-Michel Schönberg, with a French text by Alain Boublil and Jean-Marc Natel, and the English lyrics were written by Herbert Kretzmer. The story takes in the Paris uprising of 1832, with its barricades and student revolutionaries.",
+                     "A first French version opened in Paris in September 1980 at the Palais des Sports, in a production directed by Robert Hossein, which was first recorded as a concept album and then ran for about four months. The English version was produced by Cameron Mackintosh and opened in London in October 1985 at the Barbican Theatre, soon moving to the Palace Theatre. It is described as the longest-running musical in the West End. There is also a 2012 film version with Hugh Jackman.",
+                     "The show runs for nearly three hours with an interval. It is almost entirely sung, which may feel like a lot, but many of the songs, such as I Dreamed a Dream, are famous. Listening to the cast recording first is a good way to get started."
+                 ],
+        "start":  "Play the cast recording on a long drive or while cooking, then watch the film.",
+        "together":  "Pick the song you each would sing in a karaoke, and then actually do it.",
+        "ask":  "Why do stories about forgiveness keep finding new audiences?"
     }
 ]

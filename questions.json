@@ -23444,5 +23444,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  27
+    },
+    {
+        "id":  "k28-001",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which composer wrote The Four Seasons?",
+        "options":  [
+                        "Antonio Vivaldi",
+                        "Johann Sebastian Bach",
+                        "George Frideric Handel",
+                        "Joseph Haydn"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born in Venice in 1678.",
+        "source":  "https://en.wikipedia.org/wiki/Il_cimento_dell%27armonia_e_dell%27inventione",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-002",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which city did Vivaldi work at the Ospedale della PietÃ , an institution for orphaned girls?",
+        "options":  [
+                        "Venice",
+                        "Rome",
+                        "Florence",
+                        "Milan"
+                    ],
+        "answer":  0,
+        "explanation":  "He became its master of the violin in 1703.",
+        "source":  "https://courses.lumenlearning.com/music-app-rford/chapter/vivaldi-his-life-and-legacy/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-003",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Which psychiatrist is regarded as the founder of attachment theory?",
+        "options":  [
+                        "John Bowlby",
+                        "Sigmund Freud",
+                        "B. F. Skinner",
+                        "Carl Rogers"
+                    ],
+        "answer":  0,
+        "explanation":  "He published the Attachment and Loss trilogy.",
+        "source":  "https://www.open.edu/openlearn/mod/oucontent/view.php?id=20243\u0026section=2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-004",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In Harry Harlow\u0027s experiments, which substitute mother did infant monkeys cling to most?",
+        "options":  [
+                        "The cloth-covered one",
+                        "The wire one with milk",
+                        "Neither of them",
+                        "A real monkey"
+                    ],
+        "answer":  0,
+        "explanation":  "They went to the wire mother only to feed.",
+        "source":  "https://socialsci.libretexts.org/Bookshelves/Early_Childhood_Education/General_Child_Development/Parenting_and_Family_Diversity_Issues_(Lang)/02%3A_Parenting_Theory/02.11%3A_1950s%3A_Harlow_Bowlby_and_Ainsworth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which group of primates lives naturally only in Madagascar?",
+        "options":  [
+                        "Lemurs",
+                        "Baboons",
+                        "Macaques",
+                        "Gibbons"
+                    ],
+        "answer":  0,
+        "explanation":  "There are more than a hundred species.",
+        "source":  "https://lemur.duke.edu/protect/overview-madagascar-conservation-programs/why-madagascar-matters",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-006",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Roughly what share of lemur species are classed as vulnerable, endangered or critically endangered?",
+        "options":  [
+                        "About 95 percent",
+                        "About 10 percent",
+                        "About 40 percent",
+                        "About 60 percent"
+                    ],
+        "answer":  0,
+        "explanation":  "This makes them the most threatened group of mammals.",
+        "source":  "https://www.nationalgeographic.com/animals/2020/12/pandemic-lockdown-endangered-lemurs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-007",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What was Genghis Khan\u0027s birth name?",
+        "options":  [
+                        "Temujin",
+                        "Kublai",
+                        "Batu",
+                        "Ogedei"
+                    ],
+        "answer":  0,
+        "explanation":  "He took the title Genghis Khan in 1206.",
+        "source":  "https://www.worldhistory.org/Genghis_Khan/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-008",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Against which kingdom was Genghis Khan campaigning when he died in 1227?",
+        "options":  [
+                        "The Western Xia",
+                        "The Song dynasty",
+                        "The Khwarazmian Empire",
+                        "Kievan Rus"
+                    ],
+        "answer":  0,
+        "explanation":  "The exact date and cause of his death are unclear.",
+        "source":  "https://www.history.com/topics/east-asia/genghis-khan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Who was the first person to step onto the Moon, on 20-21 July 1969?",
+        "options":  [
+                        "Neil Armstrong",
+                        "Buzz Aldrin",
+                        "Michael Collins",
+                        "Alan Shepard"
+                    ],
+        "answer":  0,
+        "explanation":  "He was the mission commander of Apollo 11.",
+        "source":  "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What was the name of the Apollo 11 lunar module?",
+        "options":  [
+                        "Eagle",
+                        "Columbia",
+                        "Odyssey",
+                        "Falcon"
+                    ],
+        "answer":  0,
+        "explanation":  "Columbia was the command module, flown by Collins.",
+        "source":  "https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-011",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year was the Antarctic Treaty signed?",
+        "options":  [
+                        "1959",
+                        "1945",
+                        "1972",
+                        "1991"
+                    ],
+        "answer":  0,
+        "explanation":  "It was signed by twelve states and came into force in 1961.",
+        "source":  "https://www.nti.org/learn/treaties-and-regimes/antarctic-treaty/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-012",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which 1991 agreement bans mining in Antarctica?",
+        "options":  [
+                        "The Madrid Protocol",
+                        "The Kyoto Protocol",
+                        "The Montreal Protocol",
+                        "The Geneva Convention"
+                    ],
+        "answer":  0,
+        "explanation":  "It entered into force in 1998.",
+        "source":  "https://www.antarctica.gov.au/about-antarctica/law-and-treaty/the-madrid-protocol/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-013",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "On what date did Wikipedia\u0027s first edit take place?",
+        "options":  [
+                        "15 January 2001",
+                        "1 January 1995",
+                        "4 July 1999",
+                        "11 September 2003"
+                    ],
+        "answer":  0,
+        "explanation":  "It was launched as a companion to Nupedia.",
+        "source":  "https://www.history.com/this-day-in-history/January-15/wikipedia-launches",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-014",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who pioneered the wiki concept that Wikipedia used?",
+        "options":  [
+                        "Ward Cunningham",
+                        "Tim Berners-Lee",
+                        "Marc Andreessen",
+                        "Linus Torvalds"
+                    ],
+        "answer":  0,
+        "explanation":  "He created the first wiki in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_Wikipedia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-015",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which spice was once grown only in the Banda Islands?",
+        "options":  [
+                        "Nutmeg",
+                        "Black pepper",
+                        "Cinnamon",
+                        "Saffron"
+                    ],
+        "answer":  0,
+        "explanation":  "The tree also gives mace.",
+        "source":  "https://www.nationalgeographic.com/photography/article/the-spice-trades-forgotten-island",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-016",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which 1667 treaty led the English to give up the island of Run?",
+        "options":  [
+                        "The Treaty of Breda",
+                        "The Treaty of Utrecht",
+                        "The Treaty of Paris",
+                        "The Treaty of Ghent"
+                    ],
+        "answer":  0,
+        "explanation":  "In the broader settlement the Dutch confirmed English control of New York.",
+        "source":  "https://www.nbcnews.com/news/world/why-banda-islands-were-once-more-valuable-manhattan-n787006",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-017",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which 1949 book by Simone de Beauvoir examines the position of women?",
+        "options":  [
+                        "The Second Sex",
+                        "The Ethics of Ambiguity",
+                        "She Came to Stay",
+                        "The Mandarins"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a founding text of twentieth-century feminism.",
+        "source":  "https://plato.stanford.edu/archives/spr2025/entries/beauvoir/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-018",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What philosophical movement did Beauvoir belong to?",
+        "options":  [
+                        "Existentialism",
+                        "Stoicism",
+                        "Utilitarianism",
+                        "Empiricism"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a partner of Jean-Paul Sartre.",
+        "source":  "https://plato.stanford.edu/archives/spr2025/entries/beauvoir/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-019",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which Jane Austen novel was published in 1813?",
+        "options":  [
+                        "Pride and Prejudice",
+                        "Emma",
+                        "Persuasion",
+                        "Mansfield Park"
+                    ],
+        "answer":  0,
+        "explanation":  "Sense and Sensibility came first, in 1811.",
+        "source":  "https://en.wikipedia.com/wiki/Jane_Austen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-020",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "In which English cathedral is Jane Austen buried?",
+        "options":  [
+                        "Winchester Cathedral",
+                        "Canterbury Cathedral",
+                        "Salisbury Cathedral",
+                        "York Minster"
+                    ],
+        "answer":  0,
+        "explanation":  "She died in Winchester on 18 July 1817.",
+        "source":  "https://en.wikipedia.com/wiki/Jane_Austen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-021",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "In which city was the Sun Records studio where Elvis Presley first recorded?",
+        "options":  [
+                        "Memphis",
+                        "Nashville",
+                        "Tupelo",
+                        "New Orleans"
+                    ],
+        "answer":  0,
+        "explanation":  "It was run by Sam Phillips.",
+        "source":  "https://www.neh.gov/humanities/2016/januaryfebruary/statement/the-birth-rock-%E2%80%98n%E2%80%99-roll-found-sam-phillips%E2%80%99s-sun-records",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-022",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Which label bought Elvis Presley\u0027s contract from Sun Records in November 1955?",
+        "options":  [
+                        "RCA",
+                        "Columbia",
+                        "Decca",
+                        "Capitol"
+                    ],
+        "answer":  0,
+        "explanation":  "Most accounts say it paid $35,000.",
+        "source":  "https://ultimateclassicrock.com/elvis-presley-leaves-sun-records/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-023",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which English weekday is named after the Roman god Saturn?",
+        "options":  [
+                        "Saturday",
+                        "Tuesday",
+                        "Thursday",
+                        "Friday"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the only weekday that kept its Roman name.",
+        "source":  "https://www.merriam-webster.com/wordplay/etymologies-for-every-day-of-the-week",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "k28-024",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which Norse god gave his name to Thursday?",
+        "options":  [
+                        "Thor",
+                        "Odin",
+                        "Tyr",
+                        "Loki"
+                    ],
+        "answer":  0,
+        "explanation":  "He was matched with the Roman god Jupiter.",
+        "source":  "https://www.history.com/articles/norse-god-weekday-names",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which Joseph Conrad novella inspired Apocalypse Now?",
+        "options":  [
+                        "Heart of Darkness",
+                        "Lord Jim",
+                        "Nostromo",
+                        "The Secret Agent"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1899.",
+        "source":  "https://www.mentalfloss.com/article/68031/17-fascinating-facts-about-apocalypse-now",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Where was most of Apocalypse Now filmed?",
+        "options":  [
+                        "The Philippines",
+                        "Vietnam",
+                        "Thailand",
+                        "Hawaii"
+                    ],
+        "answer":  0,
+        "explanation":  "Production was troubled by typhoons and Martin Sheen\u0027s heart attack.",
+        "source":  "https://catalog.afi.com/Film/67464-Apocalypse-Now",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed ClÃ©o from 5 to 7?",
+        "options":  [
+                        "AgnÃ¨s Varda",
+                        "Jean-Luc Godard",
+                        "FranÃ§ois Truffaut",
+                        "Ã‰ric Rohmer"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a French New Wave film.",
+        "source":  "https://www.criterion.com/films/244-cleo-from-5-to-7",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "What is ClÃ©o waiting to hear in the film?",
+        "options":  [
+                        "The result of a biopsy",
+                        "A job offer",
+                        "A verdict in court",
+                        "News from a lover abroad"
+                    ],
+        "answer":  0,
+        "explanation":  "The film unfolds in more or less real time.",
+        "source":  "https://www.criterion.com/current/posts/87-cio-from-5-to-7",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Still Walking?",
+        "options":  [
+                        "Hirokazu Kore-eda",
+                        "Akira Kurosawa",
+                        "Yasujiro Ozu",
+                        "Takeshi Kitano"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2008.",
+        "source":  "https://www.screendaily.com/story.aspx?storyCode=4040740",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which actress played the mother in Still Walking?",
+        "options":  [
+                        "Kirin Kiki",
+                        "Machiko Kyo",
+                        "Setsuko Hara",
+                        "Rinko Kikuchi"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a frequent collaborator of the director.",
+        "source":  "https://bfi.org.uk/distribution/node/3355",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which actress played the lead in Kahaani?",
+        "options":  [
+                        "Vidya Balan",
+                        "Deepika Padukone",
+                        "Priyanka Chopra",
+                        "Kajol"
+                    ],
+        "answer":  0,
+        "explanation":  "She plays Vidya Bagchi.",
+        "source":  "https://en.wikipedia.org/wiki/Kahaani",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "In which Indian city is Kahaani set?",
+        "options":  [
+                        "Kolkata",
+                        "Mumbai",
+                        "Delhi",
+                        "Chennai"
+                    ],
+        "answer":  0,
+        "explanation":  "The story takes place during Durga Puja.",
+        "source":  "https://www.dawn.com/news/704580/movie-review-kahaani",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "In what language is A Girl Walks Home Alone at Night?",
+        "options":  [
+                        "Persian",
+                        "Arabic",
+                        "Turkish",
+                        "Hebrew"
+                    ],
+        "answer":  0,
+        "explanation":  "It was filmed in California.",
+        "source":  "https://en.wikipedia.org/wiki/A_Girl_Walks_Home_Alone_at_Night",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What is the name of the fictional town in A Girl Walks Home Alone at Night?",
+        "options":  [
+                        "Bad City",
+                        "Dark Town",
+                        "Night Harbour",
+                        "Shadow Valley"
+                    ],
+        "answer":  0,
+        "explanation":  "It is described as an Iranian ghost town.",
+        "source":  "https://www.sundance.org/blogs/inspired-by-ana-lily-amirpour-on-the-influences-behind-a-girl-walks-home-alone-at-night-3/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which country is Memories of Underdevelopment set?",
+        "options":  [
+                        "Cuba",
+                        "Mexico",
+                        "Argentina",
+                        "Chile"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made in 1968.",
+        "source":  "https://en.wikipedia.org/wiki/Memories_of_Underdevelopment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Who directed Memories of Underdevelopment?",
+        "options":  [
+                        "TomÃ¡s GutiÃ©rrez Alea",
+                        "Glauber Rocha",
+                        "Luis BuÃ±uel",
+                        "Fernando Solanas"
+                    ],
+        "answer":  0,
+        "explanation":  "The Criterion Collection calls it the most renowned work in the history of Cuban cinema.",
+        "source":  "https://www.criterion.com/films/29220-memories-of-underdevelopment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which actor played Frasier Crane in Frasier?",
+        "options":  [
+                        "Kelsey Grammer",
+                        "Ted Danson",
+                        "John Ratzenberger",
+                        "Jerry Seinfeld"
+                    ],
+        "answer":  0,
+        "explanation":  "He first played the character in Cheers.",
+        "source":  "https://www.ebsco.com/research-starters/arts-and-entertainment/frasier-tv-series",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which city is Frasier set?",
+        "options":  [
+                        "Seattle",
+                        "Boston",
+                        "Chicago",
+                        "Portland"
+                    ],
+        "answer":  0,
+        "explanation":  "The character moved there after Cheers.",
+        "source":  "https://www.ebsco.com/research-starters/history/frasier-dominates-television-comedy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-015",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed The Triplets of Belleville?",
+        "options":  [
+                        "Sylvain Chomet",
+                        "Hayao Miyazaki",
+                        "Michel Ocelot",
+                        "Nick Park"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first feature film.",
+        "source":  "https://www.thecanadianencyclopedia.ca/article/les-triplettes-de-belleville",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-016",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which film won the Best Animated Feature Oscar over The Triplets of Belleville in 2004?",
+        "options":  [
+                        "Finding Nemo",
+                        "Brother Bear",
+                        "Spirited Away",
+                        "Shrek 2"
+                    ],
+        "answer":  0,
+        "explanation":  "The film was also nominated for Best Original Song.",
+        "source":  "https://oscars.org/oscars/ceremonies/2004",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed Baldur\u0027s Gate 3?",
+        "options":  [
+                        "Larian Studios",
+                        "BioWare",
+                        "Obsidian",
+                        "CD Projekt Red"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Belgian studio.",
+        "source":  "https://techradar.com/gaming/gaming-news/baldurs-gate-3-wins-game-of-the-year-at-the-game-awards-2023",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which tabletop game\u0027s rules is Baldur\u0027s Gate 3 based on?",
+        "options":  [
+                        "Dungeons and Dragons",
+                        "Warhammer",
+                        "Pathfinder",
+                        "Magic: The Gathering"
+                    ],
+        "answer":  0,
+        "explanation":  "It won Game of the Year at The Game Awards 2023.",
+        "source":  "https://www.pcgamer.com/baldurs-gate-3-game-awards-goty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Frankenstein?",
+        "options":  [
+                        "Mary Shelley",
+                        "Jane Austen",
+                        "Emily BrontÃ«",
+                        "Bram Stoker"
+                    ],
+        "answer":  0,
+        "explanation":  "She began it when she was eighteen.",
+        "source":  "https://www.nlm.nih.gov/frankenstein/exhibition1.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In what year was the first edition of Frankenstein published, anonymously?",
+        "options":  [
+                        "1818",
+                        "1797",
+                        "1831",
+                        "1847"
+                    ],
+        "answer":  0,
+        "explanation":  "It had a preface by Percy Shelley.",
+        "source":  "https://www.press.uchicago.edu/ucp/books/book/chicago/F/bo3638999.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-021",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which E Street Band album, released in 1975, includes Thunder Road?",
+        "options":  [
+                        "Born to Run",
+                        "Nebraska",
+                        "Darkness on the Edge of Town",
+                        "The River"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out on 25 August 1975.",
+        "source":  "https://www.history.com/this-day-in-history/October-11/bruce-springsteen-scores-his-first-pop-hit-with-born-to-run",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-022",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which two magazines put Bruce Springsteen on their covers in the same week in October 1975?",
+        "options":  [
+                        "Time and Newsweek",
+                        "Life and Look",
+                        "Rolling Stone and Spin",
+                        "Vogue and Esquire"
+                    ],
+        "answer":  0,
+        "explanation":  "He was reportedly the first rock star to do so.",
+        "source":  "https://ultimateclassicrock.com/bruce-springsteen-time-newsweek",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Which author wrote the novel on which Les MisÃ©rables is based?",
+        "options":  [
+                        "Victor Hugo",
+                        "Alexandre Dumas",
+                        "HonorÃ© de Balzac",
+                        "Gustave Flaubert"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1862.",
+        "source":  "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
+    },
+    {
+        "id":  "e28-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In which year did the English-language Les MisÃ©rables open in London?",
+        "options":  [
+                        "1985",
+                        "1980",
+                        "1992",
+                        "2003"
+                    ],
+        "answer":  0,
+        "explanation":  "It has run in the West End for decades.",
+        "source":  "https://theconversation.com/les-miserables-at-30-breaking-hearts-and-records-48535",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  28
     }
 ]
