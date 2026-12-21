@@ -99,7 +99,7 @@
   function applyWallpaper() {
     let w = null;
     try { w = localStorage.getItem(WALL_KEY); } catch (e) {}
-    document.documentElement.style.setProperty('--wall', w ? 'url("' + w + '")' : 'none');
+    if (w) document.documentElement.style.setProperty('--wall', 'url("' + w + '")'); else document.documentElement.style.removeProperty('--wall');
     document.documentElement.classList.toggle('has-wall', !!w);
   }
   function setWallpaperFromFile(file, done) {

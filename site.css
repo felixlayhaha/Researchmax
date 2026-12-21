@@ -1,10 +1,9 @@
 :root { --paper:#fffdf8; --ink:#2a2622; --muted:#7a7268; }
 * { box-sizing:border-box; }
 html { background:#17141a; }
-body { margin:0; min-height:100vh; font-family:system-ui,sans-serif; color:#f4efe6;
-  background:linear-gradient(160deg,#1d1a2b 0%,#2b2140 45%,#3a2a4e 100%) fixed; }
+body { margin:0; min-height:100vh; font-family:system-ui,sans-serif; color:#f4efe6; background:transparent; }
 /* wallpaper layer: the couple's own image, with a soft dark veil so text stays readable */
-body::before { content:''; position:fixed; inset:0; z-index:-2; background:var(--wall, none) center / cover no-repeat; }
+body::before { content:''; position:fixed; inset:0; z-index:-2; background:var(--wall, linear-gradient(160deg,#1d1a2b 0%,#2b2140 45%,#3a2a4e 100%)) center / cover no-repeat; }
 body::after  { content:''; position:fixed; inset:0; z-index:-1; background:rgba(15,12,22,0); pointer-events:none; }
 .has-wall body::after { background:linear-gradient(rgba(15,12,22,.25), rgba(15,12,22,.45)); }
 
