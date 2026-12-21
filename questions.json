@@ -5204,5 +5204,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  7
+    },
+    {
+        "id":  "k8-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which Roman writer\u0027s letters to Tacitus describe the eruption of Vesuvius that he witnessed as a teenager?",
+        "options":  [
+                        "Pliny the Elder",
+                        "Pliny the Younger",
+                        "Seneca",
+                        "Suetonius"
+                    ],
+        "answer":  1,
+        "explanation":  "Pliny the Younger wrote two letters to the historian Tacitus. His uncle, Pliny the Elder, died during the eruption.",
+        "source":  "https://en.wikipedia.org/wiki/Pliny_the_Younger",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "How were the famous plaster casts of Pompeii\u0027s victims made?",
+        "options":  [
+                        "By pouring plaster into hollows left in the hardened ash",
+                        "By carving the bodies from stone",
+                        "By pressing wet clay onto the bodies",
+                        "By photographing the bodies"
+                    ],
+        "answer":  0,
+        "explanation":  "The ash hardened around the bodies, which decayed and left hollows. Giuseppe Fiorelli had the idea of filling them with liquid plaster in the 1860s.",
+        "source":  "https://en.wikipedia.org/wiki/Giuseppe_Fiorelli",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "L\u0027Anse aux Meadows, the confirmed Norse site in North America, is on which island?",
+        "options":  [
+                        "Greenland",
+                        "Baffin Island",
+                        "Newfoundland",
+                        "Cape Breton Island"
+                    ],
+        "answer":  2,
+        "explanation":  "It lies near the northern tip of Newfoundland in Canada, and was found by Helge and Anne Stine Ingstad in 1960.",
+        "source":  "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  3,
+        "question":  "A 2021 tree-ring study dated Norse wood-cutting at L\u0027Anse aux Meadows to which year?",
+        "options":  [
+                        "1000",
+                        "1021",
+                        "1066",
+                        "1100"
+                    ],
+        "answer":  1,
+        "explanation":  "A cosmic-ray spike in 993 CE shows in tree rings, and counting outward from it gave 1021 as the year the wood was cut.",
+        "source":  "https://www.nature.com/articles/s41586-021-03972-8",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What did the United States call its naval blockade of Cuba in October 1962?",
+        "options":  [
+                        "An embargo",
+                        "A cordon",
+                        "A sanction",
+                        "A quarantine"
+                    ],
+        "answer":  3,
+        "explanation":  "Under international law a blockade is an act of war, so Kennedy\u0027s government called it a quarantine.",
+        "source":  "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  3,
+        "question":  "In the secret deal that helped end the Cuban Missile Crisis, the US agreed to remove its Jupiter missiles from which country?",
+        "options":  [
+                        "West Germany",
+                        "Turkey",
+                        "Japan",
+                        "Norway"
+                    ],
+        "answer":  1,
+        "explanation":  "Robert Kennedy privately promised the Soviet ambassador that the Jupiters in Turkey would be removed. The deal stayed secret for about twenty-five years.",
+        "source":  "https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "About how far below sea level is the Dead Sea shore, the lowest land elevation on Earth?",
+        "options":  [
+                        "About 43 metres",
+                        "About 130 metres",
+                        "About 430 metres",
+                        "About 1,000 metres"
+                    ],
+        "answer":  2,
+        "explanation":  "It is roughly 430 metres below sea level, and the lake is falling further each year.",
+        "source":  "https://en.wikipedia.org/wiki/Dead_Sea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Roughly how much is the Dead Sea\u0027s surface dropping each year in recent decades?",
+        "options":  [
+                        "About a centimetre",
+                        "About ten centimetres",
+                        "About a metre",
+                        "About ten metres"
+                    ],
+        "answer":  2,
+        "explanation":  "Sources give figures from around 0.7 to 1.2 metres a year, mainly because the water that would flow in is diverted.",
+        "source":  "https://www.npr.org/sections/pictureshow/2022/12/11/1139524126/photos-dead-sea-water-level-dropping-sinkholes-erosion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which scientist chaired the committee that chose the contents of the Voyager Golden Record?",
+        "options":  [
+                        "Stephen Hawking",
+                        "Carl Sagan",
+                        "Isaac Asimov",
+                        "Arthur C. Clarke"
+                    ],
+        "answer":  1,
+        "explanation":  "Carl Sagan of Cornell University chaired the NASA committee, which also included Ann Druyan and Frank Drake.",
+        "source":  "https://en.wikipedia.org/wiki/Voyager_Golden_Record",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which rock and roll song was included on the Voyager Golden Record?",
+        "options":  [
+                        "Hound Dog",
+                        "Rock Around the Clock",
+                        "Johnny B. Goode",
+                        "Heartbreak Hotel"
+                    ],
+        "answer":  2,
+        "explanation":  "Chuck Berry\u0027s \u0027Johnny B. Goode\u0027 was included, reportedly after some persuasion of Sagan.",
+        "source":  "https://en.wikipedia.org/wiki/Contents_of_the_Voyager_Golden_Record",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Where did Alexander Fleming notice a mould killing bacteria in 1928?",
+        "options":  [
+                        "St Mary\u0027s Hospital, London",
+                        "The Pasteur Institute, Paris",
+                        "Johns Hopkins University",
+                        "Oxford University"
+                    ],
+        "answer":  0,
+        "explanation":  "Fleming was working at St Mary\u0027s Hospital in London. The Oxford team led by Florey later turned penicillin into a usable drug.",
+        "source":  "https://en.wikipedia.org/wiki/Discovery_of_penicillin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Fleming shared the 1945 Nobel Prize in Physiology or Medicine with which two scientists?",
+        "options":  [
+                        "Louis Pasteur and Robert Koch",
+                        "Jonas Salk and Albert Sabin",
+                        "Howard Florey and Ernst Chain",
+                        "Norman Heatley and Selman Waksman"
+                    ],
+        "answer":  2,
+        "explanation":  "Florey and Chain led the Oxford team that purified penicillin and tested it. Heatley, who contributed greatly, was not a laureate.",
+        "source":  "https://www.nobelprize.org/prizes/medicine/1945/summary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "In the honeybee waggle dance, what does the length of the waggle run mainly signal?",
+        "options":  [
+                        "The type of flower",
+                        "The distance to the food",
+                        "The time of day",
+                        "Whether there is danger"
+                    ],
+        "answer":  1,
+        "explanation":  "The longer the waggle, the farther away the food. The angle of the run shows the direction relative to the sun.",
+        "source":  "https://en.wikipedia.org/wiki/Waggle_dance",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which scientist decoded the waggle dance and shared a Nobel Prize in 1973 for animal behaviour work?",
+        "options":  [
+                        "Konrad Lorenz",
+                        "Karl von Frisch",
+                        "Jane Goodall",
+                        "Charles Darwin"
+                    ],
+        "answer":  1,
+        "explanation":  "Von Frisch shared the 1973 Nobel Prize in Physiology or Medicine with Konrad Lorenz and Nikolaas Tinbergen.",
+        "source":  "https://www.nobelprize.org/prizes/medicine/1973/summary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which pair at the University of Illinois announced a computer-assisted proof of the four colour theorem in 1976?",
+        "options":  [
+                        "Kenneth Appel and Wolfgang Haken",
+                        "Andrew Wiles and Richard Taylor",
+                        "Paul Erdos and Ronald Graham",
+                        "Georges Gonthier and Neil Robertson"
+                    ],
+        "answer":  0,
+        "explanation":  "Appel and Haken checked nearly two thousand configurations by computer. Gonthier later produced a fully formal, machine-checked proof.",
+        "source":  "https://en.wikipedia.org/wiki/Four_color_theorem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Why was the 1976 proof of the four colour theorem controversial?",
+        "options":  [
+                        "It was found to be completely wrong",
+                        "It relied on a computer checking cases no human could verify by hand",
+                        "It was written by a non-mathematician",
+                        "It had no connection to maps"
+                    ],
+        "answer":  1,
+        "explanation":  "Many mathematicians were uncomfortable with a proof that could not be checked by a person, though it has since been confirmed.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/HistTopics/The_four_colour_theorem/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which country\u0027s mathematicians first broke the German Enigma cipher, in 1932?",
+        "options":  [
+                        "Britain",
+                        "France",
+                        "Poland",
+                        "The United States"
+                    ],
+        "answer":  2,
+        "explanation":  "Marian Rejewski and his Polish colleagues broke it in 1932, and passed their methods to Britain and France in 1939.",
+        "source":  "https://en.wikipedia.org/wiki/Marian_Rejewski",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "Which feature of the Enigma meant that no letter could ever be encrypted as itself?",
+        "options":  [
+                        "The plugboard",
+                        "The reflector",
+                        "The lamp board",
+                        "The keyboard"
+                    ],
+        "answer":  1,
+        "explanation":  "The reflector sent the current back through the rotors, which made the machine reversible but also ruled out a letter mapping to itself, a weakness codebreakers used.",
+        "source":  "https://en.wikipedia.org/wiki/Enigma_machine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "The first container ship voyage in 1956, by the Ideal X, sailed from Newark to which port?",
+        "options":  [
+                        "Miami",
+                        "New Orleans",
+                        "Houston",
+                        "Savannah"
+                    ],
+        "answer":  2,
+        "explanation":  "The Ideal X, a converted tanker, carried 58 containers from Newark, New Jersey, to Houston, Texas.",
+        "source":  "https://en.wikipedia.org/wiki/Malcom_McLean",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which American trucking entrepreneur is credited with pioneering container shipping?",
+        "options":  [
+                        "Henry Ford",
+                        "Cornelius Vanderbilt",
+                        "Malcolm McLean",
+                        "Sam Walton"
+                    ],
+        "answer":  2,
+        "explanation":  "Malcolm McLean converted tankers to carry truck-sized metal boxes, and changed global trade.",
+        "source":  "https://en.wikipedia.org/wiki/Malcom_McLean",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year did New Zealand give women the right to vote in national elections?",
+        "options":  [
+                        "1869",
+                        "1893",
+                        "1918",
+                        "1920"
+                    ],
+        "answer":  1,
+        "explanation":  "The Electoral Act was signed on 19 September 1893, making New Zealand the first self-governing country to give all adult women the vote.",
+        "source":  "https://nzhistory.govt.nz/politics/womens-suffrage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which woman is the best-known leader of New Zealand\u0027s suffrage campaign?",
+        "options":  [
+                        "Emmeline Pankhurst",
+                        "Susan B. Anthony",
+                        "Millicent Fawcett",
+                        "Kate Sheppard"
+                    ],
+        "answer":  3,
+        "explanation":  "Kate Sheppard of Christchurch led the campaign, which gathered a petition with nearly 32,000 signatures in 1893.",
+        "source":  "https://nzhistory.govt.nz/people/kate-sheppard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "A 1995 bank robber who thought lemon juice would make him invisible helped inspire which psychology idea?",
+        "options":  [
+                        "The Dunning-Kruger effect",
+                        "The bystander effect",
+                        "The Milgram obedience study",
+                        "The Stanford prison experiment"
+                    ],
+        "answer":  0,
+        "explanation":  "David Dunning read about McArthur Wheeler and, with Justin Kruger, studied why people who lack skill often cannot see it.",
+        "source":  "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "k8-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "What is a main criticism of the original Dunning-Kruger findings?",
+        "options":  [
+                        "The data were fabricated",
+                        "Much of the pattern may come from statistical effects such as regression to the mean",
+                        "The study used only children",
+                        "It has never been discussed by other researchers"
+                    ],
+        "answer":  1,
+        "explanation":  "Critics argue that noisy self-estimates plus a better-than-average tendency can produce a similar pattern, so the effect may be smaller than the legend suggests.",
+        "source":  "https://www.scientificamerican.com/article/the-dunning-kruger-effect-isnt-what-you-think-it-is/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What was the nickname given to the mechanical shark in the making of Jaws?",
+        "options":  [
+                        "Larry",
+                        "Bruce",
+                        "Chum",
+                        "Sammy"
+                    ],
+        "answer":  1,
+        "explanation":  "The three mechanical sharks were nicknamed Bruce, reportedly after Spielberg\u0027s lawyer, and kept breaking down in salt water.",
+        "source":  "https://en.wikipedia.org/wiki/Jaws_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which composer wrote the famous two-note theme for Jaws?",
+        "options":  [
+                        "Ennio Morricone",
+                        "Jerry Goldsmith",
+                        "Hans Zimmer",
+                        "John Williams"
+                    ],
+        "answer":  3,
+        "explanation":  "John Williams\u0027s score won an Oscar, and the simple theme suggested the shark when it could not be shown.",
+        "source":  "https://en.wikipedia.org/wiki/Jaws_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "In Bicycle Thieves, Antonio Ricci needs a bicycle for which job?",
+        "options":  [
+                        "Delivering bread",
+                        "Pasting up advertising posters",
+                        "Delivering post",
+                        "Working as a courier"
+                    ],
+        "answer":  1,
+        "explanation":  "He gets a job pasting up posters, which requires a bicycle, and then the bicycle is stolen on his first day.",
+        "source":  "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed Bicycle Thieves (1948)?",
+        "options":  [
+                        "Roberto Rossellini",
+                        "Federico Fellini",
+                        "Luchino Visconti",
+                        "Vittorio De Sica"
+                    ],
+        "answer":  3,
+        "explanation":  "De Sica directed it using real Roman locations and mainly non-professional actors, in the style of Italian neorealism.",
+        "source":  "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Seven Samurai (1954)?",
+        "options":  [
+                        "Yasujiro Ozu",
+                        "Kenji Mizoguchi",
+                        "Akira Kurosawa",
+                        "Takeshi Kitano"
+                    ],
+        "answer":  2,
+        "explanation":  "Akira Kurosawa directed it, with Toshiro Mifune and Takashi Shimura among the leads.",
+        "source":  "https://en.wikipedia.org/wiki/Seven_Samurai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which 1960 American Western is a remake of Seven Samurai?",
+        "options":  [
+                        "High Noon",
+                        "The Magnificent Seven",
+                        "Shane",
+                        "The Searchers"
+                    ],
+        "answer":  1,
+        "explanation":  "The Magnificent Seven moved the story to the American West, with gunfighters hired to protect a Mexican village.",
+        "source":  "https://en.wikipedia.org/wiki/The_Magnificent_Seven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "The Lunchbox is built around which Mumbai institution?",
+        "options":  [
+                        "Rickshaw drivers",
+                        "Street vendors",
+                        "Taxi unions",
+                        "Dabbawalas who deliver lunches"
+                    ],
+        "answer":  3,
+        "explanation":  "The dabbawalas carry home-cooked lunch boxes to office workers, and a rare mistake starts the story.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lunchbox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which actor plays the widower Saajan in The Lunchbox?",
+        "options":  [
+                        "Shah Rukh Khan",
+                        "Irrfan Khan",
+                        "Aamir Khan",
+                        "Amitabh Bachchan"
+                    ],
+        "answer":  1,
+        "explanation":  "Irrfan Khan played Saajan, opposite Nimrat Kaur as Ila.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lunchbox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed the Lebanese film Capernaum (2018)?",
+        "options":  [
+                        "Asghar Farhadi",
+                        "Elia Suleiman",
+                        "Hany Abu-Assad",
+                        "Nadine Labaki"
+                    ],
+        "answer":  3,
+        "explanation":  "Nadine Labaki directed it. It won the Jury Prize at Cannes and was nominated for an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Capernaum_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "In Capernaum, what is the boy Zain suing his parents for?",
+        "options":  [
+                        "For giving him life",
+                        "For selling his sister",
+                        "For stealing his money",
+                        "For leaving him at school"
+                    ],
+        "answer":  0,
+        "explanation":  "The film opens in a courtroom, where the boy sues his parents because they brought him into a life of poverty.",
+        "source":  "https://en.wikipedia.org/wiki/Capernaum_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Who directed Black Girl (La Noire de...) in 1966?",
+        "options":  [
+                        "Youssef Chahine",
+                        "Souleymane Cisse",
+                        "Med Hondo",
+                        "Ousmane Sembene"
+                    ],
+        "answer":  3,
+        "explanation":  "Ousmane Sembene, a Senegalese writer and filmmaker, directed it, and it is widely seen as a starting point of African cinema.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  3,
+        "question":  "In Black Girl, Diouana moves from Dakar to which French town?",
+        "options":  [
+                        "Paris",
+                        "Antibes",
+                        "Marseille",
+                        "Lyon"
+                    ],
+        "answer":  1,
+        "explanation":  "Her employers take her to Antibes on the Riviera, where she is isolated in their flat.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What was Walter White\u0027s job before he began making methamphetamine in Breaking Bad?",
+        "options":  [
+                        "Police officer",
+                        "High school chemistry teacher",
+                        "Pharmacist",
+                        "Car mechanic"
+                    ],
+        "answer":  1,
+        "explanation":  "Walter White was an underpaid high school chemistry teacher who turned to crime after a cancer diagnosis.",
+        "source":  "https://en.wikipedia.org/wiki/Breaking_Bad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which US city is Breaking Bad set?",
+        "options":  [
+                        "Phoenix",
+                        "Denver",
+                        "El Paso",
+                        "Albuquerque"
+                    ],
+        "answer":  3,
+        "explanation":  "It is set and filmed in and around Albuquerque, New Mexico.",
+        "source":  "https://en.wikipedia.org/wiki/Breaking_Bad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Which animation studio made Princess Mononoke?",
+        "options":  [
+                        "Studio Ghibli",
+                        "Toei Animation",
+                        "Madhouse",
+                        "Gainax"
+                    ],
+        "answer":  0,
+        "explanation":  "Hayao Miyazaki directed it at Studio Ghibli in 1997.",
+        "source":  "https://en.wikipedia.org/wiki/Princess_Mononoke",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "What is the name of the young prince who carries a curse in Princess Mononoke?",
+        "options":  [
+                        "Haku",
+                        "Sosuke",
+                        "Ashitaka",
+                        "Kaneda"
+                    ],
+        "answer":  2,
+        "explanation":  "Ashitaka is cursed by a boar god turned demon, and travels west to find the cause.",
+        "source":  "https://en.wikipedia.org/wiki/Princess_Mononoke",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is the name of the robot that WALL-E falls in love with?",
+        "options":  [
+                        "AVA",
+                        "EDI",
+                        "GLaDOS",
+                        "EVE"
+                    ],
+        "answer":  3,
+        "explanation":  "EVE is a sleek white probe robot sent to search for plant life on Earth.",
+        "source":  "https://en.wikipedia.org/wiki/WALL-E",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What is WALL-E\u0027s job on the abandoned Earth?",
+        "options":  [
+                        "Planting trees",
+                        "Compacting and stacking rubbish",
+                        "Repairing spaceships",
+                        "Guarding the city"
+                    ],
+        "answer":  1,
+        "explanation":  "WALL-E is a trash-compacting robot, and the last working one of its kind.",
+        "source":  "https://en.wikipedia.org/wiki/WALL-E",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "In Hades, the hero Zagreus is trying to escape from the realm of which god?",
+        "options":  [
+                        "Zeus",
+                        "Poseidon",
+                        "Hades",
+                        "Ares"
+                    ],
+        "answer":  2,
+        "explanation":  "Zagreus is the son of Hades and tries again and again to escape the Underworld.",
+        "source":  "https://en.wikipedia.org/wiki/Hades_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  3,
+        "question":  "Hades became the first video game to win which award?",
+        "options":  [
+                        "The Pulitzer Prize",
+                        "The Hugo Award",
+                        "The Booker Prize",
+                        "The Eisner Award"
+                    ],
+        "answer":  1,
+        "explanation":  "Hades won a Hugo Award, an honour usually given to science fiction and fantasy writing.",
+        "source":  "https://en.wikipedia.org/wiki/Hades_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who narrates To Kill a Mockingbird?",
+        "options":  [
+                        "Atticus Finch",
+                        "Dill",
+                        "Scout Finch",
+                        "Boo Radley"
+                    ],
+        "answer":  2,
+        "explanation":  "Scout Finch, a young girl in Maycomb, Alabama, tells the story of her father defending Tom Robinson.",
+        "source":  "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which actor won the Best Actor Oscar for playing Atticus Finch in the 1962 film?",
+        "options":  [
+                        "Henry Fonda",
+                        "James Stewart",
+                        "Gregory Peck",
+                        "Cary Grant"
+                    ],
+        "answer":  2,
+        "explanation":  "Gregory Peck won for his performance in the film directed by Robert Mulligan.",
+        "source":  "https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-023",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Akira is set in which rebuilt city?",
+        "options":  [
+                        "Neo-Tokyo",
+                        "Neo-Osaka",
+                        "Mega City One",
+                        "Night City"
+                    ],
+        "answer":  0,
+        "explanation":  "Neo-Tokyo was rebuilt after a mysterious explosion destroyed old Tokyo.",
+        "source":  "https://en.wikipedia.org/wiki/Akira_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
+    },
+    {
+        "id":  "e8-024",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Who created the Akira manga and directed the 1988 film?",
+        "options":  [
+                        "Osamu Tezuka",
+                        "Hayao Miyazaki",
+                        "Masamune Shirow",
+                        "Katsuhiro Otomo"
+                    ],
+        "answer":  3,
+        "explanation":  "Katsuhiro Otomo drew the manga from 1982 to 1990 and directed the animated film in 1988.",
+        "source":  "https://en.wikipedia.org/wiki/Katsuhiro_Otomo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  8
     }
 ]

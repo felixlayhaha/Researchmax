@@ -1003,5 +1003,185 @@
         "start":  "Read it aloud, taking turns with the pages. If you can read some French, try the original.",
         "together":  "After reading, each say which of the planets you think describes someone you know, and do not say who.",
         "ask":  "Which of the book\u0027s lessons do you think is hardest to live by?"
+    },
+    {
+        "id":  "ent-pick-064",
+        "theme":  "e1",
+        "title":  "Jaws",
+        "medium":  "Film · USA · 1975",
+        "hook":  "A small island town faces a huge shark, and a mayor who wants the beaches to stay open.",
+        "body":  [
+                     "*Jaws* was directed by Steven Spielberg, who was still in his twenties, from the 1974 novel by Peter Benchley. Police chief Martin Brody (Roy Scheider) has just moved to the island of Amity, where a great white shark begins killing swimmers. The mayor refuses to close the beaches in the summer season, so Brody teams up with a young oceanographer (Richard Dreyfuss) and a gruff fisherman, Quint (Robert Shaw), to hunt it.",
+                     "The film was shot at sea off Martha\u0027s Vineyard, which proved famously difficult. The three mechanical sharks, nicknamed Bruce, kept breaking down in salt water. Spielberg was forced to hide the shark and show it only in glimpses, with the menace suggested by John Williams\u0027s two-note theme, a score that won an Oscar. He has said that if the shark had worked, the film might not have been as good.",
+                     "Released in June 1975, it became the highest-grossing film made up to that time, and is often called the first summer blockbuster. It won three Oscars. It is also funny and warm in its middle, with three men on a boat trading stories and scars, which is why it holds up even for people who know exactly where the shark is going to appear."
+                 ],
+        "start":  "It is on most rental and streaming services. It is scary but not gory by modern standards, and many of the best scenes are quiet ones.",
+        "together":  "Count how long the shark is actually on screen before the first big reveal, and guess in advance when it will appear.",
+        "ask":  "Is what you cannot see scarier than what you can?"
+    },
+    {
+        "id":  "ent-pick-065",
+        "theme":  "e2",
+        "title":  "Bicycle Thieves",
+        "medium":  "Film · Italy · 1948",
+        "hook":  "In poor postwar Rome, a man finally gets a job that needs a bicycle, and then the bicycle is stolen.",
+        "body":  [
+                     "*Bicycle Thieves* (Italian: *Ladri di biciclette*) was directed by Vittorio De Sica, with a script by Cesare Zavattini, and was based on a novel by Luigi Bartolini. Antonio Ricci, an unemployed father in Rome, finally gets a job pasting up posters, which requires a bicycle. His wife pawns the family\u0027s bed sheets to get his out of the pawnshop. On his first day, someone steals it. Without it he will lose the job, so he and his young son Bruno spend a day searching the city.",
+                     "Its power comes from simplicity. De Sica filmed on real Roman streets and used mainly non-professional actors: Lamberto Maggiorani, who played Antonio, was a factory worker. There is little music, and many scenes are just two people walking and looking.",
+                     "It is a landmark of Italian neorealism, the style that came out of postwar Italy, which favoured ordinary people and real locations over studios and stars. It topped the first Sight and Sound critics\u0027 poll of the greatest films in 1952, and the Academy gave it a special award for best foreign film. The English title was once *The Bicycle Thief*, singular, but the Italian is plural, and the ending shows why."
+                 ],
+        "start":  "Italian with subtitles, about 90 minutes. Restored editions are widely available to rent or stream.",
+        "together":  "Watch how the film uses the city: every street, bridge and market is a place where the search could go wrong.",
+        "ask":  "What would you have done in Antonio\u0027s last moments, and could you forgive him?"
+    },
+    {
+        "id":  "ent-pick-066",
+        "theme":  "e3",
+        "title":  "Seven Samurai",
+        "medium":  "Film · Japan · 1954",
+        "hook":  "A poor farming village hires seven masterless samurai to defend it from bandits.",
+        "body":  [
+                     "Akira Kurosawa\u0027s *Seven Samurai* is set in sixteenth-century Japan. A village learns that bandits will return after the harvest, so the farmers go to town to find samurai to protect them. They cannot offer money, only food. Kambei (Takashi Shimura), a calm veteran, takes the job and gathers six others, including the boisterous Kikuchiyo (Toshiro Mifune), who is not really a samurai at all.",
+                     "It runs about three and a half hours, but it moves quickly: the first half assembles the team, and the second prepares for the battle and fights it. The final fight, in rain and mud, is one of the most imitated sequences in cinema. The film won a Silver Lion at the Venice Film Festival in 1954 and was remade as the Western *The Magnificent Seven* in 1960. Its structure, in which a team of specialists is gathered for a mission, has been copied in countless films since, even in an animated film about ants.",
+                     "What lifts it beyond the action is the people: farmers who are not simply victims, samurai who are not simply heroes, and a closing line that is surprisingly bitter."
+                 ],
+        "start":  "Japanese with subtitles, about 207 minutes. There is a natural intermission, so it is easy to watch in two sittings.",
+        "together":  "Pick your favourite of the seven as soon as they are introduced, and see who you each end up caring about most.",
+        "ask":  "Which of the seven would you hire, and why?"
+    },
+    {
+        "id":  "ent-pick-067",
+        "theme":  "e4",
+        "title":  "The Lunchbox",
+        "medium":  "Film · India · 2013",
+        "hook":  "A mistaken lunch delivery in Mumbai starts a correspondence between two lonely people.",
+        "body":  [
+                     "*The Lunchbox*, written and directed by Ritesh Batra, is set in Mumbai, where a famous network of delivery men, the dabbawalas, carries home-cooked lunches from homes to office workers and is known for rarely making mistakes. Ila (Nimrat Kaur), a neglected housewife, cooks an elaborate lunch hoping to win back her husband\u0027s attention. By mistake, the box goes to Saajan (Irrfan Khan), a widower and accountant close to retirement, who eats it and loves it.",
+                     "Ila starts to send notes in the box, and Saajan replies. Over weeks the two lonely strangers become close through short, honest letters, with a cheerful trainee (Nawazuddin Siddiqui) providing comic relief on the side. Batra began by researching a documentary about the dabbawalas, and found a story in it.",
+                     "It is a quiet film about food, loneliness and the chance of connection, and the food is lovingly filmed. It was shown at the Cannes Film Festival in 2013, where it won the Viewers\u0027 Choice award in the Critics\u0027 Week section, and became a hit in India and abroad. Irrfan Khan, who died in 2020, gives a wonderfully subtle performance."
+                 ],
+        "start":  "Hindi and English with subtitles, about 105 minutes. Eat before or during; you will want to.",
+        "together":  "Cook something Indian from scratch and eat it while you watch.",
+        "ask":  "Have you ever found it easier to be honest in writing than in person?"
+    },
+    {
+        "id":  "ent-pick-068",
+        "theme":  "e5",
+        "title":  "Capernaum",
+        "medium":  "Film · Lebanon · 2018",
+        "hook":  "A twelve-year-old boy takes his parents to court for giving birth to him.",
+        "body":  [
+                     "*Capernaum* (Arabic: *Capharnaum*), directed by Nadine Labaki, opens in a Beirut courtroom where a boy named Zain, played by Zain Al Rafeea, is suing his parents. Asked why, he says it is because they gave him life. The film then goes back to show how a child ended up in that courtroom.",
+                     "Zain lives in a crowded slum, among children who work instead of going to school, and whose births were never registered. He leaves home after his parents marry off his young sister, and ends up looking after the baby of an Ethiopian migrant worker, Rahil, who has no papers. Labaki spent years researching and cast many people from the streets; much of the cast, including Zain Al Rafeea, who was a Syrian refugee, were not professional actors.",
+                     "It won the Jury Prize at Cannes in 2018 and was nominated for the Academy Award for Best Foreign Language Film, now called Best International Feature. Labaki became the first Arab woman nominated in that category. It is a hard watch, but not a hopeless one, and it is full of the toughness and humour of children."
+                 ],
+        "start":  "Arabic with subtitles, about two hours. The themes are heavy, including poverty and child neglect, so choose your evening.",
+        "together":  "Afterwards, talk about which character you felt for most, and why.",
+        "ask":  "What does a child need most that the film shows is missing?"
+    },
+    {
+        "id":  "ent-pick-069",
+        "theme":  "e7",
+        "title":  "Black Girl",
+        "medium":  "Film · Senegal and France · 1966",
+        "hook":  "A young Senegalese woman goes to France to work for a family, and finds that the job is not what she was promised.",
+        "body":  [
+                     "*Black Girl* (French: *La Noire de...*) was written and directed by Ousmane Sembene, who was already a novelist, and it was his first feature. It follows Diouana (Mbissine Therese Diop), a young woman in Dakar who is hired as a nanny by a French couple. When they return to France they take her with them to Antibes on the Riviera, where she finds that she is expected to be a maid and cook, and is isolated in their flat.",
+                     "It is short, only a little over an hour, and told with great economy, in black and white, with Diouana\u0027s thoughts spoken in voiceover, and an African mask that passes from hand to hand. Sembene, who had worked as a dockworker in Marseille, wanted to make films for African audiences who rarely saw themselves on screen.",
+                     "*Black Girl* won the Prix Jean Vigo in 1966 and is widely described as the first feature film by a sub-Saharan African director to reach an international audience. The French title suggests \u0027the black girl of...\u0027, as if she were someone\u0027s possession. It is not a happy film, and the ending is sad, but it is short and sharply made."
+                 ],
+        "start":  "French and Wolof with subtitles, about 65 minutes. A restored print is available to stream and rent in many places.",
+        "together":  "Follow the mask, and discuss what it means to each person who holds it.",
+        "ask":  "What is the difference between being invited somewhere and being treated as a guest?"
+    },
+    {
+        "id":  "ent-pick-070",
+        "theme":  "e9",
+        "title":  "Breaking Bad",
+        "medium":  "TV series · USA · 2008-2013",
+        "hook":  "A mild chemistry teacher with cancer starts making methamphetamine, and slowly becomes someone else.",
+        "body":  [
+                     "Vince Gilligan created *Breaking Bad* for the cable channel AMC. Walter White (Bryan Cranston) is a brilliant but underpaid high school chemistry teacher in Albuquerque, New Mexico. After a lung cancer diagnosis, he decides to make money for his family by cooking high-quality crystal meth with a former student, Jesse Pinkman (Aaron Paul). It ran for five seasons and 62 episodes, from 2008 to 2013.",
+                     "Gilligan described his plan as turning Mr. Chips into Scarface, and the show is known for patient plotting, with small decisions that come back seasons later, and for its look, with the New Mexico desert and bold colour. The supporting cast, including Anna Gunn, Dean Norris, Bob Odenkirk and Giancarlo Esposito, is excellent.",
+                     "It won the Emmy for Outstanding Drama Series and is regularly named among the best television series ever made. It is violent and grim in places, but the slow start is worth it. It led to the spin-off *Better Call Saul* and the film *El Camino*."
+                 ],
+        "start":  "Check where it streams in your country. The pilot sets the tone, and the first season is short. Each episode is about 45 minutes.",
+        "together":  "Agree a rule of two episodes a night, and see whether you can stop.",
+        "ask":  "At what point does Walter stop being sympathetic, and what is the first thing he does that you cannot forgive?"
+    },
+    {
+        "id":  "ent-pick-071",
+        "theme":  "e10",
+        "title":  "Princess Mononoke",
+        "medium":  "Animated film · Japan · 1997",
+        "hook":  "A cursed prince rides into a war between a forest and the people who are cutting it down.",
+        "body":  [
+                     "*Princess Mononoke* was written and directed by Hayao Miyazaki at Studio Ghibli. It is set in Japan in the Muromachi period, roughly 1336 to 1573. The young prince Ashitaka is wounded by a boar god turned demon, and carries a curse that will slowly kill him. He travels west to find the cause, and ends up between two sides: the people of Iron Town, led by the formidable Lady Eboshi, who dig up the forest for iron, and the forest\u0027s spirits and animals, who are defended by San, a girl raised by wolves.",
+                     "Miyazaki avoids simple heroes and villains. Eboshi is ruthless toward the forest but gives work and dignity to people whom others rejected. The forest gods are majestic, but also angry. Ashitaka\u0027s role is to keep trying to stop the fighting.",
+                     "It was a huge hit in Japan in 1997, for a time the highest-grossing film ever released there, until *Titanic* overtook it. Joe Hisaishi\u0027s score is magnificent. It is more violent than other Ghibli films, with some bloody scenes, so it is not for small children."
+                 ],
+        "start":  "Japanese with subtitles is recommended, though there is an English dub with a script adapted by Neil Gaiman. About 134 minutes.",
+        "together":  "Say which side you would choose at the beginning, and again at the end.",
+        "ask":  "Can you be on both sides of an argument like this one?"
+    },
+    {
+        "id":  "ent-pick-072",
+        "theme":  "e11",
+        "title":  "WALL-E",
+        "medium":  "Animated film · USA · 2008",
+        "hook":  "A lonely little trash-compacting robot on an abandoned Earth falls in love.",
+        "body":  [
+                     "*WALL-E*, from Pixar and directed by Andrew Stanton, begins on an Earth that is covered in garbage and abandoned by humans. WALL-E, the last working trash-compacting robot, spends his days stacking rubbish and collecting curiosities, including a spork and a videotape of *Hello, Dolly!*. Then a sleek white probe robot, EVE, arrives, and he follows her to the spaceship Axiom, where humans have grown soft and travel around in floating chairs.",
+                     "Remarkably, the opening act has almost no dialogue. The sound designer Ben Burtt, famous for R2-D2 and the Star Wars sounds, created the robots\u0027 voices and noises from beeps and whirs, and also voices WALL-E himself.",
+                     "The film won the Academy Award for Best Animated Feature and is often named among Pixar\u0027s best. Under the charm there are serious themes, including waste, consumerism and what happens when everything is done for us, though it never lectures. It works as a love story as well as a children\u0027s film."
+                 ],
+        "start":  "Widely available to rent or stream, about 98 minutes. Best with the sound up, so you can enjoy the sound design.",
+        "together":  "Watch the first twenty minutes and see whether you can follow every part of the story from the pictures alone.",
+        "ask":  "What one object would you save from a ruined Earth?"
+    },
+    {
+        "id":  "ent-pick-073",
+        "theme":  "e12",
+        "title":  "Hades",
+        "medium":  "Video game · USA · 2020",
+        "hook":  "The son of the god of the dead tries to escape the Underworld, dies, and tries again.",
+        "body":  [
+                     "*Hades*, made by the independent studio Supergiant Games, was fully released in September 2020 after nearly two years in early access. You play Zagreus, prince of the Underworld and son of Hades, who is trying to escape his father\u0027s realm. Each attempt takes you through chambers of enemies in fast, real-time combat, and each time you die, you wake up back in your father\u0027s house, with new powers and more story to unlock.",
+                     "It is a roguelike, so each run is different, as the gods of Olympus offer you different boons and your weapons and choices vary. Failing is built into the story, so every death brings new conversations with the gods, ghosts and monsters who live in the house, and that is the real heart of the game. Darren Korb\u0027s music and the hand-painted art are widely praised.",
+                     "It won Best Independent Game and Best Action Game at The Game Awards 2020, Game of the Year at several other major awards, and became the first video game to win a Hugo Award. It is a good pick if you like Greek myths even if you do not usually like difficult games, because it has a built-in God Mode that makes it a little easier each time you die."
+                 ],
+        "start":  "On PC, Nintendo Switch, PlayStation and Xbox. A run lasts about 20 to 40 minutes. Turn on God Mode if you get frustrated.",
+        "together":  "Take turns: one person plays a run, and the other chooses the boons and reads out the dialogue.",
+        "ask":  "If you had to repeat the same day until you got it right, what would you change?"
+    },
+    {
+        "id":  "ent-pick-074",
+        "theme":  "e15",
+        "title":  "To Kill a Mockingbird",
+        "medium":  "Novel · USA · 1960",
+        "hook":  "A girl in 1930s Alabama watches her father defend a Black man accused of a crime he did not commit.",
+        "body":  [
+                     "Harper Lee\u0027s *To Kill a Mockingbird* is narrated by Scout Finch, a young girl in the fictional town of Maycomb, Alabama, which is loosely based on Lee\u0027s hometown, Monroeville. Her father Atticus is a lawyer who agrees to defend Tom Robinson, a Black man falsely accused of attacking a white woman. Around that story are smaller ones: Scout\u0027s brother Jem, their friend Dill, who was inspired by Lee\u0027s childhood friend Truman Capote, and their strange neighbour Boo Radley.",
+                     "Published in 1960, it won the Pulitzer Prize for Fiction in 1961 and has sold tens of millions of copies. The 1962 film, directed by Robert Mulligan, starred Gregory Peck as Atticus, which won him the Best Actor Oscar, and Mary Badham as Scout.",
+                     "It is warm, funny and angry at once, seen through a child\u0027s eyes. People also argue about it today, including whether Atticus is too perfect and whether a white lawyer should be the hero of a story about racism, and Lee\u0027s earlier-written novel *Go Set a Watchman*, published in 2015, shows Atticus very differently. Even so, it is still widely read in schools and still moving."
+                 ],
+        "start":  "An easy read at about 280 pages; a library copy is fine. The 1962 film is a good companion.",
+        "together":  "Read a chapter each night aloud. The first part is slow, and the courtroom is the heart of the book.",
+        "ask":  "Which adult from your childhood was your Atticus?"
+    },
+    {
+        "id":  "ent-pick-075",
+        "theme":  "e17",
+        "title":  "Akira",
+        "medium":  "Manga and film · Japan · 1982-1990",
+        "hook":  "In a rebuilt Neo-Tokyo, a biker gang\u0027s leader tries to stop his friend as he gains terrifying powers.",
+        "body":  [
+                     "Katsuhiro Otomo\u0027s *Akira* began in 1982 in the magazine *Young Magazine*, ran until 1990 and fills six large volumes, with around two thousand pages. It is set in Neo-Tokyo, rebuilt decades after a mysterious explosion destroyed old Tokyo. Kaneda, the leader of a motorbike gang, loses his friend Tetsuo to a secret government project that gives him psychic powers that he cannot control.",
+                     "The artwork is the draw: huge, detailed cityscapes, motion lines and explosions, all drawn with a cinematic eye. Otomo then directed an animated film in 1988, which compressed the story and ended differently, since the manga was not yet finished. It was reportedly the most expensive anime film made up to that time, and it was drawn with astonishing detail. For many people in the West, it was their first introduction to adult-oriented anime.",
+                     "The manga goes much deeper than the film, into politics, religion and what power does to people. It is violent and sometimes grim, but Kaneda and Tetsuo\u0027s friendship is the core of it. The film is a good way to start, and the manga is the full story."
+                 ],
+        "start":  "The manga is available in English in six volumes, read right to left. The film is about 124 minutes, with a subtitled or dubbed version.",
+        "together":  "Watch the film first, then read the manga and compare how they differ.",
+        "ask":  "Is Tetsuo a villain or a victim?"
     }
 ]
