@@ -113,5 +113,229 @@
         "ask":  "What\u0027s something in your shared life that you love partly because it won\u0027t last?",
         "minutes":  2,
         "theme":  "k13"
+    },
+    {
+        "id":  "top-006",
+        "title":  "Why the sky is blue and sunsets are red",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "One effect, two colours: the same trick of light paints the noon sky and the evening one.",
+        "theme":  "k5",
+        "minutes":  3,
+        "body":  [
+                     "Sunlight looks white, but it is a mix of every colour. When that light enters the atmosphere it bumps into air molecules, mostly nitrogen and oxygen, and gets knocked sideways in all directions. This is called **Rayleigh scattering**, after the physicist Lord Rayleigh, who worked out the maths in the 1870s.",
+                     "The key detail is that scattering depends strongly on wavelength. Short wavelengths, the blues and violets, scatter far more than long ones, the reds. So when you look at a patch of sky away from the Sun, you are seeing blue light that has been bounced toward your eyes from every direction overhead.",
+                     "The obvious question is: if violet scatters even more than blue, why isn\u0027t the sky violet? There are a few reasons. Sunlight contains less violet than blue to begin with. Our eyes are less sensitive to violet than to blue. And the mix of colours that does reach us, blue plus a bit of everything else, is simply perceived as a pale, rich blue. The sky is not one pure wavelength; it is what our eyes and brains make of the whole spectrum.",
+                     "Now think about sunset. When the Sun is low on the horizon, its light has to cross a much thicker slice of atmosphere before it reaches you. Along that long path, the blue light is scattered away over and over, off to other places and other people, while the longer yellow, orange and red wavelengths make it through. What is left in the direct beam is the warm light we see.",
+                     "So the same process explains both. At noon you see the scattered light, which is blue. At sunset you see what has been left behind, which is red. They are two sides of one coin.",
+                     "Dust and smoke change the picture. Tiny particles from volcanoes, wildfires and pollution can make sunsets more vivid, and some of the most intense sunsets on record followed big eruptions. (If you read our note on 1816, the \"year without a summer\", this is part of why the skies were so strange.)",
+                     "Clouds are white for a related reason, with a twist. Water droplets are much bigger than air molecules, and they scatter all colours about equally, so the light stays white. And on a planet with no air, like the Moon, there is nothing to scatter the light, so the sky stays black even in the daytime.",
+                     "It is a nice example of how an everyday question can hide a surprisingly deep answer, and how a good explanation often has a \"but why not...?\" lurking inside it."
+                 ],
+        "pointers":  [
+                         "The Met Office has a short, clear page on why the sunset is red, with diagrams.",
+                         "Look up pictures of sunsets from Mars. The effect runs in a surprising direction there, and it is a good test of whether the explanation above really makes sense."
+                     ],
+        "ask":  "Next time you see a red sunset together, try to say out loud why it is red. Then work out which colour a sunset would be on a planet whose air was made of larger particles."
+    },
+    {
+        "id":  "top-007",
+        "title":  "Tardigrades, the tiny animals that survived outer space",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A creature under a millimetre long can dry out, wait for years, and come back to life.",
+        "theme":  "k7",
+        "minutes":  3,
+        "body":  [
+                     "Tardigrades, also called water bears or moss piglets, are microscopic animals with four pairs of stubby legs and a rather cuddly look under the microscope. Most are around half a millimetre long. They live almost everywhere: in moss, in lichen, in leaf litter, in lakes and in the sea, from mountaintops to the deep ocean.",
+                     "What makes them famous is how they handle bad conditions. When their environment dries out, a tardigrade can retract its legs, curl up, and lose almost all of its body water. In this dormant, shrivelled state, called a **tun**, its metabolism drops to very low levels. Add water, and it can wake up and walk off as if nothing had happened.",
+                     "This kind of suspended life is called cryptobiosis, and it is not unique to tardigrades, but they are the best-known example. Part of the trick is thought to involve sugars, such as trehalose, that help protect their cells while dry, along with a set of specialised proteins that researchers are still studying.",
+                     "In September 2007, the European Space Agency flew about 3,000 tardigrades into orbit on a Russian capsule called Foton-M3. They were in the dry, tun state. For around ten days some were exposed to the vacuum of space, and some to the vacuum plus the Sun\u0027s ultraviolet radiation, while control groups stayed on the ground.",
+                     "The results were striking. The animals exposed to vacuum alone came through very well, with survival similar to the ground controls. Those that were hit with the full solar ultraviolet radiation did far worse, and only a minority recovered, but some did, and some even went on to lay eggs afterward. It was reported as the first time any animal had been tested, and had survived, in open space.",
+                     "It is easy to turn this into a superhero story, so a few cautions are worth keeping in mind. Tardigrades are not immortal and not invincible. Most of their toughness depends on being in the dry state; active, hydrated tardigrades are much more vulnerable. And surviving the space vacuum for days is not the same as thriving anywhere in the universe.",
+                     "Still, the research matters beyond curiosity. Understanding how cells can be dried and stored without damage could one day help with preserving vaccines or tissues. And it adds to a bigger question about the limits of life, which is a question that astrobiologists, who look for life beyond Earth, take very seriously."
+                 ],
+        "pointers":  [
+                         "ESA published a plain-language write-up of the 2007 experiment, titled \"Tiny animals survive exposure to space\".",
+                         "If you ever get access to a microscope, a pinch of damp moss is all you need to go looking for them."
+                     ],
+        "ask":  "If you could pause your life in a dry, sleeping state for ten years and wake up unchanged, would you? What would you want to find when you woke?"
+    },
+    {
+        "id":  "top-008",
+        "title":  "Why zero was so hard to invent",
+        "genre":  "Mathematics \u0026 Logic",
+        "hook":  "Leaving a space for nothing is easy. Treating nothing as a number took centuries.",
+        "theme":  "k8",
+        "minutes":  3,
+        "body":  [
+                     "Zero seems so ordinary that it is hard to imagine counting without it. Yet the story of zero is really two different inventions, and the second one was much harder than the first.",
+                     "The first invention was zero as a **placeholder**. If you write numbers by position, as we do, you need some way to tell 305 from 35. Ancient Babylonian scribes, working in a base-60 system, eventually used a mark to show an empty place. The Maya, in Central America, also developed their own zero symbol independently.",
+                     "The second invention was zero as a **number**: something you can add, subtract and multiply, and a value in its own right. This is where Indian mathematicians made a decisive step. In 628 CE, the astronomer and mathematician Brahmagupta wrote down rules for arithmetic with zero in his book *Brahmasphutasiddhanta*. He also struggled with dividing by zero, and his answer there was not the one we would give today, which tells you how new the territory was.",
+                     "A famous earlier clue is the Bakhshali manuscript, a collection of birch-bark pages found in what is now Pakistan, which uses a dot as a placeholder. In 2017, Oxford researchers announced radiocarbon dates that put some pages in the third or fourth century, much older than expected. That claim has been contested, and later analysis has suggested the dates may be considerably later, so the manuscript is best seen as a piece of evidence still under debate.",
+                     "Why did it take so long to accept? Part of the answer is philosophical. In the Greek tradition, numbers were tied to things you could count or measure. A \"number\" for nothing sounded like a contradiction. Zero also breaks a rule that feels natural, because you cannot divide by it. A symbol that creates a hole in the arithmetic is a tricky thing to welcome.",
+                     "Part of the answer is practical. Roman numerals have no zero, and they worked well enough for recording quantities. The new Indian-Arabic numerals, with zero, spread westward through the Islamic world and reached Europe over several centuries, helped along by texts such as Fibonacci\u0027s *Liber Abaci* in 1202. Many merchants and officials took time to trust the new system, and you will sometimes read that Europeans banned it outright. The stories are often exaggerated, so treat dramatic versions with a little scepticism.",
+                     "What makes zero so powerful is that it lets a handful of symbols write any number, and it makes written arithmetic fast. Modern computing, which runs on strings of zeros and ones, rests on the same idea.",
+                     "The next time you type a zero, you are using a tool that took many people, over many centuries, to take seriously."
+                 ],
+        "pointers":  [
+                         "Charles Seife\u0027s book *Zero: The Biography of a Dangerous Idea* is a lively popular history.",
+                         "The University of Oxford and the Bodleian Library have pages on the Bakhshali manuscript, including the dating debate."
+                     ],
+        "ask":  "Can you think of other \"nothing\" ideas that are really something, like silence in music or a blank page? Which one surprises you most?"
+    },
+    {
+        "id":  "top-009",
+        "title":  "The cobra effect: when a good plan backfires",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "If you pay people to remove a problem, you might just be paying them to make more of it.",
+        "theme":  "k10",
+        "minutes":  3,
+        "body":  [
+                     "The **cobra effect** is the name for a solution that makes the problem worse. The standard story goes like this. In colonial Delhi, the British government was worried about venomous cobras and offered a bounty for every dead snake. Enterprising people began breeding cobras to collect the reward. When the government noticed and cancelled the scheme, the breeders released their now-worthless snakes, and the cobra population ended up larger than before.",
+                     "It is a perfect story, and that is a warning sign. The term was coined by the German economist Horst Siebert in 2001, and historians have found little evidence that the Delhi episode happened as told. It may well be a parable. As a teaching tool it still works, but it is worth knowing that the best-known example is the weakest one.",
+                     "There is a better-documented case. In 1902, the French colonial administration in Hanoi, then in French Indochina, tried to deal with rats in the new sewer system by paying a bounty. To save the officials the trouble of collecting whole bodies, they asked for the rat tails as proof. The historian Michael Vann found records showing what followed: people caught rats, cut off the tails, and released the rats to breed and grow more tails. Some were even reported to be farming rats outside the city. Vann has argued that the lesson should perhaps be called the rat effect.",
+                     "A more recent example comes from the United States. A feral pig control programme near Fort Benning, Georgia, in 2007 and 2008 paid hunters per pig tail. The reported outcome was that the local pig population increased rather than fell.",
+                     "What links these stories is something economists call a **perverse incentive**. When you reward a measurable proxy, such as a tail, a dead snake or a score on a test, people respond to the reward, not to your goal. This is related to Goodhart\u0027s law, often summed up as: when a measure becomes a target, it stops being a good measure.",
+                     "This is not an argument against incentives. Most incentives work roughly as intended. It is an argument for imagining how a clever, motivated person might game your rule, and for testing small before scaling up. Good designers ask a second question as well as \"will this work?\": \"how could this go wrong?\"",
+                     "You can see the same pattern in everyday life. A company rewards staff for number of calls handled, and calls get shorter and less helpful. A school is judged on exam results, and teaching narrows to the exam. A household chore chart gets \"completed\" without the dishes being clean."
+                 ],
+        "pointers":  [
+                         "Freakonomics Radio has an episode devoted to the cobra effect, if you want to listen.",
+                         "Search for historian Michael Vann\u0027s work on the Hanoi rat massacre."
+                     ],
+        "ask":  "Can you think of a rule at work, at home or in a game that people end up gaming? What small change would fix it without creating a new loophole?"
+    },
+    {
+        "id":  "top-010",
+        "title":  "The Overton window: what counts as sayable",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "A simple picture for a hard question: which ideas can a politician say out loud and survive?",
+        "theme":  "k11",
+        "minutes":  3,
+        "body":  [
+                     "The **Overton window** is a popular metaphor in politics. Imagine all possible policies lined up from one extreme to another. At any given time, only a stretch of them is considered acceptable by the public and by those who hold office. Inside that stretch, a politician can support an idea without being laughed out of the room. Outside it, they risk their career. That stretch is the window.",
+                     "The idea is named after Joseph Overton, a senior figure at the Mackinac Center for Public Policy, a US think tank. According to the Center, Overton developed the concept in the mid-1990s, and a colleague, Joseph Lehman, built it out and named it after him after Overton\u0027s death in 2003. The Center describes it as a way of thinking about how a think tank can change what is possible, even if it does not hold power itself.",
+                     "The central claim is that the window moves. An idea that looks unthinkable can become radical, then acceptable, then sensible, and eventually policy. The reverse can happen too. Many people point to ideas that moved a long way within a generation, in both directions, though people on different sides disagree about which examples fit and whether the movement was good.",
+                     "That last point is why the concept is used by people all across the political spectrum. Activists on the left and on the right talk about \"shifting the Overton window\" toward their own goals, and commentators use the phrase to describe what they see as the other side doing the same. The Center itself has noted that the term is often used loosely.",
+                     "The metaphor also has critics. One line of criticism is that it makes politics sound too one-dimensional, as if every issue lies on a single line from left to right. Another is that it can make politicians look like followers of opinion rather than leaders of it, or the reverse. A third is that the window is not easy to measure, so claims about it are hard to test: someone can always say the window \"moved\" after the fact.",
+                     "Whatever you make of it, it is a useful lens for noticing how public debate changes. Ask yourself, when you hear an idea described as extreme: extreme compared to what, and compared to when?",
+                     "It is also a good reminder to separate two questions that are easy to blur. One is whether an idea is **acceptable** to say. The other is whether it is **true** or **wise**. The window describes only the first."
+                 ],
+        "pointers":  [
+                         "The Mackinac Center\u0027s own pages explain the concept in the words of its originators.",
+                         "For a sceptical view, look for critical essays such as the one titled \"The Flaws of the Overton Window Theory\" in The New Republic."
+                     ],
+        "ask":  "Think of an idea that was unthinkable when your grandparents were young but is ordinary today. Do you think the window moved because people were persuaded, or because people changed?"
+    },
+    {
+        "id":  "top-011",
+        "title":  "The Ship of Theseus",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "If you replace every plank, is it still the same ship?",
+        "theme":  "k13",
+        "minutes":  3,
+        "body":  [
+                     "The Greek writer Plutarch, around the end of the first century CE, described an old ship in Athens. It was said to be the very ship in which the hero Theseus had sailed to Crete and back. The Athenians kept it for centuries, and as its timbers rotted, they replaced them one by one with new ones. Plutarch notes that philosophers used it as an example: some said it was still the same ship, and others said it was not.",
+                     "That is the original **Ship of Theseus** puzzle. At the start, one old ship. At the end, a ship with no original planks. Same ship, or a different one?",
+                     "There is a good case for each answer. For \"same\": we normally say a person is the same person even though almost all the cells in their body have been replaced over the years, and we say a river is the same river although the water is always changing. Identity, on this view, is about continuous history and function, not about the stuff.",
+                     "For \"different\": a ship is made of materials, and if none of the original materials remain, then nothing of the original remains either. Why would a name carry the identity?",
+                     "In the 17th century, the English philosopher Thomas Hobbes added a twist in his book *De Corpore*. Suppose somebody collected all the discarded planks and rebuilt the ship from them. Now there are two ships: the continuously repaired one, and the reassembled one made of the original parts. Which is the real Ship of Theseus? Either answer is uncomfortable. If the repaired ship is the original, the rebuilt one has all the original material. If the rebuilt one is the original, then the ship in the harbour, the one people have sailed all along, is not.",
+                     "The puzzle is not just a game. It shows up in real questions. When a museum restores a statue, is it still the artefact it was? When a band replaces all its members, is it still the same band? When a company swaps out every employee and product over fifty years, what exactly is it that continues?",
+                     "Philosophers have offered many answers. Some say that identity depends on what you are asking: the same ship for legal purposes, a different one for a historian. Some say that objects are four-dimensional, stretched across time, so that \"the ship\" is the whole history and not a single moment. Others say there is no deep fact at all, and that we simply choose how to use words like \"same\".",
+                     "The ancient story survives because it will not stay put. You can change a few planks of it, and it still asks the same question."
+                 ],
+        "pointers":  [
+                         "Plutarch\u0027s *Life of Theseus* is the original source, and it is short.",
+                         "The Stanford Encyclopedia of Philosophy has entries on identity over time if you want to go deeper."
+                     ],
+        "ask":  "If you and your partner swapped all your belongings, habits and opinions slowly over thirty years, in what sense would you still be the same two people? What would be the last plank to go?"
+    },
+    {
+        "id":  "top-012",
+        "title":  "The summer at Villa Diodati: where horror fiction began",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "A rainy holiday, a challenge between friends, and two enduring monsters.",
+        "theme":  "k14",
+        "minutes":  3,
+        "body":  [
+                     "In the summer of 1816, a group of English travellers gathered on the shore of Lake Geneva. The poet Lord Byron had rented the Villa Diodati for several months, from June to November. With him was his young physician, John Polidori. Nearby were the poet Percy Bysshe Shelley, his partner (and soon wife) Mary Godwin, later known as Mary Shelley, and her stepsister Claire Clairmont.",
+                     "The weather was dreadful. It rained for days, storms rolled over the lake, and the group was kept indoors. This was no ordinary bad summer: the previous year, the eruption of Mount Tambora in Indonesia had thrown huge amounts of ash and gas into the atmosphere, and it is generally understood to have caused the cold, wet conditions across Europe. We have a topic about that, too.",
+                     "To pass the time, they read aloud from a French translation of German ghost stories, a book known as *Fantasmagoriana*. Then Byron made a proposal: each of them should write a ghost story of their own. Accounts differ on exactly who suggested it, but the challenge dates from mid-June.",
+                     "Several of the entrants did not get far. Percy Shelley\u0027s attempt was abandoned, and it is now lost. Byron began a fragment about a mysterious traveller. He too set it aside, but it gave Polidori an idea, and Polidori turned it into a short story called *The Vampyre*. When it was published in 1819, it appeared under Byron\u0027s name by mistake, which annoyed both men. It helped shape the image of the vampire as an aristocratic, charming predator, an image that is still with us.",
+                     "The one that changed literature was Mary Shelley\u0027s. She was eighteen. She has described how, after several days of failing to think of anything, a waking dream came to her: a scientist kneeling beside a creature he had assembled and brought to life. That image became *Frankenstein; or, The Modern Prometheus*, published in 1818. It is often called one of the earliest works of science fiction, and it still raises questions we argue about today: what do creators owe their creations, and what happens when ambition outruns responsibility?",
+                     "It is a lovely story, though like all famous stories it gets polished in the retelling. Mary Shelley herself wrote the best-known account years later, in her 1831 introduction to the novel. Some details, such as where each member of the party stayed and who first suggested the contest, are recorded differently in different sources.",
+                     "What is certain is the outcome. A bored, rain-trapped group of friends set themselves a game, and two of the most durable figures in popular fiction came out of it: the vampire and the monster."
+                 ],
+        "pointers":  [
+                         "Mary Shelley\u0027s 1831 introduction to *Frankenstein* is the source of the dream story, and it is only a few pages.",
+                         "John Polidori\u0027s *The Vampyre* is short and free to read online."
+                     ],
+        "ask":  "If a storm kept you both inside for a week and you each had to write a ghost story, what would yours be about? Would you want to read each other\u0027s?"
+    },
+    {
+        "id":  "top-013",
+        "title":  "Kintsugi: mending with gold",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "In this Japanese craft, a broken bowl is repaired in a way that makes the break the most beautiful part.",
+        "theme":  "k15",
+        "minutes":  3,
+        "body":  [
+                     "**Kintsugi** means \"joining with gold\". When a ceramic bowl or cup cracks, the pieces are glued back together with urushi, a lacquer made from tree sap, and the seams are dusted or painted with powdered gold. The result is a vessel with bright golden lines tracing exactly where it broke. Variations use silver or platinum.",
+                     "The process is slow. Layers of lacquer have to cure and harden, and the repair can take weeks. Missing chips may be filled in. The skill lies in making the gold line flow naturally along the crack, so that it looks like part of the design.",
+                     "There is a popular origin story. According to it, the Japanese shogun Ashikaga Yoshimasa, in the late 15th century, sent a broken Chinese tea bowl back to China for repair. It returned held together with ugly metal staples, which pushed Japanese craftsmen to find a more graceful solution. The story is told very widely, but historians treat it with caution, and it may be more legend than record. What is clearer is that by the early 17th century, repairing tea ceramics this way had become common in Japan, linked with the tea ceremony, where people have long valued the beauty of simple, worn and imperfect objects.",
+                     "Mending valuable ceramics was not unique to Japan. Staple repairs were used in China and in Europe, among other places, and kintsugi has been applied to pieces from China, Korea and Vietnam too.",
+                     "Kintsugi is often connected to a Japanese aesthetic idea called **wabi-sabi**, an appreciation of things that are modest, weathered and impermanent. In this reading, a break is not something to hide, but a part of the object\u0027s history. The bowl has a story, and the gold lines tell it.",
+                     "In recent years kintsugi has also become a popular metaphor for resilience: you are not broken, you are repaired, and the repairs make you who you are. It is a lovely image, and many find it comforting. It is worth remembering that it is a modern, borrowed meaning. The craft was, first of all, a practical way to save a valued object, and traditional practitioners did not necessarily see it as a lesson in self-help.",
+                     "Even so, the craft has a quiet moral. Most cultures treat a broken thing as ruined, and the usual response is to throw it away or repair it invisibly. Kintsugi makes a different choice: it keeps the object, and keeps the damage visible."
+                 ],
+        "pointers":  [
+                         "Kyoto Travel has interviews with working kintsugi artists, which show how the lacquer work is really done.",
+                         "Many craft studios offer beginner workshops, and kits for home use are widely sold. Check that the lacquer used is food-safe if you plan to drink from the bowl."
+                     ],
+        "ask":  "Is there something in your home that is cracked or chipped and still loved? What is its story, and would you want to highlight the repair?"
+    },
+    {
+        "id":  "top-014",
+        "title":  "The Inca quipu: a language of knots",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "The Inca Empire ran without a written alphabet, and kept its books in knotted string.",
+        "theme":  "k2",
+        "minutes":  3,
+        "body":  [
+                     "At its height in the 15th and 16th centuries, the Inca Empire stretched along the Andes for thousands of kilometres and ruled millions of people. It had roads, storehouses, taxes and a census. What it did not have, as far as we know, was a writing system of the kind we recognise. Instead, its officials kept records on **quipus**, also spelled **khipus**: bundles of coloured cords with knots tied in them.",
+                     "A typical quipu has a main cord, with many thinner cords hanging from it. Knots on those cords, in different positions and styles, encode numbers in a base-10 system. Knots farther from the main cord stand for smaller values, and those nearer stand for larger ones, so each position is a place value, like ones, tens and hundreds. Scholars can read these numbers reasonably well.",
+                     "The hard question is what the numbers were counting. Some quipus seem to record tax and labour obligations, or goods in storehouses. Researchers such as Gary Urton at Harvard have found mathematical relationships between cords on certain quipus, with some cords summing others, which supports the idea that they worked as accounting tools. Specialists called khipukamayuq, roughly \"knot keepers\", made and read them.",
+                     "But there is more going on. Quipus vary in colour, in the fibre used, in the direction a knot is twisted and how cords are plied. Those features probably carried meaning too. Some researchers have argued that quipus also recorded narratives, such as histories, rather than only numbers. This is still debated.",
+                     "In 2017, the anthropologist Sabine Hyland and colleagues published a study in *Current Anthropology*. Using a quipu from a Peruvian village, Collata, together with colonial-era records, they proposed that certain combinations of colours, fibres and ply directions represented sounds, and that they could read two family names. If that holds up, it would be the first evidence of phonetic writing on quipus. It is an exciting claim, and it is a claim from a small number of cases, so most scholars say we are still at the start.",
+                     "Part of the difficulty is that Spanish colonial authorities destroyed many quipus, and the people who knew how to read them died, or stopped teaching. Only around 800 are known to survive in museums and collections around the world. Their makers did not leave a key.",
+                     "Researchers are now building databases of surviving quipus so that patterns can be compared by computer, in the hope that large numbers will reveal what small numbers cannot. It is a rare case where a whole civilisation\u0027s records are in front of us, and we cannot yet read most of them."
+                 ],
+        "pointers":  [
+                         "Look for the Khipu Database Project, run out of Harvard, which collects measurements of surviving quipus.",
+                         "Sabine Hyland\u0027s 2017 article in *Current Anthropology* is the one that proposed a phonetic reading."
+                     ],
+        "ask":  "If you had to keep the records of your household or a small business using only knots in string, what would you record, and how would you design the code so someone else could read it?"
+    },
+    {
+        "id":  "top-015",
+        "title":  "Synaesthesia: when senses cross",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "For some people the letter A is red, a Tuesday has a texture, and a violin has a colour.",
+        "theme":  "k12",
+        "minutes":  3,
+        "body":  [
+                     "**Synaesthesia** is a condition, or perhaps better a variation, in which stimulation of one sense triggers an experience in another. A person might see colours when they hear music, taste flavours when they hear certain words, or consistently see each letter or number in its own colour.",
+                     "The most commonly studied form is **grapheme-colour synaesthesia**. People who have it report that letters and digits have fixed colours. To them, the letter A might always be red and the number 5 always green. They do not choose this, it appears automatically, and it stays the same across years. That consistency is what researchers test: if you ask someone the colour of a letter, and then ask again months later without warning, a person with synaesthesia typically gives the same answer far more often than people who are asked to invent associations.",
+                     "Other types include **sequence-space synaesthesia**, where months or numbers are seen laid out in space around the body, and **lexical-gustatory synaesthesia**, where words trigger tastes. Some people experience personalities in letters or days of the week.",
+                     "How common is it? Estimates depend on how studies are done. Studies that rely on volunteers who already know they have it, and then test them, tend to produce lower numbers than broad surveys. A commonly cited range is somewhere between 1 and 4 percent of people for grapheme-colour synaesthesia, with higher figures for the broader family of cross-sense experiences, and the research continues to change. A well-known 2006 study in the journal *Perception* examined prevalence in a large sample, and it showed that many people had never realised that their experience was unusual.",
+                     "That last point is part of what makes it intriguing. Many people assume everyone sees the world as they do. Only when someone mentions that \"obviously Thursday is brown\" does the difference show up.",
+                     "Several famous creative people are said to have had it. The physicist Richard Feynman described seeing equations in colour. The writer Vladimir Nabokov wrote vividly about coloured letters, although some scholars question whether he really perceived them that way or used it as a literary device. Retrospective claims about historical figures are usually uncertain.",
+                     "What causes it? There is no settled answer. One idea is that, in some brains, there is extra communication between neighbouring regions that handle different senses. Another is that connections that exist in all of us early in life are less thoroughly pruned. It also seems to run in families, which suggests that genes play a role.",
+                     "It does not generally cause problems, and many people with it say they enjoy it. It is a good reminder that the world we perceive is built by the brain, and that your version of \"red\" may not be anyone else\u0027s."
+                 ],
+        "pointers":  [
+                         "You can try a free online synaesthesia battery, such as the Synesthesia Battery from David Eagleman\u0027s lab, to see whether your letter-colour matches are consistent over time.",
+                         "Search for Simner and colleagues\u0027 2006 paper on prevalence."
+                     ],
+        "ask":  "What colour is Monday for you? Compare notes with your partner. Do you agree? Do you each think you chose the colour or just knew it?"
     }
 ]
