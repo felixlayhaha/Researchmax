@@ -1723,5 +1723,185 @@
         "start":  "Listen from beginning to end, with the lyrics in front of you for the first time.",
         "together":  "Try to guess which song is about which person before looking it up.",
         "ask":  "What is the best song you know that was written in the middle of a bad time?"
+    },
+    {
+        "id":  "ent-pick-112",
+        "theme":  "e1",
+        "title":  "The Apartment",
+        "hook":  "A lonely office worker lends his flat to his bosses for their affairs, and falls for the elevator operator, in a comedy with a broken heart.",
+        "medium":  "Film · USA · 1960",
+        "body":  [
+                     "C. C. Baxter, played by Jack Lemmon, is a junior clerk at a huge New York insurance company. To get ahead, he lets senior managers use his apartment for their secret meetings, and in return they recommend him for promotion. The trouble starts when the top boss, played by Fred MacMurray, asks for the key, and Baxter discovers that the woman he is bringing is Fran Kubelik, the lift operator he is quietly in love with, played by Shirley MacLaine.",
+                     "Billy Wilder directed and co-wrote the film, and it won five Academy Awards in 1961, including Best Picture, Best Director and Best Original Screenplay, from ten nominations. It was shot in black and white, and the huge office set, with its rows of desks, is a famous piece of design. The film is called a comedy, but it is also sad and sharp about loneliness and work.",
+                     "It runs just over two hours. Wilder\u0027s clever lines and the performances of Lemmon and MacLaine keep it light even when the story gets dark."
+                 ],
+        "start":  "A good film to watch on a quiet evening; it is gentle at first, and then bites.",
+        "together":  "Choose a line from the film that you might use in real life.",
+        "ask":  "What would you not do to get ahead at work?"
+    },
+    {
+        "id":  "ent-pick-113",
+        "theme":  "e5",
+        "title":  "The Battle of Algiers",
+        "hook":  "A reconstruction of the struggle for Algeria\u0027s independence that feels so much like a newsreel that the film opens with a note saying that no real footage was used.",
+        "medium":  "Film · Algeria/Italy · 1966",
+        "body":  [
+                     "Set in the late 1950s, the film follows the fight between the National Liberation Front, which wanted to end French rule in Algeria, and the French army, which was sent in to crush it. It focuses on the capital, Algiers, and especially on the old quarter called the Casbah. It shows the violence on both sides, from bombs in cafes to torture in interrogation rooms, without making it simple.",
+                     "The Italian director Gillo Pontecorvo shot it in black and white, with a handheld camera, in the real streets, and used many non-professional actors, including thousands of Algerians who had lived through the events. It won the Golden Lion at the Venice festival in 1966, and was later nominated for Oscars. France kept it out of cinemas for years, and its first public run there was in 1971. In 2003, the US Pentagon screened it for officers, as a case study on fighting an insurgency.",
+                     "It is tense, and sometimes hard to watch, but it is a gripping piece of filmmaking, and a good way to think about how conflicts begin and how they are remembered."
+                 ],
+        "start":  "It is in French and Arabic with subtitles; watch it when you can give it your full attention.",
+        "together":  "Afterwards, discuss which scene made you feel the most conflicted.",
+        "ask":  "Is it possible to make a fair film about a war you have strong feelings about?"
+    },
+    {
+        "id":  "ent-pick-114",
+        "theme":  "e3",
+        "title":  "Chungking Express",
+        "hook":  "Two lovelorn Hong Kong policemen, a woman in a blonde wig and a dreamy snack-bar waitress, in a film that was shot in six weeks.",
+        "medium":  "Film · Hong Kong · 1994",
+        "body":  [
+                     "The film is two stories, told one after the other. In the first, a policeman, played by Takeshi Kaneshiro, is lovelorn after a breakup and wanders through Hong Kong buying tins of pineapple that are about to expire, while a mysterious woman in a blonde wig, played by Brigitte Lin, is on a dangerous mission. In the second, another policeman, played by Tony Leung, is also heartbroken, and a quirky waitress at the Midnight Express snack bar, played by Faye Wong, starts secretly tidying his flat.",
+                     "Wong Kar-wai wrote and shot it quickly, in about six weeks, during a break in the editing of another film. The result is full of energy, with speeded-up and blurred images, neon colours and pop songs, including The Mamas and the Papas\u0027 California Dreamin\u0027, which the waitress plays on a loop. It was Faye Wong\u0027s first film role, and she also sings on the soundtrack. It was released in the US by a label linked to Quentin Tarantino.",
+                     "It is only about an hour and forty minutes, and it is gentle, funny, and romantic in a way that sticks with you."
+                 ],
+        "start":  "Do not worry about following the plot closely; let the mood carry you.",
+        "together":  "Listen to California Dreamin\u0027 together afterwards and see if it sounds different.",
+        "ask":  "If you had to put an expiry date on a feeling, what would it be?"
+    },
+    {
+        "id":  "ent-pick-115",
+        "theme":  "e4",
+        "title":  "Pyaasa",
+        "hook":  "A poet whom nobody wants to publish is thought to be dead, and then the world suddenly loves him.",
+        "medium":  "Film · India · 1957",
+        "body":  [
+                     "Vijay, played by Guru Dutt, is a poet who cannot earn a living. His brothers mock him, publishers turn him down, and the woman he loved has married a rich man. He finds some comfort in a kind woman called Gulabo, played by Waheeda Rehman. When a mistaken identity leads the world to think he has died, his poems become a sensation, and the people who spurned him suddenly claim to be his friends.",
+                     "Guru Dutt directed and produced the film, with songs by S. D. Burman and words by the poet Sahir Ludhianvi, and it is regarded as one of the high points of Hindi cinema. It is bitter about money, fame and hypocrisy. Time magazine included it in its list of the 100 best films, in 2005. It also has beautiful, moody black-and-white images, and a song sequence that is often quoted.",
+                     "It is a classic melodrama, and a bit slow in places by modern standards, but it is moving and surprisingly modern in its mood."
+                 ],
+        "start":  "Pay attention to the songs; they carry much of the story.",
+        "together":  "Read one of the song lyrics, in translation, aloud to each other.",
+        "ask":  "Would you rather be recognised in your lifetime or after you are gone?"
+    },
+    {
+        "id":  "ent-pick-116",
+        "theme":  "e7",
+        "title":  "Tsotsi",
+        "hook":  "A young gang leader in Soweto steals a car and discovers a baby in the back seat, and everything changes.",
+        "medium":  "Film · South Africa · 2005",
+        "body":  [
+                     "Tsotsi, played by Presley Chweneyagae, is a ruthless young thug in a township near Johannesburg, who has built a hard shell around his painful past. After a carjacking, he finds a baby in the back of the stolen car, and instead of leaving it, he takes it home. Caring for the child, with the help of a young mother in the neighbourhood, forces him to remember who he was.",
+                     "Gavin Hood directed the film, based on a novel by the playwright Athol Fugard. It won the Academy Award for Best Foreign Language Film at the ceremony in March 2006, and it was the first South African film to do so. The film shows the poverty and violence of the townships, but also the kindness that can be found there, and the rhythms of kwaito music give it its pulse.",
+                     "It is intense, with some violence, but it is a hopeful story about redemption."
+                 ],
+        "start":  "The dialogue mixes several South African languages, so use the subtitles.",
+        "together":  "Afterwards, talk about which act of kindness in the film surprised you most.",
+        "ask":  "What would you do if you found a lost baby?"
+    },
+    {
+        "id":  "ent-pick-117",
+        "theme":  "e8",
+        "title":  "The Raid",
+        "hook":  "A police team is trapped in a tower block full of gangsters, and has to fight its way up, floor by floor.",
+        "medium":  "Film · Indonesia · 2011",
+        "body":  [
+                     "A squad of police officers launches a dawn raid on a run-down apartment building in Jakarta, which is the stronghold of a ruthless crime lord. Things go wrong at once. The building is full of armed criminals, the doors are locked, and the officers are cut off. One young rookie, played by Iko Uwais, has to survive and fight his way upward.",
+                     "Gareth Evans, a Welsh director who had moved to Indonesia, wrote and directed it. He met Uwais while making a documentary about pencak silat, the Indonesian martial art, and built the film around that style. The fight scenes, choreographed by Uwais and Yayan Ruhian, are astonishing in their speed and inventiveness. It premiered in the Midnight Madness section of the Toronto festival in 2011, and became a worldwide cult hit.",
+                     "It is extremely violent, and not for everyone, but it is one of the most thrilling action films of this century."
+                 ],
+        "start":  "Check that you both are comfortable with graphic violence before you start.",
+        "together":  "Rate each fight scene out of ten, and compare your scores.",
+        "ask":  "What is the most exciting thing you have ever done?"
+    },
+    {
+        "id":  "ent-pick-118",
+        "theme":  "e13",
+        "title":  "Final Fantasy VII",
+        "hook":  "The role-playing game that brought Japanese epic fantasy to a worldwide audience, with an ex-soldier, a sword bigger than he is, and the end of the world.",
+        "medium":  "Video game · Japan · 1997",
+        "body":  [
+                     "Cloud Strife, an ex-soldier, joins an eco-terrorist group called AVALANCHE that is fighting a giant corporation, Shinra, which is draining the energy of the planet itself. The mission is meant to be simple, but it leads him to confront a legendary swordsman named Sephiroth, and to question who he really is. Along the way, he meets Aerith, Tifa, Barret and others, whose stories are as important as his.",
+                     "Square released it for the first PlayStation in 1997, and it was one of the first games of its kind to use three-dimensional scenes and cinematic cut-scenes. The music by Nobuo Uematsu is among the most loved in games. A remake, in several parts, began with Final Fantasy VII Remake in 2020, which had reportedly passed seven million sales by 2023.",
+                     "The original game is long, about forty hours, with old-fashioned turn-based battles. The remake is more modern and easier to get into, though it covers only part of the story."
+                 ],
+        "start":  "Try the remake if you want something modern, or the original for the full story and nostalgia.",
+        "together":  "One of you plays, and the other chooses the party members and names the attacks.",
+        "ask":  "Which character would you want on your team in a crisis?"
+    },
+    {
+        "id":  "ent-pick-119",
+        "theme":  "e14",
+        "title":  "Undertale",
+        "hook":  "A role-playing game in which you can win every fight without hurting anyone, made almost entirely by one person.",
+        "medium":  "Video game · USA · 2015",
+        "body":  [
+                     "A human child falls into the Underground, a world where monsters have been trapped for years. You have to find your way back home, and in every encounter you have a choice: fight, or find a way to talk, joke or show kindness to the monster you meet. You can spare every enemy, and the game remembers what you do, and responds to it, sometimes in surprising ways.",
+                     "Toby Fox created the game, writing the music and code and the story himself, with some art from others. He raised funding on Kickstarter in 2013, with a goal of five thousand dollars, and got over fifty thousand from about two and a half thousand backers. The game was released in September 2015, and became a cult favourite for its humour, its characters, such as the skeleton brothers Sans and Papyrus, and its soundtrack.",
+                     "It is short, about six to eight hours, and charming. It is best to play it with as little spoiling as possible."
+                 ],
+        "start":  "Avoid reading about it first; discovering the surprises is half the fun.",
+        "together":  "Take turns at each encounter, and decide together whether to fight or spare.",
+        "ask":  "Is it harder to be kind or to be tough?"
+    },
+    {
+        "id":  "ent-pick-120",
+        "theme":  "e17",
+        "title":  "Monster",
+        "hook":  "A brilliant surgeon saves a boy\u0027s life, and years later discovers that the boy has become a serial killer.",
+        "medium":  "Manga · Japan · 1994–2001",
+        "body":  [
+                     "Dr Kenzo Tenma, a gifted young surgeon in Germany, is under pressure to operate on a rich patient, but chooses to save a wounded boy, Johan Liebert, instead. His career falls apart. Then, years later, the people who ordered the other operation start to die, and Tenma realises that Johan has grown up to be a cold, charismatic killer. Believing that it is his duty to put right what he did, he sets out to find him.",
+                     "Naoki Urasawa wrote and drew the story for the magazine Big Comic Original, from 1994 to 2001, and it was collected in eighteen volumes. It is a long, slow thriller, spread across Germany and the Czech Republic, with a large cast of memorable characters, and questions about good and evil. A 74-episode anime adaptation followed in 2004 and 2005. The name Tenma is a nod to Osamu Tezuka, the founder of modern manga.",
+                     "It is a binge, with eighteen volumes to read. But the plot keeps you going."
+                 ],
+        "start":  "Read the first two volumes, which set up the premise, and then decide.",
+        "together":  "Each write a prediction of who Johan really is, and check at the end.",
+        "ask":  "If you could save only one person, how would you decide who?"
+    },
+    {
+        "id":  "ent-pick-121",
+        "theme":  "e19",
+        "title":  "Cesária Évora",
+        "hook":  "The barefoot singer from Cape Verde whose slow, aching songs of longing made her an international star in her fifties.",
+        "medium":  "Music · Cape Verde · 1990s",
+        "body":  [
+                     "Cesária Évora was born in 1941 in Mindelo, a port city on the island of São Vicente in Cape Verde, a small country off the coast of West Africa. She sang in bars from the age of sixteen, and for years was little known outside the islands. Her music was morna, a slow, melancholy style that is full of saudade, a Portuguese-language word for deep longing. She often performed barefoot, which gave her the nickname the Barefoot Diva.",
+                     "Her international career took off in the 1990s, with albums such as Miss Perfumado in 1992, and she toured around the world and sang for large audiences in her fifties. She won a Grammy award for the album Voz d\u0027Amor, at the ceremony in 2004. Her voice is warm and worn, and her band is acoustic, with guitar, cavaquinho and clarinet. She died in December 2011.",
+                     "It is gentle, atmospheric music, ideal for a quiet evening at home, perhaps with a drink."
+                 ],
+        "start":  "Start with a compilation, and then go to Miss Perfumado for the full album.",
+        "together":  "Cook a meal while the album plays, and talk about places you miss.",
+        "ask":  "What is the place that you feel saudade for?"
+    },
+    {
+        "id":  "ent-pick-122",
+        "theme":  "e20",
+        "title":  "This American Life",
+        "hook":  "A weekly radio show built around true stories, which helped to shape the modern podcast.",
+        "medium":  "Radio and podcast · USA · 1995",
+        "body":  [
+                     "Each episode of This American Life has a theme, and brings together several stories on it. They might be funny, sad, strange or all three: a man who tries to return a jacket, a town with a secret, a family that cannot stop arguing about a recipe. The host, Ira Glass, introduces each piece with a warm, curious, offbeat voice, and links the stories together.",
+                     "The show started in 1995 on WBEZ, the public radio station in Chicago, which Glass created together with the station\u0027s manager, Torey Malatia. It spread to hundreds of public radio stations in the United States, and became one of the most downloaded podcasts. It has won major awards, including a Peabody. Its style, with intimate storytelling, ordinary people and sound design, influenced a whole generation of podcasters, and a team from the show later produced the hit podcast Serial.",
+                     "There are hundreds of episodes, and you can start anywhere. Many are available free online."
+                 ],
+        "start":  "Pick an episode with a title that sounds interesting, and try it on a walk.",
+        "together":  "Listen to one episode, and then each tell a true story from your own life.",
+        "ask":  "What is a true story from your life that sounds like it could not be true?"
+    },
+    {
+        "id":  "ent-pick-123",
+        "theme":  "e9",
+        "title":  "The Sopranos",
+        "hook":  "A New Jersey mob boss goes to therapy, and a TV drama changes forever.",
+        "medium":  "TV series · USA · 1999–2007",
+        "body":  [
+                     "Tony Soprano, played by James Gandolfini, is a mob boss who is having panic attacks. He seeks help from a psychiatrist, Dr Melfi, and the sessions give the audience a window into his mind. At the same time, he has to manage his crime family, his real family, including his controlling mother and his wife Carmela, and his teenage children. The show is violent and funny, and often both at once.",
+                     "David Chase created the series, and it aired on HBO from 1999 to 2007 over six seasons and 86 episodes. It showed that television drama could be as ambitious as film, and paved the way for the so-called golden age of television. The final episode, which aired in June 2007, ends with a sudden cut to black in the middle of a song, which has been argued about ever since.",
+                     "It is long, but it rewards watching in order. It is for adults, with strong language and violence."
+                 ],
+        "start":  "Start with the pilot, and give it at least four episodes.",
+        "together":  "Choose a favourite character, and argue about whether they are a villain.",
+        "ask":  "Do you think people can really change?"
     }
 ]

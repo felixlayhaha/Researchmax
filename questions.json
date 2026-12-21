@@ -8852,5 +8852,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  11
+    },
+    {
+        "id":  "k12-001",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What are the giant stone statues of Easter Island called?",
+        "options":  [
+                        "Moai",
+                        "Totems",
+                        "Kachinas",
+                        "Tiki"
+                    ],
+        "answer":  0,
+        "explanation":  "The moai were carved by the Polynesian settlers of Rapa Nui, mostly from volcanic tuff at the Rano Raraku quarry.",
+        "source":  "https://en.wikipedia.org/wiki/Moai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-002",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "What do Terry Hunt and Carl Lipo suggest about how the moai were moved?",
+        "options":  [
+                        "That they were walked upright with ropes",
+                        "That they were floated on rafts",
+                        "That they were carried by hundreds of people",
+                        "That they were moved on wheels"
+                    ],
+        "answer":  0,
+        "explanation":  "They argue that teams could rock the statues forward in a zigzag, and tested the idea with a replica, though not everyone agrees.",
+        "source":  "https://www.yahoo.com/news/articles/easter-island-moai-statues-may-160025873.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which country is Timbuktu?",
+        "options":  [
+                        "Mali",
+                        "Egypt",
+                        "Nigeria",
+                        "Morocco"
+                    ],
+        "answer":  0,
+        "explanation":  "Timbuktu is on the southern edge of the Sahara, in Mali, and was a famous centre of trade and scholarship.",
+        "source":  "https://en.wikipedia.org/wiki/Timbuktu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "How did librarians save the Timbuktu manuscripts in 2012?",
+        "options":  [
+                        "They secretly moved them out of the city, to Bamako, by night",
+                        "They buried them in the desert",
+                        "They shipped them to Paris",
+                        "They copied them by hand"
+                    ],
+        "answer":  0,
+        "explanation":  "A team led by Abdel Kader Haidara moved hundreds of thousands of manuscripts in trunks, by road and river.",
+        "source":  "https://www.smithsonianmag.com/history/Race-Save-Mali-Artifacts-180947965/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which astronomer\u0027s measurements of galaxy rotation helped to convince scientists that dark matter exists?",
+        "options":  [
+                        "Vera Rubin",
+                        "Edwin Hubble",
+                        "Carl Sagan",
+                        "Annie Jump Cannon"
+                    ],
+        "answer":  0,
+        "explanation":  "Rubin and Kent Ford found that stars far from galaxy centres orbit as fast as those near them.",
+        "source":  "https://ned.ipac.caltech.edu/level5/Sept17/Freese/Freese2.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-006",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "What did the Bullet Cluster show?",
+        "options":  [
+                        "Most of the mass of the colliding clusters separated from their hot gas",
+                        "Black holes can collide",
+                        "The universe is shrinking",
+                        "Galaxies form in a straight line"
+                    ],
+        "answer":  0,
+        "explanation":  "Gravitational lensing showed the mass passed through the collision, which suggests that dark matter hardly interacts with ordinary matter.",
+        "source":  "https://en.wikipedia.org/wiki/Bullet_Cluster",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which disease is the only human disease to have been eradicated?",
+        "options":  [
+                        "Smallpox",
+                        "Polio",
+                        "Measles",
+                        "Malaria"
+                    ],
+        "answer":  0,
+        "explanation":  "The World Health Assembly declared smallpox eradicated in 1980.",
+        "source":  "https://who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What did Edward Jenner notice about milkmaids in the 1790s?",
+        "options":  [
+                        "Those who had caught cowpox seemed protected from smallpox",
+                        "They never got colds",
+                        "They lived much longer",
+                        "They were stronger"
+                    ],
+        "answer":  0,
+        "explanation":  "This led to his vaccination experiment on James Phipps in 1796.",
+        "source":  "https://www.cdc.gov/smallpox/about/history.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-009",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which Roman emperor wrote the Meditations?",
+        "options":  [
+                        "Marcus Aurelius",
+                        "Nero",
+                        "Augustus",
+                        "Trajan"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote it in Greek as a private notebook, partly during military campaigns.",
+        "source":  "https://plato.stanford.edu/entries/marcus-aurelius/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-010",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which school of philosophy did Marcus Aurelius follow?",
+        "options":  [
+                        "Stoicism",
+                        "Epicureanism",
+                        "Cynicism",
+                        "Skepticism"
+                    ],
+        "answer":  0,
+        "explanation":  "Stoics taught that we should focus on what is in our control and accept the rest.",
+        "source":  "https://plato.stanford.edu/entries/marcus-aurelius/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-011",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which scholar argued that Homer\u0027s poems were built from oral formulas?",
+        "options":  [
+                        "Milman Parry",
+                        "Heinrich Schliemann",
+                        "Robert Graves",
+                        "Gilbert Murray"
+                    ],
+        "answer":  0,
+        "explanation":  "Parry noted repeated phrases such as swift-footed Achilles, and recorded oral poets in Yugoslavia.",
+        "source":  "https://en.wikipedia.org/wiki/Homeric_Question",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-012",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "How long does it take Odysseus to get home after the Trojan War?",
+        "options":  [
+                        "Ten years",
+                        "One year",
+                        "Three years",
+                        "Twenty-five years"
+                    ],
+        "answer":  0,
+        "explanation":  "Odysseus spends a decade travelling, meeting Circe, the Sirens, Polyphemus and other dangers.",
+        "source":  "https://en.wikipedia.org/wiki/Odyssey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-013",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Who founded the Bauhaus school in 1919?",
+        "options":  [
+                        "Walter Gropius",
+                        "Le Corbusier",
+                        "Frank Lloyd Wright",
+                        "Antoni Gaudí"
+                    ],
+        "answer":  0,
+        "explanation":  "Gropius founded it in Weimar to bring crafts and fine arts together.",
+        "source":  "https://www.metmuseum.org/essays/the-bauhaus-1919-1933",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-014",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What happened to the Bauhaus in 1933?",
+        "options":  [
+                        "It closed under pressure from the Nazi regime",
+                        "It moved to Paris",
+                        "It merged with another school",
+                        "It became a museum"
+                    ],
+        "answer":  0,
+        "explanation":  "Many teachers and students emigrated, spreading its ideas to the United States and elsewhere.",
+        "source":  "https://www.metmuseum.org/essays/the-bauhaus-1919-1933",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-015",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What did Guido of Arezzo use to name the notes ut, re, mi, fa, sol and la?",
+        "options":  [
+                        "The opening syllables of lines of a hymn to St John",
+                        "The names of his students",
+                        "Latin numbers",
+                        "Greek letters"
+                    ],
+        "answer":  0,
+        "explanation":  "Each line of the hymn Ut queant laxis starts one step higher than the last.",
+        "source":  "https://en.wikipedia.org/wiki/Ut_queant_laxis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-016",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What was Guido\u0027s key innovation in written music?",
+        "options":  [
+                        "Placing notes on a staff of lines",
+                        "Inventing the piano",
+                        "Writing the first opera",
+                        "Inventing the violin"
+                    ],
+        "answer":  0,
+        "explanation":  "A staff made pitch clear, so singers could read a tune they had not heard.",
+        "source":  "https://www.metmuseum.org/perspectives/musical-bodies-guidonian-hand",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-017",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Who designed the first set of 176 emoji in 1999?",
+        "options":  [
+                        "Shigetaka Kurita",
+                        "Steve Jobs",
+                        "Shigeru Miyamoto",
+                        "Masayoshi Son"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked for NTT DoCoMo, for its i-mode mobile service.",
+        "source":  "https://www.moma.org/collection/works/196070",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-018",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  3,
+        "question":  "Which emoji did Oxford Dictionaries pick as its Word of the Year in 2015?",
+        "options":  [
+                        "Face with tears of joy",
+                        "Red heart",
+                        "Thumbs up",
+                        "Crying face"
+                    ],
+        "answer":  0,
+        "explanation":  "It caused a stir, as the first time a picture was chosen.",
+        "source":  "https://www.computerhistory.org/exhibits/little-emoji-big-story/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-019",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "In which country did deaf children create a new sign language in the 1980s?",
+        "options":  [
+                        "Nicaragua",
+                        "Brazil",
+                        "Spain",
+                        "Mexico"
+                    ],
+        "answer":  0,
+        "explanation":  "Children at schools in Managua combined their home signs into a shared language, which later cohorts made more complex.",
+        "source":  "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-020",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "Which group of Nicaraguan signers used features such as breaking actions into parts and using space systematically?",
+        "options":  [
+                        "The youngest signers",
+                        "The teachers",
+                        "Visiting linguists",
+                        "The first students"
+                    ],
+        "answer":  0,
+        "explanation":  "Researchers found that younger cohorts added grammar, which suggests that children shape language as it develops.",
+        "source":  "https://languagecreationlab.uconn.edu/wp-content/uploads/sites/644/2014/03/senghascoppola2001.pdf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-021",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Of which city was Gilgamesh king?",
+        "options":  [
+                        "Uruk",
+                        "Babylon",
+                        "Nineveh",
+                        "Ur"
+                    ],
+        "answer":  0,
+        "explanation":  "Uruk was a city in Mesopotamia, in what is now Iraq.",
+        "source":  "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-022",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Who first read the flood story in the Gilgamesh tablets in 1872?",
+        "options":  [
+                        "George Smith",
+                        "Howard Carter",
+                        "Heinrich Schliemann",
+                        "Austen Henry Layard"
+                    ],
+        "answer":  0,
+        "explanation":  "Smith, a British Museum scholar, was studying tablets from Ashurbanipal\u0027s library at Nineveh.",
+        "source":  "https://www.nationalgeographic.com/history/world-history-magazine/article/history-gilgamesh-epic-discovery",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which ancient writer first described Pheidippides running to Sparta before the Battle of Marathon?",
+        "options":  [
+                        "Herodotus",
+                        "Homer",
+                        "Thucydides",
+                        "Aristotle"
+                    ],
+        "answer":  0,
+        "explanation":  "Herodotus does not mention a run from Marathon to Athens, which appears in later accounts.",
+        "source":  "https://en.wikipedia.org/wiki/Pheidippides",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "k12-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "What is the official length of a marathon?",
+        "options":  [
+                        "42.195 km",
+                        "40 km",
+                        "45 km",
+                        "50 km"
+                    ],
+        "answer":  0,
+        "explanation":  "The distance, 26 miles and 385 yards, was standardised in 1921, after the 1908 London Olympics.",
+        "source":  "https://www.nationalgeographic.com/history/article/marathon-ancient-history-modern-origins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which film won the Best Picture Oscar for 1960?",
+        "options":  [
+                        "The Apartment",
+                        "Psycho",
+                        "Spartacus",
+                        "Elmer Gantry"
+                    ],
+        "answer":  0,
+        "explanation":  "Billy Wilder\u0027s film won five Oscars, including Best Picture, Director and Original Screenplay.",
+        "source":  "https://www.oscars.org/oscars/ceremonies/1961",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What is the job of Shirley MacLaine\u0027s character in The Apartment?",
+        "options":  [
+                        "Lift operator",
+                        "Secretary",
+                        "Nurse",
+                        "Singer"
+                    ],
+        "answer":  0,
+        "explanation":  "Fran Kubelik works in the elevator of the insurance company where Baxter is a clerk.",
+        "source":  "https://en.wikipedia.org/wiki/The_Apartment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-003",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed The Battle of Algiers?",
+        "options":  [
+                        "Gillo Pontecorvo",
+                        "Costa-Gavras",
+                        "Roberto Rossellini",
+                        "Luchino Visconti"
+                    ],
+        "answer":  0,
+        "explanation":  "The Italian director shot it in the streets of Algiers, using many non-professional actors.",
+        "source":  "https://en.wikipedia.org/wiki/The_Battle_of_Algiers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-004",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  3,
+        "question":  "Why did the Pentagon screen The Battle of Algiers in 2003?",
+        "options":  [
+                        "As a case study on fighting an insurgency",
+                        "As a morale film",
+                        "To teach French",
+                        "For a film festival"
+                    ],
+        "answer":  0,
+        "explanation":  "It was shown to officers and experts amid the challenges of the war in Iraq.",
+        "source":  "https://responsiblestatecraft.org/battle-of-algiers-pentagon-screening/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Chungking Express?",
+        "options":  [
+                        "Wong Kar-wai",
+                        "John Woo",
+                        "Ang Lee",
+                        "Zhang Yimou"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote and shot it quickly, in about six weeks, in Hong Kong.",
+        "source":  "https://en.wikipedia.org/wiki/Chungking_Express",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which song does the waitress play repeatedly in Chungking Express?",
+        "options":  [
+                        "California Dreamin\u0027",
+                        "Hotel California",
+                        "Yesterday",
+                        "Imagine"
+                    ],
+        "answer":  0,
+        "explanation":  "The Mamas and the Papas song is tied to the character played by Faye Wong.",
+        "source":  "https://www.avclub.com/california-dreamin-on-a-hong-kong-night-1798271515",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed and starred in Pyaasa?",
+        "options":  [
+                        "Guru Dutt",
+                        "Raj Kapoor",
+                        "Dilip Kumar",
+                        "Satyajit Ray"
+                    ],
+        "answer":  0,
+        "explanation":  "Guru Dutt played Vijay, the poet, in the 1957 film.",
+        "source":  "https://en.wikipedia.org/wiki/Pyaasa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "In 2005 Pyaasa was included in which list?",
+        "options":  [
+                        "Time magazine\u0027s 100 best films",
+                        "Oscar nominees",
+                        "Cannes winners",
+                        "Forbes richest films"
+                    ],
+        "answer":  0,
+        "explanation":  "Time\u0027s All-TIME 100 Movies list included the 1957 Hindi classic.",
+        "source":  "https://entertainment.time.com/2005/02/12/all-time-100-movies/slide/pyaasa-1957/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-009",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What does Tsotsi find in a stolen car?",
+        "options":  [
+                        "A baby",
+                        "A suitcase of money",
+                        "A dog",
+                        "A gun"
+                    ],
+        "answer":  0,
+        "explanation":  "He decides to take the baby home, which sets off his change.",
+        "source":  "https://en.wikipedia.org/wiki/Tsotsi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-010",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Which award did Tsotsi win in 2006?",
+        "options":  [
+                        "Oscar for Best Foreign Language Film",
+                        "Palme d\u0027Or",
+                        "Golden Bear",
+                        "BAFTA for Best Film"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first South African film to win the award.",
+        "source":  "https://www.news24.com/news24/tsotsi-wins-oscar-20060306",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-011",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which martial art features in The Raid?",
+        "options":  [
+                        "Pencak silat",
+                        "Kung fu",
+                        "Judo",
+                        "Capoeira"
+                    ],
+        "answer":  0,
+        "explanation":  "Iko Uwais and Yayan Ruhian choreographed fights built on this Indonesian martial art.",
+        "source":  "https://en.wikipedia.org/wiki/The_Raid_(2011_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-012",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  3,
+        "question":  "At which festival did The Raid have its world premiere in 2011?",
+        "options":  [
+                        "Toronto International Film Festival",
+                        "Cannes",
+                        "Berlin",
+                        "Sundance"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in the Midnight Madness section, and became a cult hit.",
+        "source":  "https://en.wikipedia.org/wiki/The_Raid_(2011_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-013",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Who is the main antagonist swordsman in Final Fantasy VII?",
+        "options":  [
+                        "Sephiroth",
+                        "Ganondorf",
+                        "Bowser",
+                        "Kefka"
+                    ],
+        "answer":  0,
+        "explanation":  "Cloud confronts Sephiroth throughout the story.",
+        "source":  "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-014",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Who composed the music for Final Fantasy VII?",
+        "options":  [
+                        "Nobuo Uematsu",
+                        "Koji Kondo",
+                        "Yoko Shimomura",
+                        "Hans Zimmer"
+                    ],
+        "answer":  0,
+        "explanation":  "Uematsu composed music for many Final Fantasy games.",
+        "source":  "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-015",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who created Undertale?",
+        "options":  [
+                        "Toby Fox",
+                        "Notch",
+                        "Jonathan Blow",
+                        "Eric Barone"
+                    ],
+        "answer":  0,
+        "explanation":  "He made it almost entirely by himself, after a Kickstarter campaign in 2013.",
+        "source":  "https://en.wikipedia.org/wiki/Undertale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-016",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is the unusual feature of the fights in Undertale?",
+        "options":  [
+                        "You can spare monsters instead of fighting",
+                        "You cannot move",
+                        "They are timed",
+                        "They are played with cards"
+                    ],
+        "answer":  0,
+        "explanation":  "Its tagline was a traditional RPG where no one has to get hurt.",
+        "source":  "https://en.wikipedia.org/wiki/Undertale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-017",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who wrote and drew the manga Monster?",
+        "options":  [
+                        "Naoki Urasawa",
+                        "Hayao Miyazaki",
+                        "Osamu Tezuka",
+                        "Katsuhiro Otomo"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran in Big Comic Original from 1994 to 2001.",
+        "source":  "https://en.wikipedia.org/wiki/Monster_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-018",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is the profession of Kenzo Tenma?",
+        "options":  [
+                        "Surgeon",
+                        "Detective",
+                        "Teacher",
+                        "Pilot"
+                    ],
+        "answer":  0,
+        "explanation":  "Tenma saves the boy Johan, who later becomes a serial killer.",
+        "source":  "https://en.wikipedia.org/wiki/Monster_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-019",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which country was Cesária Évora from?",
+        "options":  [
+                        "Cape Verde",
+                        "Brazil",
+                        "Angola",
+                        "Mozambique"
+                    ],
+        "answer":  0,
+        "explanation":  "She was born in Mindelo on the island of São Vicente.",
+        "source":  "https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-020",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "What was Cesária Évora\u0027s nickname?",
+        "options":  [
+                        "The Barefoot Diva",
+                        "The Silver Voice",
+                        "The Island Queen",
+                        "The Golden Nightingale"
+                    ],
+        "answer":  0,
+        "explanation":  "She often performed without shoes.",
+        "source":  "https://www.npr.org/sections/therecord/2011/12/17/143893835/ces-ria-vora-grammy-winning-cape-verdean-singer-has-died",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-021",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who hosts This American Life?",
+        "options":  [
+                        "Ira Glass",
+                        "Terry Gross",
+                        "Joe Rogan",
+                        "Sarah Koenig"
+                    ],
+        "answer":  0,
+        "explanation":  "Glass co-created the show in 1995 at WBEZ in Chicago.",
+        "source":  "https://en.wikipedia.org/wiki/This_American_Life",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-022",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In which city did This American Life begin?",
+        "options":  [
+                        "Chicago",
+                        "New York",
+                        "Los Angeles",
+                        "Boston"
+                    ],
+        "answer":  0,
+        "explanation":  "It started on public radio station WBEZ.",
+        "source":  "https://en.wikipedia.org/wiki/This_American_Life",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-023",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Tony Soprano?",
+        "options":  [
+                        "James Gandolfini",
+                        "Bryan Cranston",
+                        "Steve Buscemi",
+                        "Michael Imperioli"
+                    ],
+        "answer":  0,
+        "explanation":  "Gandolfini played the New Jersey mob boss in the HBO series.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sopranos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
+    },
+    {
+        "id":  "e12-024",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "How did The Sopranos end?",
+        "options":  [
+                        "A sudden cut to black",
+                        "A wedding",
+                        "A flashback",
+                        "A car crash"
+                    ],
+        "answer":  0,
+        "explanation":  "The 2007 finale cut off mid-song, and viewers argued about its meaning.",
+        "source":  "https://en.wikipedia.org/wiki/Made_in_America_(The_Sopranos)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  12
     }
 ]
