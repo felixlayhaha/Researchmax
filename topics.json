@@ -1161,5 +1161,281 @@
                          "The Magna Carta Project at the University of East Anglia has a searchable translation of the 1215 text."
                      ],
         "ask":  "If you could add one clause to a modern charter of rights, what would it be?"
+    },
+    {
+        "id":  "top-052",
+        "title":  "The Rosetta Stone: the slab that unlocked hieroglyphs",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "For fourteen centuries nobody could read Egyptian writing, until soldiers digging a fort found a stone with the same text three times.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "By the fourth or fifth century CE, the last people who could read Egyptian hieroglyphs had died out. The writing survived on temple walls, tombs and monuments all over Egypt, but nobody knew how to read it. Scholars guessed that the signs were symbols for ideas, a kind of mysterious picture code. For well over a thousand years, the voice of ancient Egypt was silent.",
+                     "The key turned up in July 1799, during Napoleon\u0027s military expedition to Egypt. French soldiers were strengthening a fort near the town of Rashid, known to Europeans as Rosetta, in the Nile Delta, when they found a large slab of dark stone, covered with writing. Accounts differ on the exact date and on who first spotted it, and some credit an Egyptian labourer rather than the French officer usually named. What mattered was what it said, or rather how it said it. The text was carved three times, in three different scripts: hieroglyphs at the top, a cursive Egyptian script called demotic in the middle, and ancient Greek at the bottom.",
+                     "Scholars could still read Greek, and quickly worked out that the Greek text was a decree issued by priests in honour of the king Ptolemy V, from the second century BCE, usually dated to 196 BCE. If the three parts said the same thing, then the Greek could be a way into the other two. Napoleon himself left Egypt in August 1799, and after the French were defeated by British and Ottoman forces, the stone passed into British hands. In 1802, it was placed in the British Museum in London, where it has remained ever since and is among the most visited objects in the collection.",
+                     "The decipherment was a race, and the competitors included two outstanding minds. The English polymath Thomas Young, who also made major contributions to physics and medicine, made early progress. He worked out that some of the hieroglyphs enclosed in oval rings, called cartouches, were royal names, and he identified the name of Ptolemy, along with some sound values. But he was not able to take it much further.",
+                     "The breakthrough was made by the French scholar Jean-François Champollion, who had been fascinated by Egypt since childhood, and who knew Coptic, the last descendant of the ancient Egyptian language, which was still used in the Christian church. In 1822, working from the cartouches, he recognised the name of Ramses, and realised that the signs combined phonetic sounds with symbols for ideas. This meant that hieroglyphs were a real writing system, which recorded the Egyptian language, rather than a code for ideas. On 27 September 1822, he announced his results at the Académie des Inscriptions in Paris. It is said that he rushed to tell his brother, shouted that he had it, and fainted.",
+                     "The consequences were enormous. Within a few years, scholars were reading the inscriptions on the walls of tombs and temples, papyrus documents, letters and literature. They could finally hear the Egyptians speak in their own words, about kings and gods, taxes and love poems. Egyptology was born as a discipline.",
+                     "The stone itself has a complicated legacy. It is the subject of a long-running request from Egypt for its return, which the British Museum has so far declined. The phrase \"Rosetta Stone\" has come to mean any key that unlocks a hard problem, and it gives its name to a well-known language-learning program, and to a European space probe.",
+                     "Nothing about the stone\u0027s content is dramatic. It is a dull piece of priestly politics, thanking the king for tax breaks. It is a reminder that the thing that unlocks a lost world can be quite ordinary, as long as it happens to say the same thing in two languages."
+                 ],
+        "pointers":  [
+                         "The British Museum website has a page on the Rosetta Stone with a high-resolution image.",
+                         "Try writing your own name in hieroglyphs with an online phonetic chart, and see how much of it works."
+                     ],
+        "ask":  "If a future civilisation found only one object from today, what would you want it to say about us?"
+    },
+    {
+        "id":  "top-053",
+        "title":  "The Great Stink: the summer London\u0027s river nearly drove out Parliament",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "In 1858, a hot summer and a foul river forced politicians to build a sewer system.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "By the middle of the nineteenth century, London was the largest city in the world, and it had a problem. Millions of people, with the new luxury of flush toilets, were sending their waste into old cesspits and drains, many of which emptied straight into the River Thames. The same river supplied much of the city\u0027s drinking water. The result was a stinking, contaminated waterway, and repeated epidemics of cholera, typhoid and other diseases.",
+                     "At the time, most doctors and officials believed that disease was caused by foul air, a theory known as miasma. According to this view, bad smells themselves were dangerous, and cholera was carried on the stench from rotting matter. This was wrong, but it had a surprisingly helpful effect: it made people want to get rid of the smells. A physician named John Snow had shown, during the Soho cholera outbreak of 1854, that the disease was spread through contaminated water, but his idea was not widely accepted at the time.",
+                     "The crisis came in the summer of 1858. A heat wave raised the temperature of the river, and the smell from the Thames became overwhelming. The newspapers called it the **Great Stink**. The effect was greatest at the Houses of Parliament, which stood on the riverbank, and where the members found it hard to work. A popular story says that the curtains in the building were soaked with lime chloride to mask the smell, and that some members considered moving the sittings elsewhere. Whether or not every detail is accurate, the stench clearly made the politicians suffer along with everyone else.",
+                     "Parliament had put off action for years, because of arguments over cost and who should pay. Now it rushed through a bill in a matter of weeks that gave the Metropolitan Board of Works the money it needed to construct a vast new sewer system. The engineer in charge was Joseph Bazalgette, the board\u0027s chief engineer, who had already drawn up plans.",
+                     "Bazalgette\u0027s scheme was on an enormous scale. It consisted of around 1,100 miles of street sewers, which fed into a network of large interceptor sewers running parallel to the river, which carried waste east, beyond the city, to outfalls where it could be discharged on the outgoing tide. Pumping stations, including the ornate Crossness works, lifted the sewage where gravity could not do the job. Along the way, parts of the sewers were built beneath new embankments along the Thames, which also created new roads and gardens. Sources give different completion dates, with the first stage opening in the mid-1860s and the whole project finished around 1875.",
+                     "The results were dramatic. London did suffer a cholera outbreak in 1866 in the East End, which had not yet been connected to the new system, but the rest of the city was largely spared. Over time, cholera ceased to be a threat. It is often said that Bazalgette saved more lives than any other Victorian public official, though the credit has to be shared with the discoveries of Snow and others about how the disease actually spreads.",
+                     "It is one of the great ironies of the story that the project was driven by a wrong theory. Miasma was a false explanation, yet the solution it led to was the right one. The sewers removed the contaminated water from where people drank it, and that is what saved lives.",
+                     "Much of Bazalgette\u0027s system is still in use today, more than 150 years later, though it is now stretched by a population far larger than it was designed for. It is a good example of how infrastructure can be quietly doing its job in the background, until the day it fails."
+                 ],
+        "pointers":  [
+                         "The London Museum website has a good account of the Great Stink and of how Bazalgette built the sewers.",
+                         "The Crossness Pumping Station in south-east London is open to visitors on some days, with its original Victorian engines."
+                     ],
+        "ask":  "What is a piece of unglamorous infrastructure that you think we should appreciate more? What would you notice first if it stopped working?"
+    },
+    {
+        "id":  "top-054",
+        "title":  "The Atacama: the desert where it almost never rains",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "A strip of Chile so dry that scientists use its soil to rehearse looking for life on Mars.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Between the Andes mountains and the Pacific Ocean, along the northern coast of Chile, lies a narrow strip of land called the **Atacama Desert**. It is usually described as the driest nonpolar desert in the world. Only certain parts of Antarctica, such as the McMurdo Dry Valleys, are drier. Some places in the Atacama receive an average of only a fraction of a millimetre of rain a year, one study reports a site averaging around 0.15 millimetres, and in some regions, rain may fall as rarely as once in twenty years.",
+                     "The reason for the extreme dryness is a combination of geography and ocean currents. The Andes block moist air from the east. To the west, the cold Humboldt Current runs north along the coast, which cools the air above it and suppresses rain clouds. The result is a rain shadow on one side and a cold ocean on the other, which together have kept the region arid for a very long time, possibly millions of years.",
+                     "Despite the dryness, the desert is not completely lifeless. Fog rolling in from the coast supplies moisture to some plants and microbes. After rare rainstorms, parts of the Atacama can burst into bloom, in an event called the \"flowering desert\", when seeds that have been lying dormant for years suddenly germinate and cover the ground with colour. Some bacteria and other microbes survive in salt crusts and cracks in rocks, taking water from the air.",
+                     "The Atacama\u0027s hostile environment has made it a favourite of scientists who study life in extreme conditions. NASA and others consider the soil near a place called Yungay to be one of the closest places on Earth to the surface of Mars. In a 2003 study, researchers duplicated the experiments that the Viking landers carried out on Mars in the 1970s to search for signs of life, and used them on soil from the region. They could not detect any signs of life in the samples. This is a useful reminder of how difficult it can be to detect life, and it helps scientists to test instruments before they are sent to other planets.",
+                     "The desert is also rich in minerals. In the nineteenth century, it was the site of a boom in sodium nitrate, or saltpetre, which was used as fertiliser and in explosives, and the competition for these deposits was a factor in a war in the 1880s between Chile, Peru and Bolivia, known as the War of the Pacific. Today, it is a major centre of copper mining, and holds some of the world\u0027s largest reserves of lithium, a metal important to batteries. The old nitrate towns, abandoned when synthetic alternatives were developed, now stand as ghost towns.",
+                     "People have lived in this landscape for thousands of years. The Chinchorro people, who lived along the coast, created some of the oldest known artificially preserved mummies, thousands of years older than those of ancient Egypt, partly helped by the dry conditions. The dryness preserves things well, including bodies, wood and cloth.",
+                     "Visitors to the Atacama will find salt flats, geysers, volcanoes, and a sky that is exceptionally clear, which also makes the region a magnet for astronomers. Its landscapes have often been compared to another planet.",
+                     "The Atacama is a reminder that Earth contains conditions far more extreme than most of us ever see. Its lesson is that life is remarkably persistent, but that water is the thing it depends on most."
+                 ],
+        "pointers":  [
+                         "NASA\u0027s Astrobiology site has pages about the Atacama as a Mars analogue.",
+                         "Look up photographs of the \"flowering desert\" after rain. They are astonishing."
+                     ],
+        "ask":  "Would you rather visit the driest place on Earth or the wettest? What would you pack?"
+    },
+    {
+        "id":  "top-055",
+        "title":  "Schrödinger\u0027s cat: a joke about quantum physics that became a symbol",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "A thought experiment meant to show how absurd an idea was became its most famous illustration.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "In 1935, the Austrian physicist Erwin Schrödinger, who had helped to found quantum mechanics, published a short thought experiment. It was not meant as an explanation of quantum theory. It was meant as a criticism. Today it is one of the most famous images in science, and most people who know it do not know what it was originally for.",
+                     "Here is the setup. A cat is sealed in a steel box, along with a flask of poison, a hammer, a Geiger counter and a tiny amount of a radioactive substance. In the course of an hour, there is, say, a fifty per cent chance that one atom of the substance will decay. If it does, the counter triggers the hammer, which smashes the flask and kills the cat. If not, the cat lives. Nobody can see inside the box.",
+                     "The puzzle comes from the way quantum mechanics describes tiny things like atoms. According to the standard theory, before it is measured, a radioactive atom is not definitely decayed or not decayed. Instead, it is described as a mixture of both possibilities, called a **superposition**, and only when we measure it does it settle into one outcome. This was the view associated with the Danish physicist Niels Bohr and others, known as the Copenhagen interpretation. Schrödinger\u0027s point was to ask what this implies when the atom\u0027s fate is tied to a cat. If the atom is in a superposition, then so is the whole contraption, and the cat, which is both alive and dead until someone opens the box.",
+                     "Schrödinger thought that this was ridiculous. He called it a \"ridiculous case\", and the experiment was his way of showing that the idea could not be applied to large objects without absurd results. It was also motivated by a recent paper by Albert Einstein, Boris Podolsky and Nathan Rosen, which had raised its own objections to quantum theory, and by his correspondence with Einstein, who was also unhappy with the standard view.",
+                     "Over the decades, physicists have responded in different ways. Some say that the act of observation does something special, though what counts as an observer, and whether it needs a conscious mind, is hotly debated. Others favour the many-worlds interpretation, in which the universe splits, so that in one branch the cat is alive, and in another it is dead, and both are equally real. Another approach, widely used today, stresses a process called decoherence, in which a large object like a cat interacts so quickly and so thoroughly with its surroundings that its quantum mixture is effectively lost, long before anyone looks. On this view, a cat could never be seen as a mixture. Still others propose changing the theory itself. There is no agreement on which, if any, is correct.",
+                     "What is certain is that quantum effects have been observed in larger and larger systems. Experiments have placed groups of atoms, and even tiny mechanical objects, into superpositions, though nothing remotely as large as a cat. These experiments are partly motivated by the wish to find where quantum behaviour gives way to everyday behaviour.",
+                     "The image has also escaped from physics into popular culture, where it is used for anything that is uncertain or undecided, often in ways that would have annoyed Schrödinger. It features in jokes, T-shirts and television. It is perhaps the best example of a thought experiment which has outlived its original purpose.",
+                     "The next time someone says something is both true and false, \"like Schrödinger\u0027s cat\", you might gently mention that the cat was supposed to be a warning against that."
+                 ],
+        "pointers":  [
+                         "The Stanford Encyclopedia of Philosophy has an in-depth entry on the measurement problem, which covers the cat.",
+                         "Look up \"Schrödinger\u0027s cat\" on a physics education site such as PBS Nova to see the many-worlds explanation illustrated."
+                     ],
+        "ask":  "Is there anything in your own life that feels like it is both one thing and another until you look? What happens when you do?"
+    },
+    {
+        "id":  "top-056",
+        "title":  "Alfred Wegener: the meteorologist who moved the continents",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "He noticed that the coasts of Africa and South America fit together, and was ignored for decades.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Look at a map of the world, and you may notice something odd. The east coast of South America and the west coast of Africa look as if they could be pieces of a jigsaw. Many people had noticed this before the twentieth century, including the Flemish mapmaker Abraham Ortelius in the 1500s, but they had no way to explain it, and mostly assumed it was a coincidence.",
+                     "In 1912, a German meteorologist and polar explorer named Alfred Wegener put forward a bold idea. He proposed that the continents had once been joined together in a single giant landmass, which he later called **Pangaea**, and that they had slowly drifted apart over millions of years. He set out his case in a book, *The Origin of Continents and Oceans*, first published in German in 1915, and revised several times.",
+                     "Wegener did not rely only on the shape of the coastlines. He collected evidence from many fields. Fossils of the same ancient plants and animals, such as the small reptile *Mesosaurus*, were found on continents separated by wide oceans, which was difficult to explain if the oceans had always been there. Rock formations and mountain ranges seemed to continue from one continent to another, as if they had been cut apart. And there were signs of ancient climates in the wrong places, such as evidence of glaciers in regions that are now tropical.",
+                     "Yet the scientific establishment rejected the idea. The main objection was that Wegener could not say what force could move whole continents through the solid rock of the ocean floor. His own suggestions, including the effect of the Earth\u0027s rotation and tidal forces, were too weak, and physicists said so. Many geologists also had a strong attachment to the existing view that the continents were fixed. Some of the criticism was personal, as he was seen as an outsider, a meteorologist who had strayed into geology.",
+                     "A few scientists supported him. The British geologist Arthur Holmes suggested in the 1920s and 1930s that slow convection currents in the Earth\u0027s mantle, driven by heat, might provide the mechanism. But for a long time, this was a minority view. Wegener himself died in 1930, during an expedition to the Greenland ice sheet, never having seen his idea accepted.",
+                     "The turning point came in the middle of the twentieth century, with new data from the ocean floor. Mapping of the seabed in the 1950s and 1960s revealed a vast chain of underwater mountains, the mid-ocean ridges, and studies of magnetic patterns in the rock on either side of them showed that new crust was being created at the ridges and was spreading outward. In the early 1960s, the geologists Harry Hess and Robert Dietz put forward the theory of seafloor spreading. By the late 1960s, it had been combined with the idea of drifting continents into the theory of **plate tectonics**, and it became the foundation of modern geology.",
+                     "Plate tectonics explains earthquakes, volcanoes, mountain building and the shape of the oceans. Today, satellite measurements can detect the continents moving, at roughly the speed at which fingernails grow, a few centimetres per year. Debates about the details continue, including about what drives the plates, but the general picture is accepted.",
+                     "Wegener\u0027s story is often told as a tale of a lone genius proved right. It is more complicated than that, since his proposed mechanism was wrong, and his critics had a point. But he was right about the central claim, and his case shows that a good idea can be correct before there is enough evidence to prove it."
+                 ],
+        "pointers":  [
+                         "The US Geological Survey\u0027s page \"Continental Drift\" has diagrams of the fossil evidence.",
+                         "Try cutting out the continents from a map and fitting them together. The best match uses the edge of the continental shelf, not the coastline."
+                     ],
+        "ask":  "Can you think of an idea that was dismissed at first and later accepted? What made the difference?"
+    },
+    {
+        "id":  "top-057",
+        "title":  "The octopus: an alien mind in the sea",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "Three hearts, blue blood, and a brain whose neurons are spread through its arms.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "Octopuses are some of the strangest animals on Earth. They are molluscs, related to snails and clams, but they have a body plan unlike anything else. Their ancestors left behind the heavy shells of their relatives, and the octopus is a soft, boneless creature with eight arms and a beak, able to squeeze through any gap that is larger than its beak. It is no wonder that many people describe them as alien.",
+                     "Start with their anatomy. An octopus has three hearts. Two of them pump blood through the gills, where it picks up oxygen, and the third pumps the oxygenated blood around the rest of the body. The third heart stops beating when the octopus swims, which may be one reason why they prefer to crawl, as swimming is tiring for them. And their blood is blue. Instead of the iron-based haemoglobin that gives our blood its red colour, octopuses use a copper-based protein called haemocyanin to carry oxygen, which is better suited to cold, low-oxygen water.",
+                     "Their nervous systems are also unusual. The common octopus has around 500 million neurons, about as many as a dog, which is large for an invertebrate. But the way they are arranged is very different from ours. Sources vary, but the majority of the neurons, roughly two-thirds in some estimates and about sixty per cent in others, are found in the arms rather than in the central brain. Each arm can, to a degree, taste, touch and make decisions on its own. An arm cut off from the body can still react to a touch for a while. In effect, the octopus has a central brain and eight smaller ones, which cooperate.",
+                     "This distributed system seems to support some impressive behaviour. Octopuses are famous escape artists in aquariums, and there are many stories of them unscrewing jar lids, opening latches and slipping out of tanks. They are also skilled at camouflage, changing colour and texture in a fraction of a second, even though they are thought to be colour-blind in the usual sense. How they manage this is still being studied.",
+                     "There is also evidence of tool use. In 2009, researchers in Indonesia reported that veined octopuses had been seen collecting discarded coconut shells, carrying them along the seabed, and then assembling them into a shelter. This was a striking example, since the animals were carrying an object that was not useful at the time, but would be later, which suggests a form of planning.",
+                     "Octopuses can also learn from experience, and some seem to recognise individual humans. Keepers sometimes report that an octopus will squirt water at a person it dislikes, but not at others. Such stories are difficult to test, and researchers advise some caution about interpreting them. Still, studies of the octopus\u0027s learning and memory suggest a degree of flexibility rare among invertebrates.",
+                     "There is a sad side to their biology. Most octopuses live for only a year or two, and many die soon after reproducing. The female guards her eggs without eating, and dies after they hatch. This means that octopuses cannot learn from their parents, and that each one has to figure out the world for itself, which makes their intelligence even more remarkable.",
+                     "Their last common ancestor with us lived more than 500 million years ago, and was probably a simple worm-like creature. That means that intelligence has arisen at least twice, along very different evolutionary paths. When you look into an octopus\u0027s eye, you are looking at another way of being a mind."
+                 ],
+        "pointers":  [
+                         "The documentary *My Octopus Teacher* (2020) follows a man\u0027s relationship with a wild octopus. It is moving, though its interpretation of the animal\u0027s feelings is a matter of opinion.",
+                         "The Smithsonian Magazine\u0027s \"Ten wild facts about octopuses\" is a good starting point."
+                     ],
+        "ask":  "If you could have one octopus ability, which would you choose: camouflage, squeezing through any gap, or arms that think for themselves?"
+    },
+    {
+        "id":  "top-058",
+        "title":  "Tulip mania: the bubble that may never have burst the way we think",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "The famous story of ruined Dutch merchants is much shakier than the legend.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Tulip mania is one of the most famous episodes in economic history. The story, as it is usually told, goes like this. In the Netherlands in the 1630s, the new and exotic tulip became a craze. People of all classes, from merchants to chimney sweeps, bought and sold bulbs at ever more absurd prices. A single bulb could cost as much as a house. Then, in February 1637, the market collapsed, and thousands were ruined. It has been used for centuries as a warning about speculative bubbles and the madness of crowds.",
+                     "Part of this story is true. Tulips had arrived in Europe from the Ottoman Empire in the sixteenth century, and they were rare, beautiful and fashionable. The most prized were varieties with dramatic streaks of colour, which, as was discovered much later, were caused by a virus, though growers at the time did not know that. The most famous, known as Semper Augustus, was said to sell for enormous sums. At the peak, in the winter of 1636 to 1637, some single bulbs changed hands for more than ten times the annual income of a skilled craftsman. One account says that a bulb sold for more than the price of a fine house on a fashionable Amsterdam canal.",
+                     "But historians have questioned the rest of the story. The main source of the legend is a book published in 1841 by the Scottish journalist Charles Mackay, *Extraordinary Popular Delusions and the Madness of Crowds*, which gave a vivid account of the mania, and which has been repeated ever since. Mackay relied on pamphlets and commentary from the time, many of them written by moralists who disapproved of the new wealth and the trade in luxuries, and who had a reason to exaggerate the folly.",
+                     "In the 2000s, the historian Anne Goldgar went back to the Dutch archives, looking for evidence of the ruined investors. She found far less than the legend suggested. The trade in tulips was quite narrow, involving mainly wealthy merchants and craftsmen, and not the ordinary population. Of the transactions she found, only a handful were for very high prices. She was unable to find a single case of a person who had gone bankrupt because of the crash. And there is no sign that the broader Dutch economy suffered much, which is hard to square with the idea of a catastrophic crash.",
+                     "What did happen? There was a real boom in prices, which fell sharply in early 1637. Many buyers refused to honour their contracts, because the prices had collapsed, and local authorities struggled to decide what to do about the disputes. In the end, a compromise was reached under which buyers could pay a small fraction of the agreed price to be released from their contract. This caused some distress, and perhaps some loss of trust, but not widespread ruin.",
+                     "This does not mean that nothing unusual happened. The prices were remarkable, and the trade in contracts for future delivery of bulbs, which were bought and sold before they were even dug up, resembles later financial markets. And Goldgar herself has cautioned against dismissing the episode as entirely rational. It was a bubble of sorts, but a much smaller and more contained one than the legend says.",
+                     "Why does the myth persist? One reason is that it is a satisfying story, with a clear moral. It suits those who want to warn against speculation, and it has been retold by writers and economists ever since. Another is that it is easy to repeat a good anecdote without checking its sources. The tale is, in a way, a bubble of its own, inflated by repetition.",
+                     "The practical lesson is a double one. Be wary of financial manias, which do happen. But be equally wary of stories about them that seem too perfect, since the details might have grown in the telling."
+                 ],
+        "pointers":  [
+                         "The Smithsonian Magazine article \"There Never Was a Real Tulip Fever\" interviews Anne Goldgar and is easy to read.",
+                         "Look up Goldgar\u0027s book *Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age* for the full story."
+                     ],
+        "ask":  "What financial or cultural craze of recent years do you think will look foolish in hindsight? What would make you change your mind?"
+    },
+    {
+        "id":  "top-059",
+        "title":  "The Mozart effect: does classical music make you smarter?",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "A small study of college students turned into a national policy, and the facts did not keep up.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "In 1993, three researchers at the University of California, Irvine, Frances Rauscher, Gordon Shaw and Katherine Ky, published a short paper in the journal *Nature*. Thirty-six college students had been asked to complete a spatial reasoning task, for example imagining how a folded piece of paper would look when cut and unfolded. Before one of the tasks, the students listened for ten minutes to a Mozart sonata for two pianos. Their scores were a few points higher than after listening to a relaxation tape or to silence.",
+                     "The finding was modest. It concerned a particular kind of spatial task, it had been tested on college students, and the improvement lasted only for about ten to fifteen minutes. The authors did not claim that listening to Mozart made anyone more intelligent in general. But the story that spread was very different. The press reported that listening to classical music made you smarter, and the idea soon became known as the **Mozart effect**.",
+                     "It was a time of intense interest in early childhood development, and the idea struck a chord. Parents bought classical music recordings for their babies, and a book and a line of products followed. In the late 1990s, the governor of Georgia, Zell Miller, proposed spending state money to give every newborn in the state a recording of classical music, and the legislature supported the programme. Other states considered similar measures. It seemed such an easy way to give children a head start.",
+                     "Scientists meanwhile tried to repeat the original results, with mixed outcomes. Some studies found no effect at all. Others found a small and short-lived improvement, but not just with Mozart. A different explanation emerged: that any activity which puts a person in a good mood or increases their alertness might give a brief boost to performance on a test. In one well-known set of experiments, people who listened to a story they enjoyed did as well as those who listened to music. The researchers who had made the original claim defended it, pointing out that the effect depended on the right kind of task and conditions, but the idea that music makes children cleverer in any lasting way found little support.",
+                     "This does not mean that music is of no value. There is evidence that learning to play an instrument, as opposed to listening, is associated with benefits in some areas, such as hearing and certain kinds of memory, though researchers continue to argue about whether this is because music training causes the benefits, or because children who take lessons differ in other ways. And music has its own rewards, in enjoyment, in emotion and in culture.",
+                     "The Mozart effect is a good case study in how scientific findings change as they move into the public realm. A cautious result, limited to a particular task and a few minutes, was turned into a general claim about intelligence, and then into policy and products. At each step, qualifications were dropped. This happens often, with dietary studies and brain-training games, among others.",
+                     "There is a lesson for readers too. When a headline promises a simple trick to improve your mind, it is worth looking for the original study, and asking how many people were tested, what exactly was measured, and whether anyone else has found the same thing. A short delay for checking is worth it.",
+                     "As for what to do: listen to Mozart because it is lovely. That is reason enough."
+                 ],
+        "pointers":  [
+                         "The NPR piece \"Mozart Effect Was Just What We Wanted to Hear\" covers the story and the aftermath.",
+                         "Try your own mini-experiment: do a puzzle after silence, and again after music you enjoy. Does it make a difference to you?"
+                     ],
+        "ask":  "What kind of music helps you concentrate, and what kind makes it impossible? Does it match what you would expect?"
+    },
+    {
+        "id":  "top-060",
+        "title":  "Esperanto: the language invented to unite the world",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "A Polish eye doctor designed a language in the 1880s that is still spoken today.",
+        "theme":  "k18",
+        "minutes":  4,
+        "body":  [
+                     "In the late nineteenth century, Białystok was a town in the Russian Empire where people of several languages lived side by side: Poles, Russians, Germans and Yiddish-speaking Jews. A young man who grew up there, Ludwik Lejzer Zamenhof, noticed that people who could not understand one another often distrusted one another. He came to believe that a neutral, easy-to-learn language, owned by no nation, could reduce this hostility. He trained as an eye doctor, and spent years working on his idea in his spare time.",
+                     "In July 1887, he published a small booklet, in Russian, describing his creation. It was called *Unua Libro*, or \"First Book\", and it was signed with the pen name *Doktoro Esperanto*, meaning \"Doctor Hopeful\". The language soon took its name from the pseudonym. **Esperanto** was born.",
+                     "Zamenhof designed it to be as easy as possible. The grammar has no exceptions or irregular verbs. Nouns end in *-o*, adjectives in *-a*, adverbs in *-e*, and verbs have a single ending for each tense. So *bona* means good, *bone* means well, and *bono* means goodness. Words can be built up from roots by adding standard prefixes and suffixes: *mal-* gives the opposite, so *granda* is big, and *malgranda* is small. Most of the vocabulary comes from European languages, particularly the Romance languages, with some from Germanic and Slavic sources. A learner can acquire a working knowledge in a fraction of the time it takes to learn a natural language, though it should be said that the claim is hard to test properly.",
+                     "The language spread surprisingly quickly. Within a few years, there were Esperanto journals, clubs and textbooks. The first World Congress of Esperanto took place in 1905 in Boulogne-sur-Mer, France, with 688 participants from twenty countries. Esperanto speakers began to form international networks, correspond across borders and hold annual congresses, which still take place today.",
+                     "There were obstacles, though. Some people saw it as a threat. In the twentieth century, governments in Germany under the Nazis and in the Soviet Union under Stalin persecuted Esperanto speakers, suspecting them of international connections. Zamenhof himself, who was Jewish, died in 1917, and several members of his family were killed in the Holocaust.",
+                     "Today, estimates of the number of speakers vary enormously. Some say around 100,000 people can speak it fluently, while others give figures up to two million, depending on how \"speaking\" is defined. There are also a small number of native speakers, perhaps a thousand or two, who grew up speaking it at home, usually because their parents met through the language. Esperanto has a modest literature, with original works and translations, and it is used in online communities, on language-learning apps and in some music.",
+                     "It never became a world language, and English is now the dominant international language. But in a sense it achieved something that most invented languages do not. It was lived in. It has a community, a culture and jokes.",
+                     "Whether it is a failure or a success depends on what you think it was for. It did not end the hostility between nations. But it showed that a language can be built on purpose, and that people will use it for the pleasure of talking with a stranger on the other side of the world."
+                 ],
+        "pointers":  [
+                         "Try a few lessons on a free site such as Duolingo or lernu.net, and see how fast you pick up the basics.",
+                         "Look up the Esperanto word for \"hope\" and the first line of Zamenhof\u0027s hymn \"La Espero\"."
+                     ],
+        "ask":  "If you could pick one language for everyone in the world to learn as a second language, which would it be? Would you choose an invented one?"
+    },
+    {
+        "id":  "top-061",
+        "title":  "Deep Blue versus Kasparov: when a computer beat the world chess champion",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "In May 1997, a machine beat the best human chess player in a full match for the first time.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "For decades, chess was seen as a benchmark for intelligence. If a machine could beat the best human at a game that demands calculation, foresight and strategy, many thought, it would be a landmark. From the 1950s, computer scientists worked on programs that could play chess, and over the following decades, machines slowly got better.",
+                     "By the 1990s, the world champion was Garry Kasparov, a Russian grandmaster who is often considered one of the greatest players of all time. IBM had been developing a chess computer, nicknamed **Deep Blue**, designed to search through hundreds of millions of positions each second, using special-purpose chips. In February 1996, the two met in Philadelphia for a six-game match. Deep Blue won the first game, the first time a computer had beaten a reigning world champion in a game played under standard tournament conditions. But Kasparov recovered, and won the match by four points to two.",
+                     "IBM went away to improve the machine, and a rematch was held in New York in May 1997. It began on 3 May. Kasparov won the first game, and Deep Blue won the second, in a game in which a surprising quiet move by the computer unsettled Kasparov, who suspected that a human had intervened. The next three games were drawn. On 11 May, in the sixth and final game, Kasparov made an early error and resigned in under twenty moves. Deep Blue won the match by three and a half points to two and a half.",
+                     "The result was front-page news around the world. Many saw it as a turning point, a sign that machines were catching up with humans in areas that had once been thought to be our own. Kasparov, who had been confident of winning, was upset. He accused IBM of cheating, arguing that the machine\u0027s play, especially in game two, seemed too human, and he asked for access to the computer\u0027s logs. IBM denied any outside help and declined to run a rematch, and dismantled the machine soon after.",
+                     "What did the victory mean? Deep Blue did not play chess in the way a human does. It relied mostly on brute force, evaluating huge numbers of positions according to rules written by programmers and chess experts. It did not understand the game in any ordinary sense, and it could do nothing but play chess. For this reason, many researchers regarded the achievement as more about computing power than about intelligence.",
+                     "But it was a milestone nonetheless, and it changed chess. Computer analysis became an essential tool for players, and the strongest chess programs now are far stronger than any human, running on ordinary laptops. In 2017, a program called AlphaZero, developed by DeepMind, taught itself chess from the rules alone, by playing against itself, and defeated one of the strongest conventional engines. It played in a style that many commentators found original and aggressive. This approach, based on learning rather than hand-written rules, is much closer to the techniques used in today\u0027s artificial intelligence.",
+                     "Kasparov himself later took a more positive view. He championed a format called \"advanced chess\", in which humans and computers work together, and he has argued that the combination of human intuition and machine calculation can be stronger than either alone.",
+                     "Chess has not died, in spite of the machines. More people play it than ever, many of them online, and human tournaments continue to attract fans. We seem to enjoy watching people play, even when a machine could do it better."
+                 ],
+        "pointers":  [
+                         "IBM\u0027s history site has a page on Deep Blue, with photos and video from the 1997 match.",
+                         "Try playing a chess program at a low level, or a game online. Even beginners can enjoy it."
+                     ],
+        "ask":  "What other human skills would you not want a machine to take over, even if it could do them better?"
+    },
+    {
+        "id":  "top-062",
+        "title":  "Gutenberg and the printing press: how books became cheap",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "A goldsmith in Mainz combined existing tools in a new way, and Europe\u0027s information supply changed.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Before the fifteenth century, every book in Europe was copied by hand. Monks and professional scribes spent months copying a single volume, and the result was expensive. A library might contain a few hundred books, and a private person who owned a dozen was well off. The idea of ordinary people owning books, or of ideas spreading quickly across a continent, was beyond imagining.",
+                     "Printing itself was not new. Woodblock printing had been used in China and elsewhere for centuries, and in Korea, printers had been casting metal type since at least the thirteenth century. The oldest surviving book printed with metal movable type is a Korean Buddhist text, the *Jikji*, from 1377. But in Europe, the technology arrived in the middle of the 1400s, from a man in the German city of Mainz.",
+                     "**Johannes Gutenberg** was a goldsmith by training. By around 1450, he had set up a workshop in Mainz, and had worked out a system for printing with movable metal type. Individual letters were cast in an alloy, using a mould so that they could be produced quickly and in large numbers. They were arranged in a frame to make a page, inked with an oil-based ink that stuck to metal, and pressed onto paper or vellum using a press adapted from those used for making wine and olive oil. Afterwards, the type could be taken apart and reused. No single piece of this was a complete invention, but putting them together as a practical system was Gutenberg\u0027s achievement.",
+                     "His great project was a Latin Bible, completed around 1454 to 1455, known as the Gutenberg Bible, or the 42-line Bible after the number of lines on each page. Estimates suggest that around 160 to 185 copies were printed, most on paper and the rest on vellum, a fine animal skin. They were handsome, with a layout that imitated the look of the best hand-written manuscripts, and some were decorated by hand. Today, about 48 or 49 copies survive, in whole or in part, depending on how they are counted, and they are among the most valuable books in the world.",
+                     "Gutenberg himself did not prosper. He had borrowed money from a wealthy Mainz financier called Johann Fust, and in 1455, Fust sued him for repayment. Sources differ on the details of the outcome, but Gutenberg lost control of much of his equipment, and Fust, together with Gutenberg\u0027s former assistant Peter Schöffer, continued the printing business. Gutenberg died in 1468, with little recognition at the time.",
+                     "The new technology spread with remarkable speed. By 1500, printing presses were operating in hundreds of towns across Europe, and millions of books had been printed. The effect on culture was huge. Books became cheaper, which helped to spread literacy. Scholars could exchange texts with identical wording, which helped science to advance. Religious ideas travelled quickly, and the Protestant Reformation, begun by Martin Luther in 1517, made great use of printed pamphlets.",
+                     "Historians continue to debate just how revolutionary the press was. Some, like Elizabeth Eisenstein, have emphasised its transformative role, while others point to the earlier tradition of manuscripts and to the way that existing social changes made the new technology effective. There is general agreement that it was among the most important developments in the history of communication.",
+                     "There is an echo of Gutenberg\u0027s story in more recent technologies, like the internet. A new way of copying and sharing information makes some things much easier, and also some things much harder to control. The people who live through such a change rarely know where it will lead."
+                 ],
+        "pointers":  [
+                         "The Princeton University Library\u0027s online exhibit on the Gutenberg Bible has images and background.",
+                         "If you can, visit a museum with a working replica of a printing press. Setting a few letters yourself is surprisingly satisfying."
+                     ],
+        "ask":  "What was the last invention you saw that you think people will talk about in five hundred years?"
+    },
+    {
+        "id":  "top-063",
+        "title":  "The Voynich manuscript: the book nobody can read",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "A medieval book full of strange plants and unknown writing has stumped codebreakers for over a century.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "In 1912, a Polish-born antiquarian book dealer named Wilfrid Voynich bought a collection of old manuscripts from a Jesuit college at Frascati, near Rome. Among them was a small, curious book of about 240 pages, written in a script that nobody could identify, and illustrated with drawings of plants, stars, naked women in pools and other things that did not look like anything in the real world. Voynich spent the rest of his life trying to find out what it was. He never succeeded, and nor has anyone else.",
+                     "The **Voynich manuscript** is now held at the Beinecke Rare Book and Manuscript Library at Yale University, which has had it since 1969. It is written on vellum, in an unknown alphabet of around two dozen characters, with spaces between words, and the text flows in a way that looks like language. The illustrations divide into sections. There is a herbal part, with pictures of plants, many of which cannot be matched with any known species. There is an astronomical part, with circular diagrams of stars and zodiac symbols. There is a part featuring small nude figures, apparently bathing in pools connected by tubes. There are also pages of what looks like a pharmacy, with drawings of jars and roots, and a final section of text divided into short paragraphs, each starred.",
+                     "When was it made? In 2009 and later years, researchers at the University of Arizona carried out radiocarbon dating of samples of the parchment. They found that it was made between 1404 and 1438. This shows that the manuscript is genuinely medieval, and not a later forgery on old vellum. It is worth noting that the dating applies to the parchment, so it does not by itself say when the text was written, though tests on the ink also pointed to the fifteenth century. The Beinecke Library suggests that it was written in Central Europe.",
+                     "The theories about what it is are many. Some say that it is a cipher, an ordinary text in a known language that has been encoded. The trouble is that the statistical properties of the text do not look like those of any simple cipher. Some say it is an invented or lost language, or a coded version of a language like Latin or a European dialect. Others suspect it is a hoax, created to fool a wealthy buyer, with gibberish made to look like language. Voynich himself believed it was by the thirteenth-century English friar Roger Bacon, but that idea is no longer taken seriously, since the dates do not work. In recent years, various people have claimed to have solved it, including some who used artificial intelligence, but none of these claims has won acceptance among experts.",
+                     "What makes it so fascinating is that it seems to be neither obviously meaningless nor obviously meaningful. The text has patterns, like those of real language, in the distribution of words and in the way they repeat. At the same time, it has some oddities, such as words repeated several times in a row, that seem unlike natural language. This is why the debate has gone on for so long, with serious scholars on several sides.",
+                     "The manuscript has attracted some of the best codebreakers of the twentieth century, including William Friedman, who had broken Japanese ciphers in the Second World War. He formed a study group, and worked on it for decades without success. It has also inspired novels, games and endless amateur research. Today, it has been digitised, and anyone can view the pages online.",
+                     "It is, in a way, a book about the pleasure of not knowing. The most honest summary of the state of knowledge is that no hypothesis about its meaning has been proven. It may be that nobody ever will.",
+                     "If you want to look at it, the pictures alone are worth a visit."
+                 ],
+        "pointers":  [
+                         "Yale\u0027s Beinecke Library has put the whole manuscript online in high resolution, free to browse.",
+                         "Look up the Voynich entry in the Beinecke\u0027s collection highlights for a short account of the radiocarbon dating."
+                     ],
+        "ask":  "If you had to bet, what is it: a cipher, a lost language, or a hoax? What would convince you that you were wrong?"
     }
 ]

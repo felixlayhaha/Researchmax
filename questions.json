@@ -4292,5 +4292,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  6
+    },
+    {
+        "id":  "k7-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "The Rosetta Stone carries the same text in how many scripts?",
+        "options":  [
+                        "Two",
+                        "Three",
+                        "Four",
+                        "Five"
+                    ],
+        "answer":  1,
+        "explanation":  "Hieroglyphs, demotic and ancient Greek. Because scholars could read Greek, it gave them a way into the other two.",
+        "source":  "https://en.wikipedia.org/wiki/Rosetta_Stone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which French scholar announced his decipherment of hieroglyphs in 1822?",
+        "options":  [
+                        "Napoleon Bonaparte",
+                        "Jean-François Champollion",
+                        "Auguste Mariette",
+                        "Gaston Maspero"
+                    ],
+        "answer":  1,
+        "explanation":  "Champollion recognised that hieroglyphs combine phonetic signs with symbols for ideas. He knew Coptic, the descendant of ancient Egyptian.",
+        "source":  "https://www.history.com/this-day-in-history/september-27/rosetta-stone-code-cracked",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which year did London\u0027s \u0027Great Stink\u0027 lead Parliament to fund a new sewer system?",
+        "options":  [
+                        "1798",
+                        "1832",
+                        "1858",
+                        "1901"
+                    ],
+        "answer":  2,
+        "explanation":  "A hot summer made the Thames unbearable. MPs rushed through a bill funding the sewers designed by Joseph Bazalgette.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Stink",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which theory, now known to be wrong, led Victorians to blame bad smells for diseases like cholera?",
+        "options":  [
+                        "Miasma theory",
+                        "Germ theory",
+                        "Humoral theory",
+                        "Contagion theory"
+                    ],
+        "answer":  0,
+        "explanation":  "Miasma, or \u0027bad air\u0027, was the prevailing view. The sewers worked because they removed contaminated water, not smells.",
+        "source":  "https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-005",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "The Atacama Desert, often called the driest nonpolar desert, is in which country?",
+        "options":  [
+                        "Peru",
+                        "Chile",
+                        "Argentina",
+                        "Bolivia"
+                    ],
+        "answer":  1,
+        "explanation":  "It lies between the Andes and the Pacific. Its soil near Yungay is compared to Mars.",
+        "source":  "https://en.wikipedia.org/wiki/Atacama_Desert",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "Soil from the Atacama is used to test instruments for searching for life on which planet?",
+        "options":  [
+                        "Venus",
+                        "Mars",
+                        "Mercury",
+                        "Neptune"
+                    ],
+        "answer":  1,
+        "explanation":  "Researchers duplicated the Viking landers\u0027 life-detection tests on Atacama soil in 2003 and found no signs of life.",
+        "source":  "https://www.nasa.gov/?p=423067",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which physicist devised the famous thought experiment of a cat in a box, in 1935?",
+        "options":  [
+                        "Erwin Schrödinger",
+                        "Albert Einstein",
+                        "Niels Bohr",
+                        "Max Planck"
+                    ],
+        "answer":  0,
+        "explanation":  "He meant it as a criticism of applying quantum superposition to everyday objects, not as an explanation.",
+        "source":  "https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "In Schrödinger\u0027s thought experiment, what is the cat\u0027s fate tied to?",
+        "options":  [
+                        "A radioactive atom",
+                        "A coin toss",
+                        "A magnetic field",
+                        "A laser beam"
+                    ],
+        "answer":  0,
+        "explanation":  "If the atom decays, a Geiger counter triggers a hammer that breaks a flask of poison. Until measured, quantum theory describes the atom as a mixture of both outcomes.",
+        "source":  "https://www.encyclopedia.com/education/encyclopedias-almanacs-transcripts-and-maps/schrodingers-cat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What name did Alfred Wegener give to the supercontinent he proposed?",
+        "options":  [
+                        "Gondwana",
+                        "Pangaea",
+                        "Laurasia",
+                        "Rodinia"
+                    ],
+        "answer":  1,
+        "explanation":  "He proposed in 1912 that the continents had drifted apart. Most geologists rejected it because he could not explain what moved them.",
+        "source":  "https://pubs.usgs.gov/gip/dynamic/wegener.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Wegener\u0027s idea was vindicated in the 1960s by evidence from what?",
+        "options":  [
+                        "Ice cores",
+                        "The ocean floor",
+                        "Meteorites",
+                        "Tree rings"
+                    ],
+        "answer":  1,
+        "explanation":  "Mapping of the seabed and magnetic patterns showed seafloor spreading, which led to the theory of plate tectonics.",
+        "source":  "https://www.aps.org/apsnews/2019/01/alfred-wegener-theory-continental-drift",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "How many hearts does an octopus have?",
+        "options":  [
+                        "One",
+                        "Two",
+                        "Three",
+                        "Eight"
+                    ],
+        "answer":  2,
+        "explanation":  "Two pump blood through the gills and one circulates it around the body.",
+        "source":  "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What pigment makes octopus blood blue?",
+        "options":  [
+                        "Haemoglobin",
+                        "Haemocyanin",
+                        "Chlorophyll",
+                        "Melanin"
+                    ],
+        "answer":  1,
+        "explanation":  "Haemocyanin is a copper-based protein that carries oxygen well in cold, low-oxygen water.",
+        "source":  "https://www.livescience.com/55478-octopus-facts.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-013",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which writer\u0027s 1841 book popularised the story of Tulip mania as a mass delusion?",
+        "options":  [
+                        "Charles Mackay",
+                        "Adam Smith",
+                        "John Maynard Keynes",
+                        "Walter Bagehot"
+                    ],
+        "answer":  0,
+        "explanation":  "Historians such as Anne Goldgar found that the real episode was far smaller than Mackay described, with little evidence of widespread ruin.",
+        "source":  "https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-014",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "In which country did the tulip mania of the 1630s take place?",
+        "options":  [
+                        "Belgium",
+                        "Germany",
+                        "The Netherlands",
+                        "England"
+                    ],
+        "answer":  2,
+        "explanation":  "Prices peaked in the winter of 1636 to 1637. Tulips had come to Europe from the Ottoman Empire.",
+        "source":  "https://en.wikipedia.org/wiki/Tulip_mania",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-015",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "The original 1993 \u0027Mozart effect\u0027 study found a short-lived boost in what?",
+        "options":  [
+                        "Spatial reasoning",
+                        "Memory for names",
+                        "Mathematical ability",
+                        "Reading speed"
+                    ],
+        "answer":  0,
+        "explanation":  "The effect lasted only about ten to fifteen minutes, in a small study of college students. Later studies often failed to repeat it.",
+        "source":  "https://en.wikipedia.org/wiki/Mozart_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-016",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "In which journal was the original Mozart effect study published?",
+        "options":  [
+                        "Nature",
+                        "Science",
+                        "The Lancet",
+                        "Cell"
+                    ],
+        "answer":  0,
+        "explanation":  "Rauscher, Shaw and Ky published it in Nature in 1993. The popular claim that it made children smarter went far beyond the findings.",
+        "source":  "https://en.wikipedia.org/wiki/Mozart_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-017",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Who published the first book of Esperanto in 1887?",
+        "options":  [
+                        "L. L. Zamenhof",
+                        "Noah Webster",
+                        "Samuel Johnson",
+                        "Giuseppe Peano"
+                    ],
+        "answer":  0,
+        "explanation":  "Zamenhof, an eye doctor from Białystok, used the pen name Doktoro Esperanto, which became the language\u0027s name.",
+        "source":  "https://en.wikipedia.org/wiki/Esperanto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-018",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "Where was the first World Congress of Esperanto held in 1905?",
+        "options":  [
+                        "Warsaw",
+                        "Paris",
+                        "Boulogne-sur-Mer",
+                        "Geneva"
+                    ],
+        "answer":  2,
+        "explanation":  "688 participants from twenty countries attended the congress in France.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_Esperanto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-019",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Who did chess computer Deep Blue defeat in 1997?",
+        "options":  [
+                        "Bobby Fischer",
+                        "Garry Kasparov",
+                        "Magnus Carlsen",
+                        "Anatoly Karpov"
+                    ],
+        "answer":  1,
+        "explanation":  "It won a six-game match 3.5 to 2.5. Kasparov had beaten an earlier version in 1996.",
+        "source":  "https://www.ibm.com/history/deep-blue",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "Which company built Deep Blue?",
+        "options":  [
+                        "Microsoft",
+                        "IBM",
+                        "Intel",
+                        "Google"
+                    ],
+        "answer":  1,
+        "explanation":  "IBM denied Kasparov\u0027s accusation of human help and retired the machine.",
+        "source":  "https://www.ibm.com/history/deep-blue",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-021",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "In which German city did Gutenberg set up his printing workshop?",
+        "options":  [
+                        "Berlin",
+                        "Mainz",
+                        "Hamburg",
+                        "Munich"
+                    ],
+        "answer":  1,
+        "explanation":  "By about 1450 he had a workshop in Mainz. The Gutenberg Bible was completed around 1454 to 1455.",
+        "source":  "https://en.wikipedia.org/wiki/Gutenberg_Bible",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-022",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "The oldest surviving book printed with metal movable type is a Buddhist text from which country?",
+        "options":  [
+                        "China",
+                        "Japan",
+                        "Korea",
+                        "India"
+                    ],
+        "answer":  2,
+        "explanation":  "It is the Jikji, from 1377, about 75 years before the Gutenberg Bible.",
+        "source":  "https://en.wikipedia.org/wiki/Jikji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-023",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "The Voynich manuscript is held at the library of which university?",
+        "options":  [
+                        "Oxford",
+                        "Harvard",
+                        "Yale",
+                        "Cambridge"
+                    ],
+        "answer":  2,
+        "explanation":  "It is in Yale\u0027s Beinecke Library, which has had it since 1969.",
+        "source":  "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "k7-024",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  3,
+        "question":  "Radiocarbon dating of the Voynich manuscript\u0027s parchment points to which period?",
+        "options":  [
+                        "The early 15th century",
+                        "The 12th century",
+                        "The 17th century",
+                        "The 19th century"
+                    ],
+        "answer":  0,
+        "explanation":  "The parchment dates from 1404 to 1438, which makes a modern forgery unlikely. The text itself has never been deciphered.",
+        "source":  "https://www.sciencedaily.com/releases/2011/02/110210153016.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Citizen Kane\u0027s last-spoken word is the name of what?",
+        "options":  [
+                        "Rosebud",
+                        "Xanadu",
+                        "Sunset",
+                        "Harvest"
+                    ],
+        "answer":  0,
+        "explanation":  "A reporter tries to find out what it meant. Critics note that the film explains what Rosebud is, but not what it means.",
+        "source":  "https://en.wikipedia.org/wiki/Citizen_Kane",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Citizen Kane won one Oscar. For what?",
+        "options":  [
+                        "Best Picture",
+                        "Best Original Screenplay",
+                        "Best Director",
+                        "Best Actor"
+                    ],
+        "answer":  1,
+        "explanation":  "Welles shared it with Herman J. Mankiewicz, from nine nominations.",
+        "source":  "https://en.wikipedia.org/wiki/Citizen_Kane",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Cinema Paradiso is set largely in a village in which Italian region?",
+        "options":  [
+                        "Tuscany",
+                        "Sicily",
+                        "Lombardy",
+                        "Sardinia"
+                    ],
+        "answer":  1,
+        "explanation":  "A director in Rome returns to remember his childhood in a Sicilian village cinema.",
+        "source":  "https://en.wikipedia.org/wiki/Cinema_Paradiso",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who composed the score for Cinema Paradiso?",
+        "options":  [
+                        "Nino Rota",
+                        "Ennio Morricone",
+                        "Giorgio Moroder",
+                        "Luciano Berio"
+                    ],
+        "answer":  1,
+        "explanation":  "Morricone\u0027s score is one of the best loved in cinema. The film won the Oscar for Best Foreign Language Film.",
+        "source":  "https://en.wikipedia.org/wiki/Cinema_Paradiso",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed In the Mood for Love (2000)?",
+        "options":  [
+                        "Ang Lee",
+                        "Wong Kar-wai",
+                        "Hou Hsiao-hsien",
+                        "Zhang Yimou"
+                    ],
+        "answer":  1,
+        "explanation":  "Set in Hong Kong in 1962, it stars Tony Leung and Maggie Cheung.",
+        "source":  "https://en.wikipedia.org/wiki/In_the_Mood_for_Love",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "At Cannes in 2000, Tony Leung won which prize for In the Mood for Love?",
+        "options":  [
+                        "Best Actor",
+                        "Best Supporting Actor",
+                        "Palme d\u0027Or",
+                        "Best Director"
+                    ],
+        "answer":  0,
+        "explanation":  "The film also received a technical prize. Its reputation has grown, and it is now often listed among the greatest of the century.",
+        "source":  "https://www.festival-cannes.com/en/films/in-the-mood-for-love",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed the Hindi film 3 Idiots (2009)?",
+        "options":  [
+                        "Rajkumar Hirani",
+                        "Karan Johar",
+                        "Anurag Kashyap",
+                        "Sanjay Leela Bhansali"
+                    ],
+        "answer":  0,
+        "explanation":  "It stars Aamir Khan and is loosely based on Chetan Bhagat\u0027s novel Five Point Someone.",
+        "source":  "https://en.wikipedia.org/wiki/3_Idiots",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "3 Idiots takes a critical look at which part of society?",
+        "options":  [
+                        "The education system",
+                        "The legal system",
+                        "The film industry",
+                        "The army"
+                    ],
+        "answer":  0,
+        "explanation":  "It makes fun of rote learning and pressure on students, following three friends at an engineering college.",
+        "source":  "https://en.wikipedia.org/wiki/3_Idiots",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-009",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What links the three stories in Amores perros?",
+        "options":  [
+                        "A car crash",
+                        "A wedding",
+                        "A robbery",
+                        "A flood"
+                    ],
+        "answer":  0,
+        "explanation":  "The accident takes place in Mexico City. The film was Alejandro González Iñárritu\u0027s first feature.",
+        "source":  "https://en.wikipedia.org/wiki/Amores_perros",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-010",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Which actor stars in Amores perros?",
+        "options":  [
+                        "Gael García Bernal",
+                        "Diego Luna",
+                        "Demián Bichir",
+                        "Oscar Isaac"
+                    ],
+        "answer":  0,
+        "explanation":  "The film helped launch his career. It was nominated for the Oscar for Best Foreign Language Film.",
+        "source":  "https://en.wikipedia.org/wiki/Amores_perros",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Atlantics (2019) is set near which African city?",
+        "options":  [
+                        "Dakar",
+                        "Lagos",
+                        "Nairobi",
+                        "Accra"
+                    ],
+        "answer":  0,
+        "explanation":  "Director Mati Diop made the film in Senegal. It is about workers who leave by sea and the people left behind.",
+        "source":  "https://www.festival-cannes.com/en/films/atlantique",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Mati Diop won which prize at Cannes in 2019 for Atlantics?",
+        "options":  [
+                        "The Grand Prix",
+                        "The Palme d\u0027Or",
+                        "Best Director",
+                        "The Camera d\u0027Or"
+                    ],
+        "answer":  0,
+        "explanation":  "She was the first Black woman to have a film in the main competition at Cannes.",
+        "source":  "https://www.malaymail.com/news/showbiz/2019/05/26/diop-makes-history-as-first-black-woman-to-win-big-at-cannes/1756430",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Chernobyl (2019) was created and written by whom?",
+        "options":  [
+                        "Craig Mazin",
+                        "David Simon",
+                        "Vince Gilligan",
+                        "Aaron Sorkin"
+                    ],
+        "answer":  0,
+        "explanation":  "Johan Renck directed. It won the Emmy for Outstanding Limited Series.",
+        "source":  "https://en.wikipedia.org/wiki/Chernobyl_(miniseries)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Where was Chernobyl largely filmed?",
+        "options":  [
+                        "Ukraine",
+                        "Lithuania",
+                        "Russia",
+                        "Poland"
+                    ],
+        "answer":  1,
+        "explanation":  "Much of the series was filmed in Lithuania. Mazin thanked the country in his acceptance speech.",
+        "source":  "https://news.yahoo.com/chernobyl-wins-emmy-outstanding-limited-015812907.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What number is the main character, Seong Gi-hun, in Squid Game?",
+        "options":  [
+                        "456",
+                        "001",
+                        "101",
+                        "218"
+                    ],
+        "answer":  0,
+        "explanation":  "456 players take part. Lee Jung-jae, who plays him, was the first Asian actor to win the Emmy for Lead Actor in a Drama.",
+        "source":  "https://www.aljazeera.com/news/2022/9/13/squid-game-star-lee-jung-jae-first-asian-to-win-best-actor-emmy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Who created and directed Squid Game?",
+        "options":  [
+                        "Bong Joon-ho",
+                        "Hwang Dong-hyuk",
+                        "Park Chan-wook",
+                        "Na Hong-jin"
+                    ],
+        "answer":  1,
+        "explanation":  "Hwang won the Emmy for Outstanding Directing for a Drama Series in 2022.",
+        "source":  "https://about.netflix.com/news/squid-game-emmy-awards-press-conference",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who is the hero of Spider-Man: Into the Spider-Verse?",
+        "options":  [
+                        "Miles Morales",
+                        "Peter Parker",
+                        "Ben Reilly",
+                        "Miguel O\u0027Hara"
+                    ],
+        "answer":  0,
+        "explanation":  "Miles is a teenager from Brooklyn who is bitten by a radioactive spider.",
+        "source":  "https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Into the Spider-Verse won which Oscar in 2019?",
+        "options":  [
+                        "Best Animated Feature",
+                        "Best Picture",
+                        "Best Visual Effects",
+                        "Best Original Song"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first win for Sony Pictures Animation, and it broke a run of Disney wins.",
+        "source":  "https://www.cnbc.com/2019/02/24/into-the-spider-verse-breaks-disneys-streak-by-taking-home-an-oscar.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "In Celeste, what is Madeline trying to climb?",
+        "options":  [
+                        "A mountain",
+                        "A tower",
+                        "A volcano",
+                        "A skyscraper"
+                    ],
+        "answer":  0,
+        "explanation":  "Celeste Mountain. The climb is also about her anxiety and self-doubt.",
+        "source":  "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Celeste began as a game made in how long during a game jam in 2015?",
+        "options":  [
+                        "Four days",
+                        "Four weeks",
+                        "Four months",
+                        "Four hours"
+                    ],
+        "answer":  0,
+        "explanation":  "Maddy Thorson and Noel Berry expanded the prototype into the full 2018 game.",
+        "source":  "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-021",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which Nirvana single from Nevermind became an anthem for a generation?",
+        "options":  [
+                        "Smells Like Teen Spirit",
+                        "Heart-Shaped Box",
+                        "About a Girl",
+                        "In Bloom"
+                    ],
+        "answer":  0,
+        "explanation":  "Its video was played constantly on MTV in 1991.",
+        "source":  "https://en.wikipedia.org/wiki/Nevermind",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-022",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Nevermind reached number one in January 1992, displacing which artist\u0027s album?",
+        "options":  [
+                        "Michael Jackson",
+                        "Madonna",
+                        "Prince",
+                        "Guns N\u0027 Roses"
+                    ],
+        "answer":  0,
+        "explanation":  "It displaced Michael Jackson\u0027s Dangerous from the top of the Billboard 200.",
+        "source":  "https://www.grammy.com/news/nirvanas-era-defining-nevermind-record/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-023",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Little Prince?",
+        "options":  [
+                        "Antoine de Saint-Exupéry",
+                        "Albert Camus",
+                        "Jules Verne",
+                        "Victor Hugo"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a French aviator. The book was first published in New York in 1943.",
+        "source":  "https://en.wikipedia.org/wiki/The_Little_Prince",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
+    },
+    {
+        "id":  "e7-024",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In The Little Prince, where does the narrator crash his plane?",
+        "options":  [
+                        "The Sahara",
+                        "The Alps",
+                        "The Pacific Ocean",
+                        "The Amazon"
+                    ],
+        "answer":  0,
+        "explanation":  "There he meets a boy from a tiny asteroid, who talks about his rose and his travels.",
+        "source":  "https://en.wikipedia.org/wiki/The_Little_Prince",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  7
     }
 ]

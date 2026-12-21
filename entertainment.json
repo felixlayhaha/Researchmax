@@ -811,5 +811,197 @@
         "start":  "Watch it on the biggest screen you have, and do not look up how it ends.",
         "together":  "Pause at the moment Honnold tests a risky move and ask each other: would you have asked him to stop?",
         "ask":  "What is the riskiest thing you have done, and was it worth it? Would you ask someone you love to give up their own?"
+    },
+    {
+        "id":  "ent-pick-052",
+        "theme":  "e1",
+        "title":  "Citizen Kane",
+        "medium":  "Film · USA · 1941",
+        "hook":  "A newspaper tycoon dies saying one word, and a reporter tries to find out what it meant.",
+        "body":  [
+                     "*Citizen Kane* was directed by Orson Welles, who was twenty-five and had never made a film before. He also starred in it, and co-wrote it with Herman J. Mankiewicz. It was released by RKO Pictures and premiered on 1 May 1941. It begins with the death of the enormously rich newspaper publisher Charles Foster Kane, whose last word is \"Rosebud\". A newsreel reporter sets out to interview the people who knew him, in order to find out what it meant.",
+                     "The story is told in flashbacks from several points of view, and the Kane that emerges is not simple: he is charming, idealistic, generous, domineering and lonely. The character was loosely based on the real-life newspaper owner William Randolph Hearst, who was furious and tried to suppress the film. The result was that it did poorly at the box office on first release.",
+                     "The film is famous for its technique. The cinematographer Gregg Toland used deep focus, in which both the foreground and the background of a shot are sharp, along with unusual camera angles, long takes and dramatic lighting. It had nine Oscar nominations and won one, for Best Original Screenplay, shared by Welles and Mankiewicz. It is often placed at or near the top of lists of the greatest films.",
+                     "It is more entertaining than its reputation suggests, and it moves quickly. As for Rosebud, the film does explain what it is, though critics have argued about whether it explains what it means."
+                 ],
+        "start":  "Watch it without reading about the ending first. A restored version is widely available to rent.",
+        "together":  "Keep a list of everything you learn about Kane from each narrator, and compare at the end.",
+        "ask":  "Who do you think understood Kane best, and who understood him least?"
+    },
+    {
+        "id":  "ent-pick-053",
+        "theme":  "e2",
+        "title":  "Cinema Paradiso",
+        "medium":  "Film · Italy · 1988",
+        "hook":  "A famous film director returns to the Sicilian village where, as a boy, he fell in love with the movies.",
+        "body":  [
+                     "*Cinema Paradiso* (*Nuovo Cinema Paradiso*) was written and directed by Giuseppe Tornatore. It begins with a middle-aged film director in Rome, who learns that someone from his home village in Sicily has died. The news takes him back to his childhood, and to the village cinema where, as a small boy known as Totò, he became the friend and helper of the projectionist, Alfredo, played by Philippe Noiret.",
+                     "Through Totò\u0027s eyes, the cinema is the centre of the village. The whole community comes to watch, laughing, crying and shouting at the screen, and the local priest censors any kissing scenes before the show. Alfredo teaches the boy the craft, and acts as a kind of father to him. As Totò grows into a teenager, there is first love, and eventually a choice about whether to stay or to leave.",
+                     "It is a sentimental film, and it knows it. Ennio Morricone\u0027s score is one of the most loved in cinema. It won the Oscar for Best Foreign Language Film, presented at the ceremony in 1990, and the Special Jury Prize at the Cannes Film Festival in 1989, and has since become a favourite of many viewers.",
+                     "There are two main versions: the original release, of around two hours, and a longer director\u0027s cut of nearly three hours, which adds more of the adult story. Many viewers prefer the shorter one, but the longer is more complete."
+                 ],
+        "start":  "If you have time, watch the shorter theatrical cut first. It is available in Italian with subtitles.",
+        "together":  "Afterwards, each name a film that made you feel the way the village feels about its cinema.",
+        "ask":  "What is the first film you remember seeing in a cinema, and who were you with?"
+    },
+    {
+        "id":  "ent-pick-054",
+        "theme":  "e3",
+        "title":  "In the Mood for Love",
+        "medium":  "Film · Hong Kong · 2000",
+        "hook":  "Two neighbours discover that their spouses are having an affair, and slowly fall into something they cannot name.",
+        "body":  [
+                     "*In the Mood for Love* (*Fa yeung nin wa*) was directed by Wong Kar-wai. It is set in Hong Kong in 1962. Mr Chow, played by Tony Leung, and Mrs Chan, played by Maggie Cheung, move into neighbouring apartments on the same day. They find that their respective spouses, who are often away, are having an affair with each other. In the cramped, crowded building, they begin to meet, at first to understand what has happened, and then because they enjoy each other\u0027s company.",
+                     "What follows is a love story in which almost nothing happens. They are careful, proud and restrained, and they refuse to behave like the people who betrayed them. Most of the film consists of glances, walks down narrow streets, noodle stalls, and the repeated, slowly rotating music of a waltz. Mrs Chan wears a series of beautiful, tightly fitted dresses, and the camera lingers on corridors, doors and reflections. The cinematographers included Christopher Doyle and Mark Lee Ping-bing.",
+                     "The film premiered at the Cannes Film Festival in 2000, where Tony Leung won the prize for Best Actor and the film received a technical prize. Initial reviews were respectful rather than ecstatic, but its reputation has grown, and it is now often counted among the greatest films of the twenty-first century.",
+                     "It is slow and quiet, but it is only ninety minutes. It rewards a viewer who watches closely."
+                 ],
+        "start":  "Watch it in Cantonese with subtitles, in the evening, and let the music wash over you.",
+        "together":  "Pay attention to what the characters do not say, and compare notes afterwards on what you noticed.",
+        "ask":  "Is it braver to act on a feeling or to hold it back? Does the film take a side?"
+    },
+    {
+        "id":  "ent-pick-055",
+        "theme":  "e4",
+        "title":  "3 Idiots",
+        "medium":  "Film · India (Hindi) · 2009",
+        "hook":  "Two friends go looking for the third, who taught them to follow their curiosity instead of the exam results.",
+        "body":  [
+                     "*3 Idiots* is a Hindi comedy-drama directed by Rajkumar Hirani, loosely adapted from Chetan Bhagat\u0027s 2004 novel *Five Point Someone*. It begins with two men, Farhan and Raju, who set off to find their old college friend, \"Rancho\", played by Aamir Khan, whom they have not seen for ten years. As they travel, they remember their days at an elite engineering college, where Rancho had an unusual approach: he believed that learning should be about understanding and curiosity, not about memorising answers for exams.",
+                     "The film mixes broad humour with serious themes. It makes fun of a system of rote learning and fierce competition, and it deals with the pressure that parents and teachers can put on students, a pressure which in some scenes has tragic consequences. It has songs, a romance and a number of memorable comic scenes, including one with a fierce college head who is determined to keep the students in line.",
+                     "On release in December 2009, it became the highest-grossing Hindi film at that time, and has remained a favourite. The credit for the story has been the subject of a public dispute, with Bhagat arguing that he was not properly acknowledged, though he does appear in the end credits.",
+                     "It is long, at about three hours, and it has an intermission in the middle, which is typical. It is warm, funny and an easy introduction to Hindi cinema."
+                 ],
+        "start":  "Watch it with subtitles on a relaxed evening. Do not skip the intermission, which is a good time to make tea.",
+        "together":  "Talk about which subject you really wanted to study, and which you were told to.",
+        "ask":  "What did you learn that was not in any curriculum, and who taught you?"
+    },
+    {
+        "id":  "ent-pick-056",
+        "theme":  "e6",
+        "title":  "Amores perros",
+        "medium":  "Film · Mexico · 2000",
+        "hook":  "A car crash in Mexico City links three stories about love, loyalty and dogs.",
+        "body":  [
+                     "*Amores perros*, which can be translated as \"Love\u0027s a Bitch\", was the first feature film by the Mexican director Alejandro González Iñárritu. It is a triptych, made up of three stories which are joined by a violent car accident in Mexico City. In the first, a young man, played by Gael García Bernal, enters his dog into illegal dog fights, so as to raise money to run away with his brother\u0027s wife. In the second, a glamorous model is trapped in her apartment after her leg is injured in the crash. In the third, a homeless man who was once a revolutionary and who is now a hired killer is trying to reconnect with the daughter he abandoned.",
+                     "The three stories are very different in tone, but they share a theme: the way that people treat the creatures they love, and how loyalty and betrayal run through their lives. The dogs are not only a metaphor. They are present in each story, and they are important to the characters, and sometimes they suffer, so the film can be hard to watch.",
+                     "It premiered in 2000, and won the prize for best film at Cannes\u0027 Critics\u0027 Week, and numerous awards in Mexico, including the Ariel for best picture. It was also nominated for the Oscar for Best Foreign Language Film. It helped to launch the careers of Iñárritu and García Bernal, and was seen as part of a new wave of Mexican cinema.",
+                     "It is violent, and it contains scenes of dog fighting, which may be upsetting. It is raw and gripping."
+                 ],
+        "start":  "It is in Spanish. Be prepared for some intense scenes, and watch it when you are in the mood for a serious drama.",
+        "together":  "Decide which of the three stories you found most moving, and which most surprising.",
+        "ask":  "Which of the three stories did you think was the saddest? Why?"
+    },
+    {
+        "id":  "ent-pick-057",
+        "theme":  "e7",
+        "title":  "Atlantics",
+        "medium":  "Film · Senegal/France · 2019",
+        "hook":  "A love story, a ghost story and a labour dispute, on the coast near Dakar.",
+        "body":  [
+                     "*Atlantics* (*Atlantique*) is the first feature film by the director Mati Diop, who was born in Paris to a Senegalese family, and made the film in Senegal. It is set in a suburb of Dakar, where a gleaming new tower is rising above the sea. A group of construction workers have not been paid for months. Among them is Souleiman, a young man in love with a seventeen-year-old girl called Ada, who has been promised in marriage to a rich man. One night, Souleiman and his friends leave the country by sea, hoping to find work in Europe.",
+                     "What follows begins as a story of longing, and turns into something stranger. Ada is left behind, a fire breaks out on her wedding night, and a police detective begins to investigate. Strange things start to happen in the town, and the film moves between realism and the supernatural. It speaks about migration, about the many people who have died or disappeared at sea, and about those who wait for them.",
+                     "It premiered at the Cannes Film Festival in 2019, where Diop became the first Black woman to have a film in the main competition, and she won the Grand Prix. It was then acquired by Netflix, though it was not made by them.",
+                     "It is slow and atmospheric, and it is more about mood than plot. The sea is almost a character in itself."
+                 ],
+        "start":  "It is in Wolof and French with subtitles. Watch it in the evening, when the sea scenes will feel most atmospheric.",
+        "together":  "After watching, talk about what you think the ending means. There is no single answer.",
+        "ask":  "What do you think a place owes to those who leave it, and to those who stay?"
+    },
+    {
+        "id":  "ent-pick-058",
+        "theme":  "e9",
+        "title":  "Chernobyl",
+        "medium":  "TV miniseries · USA/UK · 2019",
+        "hook":  "Five episodes about the 1986 nuclear disaster, and the lies told in the aftermath.",
+        "body":  [
+                     "*Chernobyl* is a five-part miniseries made by HBO and Sky, created and written by Craig Mazin and directed by Johan Renck. It tells the story of the nuclear disaster which occurred at the Chernobyl power plant, in what is now Ukraine, on 26 April 1986, and of the efforts to contain it. It follows several people: the scientist Valery Legasov, played by Jared Harris, the Soviet official Boris Shcherbina, played by Stellan Skarsgård, and a physicist, Ulana Khomyuk, played by Emily Watson, who is a composite character representing several real scientists.",
+                     "The series is gripping and harrowing. It shows the explosion and its immediate aftermath, the first responders who were exposed to deadly radiation, the evacuation, and the effort to clean up. It is also about secrecy, bureaucracy and the cost of lying. A recurring theme is that the Soviet system\u0027s habit of hiding bad news made the accident worse.",
+                     "It was a critical and popular success. It won the Emmy for Outstanding Limited Series at the 71st Emmy Awards, and Mazin and Renck also won awards for writing and directing. Reaction in Ukraine was largely positive, as viewers praised its respect for the ordinary people who made sacrifices. The series took some creative liberties with events, and historians and survivors have pointed out some inaccuracies, but in general it is regarded as true to the spirit of what occurred. It was filmed largely in Lithuania.",
+                     "It contains disturbing scenes of radiation sickness, and is not an easy watch, though each episode is compelling."
+                 ],
+        "start":  "Watch the five episodes over a few evenings. After each one, you may want to look up what really happened.",
+        "together":  "Decide together which character you would have wanted to be, and be honest about it.",
+        "ask":  "At what point would you have spoken up, knowing it could cost you everything?"
+    },
+    {
+        "id":  "ent-pick-059",
+        "theme":  "e10",
+        "title":  "Squid Game",
+        "medium":  "TV series · South Korea · 2021",
+        "hook":  "456 people in debt play children\u0027s games for a huge prize, and the penalty for losing is death.",
+        "body":  [
+                     "*Squid Game* is a South Korean series created, written and directed by Hwang Dong-hyuk, and released by Netflix in September 2021. It follows Seong Gi-hun, a divorced, gambling-addicted man played by Lee Jung-jae, who is deeply in debt. He is offered a chance to take part in a mysterious competition, along with 455 other people who are also desperate for money. The prize is a vast sum. The games are simple ones from Korean childhood, like \"Red Light, Green Light\", but the losers are killed.",
+                     "The series is violent, and it is at the same time a commentary on inequality. The players are people who have been crushed by economic circumstances, and the games are watched by wealthy spectators who treat them as entertainment. The bright, childlike set design, with pastel colours and giant dolls, is in sharp contrast to the brutality.",
+                     "It became one of the most-watched series ever on Netflix, and was a global phenomenon. At the 2022 Emmy Awards, it received fourteen nominations and won six, including Outstanding Directing for Hwang Dong-hyuk and Outstanding Lead Actor for Lee Jung-jae, who was the first Asian actor to win that category.",
+                     "It has graphic violence, and some scenes are very disturbing. It is best watched in the original Korean with subtitles, since the dubbing can change the tone."
+                 ],
+        "start":  "Start with the first episode, and see whether you want to continue. It sets the tone for the whole series.",
+        "together":  "Pause before each game and predict who will survive and which strategy will work.",
+        "ask":  "Would you have joined? What number would you have needed to reach?"
+    },
+    {
+        "id":  "ent-pick-060",
+        "theme":  "e11",
+        "title":  "Spider-Man: Into the Spider-Verse",
+        "medium":  "Animated film · USA · 2018",
+        "hook":  "A teenager from Brooklyn becomes Spider-Man, and meets other Spider-people from other universes.",
+        "body":  [
+                     "*Spider-Man: Into the Spider-Verse* is an animated film produced by Sony Pictures Animation, directed by Bob Persichetti, Peter Ramsey and Rodney Rothman, with Phil Lord and Christopher Miller among its writers and producers. Its hero is Miles Morales, a Brooklyn teenager who is bitten by a radioactive spider, and who finds that he has powers, just as the established Spider-Man is killed. Soon, Miles meets others from alternate universes who have been pulled into his world, including an older, weary Peter Parker, and a number of unusual Spider-heroes.",
+                     "What makes the film special is its look. It combines computer animation with hand-drawn techniques, so that it appears to be a comic book come to life, complete with dots, speech bubbles and sound effects written across the screen. Some of the frames are deliberately animated at a lower frame rate, to give a stylised feel. It looks like nothing else.",
+                     "The story is about growing up, about finding your own way of being a hero, and about the idea that anyone can wear the mask. It is funny, moving and fast, with an excellent soundtrack.",
+                     "It won the Oscar for Best Animated Feature at the 91st Academy Awards, the first win for Sony Pictures Animation, and it broke a run of wins by Disney. It also won at the Golden Globes and the BAFTAs. It was followed by a sequel in 2023."
+                 ],
+        "start":  "Watch it on the biggest screen you can. It rewards close attention, and you may want to see it twice.",
+        "together":  "Each choose which Spider-person you would be, and why.",
+        "ask":  "What would your superhero origin story be? What ordinary skill would you turn into a power?"
+    },
+    {
+        "id":  "ent-pick-061",
+        "theme":  "e14",
+        "title":  "Celeste",
+        "medium":  "Video game · Canada · 2018",
+        "hook":  "A platformer about climbing a mountain, and about the anxiety that climbs with you.",
+        "body":  [
+                     "*Celeste* is a platform game designed by Maddy Thorson and Noel Berry. It grew from a small game made in four days in 2015, for a console that only exists as software, and it was expanded and released in 2018. You play Madeline, a young woman who has decided to climb Celeste Mountain. As you go, you meet other characters, and also a darker version of Madeline, who represents her anxiety and self-doubt.",
+                     "As a game, it is precise and demanding. Madeline can jump, climb walls, and dash in the air in eight directions, and each screen is a short puzzle in movement. You will die, again and again, but restarts are instant, so failure is never frustrating for long. The difficulty is part of the story. Climbing the mountain is hard, and so is dealing with your own mind, and the game treats the two as one.",
+                     "It is notable for its treatment of mental health, which is handled with care and without sentimentality, and for its optional assist mode, which lets players adjust the difficulty, for example by slowing down the game, so that those who find it too hard can still reach the end. The soundtrack by Lena Raine is widely praised.",
+                     "It is short, usually taking a few hours to finish the main story, though there are very hard bonus levels for those who want them."
+                 ],
+        "start":  "It is available on most platforms. Do not be afraid to use the assist options. The designers want you to finish.",
+        "together":  "Take turns at the controls, one screen each. The watcher can call out the route.",
+        "ask":  "What is the mountain you are currently trying to climb, and who is climbing with you?"
+    },
+    {
+        "id":  "ent-pick-062",
+        "theme":  "e18",
+        "title":  "Nevermind",
+        "medium":  "Album · USA · Nirvana · 1991",
+        "hook":  "A band from Washington State knocked Michael Jackson off the top of the charts and changed rock.",
+        "body":  [
+                     "*Nevermind* is the second album by the American rock band Nirvana, released on 24 September 1991. The band, from Aberdeen and Olympia in Washington State, consisted of the singer and guitarist Kurt Cobain, the bassist Krist Novoselic and the drummer Dave Grohl. It was recorded in the spring of 1991 at Sound City Studios in California, with the producer Butch Vig, and some final work was done at Smart Studios in Wisconsin.",
+                     "The record mixed raw punk energy with strong melodies. Its first single, \"Smells Like Teen Spirit\", with its loud-quiet-loud structure and a video that was played constantly on MTV, became an anthem for a generation. Other songs on the album, like \"Come as You Are\" and \"Lithium\", are also well known, while quieter songs such as \"Polly\" show another side.",
+                     "The record company had modest expectations, but the album sold out its first shipment, and in January 1992, it reached the top of the Billboard chart in the United States, displacing Michael Jackson\u0027s *Dangerous*. It is widely credited with bringing alternative rock and the Seattle \"grunge\" scene into the mainstream. Cobain was uncomfortable with the fame, and he died in 1994.",
+                     "It is a loud album. If you are not used to the sound, it can be a lot, but it is also catchy, and not as long as you might think."
+                 ],
+        "start":  "Listen to the whole album in order, and loud. It begins with its most famous track.",
+        "together":  "Each pick your favourite song, and guess which the other will choose before revealing.",
+        "ask":  "What album was the soundtrack of your teenage years, and what does it sound like to you now?"
+    },
+    {
+        "id":  "ent-pick-063",
+        "theme":  "e16",
+        "title":  "The Little Prince",
+        "medium":  "Novella · France · 1943",
+        "hook":  "A pilot stranded in the Sahara meets a boy from a tiny planet, and learns about what matters.",
+        "body":  [
+                     "*The Little Prince* (*Le Petit Prince*) was written by the French aviator and writer Antoine de Saint-Exupéry, and published in 1943 in New York, in both English and French, while he was living in exile during the Second World War. It did not appear in France until after the war. It is a short book, with watercolour illustrations by the author, and it is presented as a children\u0027s story, though it is really for everyone.",
+                     "The narrator is a pilot whose plane has crashed in the Sahara Desert. There he meets a small boy with golden hair, who tells him about his home, a tiny asteroid with three volcanoes and a single rose, whom he loves but who has been proud and difficult. The boy tells of his journeys to other planets, where he meets a king, a vain man, a drunkard, a businessman and others, each a gentle satire of adult behaviour. On Earth, he meets a fox, who teaches him the book\u0027s most famous lesson: that what is essential is invisible to the eye.",
+                     "The book has been translated into more than 500 languages and dialects, according to some counts, and has sold an estimated 140 million copies. The rose is often thought to be inspired by Saint-Exupéry\u0027s wife, Consuelo. He disappeared on a reconnaissance flight in 1944.",
+                     "It is a sad, tender book, and short enough to be read aloud in an evening."
+                 ],
+        "start":  "Read it aloud, taking turns with the pages. If you can read some French, try the original.",
+        "together":  "After reading, each say which of the planets you think describes someone you know, and do not say who.",
+        "ask":  "Which of the book\u0027s lessons do you think is hardest to live by?"
     }
 ]
