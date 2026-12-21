@@ -13412,5 +13412,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  16
+    },
+    {
+        "id":  "k17-001",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which ancient Greek philosopher is said to have lived in a large jar in Athens?",
+        "options":  [
+                        "Diogenes",
+                        "Aristotle",
+                        "Epicurus",
+                        "Socrates"
+                    ],
+        "answer":  0,
+        "explanation":  "Diogenes of Sinope, a Cynic, was said to live in a large ceramic jar called a pithos.",
+        "source":  "https://www.worldhistory.org/Diogenes_of_Sinope/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-002",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What is Diogenes said to have asked Alexander the Great to do?",
+        "options":  [
+                        "Give him gold",
+                        "Stand out of his light",
+                        "Make him a general",
+                        "Free his city"
+                    ],
+        "answer":  1,
+        "explanation":  "In the famous story, he asked the king to move out of his sunlight.",
+        "source":  "https://philosophynow.org/issues/149/Diogenes_the_Cynic_c404-323_BC",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-003",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "In the One Thousand and One Nights, why does Scheherazade tell a story each night?",
+        "options":  [
+                        "To win a contest",
+                        "To stay alive",
+                        "To teach her children",
+                        "To entertain guests"
+                    ],
+        "answer":  1,
+        "explanation":  "She leaves each tale unfinished so the king spares her for another day.",
+        "source":  "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-004",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  3,
+        "question":  "Which French scholar introduced the Nights to Europe in volumes from 1704?",
+        "options":  [
+                        "Charles Perrault",
+                        "Antoine Galland",
+                        "Voltaire",
+                        "Jean de La Fontaine"
+                    ],
+        "answer":  1,
+        "explanation":  "Antoine Galland\u0027s translation began appearing in 1704 and added tales such as Aladdin.",
+        "source":  "https://en.wikipedia.org/wiki/Antoine_Galland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-005",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which city is the Sagrada Família?",
+        "options":  [
+                        "Madrid",
+                        "Valencia",
+                        "Seville",
+                        "Barcelona"
+                    ],
+        "answer":  3,
+        "explanation":  "It is in Barcelona, designed largely by Antoni Gaudí.",
+        "source":  "https://www.vaticannews.va/en/church/news/2026-02/basilica-sagrada-familia-cross-completed-tower-of-jesus-christ.print.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-006",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In what year did work begin on the Sagrada Família?",
+        "options":  [
+                        "1782",
+                        "1832",
+                        "1882",
+                        "1932"
+                    ],
+        "answer":  2,
+        "explanation":  "Construction began in 1882, and Gaudí took over soon afterwards.",
+        "source":  "https://www.nationalgeographic.com/culture/article/sagrada-familia-barcelona-tower-complete",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-007",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In 12-tone equal temperament, how is the octave divided?",
+        "options":  [
+                        "Into twelve equal steps",
+                        "Into seven pure fifths",
+                        "Into five whole tones only",
+                        "Into twelve pure thirds"
+                    ],
+        "answer":  0,
+        "explanation":  "Each step has a frequency ratio of the twelfth root of two.",
+        "source":  "https://en.wikipedia.org/wiki/12_equal_temperament",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-008",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "What is the small gap left after stacking twelve pure fifths, compared with seven octaves?",
+        "options":  [
+                        "Syntonic comma",
+                        "Pythagorean comma",
+                        "Schisma",
+                        "Wolf fifth"
+                    ],
+        "answer":  1,
+        "explanation":  "The Pythagorean comma is why pure intervals cannot close the circle of fifths.",
+        "source":  "https://en.wikipedia.org/wiki/Equal_temperament",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-009",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "In which comic did Superman first appear?",
+        "options":  [
+                        "Detective Comics #27",
+                        "Action Comics #1",
+                        "Superman #1",
+                        "Adventure Comics #40"
+                    ],
+        "answer":  1,
+        "explanation":  "Action Comics #1 carried a cover date of June 1938.",
+        "source":  "https://www.Wikipedia.org/wiki/Action_Comics_1",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-010",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "How much were Siegel and Shuster paid for the rights to Superman in 1938?",
+        "options":  [
+                        "",
+                        "",
+                        ",300",
+                        ",000"
+                    ],
+        "answer":  1,
+        "explanation":  "A check dated 1 March 1938 paid them 130 dollars for the character.",
+        "source":  "https://www.nbcnews.com/news/world/check-bought-superman-rights-130-sells-160-000-flna719623",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-011",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Basque is classified by most linguists as what?",
+        "options":  [
+                        "A Romance language",
+                        "A language isolate",
+                        "A Slavic language",
+                        "A Celtic language"
+                    ],
+        "answer":  1,
+        "explanation":  "No relationship with any other living language has been demonstrated.",
+        "source":  "https://www.wikipedia.org/wiki/Euskera",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-012",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "What is the name of the unified standard form of Basque?",
+        "options":  [
+                        "Euskara Batua",
+                        "Gascon",
+                        "Aranese",
+                        "Navarrese"
+                    ],
+        "answer":  0,
+        "explanation":  "Euskara Batua was agreed by the Basque Language Academy beginning in 1968.",
+        "source":  "https://euskaltzaindia.eus/en/euskaltzaindia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-013",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What does the Old Norse word Ragnarök roughly mean?",
+        "options":  [
+                        "Birth of the gods",
+                        "Doom or twilight of the gods",
+                        "Rainbow bridge",
+                        "Feast of heroes"
+                    ],
+        "answer":  1,
+        "explanation":  "It is usually glossed as the twilight or doom of the gods.",
+        "source":  "https://en.wikipedia.org/wiki/Ragnar%C3%B6k",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-014",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Who wrote the Prose Edda in the 13th century?",
+        "options":  [
+                        "Saxo Grammaticus",
+                        "Snorri Sturluson",
+                        "Adam of Bremen",
+                        "Ari the Wise"
+                    ],
+        "answer":  1,
+        "explanation":  "The Icelandic poet and politician Snorri Sturluson wrote the Prose Edda.",
+        "source":  "https://en.wikipedia.org/wiki/Ragnar%C3%B6k",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In 1854, which pump did John Snow link to a cholera outbreak in London?",
+        "options":  [
+                        "Fleet Street",
+                        "Oxford Street",
+                        "Broad Street",
+                        "Baker Street"
+                    ],
+        "answer":  2,
+        "explanation":  "Snow mapped deaths clustering around the Broad Street pump in Soho.",
+        "source":  "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Most people in the 1850s believed cholera was spread by what?",
+        "options":  [
+                        "Contaminated water",
+                        "Miasma, or bad air",
+                        "Rats",
+                        "Tainted bread"
+                    ],
+        "answer":  1,
+        "explanation":  "The prevailing idea was miasma; Snow argued for water.",
+        "source":  "https://www.sciencehistory.org/stories/magazine/john-snow-hunts-the-blue-death/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-017",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "From which country were wolves brought to Yellowstone in the 1990s?",
+        "options":  [
+                        "Russia",
+                        "Canada",
+                        "Mexico",
+                        "Norway"
+                    ],
+        "answer":  1,
+        "explanation":  "Wolves from Canada were released in the park in the winter of 1995 and 1996.",
+        "source":  "https://www.nps.gov/articles/the-big-scientific-debate-trophic-cascades.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-018",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "What is the term for a change at the top of a food chain that ripples downward through an ecosystem?",
+        "options":  [
+                        "Trophic cascade",
+                        "Niche partition",
+                        "Keystone drift",
+                        "Biomagnification"
+                    ],
+        "answer":  0,
+        "explanation":  "A trophic cascade; its strength in Yellowstone is still debated.",
+        "source":  "https://www.livescience.com/animals/land-mammals/did-reintroducing-wolves-to-yellowstone-really-cause-an-ecological-cascade",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-019",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which present-day country was Ibn Battuta born?",
+        "options":  [
+                        "Egypt",
+                        "Morocco",
+                        "Tunisia",
+                        "Iraq"
+                    ],
+        "answer":  1,
+        "explanation":  "He was born in Tangier, in Morocco, in 1304.",
+        "source":  "https://www.worldhistory.org/Ibn_Battuta/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-020",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What is the name of the travel book that Ibn Battuta dictated?",
+        "options":  [
+                        "The Rihla",
+                        "The Shahnameh",
+                        "The Muqaddimah",
+                        "The Kitab"
+                    ],
+        "answer":  0,
+        "explanation":  "He dictated the Rihla to the scholar Ibn Juzayy around 1355.",
+        "source":  "https://wikipedia.com/wiki/The_Rihla",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-021",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which co-founder of Intel formulated Moore\u0027s Law?",
+        "options":  [
+                        "Robert Noyce",
+                        "Gordon Moore",
+                        "Andy Grove",
+                        "Steve Jobs"
+                    ],
+        "answer":  1,
+        "explanation":  "Gordon Moore\u0027s 1965 article observed the doubling of components on chips.",
+        "source":  "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/moores-law.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-022",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "In 1975, Moore revised the doubling period to about how long?",
+        "options":  [
+                        "Six months",
+                        "One year",
+                        "Two years",
+                        "Five years"
+                    ],
+        "answer":  2,
+        "explanation":  "He revised it to about every two years.",
+        "source":  "https://spectrum.ieee.org/the-multiple-lives-of-moores-law",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-023",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What name is given to the hypothesis that Earth was once almost entirely covered in ice?",
+        "options":  [
+                        "Snowball Earth",
+                        "Ice Bridge",
+                        "Frozen Age",
+                        "Polar Shift"
+                    ],
+        "answer":  0,
+        "explanation":  "Joseph Kirschvink named Snowball Earth in 1992.",
+        "source":  "https://en.wikipedia.com/wiki/Snowball_Earth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "k17-024",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Which layers of limestone sitting on glacial deposits are cited as evidence for Snowball Earth?",
+        "options":  [
+                        "Cap carbonates",
+                        "Banded iron",
+                        "Chert beds",
+                        "Evaporites"
+                    ],
+        "answer":  0,
+        "explanation":  "Cap carbonates sit sharply on top of glacial deposits worldwide.",
+        "source":  "https://sites.dartmouth.edu/dujs/?p=2256",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-001",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who is played by Gael García Bernal in The Motorcycle Diaries?",
+        "options":  [
+                        "Fidel Castro",
+                        "Ernesto Guevara",
+                        "Simón Bolívar",
+                        "Alberto Granado"
+                    ],
+        "answer":  1,
+        "explanation":  "He plays the young Ernesto Guevara, later known as Che.",
+        "source":  "https://en.wikipedia.org/wiki/The_Motorcycle_Diaries_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-002",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Who directed The Motorcycle Diaries?",
+        "options":  [
+                        "Alfonso Cuarón",
+                        "Walter Salles",
+                        "Fernando Meirelles",
+                        "Pedro Almodóvar"
+                    ],
+        "answer":  1,
+        "explanation":  "The Brazilian director Walter Salles made it in 2004.",
+        "source":  "https://Www.Wikipedia.org/wiki/The_Motorcycle_Diaries_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-003",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Edmund Blackadder?",
+        "options":  [
+                        "John Cleese",
+                        "Hugh Laurie",
+                        "Rowan Atkinson",
+                        "Stephen Fry"
+                    ],
+        "answer":  2,
+        "explanation":  "Rowan Atkinson stars in all four series.",
+        "source":  "https://www.wikiwand.com/en/Blackadder",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-004",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which series of Blackadder is set on the Western Front in 1917?",
+        "options":  [
+                        "The first",
+                        "The second",
+                        "The third",
+                        "The fourth"
+                    ],
+        "answer":  3,
+        "explanation":  "Blackadder Goes Forth, the fourth series, ends with the episode Goodbyeee.",
+        "source":  "https://www.Wikipedia.org/wiki/Blackadder_Goes_Forth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-005",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who is the subject of the documentary Man on Wire?",
+        "options":  [
+                        "Evel Knievel",
+                        "Philippe Petit",
+                        "Harry Houdini",
+                        "Nik Wallenda"
+                    ],
+        "answer":  1,
+        "explanation":  "It follows Petit\u0027s 1974 wire walk between the Twin Towers.",
+        "source":  "https://en.wikipedia.org/wiki/Man_on_Wire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-006",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed Man on Wire?",
+        "options":  [
+                        "Errol Morris",
+                        "James Marsh",
+                        "Werner Herzog",
+                        "Michael Moore"
+                    ],
+        "answer":  1,
+        "explanation":  "James Marsh directed it in 2008.",
+        "source":  "https://Www.Wikipedia.org/wiki/Man_on_Wire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-007",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Which artist designed the characters of Chrono Trigger?",
+        "options":  [
+                        "Tetsuya Nomura",
+                        "Akira Toriyama",
+                        "Yoshitaka Amano",
+                        "Hayao Miyazaki"
+                    ],
+        "answer":  1,
+        "explanation":  "Akira Toriyama, of Dragon Ball, designed the characters.",
+        "source":  "https://giantbomb.com/wiki/Games/Chrono_Trigger",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-008",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  3,
+        "question":  "Which composer wrote most of the music for Chrono Trigger?",
+        "options":  [
+                        "Koji Kondo",
+                        "Yasunori Mitsuda",
+                        "Nobuo Uematsu alone",
+                        "Koichi Sugiyama"
+                    ],
+        "answer":  1,
+        "explanation":  "Yasunori Mitsuda composed most of the score, with help from Uematsu.",
+        "source":  "https://www.gamespot.com:443/articles/the-greatest-games-of-all-time-chrono-trigger/1100-6147770/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-009",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "In which country is Team Cherry, the developer of Hollow Knight, based?",
+        "options":  [
+                        "Canada",
+                        "Australia",
+                        "Sweden",
+                        "Japan"
+                    ],
+        "answer":  1,
+        "explanation":  "Team Cherry is based in Adelaide, South Australia.",
+        "source":  "https://www.acmi.net.au/stories-and-ideas/from-ludum-dare-to-pharloom/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-010",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What kind of game is Hollow Knight?",
+        "options":  [
+                        "Metroidvania",
+                        "Racing game",
+                        "Card game",
+                        "Rhythm game"
+                    ],
+        "answer":  0,
+        "explanation":  "A metroidvania, in which new abilities unlock parts of a connected map.",
+        "source":  "https://www.rollingstone.com/culture/rs-gaming/hollow-knight-silksong-game-release-date-1235402646",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Under what pen name did Mary Ann Evans write Middlemarch?",
+        "options":  [
+                        "George Sand",
+                        "George Eliot",
+                        "Currer Bell",
+                        "Ellis Bell"
+                    ],
+        "answer":  1,
+        "explanation":  "Mary Ann Evans wrote as George Eliot.",
+        "source":  "https://wikipedia.com/wiki/Middlemarch",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the scholar that Dorothea Brooke marries in Middlemarch?",
+        "options":  [
+                        "Lydgate",
+                        "Edward Casaubon",
+                        "Will Ladislaw",
+                        "Fred Vincy"
+                    ],
+        "answer":  1,
+        "explanation":  "Dorothea marries the older clergyman and scholar Edward Casaubon.",
+        "source":  "https://www.ebsco.com/research-starters/history/middlemarch-george-eliot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-013",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Stranger?",
+        "options":  [
+                        "Jean-Paul Sartre",
+                        "Albert Camus",
+                        "Franz Kafka",
+                        "André Gide"
+                    ],
+        "answer":  1,
+        "explanation":  "Albert Camus published it in 1942.",
+        "source":  "https://Www.Wikipedia.org/wiki/The_Stranger_(Camus_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-014",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What is the narrator of The Stranger called?",
+        "options":  [
+                        "Meursault",
+                        "Raskolnikov",
+                        "Roquentin",
+                        "Oblomov"
+                    ],
+        "answer":  0,
+        "explanation":  "Meursault is a clerk in French Algeria.",
+        "source":  "https://www.nybooks.com/articles/2014/06/05/camus-new-letranger/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-015",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who recorded the 1971 album Blue?",
+        "options":  [
+                        "Carole King",
+                        "Joni Mitchell",
+                        "Carly Simon",
+                        "Judy Collins"
+                    ],
+        "answer":  1,
+        "explanation":  "Joni Mitchell released Blue on Reprise Records in June 1971.",
+        "source":  "https://en.Wikipedia.com/wiki/Blue_(Joni_Mitchell_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-016",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  3,
+        "question":  "Where did Rolling Stone rank Blue in its 2020 list of the 500 greatest albums?",
+        "options":  [
+                        "Number one",
+                        "Number three",
+                        "Number ten",
+                        "Number thirty"
+                    ],
+        "answer":  1,
+        "explanation":  "It was ranked number three in 2020.",
+        "source":  "https://en.Wikipedia.com/wiki/Blue_(Joni_Mitchell_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-017",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Talking Timbuktu was a collaboration between Ali Farka Touré and which American guitarist?",
+        "options":  [
+                        "Ry Cooder",
+                        "Eric Clapton",
+                        "B. B. King",
+                        "Carlos Santana"
+                    ],
+        "answer":  0,
+        "explanation":  "Ry Cooder produced and played on the 1994 album.",
+        "source":  "https://en.wikipedia.org/wiki/Talking_Timbuktu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-018",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Ali Farka Touré came from which country?",
+        "options":  [
+                        "Senegal",
+                        "Nigeria",
+                        "Mali",
+                        "Ghana"
+                    ],
+        "answer":  2,
+        "explanation":  "He came from Niafunké in northern Mali.",
+        "source":  "https://www.npr.org/2006/03/07/5249942/ali-farka-toure-brought-malis-sound-to-the-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-019",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "On which British broadcaster did Monty Python\u0027s Flying Circus first air?",
+        "options":  [
+                        "ITV",
+                        "BBC",
+                        "Channel 4",
+                        "Sky"
+                    ],
+        "answer":  1,
+        "explanation":  "It premiered on BBC1 in October 1969.",
+        "source":  "https://www.museum.tv/tv-encyclopedia-11/monty-pythons-flying-circus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-020",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Which Python member, the only American, made the animations?",
+        "options":  [
+                        "Terry Gilliam",
+                        "Eric Idle",
+                        "Graham Chapman",
+                        "Terry Jones"
+                    ],
+        "answer":  0,
+        "explanation":  "Terry Gilliam made the surreal animations.",
+        "source":  "https://en.wikipedia.com/wiki/%22It%27s%22_man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-021",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Charulata?",
+        "options":  [
+                        "Ritwik Ghatak",
+                        "Satyajit Ray",
+                        "Mrinal Sen",
+                        "Guru Dutt"
+                    ],
+        "answer":  1,
+        "explanation":  "Satyajit Ray directed it in 1964.",
+        "source":  "https://www.wikipedia.org/wiki/Charulata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-022",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "Charulata is based on a novella by which writer?",
+        "options":  [
+                        "Bankim Chandra Chatterjee",
+                        "Rabindranath Tagore",
+                        "Premchand",
+                        "Sarat Chandra"
+                    ],
+        "answer":  1,
+        "explanation":  "It adapts Tagore\u0027s Nastanirh, or The Broken Nest.",
+        "source":  "https://en.Wikipedia.com/wiki/Charulata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-023",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Which Hollywood film is a remake of Infernal Affairs?",
+        "options":  [
+                        "The Departed",
+                        "Heat",
+                        "Training Day",
+                        "Mystic River"
+                    ],
+        "answer":  0,
+        "explanation":  "Martin Scorsese\u0027s The Departed was a remake.",
+        "source":  "https://www.avclub.com/the-departed-martin-scorsese-only-directing-oscar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
+    },
+    {
+        "id":  "e17-024",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which actor plays the undercover police officer in Infernal Affairs?",
+        "options":  [
+                        "Tony Leung",
+                        "Chow Yun-fat",
+                        "Jackie Chan",
+                        "Jet Li"
+                    ],
+        "answer":  0,
+        "explanation":  "Tony Leung plays Chan, the undercover cop; Andy Lau plays the mole in the police.",
+        "source":  "https://en.wikipedia.org/wiki/Infernal_Affairs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  17
     }
 ]
