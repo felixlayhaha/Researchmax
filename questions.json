@@ -19796,5 +19796,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  23
+    },
+    {
+        "id":  "k24-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which historian described the plague that struck Athens in 430 BCE, having caught it himself?",
+        "options":  [
+                        "Herodotus",
+                        "Thucydides",
+                        "Xenophon",
+                        "Plutarch"
+                    ],
+        "answer":  1,
+        "explanation":  "Thucydides described the symptoms carefully so that the disease could be recognised if it returned.",
+        "source":  "https://www.worldhistory.org/article/939/the-plague-at-athens-430-427-bce/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What is the cause of the plague of Athens, according to modern research?",
+        "options":  [
+                        "Settled: it was bubonic plague",
+                        "Settled: it was smallpox",
+                        "Still debated, with typhoid, typhus and smallpox among the candidates",
+                        "Settled: it was cholera"
+                    ],
+        "answer":  2,
+        "explanation":  "A 2006 DNA study suggested typhoid, but other researchers disagree, and the cause remains uncertain.",
+        "source":  "https://pubmed.ncbi.nlm.nih.gov/19787658/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which city did Akbar build the Ibadat Khana, a hall for religious debate?",
+        "options":  [
+                        "Fatehpur Sikri",
+                        "Delhi",
+                        "Lahore",
+                        "Agra"
+                    ],
+        "answer":  0,
+        "explanation":  "Fatehpur Sikri, near Agra, was his new capital in the 1570s.",
+        "source":  "https://www.worldhistory.org/Ibadat_Khana/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What does the idea of sulh-i kul, associated with Akbar, mean?",
+        "options":  [
+                        "Universal peace",
+                        "Holy war",
+                        "Tax reform",
+                        "Royal justice"
+                    ],
+        "answer":  0,
+        "explanation":  "It is usually translated as universal peace, or peace with all, meaning the state should be impartial among faiths.",
+        "source":  "https://en.wikipedia.org/wiki/Din-i_Ilahi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did the FDA approve Enovid as the first birth control pill?",
+        "options":  [
+                        "1950",
+                        "1960",
+                        "1968",
+                        "1975"
+                    ],
+        "answer":  1,
+        "explanation":  "The approval came on 9 May 1960, with a limit of two years of use at a time.",
+        "source":  "https://www.history.com/this-day-in-history/fda-approves-the-pill",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Enovid was first approved in 1957 for what purpose?",
+        "options":  [
+                        "Menstrual disorders",
+                        "Cancer treatment",
+                        "Pain relief",
+                        "Nausea in pregnancy"
+                    ],
+        "answer":  0,
+        "explanation":  "The 1957 approval was for menstrual disorders, which sped up the later approval as a contraceptive.",
+        "source":  "https://embryo.asu.edu/pages/enovid-first-hormonal-birth-control-pill-1957-1988",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Ãžingvellir in Iceland lies on the boundary between which two tectonic plates?",
+        "options":  [
+                        "North American and Eurasian",
+                        "Pacific and Nazca",
+                        "African and Arabian",
+                        "Indian and Australian"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a rift valley on the Mid-Atlantic Ridge.",
+        "source":  "https://www.thingvellir.is/en/education/nature/tectonic-movements/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Around which year was the Althing, the Icelandic assembly, founded at Ãžingvellir?",
+        "options":  [
+                        "About 930",
+                        "About 1066",
+                        "About 1215",
+                        "About 1397"
+                    ],
+        "answer":  0,
+        "explanation":  "The Althing met there from about 930 until 1798.",
+        "source":  "https://en.wikipedia.org/wiki/%C3%9Eingvellir",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "About how long is the half-life of carbon-14?",
+        "options":  [
+                        "About 57 years",
+                        "About 5,730 years",
+                        "About 57,300 years",
+                        "About 573 years"
+                    ],
+        "answer":  1,
+        "explanation":  "After about 5,730 years, half of the carbon-14 in a sample has decayed.",
+        "source":  "https://www.nobelprize.org/stories/carbon-14/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who developed radiocarbon dating and won the 1960 Nobel Prize in Chemistry for it?",
+        "options":  [
+                        "Willard Libby",
+                        "Linus Pauling",
+                        "Harold Urey",
+                        "Ernest Rutherford"
+                    ],
+        "answer":  0,
+        "explanation":  "Libby developed the method at the University of Chicago in the 1940s.",
+        "source":  "https://en.wikipedia.com/wiki/Willard_Libby",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which parent incubates the egg of an emperor penguin through the Antarctic winter?",
+        "options":  [
+                        "The male",
+                        "The female",
+                        "Both take turns every day",
+                        "Neither; the egg is left in the snow"
+                    ],
+        "answer":  0,
+        "explanation":  "The male balances the egg on his feet while the female goes to sea to feed.",
+        "source":  "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "How does huddling help emperor penguins?",
+        "options":  [
+                        "It reduces heat loss by as much as half",
+                        "It lets them sleep through the winter",
+                        "It makes the egg hatch sooner",
+                        "It keeps predators away from the chicks"
+                    ],
+        "answer":  0,
+        "explanation":  "The huddle also rotates, so that each bird gets a turn in the warm centre.",
+        "source":  "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-013",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which five numbers are linked in Euler\u0027s identity?",
+        "options":  [
+                        "e, pi, i, 1 and 0",
+                        "e, pi, 2, 3 and 5",
+                        "phi, pi, i, 1 and 2",
+                        "e, pi, i, 10 and 100"
+                    ],
+        "answer":  0,
+        "explanation":  "The identity states that e to the power of i pi, plus one, equals zero.",
+        "source":  "https://livescience.com/51399-eulers-identity.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-014",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Euler\u0027s identity is a special case of Euler\u0027s formula evaluated at what angle?",
+        "options":  [
+                        "Pi radians",
+                        "Pi over two radians",
+                        "Two pi radians",
+                        "One radian"
+                    ],
+        "answer":  0,
+        "explanation":  "At pi, the cosine is minus one and the sine is zero, which gives the identity.",
+        "source":  "https://www.wikipedia.org/wiki/Euler_identity",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which alarm code appeared in the Apollo 11 lunar module during its descent?",
+        "options":  [
+                        "1202",
+                        "404",
+                        "1969",
+                        "500"
+                    ],
+        "answer":  0,
+        "explanation":  "The 1202 alarm meant that the guidance computer was overloaded with tasks.",
+        "source":  "https://www.discovermagazine.com/apollo-11s-1202-alarm-explained-185",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who led the MIT software team that wrote the Apollo flight programs?",
+        "options":  [
+                        "Margaret Hamilton",
+                        "Grace Hopper",
+                        "Katherine Johnson",
+                        "Ada Lovelace"
+                    ],
+        "answer":  0,
+        "explanation":  "Hamilton directed the Software Engineering Division at the MIT Instrumentation Laboratory.",
+        "source":  "https://airandspace.si.edu/amp-stories/margaret-hamilton",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "What did President Nixon announce on 15 August 1971?",
+        "options":  [
+                        "The end of the dollar\u0027s convertibility into gold",
+                        "A new tax on gold",
+                        "The creation of the euro",
+                        "A return to the gold standard"
+                    ],
+        "answer":  0,
+        "explanation":  "He closed the gold window, and the package also included a wage and price freeze and an import surcharge.",
+        "source":  "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which December 1971 agreement tried and failed to save fixed exchange rates?",
+        "options":  [
+                        "The Smithsonian Agreement",
+                        "The Plaza Accord",
+                        "The Louvre Accord",
+                        "The Maastricht Treaty"
+                    ],
+        "answer":  0,
+        "explanation":  "It devalued the dollar against gold from 35 to 38 dollars an ounce, but did not last.",
+        "source":  "https://www.federalreservehistory.org/essays/smithsonian-agreement",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-019",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "For which work did Ivan Pavlov win the 1904 Nobel Prize in Physiology or Medicine?",
+        "options":  [
+                        "His research on the physiology of digestion",
+                        "His work on conditioned reflexes",
+                        "His discovery of insulin",
+                        "His studies of memory"
+                    ],
+        "answer":  0,
+        "explanation":  "His digestion research led him to the study of conditioned reflexes.",
+        "source":  "https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-020",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In Pavlov\u0027s terms, what is the sound that comes to trigger salivation after being paired with food?",
+        "options":  [
+                        "A conditioned stimulus",
+                        "An unconditioned stimulus",
+                        "A reinforcer",
+                        "An extinction cue"
+                    ],
+        "answer":  0,
+        "explanation":  "Food is the unconditioned stimulus, and the paired sound becomes the conditioned stimulus.",
+        "source":  "https://en.wikipedia.org/wiki/Ivan_Pavlov",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-021",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which Roman poet guides Dante through Hell and most of Purgatory?",
+        "options":  [
+                        "Virgil",
+                        "Ovid",
+                        "Horace",
+                        "Homer"
+                    ],
+        "answer":  0,
+        "explanation":  "Virgil represents human reason, and Beatrice takes over near the end of Purgatorio.",
+        "source":  "https://wikipedia.com/wiki/Divine_Comedy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-022",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "In which language did Dante write the Divine Comedy?",
+        "options":  [
+                        "The Tuscan dialect of Italian",
+                        "Latin",
+                        "Provencal",
+                        "Classical Greek"
+                    ],
+        "answer":  0,
+        "explanation":  "It helped to establish Tuscan as the standard Italian language.",
+        "source":  "https://en.Wikipedia.com/wiki/Divine_Comedy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-023",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which three elements make up flamenco?",
+        "options":  [
+                        "Song, dance and guitar",
+                        "Violin, flute and drum",
+                        "Opera, ballet and piano",
+                        "Poetry, painting and theatre"
+                    ],
+        "answer":  0,
+        "explanation":  "Cante, baile and toque, with palmas and jaleo.",
+        "source":  "https://ich.unesco.org/en/RL/flamenco-00363",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "k24-024",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In what year did UNESCO inscribe flamenco on its Representative List of the Intangible Cultural Heritage of Humanity?",
+        "options":  [
+                        "2000",
+                        "2005",
+                        "2010",
+                        "2015"
+                    ],
+        "answer":  2,
+        "explanation":  "The inscription took place on 16 November 2010.",
+        "source":  "https://ich.unesco.org/en/RL/363",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays T. E. Lawrence in Lawrence of Arabia?",
+        "options":  [
+                        "Peter O\u0027Toole",
+                        "Omar Sharif",
+                        "Alec Guinness",
+                        "Anthony Quinn"
+                    ],
+        "answer":  0,
+        "explanation":  "It was O\u0027Toole\u0027s first major film role.",
+        "source":  "https://www.ebsco.com/research-starters/film/lawrence-arabia-wins-best-picture",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many Academy Awards did Lawrence of Arabia win?",
+        "options":  [
+                        "Three",
+                        "Five",
+                        "Seven",
+                        "Ten"
+                    ],
+        "answer":  2,
+        "explanation":  "It won seven, including Best Picture and Best Director, from ten nominations.",
+        "source":  "https://Filmsite.org/aa62.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed La Strada?",
+        "options":  [
+                        "Federico Fellini",
+                        "Vittorio De Sica",
+                        "Roberto Rossellini",
+                        "Michelangelo Antonioni"
+                    ],
+        "answer":  0,
+        "explanation":  "Fellini co-wrote it with Tullio Pinelli and Ennio Flaiano.",
+        "source":  "https://www.wikipedia.org/wiki/La_Strada",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "La Strada was the first winner of which competitive Oscar category?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Original Score",
+                        "Best Costume Design",
+                        "Best Documentary"
+                    ],
+        "answer":  0,
+        "explanation":  "Earlier foreign films had received honorary awards only.",
+        "source":  "https://www.ebsco.com/research-starters/film/la-strada-solidifies-fellinis-renown-brilliant-director",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "What instrument does the main character Daigo play in Departures?",
+        "options":  [
+                        "Cello",
+                        "Violin",
+                        "Piano",
+                        "Flute"
+                    ],
+        "answer":  0,
+        "explanation":  "Daigo is a cellist who loses his orchestra job.",
+        "source":  "https://Wikipedia.com/wiki/Departures_(2008_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Departures was the first Japanese film to win which award?",
+        "options":  [
+                        "The Oscar for Best Foreign Language Film",
+                        "The Palme d\u0027Or",
+                        "The Golden Lion",
+                        "The Golden Bear"
+                    ],
+        "answer":  0,
+        "explanation":  "It won at the 81st Academy Awards in February 2009.",
+        "source":  "https://www.npr.org/2009/05/29/104675458/from-japan-elegant-and-eloquent-departures",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which song from RRR won the Oscar for Best Original Song in 2023?",
+        "options":  [
+                        "Naatu Naatu",
+                        "Jai Ho",
+                        "Chaiyya Chaiyya",
+                        "Tum Hi Ho"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first song from an Indian film to win in that category.",
+        "source":  "https://www.npr.org/2023/03/12/1161379659/rrr-naatu-naatu-best-original-song-oscar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed RRR?",
+        "options":  [
+                        "S. S. Rajamouli",
+                        "Mani Ratnam",
+                        "Sanjay Leela Bhansali",
+                        "Karan Johar"
+                    ],
+        "answer":  0,
+        "explanation":  "Rajamouli also made the Baahubali films.",
+        "source":  "https://abc7news.com/post/naatu-oscars-2023-oscar-winners-best-original-song/12947818/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Taste of Cherry?",
+        "options":  [
+                        "Abbas Kiarostami",
+                        "Asghar Farhadi",
+                        "Jafar Panahi",
+                        "Mohsen Makhmalbaf"
+                    ],
+        "answer":  0,
+        "explanation":  "Kiarostami wrote and directed the film in 1997.",
+        "source":  "https://www.wikipedia.org/wiki/Taste_of_Cherry",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Taste of Cherry shared the 1997 Palme d\u0027Or with which Japanese film?",
+        "options":  [
+                        "The Eel",
+                        "Ran",
+                        "Dreams",
+                        "Ikiru"
+                    ],
+        "answer":  0,
+        "explanation":  "Shohei Imamura\u0027s The Eel shared the prize, and it was Iran\u0027s first Palme d\u0027Or.",
+        "source":  "https://www.criterion.com/current/posts/4596-seventy-years-of-cannes-taste-of-cherry-in-1997",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which city is Black Orpheus set?",
+        "options":  [
+                        "Rio de Janeiro",
+                        "Sao Paulo",
+                        "Buenos Aires",
+                        "Lisbon"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in a favela during Carnival.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Orpheus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Which myth does Black Orpheus retell?",
+        "options":  [
+                        "Orpheus and Eurydice",
+                        "Perseus and Medusa",
+                        "Theseus and the Minotaur",
+                        "Pygmalion and Galatea"
+                    ],
+        "answer":  0,
+        "explanation":  "It transposes the story to modern Rio during Carnival.",
+        "source":  "https://www.criterionchannel.com/palme-d-or-winners/season:1/videos/black-orpheus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which sport does Ted Lasso coach AFC Richmond?",
+        "options":  [
+                        "Soccer",
+                        "Rugby",
+                        "Cricket",
+                        "Basketball"
+                    ],
+        "answer":  0,
+        "explanation":  "He is an American football coach hired to manage an English soccer team.",
+        "source":  "https://apple.com/newsroom/2021/09/apples-global-hit-comedy-series-ted-lasso-sweeps-the-2021-primetime-emmy-awards-scoring-history-making-win-for-outstanding-comedy-series",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which actor plays the title role in Ted Lasso?",
+        "options":  [
+                        "Jason Sudeikis",
+                        "Brett Goldstein",
+                        "Steve Carell",
+                        "Will Ferrell"
+                    ],
+        "answer":  0,
+        "explanation":  "Sudeikis won the Emmy for lead actor in a comedy series.",
+        "source":  "https://www.apple.com/newsroom/2022/09/apples-ted-lasso-wins-back-to-back-emmy-awards-for-outstanding-comedy-series",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Which studio produced the anime Violet Evergarden?",
+        "options":  [
+                        "Kyoto Animation",
+                        "Studio Ghibli",
+                        "Madhouse",
+                        "Bones"
+                    ],
+        "answer":  0,
+        "explanation":  "Taichi Ishidate directed it.",
+        "source":  "https://en.wikipedia.org/wiki/Violet_Evergarden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "What is Violet\u0027s job in Violet Evergarden?",
+        "options":  [
+                        "An Auto Memory Doll who writes letters for others",
+                        "A soldier in the royal guard",
+                        "A baker",
+                        "A messenger on horseback"
+                    ],
+        "answer":  0,
+        "explanation":  "She types letters for people who cannot express their feelings.",
+        "source":  "https://en.Wikipedia.com/wiki/Violet_Evergarden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed Fallout: New Vegas?",
+        "options":  [
+                        "Obsidian Entertainment",
+                        "Bethesda Game Studios",
+                        "BioWare",
+                        "Rockstar"
+                    ],
+        "answer":  0,
+        "explanation":  "Obsidian developed it, and Bethesda published it in 2010.",
+        "source":  "https://wikiwand.com/EN/Fallout_New_Vegas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which faction is led by Mr House in Fallout: New Vegas?",
+        "options":  [
+                        "The New Vegas Strip",
+                        "The New California Republic",
+                        "Caesar\u0027s Legion",
+                        "The Brotherhood of Steel"
+                    ],
+        "answer":  0,
+        "explanation":  "Mr House is the mysterious ruler of the Strip, one of the powers the Courier can side with.",
+        "source":  "https://www.wikipedia.com/wiki/Mr._House",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-019",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which company developed Persona 5?",
+        "options":  [
+                        "Atlus",
+                        "Capcom",
+                        "Nintendo",
+                        "Square Enix"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2016.",
+        "source":  "https://gematsu.com/2019/12/persona-5-worldwide-shipments-top-3-2-million-persona-5-royal-japanese-shipments-top-400000",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-020",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What is the enhanced version of Persona 5, released in 2019, called?",
+        "options":  [
+                        "Persona 5 Royal",
+                        "Persona 5 Strikers",
+                        "Persona 5 Deluxe",
+                        "Persona 5 Remix"
+                    ],
+        "answer":  0,
+        "explanation":  "Royal first launched on the PlayStation 4.",
+        "source":  "https://www.rpgsite.net/news/10001-persona-5-royal-has-sold-1-4-million-units-worldwide-persona-series-total-sales-surpass-13-million",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-021",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Snow Country?",
+        "options":  [
+                        "Yasunari Kawabata",
+                        "Haruki Murakami",
+                        "Yukio Mishima",
+                        "Natsume Soseki"
+                    ],
+        "answer":  0,
+        "explanation":  "Kawabata was the first Japanese writer to win the Nobel Prize in Literature, in 1968.",
+        "source":  "https://www.Wikipedia.com/wiki/Snow_Country",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-022",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What is the profession of Komako in Snow Country?",
+        "options":  [
+                        "Geisha",
+                        "Nurse",
+                        "Teacher",
+                        "Actress"
+                    ],
+        "answer":  0,
+        "explanation":  "Komako is a young geisha in a hot spring town.",
+        "source":  "https://ebsco.com/research-starters/literature-and-writing/snow-country-yasunari-kawabata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-023",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who wrote and drew the graphic memoir Fun Home?",
+        "options":  [
+                        "Alison Bechdel",
+                        "Marjane Satrapi",
+                        "Art Spiegelman",
+                        "Raina Telgemeier"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 2006.",
+        "source":  "https://www.wikipedia.org/wiki/Fun_Home_(musical)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
+    },
+    {
+        "id":  "e24-024",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which award did the musical Fun Home win in 2015?",
+        "options":  [
+                        "The Tony Award for Best Musical",
+                        "The Pulitzer Prize for Drama",
+                        "The Olivier Award for Best New Musical",
+                        "The Grammy for Best Cast Album"
+                    ],
+        "answer":  0,
+        "explanation":  "It won five Tony Awards, including Best Musical.",
+        "source":  "https://www.npr.org/sections/thetwo-way/2015/06/07/412775869/fun-home-curious-incident-take-home-top-tony-awards",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  24
     }
 ]

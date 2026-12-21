@@ -3883,5 +3883,185 @@
         "start":  "Read the first chapter, in which Lockwood visits Heathcliff, and see whether it hooks you.",
         "together":  "Read a chapter aloud to each other on a stormy evening.",
         "ask":  "Is Heathcliff a victim, a villain, or both?"
+    },
+    {
+        "id":  "ent-pick-256",
+        "theme":  "e1",
+        "title":  "Lawrence of Arabia",
+        "hook":  "A desert, a mysterious British officer and one of the grandest films ever made, which is best seen on the biggest screen you can find.",
+        "medium":  "Film · UK · 1962",
+        "body":  [
+                     "Directed by David Lean, Lawrence of Arabia is based on the life of T. E. Lawrence, a British officer who took part in the Arab Revolt against the Ottoman Empire during the First World War, and who wrote about it in his book Seven Pillars of Wisdom. The film stars Peter O\u0027Toole, in his first major role, as Lawrence, with Omar Sharif as Sherif Ali, and Alec Guinness and Anthony Quinn in supporting parts. It was shot on 70mm film, in locations that included Jordan, Morocco and Spain.",
+                     "It won seven Academy Awards, including Best Picture and Best Director, and it is often listed among the greatest films ever made. Its most famous images are of the vast desert, with tiny figures crossing the dunes, and a mirage in which a rider emerges slowly from the shimmering heat. Different versions of the film exist, with a running time of around three and a half hours, so check which one you are watching. It is an epic, with an intermission in the original release.",
+                     "Historians point out that the film is a drama and not a documentary, and that it simplifies and changes events, and the real Lawrence\u0027s own account is not always reliable. Its main interest is in the portrait of a complicated man who is drawn to a cause and then troubled by what he has done. It is best watched on a large screen, if you can find one."
+                 ],
+        "start":  "If you can, see it in a cinema, or at least on the largest screen you have, and without distractions.",
+        "together":  "Take a break at the intermission, and each say what you think the film is about.",
+        "ask":  "Is Lawrence a hero, an adventurer, or someone who loses himself?"
+    },
+    {
+        "id":  "ent-pick-257",
+        "theme":  "e2",
+        "title":  "La Strada",
+        "hook":  "A brutish circus strongman and a childlike young woman travel the roads of postwar Italy, in Fellini\u0027s heartbreaking early masterpiece.",
+        "medium":  "Film · Italy · 1954",
+        "body":  [
+                     "La Strada, which means the road, was directed by Federico Fellini, with Giulietta Masina, his wife, as Gelsomina, a simple and naive young woman who is sold by her poor mother to Zampanò, a travelling strongman, played by Anthony Quinn. They tour the countryside in a motorbike with a small caravan. He performs a trick in which he breaks a chain by expanding his chest, and she plays the trumpet and the drum. Along the way, they meet a tightrope walker called the Fool, played by Richard Basehart, who mocks Zampanò and shows Gelsomina kindness.",
+                     "The film launched Fellini\u0027s international career. It won the first competitive Academy Award for Best Foreign Language Film, with the date given as 1956 or 1957 by different sources, depending on whether you count the year of the film or the ceremony. The music, by Nino Rota, includes a simple trumpet melody that is hard to forget. Fellini moved away from the harsher realism of earlier Italian cinema, towards a more poetic style.",
+                     "It is a sad film, with a famous ending, and it deals with cruelty, loneliness and the need for connection. Masina\u0027s performance is often compared with that of Charlie Chaplin, in the way she communicates through her face and body. It is not a long film, at around an hour and fifty minutes, and it is a good introduction to Fellini."
+                 ],
+        "start":  "Listen for the trumpet theme, and notice how often it comes back.",
+        "together":  "Afterwards, talk about whether Zampanò is a villain or a damaged man.",
+        "ask":  "What does it take for someone to realise what they have lost?"
+    },
+    {
+        "id":  "ent-pick-258",
+        "theme":  "e3",
+        "title":  "Departures",
+        "hook":  "A cellist who loses his job returns to his hometown and takes work preparing the dead for their funerals, in a film about dignity and farewells.",
+        "medium":  "Film · Japan · 2008",
+        "body":  [
+                     "Departures, in Japanese Okuribito, which means one who sends off, was directed by Yōjirō Takita. Masahiro Motoki plays Daigo, a cellist whose orchestra in Tokyo is suddenly disbanded. Unable to find a job, he and his wife move back to his hometown in the countryside. He answers an advertisement that promises work in travel, and learns that it is a typing mistake, and the job is in fact to assist in the encoffinment, the ceremony in which the body of the dead is washed, dressed and placed in a coffin in front of the family.",
+                     "At first, he is ashamed of the work, and he hides it from his wife, and friends who look down on the profession, which is traditionally considered unclean. But under the guidance of his employer, played by Tsutomu Yamazaki, he comes to see the grace in the ritual, and the comfort that it gives to the bereaved. The film won the Academy Award for Best Foreign Language Film in 2009, the first Japanese film to do so, and it also won many prizes in Japan.",
+                     "It is a quiet and sometimes funny film, with beautiful music for the cello. There are moments that will make you cry, so keep a tissue handy. It is a good choice if you want to think about death in a gentle way, and about what it means to take care of another person."
+                 ],
+        "start":  "Pay attention to the hands in the ceremony scenes, which are filmed with great care.",
+        "together":  "Talk about the farewells you remember most, and what made them meaningful.",
+        "ask":  "How would you like to be remembered at your own farewell?"
+    },
+    {
+        "id":  "ent-pick-259",
+        "theme":  "e4",
+        "title":  "RRR",
+        "hook":  "Two heroes, one fighting for his village and one serving the British Empire, in a three-hour Telugu epic that became a worldwide hit.",
+        "medium":  "Film · India (Telugu) · 2022",
+        "body":  [
+                     "RRR was directed by S. S. Rajamouli, who also made the Baahubali films. It is set in the 1920s, during the British rule of India, and imagines a friendship between two revolutionaries, based loosely on real figures, Alluri Sitarama Raju and Komaram Bheem, who in reality never met. In the film, they are played by Ram Charan and N. T. Rama Rao Jr., and they come from very different backgrounds. One is a police officer who serves the colonial government, and the other is a tribal protector, who comes to Delhi to rescue a young girl.",
+                     "The film is a spectacle, with huge action scenes, with tigers, trains and motorbikes, and a style that deliberately goes over the top. It also includes songs, and one of them, Naatu Naatu, a high-energy dance duel, won the Academy Award for Best Original Song in 2023, the first song from an Indian film to win in that category. The composer is M. M. Keeravani, and the lyricist is Chandrabose. The film is about three hours long, and has an intermission in cinemas.",
+                     "Treat it as entertainment and not as history. Its story of friendship is more important than its facts, and it reflects national pride, which not everyone shares in the same way. It is full of energy, and best enjoyed with friends, and a big bowl of snacks."
+                 ],
+        "start":  "Watch the Naatu Naatu number first if you are unsure, and see whether it makes you want to see the rest.",
+        "together":  "Try to learn the dance steps of the song together, even badly.",
+        "ask":  "What makes a film so over the top that it becomes irresistible?"
+    },
+    {
+        "id":  "ent-pick-260",
+        "theme":  "e5",
+        "title":  "Taste of Cherry",
+        "hook":  "A man drives around the hills of Tehran looking for someone to do him a strange favour, in a quiet film that won the Palme d\u0027Or.",
+        "medium":  "Film · Iran · 1997",
+        "body":  [
+                     "Taste of Cherry, in Persian Ta\u0027m e Guilass, was written and directed by Abbas Kiarostami. Mr Badii, a middle-aged man, drives his car through the dusty hills outside Tehran. He is looking for someone who will do a job for him: to come to a hole he has dug under a tree the next morning, and either to cover him with earth if he is dead, or to help him out if he is alive. The film is a series of conversations with the men he picks up, a soldier, a seminarian and an older taxidermist, each of whom responds differently.",
+                     "It shared the Palme d\u0027Or at Cannes in 1997 with the Japanese film The Eel, which made it the first Iranian film to win the festival\u0027s top prize. Its reception was divided, and the film was nearly kept out of the festival, as it had been banned for a time in Iran. Some critics found it very slow, and others considered it a masterpiece. Its open ending, which is unusual, deliberately leaves the answer to the viewer.",
+                     "The film deals with a serious subject, suicide, and is quiet and non-judgmental. If this topic is sensitive for you, you may want to skip this one, or watch it with care. It is not a long film, about an hour and forty minutes, and it is filmed largely from inside a car, with long takes and ordinary conversations. It works best if you give it your full attention."
+                 ],
+        "start":  "Notice what you can see out of the windscreen in each conversation.",
+        "together":  "Afterwards, discuss what you think happened at the end, and why the director chose not to tell us.",
+        "ask":  "What would you say to a stranger who asked for an impossible favour?"
+    },
+    {
+        "id":  "ent-pick-261",
+        "theme":  "e6",
+        "title":  "Black Orpheus",
+        "hook":  "The ancient Greek myth of Orpheus and Eurydice moved to Rio de Janeiro during Carnival, with a soundtrack that helped to launch bossa nova abroad.",
+        "medium":  "Film · Brazil, France · 1959",
+        "body":  [
+                     "Black Orpheus, in Portuguese Orfeu Negro, was directed by the Frenchman Marcel Camus, and shot in Rio de Janeiro. It retells the story of Orpheus, the musician who tried to bring his dead love back from the underworld, in the setting of a favela, or hillside neighbourhood, during Carnival. Orfeu is a tram conductor and guitarist, who is engaged to one woman but falls in love with Eurydice, a newcomer to the city, who is being followed by a mysterious masked man dressed as Death.",
+                     "The film won the Palme d\u0027Or at Cannes in 1959, and the Academy Award for Best Foreign Language Film. It is known for its bright colours, its dancing and above all its music. The soundtrack, with songs by Antônio Carlos Jobim and Luiz Bonfá, introduced the sound of bossa nova to many listeners in Europe and North America, and the song Manhã de Carnaval became a standard.",
+                     "It should be said that the film was made by a foreign director, and Brazilian viewers and critics have criticised its romantic and exotic picture of life in the favelas, and the way in which it presents a stereotyped image. It is best seen as a work of its time, and of beauty, with some limits. The cast is mostly Black Brazilian, and the film is a rare example of its era with such a cast."
+                 ],
+        "start":  "Listen to Manhã de Carnaval on its own first, and see if you recognise the tune.",
+        "together":  "Compare the film\u0027s version of the myth with your memory of the Greek story.",
+        "ask":  "What would you do to bring back someone you had lost?"
+    },
+    {
+        "id":  "ent-pick-262",
+        "theme":  "e9",
+        "title":  "Ted Lasso",
+        "hook":  "An American football coach is hired to manage an English soccer team, knowing nothing about the game, and wins everyone over with kindness.",
+        "medium":  "TV series · USA, UK · 2020 to 2023",
+        "body":  [
+                     "Ted Lasso is a comedy series made for Apple TV+. It stars Jason Sudeikis as Ted, a small-college American football coach from Kansas, who is hired to manage the fictional AFC Richmond, a Premier League team in England, by an owner, Rebecca, played by Hannah Waddingham, who secretly hopes that he will fail. Ted does not understand the rules of soccer, but he has a gift for understanding people. He brings his optimism, his homemade biscuits and his habit of quoting poetry, to a cynical world.",
+                     "The show began as a pair of promotional sketches for sports broadcasts, and developed into a series that became a hit. It won the Emmy for Outstanding Comedy Series in 2021 and again in 2022, and the supporting cast, including Brett Goldstein as the gruff player Roy Kent, also won awards. Some viewers feel that the later seasons are less sharp than the first, but many love its warmth.",
+                     "It is a kind of comedy that is not afraid of being sincere, and it explores themes such as mental health, friendship and forgiveness. You do not need to know anything about soccer. The first season is a good place to begin, and the episodes are about half an hour long."
+                 ],
+        "start":  "Watch the first two episodes before deciding, since the show takes a little while to find its rhythm.",
+        "together":  "Choose a favourite character, and say what advice they would give you this week.",
+        "ask":  "Is it better to be a good person or a good coach, if you can only be one?"
+    },
+    {
+        "id":  "ent-pick-263",
+        "theme":  "e10",
+        "title":  "Violet Evergarden",
+        "hook":  "A former child soldier learns to understand human feelings by writing letters for others, in one of the most visually beautiful anime series.",
+        "medium":  "Anime series · Japan · 2018",
+        "body":  [
+                     "Violet Evergarden was produced by Kyoto Animation, based on a light novel by Kana Akatsuki, and directed by Taichi Ishidate. It is set in a fantasy world that looks like early twentieth-century Europe, after a great war. Violet, a young woman who fought as a soldier, finds work as an Auto Memory Doll, a kind of ghostwriter who types letters for people who cannot express what they feel. She does not at first understand emotions, and as she meets clients, each with a story, she begins to understand the last words of the man she loved.",
+                     "The series is admired for its animation, with detailed backgrounds, delicate lighting, and expressive faces. It first aired in 2018, and it was also released on Netflix, and was followed by a special episode, and two films, one in 2019 and one in 2020. Sources give the number of episodes in the main series as thirteen or fourteen, depending on how a special is counted.",
+                     "Most episodes are self-contained stories about the people for whom Violet writes, so you can watch in order, but each one is a small drama in its own right. It can be sad, and you may need some tissues. It is also a reminder of the power of a handwritten letter, and the effort it takes to say what you mean."
+                 ],
+        "start":  "Begin with the first episode, which sets up the world and Violet\u0027s story.",
+        "together":  "After an episode, write a short letter to each other, saying something you have never said aloud.",
+        "ask":  "What would you put in a letter that you cannot say in a conversation?"
+    },
+    {
+        "id":  "ent-pick-264",
+        "theme":  "e12",
+        "title":  "Fallout: New Vegas",
+        "hook":  "A courier is shot and left for dead in the Mojave desert, and wakes up to a world where every faction has a claim, and the choices are yours.",
+        "medium":  "Video game · USA · 2010",
+        "body":  [
+                     "Fallout: New Vegas was developed by Obsidian Entertainment, and published by Bethesda in 2010, as a spin-off of the Fallout series, set in a retro-futuristic America after a nuclear war. You play the Courier, who was delivering a package to the city of New Vegas, when you were shot and buried. After you are rescued, you set out to find out who did it, and the search leads you into a conflict between several powers: the New California Republic, a democratic state; Caesar\u0027s Legion, a brutal slave-owning army; and Mr House, the mysterious ruler of the Strip, among others.",
+                     "The game was made in about eighteen months, which is a short time for such a large game, and it was released with many bugs. Its reception at the time was mixed, but over the years, it has built a devoted following, and it is often described as one of the best role-playing games. Its strengths are its writing, its sense of choice and consequence, and its dark humour. Reports of its sales are around ten million copies or more, but estimates vary.",
+                     "It is a long game, with the main story taking about twenty to thirty hours, and it is an open-world game that you can approach in many ways, as a fighter, a diplomat or a thief. It contains violence and strong language. It is best played slowly, and for those who like to talk to characters and read the dialogue."
+                 ],
+        "start":  "Take the time to talk to the characters in the first town, and see how your choices change the conversation.",
+        "together":  "Take turns making the big decisions, and see how the story changes.",
+        "ask":  "If every faction in a world is flawed, who do you side with?"
+    },
+    {
+        "id":  "ent-pick-265",
+        "theme":  "e13",
+        "title":  "Persona 5",
+        "hook":  "A group of students who sneak into other people\u0027s hearts to change them, in a stylish Japanese role-playing game about rebellion and justice.",
+        "medium":  "Video game · Japan · 2016",
+        "body":  [
+                     "Persona 5 was developed by Atlus, and was released in 2016. You play a high school student who is sent to live in Tokyo for a year, after being placed on probation for a crime that he did not commit. By day, he attends school, studies, works in part-time jobs, and builds friendships. By night, he and his friends enter a hidden world in which they confront corrupt adults, whom they call the targets, and steal their distorted desires, so that they will confess their crimes. They become known as the Phantom Thieves of Hearts.",
+                     "The game is admired for its style, from the menus to the music, which draws on jazz and funk, and for the way it combines the daily life of a student with a dungeon-crawling adventure. An enhanced version, Persona 5 Royal, appeared in 2019 and has sold millions of copies on its own, though the totals given by different sources vary. It is a long game, which can take over a hundred hours, so it is best taken in small steps.",
+                     "The story deals with themes of authority, abuse and the pressure to conform, and has some mature material. Many players appreciate the way it lets you manage your time as a student, choosing whom to spend time with, and how to use the evenings. If you like stories about friends who stand up to injustice, this may be for you."
+                 ],
+        "start":  "Allow yourself the first few hours to get into the rhythm of the game, since the story starts slowly.",
+        "together":  "Decide together which friend to spend time with each day, and watch the story unfold.",
+        "ask":  "If you could change one person\u0027s heart, whose would it be, and how would you do it?"
+    },
+    {
+        "id":  "ent-pick-266",
+        "theme":  "e16",
+        "title":  "Snow Country",
+        "hook":  "A Tokyo man visits a hot-spring village in the mountains and falls into a doomed relationship with a geisha, in a novel of snow, silence and unspoken feeling.",
+        "medium":  "Novel · Japan · 1948",
+        "body":  [
+                     "Snow Country is a novel by Yasunari Kawabata, who in 1968 became the first Japanese writer to win the Nobel Prize in Literature. It was written in parts between 1935 and 1947, and published as a whole in 1948. Its opening line, in one translation, says that the train came out of the long tunnel into the snow country. The story concerns Shimamura, a wealthy man from Tokyo, who visits an onsen town in the mountains, and meets Komako, a young geisha. Over several visits across a few years, their affair deepens, but nothing is ever quite said.",
+                     "The prose is spare and lyrical, and images of snow, mirrors, reflections and the changing seasons carry the emotions. Kawabata is known for leaving much unsaid, and the novel is often described as a work in which feelings are suggested and not spelled out. The town in the novel is not named, although it is thought to be based on Yuzawa in Niigata, where Kawabata himself stayed. It is short, around 150 pages in many editions, and there are several English translations.",
+                     "The book may seem slow, and it does not offer a conventional plot. Its pleasures are in its atmosphere, its precision and its sense of sadness at the passing of time. You might read it in a cold season, and with a hot drink. Pay attention to the way that it ends."
+                 ],
+        "start":  "Read the first chapter slowly, and notice the images of light and glass.",
+        "together":  "Read a passage aloud to each other, and talk about what is left unsaid.",
+        "ask":  "Can a relationship be real if neither person says what they feel?"
+    },
+    {
+        "id":  "ent-pick-267",
+        "theme":  "e17",
+        "title":  "Fun Home",
+        "hook":  "A cartoonist looks back at her childhood in her father\u0027s funeral home, in a graphic memoir that became an award-winning musical.",
+        "medium":  "Graphic memoir · USA · 2006",
+        "body":  [
+                     "Fun Home: A Family Tragicomic is a graphic memoir by Alison Bechdel, published in 2006. Bechdel grew up in a small town in Pennsylvania, where her father, Bruce, was a high school English teacher and ran the family funeral home, which the children called the fun home. He was also obsessed with restoring the Victorian house in which they lived. The book describes her relationship with her father, a distant and mercurial man, who was secretly gay, and who died, probably by suicide, when she was twenty, shortly after she told her parents that she was a lesbian.",
+                     "The book is told in a non-linear style, which circles back to important moments, and uses literary references, from James Joyce and Marcel Proust to F. Scott Fitzgerald, to describe the pair\u0027s relationship. Bechdel draws it in careful, detailed panels, with a limited palette of greys and greens. It was widely praised, and was named one of the best books of the year by many publications. It was adapted into a stage musical, with music by Jeanine Tesori and lyrics by Lisa Kron, which won the Tony Award for Best Musical in 2015, among five wins.",
+                     "The memoir deals with difficult themes, including suicide and sexuality, and with honesty and humour. It is not long, and it can be read in an afternoon, but you may find yourself going back to it. The musical is a good companion, if you want to hear the story sung."
+                 ],
+        "start":  "Read the first chapter, which is about Icarus and Daedalus, and the strange relationship between a father and a child.",
+        "together":  "Afterwards, listen to a song from the musical, such as Ring of Keys, and compare it with the book.",
+        "ask":  "How well can we ever know the person who raised us?"
     }
 ]
