@@ -5503,5 +5503,185 @@
         "start":  "Listen to the title track first, and then a longer traditional qawwali for contrast.",
         "together":  "Close your eyes for one track, and then describe what you felt.",
         "ask":  "Can music that was made for worship reach people who do not share the faith?"
+    },
+    {
+        "id":  "ent-pick-364",
+        "theme":  "e1",
+        "title":  "Star Wars",
+        "hook":  "A farm boy on a desert planet finds two droids, a message and a war, in the film that changed how blockbusters are made.",
+        "medium":  "Film · USA · 1977",
+        "body":  [
+                     "Written and directed by George Lucas, Star Wars, later retitled A New Hope, was released in May 1977. It follows Luke Skywalker, a young man on the planet Tatooine, who is drawn into a rebellion against a galactic empire, with help from a smuggler, a wise old knight and a pair of robots. The film blended elements of science fiction, fantasy, westerns and old adventure serials, and it was made with new special effects, created by Lucas\u0027s company Industrial Light and Magic.",
+                     "At the 50th Academy Awards, held in 1978, it won six Oscars, for art direction, costume design, sound, film editing, visual effects and original score. John Williams, who won for the score, was 46 and it was his third Oscar. It lost the Best Picture award to Annie Hall. Sources differ on how many nominations it received, giving figures between ten and twelve.",
+                     "It runs for about two hours. It is a family-friendly adventure, and it works as a first film for anyone who has not seen it, as well as for anyone who wants to see how much of modern cinema grew out of it."
+                 ],
+        "start":  "Watch it in the order it was released, not the order of the story.",
+        "together":  "Each choose which of the heroes you would have wanted to be at eleven years old.",
+        "ask":  "What makes an old story feel new when it is told with new tools?"
+    },
+    {
+        "id":  "ent-pick-365",
+        "theme":  "e2",
+        "title":  "Come and See",
+        "hook":  "A teenage boy in Belarus joins the partisans in 1943 and sees what occupation means, in one of the most harrowing war films ever made.",
+        "medium":  "Film · USSR · 1985",
+        "body":  [
+                     "Directed by Elem Klimov, Come and See, which in Russian is Idi i smotri, stars Aleksei Kravchenko as Flyora, a boy who joins the resistance and then sees the destruction of villages in Nazi-occupied Belarus. The screenplay was written by Klimov and Ales Adamovich, and it draws on his novel Khatyn and on I Am from the Fiery Village, a book of survivor testimonies that he co-authored.",
+                     "Klimov is reported to have had to struggle against Soviet censorship for eight years before being allowed to make the film in full. It was shown at the 14th Moscow International Film Festival in 1985, where it won the FIPRESCI prize. Over the years, it has been regarded as one of the greatest war films, and as one of the most disturbing.",
+                     "It runs for about two and a half hours, in Russian with subtitles. It is very intense and not for everyone, so choose a day when you are ready for it, and give yourselves time afterwards to talk."
+                 ],
+        "start":  "Watch it in daylight, and leave time afterwards for a quiet walk.",
+        "together":  "Talk about how the boy\u0027s face changes over the film, and what you think causes it.",
+        "ask":  "Can a film show the horror of war without becoming a part of it?"
+    },
+    {
+        "id":  "ent-pick-366",
+        "theme":  "e3",
+        "title":  "Drive My Car",
+        "hook":  "A theatre director whose wife has died takes on a young driver while he stages Uncle Vanya, and slowly begins to talk about his grief.",
+        "medium":  "Film · Japan · 2021",
+        "body":  [
+                     "Directed by Ryusuke Hamaguchi, who co-wrote the script with Takamasa Oe, Drive My Car is based on a short story by Haruki Murakami from 2014. Hidetoshi Nishijima plays the director, Yusuke Kafuku, who is hired to stage a play in Hiroshima, where he is assigned a quiet young woman, played by Toko Miura, as his driver. The film unfolds over nearly three hours, mostly in conversations in the car, in rehearsal rooms and in memory.",
+                     "It premiered in competition at Cannes in 2021, where Hamaguchi and Oe won the award for Best Screenplay, reported as the first Japanese film to win it. It also took the FIPRESCI Prize and the Prize of the Ecumenical Jury. At the 94th Academy Awards it won the Oscar for Best International Feature, and it was nominated in four categories, including Best Picture, which made it the first Japanese film to be nominated for the top prize. It also won the Golden Globe and the BAFTA for the best film not in English.",
+                     "It runs for about two hours and fifty minutes, in Japanese with subtitles, along with Korean and other languages. It is slow, quiet and gentle, and best seen when you have time to take it in."
+                 ],
+        "start":  "Watch it in two sittings if you need to, and stop when the title appears.",
+        "together":  "Choose a line from the play that you think speaks to the story, and say why.",
+        "ask":  "What is easier to say to a stranger than to someone you love?"
+    },
+    {
+        "id":  "ent-pick-367",
+        "theme":  "e4",
+        "title":  "Gangs of Wasseypur",
+        "hook":  "A feud between two families in a coal town in eastern India stretches over sixty years and five hours of film.",
+        "medium":  "Film · India · 2012",
+        "body":  [
+                     "Directed by Anurag Kashyap, Gangs of Wasseypur is set in and around Dhanbad, in the coal belt of eastern India, and follows several generations of a family caught up in a feud over the control of the coal trade. It stars Manoj Bajpayee, Nawazuddin Siddiqui and Richa Chadda, and it spans the years from 1941 to 2009. The Hollywood Reporter\u0027s review said that it put Quentin Tarantino in a corner.",
+                     "The film had its world premiere in the Directors\u0027 Fortnight section of the Cannes Film Festival in 2012, where it was shown in its entirety. The runtime is given variously as five hours twenty minutes, five and a half hours and six hours, and because no Indian cinema would show a film of that length, it was released in two parts, in June 2012 and August 2012.",
+                     "It is in Hindi and local dialects, with subtitles. It is very violent and has strong language, so it is for adults. It is also darkly funny, and the music and dialogue have a life of their own."
+                 ],
+        "start":  "Watch Part One one evening, and Part Two a day or two later.",
+        "together":  "Keep track of the family tree as you go, and compare notes at the end.",
+        "ask":  "How does a feud begin, and what does it take for it to end?"
+    },
+    {
+        "id":  "ent-pick-368",
+        "theme":  "e5",
+        "title":  "Capernaum",
+        "hook":  "A twelve-year-old boy from the slums of Beirut sues his parents for giving him life.",
+        "medium":  "Film · Lebanon · 2018",
+        "body":  [
+                     "Directed by Nadine Labaki, Capernaum, or Capharnaum, begins in a courtroom, where a boy named Zain brings a case against his parents for having brought him into the world. The story then goes back to show how he got there, through his life on the streets, his flight from home and his efforts to look after a baby. It was shot with a largely non-professional cast, including the lead, Zain al-Rafeea, who was a Syrian refugee, and the actors improvised much of the dialogue.",
+                     "It won the Jury Prize at the 2018 Cannes Film Festival, which is the third-highest award, and it was Lebanon\u0027s entry for the Best Foreign Language Film at the Oscars, where it was nominated. Labaki was reported as the first Arab woman to be nominated in that category. Reports about the age of the lead actor differ, with some saying twelve and some fourteen.",
+                     "It runs for about two hours, in Arabic with subtitles. It is moving and at times very painful, and it deals with poverty, neglect and children\u0027s rights."
+                 ],
+        "start":  "Watch it when you can spare an hour afterwards to talk.",
+        "together":  "Talk about what each of you would have wanted to say in the courtroom scene.",
+        "ask":  "What do we owe to children who did not choose where they were born?"
+    },
+    {
+        "id":  "ent-pick-369",
+        "theme":  "e7",
+        "title":  "Black Girl",
+        "hook":  "A young Senegalese woman takes a job as a nanny for a French family and finds that she has crossed the sea into a cage.",
+        "medium":  "Film · Senegal/France · 1966",
+        "body":  [
+                     "Black Girl, in French La Noire de..., was written and directed by Ousmane Sembene, and it is based on a short story from his 1962 collection Voltaique. It follows Diouana, played by Mbissine Therese Diop, a young woman from Dakar who goes to work for a French couple, first at home and then in France, where her life turns into a trap. It is a short and angry film about the afterlife of colonialism.",
+                     "It is often called the first feature film made by a sub-Saharan African director, though the claim is hedged, and the BFI says it is believed to be the first feature-length film by a sub-Saharan African, noting Sembene\u0027s earlier short Borom Sarret from 1963. It won the Prix Jean Vigo in 1966. A restoration was carried out in 2015 by the World Cinema Project.",
+                     "It runs for only about an hour, in French and Wolof, with subtitles, and it is in black and white. It is a short, powerful introduction to African cinema, and a good choice for a quiet evening."
+                 ],
+        "start":  "Watch it in one sitting, and pay attention to the objects that Diouana carries.",
+        "together":  "Talk about what the mask in the film means to each of you.",
+        "ask":  "Can freedom be lost even when a door is open?"
+    },
+    {
+        "id":  "ent-pick-370",
+        "theme":  "e8",
+        "title":  "The Raid",
+        "hook":  "A SWAT team enters a slum tower block in Jakarta to arrest a crime lord, and spends ninety minutes trying to get out.",
+        "medium":  "Film · Indonesia · 2011",
+        "body":  [
+                     "The Raid, sometimes released as The Raid: Redemption, was written and directed by Gareth Evans, a Welsh filmmaker who moved to Indonesia and discovered the actor Iko Uwais while making a documentary about the martial art of pencak silat. Uwais plays Rama, a rookie member of an elite team sent to a high-rise in one of Jakarta\u0027s poorest districts to capture a crime lord named Tama. The raid goes wrong, and the building turns into a trap.",
+                     "The film premiered in the Midnight Madness section of the 2011 Toronto International Film Festival. It makes extensive use of silat, and the fights, which were choreographed by Uwais and Yayan Ruhian, are among the most admired of modern action cinema. A sequel, The Raid 2: Berandal, followed in 2014. An American remake was announced but is reported to be on hold.",
+                     "It runs for about 100 minutes, in Indonesian with subtitles. It is extremely violent, and it is for those who like action films, not for everyone."
+                 ],
+        "start":  "Watch it on a night when you want your adrenaline up, and with the volume loud.",
+        "together":  "Pick the fight that you each thought was the best, and explain why.",
+        "ask":  "What makes action on screen feel real when we know it is staged?"
+    },
+    {
+        "id":  "ent-pick-371",
+        "theme":  "e9",
+        "title":  "Game of Thrones",
+        "hook":  "Noble houses fight for an iron throne while a danger gathers beyond a wall of ice, in the series that made fantasy a mainstream event.",
+        "medium":  "TV series · USA · 2011–2019",
+        "body":  [
+                     "Game of Thrones was made by HBO, and developed by David Benioff and D. B. Weiss, from the series of novels A Song of Ice and Fire by George R. R. Martin. Set in the fictional continents of Westeros and Essos, it follows several noble families as they fight for control of the Iron Throne, with the threat of supernatural enemies in the north and the return of exiled heirs in the east. It ran for eight seasons.",
+                     "It was a huge success, and it was also a record-breaker at the Emmys. It won Outstanding Drama Series four times, in 2015, 2016, 2018 and 2019, which tied the record of several earlier shows, and according to Guinness World Records, it holds the record for the most wins for a drama series, at 59. Peter Dinklage won four times as Best Supporting Actor in a Drama. The final season was divisive among fans and critics.",
+                     "Each episode runs for around an hour, and the series contains a lot of violence and some sexual content, so it is for adults. The first season is the best place to begin, since it sets up the story, and it is also the closest to the books."
+                 ],
+        "start":  "Give the first season four or five episodes to take hold.",
+        "together":  "Choose your house at the start, and see whether you still like it by the end.",
+        "ask":  "Why do we enjoy stories where no character is safe?"
+    },
+    {
+        "id":  "ent-pick-372",
+        "theme":  "e11",
+        "title":  "Waltz with Bashir",
+        "hook":  "An Israeli filmmaker tries to recover his lost memories of the 1982 war in Lebanon, and makes an animated documentary out of what he finds.",
+        "medium":  "Film · Israel · 2008",
+        "body":  [
+                     "Written, produced and directed by Ari Folman, Waltz with Bashir is an animated documentary in which Folman looks for the memories he has lost of his time as a young soldier in Lebanon in 1982. He interviews old comrades and others, and the film uses animation to recreate their accounts and his own dreams, leading up to the massacre at the Sabra and Shatila refugee camps, which took place in the presence of Israeli forces. In real life, Folman was a soldier in Beirut at the time, and a source notes that his unit fired flares that lit up the camps.",
+                     "The film won the Golden Globe for Best Foreign Language Film at the 66th ceremony in January 2009, and it was nominated for the Oscar for Best Foreign Language Film at the 81st Academy Awards. It was also named the best film of 2008 by the National Society of Film Critics. It has been shown in places in the Arab world, which was seen as a breakthrough.",
+                     "It runs for about 90 minutes, in Hebrew with subtitles. It is serious, and contains violence and disturbing images, including some live footage at the end."
+                 ],
+        "start":  "Watch it with time to talk afterwards, and no distractions.",
+        "together":  "Discuss why you think animation was chosen, and what it allows that live action does not.",
+        "ask":  "What can a film show about memory that a history book cannot?"
+    },
+    {
+        "id":  "ent-pick-373",
+        "theme":  "e12",
+        "title":  "Resident Evil 4",
+        "hook":  "A government agent is sent to rescue the president\u0027s daughter from a village in rural Spain, in the game that changed how action games are played.",
+        "medium":  "Video game · Japan · 2005",
+        "body":  [
+                     "Resident Evil 4 was developed and published by Capcom and was first released in 2005 for the GameCube. It follows Leon S. Kennedy, an agent who is sent to a remote European village to find the kidnapped daughter of the American president, and who finds that the villagers have been turned into violent, infected fanatics. It broke with the earlier games in the series by moving the camera behind the player\u0027s shoulder, and it created a model for third-person action games that many later games followed.",
+                     "A full remake was released in March 2023 for the PlayStation 5, Xbox Series, PlayStation 4 and PC, and it became the fastest-selling game in the series, passing 6.48 million copies by the end of 2023, 7 million by March 2024 and 8 million by a report in October 2024. Sources differ between 23 and 24 March for the launch, probably because of time zones.",
+                     "It is a horror-action game, with violence and scary scenes, and it takes about fifteen hours to finish. It works well for a couple where one person plays and the other advises, or points out where the enemies are."
+                 ],
+        "start":  "Take turns after each chapter, and keep a list of the weapons you find.",
+        "together":  "Choose a moment in the game that made you both jump, and compare reactions.",
+        "ask":  "Does a remake improve a classic or just replace it?"
+    },
+    {
+        "id":  "ent-pick-374",
+        "theme":  "e15",
+        "title":  "The Lord of the Rings",
+        "hook":  "A small, comfortable hobbit is given a ring that must be destroyed, and sets out on a journey that takes a thousand pages.",
+        "medium":  "Novel · UK · 1954–1955",
+        "body":  [
+                     "The Lord of the Rings was written by J. R. R. Tolkien as a sequel to his earlier children\u0027s book, The Hobbit, and it grew into something much larger, a long epic of fantasy about the struggle for a magical ring of power. The story follows Frodo Baggins, a hobbit, and his companions, and it is set in an invented world called Middle-earth, with its own histories, languages and peoples. Tolkien began writing it in the late 1930s.",
+                     "It was published by Allen and Unwin in three volumes, The Fellowship of the Ring on 29 July 1954, The Two Towers on 11 November 1954, and The Return of the King on 20 October 1955. The division into three was decided for economic reasons, and Tolkien had intended it to be one volume, and was annoyed. It is therefore a single story, not a trilogy in the usual sense.",
+                     "The book is long, but it reads well aloud, and its landscapes and songs lend themselves to being read slowly. It is a good book to read together over a season, a chapter a night."
+                 ],
+        "start":  "Read the opening chapter about the party aloud, and decide whether to carry on.",
+        "together":  "Each choose a character you would most want as a travelling companion.",
+        "ask":  "What makes a small person\u0027s journey feel as important as a war?"
+    },
+    {
+        "id":  "ent-pick-375",
+        "theme":  "e16",
+        "title":  "Ficciones, by Jorge Luis Borges",
+        "hook":  "Short stories about infinite libraries, forking paths and invented worlds, written by an Argentine librarian.",
+        "medium":  "Short stories · Argentina · 1944",
+        "body":  [
+                     "Ficciones is a collection of short stories by the Argentine writer Jorge Luis Borges. It grew out of an earlier book, The Garden of Forking Paths, which was published in 1941 with eight stories. In 1944, a second section called Artifices, with six more stories, was added, and the two were published together as Ficciones. Three more stories were added to the Artifices section in the 1956 edition.",
+                     "The stories are short, intellectual and playful. In The Library of Babel, the universe is imagined as an endless library that contains every possible book of a certain length and format. In The Garden of Forking Paths, a spy in the First World War narrates a story that turns on a Chinese novel in which every event leads to several possible outcomes. Many of the stories look like essays, reviews or footnotes, which blur the line between fact and invention.",
+                     "Each one can be read in around ten to twenty minutes, so it is easy to read one aloud in an evening. They are dense but short, and they have been very influential, among writers and readers of fiction and science."
+                 ],
+        "start":  "Begin with The Library of Babel, and read it aloud slowly.",
+        "together":  "Imagine your own infinite library, and decide which book you would look for first.",
+        "ask":  "If every possible book existed, would any of them be worth reading?"
     }
 ]

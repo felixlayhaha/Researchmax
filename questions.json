@@ -28004,5 +28004,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  32
+    },
+    {
+        "id":  "k33-001",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "On which date did the Wright brothers make their first powered flights at Kitty Hawk?",
+        "options":  [
+                        "17 December 1903",
+                        "4 July 1900",
+                        "1 May 1910",
+                        "11 November 1908"
+                    ],
+        "answer":  0,
+        "explanation":  "The first flight lasted about twelve seconds.",
+        "source":  "https://www.nps.gov/articles/firstflight.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-002",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What did the Wrights consider the key problem to solve, beyond lift and power?",
+        "options":  [
+                        "Control of the aircraft",
+                        "Fuel storage",
+                        "Landing gear",
+                        "Cabin comfort"
+                    ],
+        "answer":  0,
+        "explanation":  "They worked out a way to control pitch, roll and yaw.",
+        "source":  "https://www.aps.org/apsnews/2026/11/wright-brothers-flight",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Who was the supreme commander of the Allied forces on D-Day?",
+        "options":  [
+                        "Dwight D. Eisenhower",
+                        "Bernard Montgomery",
+                        "George Patton",
+                        "Omar Bradley"
+                    ],
+        "answer":  0,
+        "explanation":  "He postponed the landings from 5 to 6 June because of weather.",
+        "source":  "https://www.worldhistory.org/D-Day/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which of these was NOT a D-Day landing beach?",
+        "options":  [
+                        "Dover",
+                        "Utah",
+                        "Juno",
+                        "Sword"
+                    ],
+        "answer":  0,
+        "explanation":  "The five beaches were Utah, Omaha, Gold, Juno and Sword.",
+        "source":  "https://www.history.com/topics/world-war-ii/d-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-005",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which river did Caesar cross with his army in 49 BCE, starting a civil war?",
+        "options":  [
+                        "The Rubicon",
+                        "The Tiber",
+                        "The Rhine",
+                        "The Po"
+                    ],
+        "answer":  0,
+        "explanation":  "He is said to have remarked that the die was cast.",
+        "source":  "https://www.ebsco.com/research-starters/history/julius-caesar-crosses-rubicon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-006",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which two senators led the plot to kill Caesar on the Ides of March?",
+        "options":  [
+                        "Brutus and Cassius",
+                        "Cicero and Cato",
+                        "Antony and Lepidus",
+                        "Crassus and Pompey"
+                    ],
+        "answer":  0,
+        "explanation":  "The date was 15 March 44 BCE.",
+        "source":  "https://www.history.com/this-day-in-history/march-15/the-ides-of-march",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-007",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which Byzantine emperor built the present Hagia Sophia?",
+        "options":  [
+                        "Justinian I",
+                        "Constantine",
+                        "Heraclius",
+                        "Basil II"
+                    ],
+        "answer":  0,
+        "explanation":  "It was completed in 537.",
+        "source":  "https://www.history.com/topics/ancient-history/hagia-sophia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-008",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which sultan converted Hagia Sophia into a mosque in 1453?",
+        "options":  [
+                        "Mehmed II",
+                        "Suleiman",
+                        "Selim I",
+                        "Murad II"
+                    ],
+        "answer":  0,
+        "explanation":  "He had just conquered Constantinople.",
+        "source":  "https://wikipedia.com/wiki/Ayasofya",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-009",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What does the word Zimbabwe come from, in the Shona language?",
+        "options":  [
+                        "Houses of stone",
+                        "Land of gold",
+                        "Place of kings",
+                        "Great river"
+                    ],
+        "answer":  0,
+        "explanation":  "Great Zimbabwe was the capital of a Shona kingdom.",
+        "source":  "https://www.worldhistory.org/Great_Zimbabwe/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-010",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "The ruins of Great Zimbabwe lie in which part of the country?",
+        "options":  [
+                        "The south-east, near Masvingo",
+                        "The far north",
+                        "The Zambezi valley",
+                        "The west coast"
+                    ],
+        "answer":  0,
+        "explanation":  "The site includes the Hill Complex and the Great Enclosure.",
+        "source":  "https://www.metmuseum.org/essays/great-zimbabwe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-011",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "The word algebra comes from the title of a book by which scholar?",
+        "options":  [
+                        "Al-Khwarizmi",
+                        "Euclid",
+                        "Fibonacci",
+                        "Omar Khayyam"
+                    ],
+        "answer":  0,
+        "explanation":  "The word al-jabr means completion.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-012",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which institution in Baghdad did al-Khwarizmi work at under Caliph al-Ma\u0027mun?",
+        "options":  [
+                        "The House of Wisdom",
+                        "The Nizamiyya",
+                        "Al-Azhar",
+                        "The Library of Alexandria"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a centre for translation and study.",
+        "source":  "https://en.wikipedia.com/wiki/Kharazmi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-013",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which year did the Spanish Armada sail against England?",
+        "options":  [
+                        "1588",
+                        "1492",
+                        "1666",
+                        "1415"
+                    ],
+        "answer":  0,
+        "explanation":  "Philip II sent it in 1588.",
+        "source":  "https://www.worldhistory.org/Spanish_Armada",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-014",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What did the English send against the anchored Armada at Calais?",
+        "options":  [
+                        "Fire ships",
+                        "Submarines",
+                        "Mines",
+                        "Chain shot only"
+                    ],
+        "answer":  0,
+        "explanation":  "The Spanish cut their anchors and fled.",
+        "source":  "https://www.history.com/this-day-in-history/august-8/spanish-armada-defeated",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-015",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which architect designed the Crystal Palace for the 1851 Great Exhibition?",
+        "options":  [
+                        "Joseph Paxton",
+                        "Isambard Brunel",
+                        "Christopher Wren",
+                        "John Nash"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a gardener and greenhouse designer.",
+        "source":  "https://www.wikipedia.org/wiki/Great_Exhibition",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-016",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "In which year was the Crystal Palace destroyed by fire?",
+        "options":  [
+                        "1936",
+                        "1851",
+                        "1911",
+                        "1966"
+                    ],
+        "answer":  0,
+        "explanation":  "It had been moved to Sydenham.",
+        "source":  "https://artuk.org/discover/curations/30th-november-1936-paxtons-crystal-palace-meets-a-fiery-end",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-017",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "In which city did Rumi spend most of his life?",
+        "options":  [
+                        "Konya",
+                        "Isfahan",
+                        "Cairo",
+                        "Damascus"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in present-day Turkey.",
+        "source":  "https://www.penguinrandomhouse.com/books/78288/the-rumi-collection-by-mevlana-jalaluddin-rumi-edited-by-kabir-helminski/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-018",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which wandering dervish inspired much of Rumi\u0027s poetry?",
+        "options":  [
+                        "Shams of Tabriz",
+                        "Hafez",
+                        "Attar",
+                        "Ibn Arabi"
+                    ],
+        "answer":  0,
+        "explanation":  "Many of his odes end with Shams\u0027 name.",
+        "source":  "https://www.spiritualityandpractice.com/book-reviews/view/10064/like-this",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-019",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Whom did Anne Frank address in her diary?",
+        "options":  [
+                        "Kitty",
+                        "Margot",
+                        "Peter",
+                        "Miep"
+                    ],
+        "answer":  0,
+        "explanation":  "She wrote to an imaginary friend.",
+        "source":  "https://encyclopedia.ushmm.org/content/en/article/anne-frank-diary",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-020",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Who gave Anne Frank\u0027s papers to her father after the war?",
+        "options":  [
+                        "Miep Gies",
+                        "Hanneli Goslar",
+                        "Edith Frank",
+                        "Peter van Pels"
+                    ],
+        "answer":  0,
+        "explanation":  "She had kept them in a drawer.",
+        "source":  "https://www.womenshistory.org/stories/biographies/anne-frank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "By what name is Ibn Sina known in the West?",
+        "options":  [
+                        "Avicenna",
+                        "Averroes",
+                        "Maimonides",
+                        "Galen"
+                    ],
+        "answer":  0,
+        "explanation":  "He lived from about 980 to 1037.",
+        "source":  "https://theconversation.com/avicenna-the-persian-polymath-who-shaped-modern-science-medicine-and-philosophy-142667",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What was the title of Avicenna\u0027s major medical textbook?",
+        "options":  [
+                        "The Canon of Medicine",
+                        "The Book of Healing",
+                        "The Almagest",
+                        "The Hippocratic Corpus"
+                    ],
+        "answer":  0,
+        "explanation":  "It was used in Europe until about the seventeenth century.",
+        "source":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427450",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-023",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which city did the Boston Tea Party take place?",
+        "options":  [
+                        "Boston",
+                        "Philadelphia",
+                        "New York",
+                        "Charleston"
+                    ],
+        "answer":  0,
+        "explanation":  "It took place on 16 December 1773.",
+        "source":  "https://www.worldhistory.org/Boston_Tea_Party/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "k33-024",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What did the colonists call the laws passed in 1774 to punish Massachusetts?",
+        "options":  [
+                        "The Intolerable Acts",
+                        "The Navigation Acts",
+                        "The Stamp Acts",
+                        "The Declaratory Acts"
+                    ],
+        "answer":  0,
+        "explanation":  "The British called them the Coercive Acts.",
+        "source":  "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/american-revolution-1763-1783/colonies-rebellion-1773-1774/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed the original Star Wars?",
+        "options":  [
+                        "George Lucas",
+                        "Steven Spielberg",
+                        "Ridley Scott",
+                        "Francis Ford Coppola"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1977.",
+        "source":  "https://oscars.org/oscars/ceremonies/1978",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many Oscars did Star Wars win at the 1978 ceremony?",
+        "options":  [
+                        "Six",
+                        "One",
+                        "Eleven",
+                        "Three"
+                    ],
+        "answer":  0,
+        "explanation":  "John Williams won for the score.",
+        "source":  "https://www.oscars.org/oscars/ceremonies/1978/memorable-moments",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Come and See?",
+        "options":  [
+                        "Elem Klimov",
+                        "Andrei Tarkovsky",
+                        "Sergei Bondarchuk",
+                        "Nikita Mikhalkov"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made in the Soviet Union in 1985.",
+        "source":  "https://www.criterion.com/films/28895-come-and-see",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "In which country is Come and See set?",
+        "options":  [
+                        "Belarus",
+                        "Poland",
+                        "Ukraine",
+                        "Lithuania"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Nazi-occupied Byelorussia in 1943.",
+        "source":  "https://www.sensesofcinema.com/2002/cteq/come/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Which author wrote the short story that Drive My Car is based on?",
+        "options":  [
+                        "Haruki Murakami",
+                        "Kenzaburo Oe",
+                        "Yasunari Kawabata",
+                        "Banana Yoshimoto"
+                    ],
+        "answer":  0,
+        "explanation":  "The film was directed by Ryusuke Hamaguchi.",
+        "source":  "https://en.wikipedia.com/wiki/List_of_accolades_received_by_Drive_My_Car_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What did Drive My Car win at the 94th Academy Awards?",
+        "options":  [
+                        "Best International Feature",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Actor"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also nominated for Best Picture.",
+        "source":  "https://www.wikipedia.com/wiki/Drive_My_Car_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which director made Gangs of Wasseypur?",
+        "options":  [
+                        "Anurag Kashyap",
+                        "Karan Johar",
+                        "Rajkumar Hirani",
+                        "Sanjay Leela Bhansali"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered at Cannes in 2012.",
+        "source":  "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which coal town is the film\u0027s setting?",
+        "options":  [
+                        "Dhanbad",
+                        "Mumbai",
+                        "Kolkata",
+                        "Varanasi"
+                    ],
+        "answer":  0,
+        "explanation":  "It follows a feud over several generations.",
+        "source":  "https://www.hollywoodreporter.com/review/gangs-wasseypur-cannes-review-328768",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Capernaum?",
+        "options":  [
+                        "Nadine Labaki",
+                        "Haifaa al-Mansour",
+                        "Asghar Farhadi",
+                        "Elia Suleiman"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a Lebanese filmmaker.",
+        "source":  "https://www.festival-cannes.com/en/p/nadine-labaki/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What prize did Capernaum win at Cannes in 2018?",
+        "options":  [
+                        "The Jury Prize",
+                        "The Palme d\u0027Or",
+                        "The Grand Prix",
+                        "Best Director"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also nominated for an Oscar.",
+        "source":  "https://www.newarab.com/news/lebanese-filmmaker-nadine-labaki-wins-prestigious-cannes-prize",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who directed Black Girl (La Noire de...)?",
+        "options":  [
+                        "Ousmane Sembene",
+                        "Djibril Diop Mambety",
+                        "Souleymane Cisse",
+                        "Med Hondo"
+                    ],
+        "answer":  0,
+        "explanation":  "He is often called the father of African cinema.",
+        "source":  "https://www.bfi.org.uk/features/praise-mbissine-therese-diop-ousmane-sembenes-black-girl",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Which prize did Black Girl win in 1966?",
+        "options":  [
+                        "The Prix Jean Vigo",
+                        "The Palme d\u0027Or",
+                        "The Golden Bear",
+                        "The Golden Lion"
+                    ],
+        "answer":  0,
+        "explanation":  "It was awarded to Sembene.",
+        "source":  "https://www.festival-cannes.com/en/films/la-noire-de",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Which martial art is featured in The Raid?",
+        "options":  [
+                        "Pencak silat",
+                        "Kung fu",
+                        "Muay Thai",
+                        "Karate"
+                    ],
+        "answer":  0,
+        "explanation":  "It is an Indonesian martial art.",
+        "source":  "https://en.wikipedia.com/wiki/The_Raid_(2011_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which Welsh filmmaker directed The Raid?",
+        "options":  [
+                        "Gareth Evans",
+                        "Edgar Wright",
+                        "Steve McQueen",
+                        "Peter Greenaway"
+                    ],
+        "answer":  0,
+        "explanation":  "He moved to Indonesia and discovered Iko Uwais.",
+        "source":  "https://www.npr.org/2012/03/22/148945789/the-raid-hand-to-hand-thrills-in-a-jakarta-slum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which author wrote the novels that Game of Thrones is based on?",
+        "options":  [
+                        "George R. R. Martin",
+                        "J. R. R. Tolkien",
+                        "Terry Pratchett",
+                        "Robert Jordan"
+                    ],
+        "answer":  0,
+        "explanation":  "The series is called A Song of Ice and Fire.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Game_of_Thrones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "How many times did Game of Thrones win the Emmy for Outstanding Drama Series?",
+        "options":  [
+                        "Four",
+                        "Two",
+                        "Seven",
+                        "One"
+                    ],
+        "answer":  0,
+        "explanation":  "It won in 2015, 2016, 2018 and 2019.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/71231-most-emmy-award-wins-for-outstanding-drama-series",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed Waltz with Bashir?",
+        "options":  [
+                        "Ari Folman",
+                        "Amos Gitai",
+                        "Joseph Cedar",
+                        "Eran Kolirin"
+                    ],
+        "answer":  0,
+        "explanation":  "It is an Israeli animated documentary.",
+        "source":  "https://en.wikipedia.com/wiki/Waltz_with_Bashir",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which award did Waltz with Bashir win at the 66th Golden Globes?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Animated Feature",
+                        "Best Director",
+                        "Best Documentary"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also nominated for an Oscar.",
+        "source":  "https://jta.org/?p=427881",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which company developed Resident Evil 4?",
+        "options":  [
+                        "Capcom",
+                        "Konami",
+                        "Square Enix",
+                        "Sega"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first released in 2005.",
+        "source":  "https://www.capcom.co.jp/ir/english/news/html/e230407.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "In Resident Evil 4, who is the main character?",
+        "options":  [
+                        "Leon S. Kennedy",
+                        "Chris Redfield",
+                        "Jill Valentine",
+                        "Albert Wesker"
+                    ],
+        "answer":  0,
+        "explanation":  "He is sent to rescue the president\u0027s daughter.",
+        "source":  "https://www.gematsu.com/2024/01/resident-evil-4-remake-sales-top-6-48-million",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Lord of the Rings?",
+        "options":  [
+                        "J. R. R. Tolkien",
+                        "C. S. Lewis",
+                        "Ursula K. Le Guin",
+                        "T. H. White"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in three volumes in 1954 and 1955.",
+        "source":  "https://tolkiengateway.net/wiki/The_Lord_of_the_Rings",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which earlier book was The Lord of the Rings a sequel to?",
+        "options":  [
+                        "The Hobbit",
+                        "The Silmarillion",
+                        "Beowulf",
+                        "Farmer Giles of Ham"
+                    ],
+        "answer":  0,
+        "explanation":  "It began as a follow-up to Tolkien\u0027s children\u0027s book.",
+        "source":  "https://www.wikipedia.org/wiki/LotR",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-023",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Which Argentine writer wrote Ficciones?",
+        "options":  [
+                        "Jorge Luis Borges",
+                        "Julio Cortazar",
+                        "Gabriel Garcia Marquez",
+                        "Pablo Neruda"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1944.",
+        "source":  "https://www.wikipedia.com/wiki/Ficciones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
+    },
+    {
+        "id":  "e33-024",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In The Library of Babel, what does the library contain?",
+        "options":  [
+                        "Every possible book of a certain format",
+                        "Only books about libraries",
+                        "Maps of the world",
+                        "The works of one author"
+                    ],
+        "answer":  0,
+        "explanation":  "The universe is imagined as an endless library.",
+        "source":  "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/library-babel-la-biblioteca-de-babel-jorge-luis-borges-1944",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  33
     }
 ]
