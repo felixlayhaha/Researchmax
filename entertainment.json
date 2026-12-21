@@ -5683,5 +5683,365 @@
         "start":  "Begin with The Library of Babel, and read it aloud slowly.",
         "together":  "Imagine your own infinite library, and decide which book you would look for first.",
         "ask":  "If every possible book existed, would any of them be worth reading?"
+    },
+    {
+        "id":  "ent-pick-376",
+        "theme":  "e1",
+        "title":  "Psycho",
+        "hook":  "A woman on the run stops at an out-of-the-way motel, in the thriller that changed what audiences expected from horror.",
+        "medium":  "Film · USA · 1960",
+        "body":  [
+                     "Directed by Alfred Hitchcock, Psycho was adapted by the screenwriter Joseph Stefano from the 1959 novel by Robert Bloch. Janet Leigh plays Marion Crane, who steals money and ends up at the Bates Motel, run by a shy young man named Norman Bates, played by Anthony Perkins. Paramount reportedly declined to give Hitchcock his usual budget, so he shot it quickly and cheaply in black and white with the crew from his television series, at a listed cost of about 807,000 dollars.",
+                     "The film was a big success, and it was Paramount\u0027s highest-grossing release, though sources give different box office totals, from about 32 million dollars domestically to 50 million overall. It received four Academy Award nominations, for Hitchcock as director, for Leigh as supporting actress, and for art direction and cinematography. Bernard Herrmann\u0027s score used only strings, and the shrieking sound in the shower scene is made by violins.",
+                     "It runs for about an hour and 50 minutes. It contains violence and is frightening, though it is mild by modern standards. It is best seen without knowing the plot, so avoid reading about it first."
+                 ],
+        "start":  "Watch it in a dim room, and do not look up the ending beforehand.",
+        "together":  "After the shower scene, pause and guess where the film is going next.",
+        "ask":  "What makes a story frightening when you already know a few of its secrets?"
+    },
+    {
+        "id":  "ent-pick-377",
+        "theme":  "e1",
+        "title":  "The Silence of the Lambs",
+        "hook":  "A young FBI trainee asks an imprisoned psychiatrist for help in catching a killer, in a thriller that swept the Oscars.",
+        "medium":  "Film · USA · 1991",
+        "body":  [
+                     "Directed by Jonathan Demme, The Silence of the Lambs is based on the 1988 novel by Thomas Harris, adapted for the screen by Ted Tally. Jodie Foster plays Clarice Starling, a student at the FBI Academy, who is sent to consult the imprisoned and brilliant Dr. Hannibal Lecter, played by Anthony Hopkins, in the hope that he can help to find another killer. The film is a tense psychological duel as much as a horror movie.",
+                     "At the 64th Academy Awards, held on 30 March 1992, it won the Big Five, which are Best Picture, Best Director, Best Actor, Best Actress and Best Adapted Screenplay, out of seven nominations. It is only the third film to have done so, after It Happened One Night and One Flew Over the Cuckoo\u0027s Nest, and it is often described as the only horror film to win Best Picture, though some would call it a thriller.",
+                     "It runs for about an hour and 55 minutes. It is disturbing and contains graphic violence, so it is for adults. Hopkins appears on screen for only a small part of the film, which makes his performance all the more striking."
+                 ],
+        "start":  "Pay attention to the way the camera frames the characters when they speak.",
+        "together":  "Talk about why Starling and Lecter are drawn to each other, and where the line is.",
+        "ask":  "What makes a villain compelling rather than just frightening?"
+    },
+    {
+        "id":  "ent-pick-378",
+        "theme":  "e3",
+        "title":  "Hana-bi",
+        "hook":  "A haunted detective takes his dying wife on a last journey, in a film that mixes sudden violence with gentle stillness.",
+        "medium":  "Film · Japan · 1997",
+        "body":  [
+                     "Hana-bi, released in some countries as Fireworks, was written and directed by Takeshi Kitano, who also stars as Nishi, a stoic and violent former detective. His wife is terminally ill, and he turns to crime to pay for a trip that will give her one last experience of happiness. A former colleague, Horibe, played by Ren Osugi, is left paralysed after being shot, and finds comfort and meaning in painting.",
+                     "The paintings shown in the film are Kitano\u0027s own. He took up painting while recovering from a near-fatal motorcycle accident in August 1994, which left half his face paralysed, and Hana-bi was the first film in which he appeared on screen after it. It won the Golden Lion at the 54th Venice International Film Festival, and Kitano has said that only then was he accepted as a serious director in Japan.",
+                     "It runs for about an hour and 40 minutes, in Japanese with subtitles. It is slow and quiet, with a few shocking bursts of violence, and it is more moving than its premise suggests."
+                 ],
+        "start":  "Watch the paintings closely, since they carry much of the story.",
+        "together":  "Choose the painting that you think best matches a scene, and explain why.",
+        "ask":  "Can a person be both gentle and violent, and which one is the truer self?"
+    },
+    {
+        "id":  "ent-pick-379",
+        "theme":  "e10",
+        "title":  "Paprika",
+        "hook":  "A device that lets therapists enter their patients\u0027 dreams is stolen, and dream and waking life begin to blur.",
+        "medium":  "Anime film · Japan · 2006",
+        "body":  [
+                     "Directed by Satoshi Kon, Paprika is an animated film based on the 1993 novel by Yasutaka Tsutsui. A research team has invented a machine that allows therapists to enter their patients\u0027 dreams, and when a prototype is stolen, a therapist named Atsuko Chiba, who has an alter ego in dreams called Paprika, goes in to find the culprit. The dreams overlap with reality in parades, corridors and shifting rooms.",
+                     "Kon kept the main ideas of the novel but trimmed it for the film, and he added the theme of a divided self, which is not in the book. Critics often compare the film to Christopher Nolan\u0027s Inception, because of its shifting dream layers, though the claim that Nolan simply took the idea from Kon needs more nuance. Sources agree that the film is the more compact of the two.",
+                     "It runs for about an hour and 30 minutes, in Japanese with subtitles. It is colourful, strange and sometimes disturbing, and it rewards a second viewing."
+                 ],
+        "start":  "Do not try to follow every transition on the first watch; let it wash over you.",
+        "together":  "Describe one dream you each remember, and see which scene it resembles.",
+        "ask":  "If you could enter someone else\u0027s dream, would you want to?"
+    },
+    {
+        "id":  "ent-pick-380",
+        "theme":  "e9",
+        "title":  "Downton Abbey",
+        "hook":  "An English country house and its servants face a changing century, in a drama that became a worldwide hit.",
+        "medium":  "TV series · UK · 2010–2015",
+        "body":  [
+                     "Created by Julian Fellowes, Downton Abbey ran on ITV from 2010 to 2015, in six series, and it was co-produced by Carnival Films and Masterpiece. It follows the aristocratic Crawley family and their servants in a fictional Yorkshire estate in the years from 1912, and it traces the effects of events such as the First World War and the social changes of the 1920s. The family and staff are all inventions of Fellowes.",
+                     "The main location is Highclere Castle in Hampshire, the real home of the Earl and Countess of Carnarvon, though the servants\u0027 quarters were built at Ealing Studios in London, since the originals had been modernised. The show earned a large number of Emmy nominations, with sources giving 27 after the first two series, and it has won several, with one source putting the total at six Primetime Emmys.",
+                     "Each episode runs for about an hour. It is gentle and well suited to an evening together, and the first series is the best place to start."
+                 ],
+        "start":  "Begin with the first episode, which sets up the household in one day.",
+        "together":  "Choose whether you would rather be upstairs or downstairs in 1912.",
+        "ask":  "What do we gain and lose when a way of life disappears?"
+    },
+    {
+        "id":  "ent-pick-381",
+        "theme":  "e11",
+        "title":  "The Iron Giant",
+        "hook":  "A boy in 1957 Maine befriends a huge robot that has fallen from the sky, while a government agent looks for it.",
+        "medium":  "Animated film · USA · 1999",
+        "body":  [
+                     "The Iron Giant was the first feature directed by Brad Bird, and it is based on the 1968 novel The Iron Man by the poet Ted Hughes. Hogarth, a nine-year-old boy, finds a gigantic metal visitor who eats scrap, and he hides him from the community and from an agent of the government. Vin Diesel provides the voice of the Giant. The film is set during the Cold War, and the fear of the time is part of its subject.",
+                     "Reviews were strongly positive, with praise for the story, the animation, the characters and the voices. However, the film lost money, with one source giving a worldwide gross of about 31 million dollars against a budget reported as anywhere from 50 to 80 million, which is often blamed on weak marketing by Warner Bros. It later developed a devoted following, and it won nine Annie Awards from 15 nominations.",
+                     "It runs for about an hour and 30 minutes. It is gentle and moving, suitable for all ages, and a good choice for a quiet night."
+                 ],
+        "start":  "Watch the final ten minutes with no distractions.",
+        "together":  "Talk about which of the choices in the film you would have made differently.",
+        "ask":  "What is the difference between what we are made for and what we choose to be?"
+    },
+    {
+        "id":  "ent-pick-382",
+        "theme":  "e13",
+        "title":  "Street Fighter II",
+        "hook":  "A cabinet in the arcade, two players and a screen of colourful fighters set off the fighting game boom of the 1990s.",
+        "medium":  "Video game · Japan · 1991",
+        "body":  [
+                     "Street Fighter II: The World Warrior was released by Capcom in 1991 as an arcade game. Players choose one of eight fighters, such as Ryu, Ken, Chun-Li and Guile, from different countries, and fight one-on-one using special moves entered with joystick motions. Yoshiki Okamoto is listed as the producer. Sources differ on the release date, with March 1991 in Japan and February 1991 in North America both given.",
+                     "A key feature was the combo, a chain of moves that cannot be blocked once started. In a 2002 interview with the magazine Edge, the producer Noritaka Funamizu said that the combo system was found by accident as a glitch during playtesting, and another source says it was a programming quirk that Capcom had never planned. The game is widely credited with starting the fighting game boom of the 1990s and bringing people back to arcades.",
+                     "Home versions came to consoles, and the game is still played in competitions. A match lasts only a minute or two, so it is easy to play a few rounds."
+                 ],
+        "start":  "Pick one character each, and learn just one special move before you play.",
+        "together":  "Play best of five, and agree on a forfeit for the loser.",
+        "ask":  "What makes a simple game keep people coming back for decades?"
+    },
+    {
+        "id":  "ent-pick-383",
+        "theme":  "e13",
+        "title":  "Pac-Man",
+        "hook":  "A yellow circle with a missing slice runs through a maze, eats dots and flees from ghosts, in the game that became a symbol of the arcade age.",
+        "medium":  "Video game · Japan · 1980",
+        "body":  [
+                     "Pac-Man was made by the Japanese company Namco and released in Tokyo on 22 May 1980. Toru Iwatani led the project from early 1979, with a team of nine, and aimed at a game that would appeal to a wide audience, including women, with no violence. The designer has said that the character is based on a pizza with one slice missing, as well as the general idea of a mouth eating. The ghosts were designed to look cute rather than frightening.",
+                     "It was a huge international hit. Sources conflict on the sales, with one giving gross revenue of about one billion dollars and 100,000 cabinets, and a fan wiki giving an estimate of 700,000 cabinets over 1980 to 1999, so the figures are rough. A follow-up, Ms. Pac-Man, began as an unlicensed modification of the original. The official site says that Billy Mitchell of Florida became the first person to achieve the perfect score, 3,333,360 points, in 1999, which required clearing all 256 stages without a miss.",
+                     "Versions are available on nearly every platform. A game takes only a few minutes, so it is ideal for a quick contest."
+                 ],
+        "start":  "Learn to use the corners to turn, and take turns on the same maze.",
+        "together":  "Take turns, and try to beat the other\u0027s score by one dot.",
+        "ask":  "Why is it so satisfying to be chased and escape?"
+    },
+    {
+        "id":  "ent-pick-384",
+        "theme":  "e14",
+        "title":  "Dungeons and Dragons",
+        "hook":  "A group of friends sits around a table with dice and sheets of paper and tells a story in which every choice matters.",
+        "medium":  "Tabletop game · USA · 1974",
+        "body":  [
+                     "Dungeons and Dragons was created by Gary Gygax and Dave Arneson and published in 1974, and it is generally regarded as the first commercial role-playing game. It grew out of miniature wargaming, in which players moved figures across a table, but it shifted the focus from armies to individual characters. One person, the Dungeon Master, describes the world, and the other players act as heroes, using dice to decide the outcome of risky actions.",
+                     "Gygax founded a company, Tactical Studies Rules, or TSR, to publish the game, and Arneson left it in a bitter dispute. In the 1980s, the game was at the centre of a moral panic, with critics claiming that it promoted Satanism and other dangers, although the claims were not supported by evidence. TSR was sold to Wizards of the Coast, in 1997 according to most sources, and later to Hasbro. The fifth edition appeared in 2014 and brought a new wave of popularity, helped by online shows in which groups play the game.",
+                     "A session usually takes a few hours. For two people, there are starter sets and versions that work with a small group, and you can also use a pre-written adventure."
+                 ],
+        "start":  "Each create a character in about ten minutes, then try a short adventure.",
+        "together":  "Agree to a rule that nobody can be left out of a decision.",
+        "ask":  "What kind of hero would you be if no one were watching?"
+    },
+    {
+        "id":  "ent-pick-385",
+        "theme":  "e14",
+        "title":  "Monopoly",
+        "hook":  "The best-selling property trading game was based on an earlier game that was designed to show the unfairness of landlords.",
+        "medium":  "Board game · USA · 1935",
+        "body":  [
+                     "The history of Monopoly is more complicated than the official story suggests. In 1903, Elizabeth Magie, known as Lizzie, applied for a patent on a game she called The Landlord\u0027s Game, which was granted in 1904. It was intended to show that rents enriched property owners and impoverished tenants, and she was a follower of Georgist economic ideas. Her game spread through social circles, and it was played by progressives, university students and social reformers.",
+                     "Charles Darrow was introduced to a version of the game at a friend\u0027s home in the early 1930s, and he pitched it to Parker Brothers as his own, receiving a patent for Monopoly that was filed on 31 August 1935 and issued on 31 December 1935. Parker Brothers then bought Magie\u0027s rights, for 500 dollars according to several sources, with no royalties, though the year is given as 1935 or 1936. Her role was largely forgotten until a 1973 lawsuit brought by Ralph Anspach, the creator of the game Anti-Monopoly.",
+                     "A game can last for hours, and it is known for causing arguments. You can shorten it by agreeing to a time limit, and the richest player at that time wins."
+                 ],
+        "start":  "Try the original Landlord\u0027s Game rules, which are online, as a variation.",
+        "together":  "Agree on a house rule before you start, and see how it changes the game.",
+        "ask":  "Who gets credit when an idea passes through many hands?"
+    },
+    {
+        "id":  "ent-pick-386",
+        "theme":  "e15",
+        "title":  "Brave New World",
+        "hook":  "A society where everyone is happy, comfortable and controlled makes one visitor ask what has been given up.",
+        "medium":  "Novel · UK · 1932",
+        "body":  [
+                     "Brave New World by Aldous Huxley, published in 1932, imagines a future World State in which people are produced in laboratories, sorted into classes before birth and kept content with a drug called soma, easy pleasures and constant entertainment. The date and the society\u0027s worship of mass production and Henry Ford come from the author\u0027s own setting, as the search results used here did not cover them. A man raised outside the system, called the Savage, is brought into it, and cannot accept what he sees.",
+                     "The book is often compared with George Orwell\u0027s Nineteen Eighty-Four. In his 1985 book Amusing Ourselves to Death, the media critic Neil Postman argued that the more accurate prediction was Huxley\u0027s, since in Orwell\u0027s world people are controlled by pain, and in Huxley\u0027s by pleasure. Others disagree with the sharp contrast, pointing out that the two writers did not prophesy the same thing and that both kinds of pressure can exist at once.",
+                     "It is a short novel, which can be read in a few evenings. It works well as a conversation starter, especially about technology and happiness."
+                 ],
+        "start":  "Read the first chapter, which describes the hatchery, and decide whether to continue.",
+        "together":  "Discuss what you would not give up for guaranteed happiness.",
+        "ask":  "Would you choose a life without pain if it also meant a life without choice?"
+    },
+    {
+        "id":  "ent-pick-387",
+        "theme":  "e16",
+        "title":  "Gitanjali, by Rabindranath Tagore",
+        "hook":  "A collection of devotional songs by a Bengali poet became the first work by a non-European to win the Nobel Prize in Literature.",
+        "medium":  "Poetry · India · 1912",
+        "body":  [
+                     "Gitanjali, which means song offerings, is a collection of poems by Rabindranath Tagore. He translated 103 of them into English himself, taking some liberties with a free approach. The English edition was first published in November 1912 by the India Society in London, with an introduction by the Irish poet W. B. Yeats, and a Macmillan edition followed in March 1913. The poems speak of the longing for the divine, and of love, loss and everyday beauty, in a simple, musical voice.",
+                     "On 13 November 1913, the Swedish Academy announced that Tagore had been awarded the Nobel Prize in Literature, and he became the first non-European to win it. The citation was based largely on the English Gitanjali. Critics have argued about how much Yeats edited the English text, and some say that his own account of cutting sentences is exaggerated. Later translators, including William Radice, have returned to the Bengali originals.",
+                     "The English version is short and can be read in an hour or two. Read it aloud, a poem at a time, since many of them were first written as songs."
+                 ],
+        "start":  "Read poem 1 aloud, and let the sentences carry you.",
+        "together":  "Each choose the poem that you like best, and read it to the other.",
+        "ask":  "What is lost and what is gained when a poet translates themselves?"
+    },
+    {
+        "id":  "ent-pick-388",
+        "theme":  "e16",
+        "title":  "Siddhartha, by Hermann Hesse",
+        "hook":  "A young man in ancient India leaves home to find enlightenment and learns that it cannot be taught.",
+        "medium":  "Novel · Germany/Switzerland · 1922",
+        "body":  [
+                     "Siddhartha by Hermann Hesse was first published in German in 1922, in Berlin by the publisher Fischer, with the subtitle An Indian Poem. It tells the story of a young Brahman who is intelligent and well-respected but spiritually hollow, and who leaves to search for the deepest meanings of life and the self. After a period of self-denial, he turns to the pleasures of the material world, trying to learn from them as well.",
+                     "Buddhism influenced the writing of the book, as the Nobel ceremony speech noted, though the novel is not a biography of the Buddha, who appears as a separate character. Hesse won the Nobel Prize in Literature in 1946 for writings that exemplified the classical humanitarian ideals and high qualities of style. His books gained little attention in the English-speaking world until the 1960s, and the first English translation of Siddhartha was published in 1951.",
+                     "It is short, about 150 pages in most editions, and can be read in a weekend. Its simple style makes it easy to read aloud."
+                 ],
+        "start":  "Read it over two evenings, one half each.",
+        "together":  "Talk about which stage of Siddhartha\u0027s life you most relate to.",
+        "ask":  "Can wisdom be passed on, or must everyone find it for themselves?"
+    },
+    {
+        "id":  "ent-pick-389",
+        "theme":  "e17",
+        "title":  "Sailor Moon",
+        "hook":  "A clumsy schoolgirl discovers that she is a warrior of love and justice, in the series that defined magical girl stories.",
+        "medium":  "Manga and anime · Japan · 1991–1997",
+        "body":  [
+                     "Sailor Moon was created by Naoko Takeuchi. It grew out of her earlier one-shot Codename: Sailor V, which she reworked after the animation studio Toei proposed an adaptation, adding a team of heroines instead of a single one. The manga ran in Kodansha\u0027s magazine Nakayoshi from the end of December 1991 until early 1997, and the anime, produced by Toei Animation, was broadcast from 7 March 1992 to 8 February 1997.",
+                     "The heroine, Usagi Tsukino, transforms into Sailor Moon and, with the other Sailor Guardians, fights evil forces, while also dealing with school, friends and romance. The series helped to define the magical girl genre and brought a large international audience to anime. Takeuchi won the 17th Kodansha Manga Award for girls\u0027 comics in 1993, and the franchise has been credited with more than 2.5 billion dollars in merchandise sales.",
+                     "The anime has hundreds of episodes, but you can start with the first season. The manga is shorter, and it is easy to read in a few evenings."
+                 ],
+        "start":  "Watch the first three episodes before deciding.",
+        "together":  "Choose which Guardian is your favourite and why.",
+        "ask":  "Why do stories about ordinary people finding hidden strength appeal so much?"
+    },
+    {
+        "id":  "ent-pick-390",
+        "theme":  "e18",
+        "title":  "Songs in the Key of Life",
+        "hook":  "A double album, with an extra EP, from a musician at the height of his powers, covering love, society and joy.",
+        "medium":  "Album · USA · 1976",
+        "body":  [
+                     "Songs in the Key of Life was released by Stevie Wonder on 28 September 1976. It was a double album, with 17 tracks over two records, together with an additional four-song EP titled A Something\u0027s Extra. It reached number one on the Billboard 200, and it produced hit singles, including I Wish and Sir Duke, which both reached number one. The songs range from joyful dance numbers to ballads and reflections on society and faith.",
+                     "It won the Grammy for Album of the Year at the 19th Annual Grammy Awards, held in 1977, which honoured recordings released between August 1975 and August 1976, though some sources label it as the 1976 winner. Wonder won several Grammys that night, including Best Male Pop Vocal Performance, Best Male R and B Vocal Performance and Producer of the Year, though one Grammy page counts five wins in total, a discrepancy that could not be resolved from the sources.",
+                     "The album runs for about an hour and 45 minutes. It is best listened to in sections, perhaps one side at a time."
+                 ],
+        "start":  "Play it start to finish on a Sunday afternoon.",
+        "together":  "Choose one song each and explain what the lyrics mean to you.",
+        "ask":  "What makes a song feel joyful even when it is about serious things?"
+    },
+    {
+        "id":  "ent-pick-391",
+        "theme":  "e18",
+        "title":  "What\u0027s Going On",
+        "hook":  "A soul singer asked a question about war, poverty and love, and Motown\u0027s boss at first did not want to release it.",
+        "medium":  "Album · USA · 1971",
+        "body":  [
+                     "What\u0027s Going On is the eleventh studio album by Marvin Gaye, released on 21 May 1971 by Tamla, a Motown label. It was recorded in Detroit and Los Angeles, and it was the first album for which Gaye was credited as producer. It is often described as a concept album, in which the songs flow into each other, and it addresses the Vietnam War, poverty, drug use and the environment, as well as faith and love.",
+                     "Berry Gordy, the head of Motown, was skeptical. One account says that he reportedly called the title track the worst thing he had ever heard, and another says that Gaye warned that he would never record for the label again unless the single was released. Gordy gave way. The title track reached number two on the Billboard Hot 100, and the album, which produced three hit singles, became Motown\u0027s best-selling album to that date. It was recorded with in-house session players known as the Funk Brothers.",
+                     "The album runs for about 35 minutes. It is the kind of record to listen to straight through, without skipping."
+                 ],
+        "start":  "Listen to the whole album without your phones.",
+        "together":  "Talk about which song feels most relevant to the world today.",
+        "ask":  "When is it right to put your own conviction ahead of what the market wants?"
+    },
+    {
+        "id":  "ent-pick-392",
+        "theme":  "e19",
+        "title":  "Cesária Évora",
+        "hook":  "A singer from Cape Verde, known as the Barefoot Diva, brought the sad, tender music of morna to the world in her fifties.",
+        "medium":  "Music · Cape Verde · 1990s",
+        "body":  [
+                     "Cesária Évora was born in 1941 in Mindelo, on the island of São Vicente, in Cape Verde, and she sang in the local Creole language. She was known as the Barefoot Diva and the Queen of Morna, since she sang a Cape Verdean genre called morna, which has a melancholy mood and speaks of longing, called sodade, and of exile. Accounts differ on the nickname, with one saying that she took her shoes off one night because her feet hurt, and she herself saying that it came from the title of her first record in France.",
+                     "She found worldwide success after her albums Miss Perfumado in 1992 and Cesária in 1995, when she was in her fifties. She won a Grammy in the World Music category for her album Voz d\u0027Amor, which is dated to the 2003 awards held in February 2004. She died on 17 December 2011 at the age of 70, in a hospital in Mindelo. A song titled Sodade is associated with her, though the search results used here did not confirm its album.",
+                     "Her albums are easy to listen to over dinner. Start with Miss Perfumado or a compilation."
+                 ],
+        "start":  "Put on Miss Perfumado while you cook a meal together.",
+        "together":  "Find the island of São Vicente on a map and imagine the sound of the town.",
+        "ask":  "What does longing for a place sound like?"
+    },
+    {
+        "id":  "ent-pick-393",
+        "theme":  "e19",
+        "title":  "Umm Kulthum",
+        "hook":  "A singer from the Egyptian countryside became the voice of the Arab world, and millions came out for her funeral.",
+        "medium":  "Music · Egypt · 1930s–1970s",
+        "body":  [
+                     "Umm Kulthum, sometimes spelled Oum Kalthoum, was an Egyptian singer who was called the Star of the East and who dominated Arab music for decades. Sources disagree about her birth year, giving 1898 or 1904, which makes her age at death anywhere from about 70 to 77. Her concerts were broadcast live on Egyptian radio, beginning in 1937, according to one source, on the first Friday of each month, and the Arab world is said to have stopped to listen.",
+                     "Her songs were long, sometimes lasting an hour or more, and she would repeat and vary phrases, in response to the audience, building emotion with her powerful voice. She died on 3 February 1975 in Cairo, and her funeral drew an enormous crowd, with estimates ranging from about two million to four million or more, which one set of accounts says exceeded the attendance at the state funeral of President Nasser. The procession filled the streets and caused gridlock.",
+                     "Her songs are long, so set aside time. A good approach is to pick one live recording and listen to it all the way through."
+                 ],
+        "start":  "Choose one song, and listen to it with a translation of the lyrics.",
+        "together":  "Say which moment in the performance moved you most.",
+        "ask":  "What does it say about a voice that a whole region stops to hear it?"
+    },
+    {
+        "id":  "ent-pick-394",
+        "theme":  "e20",
+        "title":  "Richard Pryor: Live in Concert",
+        "hook":  "A stand-up film recorded in Long Beach that many consider the greatest comedy performance ever captured.",
+        "medium":  "Stand-up film · USA · 1979",
+        "body":  [
+                     "Richard Pryor: Live in Concert is a 1979 stand-up film, shot at the Terrace Theatre in Long Beach, California, in December 1978, though sources differ on the exact date, with Wikipedia giving 10 December and the American Film Institute catalog giving the 29th for the original release and the night before for a later one. Pryor performs alone on stage, telling stories about family, race, drink, fear and his own life, with an astonishing physical range.",
+                     "The critic Pauline Kael called it probably the greatest of all recorded-performance films. His influence on later comedians, including Eddie Murphy and Chris Rock, is described as obvious, and Pryor won five Grammy Awards in all, and the Grammy Lifetime Achievement Award in 2006. In 1998 he was the first recipient of the Kennedy Center\u0027s Mark Twain Prize for American Humor.",
+                     "It runs for about 80 minutes. It contains strong language and adult themes, so it is for adults only."
+                 ],
+        "start":  "Watch it without checking your phone, and see how long you can stay silent.",
+        "together":  "Pick the story that made you laugh hardest, and retell it.",
+        "ask":  "How does comedy let us say the things we cannot say otherwise?"
+    },
+    {
+        "id":  "ent-pick-395",
+        "theme":  "e12",
+        "title":  "Tomb Raider",
+        "hook":  "An English archaeologist with two pistols explores ancient ruins in a game that was one of the first big 3D adventures.",
+        "medium":  "Video game · UK · 1996",
+        "body":  [
+                     "Tomb Raider was developed by Core Design, a studio based in Derby, and published by Eidos Interactive in 1996. The concept was created by Toby Gard, who worked on it with a team of six over about 18 months. Gard reportedly designed several characters before deciding that a female lead would work better, and the heroine, Lara Croft, became one of the first major female characters in games. One account says that her name was chosen from a Derby telephone directory, though that is a claim, not confirmed fact.",
+                     "Sources differ on the platforms and dates, with the game released on the Sega Saturn, the PlayStation and the PC in 1996, in some cases the Saturn first. Gard left Core Design after finishing it, citing a lack of creative freedom and control over marketing. Lifetime sales are said to exceed 7 million copies, though that comes from secondary sources and should be checked against publisher data.",
+                     "It is a game of exploration and puzzles, and it takes about 15 hours to finish. The controls feel old-fashioned today, so a remastered edition may be easier."
+                 ],
+        "start":  "Try the first level, which is set in caves, and take turns on the puzzles.",
+        "together":  "Take turns, and agree not to give away solutions unless asked.",
+        "ask":  "What makes a character memorable when she barely speaks?"
+    },
+    {
+        "id":  "ent-pick-396",
+        "theme":  "e12",
+        "title":  "Halo: Combat Evolved",
+        "hook":  "A lone soldier in green armor and his artificial companion explore a ring-shaped world, in the game that defined a console.",
+        "medium":  "Video game · USA · 2001",
+        "body":  [
+                     "Halo: Combat Evolved is a first-person shooter developed by Bungie and published by Microsoft Game Studios for the original Xbox, released on 15 November 2001 as a launch title for the console. Microsoft had acquired Bungie on 19 June 2000, and the game, which had started as a real-time strategy game for personal computers, was turned into an Xbox exclusive. The player is the Master Chief, a cybernetic super-soldier, who fights aliens on a ring-shaped artificial world called Halo.",
+                     "It is widely regarded as the game that made the Xbox a success. Sales figures vary by source, with one saying that more than six million copies were sold worldwide by November 2005, and another giving eight million without a date, and neither is clearly sourced to Microsoft. The game spawned a major franchise of sequels, books and television.",
+                     "A campaign takes about ten hours, and it can be played with two people in cooperative mode, which makes it a good game for a couple."
+                 ],
+        "start":  "Play the first two missions in cooperative mode.",
+        "together":  "Agree on roles, with one driving the vehicles and the other shooting.",
+        "ask":  "What is it about an unknown, ancient place that makes us want to explore it?"
+    },
+    {
+        "id":  "ent-pick-397",
+        "theme":  "e17",
+        "title":  "Slam Dunk",
+        "hook":  "A delinquent with no basketball skills joins a high school team to impress a girl, and gradually falls in love with the game.",
+        "medium":  "Manga · Japan · 1990–1996",
+        "body":  [
+                     "Slam Dunk was written and drawn by Takehiko Inoue and ran in the magazine Weekly Shonen Jump from 1 October 1990 to 17 June 1996, according to Wikipedia. The hero is Hanamichi Sakuragi, a tall and hot-tempered first-year student at Shohoku High School, who joins the basketball team to impress Haruko Akagi, the girl of his dreams, and who then finds that he is drawn to the sport itself, alongside rivals and teammates.",
+                     "The series won a Shogakukan Manga Award in 1994, and Inoue received a special commendation from the Japan Basketball Association for helping to popularise the sport. Sales figures differ, with one source saying 100 million copies and another 170 million, so the number should be treated as approximate. It is one of the best-selling manga series in history.",
+                     "The manga has 31 volumes, which is a long read, but the story moves quickly. An anime and a film are also available."
+                 ],
+        "start":  "Read the first volume, which sets up the characters and the team.",
+        "together":  "Pick your favourite player and defend your choice.",
+        "ask":  "What starts out as a way to impress someone and ends up as a real passion?"
+    },
+    {
+        "id":  "ent-pick-398",
+        "theme":  "e15",
+        "title":  "Rebecca",
+        "hook":  "A young bride arrives at a great English house and finds that its first mistress still rules it, though she is dead.",
+        "medium":  "Novel · UK · 1938",
+        "body":  [
+                     "Rebecca is a novel by the British writer Daphne du Maurier, published in 1938. The narrator, a young woman whose name is never given, marries the wealthy Maxim de Winter and goes to live at his estate, Manderley, where she feels overshadowed by his first wife, Rebecca, who died in a sailing accident, and by the sinister housekeeper, Mrs. Danvers. The story is a mixture of romance, mystery and Gothic suspense.",
+                     "It was adapted into a 1940 film by Alfred Hitchcock, produced by David O. Selznick, which won the Academy Award for Best Picture, the only Hitchcock film to do so, and also Best Cinematography, out of eleven nominations. Joan Fontaine was nominated for Best Actress and Judith Anderson for Best Supporting Actress as Mrs. Danvers, and the film followed the novel closely, with one plot detail altered to comply with the Hollywood Production Code. Hitchcock is reported to have dismissed it as not a real Hitchcock picture.",
+                     "The novel runs to about 400 pages and moves quickly. Read it first, then watch the film, and compare."
+                 ],
+        "start":  "Read the first chapter, which starts with the famous dream of Manderley.",
+        "together":  "Decide whether you trust the narrator and why.",
+        "ask":  "How much does the memory of a person shape the people who come after?"
+    },
+    {
+        "id":  "ent-pick-399",
+        "theme":  "e15",
+        "title":  "The Catcher in the Rye",
+        "hook":  "A teenager walks around New York for a few days after being expelled from school, and tells a story that became a classic and a controversy.",
+        "medium":  "Novel · USA · 1951",
+        "body":  [
+                     "The Catcher in the Rye by J. D. Salinger was published in 1951 and quickly reached the best-seller list. It is narrated by Holden Caulfield, a sixteen-year-old who has been expelled from his school and who spends a few days wandering around New York, judging nearly everyone he meets as phony, while grieving for his dead brother and worrying about his younger sister. One site says that it has sold about 65 million copies, which should be treated as approximate.",
+                     "The book has a long record of challenges and bans. In 1978, it was banned in high schools in Issaquah, Washington, as part of what was called a communist plot, and critics have objected to its language and themes. In 1980, Mark David Chapman, who shot John Lennon, was reading it, and signed the book with Holden\u0027s name. A biographer says that Chapman did not read it as Salinger intended. Salinger rarely discussed the controversy.",
+                     "It is a short novel, about 230 pages, and it is written in a chatty voice that is easy to read aloud."
+                 ],
+        "start":  "Read the first page aloud and see whether his voice hooks you.",
+        "together":  "Talk about who you think the phonies are, and what Holden gets wrong.",
+        "ask":  "What do we protect when we try to protect someone from growing up?"
     }
 ]

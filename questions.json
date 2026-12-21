@@ -28916,5 +28916,1829 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  33
+    },
+    {
+        "id":  "k34-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Roughly how long did the full ancient Egyptian mummification process take?",
+        "options":  [
+                        "About 70 days",
+                        "About 7 days",
+                        "About 7 months",
+                        "About 2 years"
+                    ],
+        "answer":  0,
+        "explanation":  "Sources put the process at roughly seventy days.",
+        "source":  "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/how-were-ancient-egyptians-mummified/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which drying agent was the main one used by Egyptian embalmers?",
+        "options":  [
+                        "Natron",
+                        "Quicklime",
+                        "Table sugar",
+                        "Ash"
+                    ],
+        "answer":  0,
+        "explanation":  "Natron is a natural salt mixture that absorbed moisture.",
+        "source":  "https://smarthistory.org/the-mummification-process",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-003",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What was Socrates convicted of in 399 BCE?",
+        "options":  [
+                        "Impiety and corrupting the young",
+                        "Treason in war",
+                        "Theft from the treasury",
+                        "Murder"
+                    ],
+        "answer":  0,
+        "explanation":  "He was condemned by an Athenian jury.",
+        "source":  "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-004",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "How did Socrates die?",
+        "options":  [
+                        "By drinking poison hemlock",
+                        "By the sword",
+                        "By exile in the desert",
+                        "By starvation in prison"
+                    ],
+        "answer":  0,
+        "explanation":  "He drank a cup of hemlock after refusing offers of escape.",
+        "source":  "https://www.open.edu/openlearn/history-the-arts/culture/philosophy/thinkers/the-death-socrates",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-005",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which German town was Martin Luther a professor when he wrote the Ninety-Five Theses?",
+        "options":  [
+                        "Wittenberg",
+                        "Munich",
+                        "Hamburg",
+                        "Cologne"
+                    ],
+        "answer":  0,
+        "explanation":  "The theses were written in 1517.",
+        "source":  "https://www.nls.uk/exhibitions/the-reformation/martin-luther",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-006",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Where did Luther hide after the Diet of Worms, while he translated the New Testament into German?",
+        "options":  [
+                        "Wartburg Castle",
+                        "Heidelberg Castle",
+                        "Cologne Cathedral",
+                        "Prague"
+                    ],
+        "answer":  0,
+        "explanation":  "Frederick the Wise had him taken there.",
+        "source":  "https://www.worldhistory.org/Diet_of_Worms/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-007",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which calendar did Russia use in 1917, causing the \"October\" Revolution to fall in November in the West?",
+        "options":  [
+                        "The Julian calendar",
+                        "The Chinese calendar",
+                        "The Islamic calendar",
+                        "The French Republican calendar"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran about thirteen days behind the Western calendar.",
+        "source":  "https://www.history.com/topics/european-history/russian-revolution",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-008",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "At which station did Lenin arrive in Petrograd on 3 April 1917?",
+        "options":  [
+                        "Finland Station",
+                        "Moscow Station",
+                        "Warsaw Station",
+                        "Winter Station"
+                    ],
+        "answer":  0,
+        "explanation":  "He called for all power to the soviets.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/russian-revolution-history-lenin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-009",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which river carved the Grand Canyon?",
+        "options":  [
+                        "The Colorado River",
+                        "The Mississippi River",
+                        "The Rio Grande",
+                        "The Columbia River"
+                    ],
+        "answer":  0,
+        "explanation":  "It has been cutting for about five to six million years.",
+        "source":  "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-010",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "According to the National Park Service, about how old are the oldest rocks exposed in the Grand Canyon?",
+        "options":  [
+                        "1.8 billion years",
+                        "18 million years",
+                        "180 million years",
+                        "4.5 billion years"
+                    ],
+        "answer":  0,
+        "explanation":  "They lie at the bottom of the canyon.",
+        "source":  "https://www.nps.gov/grca/learn/nature/grca-geology.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-011",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What is the largest of Jupiter\u0027s moons, and the largest in the solar system?",
+        "options":  [
+                        "Ganymede",
+                        "Europa",
+                        "Io",
+                        "Titan"
+                    ],
+        "answer":  0,
+        "explanation":  "It is one of the four Galilean moons.",
+        "source":  "https://www.nasa.gov/solar-system/what-is-jupiter/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-012",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which spacecraft has been orbiting Jupiter since 2016?",
+        "options":  [
+                        "Juno",
+                        "Voyager 1",
+                        "Cassini",
+                        "New Horizons"
+                    ],
+        "answer":  0,
+        "explanation":  "It studies the planet\u0027s interior and magnetic field.",
+        "source":  "https://www.planetary.org/worlds/jupiter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-013",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What are the bright points of sunlight seen at the edge of the Moon just before totality called?",
+        "options":  [
+                        "Baily\u0027s beads",
+                        "The corona",
+                        "Kepler\u0027s rings",
+                        "Herschel\u0027s sparks"
+                    ],
+        "answer":  0,
+        "explanation":  "They shine through valleys on the Moon\u0027s edge.",
+        "source":  "https://www.timeanddate.com/eclipse/total-solar-eclipse.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-014",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "About how often does a total solar eclipse occur somewhere on Earth, on average?",
+        "options":  [
+                        "About every 18 months",
+                        "About every 18 days",
+                        "About every 18 years",
+                        "About every 180 years"
+                    ],
+        "answer":  0,
+        "explanation":  "At any one place a total eclipse is far rarer.",
+        "source":  "https://www.timeanddate.com/eclipse/total-solar-eclipse.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-015",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "About how many years ago did the Chicxulub impact happen?",
+        "options":  [
+                        "66 million",
+                        "6 million",
+                        "660 million",
+                        "6,600"
+                    ],
+        "answer":  0,
+        "explanation":  "It coincides with the Cretaceous-Paleogene boundary.",
+        "source":  "https://www.nsf.gov/science-matters/moment-changed-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-016",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which rare element found in the boundary clay led the Alvarez team to propose the impact idea?",
+        "options":  [
+                        "Iridium",
+                        "Helium",
+                        "Sodium",
+                        "Lead"
+                    ],
+        "answer":  0,
+        "explanation":  "It is more common in asteroids than in Earth\u0027s crust.",
+        "source":  "https://daily.jstor.org/how-we-know-what-killed-the-dinosaurs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-017",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which organisation estimated that antimicrobial resistance is one of the top global public health threats?",
+        "options":  [
+                        "The World Health Organization",
+                        "The International Olympic Committee",
+                        "UNESCO",
+                        "The World Trade Organization"
+                    ],
+        "answer":  0,
+        "explanation":  "Its fact sheet cites 1.27 million directly attributable deaths in 2019.",
+        "source":  "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-018",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Roughly how many deaths in 2019 were directly attributable to drug-resistant bacterial infections, per the Lancet study?",
+        "options":  [
+                        "1.27 million",
+                        "127,000",
+                        "12.7 million",
+                        "127 million"
+                    ],
+        "answer":  0,
+        "explanation":  "Another 4.95 million were associated with resistance.",
+        "source":  "https://www.ox.ac.uk/news/2022-01-20-estimated-12-million-people-died-2019-antibiotic-resistant-bacterial-infections",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-019",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which famous king did Aristotle tutor as a boy?",
+        "options":  [
+                        "Alexander the Great",
+                        "Philip II",
+                        "Darius",
+                        "Ptolemy"
+                    ],
+        "answer":  0,
+        "explanation":  "Philip II of Macedon summoned him.",
+        "source":  "https://www.worldhistory.org/Aristotle/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-020",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What was the name of the school Aristotle founded in Athens?",
+        "options":  [
+                        "The Lyceum",
+                        "The Academy",
+                        "The Stoa",
+                        "The Garden"
+                    ],
+        "answer":  0,
+        "explanation":  "Plato\u0027s school was the Academy.",
+        "source":  "https://www.history.com/topics/ancient-history/aristotle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-021",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "In which magazine did early portions of War and Peace appear?",
+        "options":  [
+                        "The Russian Messenger",
+                        "The Times",
+                        "Pravda",
+                        "The Atlantic"
+                    ],
+        "answer":  0,
+        "explanation":  "The early title was The Year 1805.",
+        "source":  "https://www.encyclopedia.com/arts/culture-magazines/war-and-peace",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-022",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "In which year was the complete War and Peace published?",
+        "options":  [
+                        "1869",
+                        "1805",
+                        "1912",
+                        "1850"
+                    ],
+        "answer":  0,
+        "explanation":  "The first edition ran to about 1,225 pages.",
+        "source":  "https://www.mentalfloss.com/literature/books/18-novel-facts-about-war-and-peace",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-023",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which Dutch city did Vermeer spend almost all his life?",
+        "options":  [
+                        "Delft",
+                        "Amsterdam",
+                        "Rotterdam",
+                        "Utrecht"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born in 1632 and died in 1675.",
+        "source":  "https://www.mauritshuis.nl/en/our-collection/our-masters/johannes-vermeer/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-024",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "The blue in Vermeer\u0027s paintings came from which mineral?",
+        "options":  [
+                        "Lapis lazuli",
+                        "Malachite",
+                        "Cobalt glass",
+                        "Indigo leaves"
+                    ],
+        "answer":  0,
+        "explanation":  "The stone was imported from Afghanistan.",
+        "source":  "https://www.mauritshuis.nl/en/our-collection/our-masters/johannes-vermeer/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-025",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which region of the United States is most often named as the heartland of the early blues?",
+        "options":  [
+                        "The Mississippi Delta",
+                        "The Rocky Mountains",
+                        "New England",
+                        "The Pacific Northwest"
+                    ],
+        "answer":  0,
+        "explanation":  "Charley Patton is credited as a founder of the Delta blues.",
+        "source":  "https://www.pbs.org/theblues/roadtrip/deltahist.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-026",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Whose 1920 recording of Crazy Blues is often called the first blues record by a Black singer?",
+        "options":  [
+                        "Mamie Smith",
+                        "Bessie Smith",
+                        "Ma Rainey",
+                        "Billie Holiday"
+                    ],
+        "answer":  0,
+        "explanation":  "Its success started a craze for race records.",
+        "source":  "https://mshistorynow.mdah.ms.gov/issue/mississippi-blues",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-027",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "Where did Snow White and the Seven Dwarfs premiere in December 1937?",
+        "options":  [
+                        "Carthay Circle Theatre, Los Angeles",
+                        "Radio City Music Hall",
+                        "Grauman\u0027s Egyptian Theatre",
+                        "Odeon Leicester Square"
+                    ],
+        "answer":  0,
+        "explanation":  "The premiere was on 21 December 1937.",
+        "source":  "https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-028",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What was Walt Disney given at the 1939 Oscars for Snow White?",
+        "options":  [
+                        "One full-size and seven miniature statuettes",
+                        "Three full-size statuettes",
+                        "A gold medal",
+                        "Nothing; the film won no awards"
+                    ],
+        "answer":  0,
+        "explanation":  "The award was presented by Shirley Temple.",
+        "source":  "https://www.waltdisney.org/blog/snow-white-and-seven-dwarfs-honorary-academy-awardr",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-029",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Which god did the Pythia of Delphi speak for?",
+        "options":  [
+                        "Apollo",
+                        "Zeus",
+                        "Poseidon",
+                        "Ares"
+                    ],
+        "answer":  0,
+        "explanation":  "The sanctuary lay on Mount Parnassus.",
+        "source":  "https://www.nationalgeographic.com/science/article/greece-delphi-oracle-gas-vapors-science",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-030",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which ancient writer, a priest at the temple, linked the Pythia\u0027s trances to vapors?",
+        "options":  [
+                        "Plutarch",
+                        "Homer",
+                        "Euclid",
+                        "Pindar"
+                    ],
+        "answer":  0,
+        "explanation":  "A 2001 study revived the idea, but it is disputed.",
+        "source":  "https://www.livescience.com/4277-theory-oracle-delphi-high.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-031",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "In the Book of the Dead, what is the heart weighed against?",
+        "options":  [
+                        "A feather",
+                        "A gold coin",
+                        "A stone",
+                        "A scroll"
+                    ],
+        "answer":  0,
+        "explanation":  "The feather represents Maat.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/egypt-book-of-the-dead",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-032",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which monster waits to devour the heart that fails the weighing?",
+        "options":  [
+                        "Ammit",
+                        "Apep",
+                        "Sobek",
+                        "Sekhmet"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a crocodile head, lion front and hippopotamus hindquarters.",
+        "source":  "https://artsandculture.google.com/asset/papyrus-from-the-book-of-the-dead-of-ani/UgHfZBaRoZAhvg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-033",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Where was the first match now recognised as a Test played in March 1877?",
+        "options":  [
+                        "Melbourne Cricket Ground",
+                        "Lord\u0027s",
+                        "The Oval",
+                        "Sydney Cricket Ground"
+                    ],
+        "answer":  0,
+        "explanation":  "Australia beat England by 45 runs.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_Test_cricket_(to_1883)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-034",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which newspaper printed the mock obituary of English cricket in 1882?",
+        "options":  [
+                        "The Sporting Times",
+                        "The Guardian",
+                        "The Daily Mail",
+                        "The Times of India"
+                    ],
+        "answer":  0,
+        "explanation":  "It led to the idea of regaining the Ashes.",
+        "source":  "https://artsandculture.google.com/story/mQVR7pVqeSVpIw",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-035",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Along which coast of India does black pepper originally come from?",
+        "options":  [
+                        "The Malabar Coast",
+                        "The Coromandel Coast",
+                        "The Konkan Coast",
+                        "The Makran Coast"
+                    ],
+        "answer":  0,
+        "explanation":  "The region is now in Kerala.",
+        "source":  "https://www.worldhistory.org/Pepper/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-036",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which Portuguese explorer reached the Malabar Coast by sea in 1498?",
+        "options":  [
+                        "Vasco da Gama",
+                        "Ferdinand Magellan",
+                        "Bartolomeu Dias",
+                        "Pedro Cabral"
+                    ],
+        "answer":  0,
+        "explanation":  "He opened a direct sea route from Europe to India.",
+        "source":  "https://www.worldhistory.org/Pepper/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-037",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which river valley was rice most probably first domesticated?",
+        "options":  [
+                        "The Yangtze",
+                        "The Nile",
+                        "The Indus",
+                        "The Danube"
+                    ],
+        "answer":  0,
+        "explanation":  "Genetic and archaeological studies point to about 9,000 years ago.",
+        "source":  "https://source.washu.edu/2011/05/rices-origins-point-to-china-genome-researchers-conclude/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-038",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "From which wild grass was cultivated rice domesticated?",
+        "options":  [
+                        "Oryza rufipogon",
+                        "Zea mays",
+                        "Triticum aestivum",
+                        "Sorghum bicolor"
+                    ],
+        "answer":  0,
+        "explanation":  "The cultivated species is Oryza sativa.",
+        "source":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4035933",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-039",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which Soviet operation encircled the German Sixth Army at Stalingrad?",
+        "options":  [
+                        "Operation Uranus",
+                        "Operation Overlord",
+                        "Operation Barbarossa",
+                        "Operation Market Garden"
+                    ],
+        "answer":  0,
+        "explanation":  "It began on 19 November 1942.",
+        "source":  "https://en.wikipedia.com/wiki/Operation_Uranus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-040",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which German commander surrendered at Stalingrad in early 1943?",
+        "options":  [
+                        "Friedrich Paulus",
+                        "Erwin Rommel",
+                        "Heinz Guderian",
+                        "Erich von Manstein"
+                    ],
+        "answer":  0,
+        "explanation":  "He had asked Hitler for permission to surrender and been refused.",
+        "source":  "https://www.history.com/news/battle-stalingrad-turning-point",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-041",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Who led the first expedition to reach the South Pole, in December 1911?",
+        "options":  [
+                        "Roald Amundsen",
+                        "Robert Falcon Scott",
+                        "Ernest Shackleton",
+                        "Fridtjof Nansen"
+                    ],
+        "answer":  0,
+        "explanation":  "He used dogs and skis.",
+        "source":  "https://www.history.com/news/the-treacherous-race-to-the-south-pole",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-042",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What was the name of the depot that Scott\u0027s party died about eleven miles from?",
+        "options":  [
+                        "One Ton Depot",
+                        "Beardmore Depot",
+                        "Hut Point Depot",
+                        "Cape Evans Depot"
+                    ],
+        "answer":  0,
+        "explanation":  "It had been laid short of its planned position.",
+        "source":  "https://www.pbs.org/wnet/secrets/tragedy-at-the-pole-background/7101",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-043",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "On which Pacific island did the Japanese attack of 7 December 1941 take place?",
+        "options":  [
+                        "Oahu",
+                        "Guam",
+                        "Midway",
+                        "Luzon"
+                    ],
+        "answer":  0,
+        "explanation":  "The base was Pearl Harbor, in Hawaii.",
+        "source":  "https://www.nps.gov/articles/pearlattackww2.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-044",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which admiral devised the plan for the attack on Pearl Harbor?",
+        "options":  [
+                        "Isoroku Yamamoto",
+                        "Hideki Tojo",
+                        "Chester Nimitz",
+                        "Tojo Genda"
+                    ],
+        "answer":  0,
+        "explanation":  "Commander Minoru Genda handled the tactical planning.",
+        "source":  "https://www.worldhistory.org/article/2954/the-attack-on-pearl-harbor/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-045",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which president organised the Lewis and Clark expedition?",
+        "options":  [
+                        "Thomas Jefferson",
+                        "George Washington",
+                        "Andrew Jackson",
+                        "James Monroe"
+                    ],
+        "answer":  0,
+        "explanation":  "It followed the Louisiana Purchase.",
+        "source":  "https://www.nps.gov/jeff/learn/historyculture/corps-of-discovery.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-046",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Where did the expedition spend the winter of 1805 to 1806?",
+        "options":  [
+                        "Fort Clatsop",
+                        "Fort Mandan",
+                        "Fort Laramie",
+                        "Fort Ticonderoga"
+                    ],
+        "answer":  0,
+        "explanation":  "It was near present-day Astoria, Oregon.",
+        "source":  "https://oregonencyclopedia.org/articles/lewis_and_clark_expedition",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-047",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year did Mary Wollstonecraft publish A Vindication of the Rights of Woman?",
+        "options":  [
+                        "1792",
+                        "1692",
+                        "1848",
+                        "1920"
+                    ],
+        "answer":  0,
+        "explanation":  "It followed her Rights of Men from 1790.",
+        "source":  "https://learninglink.oup.com/access/content/garner-2ce-student-resources/key-thinkers-mary-wollstonecraft",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "k34-048",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which famous novel did Wollstonecraft\u0027s daughter Mary Shelley write?",
+        "options":  [
+                        "Frankenstein",
+                        "Dracula",
+                        "Jane Eyre",
+                        "Emma"
+                    ],
+        "answer":  0,
+        "explanation":  "Her mother died shortly after her birth.",
+        "source":  "https://libguides.library.nd.edu/wollstonecraft/whoismarywollstonecraft",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Psycho?",
+        "options":  [
+                        "Alfred Hitchcock",
+                        "Orson Welles",
+                        "Stanley Kubrick",
+                        "Billy Wilder"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1960.",
+        "source":  "https://www.ebsco.com/research-starters/history/psycho-film",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which instruments does Bernard Herrmann\u0027s Psycho score use?",
+        "options":  [
+                        "Only strings",
+                        "Only brass",
+                        "A full rock band",
+                        "Only piano"
+                    ],
+        "answer":  0,
+        "explanation":  "The shrieking shower sound is from violins.",
+        "source":  "https://www.mentalfloss.com/entertainment/movies/14-crazy-facts-about-psycho",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-003",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Hannibal Lecter in The Silence of the Lambs?",
+        "options":  [
+                        "Anthony Hopkins",
+                        "Anthony Perkins",
+                        "Jack Nicholson",
+                        "Gary Oldman"
+                    ],
+        "answer":  0,
+        "explanation":  "He won Best Actor.",
+        "source":  "https://www.oscars.org/oscars/ceremonies/1992/memorable-moments",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-004",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many of the Big Five Oscar categories did The Silence of the Lambs win?",
+        "options":  [
+                        "All five",
+                        "Three",
+                        "One",
+                        "None"
+                    ],
+        "answer":  0,
+        "explanation":  "Picture, Director, Actor, Actress and Adapted Screenplay.",
+        "source":  "https://www.theringer.com/oscars/2022/3/23/22991780/silence-of-the-lambs-oscars-sweep-academy-awards-big-five",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "What prize did Hana-bi win at the 1997 Venice Film Festival?",
+        "options":  [
+                        "The Golden Lion",
+                        "The Silver Bear",
+                        "The Palme d\u0027Or",
+                        "The Golden Bear"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the 54th festival.",
+        "source":  "https://en.wikipedia.org/wiki/Hana-bi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What event led Takeshi Kitano to take up painting?",
+        "options":  [
+                        "A 1994 motorcycle accident",
+                        "A film school course",
+                        "A prison stay",
+                        "A move to Paris"
+                    ],
+        "answer":  0,
+        "explanation":  "The paintings in Hana-bi are his own.",
+        "source":  "https://www.sensesofcinema.com/2000/takeshi-kitano/hanabi/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-007",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who directed Paprika?",
+        "options":  [
+                        "Satoshi Kon",
+                        "Hayao Miyazaki",
+                        "Mamoru Oshii",
+                        "Katsuhiro Otomo"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2006.",
+        "source":  "https://en.wikipedia.com/wiki/Paprika_(anime)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-008",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Whose 1993 novel is Paprika based on?",
+        "options":  [
+                        "Yasutaka Tsutsui",
+                        "Haruki Murakami",
+                        "Natsume Soseki",
+                        "Yukio Mishima"
+                    ],
+        "answer":  0,
+        "explanation":  "Kon added a divided-self theme not found in the book.",
+        "source":  "https://sf-encyclopedia.com/entry/paprika",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-009",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which writer created Downton Abbey?",
+        "options":  [
+                        "Julian Fellowes",
+                        "Richard Curtis",
+                        "Russell T Davies",
+                        "Steven Moffat"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran on ITV from 2010 to 2015.",
+        "source":  "https://en.wikipedia.com/wiki/Downton_Abbey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-010",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which real country house is the main filming location of Downton Abbey?",
+        "options":  [
+                        "Highclere Castle",
+                        "Blenheim Palace",
+                        "Chatsworth House",
+                        "Windsor Castle"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Hampshire.",
+        "source":  "https://www.mentalfloss.com/article/73164/15-proper-facts-about-downton-abbey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed The Iron Giant?",
+        "options":  [
+                        "Brad Bird",
+                        "John Lasseter",
+                        "Pete Docter",
+                        "Henry Selick"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first feature.",
+        "source":  "https://www.tcm.com/articles/148012/the-iron-giant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which poet wrote the 1968 book The Iron Man that the film is based on?",
+        "options":  [
+                        "Ted Hughes",
+                        "Seamus Heaney",
+                        "Philip Larkin",
+                        "W. H. Auden"
+                    ],
+        "answer":  0,
+        "explanation":  "Vin Diesel voices the Giant.",
+        "source":  "https://www.mentalfloss.com/entertainment/movies/10-towering-facts-about-iron-giant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-013",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which company made Street Fighter II?",
+        "options":  [
+                        "Capcom",
+                        "Nintendo",
+                        "Sega",
+                        "Namco"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1991.",
+        "source":  "https://en.wikipedia.org/wiki/Street_Fighter_II",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-014",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "According to a 2002 interview, how was the Street Fighter II combo system found?",
+        "options":  [
+                        "By accident, as a glitch during playtesting",
+                        "By a design contest",
+                        "By copying a rival game",
+                        "By a player in a tournament"
+                    ],
+        "answer":  0,
+        "explanation":  "The producer Noritaka Funamizu described this.",
+        "source":  "https://gameinformer.com/feature/2022/12/27/returning-to-round-one-the-history-of-street-fighter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-015",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which company made Pac-Man?",
+        "options":  [
+                        "Namco",
+                        "Atari",
+                        "Konami",
+                        "Taito"
+                    ],
+        "answer":  0,
+        "explanation":  "It debuted in Tokyo in May 1980.",
+        "source":  "https://blog.sciencemuseum.org.uk/pac-man-turns-40",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-016",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What is the designer said to have based Pac-Man\u0027s shape on?",
+        "options":  [
+                        "A pizza with a slice missing",
+                        "A cookie",
+                        "A pie chart",
+                        "A clock face"
+                    ],
+        "answer":  0,
+        "explanation":  "Toru Iwatani led the project.",
+        "source":  "https://www.mentalfloss.com/fun/video-games/10-fast-facts-about-pac-man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-017",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who created Dungeons and Dragons, with Dave Arneson?",
+        "options":  [
+                        "Gary Gygax",
+                        "J. R. R. Tolkien",
+                        "Sid Meier",
+                        "Will Wright"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1974.",
+        "source":  "https://www.smithsonianmag.com/history/14-fun-facts-about-dungeons-dragons-180981905/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-018",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is the player who describes the world in D\u0026D called?",
+        "options":  [
+                        "The Dungeon Master",
+                        "The Game Warden",
+                        "The Narrator Lord",
+                        "The Quest Giver"
+                    ],
+        "answer":  0,
+        "explanation":  "Other players act as heroes.",
+        "source":  "https://www.history.com/articles/dungeons-and-dragons-1980s-craze-controversy-explained",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who patented The Landlord\u0027s Game in 1904, the forerunner of Monopoly?",
+        "options":  [
+                        "Elizabeth Magie",
+                        "Charles Darrow",
+                        "George Parker",
+                        "Ralph Anspach"
+                    ],
+        "answer":  0,
+        "explanation":  "She wanted to show how rents enrich landlords.",
+        "source":  "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which company bought Magie\u0027s rights in the 1930s and published Monopoly?",
+        "options":  [
+                        "Parker Brothers",
+                        "Milton Bradley",
+                        "Mattel",
+                        "Waddingtons"
+                    ],
+        "answer":  0,
+        "explanation":  "The price is reported as 500 dollars.",
+        "source":  "https://www.npr.org/2022/06/29/1108728257/do-not-pass-go",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Brave New World?",
+        "options":  [
+                        "Aldous Huxley",
+                        "George Orwell",
+                        "Ray Bradbury",
+                        "H. G. Wells"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often compared with Nineteen Eighty-Four.",
+        "source":  "https://lithub.com/whose-nightmare-are-we-living-in-orwells-or-huxleys",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which media critic argued in Amusing Ourselves to Death that Huxley\u0027s vision was the more accurate?",
+        "options":  [
+                        "Neil Postman",
+                        "Marshall McLuhan",
+                        "Noam Chomsky",
+                        "Susan Sontag"
+                    ],
+        "answer":  0,
+        "explanation":  "He contrasted control by pain with control by pleasure.",
+        "source":  "https://cs.brown.edu/people/sk/Personal/Books/Postman-Amusing-Ourselves-Death/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-023",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Gitanjali?",
+        "options":  [
+                        "Rabindranath Tagore",
+                        "Mahatma Gandhi",
+                        "Kalidasa",
+                        "Premchand"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the 1913 Nobel Prize in Literature.",
+        "source":  "https://www.nobelprize.org/prizes/literature/1913/summary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-024",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which Irish poet wrote the introduction to the English Gitanjali?",
+        "options":  [
+                        "W. B. Yeats",
+                        "Seamus Heaney",
+                        "James Joyce",
+                        "Oscar Wilde"
+                    ],
+        "answer":  0,
+        "explanation":  "Tagore was the first non-European Nobel laureate in literature.",
+        "source":  "https://en.wikipedia.com/wiki/Gitanjali",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-025",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Siddhartha?",
+        "options":  [
+                        "Hermann Hesse",
+                        "Thomas Mann",
+                        "Franz Kafka",
+                        "Stefan Zweig"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first published in 1922.",
+        "source":  "https://www.nobelprize.org/prizes/literature/1946/hesse/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-026",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In which year did Hermann Hesse win the Nobel Prize in Literature?",
+        "options":  [
+                        "1946",
+                        "1922",
+                        "1968",
+                        "1913"
+                    ],
+        "answer":  0,
+        "explanation":  "The prize cited his classical humanitarian ideals.",
+        "source":  "https://www.nobelprize.org/prizes/literature/1946/summary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-027",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created Sailor Moon?",
+        "options":  [
+                        "Naoko Takeuchi",
+                        "Rumiko Takahashi",
+                        "Osamu Tezuka",
+                        "Akira Toriyama"
+                    ],
+        "answer":  0,
+        "explanation":  "The manga ran in Nakayoshi.",
+        "source":  "https://en.wikipedia.org/wiki/Sailor_Moon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-028",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which studio produced the original Sailor Moon anime?",
+        "options":  [
+                        "Toei Animation",
+                        "Studio Ghibli",
+                        "Madhouse",
+                        "Gainax"
+                    ],
+        "answer":  0,
+        "explanation":  "It aired from March 1992 to February 1997.",
+        "source":  "https://www.wikiwand.com/en/articles/Sailor_Moon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-029",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which artist released Songs in the Key of Life?",
+        "options":  [
+                        "Stevie Wonder",
+                        "Marvin Gaye",
+                        "Prince",
+                        "Michael Jackson"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out on 28 September 1976.",
+        "source":  "https://en.wikipedia.org/wiki/Songs_in_the_Key_of_Life",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-030",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "What did Songs in the Key of Life win at the 1977 Grammys?",
+        "options":  [
+                        "Album of the Year",
+                        "Record of the Year only",
+                        "Best Rock Album",
+                        "Nothing"
+                    ],
+        "answer":  0,
+        "explanation":  "It also reached number one on the Billboard 200.",
+        "source":  "https://www.grammy.com/awards/categories/album-of-the-year/1977/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-031",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which label released Marvin Gaye\u0027s What\u0027s Going On in 1971?",
+        "options":  [
+                        "Tamla, a Motown label",
+                        "Atlantic",
+                        "Stax",
+                        "Columbia"
+                    ],
+        "answer":  0,
+        "explanation":  "Berry Gordy was initially skeptical.",
+        "source":  "https://classic.motown.com/story/marvin-gaye-whats-going-on/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-032",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "What war did What\u0027s Going On respond to?",
+        "options":  [
+                        "The Vietnam War",
+                        "The Korean War",
+                        "The Gulf War",
+                        "World War II"
+                    ],
+        "answer":  0,
+        "explanation":  "It also dealt with poverty and drug use.",
+        "source":  "https://www.history.com/this-day-in-history/january-20/marvin-gaye-whats-going-on-released",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-033",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which country was Cesaria Evora from?",
+        "options":  [
+                        "Cape Verde",
+                        "Brazil",
+                        "Portugal",
+                        "Angola"
+                    ],
+        "answer":  0,
+        "explanation":  "She was born in Mindelo.",
+        "source":  "https://www.npr.org/sections/therecord/2011/12/17/143893835/ces-ria-vora-grammy-winning-cape-verdean-singer-has-died",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-034",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Which genre of Cape Verdean music is Evora known for?",
+        "options":  [
+                        "Morna",
+                        "Fado",
+                        "Samba",
+                        "Rumba"
+                    ],
+        "answer":  0,
+        "explanation":  "It is sung in Creole.",
+        "source":  "https://www.wikipedia.org/wiki/Cesaria_Evora",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-035",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "In which city did Umm Kulthum die in 1975?",
+        "options":  [
+                        "Cairo",
+                        "Beirut",
+                        "Baghdad",
+                        "Damascus"
+                    ],
+        "answer":  0,
+        "explanation":  "Millions attended her funeral.",
+        "source":  "https://ebsco.com/research-starters/biography/umm-kulthum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-036",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "What nickname was Umm Kulthum known by?",
+        "options":  [
+                        "Star of the East",
+                        "Queen of Soul",
+                        "Lady of the Nile Delta",
+                        "Voice of Beirut"
+                    ],
+        "answer":  0,
+        "explanation":  "She dominated Arab music for decades.",
+        "source":  "https://www.middleeasteye.net/discover/egypt-umm-kulthum-arab-diva-star-of-the-east",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-037",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Which comedian starred in the 1979 film Live in Concert, shot in Long Beach?",
+        "options":  [
+                        "Richard Pryor",
+                        "Eddie Murphy",
+                        "George Carlin",
+                        "Robin Williams"
+                    ],
+        "answer":  0,
+        "explanation":  "Pauline Kael praised it highly.",
+        "source":  "https://wikipedia.com/wiki/Richard_Pryor:_Live_in_Concert",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-038",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In 1998, Pryor became the first winner of which Kennedy Center prize?",
+        "options":  [
+                        "The Mark Twain Prize for American Humor",
+                        "The Pulitzer Prize",
+                        "The Peabody Award",
+                        "The Tony Award"
+                    ],
+        "answer":  0,
+        "explanation":  "He also received a Grammy Lifetime Achievement Award in 2006.",
+        "source":  "https://www.kennedy-center.org/artists/p/po-pz/richard-pryor/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-039",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What is the heroine of the 1996 game Tomb Raider called?",
+        "options":  [
+                        "Lara Croft",
+                        "Samus Aran",
+                        "Jill Valentine",
+                        "Chun-Li"
+                    ],
+        "answer":  0,
+        "explanation":  "The game was developed by Core Design.",
+        "source":  "https://www.wikipedia.org/wiki/Tomb_Raider_1",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-040",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which designer created the concept of Tomb Raider?",
+        "options":  [
+                        "Toby Gard",
+                        "Shigeru Miyamoto",
+                        "Will Wright",
+                        "Peter Molyneux"
+                    ],
+        "answer":  0,
+        "explanation":  "He left Core Design after finishing the game.",
+        "source":  "https://pcgamer.com/the-history-of-tomb-raider",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-041",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which console was Halo: Combat Evolved a launch title for?",
+        "options":  [
+                        "The original Xbox",
+                        "The PlayStation 2",
+                        "The GameCube",
+                        "The Dreamcast"
+                    ],
+        "answer":  0,
+        "explanation":  "It launched on 15 November 2001.",
+        "source":  "https://www.wikipedia.org/wiki/Halo_1",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-042",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which studio developed Halo: Combat Evolved?",
+        "options":  [
+                        "Bungie",
+                        "id Software",
+                        "Valve",
+                        "Epic Games"
+                    ],
+        "answer":  0,
+        "explanation":  "Microsoft acquired it in June 2000.",
+        "source":  "https://www.gamesradar.com/halo-combat-evolved/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-043",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who drew and wrote the basketball manga Slam Dunk?",
+        "options":  [
+                        "Takehiko Inoue",
+                        "Eiichiro Oda",
+                        "Masashi Kishimoto",
+                        "Tite Kubo"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran in Weekly Shonen Jump.",
+        "source":  "https://en.wikipedia.org/wiki/Slam_Dunk_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-044",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is the name of the main character of Slam Dunk?",
+        "options":  [
+                        "Hanamichi Sakuragi",
+                        "Monkey D. Luffy",
+                        "Light Yagami",
+                        "Naruto Uzumaki"
+                    ],
+        "answer":  0,
+        "explanation":  "He joins the Shohoku team to impress Haruko.",
+        "source":  "https://www.ebsco.com/research-starters/literature-and-writing/slam-dunk-manga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-045",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Rebecca?",
+        "options":  [
+                        "Daphne du Maurier",
+                        "Agatha Christie",
+                        "Charlotte Bronte",
+                        "Virginia Woolf"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1938.",
+        "source":  "https://www.wikipedia.org/wiki/Rebecca_(1940_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-046",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Rebecca won which Oscar in 1941, the only one of its kind for a Hitchcock film?",
+        "options":  [
+                        "Best Picture",
+                        "Best Director",
+                        "Best Actress",
+                        "Best Original Score"
+                    ],
+        "answer":  0,
+        "explanation":  "It also won Best Cinematography.",
+        "source":  "https://www.tcm.com/articles/191139/critics-corner-rebecca",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-047",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who is the narrator of The Catcher in the Rye?",
+        "options":  [
+                        "Holden Caulfield",
+                        "Jay Gatsby",
+                        "Nick Carraway",
+                        "Huck Finn"
+                    ],
+        "answer":  0,
+        "explanation":  "He is sixteen years old.",
+        "source":  "https://www.mentalfloss.com/article/64836/13-things-you-might-not-know-about-catcher-rye",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
+    },
+    {
+        "id":  "e34-048",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which year was The Catcher in the Rye published?",
+        "options":  [
+                        "1951",
+                        "1925",
+                        "1969",
+                        "1939"
+                    ],
+        "answer":  0,
+        "explanation":  "It quickly reached the best-seller list.",
+        "source":  "https://firstamendment.mtsu.edu/article/the-catcher-in-the-rye/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  34
     }
 ]
