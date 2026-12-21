@@ -474,5 +474,143 @@
                          "Search for videos that recreate the Kuleshov experiment with different images, then decide how you read the face."
                      ],
         "ask":  "Find a still of a neutral face and take turns suggesting a sentence or image that comes before it. How much does each one change what you see?"
+    },
+    {
+        "id":  "top-022",
+        "title":  "Ada Lovelace and the first computer program",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "In 1843, a mathematician wrote instructions for a machine that did not yet exist, and imagined what it might become.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Ada Lovelace was born Augusta Ada Byron in 1815, the only legitimate child of the poet Lord Byron. Her parents separated soon after her birth, and Byron left England and never saw her again. Her mother, Annabella Milbanke, was determined that Ada should be raised on mathematics and logic rather than poetry, and she received an unusually serious scientific education for a young woman of her time.",
+                     "In her teens she met Charles Babbage, a mathematician and inventor, who was working on an extraordinary machine. His earlier project, the Difference Engine, was a mechanical calculator for producing tables of numbers. His new design, the **Analytical Engine**, was far more ambitious. It was to be programmable, with a store for numbers, a part that did the arithmetic, and instructions fed in on punched cards, an idea borrowed from the looms that wove patterned silk. The Analytical Engine was never built in Babbage\u0027s lifetime. But the design describes, in mechanical form, many of the features of a modern computer.",
+                     "In 1842, an Italian engineer named Luigi Menabrea published a description of the Engine in French. Lovelace was asked to translate it into English. She did, and then she added her own notes, which ended up about three times as long as the article itself. They were published in 1843 and signed only with her initials, A.A.L.",
+                     "The most famous of these is **Note G**. It sets out, step by step, how the Engine could calculate a sequence called the Bernoulli numbers, laying out the operations, the order they are done in and how the results are stored. Many people call it the first computer program. That claim is popular, and it is also disputed. Historians point out that Babbage himself had written sample programs for the Engine before then, and that he helped Lovelace with the mathematics. Others describe Note G as more like a detailed trace of what the machine would do than a program in the modern sense. It also seems to have contained a couple of errors, though nobody could ever run it to find out, since the machine did not exist. A fair summary is that she wrote the first *published* program for a general-purpose computer, and that the full credit is shared.",
+                     "What is more distinctive about Lovelace is what she imagined. Babbage saw the Engine mainly as a calculator. In her notes she suggested that, because it worked on symbols according to rules, it could in principle work on anything that could be expressed in symbols, not only numbers. She wrote that it might, for example, compose elaborate pieces of music if the rules of harmony could be expressed in its language. In the 1840s, that was an extraordinary leap.",
+                     "She was also careful about the limits. She wrote that the Engine had no pretensions to originate anything, and could only do whatever we know how to order it to perform. A century later, Alan Turing discussed this under the name \"Lady Lovelace\u0027s objection\" when he asked whether machines could think. The question is still alive in debates about artificial intelligence: can a machine ever do something that its makers did not specifically tell it to do?",
+                     "Lovelace died in 1852, aged thirty-six, of cancer. Her notes were largely forgotten until the 1950s, when interest in the early history of computing revived. In the 1980s, the US Department of Defense named a programming language Ada in her honour, and she is remembered each October on Ada Lovelace Day, which celebrates women in science and technology.",
+                     "Like many famous figures, she has been both under-credited and over-credited. It is best to enjoy the real story: a gifted mathematician, a brilliant collaborator, and an imagination that jumped a hundred years ahead."
+                 ],
+        "pointers":  [
+                         "Two Bit History has a long, careful article on Note G that explains what the program actually does and where the myths come from.",
+                         "Look up Lovelace\u0027s original notes, which are digitised online, and find the passage about music."
+                     ],
+        "ask":  "Lovelace said machines can only do what we know how to order them to do. Do you think that is still true of today\u0027s computers? What would convince you otherwise?"
+    },
+    {
+        "id":  "top-023",
+        "title":  "The Tunguska event: the explosion with no crater",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "In 1908, something flattened a forest the size of a large city, and left almost no trace of itself.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "On the morning of 30 June 1908, in a remote part of central Siberia near the Podkamennaya Tunguska River, there was an enormous explosion in the sky. Witnesses many miles away described a bright fireball, a deafening roar and a blast of hot wind. Seismic instruments across Europe recorded the shock, and for some nights afterwards, reports describe unusually bright skies over parts of Europe and Russia. The area was so remote and sparsely populated that nobody seems to have been killed, as far as the evidence shows, and scientists did not reach the site for almost two decades.",
+                     "The expedition that finally did was led by the Russian mineralogist Leonid Kulik. He made a first attempt in 1921 but was beaten back by the Siberian wilderness, and his team arrived in 1927. What they found was astonishing. Trees had been knocked flat over an area of roughly 2,150 square kilometres, bigger than a major city, lying in a radial pattern, like the spokes of a wheel, all pointing away from a central spot. Near the centre, a few trees were left standing, stripped of their branches, like telegraph poles.",
+                     "Kulik had expected to find a huge crater, and the remains of a giant meteorite. He found neither. In several expeditions over the following years, he never discovered a crater or substantial meteorite fragments, and the mystery deepened.",
+                     "The explanation that most scientists now favour is an **airburst**. A rocky object, probably an asteroid some tens of metres across, entered the atmosphere at tremendous speed. Under the heat and pressure, it broke apart and exploded several kilometres above the ground, so that it released its energy in the air rather than hitting the surface. The blast wave flattened the trees below, but there was no crater, because there was no impact. Estimates of the explosion\u0027s energy vary, but they are generally in the range of a few megatons or more, hundreds of times the energy of the Hiroshima bomb.",
+                     "A close modern parallel is the Chelyabinsk meteor of February 2013, which exploded over Russia with a fraction of Tunguska\u0027s energy and shattered windows across a city, injuring more than a thousand people, mostly with flying glass. It was captured on countless dashboard cameras. Seeing it, scientists could compare the real event with their models of what happens when a rock explodes in the sky.",
+                     "There is still some argument about the object\u0027s nature. A small comet, made largely of ice, would also explode in the air and leave little behind, and some researchers have favoured it. Others have searched for microscopic fragments in the resin of trees from the area. Some researchers have proposed that Lake Cheko, a small lake near the site, is a crater from the event, but others dispute this, and the majority view remains that Tunguska was most likely an asteroid-type body.",
+                     "There are also, inevitably, wilder theories, from antimatter to black holes to alien spacecraft, none of which has any good evidence behind it. They tend to appear whenever a dramatic event leaves incomplete clues. The ordinary explanation is the one that fits the evidence best.",
+                     "The lesson of Tunguska is a sober one. Objects of this size hit the Earth every few centuries on average, and most hit the ocean or empty land. Had the same explosion happened at a different time, the Earth\u0027s rotation could in principle have put it over a major city. That is why astronomers now survey the sky for near-Earth asteroids, and why space agencies have tested ways to deflect them. It is one of the few natural disasters we might one day learn how to prevent."
+                 ],
+        "pointers":  [
+                         "The American Physical Society\u0027s page for 30 June 1908 has a short, clear account.",
+                         "Search for videos of the Chelyabinsk meteor, and compare the fireball and the delayed blast to the witness accounts from Tunguska."
+                     ],
+        "ask":  "If scientists told us a dangerous asteroid would hit in ten years, how do you think the world would respond? What would you do?"
+    },
+    {
+        "id":  "top-024",
+        "title":  "Mansa Musa and the pilgrimage that shook Cairo",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "A West African king travels to Mecca with so much gold that, we are told, he shook an economy.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "In the early 14th century, the empire of Mali dominated much of West Africa. It lay across the upper Niger River and controlled rich trade in gold, which came from mines to its south, and salt, which came from the Sahara in the north. Its ruler from about 1312 was Mansa Musa, whose title, *mansa*, means roughly \"king\" or \"emperor\".",
+                     "Musa is remembered for one journey. In 1324, as a devout Muslim, he set out on the **hajj**, the pilgrimage to Mecca, travelling by way of Cairo. It was a journey of thousands of kilometres across the desert. Accounts describe a vast caravan, with thousands of attendants and servants, and camels laden with gold. One modern article puts the numbers at some 8,000 courtiers, 12,000 servants and 100 camel loads of gold, though these figures come from medieval writers, and their exactness is uncertain.",
+                     "What we know comes mainly from Arabic writers of the time, because the people of Mali left few written records of their own on this subject. The most important is al-Umari, an official and scholar who was in Cairo about a dozen years later and talked to people who remembered the visit. He described the king as generous to the point of extravagance, giving away so much gold that he was said to have flooded Cairo with it.",
+                     "The most famous consequence is the claim that Musa\u0027s spending caused the price of gold to drop. Sources say the value of gold in Egypt fell and stayed depressed for years, though they disagree about how far and for how long. Some modern accounts give specific numbers, such as a drop of about twenty per cent in the value of the gold dinar, but these figures come from later retellings. The essential point is likely true: that a huge influx of gold, spent or given away in a single city, made gold temporarily less valuable there.",
+                     "Musa also had a lasting cultural influence. On his return journey, he is said to have brought back scholars, among them the poet and architect Abu Ishaq al-Sahili, and he sponsored the building of mosques, including the great mosque of Djinguereber in Timbuktu, and a grand audience hall. Over the following generations, Timbuktu grew into a famous centre of trade and Islamic learning, with libraries of manuscripts that survive to this day.",
+                     "Europe noticed, too. In the Catalan Atlas, a map made in Majorca in about 1375, a crowned African ruler, identified as the lord of the Negroes of Guinea, sits holding a large gold nugget. It is generally taken to be Mansa Musa, and it shows how far his fame had spread.",
+                     "You will often read that he was the richest person who ever lived. That is a popular claim, and it is impossible to test. We have no accounts, no balance sheets and no common measure to compare a medieval king\u0027s wealth with a modern fortune. Historians tend to say instead that he was among the wealthiest rulers of his time, and that his empire was one of the great powers of the medieval world.",
+                     "What is certain is that the story corrects a common picture. Many people in Europe and North America learn little about pre-colonial Africa. Mali in the 1300s was a large, organised, literate and well-connected state, and its ruler was known from Cairo to the Mediterranean."
+                 ],
+        "pointers":  [
+                         "The Northwestern University magazine feature, \"A Golden Age King: Mansa Musa\u0027s Reign\", is a readable account.",
+                         "Search for the Catalan Atlas of 1375 and find the figure holding a gold nugget."
+                     ],
+        "ask":  "If you suddenly came into a huge amount of gold, what would you spend it on, and what might go wrong? Why do you think Musa gave so much of it away?"
+    },
+    {
+        "id":  "top-025",
+        "title":  "The Mpemba effect: can hot water freeze faster than cold?",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "A Tanzanian schoolboy noticed something odd in an ice-cream mix, and physicists have been arguing ever since.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "Here is a claim that sounds like nonsense. Take two identical containers of water, one hot and one cold, and put both in a freezer. Under certain conditions, the hot one may freeze first. This is called the **Mpemba effect**, and it is one of the odd little puzzles of physics that refuses to go away.",
+                     "It is named after Erasto Mpemba, a schoolboy in Tanganyika, now Tanzania. In 1963, in a cookery class at Magamba Secondary School, he was making ice cream. The standard method was to boil the milk, let it cool, add sugar and then freeze it. Short of space in the freezer, and in a hurry, he put in his mixture while it was still hot. To his surprise, it froze before his classmates\u0027 cooler mixtures did. His teacher and classmates laughed at him. But Mpemba was persistent, and when a visiting physicist, Denis Osborne, gave a talk at the school, he asked about it. Osborne tested the question, and the two later published a paper on it in 1969.",
+                     "Versions of the observation are much older. Aristotle, Francis Bacon and René Descartes are all sometimes cited as having remarked that water that had been previously heated seemed to freeze faster. The idea that hot water freezes faster has also long been a piece of folk wisdom.",
+                     "Why might it happen? Several explanations have been proposed. Hot water evaporates faster, so the container may lose mass, leaving less water to freeze. Hot water sets up convection currents that could change how heat leaves the container. Cold water contains more dissolved gases, which could change how it freezes, and the frost forming on the freezer shelf could insulate or conduct heat differently. Supercooling, where water stays liquid below its freezing point until something triggers it to freeze, adds randomness. Each of these may matter in some setups. None has been accepted as the full answer.",
+                     "That brings us to the awkward fact: it is not clear the effect is real in the simple form people describe. In 2016, two researchers at Cambridge, Henry Burridge and Paul Linden, published a careful study titled \"Questioning the Mpemba effect: hot water does not cool more quickly than cold\". They measured cooling times carefully and found no evidence for it. They also noted that the claim is vague. It depends on where you measure the temperature, how you define freezing, the shape of the container, and whether the water is stirred. Small differences in these details can change the result.",
+                     "Other experiments suggest that, under some conditions, unstirred hot water can sometimes appear to freeze before cold water. But results are inconsistent, and different groups have not been able to reproduce them reliably. As one summary puts it, the effect appears often, but by no means always, in some circumstances.",
+                     "This is a useful case study in how science deals with a surprising claim. A good scientist does not simply declare it impossible or celebrate it as a mystery. Instead, they ask what exactly is being claimed, design careful controlled tests, and check whether the result holds when someone else repeats it. In this case, the honest answer for now is: perhaps, sometimes, depending on what you mean.",
+                     "The story also has a nice human side. A teenager\u0027s curiosity, and his refusal to be embarrassed out of a strange observation, kicked off decades of scientific investigation."
+                 ],
+        "pointers":  [
+                         "The Cambridge paper \"Questioning the Mpemba effect\" is open access and surprisingly readable.",
+                         "The London South Bank University water science site has a long page on the effect and the ideas proposed."
+                     ],
+        "ask":  "Try it at home with two identical mugs, one hot and one cold, in the freezer. Take turns checking. How careful would you have to be to trust your result?"
+    },
+    {
+        "id":  "top-026",
+        "title":  "Dunbar\u0027s number: how many friends can you really have?",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "A famous figure of 150 says we can only handle so many relationships, and some researchers think the figure is shakier than it sounds.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "You may have heard that humans can only maintain about 150 meaningful relationships. That figure is known as **Dunbar\u0027s number**, after the British anthropologist and evolutionary psychologist Robin Dunbar. It has been quoted in books, business strategy talks, and discussions of social media. It is a good story, and like many good stories, it is a bit more complicated than it seems.",
+                     "The idea came out of work Dunbar did in the early 1990s on primates. He noticed that species of monkeys and apes with larger brains, especially a larger neocortex, the outer part of the brain associated with complex thinking, as a proportion of the rest of the brain, tended to live in larger social groups. He proposed the **social brain hypothesis**: that the main pressure that made primate brains grow large was the demand of managing relationships. Keeping track of who is allied with whom, who owes you a favour and who can\u0027t be trusted is hard mental work.",
+                     "He then extended the line of the graph to humans. Given our relative neocortex size, it predicted a natural group size of about 150. He then looked for evidence in human societies, and said he found it: in the sizes of some hunter-gatherer groups, in village sizes recorded in historical documents, in military units and in the numbers of people to whom we send Christmas cards. Dunbar has also described layers: a few very close relationships, perhaps about five, then about fifteen, fifty, and a hundred and fifty, each layer larger and less intimate than the last.",
+                     "The number is catchy, and it is easy to see why. A hundred and fifty is about the size of a small village, a company in an army, or a modest wedding. It matches a common intuition that you can know a lot of people casually, but only a few well.",
+                     "But the science behind it has been challenged. The figure comes from extrapolating a line fitted to data for other primates out to humans, who sit far outside the range of the original data. Small changes in the statistical method can move the answer a long way. In 2021, two Swedish researchers, Patrik Lind and Patrik Lindenfors, re-ran the analysis with newer data and methods and found a very wide range of possible values, including some much larger and some much smaller than 150. They also argued that the method estimates a typical group size, not a maximum limit on friendships. Other studies of primates have given mixed results, and some researchers have suggested that brain size in primates is better explained by diet than by social life.",
+                     "Dunbar has disputed the critique, arguing that it uses flawed statistical methods, and that his number refers to people in whom we invest real emotional effort, not to the long tail of acquaintances. So there is a real scientific argument going on, and it is not settled.",
+                     "What can be said? Probably that the social brain hypothesis is an interesting and influential idea, still debated. The specific number of 150 should be treated as a rough rule of thumb, not as a law of nature. And it says little about modern life, where social media can show you hundreds of names but cannot add hours to your day. Time and attention are the real limits, and they affect everyone differently.",
+                     "It is a good reminder to be careful with numbers that sound too neat. When a precise figure is attached to something as messy as human friendship, it\u0027s worth asking where it came from."
+                 ],
+        "pointers":  [
+                         "The Conversation published two opposing articles in 2021: one by the critics, \"Why we dispute Dunbar\u0027s number\", and one by Dunbar himself, defending it.",
+                         "Dunbar\u0027s popular book *How Many Friends Does One Person Need?* sets out his own view."
+                     ],
+        "ask":  "Make a quick list of the people who you\u0027d call if you had very good news, then very bad news. How long is each list? Do you recognise Dunbar\u0027s layers in your own life?"
+    },
+    {
+        "id":  "top-027",
+        "title":  "Proto-Indo-European: the language no one wrote down",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "Hundreds of languages, from English to Hindi, descend from one ancestor, and linguists have rebuilt parts of it.",
+        "theme":  "k18",
+        "minutes":  4,
+        "body":  [
+                     "English, Spanish, Russian, Persian, Greek, Hindi and hundreds of other languages seem to have little in common. Yet linguists believe they all descend from a single ancestral language, spoken thousands of years ago, which nobody ever wrote down. It is called **Proto-Indo-European**, or PIE.",
+                     "How can we know a language we have no records of? The idea began to take shape in the 1700s. In 1786, the British judge and scholar Sir William Jones, then working in Calcutta, gave a famous lecture noting that Sanskrit, Greek and Latin had a stronger resemblance in their grammar and roots than could be put down to chance. He suggested they had a common source that might no longer exist. Historians have since pointed out that others had noticed similar things before him, and that Jones also wrongly included some unrelated languages in his list. But the lecture became a landmark.",
+                     "The key technique that followed is the **comparative method**. Linguists compare related languages and look for regular sound correspondences. For example, the word for \"father\" is *pater* in Latin and Greek, *pitar* in Sanskrit, and *father* in English. English has an f where Latin and Greek have a p. This is not a one-off. The same shift shows up systematically: Latin *pes* and English *foot*, Latin *piscis* and English *fish*. Once you notice such regular patterns, you can work backwards to a likely ancestor sound, and then to an ancestor word, which is marked with an asterisk to show it is a reconstruction and not an attested form. The reconstructed word for \"father\" is written ph₂tḗr, with an asterisk in front.",
+                     "By the late 1800s, scholars such as August Schleicher were reconstructing whole phrases. In 1868 Schleicher even wrote a short fable in reconstructed PIE, about a sheep and some horses. Later work revised many of his guesses, and modern versions of the fable look rather different, but it shows what the method aims at.",
+                     "The reconstructed vocabulary tells us something about the speakers. There are words for livestock such as cattle, sheep and horses, for wheels, axles and wagons, and for the cold. Researchers have used such evidence to argue about where and when PIE was spoken. The most widely accepted view places the speakers on the grasslands north of the Black and Caspian Seas, roughly between 4500 and 2500 BCE. Ancient DNA studies have supported this picture, showing that herders of the Yamnaya culture from that region spread widely across Europe and Asia in the Bronze Age.",
+                     "There is a rival theory. Some scholars, notably the archaeologist Colin Renfrew, have argued that the language spread much earlier, with the first farmers from Anatolia, in modern Turkey, around 8,000 years ago. The oldest written Indo-European languages are the Anatolian ones, such as Hittite, which appear to have split off early, and this keeps the question alive. Most linguists favour the steppe theory, but the debate has not entirely ended.",
+                     "Newer methods borrow from biology. Some researchers build family trees of languages using the same kind of statistical techniques used to trace the evolution of species, and use them to estimate when the branches split.",
+                     "The reconstructed PIE has no recordings, no inscriptions, and no speakers. It is a scholarly hypothesis, built from patterns in dozens of living and dead languages. But it is a very successful one: it predicts things nobody had known about, and it connects languages spoken from Ireland to India."
+                 ],
+        "pointers":  [
+                         "Search for \"The Sheep and the Horses\" to read Schleicher\u0027s fable and a modern version side by side.",
+                         "Wikipedia\u0027s article on the Proto-Indo-European language has a good list of reconstructed words, with their descendants in many languages."
+                     ],
+        "ask":  "Pick a common word, like \"mother\", \"three\" or \"night\", and compare it in all the languages you each know. Can you spot the family resemblance?"
     }
 ]

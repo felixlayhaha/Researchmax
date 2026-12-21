@@ -329,5 +329,102 @@
         "start":  "Start with the opening tracks and let the whole album play. Wenders\u0027s documentary is a good follow-up if you want to see the musicians.",
         "together":  "Put it on while cooking a meal together, and try a few dance steps in the kitchen. Nobody is watching.",
         "ask":  "If you could record an album with musicians you\u0027ve never met, from anywhere in the world, who would be in the band?"
+    },
+    {
+        "id":  "ent-pick-022",
+        "theme":  "e3",
+        "title":  "Yi Yi",
+        "medium":  "Film · Taiwan · 2000",
+        "hook":  "Three hours inside one ordinary Taipei family, and somehow it feels like a whole life.",
+        "body":  [
+                     "*Yi Yi* (the title means \"one, one\", and the English subtitle is *A One and a Two*) is a Taiwanese drama written and directed by Edward Yang. It follows a middle-class family in Taipei: a father, NJ, who runs a small computer company and is facing a difficult business decision; his wife, who is struggling after a crisis of her own; a teenage daughter experiencing her first love; and an eight-year-old son, Yang-Yang, who walks around with a camera, photographing the backs of people\u0027s heads because, he explains, nobody can see them.",
+                     "Nothing in the film is melodramatic. A wedding, a hospital bed, a school corridor, a business trip to Japan: these are the ordinary events of life, observed with patience and warmth. Yang uses long takes and reflections in windows, so that people are often seen through glass, a little apart from each other.",
+                     "It premiered at the Cannes Film Festival in 2000, where Yang won the award for Best Director, and it was in competition for the Palme d\u0027Or. It was Yang\u0027s last film. He was one of the major figures of the Taiwanese New Wave, alongside Hou Hsiao-hsien, and he died in 2007, aged 59. In 2002, Sight \u0026 Sound listed it among the ten greatest films of the previous 25 years.",
+                     "The film is long, at almost three hours, but it is easy to watch, and often funny. It is also a film about seeing: about what we look at, what we miss, and what we only notice in hindsight."
+                 ],
+        "start":  "Watch it in two sittings if you need to. Subtitles are essential, since the dialogue moves between Mandarin, Taiwanese Hokkien and a little English and Japanese.",
+        "together":  "Pay attention to Yang-Yang\u0027s photos. After the film, talk about what you would photograph to show someone what they cannot see.",
+        "ask":  "Which member of the family did you find yourself following most closely, and why?"
+    },
+    {
+        "id":  "ent-pick-023",
+        "theme":  "e10",
+        "title":  "Cowboy Bebop",
+        "medium":  "Anime series · Japan · 1998",
+        "hook":  "Bounty hunters in space, a jazz soundtrack, and the feeling of a story that is also about a goodbye.",
+        "body":  [
+                     "*Cowboy Bebop* is a Japanese animated series, directed by Shinichirō Watanabe and made by the studio Sunrise. It first aired in 1998 and has 26 episodes. It is set in the year 2071, when humans have colonised the solar system and a bounty-hunting trade has grown up to catch criminals. The crew of the spaceship *Bebop*, mainly the laid-back Spike Spiegel, the ex-policeman Jet Black, the con artist Faye Valentine and a very odd child called Ed, chase down targets, usually without much money and often without much luck.",
+                     "It is a series of single stories rather than one long plot. One episode might be a comedy about a bad seafood meal; another is a quiet western; another is a heist. Underneath this, Spike\u0027s past slowly catches up with him, and the show becomes darker and more personal.",
+                     "Its style is what people remember. The soundtrack, composed by Yoko Kanno and her band the Seatbelts, mixes jazz, blues and rock, and the music is as much a part of the show as the animation. There is plenty of action, but also silence, and a gentle melancholy.",
+                     "It reached a large audience outside Japan and is often named among the best anime of all time. In 2021, Netflix released a live-action version, with John Cho as Spike, which received mixed reviews. The 26 original episodes were also added to Netflix that year."
+                 ],
+        "start":  "Watch the original, with Japanese audio and subtitles or the English dub.",
+        "together":  "Make it a weekly ritual: one episode on a particular evening, with takeaway.",
+        "ask":  "Which episode would you show a friend first, and what does it say about what you like?"
+    },
+    {
+        "id":  "ent-pick-024",
+        "theme":  "e15",
+        "title":  "Pride and Prejudice",
+        "medium":  "Book · England · 1813",
+        "hook":  "The most famous first line in English comedy, and a love story where both people have to change their minds.",
+        "body":  [
+                     "*Pride and Prejudice* was published in January 1813, and the title page credited it only to \"the Author of *Sense and Sensibility*\". Jane Austen published all her novels anonymously during her lifetime. It follows Elizabeth Bennet, the second of five sisters in a family whose estate will pass to a distant cousin, which means the daughters need to marry well. When the wealthy Mr Bingley rents a nearby house, and brings with him his friend, the proud Mr Darcy, the neighbourhood is in a flutter.",
+                     "Elizabeth, who prides herself on judging character quickly, dislikes Darcy immediately, and he, to begin with, thinks little of her. Both are mistaken about the other, and about themselves. The pleasure of the book is in the dialogue, the irony, and in Austen\u0027s sharp comic portraits of a snobbish aunt, a ridiculous clergyman and a family with an embarrassing mother.",
+                     "Austen drafted an early version in the 1790s under the title *First Impressions*. A publisher declined it, and she revised it heavily years later. She changed the title, in part because another book had already used a similar one, and sold the rights to the publisher Thomas Egerton for £110. The first edition was probably around 1,500 copies in three volumes.",
+                     "It has never been out of print. It has been adapted for film and television many times and has inspired countless retellings. But the book itself is quicker, funnier and sharper than most adaptations suggest."
+                 ],
+        "start":  "Read the first chapter aloud. If the opening line makes you smile, you are already hooked. Free copies are available online, since the book is out of copyright.",
+        "together":  "Read a chapter each evening, taking turns to read aloud, and do the voices.",
+        "ask":  "Who changes more by the end of the book, Elizabeth or Darcy? Is that a fair trade?"
+    },
+    {
+        "id":  "ent-pick-025",
+        "theme":  "e14",
+        "title":  "Outer Wilds",
+        "medium":  "Video game · USA · 2019",
+        "hook":  "A solar system that explodes every twenty-two minutes, and a mystery you can only solve by exploring.",
+        "body":  [
+                     "*Outer Wilds* is an exploration game made by the studio Mobius Digital, directed by Alex Beachum and published by Annapurna Interactive in 2019. You play a new astronaut from a small, friendly alien species, setting off from your home planet, Timber Hearth, in a tiny, patched-up spaceship. The twist is that the Sun goes supernova after 22 minutes, destroying everything, and then the loop begins again. You wake up beside the same campfire, and you remember what you learned.",
+                     "That is the whole structure. There are no upgrades, no skill trees and no weapons. The only thing that changes from loop to loop is what you know. Each planet is a small, handcrafted world with its own physics: one is a pair of twin planets passing sand between them, one is a hollow world slowly crumbling toward a black hole, and one is a tangle of thorns. As you explore, you piece together the story of an ancient civilisation that vanished, and what the loop is for.",
+                     "It won the Seamus McNally Grand Prize at the Independent Games Festival and was highly praised by critics, and it is often listed among the best games of its decade.",
+                     "It is a gentle, curious, sometimes scary game, and it works best if you know as little as possible beforehand. It is also a good game for two, because nobody can hold all of its clues in their head alone."
+                 ],
+        "start":  "Play it as blind as you can. Avoid walkthroughs, and take notes in the ship\u0027s log. If you get stuck, wander somewhere new.",
+        "together":  "One person flies and the other keeps the notes. Swap after each loop.",
+        "ask":  "What is the most surprising thing you learned in a single loop? Would you want to relive a day, if you kept all your memories?"
+    },
+    {
+        "id":  "ent-pick-026",
+        "theme":  "e16",
+        "title":  "Things Fall Apart",
+        "medium":  "Book · Nigeria · 1958",
+        "hook":  "A great Nigerian novel about a proud man, a changing world and what happens when two ways of life collide.",
+        "body":  [
+                     "*Things Fall Apart* is a novel by the Nigerian writer Chinua Achebe, first published in 1958. It is set in the late 19th century, in the fictional Igbo village of Umuofia in what is now south-eastern Nigeria. Its hero, Okonkwo, is a wrestler and a farmer who has risen from poverty to become one of the village\u0027s most respected men. He is driven by fear of being seen as weak like his father, and that fear shapes both his greatest achievements and his worst mistakes.",
+                     "The first part of the book is a portrait of Igbo society before the arrival of the British: its customs, festivals, proverbs, courts and family life, shown as a complete world with its own logic and beauty, and also with its own cruelties. In the second part, missionaries and colonial officials arrive, and the community begins to split.",
+                     "Achebe has said that he wrote the book in part as a response to European novels about Africa that portrayed Africans as faceless or primitive. He wrote in English, but filled it with Igbo proverbs and rhythms. It was one of the first major African novels in English to be widely read around the world, and it is often called one of the most widely read books in modern African literature.",
+                     "Sales are reported at more than 20 million copies, and it has been translated into dozens of languages, with counts in the region of 50 to 60. It is also short, around 200 pages. It is sad, and it contains violence, but it is written with dry wit, and it never lectures."
+                 ],
+        "start":  "Begin with the first chapter. If you enjoy the proverbs, keep a list of favourites.",
+        "together":  "Read it aloud in turns. The sentences are plain and made for speaking.",
+        "ask":  "Okonkwo makes his own downfall partly out of fear. Can you think of times when a fear has pushed you or someone you know to act badly?"
+    },
+    {
+        "id":  "ent-pick-027",
+        "theme":  "e19",
+        "title":  "Getz/Gilberto",
+        "medium":  "Music · Brazil / USA · bossa nova · 1964",
+        "hook":  "The album that took a quiet Brazilian guitar style to the whole world, and made one song a global standard.",
+        "body":  [
+                     "*Getz/Gilberto* is a 1964 album that brought together the American saxophonist Stan Getz and the Brazilian singer and guitarist João Gilberto, with songs mostly written by the composer Antônio Carlos Jobim, who also plays piano on it. It was recorded in New York in March 1963, and released on the Verve label a year later.",
+                     "The music is **bossa nova**, a style that grew up in Rio de Janeiro in the late 1950s, mixing samba rhythms with cool jazz harmonies. It is gentle, intimate and a little melancholy, with a guitar that seems to whisper and a vocal that is almost spoken.",
+                     "The best-known track is \"The Girl from Ipanema\". On the recording, João Gilberto sings the first verse in Portuguese, and then his wife at the time, Astrud Gilberto, who had never recorded before, sings in English. Her light, unadorned voice made her an international star. She was not credited on the original release, and reportedly was paid a small fee.",
+                     "The album won the 1965 Grammy for Album of the Year, along with other Grammys, and it is often described as the album that popularised bossa nova around the world. It also won Record of the Year for \"The Girl from Ipanema\".",
+                     "Listening, you will hear how little is going on: a guitar, a bass, a soft drum brush and two voices. That is the secret. Very few records feel as relaxed, or as unhurried."
+                 ],
+        "start":  "Play it from the start, in order. It is under 40 minutes.",
+        "together":  "Put it on in the background of a slow Sunday, and see how long it takes for either of you to start humming along.",
+        "ask":  "Why do you think a very quiet record became a worldwide hit? What is the quietest music you love?"
     }
 ]
