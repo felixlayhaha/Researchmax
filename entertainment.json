@@ -2443,5 +2443,185 @@
         "start":  "Pick an episode on a topic that interests you, and listen with headphones on.",
         "together":  "Listen to the same episode on a long walk or drive, then tell each other the one fact that surprised you most.",
         "ask":  "What is the one thing that you wish someone would explain to you properly?"
+    },
+    {
+        "id":  "ent-pick-160",
+        "theme":  "e1",
+        "title":  "Chinatown",
+        "hook":  "A private eye in 1930s Los Angeles follows a small job into a conspiracy about water, land and power.",
+        "medium":  "Film · USA · 1974",
+        "body":  [
+                     "Chinatown was directed by Roman Polanski from a screenplay by Robert Towne, and stars Jack Nicholson as J. J. Gittes, a private investigator who specialises in discreet domestic cases, with Faye Dunaway as the woman who hires him. It is set in Los Angeles in the 1930s, in a city that is growing fast and is short of water. What begins as a routine job of following a husband turns into something much bigger, involving land, money and the control of a vital resource.",
+                     "It is regarded as one of the great American films of the 1970s, and a model of the neo-noir style, which takes the shadows and cynicism of the old detective films but adds a more bitter view of power. It received eleven Oscar nominations, and Towne won the award for Best Original Screenplay. Many writers admire its screenplay as a model of construction, in which every clue pays off. The ending, which is famously bleak, is said to have been Polanski\u0027s choice, and Towne is reported to have disliked it.",
+                     "The film is based loosely on the real water disputes that shaped Los Angeles in the early twentieth century, when the city arranged to bring water from the Owens Valley, far to the north. You do not need to know the history to follow it, but it adds to the feeling that the story is about how cities are built, and who profits. The title refers to a place in the story that stands for things that you cannot understand or fix."
+                 ],
+        "start":  "Watch it at the start of an evening, without checking your phone. The plot rewards close attention.",
+        "together":  "Afterwards, try to list every clue that you now see was planted early on. Which one did each of you notice first?",
+        "ask":  "Is a bleak ending more honest than a happy one, or just a different kind of convenience?"
+    },
+    {
+        "id":  "ent-pick-161",
+        "theme":  "e2",
+        "title":  "Come and See",
+        "hook":  "A Belarusian boy joins the partisans in 1943 and is dragged through the war, in one of the most harrowing films ever made.",
+        "medium":  "Film · Soviet Union (Belarus) · 1985",
+        "body":  [
+                     "Come and See was directed by Elem Klimov, from a script that he wrote with Ales Adamovich, who was himself a veteran of the partisans. It follows Flyora, a teenage boy in occupied Belarus, who digs up an old rifle and joins the resistance against the German occupiers. The film is based in part on the novel Khatyn and on Adamovich\u0027s collections of the testimonies of survivors. Thousands of Belarusian villages were destroyed in the war, and the film is an attempt to make the audience feel what that meant.",
+                     "Klimov is said to have fought for years against censorship before he was able to make the film in the way he wanted. It was shot on location, with non-professional actors, including the teenage Aleksei Kravchenko in the lead, who was around thirteen during the shoot. The camera stays very close to the faces, and the sound design is unsettling. It won the top prize at the Moscow International Film Festival in 1985, and it has been rated highly by critics ever since.",
+                     "This is not an easy film. It is a work of art that aims to convey the horror of war by showing its effect on one person, and it does not give the viewer a comfortable distance. It is best approached as a serious experience rather than as entertainment, and many viewers say that it stays with them for a long time."
+                 ],
+        "start":  "Choose a time when you have energy and do not need to feel light afterwards. It runs about two and a half hours.",
+        "together":  "Afterwards, take a walk and talk about what you noticed in the faces and the sounds, rather than the plot.",
+        "ask":  "What is the purpose of making art that is deliberately painful to watch?"
+    },
+    {
+        "id":  "ent-pick-162",
+        "theme":  "e3",
+        "title":  "Crouching Tiger, Hidden Dragon",
+        "hook":  "A swordsman, a thief and a legendary sword in a love story disguised as a martial arts adventure.",
+        "medium":  "Film · Taiwan, China, Hong Kong, USA · 2000",
+        "body":  [
+                     "Directed by Ang Lee, Crouching Tiger, Hidden Dragon is based on a novel by Wang Dulu, and is set in Qing dynasty China. It stars Chow Yun-fat and Michelle Yeoh as two veteran warriors who have long had feelings for each other without saying so, and Zhang Ziyi as a young aristocrat with an extraordinary talent for fighting and a desire for freedom. The plot is set off when a magnificent sword called Green Destiny is stolen.",
+                     "The film was a huge international success, and became one of the most successful foreign-language films ever released in the United States. It was nominated for ten Academy Awards, and won four, including Best Foreign Language Film, as well as cinematography, art direction and original score. The fights, which were choreographed by Yuen Woo-ping, use wire work to show characters running across rooftops and treetops, and they work more as dance than as violence.",
+                     "Ang Lee has said that he wanted to make a film that combined his love of the martial arts films that he grew up with and his interest in the emotions that people cannot express. Many viewers find that the quiet scenes are as gripping as the fights. It is a good introduction to a genre called wuxia, which has a long tradition in Chinese literature and cinema."
+                 ],
+        "start":  "Watch it in the original Mandarin with subtitles. The performances and the rhythm of the language are part of the film.",
+        "together":  "Pick your favourite fight and say why, then pick your favourite quiet scene.",
+        "ask":  "Can a film be a love story and an action film at the same time, and what does each gain from the other?"
+    },
+    {
+        "id":  "ent-pick-163",
+        "theme":  "e4",
+        "title":  "Mughal-e-Azam",
+        "hook":  "The most lavish film in Indian history tells of a prince, a courtesan and an emperor who must choose between love and power.",
+        "medium":  "Film · India · 1960",
+        "body":  [
+                     "Mughal-e-Azam was directed by K. Asif, and took many years to make. It tells the story of Prince Salim, the son of the Mughal emperor Akbar, who falls in love with a court dancer named Anarkali. Akbar, who is played by Prithviraj Kapoor, is unable to accept a relationship between his son and a woman of her station, and the conflict between father and son becomes a conflict between love and duty. Dilip Kumar plays Salim, and Madhubala plays Anarkali.",
+                     "The film was famous for its scale. It cost more than any Indian film before it, and it has some of the most celebrated sets and songs in Indian cinema, including a sequence in the Sheesh Mahal, the palace of mirrors, which was built in a way that was unusual at the time. The story of Anarkali is a popular legend rather than established history, which allows the filmmakers to treat it as romance rather than fact.",
+                     "In 2004, the film was digitally colourised and re-released in cinemas, the first black-and-white Hindi film to be treated in that way. You can watch either version, and it is interesting to compare. The film is considered a landmark of Hindi cinema, and its dialogues, music and performances are still discussed today."
+                 ],
+        "start":  "Find a version with good subtitles and settle in. It is a long film, with an intermission in the original format.",
+        "together":  "Decide which character you sympathise with most, Akbar, Salim or Anarkali, and see if you agree.",
+        "ask":  "When a ruler has to choose between a family member and the state, which should come first?"
+    },
+    {
+        "id":  "ent-pick-164",
+        "theme":  "e5",
+        "title":  "Close-Up",
+        "hook":  "A man pretends to be a famous film director, and a real trial and real people become a film that blurs fact and fiction.",
+        "medium":  "Film · Iran · 1990",
+        "body":  [
+                     "Close-Up was directed by Abbas Kiarostami, one of the most admired figures of Iranian cinema. It is based on a real case in Tehran. A man named Hossein Sabzian, who loved cinema, met a woman on a bus, and, during the conversation, was taken for the director Mohsen Makhmalbaf, whose films he admired. He did not correct her, and became involved with her family, who thought that he might want to make a film in their house. When the truth came out, he was arrested and charged with fraud.",
+                     "Kiarostami read about the case, and persuaded the court and everyone involved to let him film the trial. He then asked the real people to re-enact the events, playing themselves. The result is a mixture of documentary and staged scenes, so that it is difficult to say where one ends and the other begins. Critics have pointed out that the director was not a neutral observer, and that this is part of the film\u0027s meaning. Makhmalbaf himself appears in the film, meeting Sabzian.",
+                     "Close-Up is often listed among the greatest films ever made, and it is much loved by film-makers. It is a good example of Iranian cinema, which has produced a number of internationally praised directors, who often work with limited resources and have to find creative ways around censorship. It also asks an interesting question about why people long to be someone else."
+                 ],
+        "start":  "Do not read about the ending before you watch. Let the film unfold.",
+        "together":  "After watching, each decide how much of the film you think was staged, and compare your answers.",
+        "ask":  "Why do some people feel more themselves when pretending to be someone else?"
+    },
+    {
+        "id":  "ent-pick-165",
+        "theme":  "e7",
+        "title":  "Black Panther",
+        "hook":  "The king of a hidden African nation must decide whether to share its technology with the world.",
+        "medium":  "Film · USA · 2018",
+        "body":  [
+                     "Black Panther was directed by Ryan Coogler, and is part of the Marvel Cinematic Universe. It is set in Wakanda, a fictional African country that has hidden its extraordinary technology, which is based on a rare metal called vibranium, from the world. Chadwick Boseman plays T\u0027Challa, who becomes king and the Black Panther, and Michael B. Jordan plays Erik Killmonger, a challenger who has a very different idea of what Wakanda should do with its power.",
+                     "The film was a major cultural event. It was a huge commercial success, and it was nominated for seven Academy Awards, including Best Picture, the first time that a superhero film had been nominated in that category. It won three, for costume design, production design and original score, the last for Ludwig Göransson, who travelled to Africa to work with musicians as part of his research. Many viewers appreciated its celebration of African and African-diaspora culture, and its cast, which is largely Black.",
+                     "Part of what makes the film more than a typical action movie is the villain, who is given a real argument and a painful history, and the debate between the hero and villain about isolation and responsibility is still relevant. Boseman died in 2020, and the film has gained a particular meaning for many fans as a record of his work."
+                 ],
+        "start":  "You do not need to have seen other Marvel films. It works well as a stand-alone story.",
+        "together":  "Talk about whether you think Killmonger has a point, and where he goes wrong.",
+        "ask":  "Does a nation with great resources have a duty to help others, or to protect itself first?"
+    },
+    {
+        "id":  "ent-pick-166",
+        "theme":  "e8",
+        "title":  "Picnic at Hanging Rock",
+        "hook":  "On Valentine\u0027s Day 1900, some schoolgirls vanish on a rock in Australia, and no one ever explains why.",
+        "medium":  "Film · Australia · 1975",
+        "body":  [
+                     "Directed by Peter Weir, Picnic at Hanging Rock is based on a 1967 novel by Joan Lindsay. It is set in 1900, at a girls\u0027 boarding school in Victoria, Australia. On Saint Valentine\u0027s Day, a group of students and a teacher go on an outing to Hanging Rock, a volcanic formation in the Mount Macedon area. Several of them walk up the rock and never come back, and the mystery affects the school, the town and the people who knew them.",
+                     "The film was one of the first big successes of the Australian New Wave, the revival of Australian cinema in the 1970s, and it helped to bring international attention to Australian film. It is known for its dreamy images, which use soft light and a haunting soundtrack that includes panpipe music. It does not offer the answers that you might expect from a mystery, and that is the point. The author Joan Lindsay was deliberately ambiguous about whether the events were based on fact, and a final chapter that explained the disappearance was removed before publication, and published only after her death.",
+                     "If you like a film that makes you think and feel rather than one that tells you what to think, this is a good choice. It captures the strangeness of the Australian landscape, and the sense that nature can be older and larger than human understanding."
+                 ],
+        "start":  "Watch it in the evening with the lights low, and accept that it will not solve itself.",
+        "together":  "Each write down a theory of what happened, then reveal them and compare.",
+        "ask":  "Is a mystery that stays unsolved more satisfying than one that is explained?"
+    },
+    {
+        "id":  "ent-pick-167",
+        "theme":  "e10",
+        "title":  "Attack on Titan",
+        "hook":  "Humanity lives behind enormous walls, hunted by giants, and the story keeps changing what you think it is about.",
+        "medium":  "Anime and manga · Japan · 2009 to 2023",
+        "body":  [
+                     "Attack on Titan began as a manga by Hajime Isayama, serialised from 2009 to 2021, and was adapted into an anime series that ran from 2013 to 2023, first by Wit Studio and later by MAPPA. It begins with a simple and terrifying premise. Humanity survives inside a series of huge walls, protecting it from the Titans, giant humanoid creatures that devour people. When a Titan breaks through the wall, a boy named Eren Yeager vows to destroy them all.",
+                     "What starts as a story of survival gradually becomes something much more complicated, about history, war, propaganda and the cycle of violence. The story reveals secrets about the world outside the walls and about the characters\u0027 own side, and the heroes and enemies are not always what they seem. The ending, in both the manga and the anime, was widely discussed and argued about, and the author has said that he had to give up on an ending in which everything is fine.",
+                     "It is a series with serious violence, and it is not for everyone, but it is also one of the most influential anime of recent years, with strong animation and music, and a tightly constructed plot. It is a good example of how a story can use fantasy to talk about real questions about freedom and responsibility."
+                 ],
+        "start":  "Start with the first season, which works as a tense, self-contained story, and decide from there whether to continue.",
+        "together":  "Pause after the first season and each predict one secret the story is hiding.",
+        "ask":  "Can a character be a hero and a villain, and who decides?"
+    },
+    {
+        "id":  "ent-pick-168",
+        "theme":  "e12",
+        "title":  "Dark Souls",
+        "hook":  "A game famous for its difficulty is really about perseverance, curiosity and a world that never explains itself.",
+        "medium":  "Video game · Japan · 2011",
+        "body":  [
+                     "Dark Souls was developed by FromSoftware, and directed by Hidetaka Miyazaki, and was released in 2011 as a spiritual successor to the studio\u0027s earlier game Demon\u0027s Souls. The player takes the role of a cursed undead character in the dark fantasy kingdom of Lordran, and is given almost no instruction. Enemies are dangerous, and dying is part of the game. When you die, you return to the last bonfire you rested at, which acts as a checkpoint, and you lose the souls that you have collected unless you can recover them.",
+                     "The game\u0027s reputation for difficulty is deserved, but the design is fairer than it sounds. Enemies follow patterns that you can learn, and the world is a carefully built, interconnected space, in which paths loop back to places that you have already been. The story is told through short descriptions of items and fragments of dialogue, which means that players piece together the history of the world themselves. It gained a loyal community of players, and helped to create a whole genre of games, often called soulslike.",
+                     "It may not be an obvious choice for a relaxing evening, but it can be a surprisingly good game to play as a pair, with one person playing and the other advising, or by taking turns. The satisfaction of defeating a boss after many attempts is a very particular kind of joy."
+                 ],
+        "start":  "Take the first area slowly, and do not be afraid to look up basic controls, since the game never tells you.",
+        "together":  "Take turns, with the watcher acting as a coach who can only give advice, never touch the controller.",
+        "ask":  "Why do we sometimes enjoy things more when they are hard?"
+    },
+    {
+        "id":  "ent-pick-169",
+        "theme":  "e16",
+        "title":  "Crime and Punishment",
+        "hook":  "A poor student in St Petersburg commits a murder to prove a theory, and then cannot escape his conscience.",
+        "medium":  "Novel · Russia · 1866",
+        "body":  [
+                     "Fyodor Dostoevsky\u0027s Crime and Punishment first appeared in 1866 in twelve monthly instalments in a journal called The Russian Messenger, and was published as a book the following year. The main character is Rodion Raskolnikov, a former law student living in poverty in St Petersburg, who decides to kill an elderly pawnbroker, a woman that he regards as useless and harmful. He has a theory that certain extraordinary people have the right to step beyond ordinary morality for a greater good.",
+                     "The first part of the book describes the murder, and everything that follows is about its aftermath: the fever, the guilt, the clash of ideas with a clever investigator named Porfiry Petrovich, and the unexpected connection with Sonya, a young woman who has been forced into prostitution by poverty, but who has a deep faith and compassion. The novel is a psychological drama as much as a crime story, and it is famous for the way it shows a mind in turmoil.",
+                     "It is a long book, but it moves quickly, and it is full of memorable scenes. Many translations exist, and different ones have a different feel, so it is worth sampling a few pages of two or three to see which suits you. It is one of the books that shaped the modern novel, and it asks questions about justice, suffering and redemption that still feel urgent."
+                 ],
+        "start":  "Read the first chapter of two different translations before you choose one.",
+        "together":  "Read a chapter each evening and tell each other what you think Raskolnikov will do next.",
+        "ask":  "Can a person be punished more by their own conscience than by any court?"
+    },
+    {
+        "id":  "ent-pick-170",
+        "theme":  "e17",
+        "title":  "The Adventures of Tintin",
+        "hook":  "A young reporter and his dog travel the world in beautifully drawn adventures that shaped European comics.",
+        "medium":  "Comics · Belgium · 1929 onwards",
+        "body":  [
+                     "Tintin was created by the Belgian artist Georges Remi, who worked under the name Hergé. The first story appeared in 1929, in a children\u0027s supplement of a Brussels newspaper, and the series continued for decades, with twenty-four albums in all, including one that was left unfinished. It follows Tintin, a young reporter, and his fox terrier Snowy, and later a group of regular characters, including the irascible Captain Haddock, the absent-minded Professor Calculus, and the clumsy detectives Thomson and Thompson.",
+                     "Hergé developed a clear, elegant drawing style that came to be known as the ligne claire, or clear line, which has influenced many artists. The stories range from detective plots and treasure hunts to a trip to the Moon, and they are known for their humour and careful research. The series is also an example of how a work can be problematic as well as loved. The early albums reflect colonial and racist attitudes of their time, and Tintin in the Congo is the most criticised. Hergé revised some of the books later, and readers today often discuss how to read them in context.",
+                     "In 2011, Steven Spielberg directed an animated film based on the series. But the comics are the best place to begin, and some of the middle albums, such as The Secret of the Unicorn and its sequel Red Rackham\u0027s Treasure, are good places to start."
+                 ],
+        "start":  "Begin with The Secret of the Unicorn, then continue to Red Rackham\u0027s Treasure.",
+        "together":  "Read aloud, with each of you taking the voice of different characters. Haddock is the most fun.",
+        "ask":  "How should we read a beloved classic that contains attitudes we now find offensive?"
+    },
+    {
+        "id":  "ent-pick-171",
+        "theme":  "e18",
+        "title":  "Exodus by Bob Marley and the Wailers",
+        "hook":  "An album recorded in exile, after an assassination attempt, turned reggae into music for the whole world.",
+        "medium":  "Album · Jamaica and UK · 1977",
+        "body":  [
+                     "Exodus was released in June 1977 on Island Records, and was the ninth studio album by Bob Marley and the Wailers. Marley had left Jamaica after being shot in an attack in December 1976, two days before a planned concert, and he spent time in London, where he recorded much of the album. Chris Blackwell, who ran Island Records, later said that the attack left Marley deeply depressed, and that the album was important to him because of that. The material recorded during the London period was divided between Exodus and the follow-up album, Kaya.",
+                     "The album mixes protest and politics with love songs and music for dancing. The title track is a long, driving song about a journey toward freedom, and other highlights include the song Jamming, and the closing track, One Love, which is a version of a song that Marley had recorded earlier, combined with the song People Get Ready. In 1999, Time magazine named it the best album of the twentieth century, a choice that people can argue about, but which shows how highly it is regarded.",
+                     "The music is built on a deep, steady bass line, and a rhythm that invites movement, and it has a warmth that has attracted listeners across the world. You do not need to understand reggae, or Rastafari, which was central to Marley\u0027s outlook, to enjoy it, but if you want to know more, it is a good starting point to explore."
+                 ],
+        "start":  "Listen to the whole album in order, rather than shuffled, because the sequence matters.",
+        "together":  "Listen with no phones in your hands, and choose a favourite track each afterwards.",
+        "ask":  "Can music for dancing carry a serious political message at the same time?"
     }
 ]

@@ -12500,5 +12500,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  15
+    },
+    {
+        "id":  "k16-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which war made the Mauryan emperor Ashoka turn toward the idea of dhamma?",
+        "options":  [
+                        "The Kalinga war",
+                        "The war against Alexander",
+                        "The Kurukshetra war",
+                        "The Maurya civil war"
+                    ],
+        "answer":  0,
+        "explanation":  "Ashoka\u0027s Thirteenth Rock Edict expresses remorse over the suffering caused by his conquest of Kalinga, around 261 BCE.",
+        "source":  "https://www.worldhistory.org/Edicts_of_Ashoka",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Who deciphered the Brahmi script used in Ashoka\u0027s edicts in the 1830s?",
+        "options":  [
+                        "Max Müller",
+                        "James Prinsep",
+                        "William Jones",
+                        "Alexander Cunningham"
+                    ],
+        "answer":  1,
+        "explanation":  "James Prinsep, working in Calcutta, deciphered Brahmi in the 1830s and linked the king Piyadassi to Ashoka.",
+        "source":  "https://www.worldhistory.org/Edicts_of_Ashoka",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which Ming emperor ordered the building of the fleet that Zheng He commanded?",
+        "options":  [
+                        "Hongwu",
+                        "Yongle",
+                        "Xuande",
+                        "Jiajing"
+                    ],
+        "answer":  1,
+        "explanation":  "The Yongle Emperor ordered the treasure fleet built and sent it out from 1405.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/china-zheng-he-naval-explorer-sailed-treasure-fleet-east-africa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which animal, brought back from East Africa, was taken by the Chinese court to be the mythical qilin?",
+        "options":  [
+                        "Zebra",
+                        "Rhinoceros",
+                        "Giraffe",
+                        "Ostrich"
+                    ],
+        "answer":  2,
+        "explanation":  "Giraffes brought to the Ming court were identified with the qilin, an auspicious creature.",
+        "source":  "https://en.wikipedia.org/wiki/Ming_treasure_voyages",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What kind of reactor was at Chernobyl?",
+        "options":  [
+                        "RBMK",
+                        "CANDU",
+                        "Magnox",
+                        "VVER-1000 pressurised"
+                    ],
+        "answer":  0,
+        "explanation":  "Reactor 4 was an RBMK, a Soviet design using graphite moderation and water cooling.",
+        "source":  "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In what year was the New Safe Confinement slid over the damaged Chernobyl reactor?",
+        "options":  [
+                        "1996",
+                        "2006",
+                        "2011",
+                        "2016"
+                    ],
+        "answer":  3,
+        "explanation":  "The huge steel arch was moved into position in November 2016.",
+        "source":  "https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which country is the Salar de Uyuni?",
+        "options":  [
+                        "Chile",
+                        "Argentina",
+                        "Peru",
+                        "Bolivia"
+                    ],
+        "answer":  3,
+        "explanation":  "The Salar de Uyuni is in southwestern Bolivia, on the Altiplano.",
+        "source":  "https://www.livescience.com/planet-earth/geology/salar-de-uyuni-the-world-s-largest-salt-desert-and-lithium-reservoir-surrounded-by-volcanoes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which metal used in batteries is found in large amounts in the brine beneath the Salar de Uyuni?",
+        "options":  [
+                        "Cobalt",
+                        "Lithium",
+                        "Nickel",
+                        "Copper"
+                    ],
+        "answer":  1,
+        "explanation":  "The brine holds some of the largest known lithium resources, though extraction there is difficult.",
+        "source":  "https://science.nasa.gov/earth/earth-observatory/lithium-harvesting-at-salar-de-uyuni-144976/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What two objects merged to produce the first gravitational waves detected by LIGO?",
+        "options":  [
+                        "Two black holes",
+                        "Two neutron stars",
+                        "A black hole and a star",
+                        "Two white dwarfs"
+                    ],
+        "answer":  0,
+        "explanation":  "GW150914 came from two black holes of about 36 and 29 solar masses merging.",
+        "source":  "https://ligo.org/science-summaries/gw150914/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "How long is each arm of a LIGO detector?",
+        "options":  [
+                        "400 metres",
+                        "4 kilometres",
+                        "40 kilometres",
+                        "400 kilometres"
+                    ],
+        "answer":  1,
+        "explanation":  "Each of the two L-shaped detectors has arms four kilometres long.",
+        "source":  "https://cardiff.ac.uk/physics-astronomy/research/research-groups/gravity-exploration-institute/first-detection-of-gravitational-waves-gw150914",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "In CRISPR-Cas9 gene editing, what does the Cas9 protein do?",
+        "options":  [
+                        "Copies DNA",
+                        "Cuts DNA at a chosen spot",
+                        "Builds new proteins",
+                        "Reads RNA aloud"
+                    ],
+        "answer":  1,
+        "explanation":  "Guided by an RNA, Cas9 acts as molecular scissors, cutting DNA at a matching sequence.",
+        "source":  "https://www.statnews.com/2020/10/07/two-crispr-scientists-win-nobel-prize-in-chemistry/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which two scientists shared the 2020 Nobel Prize in Chemistry for CRISPR?",
+        "options":  [
+                        "Doudna and Charpentier",
+                        "Zhang and Church",
+                        "Watson and Crick",
+                        "Sanger and Gilbert"
+                    ],
+        "answer":  0,
+        "explanation":  "Jennifer Doudna and Emmanuelle Charpentier won for the CRISPR-Cas9 genetic scissors.",
+        "source":  "https://www.statnews.com/2020/10/07/two-crispr-scientists-win-nobel-prize-in-chemistry/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Who coined the term echolocation in 1944?",
+        "options":  [
+                        "Lazzaro Spallanzani",
+                        "Donald Griffin",
+                        "Charles Jurine",
+                        "Robert Galambos"
+                    ],
+        "answer":  1,
+        "explanation":  "Donald Griffin, who with Galambos showed that bats use ultrasonic calls, coined the term.",
+        "source":  "https://www.aaas.org/discovering-sonar-bats",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What did Spallanzani find about bats in the 18th century?",
+        "options":  [
+                        "Blinded bats could still avoid obstacles",
+                        "Bats navigate by smell",
+                        "Bats see only in infrared",
+                        "Bats cannot fly in daylight"
+                    ],
+        "answer":  0,
+        "explanation":  "He showed that blinded bats still avoided obstacles, though he could not explain how.",
+        "source":  "https://www.aaas.org/discovering-sonar-bats",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "In the Collatz conjecture, what do you do to an odd number?",
+        "options":  [
+                        "Subtract one",
+                        "Multiply by three and add one",
+                        "Square it",
+                        "Divide it by three"
+                    ],
+        "answer":  1,
+        "explanation":  "Odd numbers become 3n plus 1, and even numbers are halved.",
+        "source":  "https://www.quantamagazine.org/mathematician-terence-tao-and-the-collatz-conjecture-20191211/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "In 2019, which mathematician proved that almost all Collatz starting values come down to much smaller values?",
+        "options":  [
+                        "Andrew Wiles",
+                        "Terence Tao",
+                        "Paul Erdős",
+                        "John Conway"
+                    ],
+        "answer":  1,
+        "explanation":  "Terence Tao proved a result about almost all orbits, though the full conjecture remains open.",
+        "source":  "https://arxiv.org/abs/1909.03562",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "At which organisation did Tim Berners-Lee develop the World Wide Web?",
+        "options":  [
+                        "MIT",
+                        "Bell Labs",
+                        "CERN",
+                        "IBM"
+                    ],
+        "answer":  2,
+        "explanation":  "He wrote his proposal in 1989 while working at CERN near Geneva.",
+        "source":  "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What did CERN announce in April 1993 about the web?",
+        "options":  [
+                        "It would be sold to a company",
+                        "Anyone could use it royalty-free",
+                        "It was shut down",
+                        "It would be limited to science"
+                    ],
+        "answer":  1,
+        "explanation":  "CERN made the web software free for anyone to use, with no royalties.",
+        "source":  "https://web30.web.cern.ch/web-history.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "On which date in 1929, known as Black Tuesday, did the heaviest panic selling take place?",
+        "options":  [
+                        "29 October",
+                        "24 October",
+                        "28 October",
+                        "1 November"
+                    ],
+        "answer":  0,
+        "explanation":  "On Black Tuesday, 29 October 1929, around sixteen million shares were traded.",
+        "source":  "https://www.history.com/topics/1920s/1929-stock-market-crash",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which 1930 US law raised import taxes and is often blamed for worsening the Depression?",
+        "options":  [
+                        "Glass-Steagall Act",
+                        "Smoot-Hawley Tariff",
+                        "Sherman Act",
+                        "Volstead Act"
+                    ],
+        "answer":  1,
+        "explanation":  "Other countries retaliated against the Smoot-Hawley tariff, shrinking world trade.",
+        "source":  "https://www.history.com/topics/great-depression/1929-stock-market-crash",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In the Haudenosaunee Confederacy, who chose the chiefs?",
+        "options":  [
+                        "Warriors",
+                        "Clan mothers",
+                        "Elected kings",
+                        "Foreign governors"
+                    ],
+        "answer":  1,
+        "explanation":  "The clan mothers selected the chiefs and could remove one who failed in his duty.",
+        "source":  "https://oneida-nsn.gov/our-ways/great-law-of-peace/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which nation joined the five original Haudenosaunee nations in the early 18th century?",
+        "options":  [
+                        "Huron",
+                        "Cherokee",
+                        "Tuscarora",
+                        "Algonquin"
+                    ],
+        "answer":  2,
+        "explanation":  "The Tuscarora joined, making it the Six Nations.",
+        "source":  "https://en.wikipedia.com/wiki/Great_Law_of_Peace",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Who coined and studied the concept of flow?",
+        "options":  [
+                        "Mihaly Csikszentmihalyi",
+                        "Sigmund Freud",
+                        "B. F. Skinner",
+                        "Daniel Kahneman"
+                    ],
+        "answer":  0,
+        "explanation":  "Csikszentmihalyi developed the concept of flow, described in his 1990 book.",
+        "source":  "https://en.wikipedia.com/wiki/Flow_state",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "k16-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "According to flow theory, flow is most likely when challenge is matched to what?",
+        "options":  [
+                        "Age",
+                        "Mood",
+                        "Skill",
+                        "Luck"
+                    ],
+        "answer":  2,
+        "explanation":  "A balance between the challenge of a task and a person\u0027s skill is the central condition.",
+        "source":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7033418",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed the 1974 film Chinatown?",
+        "options":  [
+                        "Martin Scorsese",
+                        "Francis Ford Coppola",
+                        "Roman Polanski",
+                        "Sidney Lumet"
+                    ],
+        "answer":  2,
+        "explanation":  "Roman Polanski directed it from a script by Robert Towne.",
+        "source":  "https://EN.wikipedia.com/wiki/Chinatown_(1974_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Robert Towne won an Oscar for Chinatown in which category?",
+        "options":  [
+                        "Best Original Screenplay",
+                        "Best Director",
+                        "Best Actor",
+                        "Best Cinematography"
+                    ],
+        "answer":  0,
+        "explanation":  "Towne won Best Original Screenplay at the 47th Academy Awards.",
+        "source":  "https://catalog.afi.com/Film/54409-Chinatown",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed the 1985 Soviet film Come and See?",
+        "options":  [
+                        "Andrei Tarkovsky",
+                        "Elem Klimov",
+                        "Sergei Bondarchuk",
+                        "Larisa Shepitko"
+                    ],
+        "answer":  1,
+        "explanation":  "Elem Klimov directed it, and it was his last film.",
+        "source":  "https://www.sensesofcinema.com/2002/cteq/come/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "In which occupied region is Come and See set?",
+        "options":  [
+                        "Belarus",
+                        "Poland",
+                        "Latvia",
+                        "Crimea"
+                    ],
+        "answer":  0,
+        "explanation":  "It depicts the destruction of villages in occupied Belarus during the Second World War.",
+        "source":  "https://www.Wikipedia.org/wiki/Come_and_see",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Crouching Tiger, Hidden Dragon?",
+        "options":  [
+                        "Zhang Yimou",
+                        "Wong Kar-wai",
+                        "John Woo",
+                        "Ang Lee"
+                    ],
+        "answer":  3,
+        "explanation":  "Ang Lee directed the 2000 film, based on a novel by Wang Dulu.",
+        "source":  "https://www.encyclopedia.com/arts/culture-magazines/crouching-tiger-hidden-dragon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "How many Academy Awards did Crouching Tiger, Hidden Dragon win?",
+        "options":  [
+                        "Two",
+                        "Three",
+                        "Four",
+                        "Seven"
+                    ],
+        "answer":  2,
+        "explanation":  "It won four, including Best Foreign Language Film, from ten nominations.",
+        "source":  "https://filmsite.org/aa00.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which Mughal emperor is the father of Prince Salim in Mughal-e-Azam?",
+        "options":  [
+                        "Babur",
+                        "Akbar",
+                        "Aurangzeb",
+                        "Shah Jahan"
+                    ],
+        "answer":  1,
+        "explanation":  "Prithviraj Kapoor plays Akbar, whose son Salim loves the dancer Anarkali.",
+        "source":  "https://Wikipedia.com/wiki/Mughal-e-Azam",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "In what year was a digitally coloured version of Mughal-e-Azam released in cinemas?",
+        "options":  [
+                        "1990",
+                        "1999",
+                        "2004",
+                        "2012"
+                    ],
+        "answer":  2,
+        "explanation":  "The colour version was released in November 2004, the first for a classic Hindi film.",
+        "source":  "https://www.thedailystar.net/2004/11/05/d41105140483.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed the Iranian film Close-Up?",
+        "options":  [
+                        "Asghar Farhadi",
+                        "Abbas Kiarostami",
+                        "Jafar Panahi",
+                        "Mohsen Makhmalbaf"
+                    ],
+        "answer":  1,
+        "explanation":  "Abbas Kiarostami directed Close-Up in 1990.",
+        "source":  "https://en.wikipedia.org/wiki/Close-Up_(1990_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which director did Hossein Sabzian pretend to be in the real case behind Close-Up?",
+        "options":  [
+                        "Abbas Kiarostami",
+                        "Mohsen Makhmalbaf",
+                        "Jafar Panahi",
+                        "Dariush Mehrjui"
+                    ],
+        "answer":  1,
+        "explanation":  "Sabzian was mistaken for Mohsen Makhmalbaf and did not correct the error.",
+        "source":  "https://www.criterion.com/current/posts/1492-close-up-prison-and-escape",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who directed Black Panther (2018)?",
+        "options":  [
+                        "Ryan Coogler",
+                        "Jon Favreau",
+                        "Taika Waititi",
+                        "Ava DuVernay"
+                    ],
+        "answer":  0,
+        "explanation":  "Ryan Coogler directed it, with Chadwick Boseman as T\u0027Challa.",
+        "source":  "https://oscars.fandom.com/wiki/Black_Panther",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What milestone did Black Panther achieve at the Oscars?",
+        "options":  [
+                        "First animated winner",
+                        "First superhero film nominated for Best Picture",
+                        "Won Best Picture",
+                        "Won Best Director"
+                    ],
+        "answer":  1,
+        "explanation":  "It was the first superhero film nominated for Best Picture, and it won three Oscars.",
+        "source":  "https://www.staradvertiser.com/2019/01/22/news/black-panther-makes-oscar-history-with-best-picture-nod/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Who directed Picnic at Hanging Rock?",
+        "options":  [
+                        "George Miller",
+                        "Peter Weir",
+                        "Baz Luhrmann",
+                        "Bruce Beresford"
+                    ],
+        "answer":  1,
+        "explanation":  "Peter Weir directed the 1975 film from Joan Lindsay\u0027s novel.",
+        "source":  "https://en.wikipedia.org/wiki/Picnic_at_Hanging_Rock_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "On which holiday in 1900 does the story of Picnic at Hanging Rock begin?",
+        "options":  [
+                        "Christmas Day",
+                        "New Year\u0027s Day",
+                        "Easter Sunday",
+                        "Valentine\u0027s Day"
+                    ],
+        "answer":  3,
+        "explanation":  "The schoolgirls vanish on Saint Valentine\u0027s Day, 1900.",
+        "source":  "https://www.Wikipedia.org/wiki/Picnic_at_Hanging_Rock_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who created the manga Attack on Titan?",
+        "options":  [
+                        "Hajime Isayama",
+                        "Eiichiro Oda",
+                        "Naoki Urasawa",
+                        "Masashi Kishimoto"
+                    ],
+        "answer":  0,
+        "explanation":  "Hajime Isayama wrote and drew it from 2009 to 2021.",
+        "source":  "https://comicbook.com/anime/news/attack-on-titan-manga-anime-ending/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  3,
+        "question":  "Which studio produced the final season of the Attack on Titan anime?",
+        "options":  [
+                        "Madhouse",
+                        "Bones",
+                        "MAPPA",
+                        "Kyoto Animation"
+                    ],
+        "answer":  2,
+        "explanation":  "MAPPA took over the series for its final season, which ended in November 2023.",
+        "source":  "https://animecorner.me/attack-on-titan-the-ending-weve-been-waiting-for/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed Dark Souls?",
+        "options":  [
+                        "Capcom",
+                        "FromSoftware",
+                        "Square Enix",
+                        "Konami"
+                    ],
+        "answer":  1,
+        "explanation":  "FromSoftware developed it, with Hidetaka Miyazaki directing.",
+        "source":  "https://wikipedia.com/wiki/Dark_Souls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the name of the kingdom in which Dark Souls takes place?",
+        "options":  [
+                        "Boletaria",
+                        "Drangleic",
+                        "Lordran",
+                        "Yharnam"
+                    ],
+        "answer":  2,
+        "explanation":  "The game is set in Lordran; Boletaria is from Demon\u0027s Souls.",
+        "source":  "https://wikipedia.com/wiki/Dark_Souls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-019",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "What is the name of the main character in Crime and Punishment?",
+        "options":  [
+                        "Rodion Raskolnikov",
+                        "Prince Myshkin",
+                        "Ivan Karamazov",
+                        "Pierre Bezukhov"
+                    ],
+        "answer":  0,
+        "explanation":  "Raskolnikov is the student who murders a pawnbroker.",
+        "source":  "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-020",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In which journal was Crime and Punishment first serialised in 1866?",
+        "options":  [
+                        "The Contemporary",
+                        "The Russian Messenger",
+                        "Notes of the Fatherland",
+                        "The Bell"
+                    ],
+        "answer":  1,
+        "explanation":  "It appeared in twelve monthly instalments in The Russian Messenger.",
+        "source":  "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-021",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "What is the name of Tintin\u0027s dog?",
+        "options":  [
+                        "Rex",
+                        "Snowy",
+                        "Spot",
+                        "Fido"
+                    ],
+        "answer":  1,
+        "explanation":  "Snowy, called Milou in French, is Tintin\u0027s fox terrier.",
+        "source":  "https://www.wikipedia.org/wiki/Tintin_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-022",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which Belgian artist created Tintin?",
+        "options":  [
+                        "André Franquin",
+                        "Peyo",
+                        "Hergé",
+                        "Morris"
+                    ],
+        "answer":  2,
+        "explanation":  "Georges Remi, known as Hergé, created Tintin in 1929.",
+        "source":  "https://time.com/archive/6596021/its-tintin-time/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "On which label was Bob Marley\u0027s album Exodus released in 1977?",
+        "options":  [
+                        "Motown",
+                        "Atlantic",
+                        "Island Records",
+                        "Virgin"
+                    ],
+        "answer":  2,
+        "explanation":  "Exodus came out on Island Records in June 1977.",
+        "source":  "https://en.wikipedia.org/wiki/Exodus_(Bob_Marley_and_the_Wailers_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
+    },
+    {
+        "id":  "e16-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which magazine named Exodus the best album of the 20th century in 1999?",
+        "options":  [
+                        "Rolling Stone",
+                        "NME",
+                        "Time",
+                        "Billboard"
+                    ],
+        "answer":  2,
+        "explanation":  "Time magazine gave it that title in 1999.",
+        "source":  "https://en.wikipedia.org/wiki/Exodus_(Bob_Marley_and_the_Wailers_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  16
     }
 ]
