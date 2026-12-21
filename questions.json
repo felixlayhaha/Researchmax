@@ -3152,5 +3152,1145 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  4
+    },
+    {
+        "id":  "k5-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which physicist is said to have asked \u0027But where is everybody?\u0027 at a lunch in 1950?",
+        "options":  [
+                        "Enrico Fermi",
+                        "Robert Oppenheimer",
+                        "Richard Feynman",
+                        "Carl Sagan"
+                    ],
+        "answer":  0,
+        "explanation":  "The remark gave the Fermi paradox its name: the tension between the likelihood of other civilisations and the lack of evidence for them.",
+        "source":  "https://en.wikipedia.org/wiki/Fermi_paradox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "k5-002",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "The Haber-Bosch process makes which compound from nitrogen and hydrogen?",
+        "options":  [
+                        "Methane",
+                        "Ammonia",
+                        "Nitric oxide",
+                        "Hydrogen peroxide"
+                    ],
+        "answer":  1,
+        "explanation":  "Ammonia is the basis of synthetic nitrogen fertiliser, which feeds roughly half of the world\u0027s population.",
+        "source":  "https://ourworldindata.org/how-many-people-does-synthetic-fertilizer-feed",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "k5-003",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "In Alan Turing\u0027s 1950 imitation game, what is the machine trying to do?",
+        "options":  [
+                        "Win at chess",
+                        "Translate between languages",
+                        "Solve a maths problem faster than a human",
+                        "Be mistaken for a human by the questioner"
+                    ],
+        "answer":  3,
+        "explanation":  "If it fools the interrogator often enough, Turing argued, we have no good reason to deny that it thinks. The test remains debated.",
+        "source":  "https://plato.stanford.edu/entries/turing-test/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "k5-004",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "The word \u0027gerrymander\u0027 comes from the name of which Massachusetts governor?",
+        "options":  [
+                        "John Adams",
+                        "Elbridge Gerry",
+                        "Samuel Gerrard",
+                        "Jeremiah Gerry"
+                    ],
+        "answer":  1,
+        "explanation":  "A cartoon in the Boston Gazette in 1812 compared an oddly shaped district to a salamander, combining \u0027Gerry\u0027 with the animal.",
+        "source":  "https://en.wikipedia.org/wiki/Gerrymandering_in_the_United_States",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "k5-005",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Hatshepsut sent a famous expedition to which land, returning with living myrrh trees?",
+        "options":  [
+                        "Nubia",
+                        "Punt",
+                        "Babylon",
+                        "Crete"
+                    ],
+        "answer":  1,
+        "explanation":  "The expedition is shown in reliefs at her temple at Deir el-Bahari. Punt\u0027s exact location is debated.",
+        "source":  "https://en.wikipedia.org/wiki/Hatshepsut",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "k5-006",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "Which Danish linguist coined the term \u0027Great Vowel Shift\u0027?",
+        "options":  [
+                        "Ferdinand de Saussure",
+                        "Noam Chomsky",
+                        "Otto Jespersen",
+                        "Jacob Grimm"
+                    ],
+        "answer":  2,
+        "explanation":  "The shift changed English long vowels between roughly 1400 and 1700, which is a main reason spelling and pronunciation differ so much.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Vowel_Shift",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "e5-001",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "In The Seventh Seal (1957), who does the knight play chess with?",
+        "options":  [
+                        "The Devil",
+                        "A priest",
+                        "Death",
+                        "His squire"
+                    ],
+        "answer":  2,
+        "explanation":  "Bergman\u0027s film is set in plague-stricken medieval Sweden. Death is played by Bengt Ekerot and the knight by Max von Sydow.",
+        "source":  "https://en.wikipedia.org/wiki/The_Seventh_Seal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "e5-002",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Uncle Boonmee Who Can Recall His Past Lives (2010) was the first film from which country to win the Palme d\u0027Or?",
+        "options":  [
+                        "Thailand",
+                        "Vietnam",
+                        "Indonesia",
+                        "Philippines"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Apichatpong Weerasethakul and won at Cannes in 2010.",
+        "source":  "https://en.wikipedia.org/wiki/Uncle_Boonmee_Who_Can_Recall_His_Past_Lives",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "e5-003",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which US city is the TV series The Wire set?",
+        "options":  [
+                        "New York",
+                        "Chicago",
+                        "Baltimore",
+                        "Detroit"
+                    ],
+        "answer":  2,
+        "explanation":  "Created by former Baltimore Sun reporter David Simon, it ran on HBO for five seasons from 2002 to 2008.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "e5-004",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In Return of the Obra Dinn, what is your job?",
+        "options":  [
+                        "Ship\u0027s captain",
+                        "Insurance investigator",
+                        "Police detective",
+                        "Treasure hunter"
+                    ],
+        "answer":  1,
+        "explanation":  "You investigate a merchant ship that returns to port in 1807 with its crew dead, using a magic pocket watch to see their last moments.",
+        "source":  "https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "e5-005",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Season one of the podcast Serial investigates the 1999 murder of which person?",
+        "options":  [
+                        "Hae Min Lee",
+                        "Laci Peterson",
+                        "Jon Benet Ramsey",
+                        "Kitty Genovese"
+                    ],
+        "answer":  0,
+        "explanation":  "Host Sarah Koenig examines the conviction of Hae Min Lee\u0027s former boyfriend, Adnan Syed. Serial won a Peabody Award in 2015, a first for a podcast.",
+        "source":  "https://en.wikipedia.org/wiki/Serial_(podcast)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "e5-006",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which album, with its famous zebra-crossing cover, was the last the Beatles recorded together?",
+        "options":  [
+                        "Revolver",
+                        "Sgt. Pepper\u0027s Lonely Hearts Club Band",
+                        "Let It Be",
+                        "Abbey Road"
+                    ],
+        "answer":  3,
+        "explanation":  "Abbey Road came out in September 1969. Let It Be, mostly recorded earlier that year, was released later, in 1970.",
+        "source":  "https://en.wikipedia.org/wiki/Abbey_Road",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  5
+    },
+    {
+        "id":  "k6-001",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which bacterium is generally blamed for the Black Death?",
+        "options":  [
+                        "Yersinia pestis",
+                        "Vibrio cholerae",
+                        "Salmonella typhi",
+                        "Bacillus anthracis"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first isolated in 1894 by Alexandre Yersin. It is carried by fleas, and has several forms in humans.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Death",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-002",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  3,
+        "question":  "In October 1347, ships from the Black Sea brought plague to which port?",
+        "options":  [
+                        "Marseille",
+                        "Messina",
+                        "Barcelona",
+                        "Venice"
+                    ],
+        "answer":  1,
+        "explanation":  "Messina, in Sicily, is the usual starting point in accounts of the plague\u0027s arrival in Europe. It then spread across the continent by 1351.",
+        "source":  "https://www.worldhistory.org/Black_Death/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Who told a press conference on 9 November 1989 that new East German travel rules took effect \u0027immediately\u0027?",
+        "options":  [
+                        "Erich Honecker",
+                        "Egon Krenz",
+                        "Günter Schabowski",
+                        "Helmut Kohl"
+                    ],
+        "answer":  2,
+        "explanation":  "Schabowski had not been fully briefed. Crowds rushed the border crossings that night, and the Wall opened.",
+        "source":  "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "On what date did East and West Germany formally reunify?",
+        "options":  [
+                        "9 November 1989",
+                        "3 October 1990",
+                        "1 January 1991",
+                        "25 December 1991"
+                    ],
+        "answer":  1,
+        "explanation":  "The fall of the Wall in November 1989 was the first step. The Soviet Union dissolved in December 1991.",
+        "source":  "https://en.wikipedia.org/wiki/German_reunification",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-005",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Lake Baikal is home to the only seal species that lives entirely in what?",
+        "options":  [
+                        "Fresh water",
+                        "Salt marshes",
+                        "Tidal pools",
+                        "Brackish estuaries"
+                    ],
+        "answer":  0,
+        "explanation":  "The Baikal seal, or nerpa, is thousands of kilometres from the ocean. A genetic study suggests it split from Arctic ancestors about 400,000 years ago.",
+        "source":  "https://www.discoverwildlife.com/animal-facts/marine-animals/baikal-seals",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "Roughly what share of the world\u0027s unfrozen fresh water does Lake Baikal hold?",
+        "options":  [
+                        "About 2%",
+                        "About 5%",
+                        "About 20%",
+                        "About 50%"
+                    ],
+        "answer":  2,
+        "explanation":  "It is also the deepest lake, at about 1,640 metres, and is usually put at about 25 million years old.",
+        "source":  "https://www.livescience.com/57653-lake-baikal-facts.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-007",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "In the birthday paradox, how many people make it more likely than not that two share a birthday?",
+        "options":  [
+                        "23",
+                        "57",
+                        "100",
+                        "183"
+                    ],
+        "answer":  0,
+        "explanation":  "With 23 people there are 253 pairs, each with a small chance of matching. The chance is just over 50%.",
+        "source":  "https://en.wikipedia.org/wiki/Birthday_problem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-008",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "With 70 people in a room, the chance of a shared birthday is roughly what?",
+        "options":  [
+                        "About 50%",
+                        "About 75%",
+                        "About 90%",
+                        "Above 99.9%"
+                    ],
+        "answer":  3,
+        "explanation":  "The number of pairs grows much faster than the number of people, so the chance climbs quickly: about 70% at 30 people and about 97% at 50.",
+        "source":  "https://en.wikipedia.org/wiki/Birthday_problem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-009",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Which psychologist developed the marshmallow test?",
+        "options":  [
+                        "B. F. Skinner",
+                        "Stanley Milgram",
+                        "Walter Mischel",
+                        "Philip Zimbardo"
+                    ],
+        "answer":  2,
+        "explanation":  "He studied delayed gratification in children at Stanford in the 1960s and 1970s.",
+        "source":  "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-010",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "A 2018 replication of the marshmallow test, by Watts, Duncan and Quan, found the link to later outcomes was what?",
+        "options":  [
+                        "Larger than the original",
+                        "Identical to the original",
+                        "Much smaller than the original",
+                        "Completely absent in every case"
+                    ],
+        "answer":  2,
+        "explanation":  "After adjusting for family background, the association fell by about two-thirds. Other researchers argue the controls may remove some of what the test measures.",
+        "source":  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-011",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  3,
+        "question":  "Who introduced the trolley problem, in a paper published in 1967?",
+        "options":  [
+                        "Peter Singer",
+                        "Philippa Foot",
+                        "John Rawls",
+                        "Bernard Williams"
+                    ],
+        "answer":  1,
+        "explanation":  "Foot used it to discuss the doctrine of double effect. Judith Jarvis Thomson later added the footbridge version.",
+        "source":  "https://en.wikipedia.org/wiki/Trolley_problem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-012",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "In the footbridge version of the trolley problem, what would you have to do to stop the trolley?",
+        "options":  [
+                        "Push a person off the bridge",
+                        "Pull a lever",
+                        "Shout a warning",
+                        "Throw a heavy box"
+                    ],
+        "answer":  0,
+        "explanation":  "Most people say they would pull the lever but would not push, even though the numbers are the same. Philosophers disagree on why.",
+        "source":  "https://ethics.org.au/ethics-explainer-the-trolley-problem/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-013",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Who wrote Don Quixote, published in two parts in 1605 and 1615?",
+        "options":  [
+                        "Lope de Vega",
+                        "Miguel de Cervantes",
+                        "Federico García Lorca",
+                        "Luis de Góngora"
+                    ],
+        "answer":  1,
+        "explanation":  "Cervantes fought at Lepanto and was held captive in Algiers for five years before writing it.",
+        "source":  "https://en.wikipedia.org/wiki/Don_Quixote",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-014",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "What did Don Quixote promise Sancho Panza as a reward for being his squire?",
+        "options":  [
+                        "A castle",
+                        "A chest of gold",
+                        "An island to govern",
+                        "A knighthood"
+                    ],
+        "answer":  2,
+        "explanation":  "Sancho is the earthy, practical foil to the dreamer Quixote, who sees giants in windmills.",
+        "source":  "https://en.wikipedia.org/wiki/Sancho_Panza",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Brunelleschi\u0027s famous dome crowns the cathedral of which Italian city?",
+        "options":  [
+                        "Rome",
+                        "Milan",
+                        "Florence",
+                        "Venice"
+                    ],
+        "answer":  2,
+        "explanation":  "The dome was built between 1420 and 1436 for Santa Maria del Fiore, and still dominates the Florence skyline.",
+        "source":  "https://www.worldhistory.org/Filippo_Brunelleschi/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  3,
+        "question":  "Which brickwork pattern helped Brunelleschi\u0027s dome hold itself up as it rose?",
+        "options":  [
+                        "Herringbone",
+                        "Basket weave",
+                        "Flemish bond",
+                        "Running bond"
+                    ],
+        "answer":  0,
+        "explanation":  "The pattern let each horizontal ring act as a self-supporting unit, so the dome could be built without conventional wooden centering.",
+        "source":  "https://www.princeton.edu/news/2020/05/21/double-helix-masonry-researchers-uncover-secret-italian-renaissance-domes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-017",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Who composed The Rite of Spring, which premiered in Paris in 1913?",
+        "options":  [
+                        "Igor Stravinsky",
+                        "Claude Debussy",
+                        "Sergei Prokofiev",
+                        "Maurice Ravel"
+                    ],
+        "answer":  0,
+        "explanation":  "Its premiere on 29 May 1913 provoked a divided, noisy audience, though accounts of the \u0027riot\u0027 vary.",
+        "source":  "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-018",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "Which company, run by Sergei Diaghilev, staged the first performance of The Rite of Spring?",
+        "options":  [
+                        "Royal Ballet",
+                        "Bolshoi Ballet",
+                        "Ballets Russes",
+                        "New York City Ballet"
+                    ],
+        "answer":  2,
+        "explanation":  "Vaslav Nijinsky choreographed it. The original choreography was dropped after a few performances.",
+        "source":  "https://www.history.com/this-day-in-history/controversial-ballet-le-sacre-du-printemps-performed-in-paris",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-019",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "Who produced and directed the 1938 radio broadcast of The War of the Worlds?",
+        "options":  [
+                        "Edward R. Murrow",
+                        "Orson Welles",
+                        "Alfred Hitchcock",
+                        "Walter Cronkite"
+                    ],
+        "answer":  1,
+        "explanation":  "Welles adapted H. G. Wells\u0027s novel as a series of fake news bulletins on CBS.",
+        "source":  "https://en.wikipedia.org/wiki/The_War_of_the_Worlds_(1938_radio_drama)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-020",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  3,
+        "question":  "What do many historians now say about the supposed national panic after the 1938 broadcast?",
+        "options":  [
+                        "It was far bigger than reported",
+                        "It was largely exaggerated by newspapers",
+                        "It was planned by the network",
+                        "It only happened outside the US"
+                    ],
+        "answer":  1,
+        "explanation":  "The audience was small, and the programme was announced as fiction. A few listeners were frightened, but the evidence for mass hysteria is thin.",
+        "source":  "https://www.npr.org/2013/10/30/241797346/75-years-ago-war-of-the-worlds-started-a-panic-or-did-it",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who won the marathon at the first modern Olympic Games in 1896?",
+        "options":  [
+                        "Spyridon Louis",
+                        "Pierre de Coubertin",
+                        "Demetrius Vikelas",
+                        "Carl Lewis"
+                    ],
+        "answer":  0,
+        "explanation":  "Louis was a Greek water-carrier who became a national hero. The Games had about 241 athletes from 14 nations.",
+        "source":  "https://olympics.com/en/olympic-games/athens-1896",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who organised the 1894 congress in Paris that revived the Olympic Games?",
+        "options":  [
+                        "Baron Pierre de Coubertin",
+                        "Demetrius Vikelas",
+                        "Avery Brundage",
+                        "Juan Antonio Samaranch"
+                    ],
+        "answer":  0,
+        "explanation":  "The congress set up the International Olympic Committee, whose first president was the Greek Demetrius Vikelas.",
+        "source":  "https://olympics.com/ioc/news/athens-1896-the-revival-of-the-olympic-games",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-023",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which English king sealed Magna Carta at Runnymede in 1215?",
+        "options":  [
+                        "Richard I",
+                        "Henry III",
+                        "Edward I",
+                        "John"
+                    ],
+        "answer":  3,
+        "explanation":  "The charter was annulled by Pope Innocent III in August 1215, but it was reissued repeatedly, and a 1297 version became part of English statute law.",
+        "source":  "https://en.wikipedia.org/wiki/Magna_Carta",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "k6-024",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "How many original copies of the 1215 Magna Carta survive?",
+        "options":  [
+                        "One",
+                        "Four",
+                        "Twelve",
+                        "None"
+                    ],
+        "answer":  1,
+        "explanation":  "Two are at the British Library, and one each at Lincoln Cathedral and Salisbury Cathedral.",
+        "source":  "https://www.nationalarchives.gov.uk/education/resources/magna-carta/british-library-magna-carta-1215-runnymede/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-001",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed the 2018 film Roma?",
+        "options":  [
+                        "Guillermo del Toro",
+                        "Alejandro González Iñárritu",
+                        "Alfonso Cuarón",
+                        "Pedro Almodóvar"
+                    ],
+        "answer":  2,
+        "explanation":  "Cuarón also wrote and shot it. It won the Golden Lion at Venice in 2018.",
+        "source":  "https://en.wikipedia.org/wiki/Roma_(2018_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-002",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "In Roma, Cleo works as a live-in housekeeper in which city?",
+        "options":  [
+                        "Mexico City",
+                        "Madrid",
+                        "Buenos Aires",
+                        "Bogotá"
+                    ],
+        "answer":  0,
+        "explanation":  "The film is set in 1970 and 1971 in the Colonia Roma neighbourhood and is based on Cuarón\u0027s childhood.",
+        "source":  "https://en.wikipedia.org/wiki/Roma_(2018_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-003",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What does the title Touki Bouki mean in Wolof?",
+        "options":  [
+                        "The journey of the hyena",
+                        "The road to Paris",
+                        "The voice of the river",
+                        "Dakar at dawn"
+                    ],
+        "answer":  0,
+        "explanation":  "Djibril Diop Mambéty\u0027s 1973 film follows two young people in Dakar who dream of escaping to France.",
+        "source":  "https://en.wikipedia.org/wiki/Touki_Bouki",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-004",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Which city do the lovers in Touki Bouki dream of reaching?",
+        "options":  [
+                        "London",
+                        "New York",
+                        "Paris",
+                        "Rome"
+                    ],
+        "answer":  2,
+        "explanation":  "The restored film was released by the Criterion Collection as part of Martin Scorsese\u0027s World Cinema Project.",
+        "source":  "https://www.criterion.com/films/28412-touki-bouki",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who directed the anime film Your Name (2016)?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Makoto Shinkai",
+                        "Mamoru Hosoda",
+                        "Satoshi Kon"
+                    ],
+        "answer":  1,
+        "explanation":  "It was the highest-grossing film in Japan in 2016 and one of the highest-grossing animated films of all time.",
+        "source":  "https://en.wikipedia.org/wiki/Your_Name",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What happens to the two teenagers in Your Name?",
+        "options":  [
+                        "They swap bodies",
+                        "They travel in time together",
+                        "They turn invisible",
+                        "They swap memories only"
+                    ],
+        "answer":  0,
+        "explanation":  "Mitsuha lives in a rural town and Taki in Tokyo. They wake up in each other\u0027s bodies and leave notes.",
+        "source":  "https://en.wikipedia.org/wiki/Your_Name",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-007",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which company made the 2007 puzzle game Portal?",
+        "options":  [
+                        "Nintendo",
+                        "Valve",
+                        "Blizzard",
+                        "Epic Games"
+                    ],
+        "answer":  1,
+        "explanation":  "It was released on 10 October 2007 as part of The Orange Box.",
+        "source":  "https://en.wikipedia.org/wiki/Portal_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-008",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Portal grew out of a student project from which institute?",
+        "options":  [
+                        "MIT",
+                        "DigiPen Institute of Technology",
+                        "Carnegie Mellon",
+                        "Full Sail University"
+                    ],
+        "answer":  1,
+        "explanation":  "The project was called Narbacular Drop. Valve hired the team and turned the idea into a full game.",
+        "source":  "https://en.wikipedia.org/wiki/Narbacular_Drop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-009",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "The Legend of Zelda: Breath of the Wild launched in March 2017 alongside which console?",
+        "options":  [
+                        "Nintendo Switch",
+                        "PlayStation 5",
+                        "Xbox One X",
+                        "Nintendo 3DS"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also released on the Wii U. It won Game of the Year at The Game Awards in 2017.",
+        "source":  "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-010",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "In Breath of the Wild, what limits how far you can climb or glide?",
+        "options":  [
+                        "A stamina meter",
+                        "A timer",
+                        "A weight limit",
+                        "Your hearts"
+                    ],
+        "answer":  0,
+        "explanation":  "Almost any surface can be climbed, but climbing and gliding use stamina. Rain makes climbing harder.",
+        "source":  "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "George Orwell was the pen name of which writer?",
+        "options":  [
+                        "Eric Blair",
+                        "Aldous Huxley",
+                        "Arthur Koestler",
+                        "Evelyn Waugh"
+                    ],
+        "answer":  0,
+        "explanation":  "Nineteen Eighty-Four was published on 8 June 1949. Orwell wrote much of it on the island of Jura.",
+        "source":  "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "In Nineteen Eighty-Four, what is Newspeak?",
+        "options":  [
+                        "A newspaper",
+                        "A pared-down language meant to limit thought",
+                        "A secret code of the rebels",
+                        "A type of telescreen"
+                    ],
+        "answer":  1,
+        "explanation":  "The Party\u0027s vocabulary shrinks to make dissenting ideas impossible to express. Winston Smith works at the Ministry of Truth.",
+        "source":  "https://en.wikipedia.org/wiki/Newspeak",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-013",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Solaris (1961) was written by a novelist from which country?",
+        "options":  [
+                        "Russia",
+                        "Czechoslovakia",
+                        "Poland",
+                        "Hungary"
+                    ],
+        "answer":  2,
+        "explanation":  "Stanisław Lem was unhappy with the first English translation, which was made from a French version. A direct translation by Bill Johnston appeared in 2011.",
+        "source":  "https://en.wikipedia.org/wiki/Solaris_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-014",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which Russian director made the 1972 film of Solaris?",
+        "options":  [
+                        "Sergei Eisenstein",
+                        "Andrei Tarkovsky",
+                        "Nikita Mikhalkov",
+                        "Elem Klimov"
+                    ],
+        "answer":  1,
+        "explanation":  "Lem was reportedly unhappy with it. Steven Soderbergh made another version in 2002.",
+        "source":  "https://en.wikipedia.org/wiki/Solaris_(1972_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-015",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who wrote the graphic novel Watchmen?",
+        "options":  [
+                        "Neil Gaiman",
+                        "Frank Miller",
+                        "Alan Moore",
+                        "Grant Morrison"
+                    ],
+        "answer":  2,
+        "explanation":  "Dave Gibbons illustrated it. It was published by DC Comics as a twelve-issue series in 1986 and 1987.",
+        "source":  "https://en.wikipedia.org/wiki/Watchmen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-016",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  3,
+        "question":  "Watchmen is the only graphic novel on which magazine\u0027s 2005 list of the best English-language novels since 1923?",
+        "options":  [
+                        "Time",
+                        "The Guardian",
+                        "Newsweek",
+                        "The New Yorker"
+                    ],
+        "answer":  0,
+        "explanation":  "It also received a special Hugo Award.",
+        "source":  "https://en.wikipedia.org/wiki/Watchmen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-017",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who played Vito Corleone in The Godfather (1972)?",
+        "options":  [
+                        "Al Pacino",
+                        "Robert De Niro",
+                        "Marlon Brando",
+                        "James Caan"
+                    ],
+        "answer":  2,
+        "explanation":  "Brando won Best Actor at the 45th Academy Awards. Pacino played his son, Michael.",
+        "source":  "https://en.wikipedia.org/wiki/The_Godfather",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-018",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "The Godfather was based on a best-selling 1969 novel by whom?",
+        "options":  [
+                        "Mario Puzo",
+                        "Truman Capote",
+                        "Norman Mailer",
+                        "Don DeLillo"
+                    ],
+        "answer":  0,
+        "explanation":  "Puzo co-wrote the screenplay with the director, Francis Ford Coppola. They won Best Adapted Screenplay.",
+        "source":  "https://en.wikipedia.org/wiki/The_Godfather",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-019",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Umm Kulthum, the \u0027Star of the East\u0027, was a singer from which country?",
+        "options":  [
+                        "Egypt",
+                        "Lebanon",
+                        "Iraq",
+                        "Morocco"
+                    ],
+        "answer":  0,
+        "explanation":  "Her concerts were broadcast on the radio, and about four million people are said to have attended her funeral in 1975.",
+        "source":  "https://en.wikipedia.org/wiki/Umm_Kulthum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-020",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "When were Umm Kulthum\u0027s famous radio concerts typically broadcast?",
+        "options":  [
+                        "Every Friday morning",
+                        "On the first Thursday of each month",
+                        "At every full moon",
+                        "Every Sunday night"
+                    ],
+        "answer":  1,
+        "explanation":  "Accounts say the streets of Cairo emptied as people gathered around radios to listen.",
+        "source":  "https://www.npr.org/2010/03/15/124612595/umm-kulthum-the-lady-of-cairo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-021",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who wrote the music and lyrics of the musical Hamilton?",
+        "options":  [
+                        "Stephen Sondheim",
+                        "Andrew Lloyd Webber",
+                        "Lin-Manuel Miranda",
+                        "Jonathan Larson"
+                    ],
+        "answer":  2,
+        "explanation":  "It opened on Broadway in August 2015, and won eleven Tony Awards and the 2016 Pulitzer Prize for Drama.",
+        "source":  "https://en.wikipedia.org/wiki/Hamilton_(musical)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-022",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Hamilton is based on a biography of Alexander Hamilton by whom?",
+        "options":  [
+                        "Ron Chernow",
+                        "Walter Isaacson",
+                        "David McCullough",
+                        "Doris Kearns Goodwin"
+                    ],
+        "answer":  0,
+        "explanation":  "Miranda picked up Chernow\u0027s book on holiday and saw a hip-hop story in it.",
+        "source":  "https://en.wikipedia.org/wiki/Alexander_Hamilton_(biography)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who is the climber in the documentary Free Solo?",
+        "options":  [
+                        "Reinhold Messner",
+                        "Tommy Caldwell",
+                        "Alex Honnold",
+                        "Chris Sharma"
+                    ],
+        "answer":  2,
+        "explanation":  "He climbed El Capitan without ropes in June 2017. The film won the Oscar for Best Documentary Feature.",
+        "source":  "https://en.wikipedia.org/wiki/Free_Solo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
+    },
+    {
+        "id":  "e6-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Free Solo follows an attempt to climb which rock face, without ropes?",
+        "options":  [
+                        "Half Dome",
+                        "The Eiger",
+                        "El Capitan",
+                        "Mount Rushmore"
+                    ],
+        "answer":  2,
+        "explanation":  "The route was Freerider, in Yosemite National Park, about 900 metres high.",
+        "source":  "https://en.wikipedia.org/wiki/Free_Solo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  6
     }
 ]

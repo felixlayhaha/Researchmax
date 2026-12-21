@@ -79,7 +79,18 @@
     'Film':'e1','African & Diaspora Film':'e7','African Film':'e7','African Music':'e19','Animation':'e11','Anime':'e10','Board Games':'e14',
     'Tabletop Games':'e14','Indie Games':'e14','Comics':'e17','Comics & Graphic Novels':'e17','East Asian Drama':'e10','East Asian Film':'e3',
     'East Asian Music':'e19','Japanese Games':'e13','Latin Music':'e19','MENA Music':'e19','Music':'e18','Western Music':'e18','Performance':'e20',
-    'South Asian Film':'e4','South Asian Music':'e19','Southeast Asian Film':'e8','Video Games':'e12','Western Video Games':'e12','World Literature':'e16'
+    'South Asian Film':'e4','South Asian Music':'e19','Southeast Asian Film':'e8','Video Games':'e12','Western Video Games':'e12','World Literature':'e16',
+    'Medieval & Early Modern History':'k2','Modern & Contemporary History':'k3','Geography & Places':'k4',
+    'Chemistry, Earth & Life Science':'k6','Nature & Animals':'k7','Mathematics & Logic':'k8','Technology & Computing':'k9',
+    'Politics, Law & Governance':'k11','Psychology & the Mind':'k12','Literature & Storytelling':'k14',
+    'Visual Arts, Architecture & Design':'k15','Music & Performing Arts':'k16','Pop Culture & Media':'k17',
+    'Religion, Myth & Folklore':'k19','Society, Food, Health & Sport':'k20',
+    'Hollywood & Anglophone Film':'e1','European & Russian Cinema':'e2','East Asian Film':'e3','South Asian Film':'e4',
+    'Middle East, North Africa & Turkey':'e5','Latin American & Iberian':'e6','African & Diaspora':'e7',
+    'Southeast Asian & Oceanian':'e8','Western TV Series':'e9','East Asian Drama & Anime':'e10','Animation & Documentary':'e11',
+    'Japanese & East Asian Games':'e13','Indie, Global, Mobile & Tabletop Games':'e14','Western Literature':'e15',
+    'World Literature in Translation':'e16','Comics, Manga, Manhwa & Webtoons':'e17','Western Popular Music':'e18',
+    'Asian, Latin, African & MENA Music':'e19','Podcasts, Stage, Comedy & Local Scenes':'e20'
   };
   function themeForQuestion(q) {
     if (q.section === 'entertainment' && q.genre === 'Literature') return THEMES.e15;
