@@ -4243,5 +4243,185 @@
         "start":  "Listen to it from beginning to end, without skipping, and with the lights low.",
         "together":  "Pick the song that sounds most like a place, and say where you think it is.",
         "ask":  "Can an album capture a country that the band is only visiting?"
+    },
+    {
+        "id":  "ent-pick-280",
+        "theme":  "e1",
+        "title":  "Schindler\u0027s List",
+        "hook":  "A businessman who profited from the war, and then spent his fortune to save more than a thousand people, in a film that is hard to watch and important to see.",
+        "medium":  "Film · USA · 1993",
+        "body":  [
+                     "Directed by Steven Spielberg, Schindler\u0027s List is based on the 1982 book Schindler\u0027s Ark, by Thomas Keneally, about Oskar Schindler, a German businessman who employed Jewish workers in his factories in occupied Poland, and who used his position and his money to protect them from deportation to the death camps. Liam Neeson plays Schindler, Ben Kingsley his accountant Itzhak Stern, and Ralph Fiennes the camp commandant Amon Göth. It is shot largely in black and white.",
+                     "The film won seven Academy Awards at the ceremony in March 1994, including Best Picture and Best Director, which was Spielberg\u0027s first Oscar, and awards for cinematography, editing, score, art direction and adapted screenplay. Neeson and Fiennes were both nominated for acting. It is a long film, of just over three hours, and it contains scenes of extreme violence and cruelty, and it deals with the Holocaust directly.",
+                     "This is not an easy film to choose for an evening, and it is not a feel-good story, though it shows that individuals can make a difference. It is best seen with time and attention, and with room to talk afterwards. Many schools and museums use it as a starting point for learning about the period."
+                 ],
+        "start":  "Choose a time when you have no commitments afterwards, and be aware that it contains graphic violence.",
+        "together":  "Afterwards, take time to talk, and perhaps read about the real people on whom the film is based.",
+        "ask":  "What makes a person act when others look away?"
+    },
+    {
+        "id":  "ent-pick-281",
+        "theme":  "e2",
+        "title":  "Run Lola Run",
+        "hook":  "A woman has twenty minutes to find a hundred thousand marks, and the film plays out the same twenty minutes again and again with a different result.",
+        "medium":  "Film · Germany · 1998",
+        "body":  [
+                     "Written and directed by Tom Tykwer, Run Lola Run follows Lola, played by Franka Potente, who gets a panicked telephone call from her boyfriend, Manni. He has lost a bag with a hundred thousand Deutschmarks that belong to a criminal, and will be killed unless he can replace it in twenty minutes. Lola runs through the streets of Berlin to find the money, and the film then shows how her run goes, and how small changes in timing lead to very different outcomes.",
+                     "The film is short, at about eighty minutes, and fast, with techno music, composed in part by Tykwer, and a mixture of live action, animation and split screens. It became a hit around the world, and a symbol of a new energy in German cinema. It is a thriller, a love story and a playful reflection on chance and choice, along the lines of the question of what would have happened if one thing had gone differently.",
+                     "It is an ideal choice for a night when you want something quick and stylish. It is in German, with subtitles, and the pace is such that you will not have time to get bored."
+                 ],
+        "start":  "Watch it with the sound turned up, since the music is part of the experience.",
+        "together":  "Keep count of the small events that change the outcomes, and compare notes at the end.",
+        "ask":  "If you could replay one twenty minutes of your life, which would you choose?"
+    },
+    {
+        "id":  "ent-pick-282",
+        "theme":  "e3",
+        "title":  "Farewell My Concubine",
+        "hook":  "Two boys from a Peking opera school, a woman who comes between them, and fifty years of Chinese history seen from the stage.",
+        "medium":  "Film · China/Hong Kong · 1993",
+        "body":  [
+                     "Directed by Chen Kaige, Farewell My Concubine follows two performers of Peking opera, Douzi and Shitou, who meet as boys in a harsh training school, and who become stars, playing the roles of a concubine and a king in a famous opera. Leslie Cheung plays Douzi, who plays female parts and whose devotion to his partner is complicated, and Zhang Fengyi plays Shitou. Gong Li plays Juxian, a courtesan who marries Shitou. The story runs from the 1920s to the late 1970s, through war, revolution and the Cultural Revolution.",
+                     "The film shared the Palme d\u0027Or at the Cannes Film Festival in 1993 with The Piano, and was the first Chinese-language film to win the prize. It was banned in China for a time after its success. It is a long and rich film, of about three hours, with colour, music and spectacle, and it is a portrait of how art and politics can collide, and how private feelings survive public upheaval.",
+                     "The film touches on themes of sexuality, jealousy and betrayal, and it includes scenes of violence, including some involving children. It is in Mandarin with subtitles. It rewards attention and a little advance reading about the opera that gives it its name."
+                 ],
+        "start":  "Read a short summary of the opera story of the king and the concubine before you begin.",
+        "together":  "Talk afterwards about whether the performers were loyal to one another, or to their art.",
+        "ask":  "Is it possible to be loyal to both a person and an ideal?"
+    },
+    {
+        "id":  "ent-pick-283",
+        "theme":  "e4",
+        "title":  "Swades",
+        "hook":  "A NASA scientist goes home to look for his childhood nanny, and finds a village that has no electricity and a problem that he cannot ignore.",
+        "medium":  "Film · India · 2004",
+        "body":  [
+                     "Directed by Ashutosh Gowariker, Swades, which means homeland, stars Shah Rukh Khan as Mohan Bhargav, an Indian engineer who works for NASA in the United States. He returns to India to find Kaveri Amma, the woman who raised him, and ends up in a small village in Uttar Pradesh, where he sees the problems that people face, such as caste divisions and lack of power. He decides to stay a while, and tries to bring electricity to the village, through a small hydroelectric project.",
+                     "The music is by A. R. Rahman, with lyrics by Javed Akhtar, and the film is unhurried, at about three hours. It did not do well at the box office when it was released, though it has become a favourite, and is now considered a cult classic. The film is said to have been inspired by a real-life case in which a couple helped a village to generate its own electricity. A scene was filmed at a launch pad at the Kennedy Space Center, which was a first for an Indian film.",
+                     "It is a story about the pull of home, and about the question of what people who have left can give back. It is in Hindi with subtitles, and has songs, and a gentle pace, so it is best watched when you have the time to settle in."
+                 ],
+        "start":  "Settle in with some tea, and be ready for a long, warm film.",
+        "together":  "Talk about what you would do if you saw a real problem in the place you came from.",
+        "ask":  "What do we owe to the places that made us?"
+    },
+    {
+        "id":  "ent-pick-284",
+        "theme":  "e5",
+        "title":  "The Yacoubian Building",
+        "hook":  "The residents of one Cairo apartment block, from a playboy to a rooftop servant, make up a portrait of a whole country.",
+        "medium":  "Film · Egypt · 2006",
+        "body":  [
+                     "Directed by Marwan Hamed, and based on the 2002 novel by Alaa Al Aswany, The Yacoubian Building is set in a once-grand apartment block in central Cairo. The residents include an ageing aristocrat, played by Adel Imam, a young man who is refused a place in the police academy because of his father\u0027s job, a journalist, a businessman who is also a politician, and a young woman who must work to help her family. Their stories connect, and together they show Egyptian society, with its corruption, its inequality and its secrets.",
+                     "The film was reported to be the most expensive Egyptian film to date, with a budget of about three million dollars at the time, and it had a large cast of well-known actors. It was controversial because of its treatment of subjects such as corruption, religious extremism and sexuality, and it was a huge success in Egypt and abroad. The novel was later made into a television series.",
+                     "It is a film with many characters, so it is helpful to keep track of who is who. It is in Arabic with subtitles, and runs for about two and a half hours. It contains adult themes."
+                 ],
+        "start":  "Keep a note of the names of the residents on the first floor and the roof as you go.",
+        "together":  "After the film, talk about which character you found the most sympathetic, and why.",
+        "ask":  "What does a building tell you about the people who live in it?"
+    },
+    {
+        "id":  "ent-pick-285",
+        "theme":  "e6",
+        "title":  "Bacurau",
+        "hook":  "A small village in the Brazilian interior disappears from the map, and its residents discover that someone is hunting them.",
+        "medium":  "Film · Brazil · 2019",
+        "body":  [
+                     "Written and directed by Kleber Mendonça Filho and Juliano Dornelles, Bacurau is set in a remote village in the sertão, the dry interior of north-eastern Brazil, in a near future. Teresa, played by Bárbara Colen, returns for the funeral of her grandmother, and strange things start to happen: the water supply is cut off, the village vanishes from online maps, and visitors arrive with unclear motives. Sônia Braga and Udo Kier also appear.",
+                     "The film is hard to define. It is a western, a thriller, and a satire, and also a political allegory about power, exploitation and the survival of a community. It won the Jury Prize at the Cannes Film Festival in 2019, sharing it with Les Misérables. It contains strong violence, and a streak of dark humour, and it is best approached without knowing too much in advance.",
+                     "It is in Portuguese with subtitles, and is about two hours. If you enjoyed films that start in one genre and move into another, this is an excellent choice."
+                 ],
+        "start":  "Go in knowing as little as you can about the plot.",
+        "together":  "Discuss what the village represents, and who the visitors might stand for.",
+        "ask":  "What makes a community able to defend itself?"
+    },
+    {
+        "id":  "ent-pick-286",
+        "theme":  "e10",
+        "title":  "Naruto",
+        "hook":  "A lonely boy, mocked by his village, who dreams of becoming its leader, in one of the most popular manga and anime of all time.",
+        "medium":  "Manga and anime · Japan · 1999",
+        "body":  [
+                     "Naruto is a manga written and drawn by Masashi Kishimoto, serialised in the magazine Weekly Shonen Jump from 1999 to 2014, and collected in about seventy volumes. The story follows Naruto Uzumaki, a young ninja in the Hidden Leaf Village, who is shunned by the other villagers because of a secret about what is sealed within him. He is determined to become Hokage, the leader of the village, so that people will respect him.",
+                     "The anime, produced by Studio Pierrot, began in 2002 and has run, with its sequel Shippuden, for hundreds of episodes. The manga has sold hundreds of millions of copies around the world, with the figures depending on the source, and the series is one of the best-selling of all time. Its themes are friendship, perseverance and the cost of violence, and it gives a lot of space to the stories of its rivals and enemies.",
+                     "It is a very long series, so it is best to decide in advance how far you want to go. The first part, which has just over two hundred episodes, can be enjoyed as a complete story, and the sequel can be left for later."
+                 ],
+        "start":  "Start with the first season of the anime, or the first volume of the manga.",
+        "together":  "Watch a few episodes each week, and rank your favourite characters.",
+        "ask":  "Does wanting to be respected make someone a better person or a worse one?"
+    },
+    {
+        "id":  "ent-pick-287",
+        "theme":  "e13",
+        "title":  "Metal Gear Solid",
+        "hook":  "A stealth game that talks to you, reads your memory card and wants to know what you think about nuclear weapons.",
+        "medium":  "Video game · Japan · 1998",
+        "body":  [
+                     "Created by Hideo Kojima and developed and published by Konami, Metal Gear Solid was released on the original PlayStation in 1998. You play Solid Snake, a former special forces agent who is brought out of retirement to infiltrate a nuclear weapons facility on Shadow Moses Island in Alaska, where terrorists have taken control. Instead of fighting everyone, the game encourages you to avoid detection, to hide and to use the environment.",
+                     "The game is known for its cinematic style, with long cut-scenes and a story that deals with themes such as the threat of nuclear war and genetic destiny. It is also known for its tricks that use the console itself. In a famous boss fight with Psycho Mantis, the villain appears to read your mind, and tells you to put your controller on the floor, and then makes it vibrate.",
+                     "It was a hit, and led to many sequels, and it is often named among the most important games of its time. It has a lot of talking and a complicated plot, so it is best for players who like story, and it is something to watch together, with one person on the controller."
+                 ],
+        "start":  "Play the first hour, to get a sense of the pace and the style.",
+        "together":  "Take turns with the controller during the boss fights, and keep a list of the surprises.",
+        "ask":  "Can a video game make you think about its subject, as well as play it?"
+    },
+    {
+        "id":  "ent-pick-288",
+        "theme":  "e16",
+        "title":  "The Metamorphosis",
+        "hook":  "A man wakes up as an enormous insect, and the strangest part is how his family reacts.",
+        "medium":  "Novella · Czech/German · 1915",
+        "body":  [
+                     "Franz Kafka\u0027s The Metamorphosis opens with one of the most famous sentences in literature: Gregor Samsa, a travelling salesman, wakes one morning to find that he has been transformed into a gigantic insect. The German word that Kafka used, Ungeziefer, means something like vermin, and translators have used different words, such as bug, cockroach and beetle, since the creature is never described exactly. The story follows Gregor as he is confined to his room, and as his family, who depend on his income, struggle to cope.",
+                     "Kafka lived in Prague and wrote in German, and the story was published in 1915. He insisted in a letter to his publisher that the insect should not be drawn on the cover, so that the reader\u0027s imagination would work, and the first edition respected his wish, though many later editions did not. The tale has been read as a story about alienation, illness, family duty and the pressures of work, and it is short enough to read in one sitting, at about fifty pages.",
+                     "It is a dark and, at times, darkly funny story, and it is best read slowly, with time to think. It makes a good book to read aloud together, a section at a time, in the evenings."
+                 ],
+        "start":  "Read it aloud, taking turns with each of the three parts.",
+        "together":  "After each part, say who you feel most sorry for, and see if you change your mind.",
+        "ask":  "What would your family do if you could no longer do what you do for them?"
+    },
+    {
+        "id":  "ent-pick-289",
+        "theme":  "e19",
+        "title":  "Graceland",
+        "hook":  "An American songwriter travels to South Africa to record with local musicians, and makes an album that brings joy and a long argument.",
+        "medium":  "Album · USA/South Africa · 1986",
+        "body":  [
+                     "Graceland is the seventh solo studio album by Paul Simon. It was recorded between 1985 and 1986, with South African musicians, after Simon heard a cassette of township music, called mbaqanga, and went to Johannesburg to record with the players. It also features the vocal group Ladysmith Black Mambazo, led by Joseph Shabalala, who sing on tracks such as Homeless and Diamonds on the Soles of Her Shoes, and other guests from the United States, Mexico and Louisiana.",
+                     "The album won the Grammy for Album of the Year at the ceremony in 1987, and introduced many listeners around the world to South African music. It was also controversial. At the time, the United Nations had a cultural boycott of South Africa, as a protest against apartheid, and Simon was criticised for breaking it. He argued that he was working with Black musicians, and that the project was a political statement. The debate continues, and a good listener can enjoy the music and also think about the questions it raises.",
+                     "The sound is bright, the grooves are warm, and the lyrics are Simon\u0027s usual blend of wit and sadness. It runs for about forty-three minutes and is an album that works best from beginning to end."
+                 ],
+        "start":  "Listen to the album in order, without skipping, and read the liner notes if you can find them.",
+        "together":  "After listening, talk about whether an artist should go where others are asked not to.",
+        "ask":  "Who decides when borrowing from another culture is a tribute, and when is it a taking?"
+    },
+    {
+        "id":  "ent-pick-290",
+        "theme":  "e20",
+        "title":  "S-Town",
+        "hook":  "A podcast that begins as an investigation of a possible murder in Alabama, and becomes something much stranger and more tender.",
+        "medium":  "Podcast · USA · 2017",
+        "body":  [
+                     "S-Town is a podcast from the creators of Serial and This American Life, hosted and reported by Brian Reed. It began when John B. McLemore, a clock restorer who lived in a small town in Alabama that he called by a rude name, emailed the programme, asking them to investigate an alleged murder. Reed went to the town, and found that the story was not what it seemed, and that McLemore himself was the real subject: brilliant, funny, angry and troubled.",
+                     "All seven chapters were released at once, on 28 March 2017, and the podcast became a sensation. It deals with sensitive subjects, including mental health and a death, and some listeners and critics questioned the ethics of telling the story of someone who had died, and who had not agreed to be the subject of a public work. It is worth knowing that before starting, and thinking about it as you listen.",
+                     "The series runs for about seven hours, and is best heard in order, over a few evenings. It is a good choice for a long drive, or for a quiet night, and the chapters end on turns that make it hard to stop."
+                 ],
+        "start":  "Start with the first chapter, and try not to read anything about the story in advance.",
+        "together":  "After each chapter, guess where the story is going, and say what you think of the narrator.",
+        "ask":  "Who has the right to tell the story of someone\u0027s life?"
+    },
+    {
+        "id":  "ent-pick-291",
+        "theme":  "e17",
+        "title":  "Nausicaä of the Valley of the Wind",
+        "hook":  "Before Studio Ghibli existed, Hayao Miyazaki drew a story about a princess, a poisoned forest and the question of who is really the enemy.",
+        "medium":  "Manga · Japan · 1982",
+        "body":  [
+                     "Nausicaä of the Valley of the Wind is a manga written and drawn by Hayao Miyazaki, serialised in the magazine Animage from 1982 to 1994. It is set in a distant future, a thousand years after a great war has devastated the world, and a poisonous forest, the Sea of Corruption, is spreading and threatening human settlements. Nausicaä, the young princess of a small valley, is a pilot and a scientist who tries to understand the forest and its giant insects, and to stop humans from destroying one another.",
+                     "Miyazaki adapted the first part of the manga into a film in 1984, which became a success, and led to the foundation of Studio Ghibli in 1985. The film covers only a portion of the story, and the manga is longer, darker and more complex, with a richer cast of characters. It is a work about the environment, war and the courage of the individual, and it is considered a classic of the form.",
+                     "If you know the film, the manga is a rewarding next step, and if you do not, it makes a fine place to start. It is read from right to left, in the Japanese style, in English translations of the standard edition."
+                 ],
+        "start":  "Read the first volume, which is closest to the film.",
+        "together":  "Compare it with the film, if you can, and decide which you prefer.",
+        "ask":  "Can an enemy turn out to be something that you did not understand?"
     }
 ]

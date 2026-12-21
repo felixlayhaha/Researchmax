@@ -21620,5 +21620,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  25
+    },
+    {
+        "id":  "k26-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which year did the Carrington Event solar storm occur?",
+        "options":  [
+                        "1859",
+                        "1789",
+                        "1921",
+                        "1989"
+                    ],
+        "answer":  0,
+        "explanation":  "Richard Carrington and Richard Hodgson observed the flare on 1 September.",
+        "source":  "https://www.nesdis.noaa.gov/about/k-12-education/space-weather/what-was-the-carrington-event",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-002",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which technology of the day was disrupted by the 1859 storm?",
+        "options":  [
+                        "The telegraph",
+                        "The telephone",
+                        "Radio",
+                        "Electric lighting"
+                    ],
+        "answer":  0,
+        "explanation":  "Operators reported sparks and shocks, and some paper caught fire.",
+        "source":  "https://www.history.com/news/a-perfect-solar-superstorm-the-1859-carrington-event",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-003",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which symbol did Ray Tomlinson choose to separate the user name from the host name?",
+        "options":  [
+                        "The at sign",
+                        "The hash sign",
+                        "The ampersand",
+                        "The percent sign"
+                    ],
+        "answer":  0,
+        "explanation":  "He chose it because it did not appear in names, and read naturally as at.",
+        "source":  "https://www.npr.org/sections/alltechconsidered/2016/03/07/469492182/in-memoriam-ray-tomlinson-who-put-the-sign-in-your-email",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-004",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What did Tomlinson say about the text of the first test email?",
+        "options":  [
+                        "He said it was forgettable and he had forgotten it",
+                        "He said it was QWERTYUIOP",
+                        "He said it was Hello world",
+                        "He said it was a poem"
+                    ],
+        "answer":  0,
+        "explanation":  "The QWERTYUIOP story is often repeated, but is not backed by his own account.",
+        "source":  "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-005",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which company launched the first widely used charge card in 1950?",
+        "options":  [
+                        "Diners Club",
+                        "Visa",
+                        "Mastercard",
+                        "Barclays"
+                    ],
+        "answer":  0,
+        "explanation":  "Its early cards were used mainly at restaurants in New York.",
+        "source":  "https://www.history.com/articles/when-were-credit-cards-invented",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-006",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which bank launched the BankAmericard in 1958, which later became Visa?",
+        "options":  [
+                        "Bank of America",
+                        "Chase",
+                        "Citibank",
+                        "Wells Fargo"
+                    ],
+        "answer":  0,
+        "explanation":  "It was launched in California and later renamed Visa, in 1976.",
+        "source":  "https://www.nerdwallet.com/blog/credit-cards/history-credit-card/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-007",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "In the mirror test, what is placed on the animal\u0027s face?",
+        "options":  [
+                        "A mark, such as a dot of dye",
+                        "A hat",
+                        "A mask",
+                        "A smell"
+                    ],
+        "answer":  0,
+        "explanation":  "The animal passes if it touches the mark on its own body while looking in the mirror.",
+        "source":  "https://www.livescience.com/animals/which-animals-can-recognize-themselves-in-the-mirror",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-008",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which psychologist developed the mirror test for animals in 1970?",
+        "options":  [
+                        "Gordon Gallup Jr.",
+                        "B. F. Skinner",
+                        "Jean Piaget",
+                        "Harry Harlow"
+                    ],
+        "answer":  0,
+        "explanation":  "He tested chimpanzees marked with red dye.",
+        "source":  "https://wikipedia.com/wiki/Rouge_Test",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-009",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "How many keys does The Well-Tempered Clavier cover in each book?",
+        "options":  [
+                        "24",
+                        "12",
+                        "7",
+                        "48"
+                    ],
+        "answer":  0,
+        "explanation":  "There is a prelude and fugue in each of the 24 major and minor keys.",
+        "source":  "https://www.wikipedia.com/wiki/Well_Tempered_Clavier",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-010",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which year was Book I of The Well-Tempered Clavier compiled?",
+        "options":  [
+                        "1722",
+                        "1685",
+                        "1750",
+                        "1801"
+                    ],
+        "answer":  0,
+        "explanation":  "Bach was working at KÃ¶then at the time.",
+        "source":  "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-011",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "On which TV programme did the Beatles appear on 9 February 1964?",
+        "options":  [
+                        "The Ed Sullivan Show",
+                        "The Tonight Show",
+                        "American Bandstand",
+                        "Saturday Night Live"
+                    ],
+        "answer":  0,
+        "explanation":  "About 73 million people watched.",
+        "source":  "https://www.smithsonianmag.com/smart-news/on-this-day-in-1964-73-million-americans-tuned-in-to-watch-the-biggest-act-in-music-180985986/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-012",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Which Beatles single was number one in the US shortly before their Sullivan appearance?",
+        "options":  [
+                        "I Want to Hold Your Hand",
+                        "Hey Jude",
+                        "Yesterday",
+                        "Help!"
+                    ],
+        "answer":  0,
+        "explanation":  "It reached number one on 25 January 1964.",
+        "source":  "https://www.history.com/this-day-in-history/february-9/america-meets-the-beatles-on-the-ed-sullivan-show",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-013",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "In which Connecticut city was the school that led to American Sign Language founded in 1817?",
+        "options":  [
+                        "Hartford",
+                        "New Haven",
+                        "Boston",
+                        "Providence"
+                    ],
+        "answer":  0,
+        "explanation":  "It is now the American School for the Deaf.",
+        "source":  "https://www.history.com/articles/american-sign-language-origins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-014",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which deaf French teacher helped to found the first US school for deaf children?",
+        "options":  [
+                        "Laurent Clerc",
+                        "Louis Braille",
+                        "Charles-Michel de l\u0027Ã‰pÃ©e",
+                        "Pierre Desloges"
+                    ],
+        "answer":  0,
+        "explanation":  "He travelled to the United States with Thomas Gallaudet.",
+        "source":  "https://gallaudet.edu/museum/exhibits/history-through-deaf-eyes/formation-of-a-community/a-language-shared-by-hand-and-heart-laurent-clerc-brings-sign-language-from-paris/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-015",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which year did Suleiman the Magnificent become sultan?",
+        "options":  [
+                        "1520",
+                        "1453",
+                        "1600",
+                        "1389"
+                    ],
+        "answer":  0,
+        "explanation":  "He ruled until 1566.",
+        "source":  "https://www.worldhistory.org/Suleiman_I/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-016",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What was the outcome of the 1529 Ottoman siege of Vienna?",
+        "options":  [
+                        "The Ottomans failed to take the city",
+                        "The city fell",
+                        "A truce was signed",
+                        "The siege was lifted by a naval battle"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often seen as the high point of the Ottoman advance into central Europe.",
+        "source":  "https://www.worldhistory.org/Suleiman_the_Magnificent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-017",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the Amazon\u0027s distinction among the world\u0027s rivers?",
+        "options":  [
+                        "It carries the most water",
+                        "It is the shortest",
+                        "It flows north to south",
+                        "It has no tributaries"
+                    ],
+        "answer":  0,
+        "explanation":  "It carries around a fifth of the river water that reaches the oceans.",
+        "source":  "https://earthobservatory.nasa.gov/images/152742/global-accounting-of-earths-rivers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-018",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the Meeting of the Waters near Manaus?",
+        "options":  [
+                        "The place where the Rio Negro and SolimÃµes flow side by side",
+                        "A waterfall",
+                        "A dam",
+                        "A lake"
+                    ],
+        "answer":  0,
+        "explanation":  "The dark Rio Negro and the pale SolimÃµes run side by side without mixing for kilometres.",
+        "source":  "https://en.Wikipedia.com/wiki/Amazon_River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-019",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Which goddess is worshipped on the main night of Diwali?",
+        "options":  [
+                        "Lakshmi",
+                        "Saraswati",
+                        "Durga",
+                        "Parvati"
+                    ],
+        "answer":  0,
+        "explanation":  "She is the goddess of prosperity.",
+        "source":  "https://www.nationalgeographic.com/history/article/diwali-history-customs-indian-festival-of-lights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-020",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "In the Sikh tradition, what does Bandi Chhor Divas commemorate?",
+        "options":  [
+                        "The release of Guru Hargobind from prison",
+                        "The birth of Guru Nanak",
+                        "The founding of the Khalsa",
+                        "The completion of the Golden Temple"
+                    ],
+        "answer":  0,
+        "explanation":  "It is associated with his release by the Mughal emperor Jahangir in 1619.",
+        "source":  "https://www.open.edu/openlearn/history-the-arts/religious-studies/what-diwali",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which year was the first Tour de France held?",
+        "options":  [
+                        "1903",
+                        "1896",
+                        "1924",
+                        "1950"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran for 2,428 km in six stages.",
+        "source":  "https://www.history.com/news/the-birth-of-the-tour-de-france",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Why is the Tour de France leader\u0027s jersey yellow?",
+        "options":  [
+                        "The newspaper L\u0027Auto was printed on yellow paper",
+                        "It is the colour of the French flag",
+                        "It is visible in the mountains",
+                        "It was the winner\u0027s favourite colour"
+                    ],
+        "answer":  0,
+        "explanation":  "The jersey was introduced in 1919.",
+        "source":  "https://www.mentalfloss.com/sports/why-cyclists-wear-yellow-jerseys",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-023",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which museum was the Mona Lisa when it was stolen in 1911?",
+        "options":  [
+                        "The Louvre",
+                        "The Uffizi",
+                        "The Prado",
+                        "The British Museum"
+                    ],
+        "answer":  0,
+        "explanation":  "The thief was a former Louvre worker, Vincenzo Peruggia.",
+        "source":  "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "k26-024",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In which city was the stolen Mona Lisa recovered in 1913?",
+        "options":  [
+                        "Florence",
+                        "Rome",
+                        "Paris",
+                        "Milan"
+                    ],
+        "answer":  0,
+        "explanation":  "Peruggia tried to sell it to a dealer there.",
+        "source":  "https://www.smithsonianmag.com/history/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Schindler\u0027s List?",
+        "options":  [
+                        "Steven Spielberg",
+                        "Martin Scorsese",
+                        "Oliver Stone",
+                        "Francis Ford Coppola"
+                    ],
+        "answer":  0,
+        "explanation":  "It won seven Oscars in 1994, including Best Picture.",
+        "source":  "https://www.history.com/this-day-in-history/schindlers-list-opens-wins-spielberg-his-first-oscar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "On which book is Schindler\u0027s List based?",
+        "options":  [
+                        "Schindler\u0027s Ark by Thomas Keneally",
+                        "The Pianist",
+                        "Night by Elie Wiesel",
+                        "The Diary of a Young Girl"
+                    ],
+        "answer":  0,
+        "explanation":  "The book was published in 1982.",
+        "source":  "https://www.oscars.org/oscars/ceremonies/1994/memorable-moments",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "How many minutes does Lola have to find the money in Run Lola Run?",
+        "options":  [
+                        "20",
+                        "60",
+                        "5",
+                        "90"
+                    ],
+        "answer":  0,
+        "explanation":  "She must find 100,000 Deutschmarks.",
+        "source":  "https://wikipedia.com/wiki/Lola_rennt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed Run Lola Run?",
+        "options":  [
+                        "Tom Tykwer",
+                        "Wim Wenders",
+                        "Fatih Akin",
+                        "Michael Haneke"
+                    ],
+        "answer":  0,
+        "explanation":  "Franka Potente plays Lola.",
+        "source":  "https://wikipedia.com/wiki/Lola_rennt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Farewell My Concubine shared the 1993 Palme d\u0027Or with which film?",
+        "options":  [
+                        "The Piano",
+                        "Pulp Fiction",
+                        "Wild at Heart",
+                        "Barton Fink"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first Chinese-language film to win the prize.",
+        "source":  "https://EN.wikipedia.com/wiki/1993_Cannes_Film_Festival",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What art form do the main characters of Farewell My Concubine perform?",
+        "options":  [
+                        "Peking opera",
+                        "Kabuki",
+                        "Noh",
+                        "Kunqu puppetry"
+                    ],
+        "answer":  0,
+        "explanation":  "It follows two performers from childhood into the Cultural Revolution.",
+        "source":  "https://www.criterion.com/films/34098-farewell-my-concubinej3XzEr",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who stars as Mohan Bhargav in Swades?",
+        "options":  [
+                        "Shah Rukh Khan",
+                        "Aamir Khan",
+                        "Salman Khan",
+                        "Hrithik Roshan"
+                    ],
+        "answer":  0,
+        "explanation":  "He plays a NASA scientist who returns to India.",
+        "source":  "https://en.wikipedia.org/wiki/Swades",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who composed the music for Swades?",
+        "options":  [
+                        "A. R. Rahman",
+                        "R. D. Burman",
+                        "Pritam",
+                        "Shankar-Ehsaan-Loy"
+                    ],
+        "answer":  0,
+        "explanation":  "Javed Akhtar wrote the lyrics.",
+        "source":  "https://en.wikipedia.org/wiki/Swades",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "In which city is The Yacoubian Building set?",
+        "options":  [
+                        "Cairo",
+                        "Beirut",
+                        "Istanbul",
+                        "Tehran"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in an apartment block in central Cairo.",
+        "source":  "https://en.wikipedia.com/wiki/The_Yacoubian_Building_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who wrote the novel on which The Yacoubian Building is based?",
+        "options":  [
+                        "Alaa Al Aswany",
+                        "Naguib Mahfouz",
+                        "Orhan Pamuk",
+                        "Amin Maalouf"
+                    ],
+        "answer":  0,
+        "explanation":  "The film was directed by Marwan Hamed.",
+        "source":  "https://en.wikipedia.com/wiki/The_Yacoubian_Building_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Which prize did Bacurau win at Cannes in 2019?",
+        "options":  [
+                        "The Jury Prize",
+                        "The Palme d\u0027Or",
+                        "Best Director",
+                        "Best Screenplay"
+                    ],
+        "answer":  0,
+        "explanation":  "It shared the prize with Les MisÃ©rables.",
+        "source":  "https://www.riotimesonline.com/brazilian-film-bacurau-wins-jury-prize-at-cannes-film-festival/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "In which region of Brazil is Bacurau set?",
+        "options":  [
+                        "The north-eastern interior (sertÃ£o)",
+                        "The Amazon",
+                        "Rio de Janeiro",
+                        "The far south"
+                    ],
+        "answer":  0,
+        "explanation":  "The village disappears from online maps.",
+        "source":  "https://wikipedia.com/wiki/Bacurau",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-013",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What does Naruto Uzumaki dream of becoming?",
+        "options":  [
+                        "Hokage",
+                        "A samurai",
+                        "A pirate king",
+                        "A hunter"
+                    ],
+        "answer":  0,
+        "explanation":  "He wants to lead the Hidden Leaf Village.",
+        "source":  "https://EN.wikipedia.com/wiki/Naruto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-014",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "In which magazine was the Naruto manga serialised?",
+        "options":  [
+                        "Weekly Shonen Jump",
+                        "Shonen Magazine",
+                        "Animage",
+                        "Garo"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran from 1999 to 2014.",
+        "source":  "https://www.ebsco.com/research-starters/literature-and-writing/naruto-manga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-015",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which character do you play in Metal Gear Solid?",
+        "options":  [
+                        "Solid Snake",
+                        "Big Boss",
+                        "Raiden",
+                        "Gray Fox"
+                    ],
+        "answer":  0,
+        "explanation":  "The game was directed by Hideo Kojima.",
+        "source":  "https://www.wikipedia.org/wiki/Shadow_Moses_Island",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-016",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What unusual trick does the boss Psycho Mantis use?",
+        "options":  [
+                        "He reads your memory card and makes the controller vibrate",
+                        "He deletes your save",
+                        "He turns off the console",
+                        "He changes the language"
+                    ],
+        "answer":  0,
+        "explanation":  "He asks the player to put the controller on the floor.",
+        "source":  "https://en.wikipedia.org/wiki/Psycho_Mantis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-017",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Metamorphosis?",
+        "options":  [
+                        "Franz Kafka",
+                        "Thomas Mann",
+                        "Hermann Hesse",
+                        "Robert Musil"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1915.",
+        "source":  "https://www.wikipedia.com/wiki/Gregor_Samsa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-018",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What did Kafka ask his publisher not to put on the cover?",
+        "options":  [
+                        "A picture of the insect",
+                        "His name",
+                        "A title",
+                        "A quotation"
+                    ],
+        "answer":  0,
+        "explanation":  "He wanted the reader to imagine it.",
+        "source":  "https://www.mentalfloss.com/article/65675/12-unsettling-facts-about-metamorphosis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-019",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which South African vocal group features on Graceland?",
+        "options":  [
+                        "Ladysmith Black Mambazo",
+                        "Mahotella Queens",
+                        "Soweto Gospel Choir",
+                        "Johnny Clegg\u0027s Savuka"
+                    ],
+        "answer":  0,
+        "explanation":  "The group was led by Joseph Shabalala.",
+        "source":  "https://www.rollingstone.com/feature/paul-simons-graceland-10-things-you-didnt-know-105220/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-020",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Why was Graceland controversial when it was recorded?",
+        "options":  [
+                        "Simon went to South Africa during a cultural boycott",
+                        "It was banned in the US",
+                        "It used samples without credit",
+                        "It was recorded in secret in a prison"
+                    ],
+        "answer":  0,
+        "explanation":  "Simon said it was a collaboration among Black and white musicians.",
+        "source":  "https://en.wikipedia.org/wiki/Graceland_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-021",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "In which US state is S-Town set?",
+        "options":  [
+                        "Alabama",
+                        "Georgia",
+                        "Texas",
+                        "Louisiana"
+                    ],
+        "answer":  0,
+        "explanation":  "The town is Woodstock, Alabama.",
+        "source":  "https://en.wikipedia.org/wiki/S-Town",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-022",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Who hosted S-Town?",
+        "options":  [
+                        "Brian Reed",
+                        "Ira Glass",
+                        "Sarah Koenig",
+                        "Alex Blumberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from the team behind Serial and This American Life.",
+        "source":  "https://time.com/4721146/s-town-podcast-brian-reed-john-mclemore/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-023",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created the NausicaÃ¤ of the Valley of the Wind manga?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Osamu Tezuka",
+                        "Katsuhiro Otomo",
+                        "Rumiko Takahashi"
+                    ],
+        "answer":  0,
+        "explanation":  "It was serialised in Animage from 1982 to 1994.",
+        "source":  "https://Www.Wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
+    },
+    {
+        "id":  "e26-024",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which year was the film of NausicaÃ¤ released?",
+        "options":  [
+                        "1984",
+                        "1976",
+                        "1992",
+                        "2001"
+                    ],
+        "answer":  0,
+        "explanation":  "It helped lead to the foundation of Studio Ghibli in 1985.",
+        "source":  "https://www.wikipedia.org/wiki/Warriors_of_the_Wind",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  26
     }
 ]
