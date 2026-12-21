@@ -24356,5 +24356,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  28
+    },
+    {
+        "id":  "k29-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which battle of 31 BCE ended the hopes of Mark Antony and Cleopatra?",
+        "options":  [
+                        "Actium",
+                        "Pharsalus",
+                        "Philippi",
+                        "Cannae"
+                    ],
+        "answer":  0,
+        "explanation":  "Octavian\u0027s fleet defeated theirs.",
+        "source":  "https://www.worldhistory.org/Cleopatra_VII",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What was notable about Cleopatra\u0027s language skills among the Ptolemies?",
+        "options":  [
+                        "She was the first known to learn Egyptian",
+                        "She refused to speak Greek",
+                        "She only spoke Latin",
+                        "She could not read any language"
+                    ],
+        "answer":  0,
+        "explanation":  "Greek was her first language.",
+        "source":  "https://Wikipedia.com/wiki/Cleopatra",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "On what date was the Bastille stormed in 1789?",
+        "options":  [
+                        "14 July",
+                        "4 July",
+                        "1 May",
+                        "11 November"
+                    ],
+        "answer":  0,
+        "explanation":  "It is now the French national holiday.",
+        "source":  "https://history.com/articles/a-french-mob-storms-the-bastille-225-years-ago",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Roughly how many prisoners were in the Bastille when it was stormed?",
+        "options":  [
+                        "Seven",
+                        "Seventy",
+                        "Seven hundred",
+                        "None at all"
+                    ],
+        "answer":  0,
+        "explanation":  "Its symbolic power mattered more than its inmates.",
+        "source":  "https://www.worldhistory.org/Storming_of_the_Bastille",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which gas do plants release during photosynthesis?",
+        "options":  [
+                        "Oxygen",
+                        "Nitrogen",
+                        "Methane",
+                        "Hydrogen"
+                    ],
+        "answer":  0,
+        "explanation":  "It comes from the splitting of water.",
+        "source":  "https://bio.libretexts.org/Bookshelves/Botany/Introduction_to_Botany_(Shipunov)/03%3A_Photosynthesis/3.01%3A_Discovery_of_Photosynthesis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who showed in the 1770s that plants need light to produce oxygen?",
+        "options":  [
+                        "Jan Ingenhousz",
+                        "Isaac Newton",
+                        "Louis Pasteur",
+                        "Gregor Mendel"
+                    ],
+        "answer":  0,
+        "explanation":  "He built on Joseph Priestley\u0027s work.",
+        "source":  "https://www.ebsco.com/research-starters/history/ingenhousz-discovers-photosynthesis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-007",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What does REM stand for in sleep science?",
+        "options":  [
+                        "Rapid eye movement",
+                        "Regular energy mode",
+                        "Resting eye muscle",
+                        "Recurring evening memory"
+                    ],
+        "answer":  0,
+        "explanation":  "It was described in 1953.",
+        "source":  "https://ebsco.com/research-starters/history/aserinsky-discovers-rem-sleep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-008",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Who co-discovered REM sleep with Eugene Aserinsky?",
+        "options":  [
+                        "Nathaniel Kleitman",
+                        "Sigmund Freud",
+                        "William James",
+                        "Ivan Pavlov"
+                    ],
+        "answer":  0,
+        "explanation":  "He is often called the father of modern sleep research.",
+        "source":  "https://en.wikipedia.org/wiki/Nathaniel_Kleitman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Roughly how often does Halley\u0027s Comet return?",
+        "options":  [
+                        "Every 76 years",
+                        "Every 7 years",
+                        "Every 200 years",
+                        "Every 12 years"
+                    ],
+        "answer":  0,
+        "explanation":  "It last passed the Sun in 1986.",
+        "source":  "https://www.history.com/articles/a-brief-history-of-halleys-comet-sightings",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which European probe flew close to Halley\u0027s Comet in 1986?",
+        "options":  [
+                        "Giotto",
+                        "Voyager",
+                        "Pioneer",
+                        "Rosetta"
+                    ],
+        "answer":  0,
+        "explanation":  "It was named after a painter.",
+        "source":  "https://sci.esa.int/web/giotto/31876-halley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-011",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which ancient Greek poem centres on the anger of Achilles?",
+        "options":  [
+                        "The Iliad",
+                        "The Aeneid",
+                        "Theogony",
+                        "Argonautica"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in the tenth year of the Trojan War.",
+        "source":  "https://ebsco.com/research-starters/literature-and-writing/iliad-homer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-012",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which Trojan king begs Achilles to return Hector\u0027s body?",
+        "options":  [
+                        "Priam",
+                        "Agamemnon",
+                        "Odysseus",
+                        "Nestor"
+                    ],
+        "answer":  0,
+        "explanation":  "He is guided by the god Hermes.",
+        "source":  "https://www.sparknotes.com/lit/iliad/summary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-013",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which two rivers meet at Khartoum to form the Nile?",
+        "options":  [
+                        "The Blue Nile and the White Nile",
+                        "The Congo and the Niger",
+                        "The Tigris and the Euphrates",
+                        "The Zambezi and the Limpopo"
+                    ],
+        "answer":  0,
+        "explanation":  "The Blue Nile starts at Lake Tana in Ethiopia.",
+        "source":  "https://www.livescience.com/57023-nile-river-facts.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-014",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which lake is the traditional source of the White Nile?",
+        "options":  [
+                        "Lake Victoria",
+                        "Lake Chad",
+                        "Lake Tanganyika",
+                        "Lake Nasser"
+                    ],
+        "answer":  0,
+        "explanation":  "Sources disagree on the exact source of the whole river.",
+        "source":  "https://ebsco.com/research-starters/geography-and-cartography/nile-river",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which Greek mathematician bounded pi using a 96-sided polygon?",
+        "options":  [
+                        "Archimedes",
+                        "Euclid",
+                        "Pythagoras",
+                        "Ptolemy"
+                    ],
+        "answer":  0,
+        "explanation":  "He found it lies below 22/7.",
+        "source":  "https://mathworld.wolfram.com/Pi.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Who proved in 1882 that pi is transcendental?",
+        "options":  [
+                        "Ferdinand von Lindemann",
+                        "Johann Lambert",
+                        "Leonhard Euler",
+                        "Carl Friedrich Gauss"
+                    ],
+        "answer":  0,
+        "explanation":  "This showed that squaring the circle is impossible.",
+        "source":  "https://press.princeton.edu/ideas/pi-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which crop failed in Ireland in 1845 and the following years?",
+        "options":  [
+                        "The potato",
+                        "Wheat",
+                        "Barley",
+                        "Oats"
+                    ],
+        "answer":  0,
+        "explanation":  "The cause was blight.",
+        "source":  "https://www.history.com/topics/european-history/irish-potato-famine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-018",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Roughly what share of Ireland\u0027s population was lost between 1845 and 1852?",
+        "options":  [
+                        "A fifth to a quarter",
+                        "About one percent",
+                        "Over three quarters",
+                        "About half"
+                    ],
+        "answer":  0,
+        "explanation":  "Deaths and emigration both contributed.",
+        "source":  "https://eh.net/encyclopedia/irelands-great-famine/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-019",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which artist painted The Starry Night in 1889?",
+        "options":  [
+                        "Vincent van Gogh",
+                        "Claude Monet",
+                        "Paul CÃ©zanne",
+                        "Edvard Munch"
+                    ],
+        "answer":  0,
+        "explanation":  "He painted it at Saint-RÃ©my.",
+        "source":  "https://www.moma.org/collection/works/79802",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-020",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In which museum does The Starry Night hang?",
+        "options":  [
+                        "The Museum of Modern Art, New York",
+                        "The Louvre",
+                        "The Van Gogh Museum",
+                        "The Tate Modern"
+                    ],
+        "answer":  0,
+        "explanation":  "It came through the Lillie P. Bliss Bequest.",
+        "source":  "https://www.moma.org/collection/works/79802",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-021",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Who is credited with inventing the piano around 1700?",
+        "options":  [
+                        "Bartolomeo Cristofori",
+                        "Johann Sebastian Bach",
+                        "Ludwig van Beethoven",
+                        "Antonio Stradivari"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked at the Medici court in Florence.",
+        "source":  "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What does the early name gravicembalo col piano e forte mean?",
+        "options":  [
+                        "Harpsichord with soft and loud",
+                        "Large keyboard for the court",
+                        "Strings played by hand",
+                        "Instrument of the church"
+                    ],
+        "answer":  0,
+        "explanation":  "It was recorded by Scipione Maffei in 1711.",
+        "source":  "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-023",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Who was granted the first US telephone patent in 1876?",
+        "options":  [
+                        "Alexander Graham Bell",
+                        "Thomas Edison",
+                        "Nikola Tesla",
+                        "Samuel Morse"
+                    ],
+        "answer":  0,
+        "explanation":  "It was issued on 7 March 1876.",
+        "source":  "https://www.livescience.com/who-invented-the-telephone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "k29-024",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which rival inventor filed a related caveat on the same day as Bell?",
+        "options":  [
+                        "Elisha Gray",
+                        "Guglielmo Marconi",
+                        "Charles Babbage",
+                        "Joseph Henry"
+                    ],
+        "answer":  0,
+        "explanation":  "The order in which they filed is disputed.",
+        "source":  "https://www.nms.ac.uk/discover-catalogue/did-alexander-graham-bell-invent-the-telephone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Do the Right Thing?",
+        "options":  [
+                        "Spike Lee",
+                        "Martin Scorsese",
+                        "Francis Ford Coppola",
+                        "Steven Spielberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1989.",
+        "source":  "https://en.wikipedia.org/wiki/Do_the_Right_Thing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which Public Enemy song does Radio Raheem play in Do the Right Thing?",
+        "options":  [
+                        "Fight the Power",
+                        "Bring the Noise",
+                        "Don\u0027t Believe the Hype",
+                        "911 Is a Joke"
+                    ],
+        "answer":  0,
+        "explanation":  "The song became the film\u0027s anthem.",
+        "source":  "https://www.loc.gov/static/programs/national-film-preservation-board/documents/do_right_thing2.pdf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Persona?",
+        "options":  [
+                        "Ingmar Bergman",
+                        "Federico Fellini",
+                        "Jean-Luc Godard",
+                        "Andrei Tarkovsky"
+                    ],
+        "answer":  0,
+        "explanation":  "It was shot in Stockholm and on FÃ¥rÃ¶.",
+        "source":  "https://en.wikipedia.com/wiki/Persona_(1966_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which actress plays Elisabet Vogler, who stops speaking, in Persona?",
+        "options":  [
+                        "Liv Ullmann",
+                        "Bibi Andersson",
+                        "Ingrid Bergman",
+                        "Harriet Andersson"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her first film with Bergman.",
+        "source":  "https://www.bfi.org.uk/bfi-film-releases/persona",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Hero (2002)?",
+        "options":  [
+                        "Zhang Yimou",
+                        "Ang Lee",
+                        "Wong Kar-wai",
+                        "John Woo"
+                    ],
+        "answer":  0,
+        "explanation":  "Jet Li stars as Nameless.",
+        "source":  "https://en.Wikipedia.com/wiki/Hero_(2002_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which category was Hero nominated in at the Academy Awards?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Original Score"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated at the 75th Academy Awards.",
+        "source":  "https://www.imdb.com:443/title/tt0299977/awards",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which Shakespeare play is Haider based on?",
+        "options":  [
+                        "Hamlet",
+                        "Macbeth",
+                        "Othello",
+                        "King Lear"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Kashmir in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/Haider_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which director made Haider as part of a Shakespeare trilogy?",
+        "options":  [
+                        "Vishal Bhardwaj",
+                        "Anurag Kashyap",
+                        "Sanjay Leela Bhansali",
+                        "Mani Ratnam"
+                    ],
+        "answer":  0,
+        "explanation":  "The other two films are Maqbool and Omkara.",
+        "source":  "https://www.thenewsminute.com/features/62nd-national-film-awards-haider-shines-healthy-mix-hindi-regional-cinema-20680",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Cairo Station?",
+        "options":  [
+                        "Youssef Chahine",
+                        "Satyajit Ray",
+                        "Abbas Kiarostami",
+                        "Nuri Bilge Ceylan"
+                    ],
+        "answer":  0,
+        "explanation":  "He also played the newspaper seller Qinawi.",
+        "source":  "https://www.criterion.com/films/32722-cairo-station",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "In which year was Cairo Station released?",
+        "options":  [
+                        "1958",
+                        "1923",
+                        "1975",
+                        "1999"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a commercial failure at first.",
+        "source":  "https://www.wikipedia.com/wiki/Cairo_Station",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Which monster film do the sisters watch in The Spirit of the Beehive?",
+        "options":  [
+                        "Frankenstein",
+                        "Dracula",
+                        "The Mummy",
+                        "King Kong"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the 1931 film directed by James Whale.",
+        "source":  "https://www.tcm.com/articles/138067/the-spirit-of-the-beehive",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Who directed The Spirit of the Beehive?",
+        "options":  [
+                        "VÃ­ctor Erice",
+                        "Pedro AlmodÃ³var",
+                        "Luis BuÃ±uel",
+                        "Carlos Saura"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first feature film.",
+        "source":  "https://en.wikipedia.com/wiki/The_Spirit_of_the_Beehive",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created Seinfeld with Jerry Seinfeld?",
+        "options":  [
+                        "Larry David",
+                        "Matt Groening",
+                        "Chuck Lorre",
+                        "David Crane"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran on NBC from 1989 to 1998.",
+        "source":  "https://EN.wikipedia.com/wiki/Seinfeld",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which year did Seinfeld win its Emmy for Outstanding Comedy Series?",
+        "options":  [
+                        "1993",
+                        "1989",
+                        "1998",
+                        "2001"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in the show\u0027s fourth season.",
+        "source":  "https://www.hollywoodreporter.com/news/seinfeld-won-emmys-comedy-series-statuette-1993-1132374",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who directed Samurai Champloo?",
+        "options":  [
+                        "Shinichiro Watanabe",
+                        "Hayao Miyazaki",
+                        "Satoshi Kon",
+                        "Mamoru Oshii"
+                    ],
+        "answer":  0,
+        "explanation":  "He also directed Cowboy Bebop.",
+        "source":  "https://www.Wikipedia.com/wiki/Samurai_Champloo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Which kind of music dominates the Samurai Champloo soundtrack?",
+        "options":  [
+                        "Hip-hop",
+                        "Jazz",
+                        "Heavy metal",
+                        "Country"
+                    ],
+        "answer":  0,
+        "explanation":  "Nujabes contributed tracks.",
+        "source":  "https://www.animenewsnetwork.com/feature/2019-06-26/15-years-of-samurai-champloo/.148299",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio made the 1993 game Doom?",
+        "options":  [
+                        "id Software",
+                        "Blizzard",
+                        "Epic Games",
+                        "Valve"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released as shareware on 10 December 1993.",
+        "source":  "https://www.doomwiki.org/wiki/Doom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the first episode of Doom called?",
+        "options":  [
+                        "Knee-Deep in the Dead",
+                        "Inferno",
+                        "Thy Flesh Consumed",
+                        "Hell on Earth"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the only episode in the shareware version.",
+        "source":  "https://doomwiki.org/wiki/Doom_1",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-019",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Name of the Rose?",
+        "options":  [
+                        "Umberto Eco",
+                        "Italo Calvino",
+                        "Primo Levi",
+                        "Elena Ferrante"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1980.",
+        "source":  "https://www.ebsco.com/research-starters/literature-and-writing/name-rose-umberto-eco",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-020",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What lost book is at the centre of the mystery in The Name of the Rose?",
+        "options":  [
+                        "Aristotle\u0027s book on comedy",
+                        "Plato\u0027s Republic",
+                        "The Book of Kells",
+                        "The Aeneid"
+                    ],
+        "answer":  0,
+        "explanation":  "It is kept in the abbey\u0027s library.",
+        "source":  "https://www.wikipedia.com/wiki/Il_nome_della_rosa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-021",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Which magic drink gives the Gauls superhuman strength in Asterix?",
+        "options":  [
+                        "The druid\u0027s potion",
+                        "Mead",
+                        "Ambrosia",
+                        "Wild boar broth"
+                    ],
+        "answer":  0,
+        "explanation":  "It is brewed by Getafix.",
+        "source":  "https://en.wikipedia.com/wiki/Asterix_the_Gaul",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-022",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "In which magazine did Asterix first appear in 1959?",
+        "options":  [
+                        "Pilote",
+                        "Spirou",
+                        "Tintin",
+                        "Charlie Hebdo"
+                    ],
+        "answer":  0,
+        "explanation":  "It first appeared on 29 October 1959.",
+        "source":  "https://en.wikipedia.org/wiki/Asterix_the_Gaul",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-023",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which instrument did Ravi Shankar play?",
+        "options":  [
+                        "The sitar",
+                        "The tabla",
+                        "The sarod",
+                        "The flute"
+                    ],
+        "answer":  0,
+        "explanation":  "He taught George Harrison.",
+        "source":  "https://faroutmagazine.co.uk/george-harrison-beatles-ravi-shankar-sitar-lesson/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
+    },
+    {
+        "id":  "e29-024",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "In which city was the 1971 Concert for Bangladesh held?",
+        "options":  [
+                        "New York",
+                        "London",
+                        "Los Angeles",
+                        "Calcutta"
+                    ],
+        "answer":  0,
+        "explanation":  "It took place at Madison Square Garden.",
+        "source":  "https://www.npr.org/2021/07/30/1022352422/concert-for-bangladesh",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  29
     }
 ]
