@@ -5323,5 +5323,185 @@
         "start":  "Read the first ten pages aloud, taking one voice each.",
         "together":  "Decide who or what you think Godot is, then swap guesses.",
         "ask":  "What do you do when you are waiting, and how do you know when to stop?"
+    },
+    {
+        "id":  "ent-pick-352",
+        "theme":  "e1",
+        "title":  "Alien",
+        "hook":  "A commercial towing ship answers a distress signal, and something comes aboard with the crew.",
+        "medium":  "Film · UK/USA · 1979",
+        "body":  [
+                     "Directed by Ridley Scott from a screenplay by Dan O\u0027Bannon, based on a story by O\u0027Bannon and Ronald Shusett, Alien follows the crew of the Nostromo, a deep-space cargo ship, who are woken from hibernation to investigate a signal from a nearby moon. The name of the ship was borrowed from a 1904 novel by Joseph Conrad. Sigourney Weaver plays the warrant officer Ripley, and the film made her a star.",
+                     "The creature and its environments were designed by the Swiss artist H. R. Giger, whose biomechanical style gave the film its look. It won the Oscar for Best Visual Effects at the 52nd Academy Awards in April 1980, credited to Giger, Carlo Rambaldi, Brian Johnson, Nick Allder and Dennis Ayling, though it lost in the art direction category. Scott has said that he kept the details of the famous chestburster scene from most of the cast, so that their reactions would be real.",
+                     "It runs for about two hours, and it is a slow-building horror film. It is frightening and violent in places, so it is not for everyone, but it is a classic of both science fiction and horror."
+                 ],
+        "start":  "Watch it in the dark, with the sound up, and do not look anything up beforehand.",
+        "together":  "Talk about the moment when you first realised that the ship was not a safe place.",
+        "ask":  "Why is the fear of something you cannot see so much stronger than the fear of something you can?"
+    },
+    {
+        "id":  "ent-pick-353",
+        "theme":  "e2",
+        "title":  "Wild Strawberries",
+        "hook":  "An elderly professor drives across Sweden to receive an honour, and the journey turns into a review of his life.",
+        "medium":  "Film · Sweden · 1957",
+        "body":  [
+                     "Written and directed by Ingmar Bergman, Wild Strawberries stars the veteran director Victor Sjostrom, a hero of Bergman\u0027s, as Isak Borg, a retired doctor who is travelling to a university to be honoured for fifty years of work. Along the way he stops at places from his past, meets hitchhikers, and has dreams that force him to look at the way he has lived. Bergman said that he thought of Sjostrom for the part only after he had finished the script. Sjostrom was 78 during the shoot, and his health was a concern.",
+                     "The film won the Golden Bear for Best Film at the Berlin International Film Festival in 1958. It is known for its dream sequences, including an opening nightmare that is often seen as a tribute to Sjostrom\u0027s own silent film The Phantom Carriage, and another in which Borg sees his own body in a coffin, which Bergman said was based on a dream of his own.",
+                     "It runs for about an hour and a half, in Swedish with subtitles. It is gentle, serious and often moving, and it is a good film to see together if you are interested in what it means to get old."
+                 ],
+        "start":  "Choose a quiet evening and watch the opening dream with full attention.",
+        "together":  "Each say which memory you would want to revisit if you were Borg.",
+        "ask":  "At the end of your life, what would you want to have been proud of?"
+    },
+    {
+        "id":  "ent-pick-354",
+        "theme":  "e3",
+        "title":  "A Brighter Summer Day",
+        "hook":  "A teenage boy in early 1960s Taipei is drawn into a street gang, in a four-hour film based on a true crime.",
+        "medium":  "Film · Taiwan · 1991",
+        "body":  [
+                     "Directed by Edward Yang, A Brighter Summer Day follows a boy known as Xiao Si\u0027r, played by Chang Chen in his first role, who grows up in Taipei in a family that left mainland China after 1949. The film is based on a real event from the early 1960s, and it uses it to portray a whole society, with many characters, in which the pull of gangs and the tension of the political climate are part of daily life. The title comes from a line of an Elvis Presley song that the characters hear.",
+                     "It runs for 237 minutes, which Criterion describes as a four-hour film. After it was completed in 1991, it was passed over by major festivals, and was not widely seen for many years. A restoration was completed in 2009 by the Cineteca di Bologna, with The Film Foundation\u0027s World Cinema Project, and Criterion released it on Blu-ray in 2016.",
+                     "It is in Mandarin and other languages, with subtitles. It is long, but it is full of life and detail, so it is best watched in two parts over two evenings."
+                 ],
+        "start":  "Split it into two evenings, and do not rush the first hour.",
+        "together":  "Choose which of the many characters you would most like to know more about.",
+        "ask":  "How much of who we become is decided by the place and time in which we grow up?"
+    },
+    {
+        "id":  "ent-pick-355",
+        "theme":  "e4",
+        "title":  "Mother India",
+        "hook":  "A poor peasant woman holds her family together through flood, famine and a debt that never ends.",
+        "medium":  "Film · India · 1957",
+        "body":  [
+                     "Directed by Mehboob Khan, Mother India stars Nargis as Radha, a woman who raises her sons alone after her husband leaves, while a moneylender presses her for payment. Sunil Dutt and Rajendra Kumar play her sons. The film is a remake of Khan\u0027s own 1940 film Aurat, and it is one of the most famous works of Indian cinema, with Radha treated as a symbol of the nation as well as a character.",
+                     "It was India\u0027s first nomination for the Oscar for Best Foreign Language Film, at the 30th Academy Awards in 1958. It did not win, and accounts differ on how close it came, with one saying it lost by a single vote in the third round and another saying by a single point. The winner was Nights of Cabiria, directed by Federico Fellini. At home, the film won Filmfare awards for Best Film and Best Director, and Nargis won Best Actress.",
+                     "It runs for about two and three quarter hours, in Hindi with subtitles. It is an epic melodrama with songs, and it is emotional, so you may need tissues."
+                 ],
+        "start":  "Choose a weekend afternoon and settle in for a classic.",
+        "together":  "Talk about what you think the film is saying about duty and sacrifice.",
+        "ask":  "When a story makes one person stand for a whole country, what does it gain and what does it lose?"
+    },
+    {
+        "id":  "ent-pick-356",
+        "theme":  "e5",
+        "title":  "Wadjda",
+        "hook":  "A ten-year-old girl in Riyadh sets out to buy a bicycle, in the first feature film to be shot entirely in Saudi Arabia.",
+        "medium":  "Film · Saudi Arabia · 2012",
+        "body":  [
+                     "Wadjda was written and directed by Haifaa al-Mansour, and it was her first feature film. It tells the story of a girl who wants a bicycle so that she can race a boy from her neighbourhood, even though girls are not expected to ride bicycles. To raise the money, she enters a Quran recitation competition at her school. The bicycle becomes a symbol of freedom.",
+                     "UCLA\u0027s film archive and the BFI both describe it as the first feature to be shot entirely in Saudi Arabia, and the first by a woman director from the country. Because women were not supposed to mix with men in public, al-Mansour reportedly directed some scenes from a van, using a walkie-talkie. It premiered at the Venice Film Festival in 2012, in the Orizzonti section, and won several awards there, including the Interfilm Award and the CinemAvvenire Award.",
+                     "It runs for about an hour and thirty minutes, in Arabic with subtitles. It is warm and funny as well as serious, and it is suitable for most ages."
+                 ],
+        "start":  "Watch it on an ordinary evening, and notice how small the girl\u0027s wish seems at first.",
+        "together":  "Talk about something you wanted as a child that you were told you could not have.",
+        "ask":  "What would you do to get something that everyone around you says is not for you?"
+    },
+    {
+        "id":  "ent-pick-357",
+        "theme":  "e6",
+        "title":  "Y Tu Mama Tambien",
+        "hook":  "Two Mexican teenagers and an older woman set out on a road trip to a beach that may not exist.",
+        "medium":  "Film · Mexico · 2001",
+        "body":  [
+                     "Directed by Alfonso Cuaron, who wrote the film with his brother Carlos, Y Tu Mama Tambien, which means And Your Mother Too, is a road film starring Gael Garcia Bernal and Diego Luna as two friends, and Maribel Verdu as an older woman who goes with them. The trip across Mexico is a way of showing the country behind the characters, with its class divisions and its politics, which are told by a narrator in short asides.",
+                     "At the 2001 Venice Film Festival, the Cuaron brothers won the Golden Osella for the screenplay, and Bernal and Luna each won the Marcello Mastroianni Award for best young actor. It was nominated for the Oscar for Best Original Screenplay at the 75th Academy Awards. It broke box office records in Mexico when it opened in the summer of 2001. Cuaron later won the Oscar for Best Director for Roma.",
+                     "It runs for about an hour and forty minutes, in Spanish with subtitles. It is sexually explicit and has adult themes, so it is for adults, and it is more serious than its opening might suggest."
+                 ],
+        "start":  "Watch it in the evening, and pay attention to the narrator\u0027s asides.",
+        "together":  "Talk about a road trip that changed something between you and a friend.",
+        "ask":  "What do we really learn about someone when we travel with them?"
+    },
+    {
+        "id":  "ent-pick-358",
+        "theme":  "e9",
+        "title":  "The Twilight Zone",
+        "hook":  "A half-hour anthology of strange tales, each with a twist, introduced by the writer who made most of them.",
+        "medium":  "TV series · USA · 1959–1964",
+        "body":  [
+                     "The Twilight Zone was created and presented by Rod Serling, and it ran on CBS for five seasons, from October 1959 to June 1964, with 156 episodes. Each episode told a separate story, often of science fiction, fantasy or horror, and often with a surprise at the end. Serling wrote many of the scripts, and he used the genre to say things about prejudice, war and fear that were hard to say in other formats.",
+                     "Among the best known episodes are Time Enough at Last, which aired in November 1959, in which Burgess Meredith plays a bookish bank teller who survives a nuclear attack and finds himself, for the first time, with all the time to read. It was based on a short story by Lynn Venable, and Serling named it as one of his favourites. Another is Eye of the Beholder, from November 1960, directed by Douglas Heyes, which has a famous twist ending.",
+                     "Each episode is around twenty-five minutes, so you can watch several in an evening. They are in black and white, and some of the effects look old, but the stories hold up."
+                 ],
+        "start":  "Start with Time Enough at Last, and then pick the next one by chance.",
+        "together":  "After each one, try to guess what the twist means beyond the plot.",
+        "ask":  "What makes a twist ending satisfying rather than just surprising?"
+    },
+    {
+        "id":  "ent-pick-359",
+        "theme":  "e13",
+        "title":  "Katamari Damacy",
+        "hook":  "The King of All Cosmos has knocked all the stars out of the sky, and a tiny prince has to roll a sticky ball to replace them.",
+        "medium":  "Video game · Japan · 2004",
+        "body":  [
+                     "Katamari Damacy was directed by Keita Takahashi and was developed and published by Namco for the PlayStation 2. It was released in Japan on 18 March 2004. In the story, the King of All Cosmos, in a drunken moment, destroys all the stars and the moon, and sends his tiny son, the Prince, to Earth to roll up objects with a sticky ball called a katamari, which will then be turned into new stars. The bigger the ball gets, the larger the things it can pick up, from pins and sweets to people, buildings and eventually islands.",
+                     "Takahashi had trouble persuading the company to make the game, and it was developed by a small team on a budget of less than one million dollars, with help from students at the Namco Digital Hollywood Game Laboratory. It became a cult hit and led to several sequels, beginning with We Love Katamari in 2005. It is in the collection of the Museum of Modern Art in New York. A high-definition remaster, Katamari Damacy Reroll, was released on Windows and Nintendo Switch in December 2018.",
+                     "It is cheerful, silly and easy to pick up, so it works well as a game for two when you take turns. Sessions are short, and the game is non-violent."
+                 ],
+        "start":  "Play the first level in turn, and compare what each of you managed to roll up.",
+        "together":  "Name the most absurd object you picked up, and invent a story for it.",
+        "ask":  "What is it about picking things up and making them bigger that is so satisfying?"
+    },
+    {
+        "id":  "ent-pick-360",
+        "theme":  "e15",
+        "title":  "The Hitchhiker\u0027s Guide to the Galaxy",
+        "hook":  "The Earth is demolished to make way for a hyperspace bypass, and the one man who survives has only a towel.",
+        "medium":  "Novel · UK · 1979",
+        "body":  [
+                     "Douglas Adams\u0027s The Hitchhiker\u0027s Guide to the Galaxy began as a radio comedy on BBC Radio 4, first broadcast on 8 March 1978, and was turned into a novel, published in London on 12 October 1979. The novel is based on the first four episodes, or fits, of the radio series. The hero is Arthur Dent, played in the original radio cast by Simon Jones, who is taken off the Earth by his friend Ford Prefect, an alien researcher for the Guide of the title, just before it is destroyed.",
+                     "The book is a comic space adventure, and it is full of jokes about bureaucracy, philosophy and the strangeness of the universe. One theme is the importance of towels to a traveller. Its answer to the ultimate question of life, the universe and everything has become one of the best-known jokes in science fiction, though the question itself is never established.",
+                     "It is short and easy to read aloud, and it is a good book to share, a few chapters at a time. It has been adapted for television, stage and film, as well as radio."
+                 ],
+        "start":  "Read the first chapter aloud, and see whether you can stop.",
+        "together":  "Make a list of the five things that you would put in your own travel guide to Earth.",
+        "ask":  "If the planet had to be demolished, what would you want recorded about it?"
+    },
+    {
+        "id":  "ent-pick-361",
+        "theme":  "e16",
+        "title":  "The Trial",
+        "hook":  "A bank clerk is arrested one morning for a crime nobody will name, and spends the rest of the book trying to find out what it is.",
+        "medium":  "Novel · Czech/German · 1925",
+        "body":  [
+                     "The Trial, in German Der Process, was written by Franz Kafka in 1914 and 1915 and published after his death. Josef K., a bank officer, is arrested on his thirtieth birthday by men who will not tell him why, and is drawn into a legal system whose workings he cannot understand. The adjective Kafkaesque, used for situations of bewildering bureaucracy, comes from works like this.",
+                     "Kafka did not finish it. The manuscript consisted of 161 loose pages torn from notebooks, which he had bundled together into chapters. After his death in 1924, his friend and literary executor Max Brod edited the text and published it, on 26 April 1925 according to Wikipedia, though another source says 3 June. Kafka had asked Brod to burn his unpublished work, and Brod refused, though some, including Milan Kundera, have doubted that Kafka\u0027s wishes were as clear as Brod said.",
+                     "It is short enough to read in a few evenings, and many editions are available in translation. It is dark, and sometimes very funny."
+                 ],
+        "start":  "Read the first chapter aloud, and notice how calm Josef K. is at the start.",
+        "together":  "Talk about a time when you faced a rule or a system that nobody could explain.",
+        "ask":  "Is it worse to be punished for something you did not do or never to know what you are accused of?"
+    },
+    {
+        "id":  "ent-pick-362",
+        "theme":  "e18",
+        "title":  "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+        "hook":  "David Bowie invents an alien rock star, and then plays him so well that the character takes over.",
+        "medium":  "Album · UK · 1972",
+        "body":  [
+                     "The Rise and Fall of Ziggy Stardust and the Spiders from Mars was released by RCA Records on 16 June 1972, and it was David Bowie\u0027s fifth studio album. It tells, in a loose way, the story of Ziggy, an alien rock star who arrives on Earth as it nears its end, and who is destroyed by his own fame. It was recorded at Trident Studios in London, and co-produced by Bowie and Ken Scott, who had worked with him on his previous albums and had also worked as an engineer for the Beatles.",
+                     "The Spiders from Mars were Mick Ronson on guitar, Trevor Bolder on bass and Mick Woodmansey on drums. Ronson, who also wrote string arrangements, is often called the unsung hero of the record, and his guitar playing gives the album much of its drive. The songs include Starman, Ziggy Stardust, Suffragette City and Rock \u0027n\u0027 Roll Suicide. The album is often ranked as one of the greatest glam rock albums.",
+                     "It lasts under forty minutes, and is best listened to in one go. It is a good album to listen to together with the lights low and the volume up."
+                 ],
+        "start":  "Play it start to finish on a Saturday night, and do not skip tracks.",
+        "together":  "Choose the song that you would pick as the one that tells the story best.",
+        "ask":  "At what point does a persona stop being a mask and become the person?"
+    },
+    {
+        "id":  "ent-pick-363",
+        "theme":  "e19",
+        "title":  "Mustt Mustt, by Nusrat Fateh Ali Khan",
+        "hook":  "The greatest qawwali singer of his time meets a Western rock star\u0027s studio, and a devotional tradition goes out into the wider world.",
+        "medium":  "Album · Pakistan/UK · 1990",
+        "body":  [
+                     "Nusrat Fateh Ali Khan was a Pakistani singer who was widely seen as the leading performer of qawwali, a form of devotional music from the Sufi tradition, in his time. He came from a family of musicians, and his father, Fateh Ali Khan, was skilled in both classical music and qawwali. His voice, with its great range and power, could take a single phrase and develop it for many minutes.",
+                     "In 1988, he worked with Peter Gabriel on the soundtrack for the film The Last Temptation of Christ, and he was then signed to Gabriel\u0027s label, Real World Records. Mustt Mustt, released in 1990, was made with the producer Michael Brook, and it mixes his singing with modern production, in what one source calls a landmark meeting of Sufi qawwali singing and Bristol dub. The title track, which has appeared in variants such as Lost in His Work, was remixed and became widely known in the West.",
+                     "Khan died in 1997 at the age of 48, and he is buried in Faisalabad. His music is long, ecstatic and hypnotic, and it is a good introduction to qawwali for those who have not heard it. It does not matter if you do not understand the words."
+                 ],
+        "start":  "Listen to the title track first, and then a longer traditional qawwali for contrast.",
+        "together":  "Close your eyes for one track, and then describe what you felt.",
+        "ask":  "Can music that was made for worship reach people who do not share the faith?"
     }
 ]

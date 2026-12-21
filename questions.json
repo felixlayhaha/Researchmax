@@ -27092,5 +27092,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  31
+    },
+    {
+        "id":  "k32-001",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Who took the Victoria back to Spain to complete the first circumnavigation?",
+        "options":  [
+                        "Juan Sebastian Elcano",
+                        "Ferdinand Magellan",
+                        "Vasco da Gama",
+                        "Francisco Pizarro"
+                    ],
+        "answer":  0,
+        "explanation":  "Magellan had been killed in the Philippines in 1521.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-002",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "About how many men completed the voyage back to Spain in 1522?",
+        "options":  [
+                        "18",
+                        "180",
+                        "88",
+                        "2"
+                    ],
+        "answer":  0,
+        "explanation":  "Only one of the five original ships made it home.",
+        "source":  "https://www.history.com/this-day-in-history/september-6/magellans-expedition-circumnavigates-globe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which US city did the 1955-56 bus boycott take place?",
+        "options":  [
+                        "Montgomery",
+                        "Birmingham",
+                        "Selma",
+                        "Little Rock"
+                    ],
+        "answer":  0,
+        "explanation":  "It began after Rosa Parks was arrested.",
+        "source":  "https://www.nps.gov/articles/montgomery-bus-boycott.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which Supreme Court case, affirmed in November 1956, struck down bus segregation laws?",
+        "options":  [
+                        "Browder v. Gayle",
+                        "Brown v. Board of Education",
+                        "Plessy v. Ferguson",
+                        "Loving v. Virginia"
+                    ],
+        "answer":  0,
+        "explanation":  "Claudette Colvin was among the plaintiffs.",
+        "source":  "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which ship rescued the survivors of the Titanic?",
+        "options":  [
+                        "The Carpathia",
+                        "The Olympic",
+                        "The Britannic",
+                        "The Lusitania"
+                    ],
+        "answer":  0,
+        "explanation":  "It arrived about an hour and a half after the sinking.",
+        "source":  "https://www.wikipedia.org/wiki/Titanic_wreck",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which year was the wreck of the Titanic found?",
+        "options":  [
+                        "1985",
+                        "1912",
+                        "1955",
+                        "2001"
+                    ],
+        "answer":  0,
+        "explanation":  "Robert Ballard led the expedition.",
+        "source":  "https://www.nationalgeographic.com/culture/article/titanic-lost-found",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which friend of Newton paid to have the Principia printed?",
+        "options":  [
+                        "Edmond Halley",
+                        "Robert Hooke",
+                        "Christopher Wren",
+                        "Robert Boyle"
+                    ],
+        "answer":  0,
+        "explanation":  "The Royal Society had little money at the time.",
+        "source":  "https://www.aps.org/apsnews/2000/07/isaac-newton-principia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which scientist accused Newton of plagiarising the inverse-square law?",
+        "options":  [
+                        "Robert Hooke",
+                        "Gottfried Leibniz",
+                        "Johannes Kepler",
+                        "Edmond Halley"
+                    ],
+        "answer":  0,
+        "explanation":  "Newton added a brief acknowledgement to calm him.",
+        "source":  "https://newtonproject.ox.ac.uk/view/texts/normalized/OTHE00128",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-009",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In which city did Archimedes live?",
+        "options":  [
+                        "Syracuse",
+                        "Athens",
+                        "Alexandria",
+                        "Corinth"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a Greek city on Sicily.",
+        "source":  "https://www.worldhistory.org/archimedes/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-010",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Roman writer gave the best-known account of the golden crown story?",
+        "options":  [
+                        "Vitruvius",
+                        "Livy",
+                        "Tacitus",
+                        "Cicero"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is not found in Archimedes\u0027 own works.",
+        "source":  "https://www.scientificamerican.com/article/fact-or-fiction-archimede",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-011",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which city is Rembrandt\u0027s The Night Watch held?",
+        "options":  [
+                        "Amsterdam",
+                        "Paris",
+                        "London",
+                        "Madrid"
+                    ],
+        "answer":  0,
+        "explanation":  "It hangs in the Rijksmuseum.",
+        "source":  "https://www.rijksmuseum.nl/en/stories/dutch-masters/story/rembrandt-rijn-10",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-012",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Why is The Night Watch called by that name when it does not show a night scene?",
+        "options":  [
+                        "Aged varnish made it look dark",
+                        "It was painted at night",
+                        "It shows a nocturnal parade",
+                        "The artist named it after a play"
+                    ],
+        "answer":  0,
+        "explanation":  "The scene is set in daylight.",
+        "source":  "https://en.wikipedia.com/wiki/The_Night_Watch",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-013",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which dynasty built most of the Great Wall that survives today?",
+        "options":  [
+                        "Ming",
+                        "Qin",
+                        "Tang",
+                        "Qing"
+                    ],
+        "answer":  0,
+        "explanation":  "Qin Shi Huang is often wrongly given the credit.",
+        "source":  "https://www.smithsonianmag.com/history/sticky-rice-mortar-view-space-and-more-fun-facts-about-chinas-great-wall-180962197/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-014",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Can the Great Wall be seen from the Moon with the naked eye?",
+        "options":  [
+                        "No",
+                        "Yes, easily",
+                        "Only at night",
+                        "Only in winter"
+                    ],
+        "answer":  0,
+        "explanation":  "Neil Armstrong said it was definitely not visible.",
+        "source":  "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-015",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What was the name of the lifeboat that Shackleton sailed to South Georgia?",
+        "options":  [
+                        "James Caird",
+                        "Endurance",
+                        "Discovery",
+                        "Nimrod"
+                    ],
+        "answer":  0,
+        "explanation":  "The journey was about 800 miles.",
+        "source":  "https://www.wikipedia.org/wiki/James_Caird_(boat)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-016",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which sea was Endurance crushed by ice in 1915?",
+        "options":  [
+                        "The Weddell Sea",
+                        "The Ross Sea",
+                        "The Bering Sea",
+                        "The Barents Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "She sank on 21 November 1915.",
+        "source":  "https://www.history.com/articles/shackleton-endurance-survival",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-017",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "On which holy day did the Great Lisbon earthquake strike in 1755?",
+        "options":  [
+                        "All Saints\u0027 Day",
+                        "Christmas Day",
+                        "Easter Sunday",
+                        "Epiphany"
+                    ],
+        "answer":  0,
+        "explanation":  "Candles lit in churches helped start fires.",
+        "source":  "https://www.history.com/this-day-in-history/earthquake-takes-heavy-toll-on-lisbon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-018",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which French writer satirised optimism after the earthquake in Candide?",
+        "options":  [
+                        "Voltaire",
+                        "Rousseau",
+                        "Diderot",
+                        "Montesquieu"
+                    ],
+        "answer":  0,
+        "explanation":  "Candide appeared in 1759.",
+        "source":  "https://ebsco.com/research-starters/history/great-lisbon-earthquake",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-019",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "On which Greek island was Pythagoras born?",
+        "options":  [
+                        "Samos",
+                        "Crete",
+                        "Rhodes",
+                        "Lesbos"
+                    ],
+        "answer":  0,
+        "explanation":  "He later moved to Croton in southern Italy.",
+        "source":  "https://plato.stanford.edu/entries/pythagoras/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-020",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What does the Pythagorean theorem relate?",
+        "options":  [
+                        "The sides of a right-angled triangle",
+                        "The angles of any triangle",
+                        "The area of a circle",
+                        "The volume of a sphere"
+                    ],
+        "answer":  0,
+        "explanation":  "The square of the longest side equals the sum of the other two squares.",
+        "source":  "https://plato.stanford.edu/archives/spr2023/entries/pythagoras/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "On which date did the final Emancipation Proclamation take effect?",
+        "options":  [
+                        "1 January 1863",
+                        "4 July 1776",
+                        "22 September 1862",
+                        "9 April 1865"
+                    ],
+        "answer":  0,
+        "explanation":  "A preliminary version came after Antietam.",
+        "source":  "https://www.nps.gov/articles/the-emancipation-proclamation.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which of these border states was excluded from the Emancipation Proclamation?",
+        "options":  [
+                        "Kentucky",
+                        "Virginia",
+                        "Georgia",
+                        "Texas"
+                    ],
+        "answer":  0,
+        "explanation":  "Maryland and Missouri were also excluded.",
+        "source":  "https://www.nps.gov/stories/the-emancipation-proclamation.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-023",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which people built the city of Petra?",
+        "options":  [
+                        "The Nabataeans",
+                        "The Phoenicians",
+                        "The Hittites",
+                        "The Assyrians"
+                    ],
+        "answer":  0,
+        "explanation":  "They grew rich on the incense trade.",
+        "source":  "https://www.history.com/topics/ancient-history/petra",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "k32-024",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Swiss traveller rediscovered Petra for the West in 1812?",
+        "options":  [
+                        "Johann Ludwig Burckhardt",
+                        "Heinrich Schliemann",
+                        "Howard Carter",
+                        "Austen Henry Layard"
+                    ],
+        "answer":  0,
+        "explanation":  "He travelled disguised as a Muslim scholar.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/petra",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Alien (1979)?",
+        "options":  [
+                        "Ridley Scott",
+                        "James Cameron",
+                        "John Carpenter",
+                        "Steven Spielberg"
+                    ],
+        "answer":  0,
+        "explanation":  "Sigourney Weaver plays Ripley.",
+        "source":  "https://en.wikipedia.com/wiki/Alien_1979",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which Swiss artist designed the creature in Alien?",
+        "options":  [
+                        "H. R. Giger",
+                        "Salvador Dali",
+                        "Hans Arp",
+                        "Paul Klee"
+                    ],
+        "answer":  0,
+        "explanation":  "He shared the Oscar for visual effects.",
+        "source":  "https://www.tcm.com/articles/276997/alien",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Wild Strawberries?",
+        "options":  [
+                        "Ingmar Bergman",
+                        "Lars von Trier",
+                        "Roy Andersson",
+                        "Bo Widerberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1957.",
+        "source":  "https://www.criterion.com/current/posts/186-wild-strawberries",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which silent-film pioneer played Isak Borg?",
+        "options":  [
+                        "Victor Sjostrom",
+                        "Max von Sydow",
+                        "Erland Josephson",
+                        "Gunnar Bjornstrand"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Bergman\u0027s idol.",
+        "source":  "https://bfi.org.uk/film/1faaf5fe-3e93-5791-9e22-80f9e8f53e84/wild-strawberries",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Which director made A Brighter Summer Day?",
+        "options":  [
+                        "Edward Yang",
+                        "Hou Hsiao-hsien",
+                        "Ang Lee",
+                        "Tsai Ming-liang"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in 1960s Taipei.",
+        "source":  "https://www.criterion.com/films/28596-a-brighter-summer-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Roughly how long is A Brighter Summer Day?",
+        "options":  [
+                        "About four hours",
+                        "About 90 minutes",
+                        "About two hours",
+                        "About six hours"
+                    ],
+        "answer":  0,
+        "explanation":  "It runs for 237 minutes.",
+        "source":  "https://bfi.org.uk/film/0e535956-629b-5e96-8fdc-6c6034fef935/a-brighter-summer-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which actress played Radha in Mother India?",
+        "options":  [
+                        "Nargis",
+                        "Madhubala",
+                        "Meena Kumari",
+                        "Waheeda Rehman"
+                    ],
+        "answer":  0,
+        "explanation":  "She won the Filmfare Best Actress award.",
+        "source":  "https://en.wikipedia.com/wiki/Mother_India",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which film beat Mother India for the Best Foreign Language Film Oscar?",
+        "options":  [
+                        "Nights of Cabiria",
+                        "La Strada",
+                        "Wild Strawberries",
+                        "Ikiru"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Federico Fellini.",
+        "source":  "https://theprint.in/feature/reel-take/mother-india-hindi-cinema-oscar-nomination/2835292",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Wadjda?",
+        "options":  [
+                        "Haifaa al-Mansour",
+                        "Nadine Labaki",
+                        "Asghar Farhadi",
+                        "Elia Suleiman"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her first feature film.",
+        "source":  "https://en.wikipedia.org/wiki/Wadjda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What does the girl in Wadjda want to buy?",
+        "options":  [
+                        "A bicycle",
+                        "A kite",
+                        "A guitar",
+                        "A scooter"
+                    ],
+        "answer":  0,
+        "explanation":  "She wants to race a boy.",
+        "source":  "https://www.bfi.org.uk/node/11730",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed Y Tu Mama Tambien?",
+        "options":  [
+                        "Alfonso Cuaron",
+                        "Guillermo del Toro",
+                        "Alejandro Inarritu",
+                        "Pedro Almodovar"
+                    ],
+        "answer":  0,
+        "explanation":  "He co-wrote it with his brother Carlos.",
+        "source":  "https://en.wikipedia.com/wiki/Y_tu_mama_tambien",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Which Oscar category was Y Tu Mama Tambien nominated in?",
+        "options":  [
+                        "Best Original Screenplay",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Cinematography"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated at the 75th Academy Awards.",
+        "source":  "https://oscars.fandom.com/wiki/Y_Tu_Mam%C3%A1_Tambi%C3%A9n",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created and hosted The Twilight Zone?",
+        "options":  [
+                        "Rod Serling",
+                        "Alfred Hitchcock",
+                        "Gene Roddenberry",
+                        "Orson Welles"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran on CBS from 1959.",
+        "source":  "https://www.wikipedia.org/wiki/Twilight_Zone,_The_(1959)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In Time Enough at Last, what does Henry Bemis love to do?",
+        "options":  [
+                        "Read books",
+                        "Play chess",
+                        "Paint",
+                        "Build clocks"
+                    ],
+        "answer":  0,
+        "explanation":  "Burgess Meredith played him.",
+        "source":  "https://www.history.com/articles/7-memorable-moments-from-the-original-twilight-zone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-015",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which company developed Katamari Damacy?",
+        "options":  [
+                        "Namco",
+                        "Sega",
+                        "Konami",
+                        "Capcom"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released for the PlayStation 2 in 2004.",
+        "source":  "https://en.wikipedia.org/wiki/Katamari_Damacy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-016",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What does the Prince roll up in Katamari Damacy?",
+        "options":  [
+                        "Objects, to make new stars",
+                        "Snowballs",
+                        "Coins",
+                        "Enemy soldiers"
+                    ],
+        "answer":  0,
+        "explanation":  "The King of All Cosmos destroyed the stars.",
+        "source":  "https://www.moma.org/collection/works/164919",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Hitchhiker\u0027s Guide to the Galaxy?",
+        "options":  [
+                        "Douglas Adams",
+                        "Terry Pratchett",
+                        "Arthur C. Clarke",
+                        "Isaac Asimov"
+                    ],
+        "answer":  0,
+        "explanation":  "It began on BBC Radio 4 in 1978.",
+        "source":  "https://www.wikipedia.org/wiki/HGTTG",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the hero of The Hitchhiker\u0027s Guide?",
+        "options":  [
+                        "Arthur Dent",
+                        "Zaphod Beeblebrox",
+                        "Marvin",
+                        "Slartibartfast"
+                    ],
+        "answer":  0,
+        "explanation":  "He is rescued by Ford Prefect.",
+        "source":  "https://penguin.co.uk/articles/2021/03/hitchhikers-guide-galaxy-douglas-adams-42-facts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-019",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Trial?",
+        "options":  [
+                        "Franz Kafka",
+                        "Thomas Mann",
+                        "Hermann Hesse",
+                        "Stefan Zweig"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published after his death.",
+        "source":  "https://wikiwand.com/EN/The_Trial",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-020",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which friend of Kafka edited and published The Trial?",
+        "options":  [
+                        "Max Brod",
+                        "Franz Werfel",
+                        "Robert Musil",
+                        "Karl Kraus"
+                    ],
+        "answer":  0,
+        "explanation":  "Kafka had asked him to burn his unpublished work.",
+        "source":  "https://www.penguinrandomhouse.com/books/89257/the-trial-by-franz-kafka/9780805210408",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-021",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which musician created the character Ziggy Stardust?",
+        "options":  [
+                        "David Bowie",
+                        "Elton John",
+                        "Marc Bolan",
+                        "Lou Reed"
+                    ],
+        "answer":  0,
+        "explanation":  "The album was released in 1972.",
+        "source":  "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-022",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which guitarist was a key member of the Spiders from Mars?",
+        "options":  [
+                        "Mick Ronson",
+                        "Jeff Beck",
+                        "Brian May",
+                        "Peter Frampton"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote string arrangements.",
+        "source":  "https://EN.wikipedia.com/wiki/Mick_Ronson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-023",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which musical tradition is Nusrat Fateh Ali Khan best known for?",
+        "options":  [
+                        "Qawwali",
+                        "Flamenco",
+                        "Highlife",
+                        "Gamelan"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Sufi devotional form.",
+        "source":  "https://www.aljazeera.com/features/2022/8/16/nusrat-fateh-ali-khan-pakistans-fearless-musical-icon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
+    },
+    {
+        "id":  "e32-024",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Whose record label released Mustt Mustt?",
+        "options":  [
+                        "Peter Gabriel\u0027s Real World",
+                        "Brian Eno\u0027s Opal",
+                        "Island Records",
+                        "Motown"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out in 1990.",
+        "source":  "https://en.wikipedia.org/wiki/Mustt_Mustt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  32
     }
 ]
