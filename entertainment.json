@@ -426,5 +426,102 @@
         "start":  "Play it from the start, in order. It is under 40 minutes.",
         "together":  "Put it on in the background of a slow Sunday, and see how long it takes for either of you to start humming along.",
         "ask":  "Why do you think a very quiet record became a worldwide hit? What is the quietest music you love?"
+    },
+    {
+        "id":  "ent-pick-028",
+        "theme":  "e1",
+        "title":  "Casablanca",
+        "medium":  "Film · USA · 1942",
+        "hook":  "A cynical café owner, an old love, and the line between staying out of it and doing the right thing.",
+        "body":  [
+                     "*Casablanca* is set in the Moroccan city of Casablanca in the early years of the Second World War, when it was a waiting room for refugees trying to reach neutral Lisbon and then America. Rick Blaine, played by Humphrey Bogart, runs a nightclub, Rick\u0027s Café Américain, where everyone from Nazi officers to petty thieves to desperate travellers ends up. He insists that he sticks his neck out for nobody. Then Ilsa, played by Ingrid Bergman, walks in with her husband, a resistance leader, and a story that Rick has never forgotten.",
+                     "It was directed by Michael Curtiz and based on an unproduced stage play, *Everybody Comes to Rick\u0027s*. The script was being rewritten while the film was shot, by a changing team of writers. Despite that, or perhaps because of it, it is a remarkably polished piece of storytelling, with lines that have become part of the language.",
+                     "It won three Academy Awards, for Best Picture, Best Director and Best Screenplay, at the ceremony held in 1944. The film opened in late 1942, just as Allied forces landed in North Africa, which gave it unexpected topicality.",
+                     "Do not be put off by its age or its black and white photography. It is funny, romantic and tense by turns, and the supporting cast, including Claude Rains as a charming police captain and Peter Lorre as a nervous dealer, is a pleasure to watch."
+                 ],
+        "start":  "The standard restored version is easy to find on most rental services. Watch with the sound up: the music, including the song \"As Time Goes By\", is part of the story.",
+        "together":  "Keep a score of how many lines you recognise before you have seen the film. You may be surprised.",
+        "ask":  "Was Rick right to do what he did at the end? What would you have done?"
+    },
+    {
+        "id":  "ent-pick-029",
+        "theme":  "e3",
+        "title":  "Parasite",
+        "medium":  "Film · South Korea · 2019",
+        "hook":  "A poor family finds a way into a rich one\u0027s house, and the film keeps changing shape.",
+        "body":  [
+                     "*Parasite* (*Gisaengchung*) was directed by Bong Joon-ho, who co-wrote it with Han Jin-won. It begins as a comic story about a struggling family, the Kims, who live in a cramped semi-basement and fold pizza boxes for a little money. When the son gets a chance to tutor the daughter of the wealthy Park family, a plan begins to form.",
+                     "To say much more would spoil it. The film moves from comedy to suspense to something much darker, and one of its great pleasures is that it keeps surprising you. It is also a story about class, about who gets to look down on whom, and about the small humiliations of wealth and poverty. The houses themselves, one high on a hill and one down a flight of steps, tell the story visually.",
+                     "It was the first South Korean film to win the Palme d\u0027Or at the Cannes Film Festival, in 2019. At the 2020 Academy Awards, it won four Oscars, including Best Picture and Best Director, and it was the first non-English-language film to win Best Picture.",
+                     "It contains violence and some disturbing scenes, and it is better to go in knowing as little as you can. It is also surprisingly funny."
+                 ],
+        "start":  "Watch the Korean original with subtitles. Avoid trailers and spoilers beforehand, and resist looking up the ending.",
+        "together":  "Pause at the end of the first hour and each write down where you think it is going. Compare afterwards.",
+        "ask":  "Who, if anyone, is the \"parasite\" in the film? Did your answer change as the story went on?"
+    },
+    {
+        "id":  "ent-pick-030",
+        "theme":  "e4",
+        "title":  "Lagaan",
+        "medium":  "Film · India (Hindi) · 2001",
+        "hook":  "A village of farmers, a heavy tax, and a cricket match against the British Empire.",
+        "body":  [
+                     "*Lagaan* (the title means \"land tax\", with the subtitle *Once Upon a Time in India*) is a Hindi film written and directed by Ashutosh Gowariker and produced by its star, Aamir Khan. It is set in a village in Gujarat during the British Raj. The monsoon has failed, and the villagers cannot pay the tax they owe.",
+                     "A proud British officer, Captain Russell, offers a wager. If the villagers can beat his regiment at cricket, a game they have never played, the tax will be cancelled for three years. If they lose, they will owe triple. Bhuvan, a young farmer played by Khan, accepts the challenge on behalf of the village, and has to turn a mixed group of farmers, a blacksmith, a fortune-teller and an outcast into a team.",
+                     "It is long, nearly four hours, and has songs, a love triangle and a rousing finale. It is also a sports film, a historical drama and a story about unity across caste and religion. The music is by A. R. Rahman.",
+                     "It was nominated for the Academy Award for Best Foreign Language Film at the 2002 ceremony, only the third Indian film to be nominated, after *Mother India* and *Salaam Bombay!*. It did not win, but it became one of the most loved Hindi films of its time. You do not need to know cricket to follow it. Many fans say that part of the fun is that the villagers do not either."
+                 ],
+        "start":  "Watch it in two sittings if you like. An interval in the middle is traditional in Indian cinema, and the film is built around one.",
+        "together":  "Make some snacks for the second half, which is basically one long match, and cheer for the village.",
+        "ask":  "Which member of the team would you most want on yours, and why?"
+    },
+    {
+        "id":  "ent-pick-031",
+        "theme":  "e14",
+        "title":  "Stardew Valley",
+        "medium":  "Video game · USA · 2016",
+        "hook":  "You inherit a run-down farm, and the game lets you take your time.",
+        "body":  [
+                     "*Stardew Valley* is a farming and life simulation game made almost entirely by one person, Eric Barone, who works under the name ConcernedApe. Barone spent around four years developing it on his own before its release on PC in 2016, writing the code, drawing the art and composing the music. It was inspired by the Japanese series *Harvest Moon*, and it has since grown into one of the best-selling independent games ever made, with tens of millions of copies sold.",
+                     "You play someone who leaves a stressful office job to take over a neglected farm left by a grandfather. You clear land, plant crops, raise animals, fish, explore caves and mine ore. There is also a small town full of characters to befriend, with their own stories and festivals through the changing seasons. You can marry one of them, if you like.",
+                     "Nothing forces you to hurry. If you miss a day\u0027s watering, nothing terrible happens. The pleasure is in the routine and in the slow improvement of your farm and of your relationships. There are quiet mysteries and a little combat, but it is mostly a game about getting to know a place.",
+                     "It supports multiplayer, so you and a partner can run the same farm. It is a very good game for a couple, since the tasks divide naturally: one tends the animals, the other mines."
+                 ],
+        "start":  "It is on PC, consoles and phones. Do not worry about doing it \"right\". The first season is a good time to experiment.",
+        "together":  "Play multiplayer on one farm, and agree on who does which job. Plan a shared goal for each season.",
+        "ask":  "What would your ideal farm look like, and what would you grow? What would you give up your job for?"
+    },
+    {
+        "id":  "ent-pick-032",
+        "theme":  "e17",
+        "title":  "Maus",
+        "medium":  "Graphic novel · USA · 1980–1991",
+        "hook":  "A cartoonist asks his father about the Holocaust, and draws the answers as mice and cats.",
+        "body":  [
+                     "*Maus* is a graphic novel by Art Spiegelman, serialised between 1980 and 1991 and collected in two volumes. It tells two stories at once. One is the story of Vladek Spiegelman, a Polish Jew who survived Auschwitz and other camps. The other is the story of the present-day relationship between Vladek, now elderly, difficult and often infuriating, and his son Art, who is trying to record his father\u0027s memories while coping with his own complicated feelings.",
+                     "Spiegelman draws the characters as animals: Jews as mice, Germans as cats, Poles as pigs, and so on. It is a deliberate device, and an uncomfortable one, which draws attention to how people are sorted into categories, and also how the categories fail. The drawings are black and white, plain and dense, and the book is full of small, specific details.",
+                     "In 1992, *Maus* received a special Pulitzer Prize, the only comic or graphic novel to have received that honour. It is often taught in schools and universities.",
+                     "In January 2022, a school board in McMinn County, Tennessee, voted to remove the book from its eighth-grade curriculum, citing some profanity and a drawing of a nude female mouse. Spiegelman and many others criticised the decision, and the book\u0027s sales rose sharply afterward. You can make up your own mind about the argument, but it is a good reminder of what the book contains.",
+                     "It is a heavy book, about genocide, and it is also about family, guilt and the difficulty of telling the truth about suffering. It is not easy, but it is among the most important comics ever made."
+                 ],
+        "start":  "Read the first volume, *My Father Bleeds History*, first. If you want to continue, the second is *And Here My Troubles Began*.",
+        "together":  "Read it over several evenings rather than at one go, and talk afterwards. It deserves time.",
+        "ask":  "Why do you think Spiegelman chose to draw people as animals? Did it make the story easier or harder to read?"
+    },
+    {
+        "id":  "ent-pick-033",
+        "theme":  "e19",
+        "title":  "Zombie",
+        "medium":  "Music · Nigeria · Afrobeat · 1976",
+        "hook":  "An album of long, joyful grooves that was also an attack on soldiers, and the government answered with violence.",
+        "body":  [
+                     "*Zombie* is an album by the Nigerian musician Fela Kuti and his band Afrika 70, released in 1976. Fela was the creator of **Afrobeat**, a style that mixes West African highlife and Yoruba rhythms with funk, jazz and long, hypnotic grooves. A typical Fela track lasts ten minutes or more, with a driving rhythm section, interlocking guitars, a horn section and call-and-response vocals.",
+                     "The title track is a sharp satire. It compares Nigerian soldiers to zombies, men who follow orders without thinking. The words are simple, a chorus mimicking military commands, and the music is irresistible. The original release was only two long songs, running about 25 minutes in total. It was released in Nigeria in 1976, and in the UK in 1977.",
+                     "Its message did not go unanswered. Fela lived with his family, band and followers in a compound in Lagos that he called the Kalakuta Republic and declared independent of the Nigerian state. In 1977, according to most accounts, around a thousand soldiers attacked it. Fela was beaten, the compound was burned, his studio and equipment were destroyed, and his mother, the activist Funmilayo Ransome-Kuti, was thrown from a window and later died from her injuries. Sources differ on some of the dates and details.",
+                     "He continued to make music, and to be arrested and harassed, for the rest of his life. He died in 1997. Today he is regarded as one of the most important African musicians of the 20th century, and Afrobeat has inspired a large number of later artists."
+                 ],
+        "start":  "Listen to the title track first, with the volume up. Then play the second track, \"Mister Follow Follow\", which is a similar groove with its own message.",
+        "together":  "Dance in the kitchen. It is hard to listen to this music while standing still.",
+        "ask":  "Can music change a government? Can you think of a song that has made you see something differently?"
     }
 ]

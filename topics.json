@@ -612,5 +612,143 @@
                          "Wikipedia\u0027s article on the Proto-Indo-European language has a good list of reconstructed words, with their descendants in many languages."
                      ],
         "ask":  "Pick a common word, like \"mother\", \"three\" or \"night\", and compare it in all the languages you each know. Can you spot the family resemblance?"
+    },
+    {
+        "id":  "top-028",
+        "title":  "The Antikythera mechanism: an ancient astronomical computer",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "Pulled from a Greek shipwreck in 1901, a corroded lump of bronze turned out to be full of gears.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "In 1900, a group of Greek sponge divers sheltering from a storm dived off the tiny island of Antikythera, between Crete and the Greek mainland, and found a shipwreck loaded with statues, pottery and other treasures. A year later, an organised salvage effort began to raise the finds. Among them was a shapeless lump of corroded bronze and wood that looked unimportant. Months later, it split open and showed what looked like a gear wheel. It has been puzzling people ever since.",
+                     "The object is now called the **Antikythera mechanism**. Only about a third of it survives, in 82 fragments. When complete, it was a box perhaps the size of a shoebox, with a hand crank on the side, dials on the front and back, and a train of interlocking bronze gears inside. It is usually dated to the second or early first century BCE, and the shipwreck itself to around the first century BCE. Exactly when the mechanism was built is still debated, and scholars have proposed different dates.",
+                     "What was it for? It took more than a century of work to find out. The British historian of science Derek de Solla Price studied it with X-rays in the 1950s to 1970s and concluded that it was a calendar computer, a device for calculating the positions of the Sun and Moon. In the 2000s, an international team used much more powerful X-ray and 3D imaging, and deciphered thousands of letters of tiny inscriptions, a kind of built-in instruction manual, which revealed more.",
+                     "The back of the device had two large spiral dials. One was based on the **Metonic cycle**, the observation that 19 years is almost exactly 235 lunar months, which is useful for reconciling a lunar calendar with the solar year. The other showed the **Saros cycle**, a period of 223 lunar months after which eclipses of the Sun and Moon tend to repeat, allowing eclipses to be predicted. A smaller dial tracked the four-year cycle of the great Greek games, including the Olympic Games. On the front, a pointer showed the date, and the positions of the Sun and Moon against the zodiac, and the Moon\u0027s phase, which was displayed by a small rotating ball half silvered and half dark.",
+                     "What makes it remarkable is the gearing. The Moon moves at an uneven speed across the sky, and the mechanism reproduced that variation using a pair of gears with a pin and slot, slightly off-centre from each other. Nothing as sophisticated is known in the ancient world, and similar clockwork does not appear again in the record for well over a thousand years, until medieval astronomical clocks.",
+                     "In 2021, a team at University College London led by Tony Freeth published a proposed reconstruction of the front, which would have shown the motions of the five planets known to the Greeks. It is a theoretical model, built to fit the surviving fragments and the inscriptions, and the team describe it as consistent with the physical evidence, but it remains a proposal, and others may disagree about details.",
+                     "Who made it? We do not know. Ancient writers, including Cicero, mention astronomical devices, associated with Archimedes and with the philosopher Posidonius, so the skills clearly existed. Guesses connect the mechanism with Rhodes, a centre of Greek astronomy, but there is no firm answer.",
+                     "The lesson is that the ancient Greek world was technically more capable than the surviving written record suggests. The mechanism is on display in the National Archaeological Museum in Athens. It is also, more modestly, a reminder that some of history\u0027s most significant objects come out of the sea looking like rubbish."
+                 ],
+        "pointers":  [
+                         "The UCL news page for March 2021, \"Experts recreate a mechanical Cosmos for the world\u0027s first computer\", explains the latest model with pictures.",
+                         "Scientific American has an article, \"Decoding an Ancient Computer\", that tells the story of the 2000s imaging work."
+                     ],
+        "ask":  "What do you think was the mechanism for: teaching, religion, entertainment, or showing off? Who would have paid for it?"
+    },
+    {
+        "id":  "top-029",
+        "title":  "The Ultimatum Game: why we reject free money",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "A simple experiment reveals that people will give up a free gift to punish something that feels unfair.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Imagine someone offers you a deal. They have been given 100 pounds. They must offer you a share, and you can accept or reject. If you accept, you each keep your portion. If you reject, you both get nothing, and the offer cannot be changed. This is the **Ultimatum Game**, and it has been run thousands of times by economists and psychologists around the world.",
+                     "The first experimental study was published in 1982 by the German economists Werner Güth, Rolf Schmittberger and Bernd Schwarze. It was designed to test a standard assumption in economics: that people act to maximise their own gain. If that were true, the answer would be simple. The responder should accept any offer above zero, because even a small amount is better than nothing. And knowing this, the proposer should offer the smallest possible amount.",
+                     "That is not what happens. In studies in many industrialised countries, proposers typically offer something close to half, and average offers are around 40 to 45 per cent. And responders often reject offers that are low, commonly those below about 20 to 30 per cent. They turn down real money, and leave with nothing, to punish a proposer who they feel has been unfair.",
+                     "Why? Several explanations are on offer. One is that people care about fairness, and are willing to pay a price to enforce it. Another is that proposers are partly anticipating rejection, and offering generously out of strategy as well as kindness. A third is emotional: a lowball offer feels insulting, and anger drives rejection. Brain-imaging studies have been used to explore this, though their interpretation is debated.",
+                     "The game became more interesting when it left university labs. In the late 1990s and early 2000s, a team of anthropologists and economists led by Joseph Henrich ran it in fifteen small-scale societies around the world: hunter-gatherers, slash-and-burn farmers, nomadic herders and settled farmers. The results varied widely. Mean offers ranged from about 26 per cent to 58 per cent of the pot, depending on the group. The authors concluded that the standard \"selfish\" model was not supported in any society they studied, but that there was no single universal pattern either. In one group, the Machiguenga of Peru, people made low offers and almost never rejected anything. In others, offers of more than half were common, and sometimes even high offers were refused, which the researchers linked to gift-giving cultures where accepting a big gift creates an obligation.",
+                     "That tells us that ideas of fairness are shaped by culture and daily life. How much you expect to share, and what counts as an insult, depends on how your society works and how people deal with one another.",
+                     "There are limits to what the game proves. The stakes are usually small. The setup is artificial, and people know they are in an experiment. And when people are given a different version, such as one where the proposer simply gives money without the chance of rejection, they tend to be less generous, which suggests that some of the generosity is strategic.",
+                     "Even so, the Ultimatum Game is a useful lens. It reminds us that real people do not behave like the calculating agents in simple economic models, and that fairness, pride and reputation can matter more than a quick profit. It can also help to explain things like pay disputes, divorce settlements and trade negotiations, where a deal that is rational on paper is refused because of how it feels."
+                 ],
+        "pointers":  [
+                         "Henrich and colleagues\u0027 paper, \"Economic man in cross-cultural perspective\", appeared in Behavioral and Brain Sciences in 2005 and is free to read online.",
+                         "Try the game with real coins or sweets, and notice how it feels to be the proposer and the responder."
+                     ],
+        "ask":  "What is the lowest offer you would accept in the game, and why? Would your answer change if the other person were a stranger, a friend or a company?"
+    },
+    {
+        "id":  "top-030",
+        "title":  "The Library of Alexandria: what really happened to it",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "The famous story of a single great fire is almost certainly wrong. The truth is slower and sadder.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "The Library of Alexandria is the most famous library of the ancient world, and probably the most famous lost library of all. It was founded in the early third century BCE in Alexandria, the Egyptian city created by Alexander the Great and ruled after his death by the Greek-speaking Ptolemaic dynasty. It was part of a larger institution called the Mouseion, or \"Museum\", a research centre where scholars were housed and supported by the royal court.",
+                     "The ambition was enormous: to collect the writings of the known world. Ancient stories, some of them probably embellished, say that the Ptolemies sent agents to buy scrolls across the Mediterranean, and that ships arriving in the harbour were searched for books, which were copied, with the original kept. The scholars who worked there produced standard editions of Homer and other Greek classics, catalogued texts, and made advances in geometry, geography and anatomy. We do not know how many scrolls it held. Ancient and modern estimates vary widely, from tens of thousands to several hundred thousand.",
+                     "The popular story is that it was destroyed in one great fire, and a gloomy lesson about lost knowledge is often attached. Historians tell a more complicated story. The first major candidate is Julius Caesar\u0027s war in Alexandria in 48 BCE. In the fighting, a fire broke out, and ancient writers disagree about the damage. Plutarch suggests the library itself was lost, while Cassius Dio says that a great number of books were burned, which may have been warehouses near the harbour. In any case, the library seems to have continued afterwards.",
+                     "Later events took their toll. Much of the royal quarter of the city was destroyed during the Roman emperor Aurelian\u0027s campaign to retake Alexandria from the breakaway Palmyrene forces in the 270s CE. And in 391 CE, following an imperial edict against pagan worship, the Serapeum, a temple that held what was sometimes called a \"daughter library\", was destroyed in violent clashes between pagans and Christians. How much was in the building by then, and whether there were many books left, is unknown.",
+                     "A third version, popular in some retellings, blames the Muslim conquest of Egypt in the 640s, saying that the caliph\u0027s general ordered the books burned as fuel for baths. Historians widely regard this as a legend, since the earliest accounts appear centuries later, and the library had probably vanished long before.",
+                     "Many modern scholars now prefer a story of gradual decline. The library\u0027s royal funding faded as the Ptolemaic dynasty weakened, and scholars were driven away by political upheaval. Papyrus scrolls decay, and they must be recopied by hand every generation or two. When a society stops paying for that, the collection simply wears away. There were fires and wars, but the deeper cause was neglect.",
+                     "One of the lessons is that we should be wary of single dramatic explanations for the loss of knowledge. The myth also took on its modern form partly in the 18th century, when writers such as Edward Gibbon discussed the library\u0027s fate in works that were widely read.",
+                     "The truth may be less cinematic, but it is arguably more relevant. Knowledge is not usually lost in a single blaze. It is lost when nobody pays to preserve it."
+                 ],
+        "pointers":  [
+                         "The National Geographic article \"What Really Destroyed the Library of Alexandria?\" summarises the main theories.",
+                         "The Open University\u0027s free online course page on the Library of Alexandria goes into the sources."
+                     ],
+        "ask":  "If you could save only one book from a library about to disappear, which would you choose? What do you think is the best way to make sure knowledge survives?"
+    },
+    {
+        "id":  "top-031",
+        "title":  "The Cambrian explosion: when animal life burst into the fossil record",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "For most of Earth\u0027s history life was small and soft. Then, in geological terms, animals appear almost overnight.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Earth is about 4.5 billion years old, and for most of that time life was microscopic. Single cells, and later simple multicellular organisms, dominated the planet for billions of years. Then, around 540 million years ago, at the start of a period geologists call the **Cambrian**, the fossil record changes dramatically. Within a span of perhaps 10 to 25 million years, fossils of most of the major groups of animals alive today appear, many with hard shells, skeletons, eyes and limbs. This is the **Cambrian explosion**.",
+                     "Charles Darwin knew about this and worried about it. In *On the Origin of Species*, he described the sudden appearance of trilobites and other animals in the oldest fossil-bearing rocks, with no apparent ancestors, as a problem for his theory of gradual evolution. He suggested that the earlier fossils were missing, because the record was incomplete.",
+                     "He was partly right. Since his time, palaeontologists have found fossils from the period before the Cambrian, called the **Ediacaran**, dated to roughly 570 to 539 million years ago. These include strange frond-like and disc-like organisms that are hard to link with any living group. Some may be early animals; others may belong to lineages that died out. They show that complex life was not absent before the Cambrian, even if the really diverse and well-armoured animals came later.",
+                     "Some of the richest windows into the Cambrian are exceptional fossil sites, where soft tissues were preserved. The Burgess Shale in the Canadian Rockies, discovered in 1909, holds strange creatures such as *Opabinia*, with five eyes and a long nozzle. Chengjiang in southern China has similarly stunning fossils, including early vertebrate relatives. They show that the Cambrian seas contained predators, grazers and burrowers, and animals with all kinds of body plans.",
+                     "Was it really an \"explosion\"? The answer depends on the timescale. Ten or twenty million years is very short compared with the long history of life, but very long compared with human experience. Some scientists argue that the apparent suddenness is partly an artefact of the fossil record, since hard shells and skeletons preserve much better than soft bodies, and the first skeletons appear at this time. Others, looking at chemical and fossil evidence, argue that the diversification began earlier, in the Ediacaran, and continued at a similar pace into the Cambrian, so that it was more like a long fuse than a single bang.",
+                     "What triggered it? There is no agreed answer. Rising oxygen is one popular candidate, since animals need oxygen, but the evidence for a clear jump in oxygen at the right time is mixed, and some studies have found no significant change at the boundary. Other ideas include the evolution of predators, which would have created an arms race of armour and escape, the evolution of new genes for building bodies, and changes in ocean chemistry that made it easy to build shells. Many scientists suspect several factors worked together.",
+                     "The Cambrian explosion matters because it set the pattern for the animal world. The basic body plans that appear then, including those of arthropods, molluscs, worms and the ancestors of vertebrates, are still with us. It is one of the biggest and most debated events in the history of life.",
+                     "A fair summary is that it was a real and dramatic episode, but probably neither as sudden nor as mysterious as the name suggests. It is also a fine example of a scientific problem that has not been fully solved after more than a century and a half."
+                 ],
+        "pointers":  [
+                         "Look up images of Burgess Shale fossils, such as *Opabinia* and *Anomalocaris*. They look like a design competition for aliens.",
+                         "Scientific American has an article, \"What Sparked the Cambrian Explosion?\", on the debate about causes."
+                     ],
+        "ask":  "If you could meet one creature from the Cambrian seas, which would you choose? Which would you rather avoid?"
+    },
+    {
+        "id":  "top-032",
+        "title":  "Crows and ravens: the clever birds",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A bird that bends wire into a hook, and a bird that holds grudges against particular human faces.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "Crows, ravens, rooks, jackdaws, magpies and jays belong to the family **Corvidae**, and they have a reputation for intelligence that puts them in the company of apes and dolphins. Their brains are small by mammal standards, but they are densely packed, and in the tests that scientists have devised, corvids repeatedly turn out to be much cleverer than anyone expected.",
+                     "The most famous case is **tool use**. The New Caledonian crow, a species native to islands in the south-west Pacific, makes and uses tools in the wild. It trims leaves into hooked or stepped shapes to probe for insects in crevices, and carries its favourite tools around with it. It is one of the very few animals known to make tools in this way.",
+                     "In 2002, researchers at Oxford University reported a remarkable observation involving a captive New Caledonian crow named Betty. The task was to lift a small bucket of food out of a tube, using a straight piece of wire. When the other crow took the hooked wire, Betty took the straight one and bent it into a hook, and used it to lift the bucket. This was widely reported as spontaneous tool manufacture. Later work has added caution: some researchers suggest that the behaviour may build on innate tendencies for handling materials, and that this does not necessarily rule out understanding. Betty died in 2005, and the debate about what she understood continues.",
+                     "Corvids also seem to understand something about cause and effect. In experiments inspired by Aesop\u0027s fable of the crow and the pitcher, birds have been shown to drop stones into a partly filled tube of water to raise the level and reach a floating treat. Other studies have found that New Caledonian crows can use one tool to retrieve another, and that they react differently to an event, depending on whether a hidden agent might have caused it.",
+                     "Their social intelligence is also striking. Researchers in the United States have reported that wild crows can learn to recognise individual human faces. In studies where people wearing a particular mask captured and ringed crows, the birds later scolded those masks, and apparently passed the information on to others who had not seen the original event. Many corvids hide food, and they seem to adjust their behaviour if they have been watched, as though they know that other birds could steal the cache.",
+                     "Take care with the headlines. \"As smart as a seven-year-old child\" and similar comparisons are catchy but can mislead. Intelligence is not a single scale, and birds and humans are good at different things. What is secure is that corvids can solve novel problems, plan to some extent, and learn socially, in ways that were once thought to be uniquely human or primate.",
+                     "The deeper lesson comes from the evolutionary story. Birds and mammals last shared an ancestor over 300 million years ago, and their brains are built differently, yet some species in both groups appear to have independently evolved flexible, problem-solving minds. That is one of the more striking findings in the study of animal cognition.",
+                     "The next time a crow watches you from a fence, remember that it may well be watching you carefully."
+                 ],
+        "pointers":  [
+                         "The University of Oxford\u0027s Behavioural Ecology Research Group has pages on the New Caledonian crow work, including video of the tool experiments.",
+                         "Look up videos of crows solving \"Aesop\u0027s fable\" puzzles and multi-step puzzle boxes."
+                     ],
+        "ask":  "If you could teach a crow one human skill, what would it be? What would you hope it taught you?"
+    },
+    {
+        "id":  "top-033",
+        "title":  "The Dead Sea Scrolls: a library in the desert caves",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "A shepherd\u0027s chance discovery in 1946 or 1947 opened a window onto Judaism in the time of Jesus.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "Between the winter of 1946 and the spring of 1947, a young Bedouin shepherd named Muhammed edh-Dhib was searching for a lost goat among the cliffs along the north-western shore of the Dead Sea, near the ruins of a place called Khirbet Qumran. He is said to have thrown a stone into a cave and heard the sound of breaking pottery. Inside were clay jars containing ancient scrolls. These were the first of what are now known as the **Dead Sea Scrolls**.",
+                     "Over the following years, Bedouin and archaeologists searched the area and eventually found manuscripts in eleven caves. The find was announced publicly in 1948, and the first cave was identified by archaeologists in 1949. The total number is given variously as around 800, 900 or more than 900 separate manuscripts, depending on how the fragments are counted, since many are tiny pieces. They are written mainly on parchment, with some on papyrus, mostly in Hebrew, along with some Aramaic and a little Greek.",
+                     "The dates matter enormously. The scrolls span roughly the third century BCE to the first century CE. Many are therefore a thousand years older than the oldest previously known copies of the Hebrew Bible, which dated from the Middle Ages. Among the first discoveries was a nearly complete scroll of the Book of Isaiah, which has become one of the best-known objects of the collection. It is displayed in the Shrine of the Book at the Israel Museum in Jerusalem, a building opened in 1965 specifically to house the scrolls.",
+                     "About a quarter of the manuscripts are copies of books that are in the Hebrew Bible. Others are texts which were known from other sources, such as writings that did not make it into the Jewish or Christian canon. And a number are previously unknown works: community rules, hymns, commentaries on biblical books, and a strikingly detailed description of a visionary temple. Taken together, they show a Judaism of the period that was richly varied, with different groups and different ideas about how to live a holy life.",
+                     "For students of the Bible, one of the great values of the scrolls is textual. Comparing them with later versions shows that the biblical texts were copied with remarkable care over a very long period, but also that there were variations, and that more than one form of some books circulated in the same era.",
+                     "The identity of the community that owned them is debated. The most widely held view, associated with early scholars of the scrolls, is that the nearby settlement at Qumran was home to a community of Essenes, a Jewish group described by ancient writers such as Josephus and Pliny the Elder, who lived a strict and communal life. Other scholars have suggested alternatives, such as that the scrolls were the remains of a library brought from Jerusalem for safekeeping, or that the settlement served a different purpose. There is no complete agreement.",
+                     "The scrolls are often described in popular media as proof of Christianity or a challenge to it, and they are neither. They do not mention Jesus or the early Christians. What they do is give a first-hand look at the religious world from which both rabbinic Judaism and Christianity emerged, and they are studied closely by scholars of both traditions and none.",
+                     "The story of the scrolls also has a modern chapter. Access to the fragments was restricted for decades, until a wider group of scholars was allowed to study them in the 1990s. Today, many have been digitised, and high-resolution images are freely available online."
+                 ],
+        "pointers":  [
+                         "The Israel Museum runs a Dead Sea Scrolls digital project online, with high-resolution images of the Great Isaiah Scroll and others.",
+                         "The Shrine of the Book website explains the discovery and publication in more detail."
+                     ],
+        "ask":  "If a thousand-year-old family letter turned up in your attic, would you rather read the words or know who the person was? What would you want to find out first?"
     }
 ]
