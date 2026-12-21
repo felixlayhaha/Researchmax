@@ -4963,5 +4963,185 @@
         "start":  "Listen to the opening sitar set with the lights low and no distractions.",
         "together":  "Talk about a cause you would each organise a concert for, and who you would invite.",
         "ask":  "Can music ever really change the course of a crisis, or only raise the money to help?"
+    },
+    {
+        "id":  "ent-pick-328",
+        "theme":  "e1",
+        "title":  "Annie Hall",
+        "hook":  "A neurotic New York comedian tries to work out where a love affair went wrong, and speaks directly to the audience while he does it.",
+        "medium":  "Film · USA · 1977",
+        "body":  [
+                     "Directed by Woody Allen, who wrote it with Marshall Brickman and plays the lead, Annie Hall follows the comedian Alvy Singer as he looks back on his relationship with Annie, played by Diane Keaton. The film jumps back and forth in time, with memories, fantasies and cartoon sequences, and Alvy often turns to the camera to talk to the viewer, which is known as breaking the fourth wall. One of the best-known scenes shows the pair trying to cook lobsters in a kitchen.",
+                     "At the 50th Academy Awards, held in 1978, it won Best Picture, beating Star Wars, and it also won awards for Best Actress for Keaton, Best Director and Best Original Screenplay for Allen and Brickman. Star Wars was nominated for eleven awards and won six. Roger Ebert wrote that Annie Hall contains more intellectual wit and cultural references than any other movie to win the Oscar for best picture. Allen\u0027s later career and the allegations made against him have shaped how some viewers feel about his work, and it is something that you may wish to talk about.",
+                     "It runs for about an hour and a half. It is a talky, funny and rather sad film, which is good for an evening when you want a conversation about love and why it sometimes does not last."
+                 ],
+        "start":  "Watch it as an evening film, with something simple to eat, and no phones.",
+        "together":  "Each name the moment that felt most true about relationships, and the one that felt least true.",
+        "ask":  "Can you still love a work of art if you have doubts about the person who made it?"
+    },
+    {
+        "id":  "ent-pick-329",
+        "theme":  "e2",
+        "title":  "Andrei Rublev",
+        "hook":  "A medieval icon painter wanders through a violent Russia, and a young bell-maker makes a great bell without knowing the secret.",
+        "medium":  "Film · USSR · 1966",
+        "body":  [
+                     "Directed by Andrei Tarkovsky, and co-written with Andrei Konchalovsky, Andrei Rublev is a long, episodic film about the fifteenth-century Russian monk and icon painter. It is made up of separate chapters, which show him on his travels through a country torn by war, famine and cruelty, and which ask what it means to make art in a world like this. The last chapter is about Boriska, a young man who takes on the job of casting a giant bell, even though he does not know how.",
+                     "The film was completed in 1966, and the Soviet film authorities demanded extensive cuts. It was withdrawn from the 1967 Cannes Film Festival at the last minute, and a version was shown at Cannes in 1969, where it won the FIPRESCI prize. A censored version was released in the Soviet Union in 1971. Runtimes vary between versions, from about three hours to a little over three and a half, with the original cut being 205 minutes and called The Passion According to Andrei.",
+                     "It is black and white for most of its length, with a short colour sequence at the end that shows the icons. It is slow and intense, and contains some violence. It is a film to set aside a whole evening for, and to take in two sittings if you like."
+                 ],
+        "start":  "Pick a quiet evening and be ready to take a break halfway through.",
+        "together":  "Talk about the moment that stayed with you most, and why.",
+        "ask":  "What does an artist owe to a world that is suffering?"
+    },
+    {
+        "id":  "ent-pick-330",
+        "theme":  "e3",
+        "title":  "The Handmaiden",
+        "hook":  "A pickpocket becomes a lady\u0027s maid in 1930s Korea, as part of a con, and then the story twists three times.",
+        "medium":  "Film · South Korea · 2016",
+        "body":  [
+                     "Directed by Park Chan-wook, The Handmaiden is inspired by the 2002 novel Fingersmith by the Welsh writer Sarah Waters. Park moves the story from Victorian Britain to Korea in the 1930s, during the period of Japanese colonial rule. Kim Tae-ri plays Sook-hee, a young thief who takes a job as a maid to a Japanese heiress, Lady Hideko, played by Kim Min-hee, as part of a plan to defraud her. Ha Jung-woo plays the conman who has devised the scheme.",
+                     "The film is told in three parts, each of which shows events from another point of view, and each of which changes what you thought you knew. It is lush and beautiful to look at, and it is also erotic and violent in places. It won the BAFTA for Best Film Not in the English Language, and was reported to be the first Korean film to win a BAFTA.",
+                     "It runs for about two hours and twenty minutes, and it is in Korean and Japanese, with subtitles. It is for adults, and it is best watched when you are both ready for a twisty plot."
+                 ],
+        "start":  "Go in knowing as little as possible about the plot, and trust the first hour.",
+        "together":  "After each of the three parts, guess what you think the next one will reveal.",
+        "ask":  "How much does a story change when you see it from a different person\u0027s eyes?"
+    },
+    {
+        "id":  "ent-pick-331",
+        "theme":  "e4",
+        "title":  "Queen",
+        "hook":  "A young woman from Delhi whose wedding is called off decides to go on her honeymoon alone.",
+        "medium":  "Film · India · 2014",
+        "body":  [
+                     "Directed by Vikas Bahl, Queen stars Kangana Ranaut as Rani, a sheltered young woman whose fiancé calls off their wedding just days before it is due to take place. She decides to take the trip abroad that she had planned for their honeymoon, and goes alone, to Europe, for the first time in her life. Along the way, she makes friends with a number of unlikely people, including a woman named Vijaylakshmi, played by Lisa Haydon, and she begins to find her own self-confidence. Rajkummar Rao plays the fiancé. Sources date the film to 2013 or 2014.",
+                     "It was a critical and commercial success. At the 60th Filmfare Awards it won six awards, more than any other film, including Best Film, Best Director and Best Actress. At the 62nd National Film Awards, Ranaut won the award for Best Actress, and the film was named Best Hindi Feature Film.",
+                     "It runs for about two hours and is mostly in Hindi, with some English and other languages. It is light, warm and funny, with a few moments of seriousness, and it is a good choice for a relaxed evening."
+                 ],
+        "start":  "Watch it on an evening when you both want something cheerful.",
+        "together":  "Talk about a trip you took alone, or would like to take, and what you would want to learn from it.",
+        "ask":  "What would you do if the plan that you had built your life around fell apart?"
+    },
+    {
+        "id":  "ent-pick-332",
+        "theme":  "e8",
+        "title":  "Last Life in the Universe",
+        "hook":  "A quiet Japanese librarian in Bangkok and a Thai woman he hardly knows share a house, and almost no words.",
+        "medium":  "Film · Thailand · 2003",
+        "body":  [
+                     "Directed by Pen-Ek Ratanaruang, Last Life in the Universe is a Thai film, co-written with Prabda Yoon, and shot by the cinematographer Christopher Doyle. Tadanobu Asano plays Kenji, a Japanese man who works in a Bangkok library, and who is obsessed with order and with the idea of suicide. Sinitta Boonyasak plays Noi, a Thai woman whose life is quite different. After an accident brings them together, they end up sharing a house by the sea, though they do not speak each other\u0027s languages well.",
+                     "The film is slow, quiet and often funny in a dry way. Asano received the Upstream Prize for Best Actor at the 2003 Venice Film Festival. The dialogue is in a mixture of Thai, Japanese and English. It runs for 112 minutes.",
+                     "It is a pick for an evening when you want something gentle and a little strange. It rewards patience, and the images are very beautiful."
+                 ],
+        "start":  "Put it on at dusk, with the lights low and a pot of tea.",
+        "together":  "Note the moments where nothing is said, and decide what each one means.",
+        "ask":  "Can two people who cannot fully talk to each other still understand each other?"
+    },
+    {
+        "id":  "ent-pick-333",
+        "theme":  "e9",
+        "title":  "Stranger Things",
+        "hook":  "A boy goes missing in a small Indiana town in 1983, and his friends find a girl with powers and a door to another world.",
+        "medium":  "TV series · USA · 2016–2025",
+        "body":  [
+                     "Stranger Things was created by the Duffer Brothers, Matt and Ross, for Netflix, and the first season was released on 15 July 2016. It is set in the fictional town of Hawkins, Indiana, in the 1980s, and follows a group of children, their families and their friends as they come up against a secret government laboratory and a shadowy dimension known as the Upside Down. It draws on the films and games of the period, including Dungeons and Dragons, and its look and music evoke that time.",
+                     "The show was a hit. The first season earned eighteen Emmy nominations and won five awards, and later seasons kept up the pace of nominations, although the show won fewer awards than it was nominated for. The fourth season, which was released in two volumes in 2022, got thirteen nominations. Counts of the total number of Emmy nominations vary between sources. Several seasons have been released, and the show has now concluded, so you can watch the whole story.",
+                     "Each episode is about an hour, and the show contains some frightening scenes and a few violent ones. It is best watched in the evening, in order, and without spoilers."
+                 ],
+        "start":  "Start with episode one, and give it two before you decide.",
+        "together":  "Pick which character you would want next to you in an emergency, and which you would hide from.",
+        "ask":  "Why do stories set in a past that we remember fondly seem to appeal so much?"
+    },
+    {
+        "id":  "ent-pick-334",
+        "theme":  "e11",
+        "title":  "Kiki\u0027s Delivery Service",
+        "hook":  "A thirteen-year-old witch leaves home to spend a year in a seaside town, and starts a delivery business on her broomstick.",
+        "medium":  "Film · Japan · 1989",
+        "body":  [
+                     "Written, produced and directed by Hayao Miyazaki at Studio Ghibli, Kiki\u0027s Delivery Service is based on a 1985 children\u0027s novel by Eiko Kadono. It follows Kiki, a young witch who, following tradition, leaves her family for a year of independent life in a new town. She finds a place to stay in a bakery, and she sets up a flying delivery service. The film was produced for Tokuma Shoten, Yamato Transport and the Nippon Television Network.",
+                     "The film differs from the novel, which is made up of more episodic tales, and Kadono was upset during the production, though she later reconciled with Miyazaki. The film is gentle, with little conflict, and it is more about independence, homesickness and the difficulty of losing confidence in your talent. Its style is warm and its setting is a Europe that never quite existed.",
+                     "It runs for about an hour and forty minutes, and it is suitable for all ages. It is a cosy film for a quiet evening, or a Sunday afternoon, and it works well with children and adults alike."
+                 ],
+        "start":  "Watch it on a grey afternoon, with something warm and baked.",
+        "together":  "Talk about the first time you each lived away from home, and what you missed.",
+        "ask":  "What do you do when the thing that you are best at suddenly stops working?"
+    },
+    {
+        "id":  "ent-pick-335",
+        "theme":  "e13",
+        "title":  "Elden Ring",
+        "hook":  "A vast open world made with help from the author of A Game of Thrones, and a reputation for being very hard.",
+        "medium":  "Video game · Japan · 2022",
+        "body":  [
+                     "Elden Ring was made by the Japanese studio FromSoftware, and directed by Hidetaka Miyazaki, who also made Dark Souls. It was released on 25 February 2022. The game was made with the help of the novelist George R. R. Martin, who contributed to the background story. You play a character who sets out to explore a huge open world called the Lands Between, and you fight monsters and powerful bosses to become Elden Lord.",
+                     "The game won Game of the Year at The Game Awards in December 2022, as well as awards for Best RPG, Best Art Direction and Best Game Direction. Its sales passed 20 million in February 2023, a few days before its first anniversary, according to its publisher, Bandai Namco. Counts of the total number of Game of the Year awards that it won from media outlets vary from source to source, with some saying more than 280 and others more than 320.",
+                     "It is very challenging, and failure is part of the game. It can be played with a partner in a cooperative mode, which makes it a little easier, and the world is large enough to take over a hundred hours. It contains violence and some disturbing creatures."
+                 ],
+        "start":  "Pick an easy build, and agree to try each boss at least five times before giving up.",
+        "together":  "Take turns playing, and share what you find on the map.",
+        "ask":  "Does difficulty make a victory feel more worthwhile, or just more tiring?"
+    },
+    {
+        "id":  "ent-pick-336",
+        "theme":  "e14",
+        "title":  "Pandemic",
+        "hook":  "A board game in which you and your friends are all on the same team, against four diseases that are spreading across the world.",
+        "medium":  "Board game · USA · 2008",
+        "body":  [
+                     "Pandemic is a cooperative board game designed by Matt Leacock and published by Z-Man Games in 2008, though one museum record gives 2007. Two to four players act as a team of specialists, such as a medic or a scientist, who must find cures for four diseases, which are spreading from city to city across a map of the world. The players win or lose together. Leacock began designing it in 2004, shortly after the SARS epidemic, and he based the game on the outbreak of 2002 to 2004.",
+                     "The game is widely seen as a landmark of cooperative design, and one of the most successful cooperative games to reach the mass market. It plays in about 45 minutes, and its rules can be learned quickly. Leacock has given five percent of his design royalties for Pandemic games to Médecins Sans Frontières. Expansions include On the Brink, In the Lab and State of Emergency, and the Pandemic Legacy games, in which choices carry over from one game to another, have been critically acclaimed.",
+                     "It is a good game for couples, because there is no one to beat except the board, and because it encourages talking. It does, however, have a tendency to produce arguments about what to do next."
+                 ],
+        "start":  "Play the introductory difficulty first, with two players.",
+        "together":  "Agree on a code word to use when one of you thinks the other is taking too long.",
+        "ask":  "Are you the kind of player who makes plans or the kind who improvises?"
+    },
+    {
+        "id":  "ent-pick-337",
+        "theme":  "e15",
+        "title":  "Dracula",
+        "hook":  "A novel told entirely through diaries, letters and newspaper clippings, in which a solicitor travels to Transylvania and brings something back.",
+        "medium":  "Novel · UK · 1897",
+        "body":  [
+                     "Dracula was written by the Irish author Bram Stoker and published in 1897. It is an epistolary novel, which means that the story is told through a collection of documents, such as diary entries, letters and newspaper reports, instead of a single narrator. It begins when the solicitor Jonathan Harker travels to Transylvania to meet a client, Count Dracula, and discovers his sinister nature. The story then moves to England, where the Count sets about spreading his influence.",
+                     "Part of the story takes place in the seaside town of Whitby in North Yorkshire, which has become closely associated with the book. The name Dracula is widely linked with Vlad the Impaler, a fifteenth-century prince, but scholars dispute the connection. The Dracula expert Elizabeth Miller argued that Stoker took only the name and scraps of information about Romanian history, and that there are no comments about Vlad III in the author\u0027s working notes. The novel sold well when it appeared, and it has never been out of print.",
+                     "The book is long, but each entry is short, so it is easy to read a few at a time. It is good to read aloud in the evenings, in the right season, with the right lighting."
+                 ],
+        "start":  "Read the first four chapters aloud, then decide whether to go on.",
+        "together":  "Pick a character and read their entries in a voice for them.",
+        "ask":  "Why does the vampire story keep changing with every generation?"
+    },
+    {
+        "id":  "ent-pick-338",
+        "theme":  "e17",
+        "title":  "Dragon Ball",
+        "hook":  "A boy with a tail sets out to find seven magic balls, and starts one of the most influential manga ever made.",
+        "medium":  "Manga · Japan · 1984–1995",
+        "body":  [
+                     "Dragon Ball was written and drawn by Akira Toriyama, and it ran in the magazine Weekly Shōnen Jump from issue 51 of 1984 to issue 25 of 1995. It was collected in 42 volumes, with 519 chapters. The plot was loosely based on the classic Chinese novel Journey to the West. It follows Goku, a young boy with great strength and a monkey\u0027s tail, who meets a girl called Bulma, and together they search for seven magical balls that can grant a wish.",
+                     "The series began as an adventure comedy and gradually became a martial arts epic, with huge battles and powerful opponents. It was adapted into several anime series, including Dragon Ball Z, which made it known around the world, and it has inspired countless later creators. Sales figures vary, with sources giving about 160 million copies sold in Japan, and worldwide totals of about 260 million to 300 million, so the best way to describe it is as one of the best-selling manga in history.",
+                     "The early volumes are the funniest and the most inventive, and they are a good place to begin. Manga is read from right to left, so you may need to turn the book around."
+                 ],
+        "start":  "Read the first volume, and keep reading if you want to see how the story grows.",
+        "together":  "Take turns reading chapters aloud, and invent a name for your own special move.",
+        "ask":  "What makes a simple adventure story last for forty years?"
+    },
+    {
+        "id":  "ent-pick-339",
+        "theme":  "e18",
+        "title":  "A Love Supreme",
+        "hook":  "Four parts, thirty-three minutes, and a saxophonist\u0027s thank-you to something larger than himself.",
+        "medium":  "Album · USA · 1965",
+        "body":  [
+                     "A Love Supreme is an album by the saxophonist John Coltrane, recorded with his quartet at Rudy Van Gelder\u0027s studio in Englewood Cliffs, New Jersey, on 9 December 1964, though the Smithsonian says the recording was on 9 and 10 December. The quartet was Coltrane on tenor saxophone, McCoy Tyner on piano, Jimmy Garrison on bass and Elvin Jones on drums. It was released by Impulse! Records in January 1965, and the producer was Bob Thiele.",
+                     "The album is a suite in four parts, called Acknowledgement, Resolution, Pursuance and Psalm. It opens with a simple four-note theme, and near the end of the first part, a chant of the words a love supreme can be heard, which gives the album its title. In Psalm, Coltrane plays what he said was a musical version of a poem that he had printed on the record sleeve. It is widely regarded as his masterpiece, and it is one of his best-selling albums.",
+                     "It runs for under thirty-three minutes, and it is best heard in one go. It is jazz, but it is not hard to follow, and it is a good album to put on in the evening and listen to from beginning to end."
+                 ],
+        "start":  "Listen to the whole thing in the dark, with no talking until the last note fades.",
+        "together":  "Afterwards, each say in one word what the album felt like, then compare.",
+        "ask":  "Is music that is made as a prayer still a prayer when it is played for others?"
     }
 ]

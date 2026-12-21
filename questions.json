@@ -25268,5 +25268,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  29
+    },
+    {
+        "id":  "k30-001",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which people founded the city of Tenochtitlan?",
+        "options":  [
+                        "The Mexica (Aztecs)",
+                        "The Maya",
+                        "The Inca",
+                        "The Olmec"
+                    ],
+        "answer":  0,
+        "explanation":  "They settled on an island in Lake Texcoco.",
+        "source":  "https://education.nationalgeographic.org/resource/tenochtitlan/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-002",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which year did Tenochtitlan fall to the Spanish and their allies?",
+        "options":  [
+                        "1521",
+                        "1492",
+                        "1565",
+                        "1453"
+                    ],
+        "answer":  0,
+        "explanation":  "The siege lasted 93 days.",
+        "source":  "https://livescience.com/34660-tenochtitlan.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-003",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which scientist published Sidereus Nuncius in 1610?",
+        "options":  [
+                        "Galileo Galilei",
+                        "Johannes Kepler",
+                        "Isaac Newton",
+                        "Tycho Brahe"
+                    ],
+        "answer":  0,
+        "explanation":  "It described his telescope observations.",
+        "source":  "https://www.astronomy.ohio-state.edu/pogge.1/Ast161/Unit3/galileo.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-004",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which planet\u0027s four large moons did Galileo discover?",
+        "options":  [
+                        "Jupiter",
+                        "Saturn",
+                        "Mars",
+                        "Neptune"
+                    ],
+        "answer":  0,
+        "explanation":  "They are now called the Galilean moons.",
+        "source":  "https://worldhistory.org/Galileo_Galilei",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-005",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which war did Florence Nightingale serve as a nurse?",
+        "options":  [
+                        "The Crimean War",
+                        "The American Civil War",
+                        "The Boer War",
+                        "The Napoleonic Wars"
+                    ],
+        "answer":  0,
+        "explanation":  "She worked at the hospital in Scutari.",
+        "source":  "https://www.scientificamerican.com/article/how-florence-nightingale-changed-data-visualization-forever/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-006",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What did Nightingale call her rose-shaped statistical diagram?",
+        "options":  [
+                        "A coxcomb",
+                        "A pie wheel",
+                        "A sunburst",
+                        "A compass chart"
+                    ],
+        "answer":  0,
+        "explanation":  "It showed that most deaths were from preventable disease.",
+        "source":  "https://exhibits.lib.lehigh.edu/exhibits/show/data_visualization/science/nightingale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-007",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which river did Napoleon\u0027s Grande ArmÃ©e begin crossing on 24 June 1812?",
+        "options":  [
+                        "The Niemen",
+                        "The Rhine",
+                        "The Danube",
+                        "The Volga"
+                    ],
+        "answer":  0,
+        "explanation":  "It marked the start of the invasion of Russia.",
+        "source":  "https://www.worldhistory.org/Napoleon%27s_Invasion_of_Russia/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-008",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which battle of 7 September 1812 was fought west of Moscow?",
+        "options":  [
+                        "Borodino",
+                        "Austerlitz",
+                        "Leipzig",
+                        "Waterloo"
+                    ],
+        "answer":  0,
+        "explanation":  "Napoleon entered Moscow a week later.",
+        "source":  "https://history.com/news/napoleons-disastrous-invasion-of-russia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-009",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What was the code name of the first nuclear test, on 16 July 1945?",
+        "options":  [
+                        "Trinity",
+                        "Overlord",
+                        "Fat Man",
+                        "Manhattan"
+                    ],
+        "answer":  0,
+        "explanation":  "The device was nicknamed the Gadget.",
+        "source":  "https://www.history.com/articles/trinity-test",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-010",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which US state was the Trinity test carried out?",
+        "options":  [
+                        "New Mexico",
+                        "Nevada",
+                        "Arizona",
+                        "Texas"
+                    ],
+        "answer":  0,
+        "explanation":  "It took place on the Alamogordo Bombing Range.",
+        "source":  "https://www.nps.gov/mapr/learn/historyculture/trinity.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-011",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which two landmasses collided to form the Himalayas?",
+        "options":  [
+                        "India and Eurasia",
+                        "Africa and Europe",
+                        "Australia and Antarctica",
+                        "North and South America"
+                    ],
+        "answer":  0,
+        "explanation":  "The collision began tens of millions of years ago.",
+        "source":  "https://pubs.usgs.gov/gip/dynamic/himalaya.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-012",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What kind of fossils have been found near the summit of Mount Everest?",
+        "options":  [
+                        "Marine fossils such as trilobites",
+                        "Dinosaur bones",
+                        "Mammoth tusks",
+                        "Fossil trees"
+                    ],
+        "answer":  0,
+        "explanation":  "The rocks formed at the bottom of the ancient Tethys Ocean.",
+        "source":  "https://eos.org/features/how-to-build-the-worlds-highest-mountain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-013",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Who was the minister whose essay of 1763 gave rise to Bayes\u0027 theorem?",
+        "options":  [
+                        "Thomas Bayes",
+                        "Blaise Pascal",
+                        "Pierre de Fermat",
+                        "Jacob Bernoulli"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published after his death.",
+        "source":  "https://www.ebsco.com/research-starters/history/thomas-bayes-advances-probability-theory",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-014",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which friend of Bayes edited and presented his essay to the Royal Society?",
+        "options":  [
+                        "Richard Price",
+                        "Isaac Newton",
+                        "Edmond Halley",
+                        "Joseph Priestley"
+                    ],
+        "answer":  0,
+        "explanation":  "He added amendments of his own.",
+        "source":  "https://en.wikipedia.org/wiki/Thomas_Bayes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which direction did Leonardo da Vinci often write in his notebooks?",
+        "options":  [
+                        "Right to left, as in a mirror",
+                        "Top to bottom",
+                        "In a spiral",
+                        "Left to right in code"
+                    ],
+        "answer":  0,
+        "explanation":  "Why he did so is still debated.",
+        "source":  "https://news.artnet.com/art-world/art-bites-leonardo-mirror-writing-2473530",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Who bought the Codex Leicester in 1994?",
+        "options":  [
+                        "Bill Gates",
+                        "Steve Jobs",
+                        "Jeff Bezos",
+                        "Warren Buffett"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the only major notebook not held in a public collection.",
+        "source":  "https://www.nationalgeographic.com/premium/article/leonardo-davinci-notebooks-diaries-renaissance-man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which machine, invented by James Hargreaves, let one worker spin several threads at once?",
+        "options":  [
+                        "The spinning jenny",
+                        "The water frame",
+                        "The power loom",
+                        "The cotton gin"
+                    ],
+        "answer":  0,
+        "explanation":  "It is usually dated to the 1760s.",
+        "source":  "https://worldhistory.org/British_Industrial_Revolution",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which two men developed the much more efficient steam engine of the 1760s and 1770s?",
+        "options":  [
+                        "James Watt and Matthew Boulton",
+                        "Thomas Newcomen and Richard Arkwright",
+                        "George Stephenson and Robert Fulton",
+                        "Isambard Brunel and Henry Bessemer"
+                    ],
+        "answer":  0,
+        "explanation":  "Newcomen\u0027s earlier engine was used to pump water from mines.",
+        "source":  "https://www.history.com/topics/british-history/industrial-revolution",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-019",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "In which book by Nietzsche does the madman announce that God is dead?",
+        "options":  [
+                        "The Gay Science",
+                        "Beyond Good and Evil",
+                        "Ecce Homo",
+                        "The Birth of Tragedy"
+                    ],
+        "answer":  0,
+        "explanation":  "It appears in section 125.",
+        "source":  "https://iep.utm.edu/nietzsch/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-020",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What is the name of the idea of living one\u0027s life over and over again identically?",
+        "options":  [
+                        "Eternal recurrence",
+                        "The will to power",
+                        "The categorical imperative",
+                        "The veil of ignorance"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a thought experiment in Nietzsche\u0027s work.",
+        "source":  "https://iep.utm.edu/nietzsch/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-021",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "On which plain in southern England does Stonehenge stand?",
+        "options":  [
+                        "Salisbury Plain",
+                        "Dartmoor",
+                        "Romney Marsh",
+                        "Exmoor"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Wiltshire.",
+        "source":  "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-022",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "The smaller bluestones at Stonehenge came from hills in which country?",
+        "options":  [
+                        "Wales",
+                        "Ireland",
+                        "Scotland",
+                        "France"
+                    ],
+        "answer":  0,
+        "explanation":  "They came from the Preseli Hills.",
+        "source":  "https://www.ucl.ac.uk/social-historical-sciences/news/2019/feb/megalith-quarries-stonehenge-bluestones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-023",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which huge ship laid the successful transatlantic telegraph cable in 1866?",
+        "options":  [
+                        "The Great Eastern",
+                        "The Titanic",
+                        "The Mayflower",
+                        "The Cutty Sark"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the largest ship of its time.",
+        "source":  "https://www.ebsco.com/research-starters/history/first-transatlantic-cable-completed",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "k30-024",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "In which year was the first message sent over a transatlantic telegraph cable?",
+        "options":  [
+                        "1858",
+                        "1801",
+                        "1901",
+                        "1832"
+                    ],
+        "answer":  0,
+        "explanation":  "The cable failed within a few weeks.",
+        "source":  "https://www.pbs.org/wgbh/americanexperience/features/cable-attempts-lay-transatlantic-cable/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which film beat Star Wars for the Best Picture Oscar in 1978?",
+        "options":  [
+                        "Annie Hall",
+                        "Julia",
+                        "The Goodbye Girl",
+                        "Close Encounters of the Third Kind"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Woody Allen.",
+        "source":  "https://www.history.com/this-day-in-history/annie-hall-beats-out-star-wars-for-best-picture",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actress won Best Actress for Annie Hall?",
+        "options":  [
+                        "Diane Keaton",
+                        "Jane Fonda",
+                        "Shirley MacLaine",
+                        "Liv Ullmann"
+                    ],
+        "answer":  0,
+        "explanation":  "She plays Annie.",
+        "source":  "https://www.oscars.org/oscars/ceremonies/1978",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Andrei Rublev?",
+        "options":  [
+                        "Andrei Tarkovsky",
+                        "Sergei Eisenstein",
+                        "Nikita Mikhalkov",
+                        "Elem Klimov"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about a fifteenth-century icon painter.",
+        "source":  "https://www.bfi.org.uk/film/f76e5f6e-6cdc-5a9e-afd9-34aa854e59a6/andrei-rublev",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "What is the subject of the film\u0027s final episode?",
+        "options":  [
+                        "Casting a giant bell",
+                        "Painting a fresco",
+                        "Building a church",
+                        "A Mongol raid"
+                    ],
+        "answer":  0,
+        "explanation":  "A young man named Boriska takes on the job.",
+        "source":  "https://www.bfi.org.uk/features/cinematic-gold-tarkovskys-andrei-rublev",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Which director made The Handmaiden?",
+        "options":  [
+                        "Park Chan-wook",
+                        "Bong Joon-ho",
+                        "Kim Ki-duk",
+                        "Lee Chang-dong"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2016.",
+        "source":  "https://EN.wikipedia.com/wiki/The_Handmaiden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which novel by Sarah Waters inspired The Handmaiden?",
+        "options":  [
+                        "Fingersmith",
+                        "Tipping the Velvet",
+                        "The Night Watch",
+                        "Affinity"
+                    ],
+        "answer":  0,
+        "explanation":  "The setting was moved from Victorian Britain to 1930s Korea.",
+        "source":  "https://www.bfi.org.uk/news-opinion/sight-sound-magazine/reviews-recommendations/handmaiden-park-chan-wook-intricate-erotic-intrigue-sarah-waters-fingersmith-adaptation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which actress played Rani in Queen?",
+        "options":  [
+                        "Kangana Ranaut",
+                        "Vidya Balan",
+                        "Alia Bhatt",
+                        "Deepika Padukone"
+                    ],
+        "answer":  0,
+        "explanation":  "She won the National Film Award for Best Actress.",
+        "source":  "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Queen?",
+        "options":  [
+                        "Vikas Bahl",
+                        "Zoya Akhtar",
+                        "Imtiaz Ali",
+                        "Anurag Basu"
+                    ],
+        "answer":  0,
+        "explanation":  "It was produced by Anurag Kashyap and Vikramaditya Motwane.",
+        "source":  "https://en.wikipedia.org/wiki/Queen_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-009",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "In which city is Last Life in the Universe set?",
+        "options":  [
+                        "Bangkok",
+                        "Hanoi",
+                        "Manila",
+                        "Jakarta"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Thai film.",
+        "source":  "https://en.wikipedia.com/wiki/Last_Life_in_the_Universe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-010",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which actor won the Upstream Prize for Best Actor at Venice 2003 for Last Life in the Universe?",
+        "options":  [
+                        "Tadanobu Asano",
+                        "Ken Watanabe",
+                        "Takeshi Kitano",
+                        "Joe Odagiri"
+                    ],
+        "answer":  0,
+        "explanation":  "He plays a Japanese librarian.",
+        "source":  "https://www.screendaily.com/last-life-in-the-universe/4014864.article",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which streaming service released Stranger Things?",
+        "options":  [
+                        "Netflix",
+                        "Hulu",
+                        "HBO Max",
+                        "Disney+"
+                    ],
+        "answer":  0,
+        "explanation":  "The first season was released in July 2016.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Stranger_Things",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which fictional Indiana town is Stranger Things set?",
+        "options":  [
+                        "Hawkins",
+                        "Derry",
+                        "Sunnydale",
+                        "Twin Peaks"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the home of the Upside Down.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Stranger_Things",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed Kiki\u0027s Delivery Service?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Isao Takahata",
+                        "Makoto Shinkai",
+                        "Mamoru Hosoda"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made at Studio Ghibli.",
+        "source":  "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-014",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which author wrote the novel on which Kiki\u0027s Delivery Service is based?",
+        "options":  [
+                        "Eiko Kadono",
+                        "Haruki Murakami",
+                        "Banana Yoshimoto",
+                        "Natsume Soseki"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first published in 1985.",
+        "source":  "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-015",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which studio developed Elden Ring?",
+        "options":  [
+                        "FromSoftware",
+                        "Capcom",
+                        "Nintendo",
+                        "Square Enix"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Hidetaka Miyazaki.",
+        "source":  "https://www.wikipedia.org/wiki/Elden_Ring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-016",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Which author of A Game of Thrones helped with Elden Ring\u0027s background story?",
+        "options":  [
+                        "George R. R. Martin",
+                        "J. R. R. Tolkien",
+                        "Brandon Sanderson",
+                        "Patrick Rothfuss"
+                    ],
+        "answer":  0,
+        "explanation":  "The game won Game of the Year at The Game Awards 2022.",
+        "source":  "https://gamesbeat.com/elden-ring-wins-game-of-the-year-at-the-game-awards-2022/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-017",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who designed the board game Pandemic?",
+        "options":  [
+                        "Matt Leacock",
+                        "Reiner Knizia",
+                        "Klaus Teuber",
+                        "Uwe Rosenberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 2008.",
+        "source":  "https://en.wikipedia.org/wiki/Pandemic_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-018",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is special about the way players play Pandemic?",
+        "options":  [
+                        "They cooperate against the game",
+                        "They bluff each other",
+                        "They trade resources freely",
+                        "They play in teams of two"
+                    ],
+        "answer":  0,
+        "explanation":  "The team wins or loses together.",
+        "source":  "https://leacock.com/pandemic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Dracula?",
+        "options":  [
+                        "Bram Stoker",
+                        "Mary Shelley",
+                        "Robert Louis Stevenson",
+                        "Oscar Wilde"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1897.",
+        "source":  "https://EN.wikipedia.com/wiki/Dracula",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which seaside town in Yorkshire features in Dracula?",
+        "options":  [
+                        "Whitby",
+                        "Scarborough",
+                        "Brighton",
+                        "Blackpool"
+                    ],
+        "answer":  0,
+        "explanation":  "It has become closely associated with the novel.",
+        "source":  "https://exhibits.lib.lehigh.edu/exhibits/show/imaginary-places/gothic/dracula",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-021",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created Dragon Ball?",
+        "options":  [
+                        "Akira Toriyama",
+                        "Eiichiro Oda",
+                        "Masashi Kishimoto",
+                        "Osamu Tezuka"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran in Weekly Shonen Jump.",
+        "source":  "https://www.wikipedia.org/wiki/Dragon_Ball_SD",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-022",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which classic Chinese novel loosely inspired Dragon Ball?",
+        "options":  [
+                        "Journey to the West",
+                        "Dream of the Red Chamber",
+                        "Water Margin",
+                        "Romance of the Three Kingdoms"
+                    ],
+        "answer":  0,
+        "explanation":  "It also features a monkey king.",
+        "source":  "https://myanimelist.net/manga/42/Dragon_Ball",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which jazz saxophonist recorded A Love Supreme?",
+        "options":  [
+                        "John Coltrane",
+                        "Charlie Parker",
+                        "Sonny Rollins",
+                        "Stan Getz"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in January 1965.",
+        "source":  "https://en.wikipedia.org/wiki/A_Love_Supreme",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
+    },
+    {
+        "id":  "e30-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Who was the drummer in the quartet that recorded A Love Supreme?",
+        "options":  [
+                        "Elvin Jones",
+                        "Art Blakey",
+                        "Max Roach",
+                        "Tony Williams"
+                    ],
+        "answer":  0,
+        "explanation":  "The pianist was McCoy Tyner.",
+        "source":  "https://en.wikipedia.org/wiki/A_Love_Supreme",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  30
     }
 ]
