@@ -20708,5 +20708,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  24
+    },
+    {
+        "id":  "k25-001",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "Which director made Apple\u0027s 1984 Super Bowl commercial for the Macintosh?",
+        "options":  [
+                        "Ridley Scott",
+                        "Steven Spielberg",
+                        "Stanley Kubrick",
+                        "George Lucas"
+                    ],
+        "answer":  0,
+        "explanation":  "Ridley Scott, who made Alien and Blade Runner, directed it.",
+        "source":  "https://www.history.com/this-day-in-history/January-22/apple-1984-commercial-airs-during-super-bowl-xviii",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-002",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Which novel inspired the 1984 Apple commercial?",
+        "options":  [
+                        "Nineteen Eighty-Four by George Orwell",
+                        "Brave New World by Aldous Huxley",
+                        "Fahrenheit 451 by Ray Bradbury",
+                        "Animal Farm by George Orwell"
+                    ],
+        "answer":  0,
+        "explanation":  "The ad ends with the line that you will see why 1984 will not be like 1984.",
+        "source":  "https://www.npr.org/2004/02/01/1627800/a-look-back-at-apples-super-ad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-003",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which language has the name Tok Pisin, an official language of Papua New Guinea?",
+        "options":  [
+                        "An English-based creole",
+                        "A dialect of Hindi",
+                        "A Dutch dialect",
+                        "A form of Latin"
+                    ],
+        "answer":  0,
+        "explanation":  "Its name comes from the English words talk pidgin.",
+        "source":  "https://en.wikipedia.org/wiki/Tok_Pisin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-004",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What does the Tok Pisin pronoun yumi mean?",
+        "options":  [
+                        "We, including the listener",
+                        "We, not including the listener",
+                        "You, plural",
+                        "They"
+                    ],
+        "answer":  0,
+        "explanation":  "Tok Pisin distinguishes yumi, you and me, from mipela, me and others but not you.",
+        "source":  "https://en.wikipedia.org/wiki/Tok_Pisin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-005",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is the name for a path across the land, recorded in song, that was taken by an ancestral being in Aboriginal Australian belief?",
+        "options":  [
+                        "A songline",
+                        "A ley line",
+                        "A dragon line",
+                        "A spirit road"
+                    ],
+        "answer":  0,
+        "explanation":  "Songlines work as a map, naming features in the order a traveller meets them.",
+        "source":  "https://www.scientificamerican.com/article/ancient-indigenous-songlines-match-long-sunken-landscape-off-australia/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-006",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  3,
+        "question":  "What did a 2015 study by Nunn and Reid suggest about some Aboriginal coastal stories?",
+        "options":  [
+                        "They may preserve memories of sea-level rise over 7,000 years ago",
+                        "They were invented in the colonial period",
+                        "They describe volcanic eruptions only",
+                        "They prove that oral traditions never change"
+                    ],
+        "answer":  0,
+        "explanation":  "Other scholars are sceptical, and say that the dating cannot be verified.",
+        "source":  "https://www.sciencenews.org/article/handed-down-tales-tell-ancient-sea-level-rise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-007",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What was the earliest form of sushi, narezushi, used for?",
+        "options":  [
+                        "Preserving fish in fermented rice",
+                        "Cooking rice for festivals",
+                        "Serving raw tuna",
+                        "Making seaweed snacks"
+                    ],
+        "answer":  0,
+        "explanation":  "The rice was fermented and then usually thrown away, while the fish was eaten.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_sushi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-008",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who is traditionally credited with inventing hand-pressed nigirizushi in Edo?",
+        "options":  [
+                        "Hanaya Yohei",
+                        "Tokugawa Ieyasu",
+                        "Jiro Ono",
+                        "Matsuo Basho"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is widely told, but the date and details are not fully documented.",
+        "source":  "https://en.wikipedia.org/wiki/Hanaya_Yohei",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-009",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In which year BCE was the Via Appia begun?",
+        "options":  [
+                        "312",
+                        "44",
+                        "509",
+                        "146"
+                    ],
+        "answer":  0,
+        "explanation":  "It was begun by the censor Appius Claudius Caecus.",
+        "source":  "https://www.wikipedia.com/wiki/Via_Appia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-010",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Where did the Via Appia originally run to?",
+        "options":  [
+                        "Capua",
+                        "Pompeii",
+                        "Ravenna",
+                        "Milan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was later extended to Brundisium on the Adriatic.",
+        "source":  "https://www.historytoday.com/archive/feature/appian-way-romes-greatest-achievement",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-011",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "On what date was Nelson Mandela released from prison?",
+        "options":  [
+                        "11 February 1990",
+                        "27 April 1994",
+                        "16 June 1976",
+                        "10 May 1994"
+                    ],
+        "answer":  0,
+        "explanation":  "He left Victor Verster prison after 27 years.",
+        "source":  "https://www.history.com/this-day-in-history/nelson-mandela-released-from-prison",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-012",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "With whom did Mandela share the 1993 Nobel Peace Prize?",
+        "options":  [
+                        "F. W. de Klerk",
+                        "Desmond Tutu",
+                        "Kofi Annan",
+                        "Steve Biko"
+                    ],
+        "answer":  0,
+        "explanation":  "It was for the peaceful end of apartheid and the groundwork for a democratic South Africa.",
+        "source":  "https://nobelprize.org/prizes/peace/1993/mandela/speedread",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-013",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What was the name of the probe that landed on Titan in January 2005?",
+        "options":  [
+                        "Huygens",
+                        "Galileo",
+                        "Voyager",
+                        "Pioneer"
+                    ],
+        "answer":  0,
+        "explanation":  "It was carried to Saturn by the Cassini spacecraft.",
+        "source":  "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Celebrating_Europe_s_science_highlights_with_Cassini",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-014",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "How did the Cassini mission end, in September 2017?",
+        "options":  [
+                        "It was deliberately plunged into Saturn",
+                        "It was left drifting in orbit",
+                        "It crashed into Titan",
+                        "It was sent on to Uranus"
+                    ],
+        "answer":  0,
+        "explanation":  "The team wanted to avoid contaminating moons that might support life.",
+        "source":  "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_concludes_pioneering_mission_at_Saturn",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which company set up the research centre PARC in Palo Alto?",
+        "options":  [
+                        "Xerox",
+                        "IBM",
+                        "Microsoft",
+                        "Intel"
+                    ],
+        "answer":  0,
+        "explanation":  "It is known for the Alto, Ethernet and the laser printer.",
+        "source":  "https://www.computerhistory.org/revolution/input-output/14/348",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which technology was invented at Xerox PARC by Robert Metcalfe and colleagues?",
+        "options":  [
+                        "Ethernet",
+                        "The World Wide Web",
+                        "The microprocessor",
+                        "The transistor"
+                    ],
+        "answer":  0,
+        "explanation":  "Ethernet links computers in a local network.",
+        "source":  "https://www.computerhistory.org/revolution/input-output/14/348",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-017",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "What pen name did the authors of the Federalist Papers use?",
+        "options":  [
+                        "Publius",
+                        "Brutus",
+                        "Cato",
+                        "Cicero"
+                    ],
+        "answer":  0,
+        "explanation":  "The name comes from a Roman consul.",
+        "source":  "https://www.history.com/topics/early-us/federalist-papers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-018",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Who wrote the greatest number of the 85 Federalist essays?",
+        "options":  [
+                        "Alexander Hamilton",
+                        "James Madison",
+                        "John Jay",
+                        "Thomas Jefferson"
+                    ],
+        "answer":  0,
+        "explanation":  "Hamilton wrote about 51, Madison about 29, and Jay only 5.",
+        "source":  "https://ballotpedia.org/The_Federalist",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-019",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What is the name of the main collection of the sayings of Confucius?",
+        "options":  [
+                        "The Analects",
+                        "The Tao Te Ching",
+                        "The Art of War",
+                        "The Book of Changes"
+                    ],
+        "answer":  0,
+        "explanation":  "It was compiled by his followers after his death.",
+        "source":  "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/analects-confucius",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-020",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "In the Analects, the idea of ren is usually translated as what?",
+        "options":  [
+                        "Humaneness or benevolence",
+                        "Ritual",
+                        "Obedience",
+                        "Wealth"
+                    ],
+        "answer":  0,
+        "explanation":  "Li, by contrast, refers to ritual and proper conduct.",
+        "source":  "https://seop.illc.uva.nl/entries/ethics-chinese",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-021",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "For whom was the Taj Mahal built as a tomb?",
+        "options":  [
+                        "Mumtaz Mahal",
+                        "Nur Jahan",
+                        "Jodha Bai",
+                        "Akbar"
+                    ],
+        "answer":  0,
+        "explanation":  "She was the wife of the emperor Shah Jahan.",
+        "source":  "https://www.history.com/topics/landmarks/taj-mahal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-022",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which river does the Taj Mahal stand beside?",
+        "options":  [
+                        "The Yamuna",
+                        "The Ganges",
+                        "The Indus",
+                        "The Brahmaputra"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands in Agra, on the right bank of the Yamuna.",
+        "source":  "https://www.worldhistory.org/Taj_Mahal/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-023",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What did Darwin predict about the Madagascan orchid Angraecum sesquipedale?",
+        "options":  [
+                        "That a moth with a very long tongue pollinated it",
+                        "That it had no pollinator",
+                        "That it was pollinated by birds",
+                        "That it was pollinated by wind"
+                    ],
+        "answer":  0,
+        "explanation":  "The moth was found in 1903.",
+        "source":  "https://wikipedia.com/wiki/Xanthopan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "k25-024",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "In what year was the predicted moth, Xanthopan morganii praedicta, described?",
+        "options":  [
+                        "1903",
+                        "1862",
+                        "1882",
+                        "1945"
+                    ],
+        "answer":  0,
+        "explanation":  "It was described by Rothschild and Jordan, years after Darwin\u0027s death.",
+        "source":  "https://www.wikipedia.com/wiki/Darwin%27s_orchid",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Travis Bickle in Taxi Driver?",
+        "options":  [
+                        "Robert De Niro",
+                        "Al Pacino",
+                        "Dustin Hoffman",
+                        "Jack Nicholson"
+                    ],
+        "answer":  0,
+        "explanation":  "Martin Scorsese directed the film.",
+        "source":  "https://www.mentalfloss.com/entertainment/movies/13-grimy-facts-about-taxi-driver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which top prize did Taxi Driver win at Cannes in 1976?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Grand Prix",
+                        "The Jury Prize",
+                        "Best Screenplay"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also nominated for four Oscars.",
+        "source":  "https://www.mentalfloss.com/entertainment/movies/13-grimy-facts-about-taxi-driver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Breathless (1960)?",
+        "options":  [
+                        "Jean-Luc Godard",
+                        "FranÃ§ois Truffaut",
+                        "Ã‰ric Rohmer",
+                        "Claude Chabrol"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first feature film.",
+        "source":  "https://wikipedia.com/wiki/A_Bout_de_Souffle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which editing technique is Breathless famous for?",
+        "options":  [
+                        "Jump cuts",
+                        "Slow motion",
+                        "Split screens",
+                        "Long takes only"
+                    ],
+        "answer":  0,
+        "explanation":  "Jump cuts leap forward in time within a scene.",
+        "source":  "https://www.history.com/articles/breathless-nouvelle-vague-hollywood",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Eat Drink Man Woman?",
+        "options":  [
+                        "Ang Lee",
+                        "Wong Kar-wai",
+                        "Hou Hsiao-hsien",
+                        "Edward Yang"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1994.",
+        "source":  "https://www.Wikipedia.org/wiki/Eat_Drink_Man_Woman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "In which city is Eat Drink Man Woman set?",
+        "options":  [
+                        "Taipei",
+                        "Hong Kong",
+                        "Shanghai",
+                        "Tokyo"
+                    ],
+        "answer":  0,
+        "explanation":  "A retired master chef cooks a Sunday banquet there for his daughters.",
+        "source":  "https://www.Wikipedia.org/wiki/Eat_Drink_Man_Woman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which actor plays the title role in Newton (2017)?",
+        "options":  [
+                        "Rajkummar Rao",
+                        "Aamir Khan",
+                        "Irrfan Khan",
+                        "Ayushmann Khurrana"
+                    ],
+        "answer":  0,
+        "explanation":  "He plays a clerk sent to run a polling station.",
+        "source":  "https://en.wikipedia.org/wiki/Newton_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "In which Indian state is Newton set?",
+        "options":  [
+                        "Chhattisgarh",
+                        "Kerala",
+                        "Punjab",
+                        "Goa"
+                    ],
+        "answer":  0,
+        "explanation":  "The area is affected by conflict with Maoist rebels.",
+        "source":  "https://en.wikipedia.org/wiki/Newton_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "The Insult (2017) was the first film from which country to be nominated for an Oscar?",
+        "options":  [
+                        "Lebanon",
+                        "Egypt",
+                        "Iran",
+                        "Jordan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated for Best Foreign Language Film.",
+        "source":  "https://www.middleeasteye.net/news/insult-lebanese-film-gets-oscar-nomination-first-time",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which prize did Kamel El Basha win at Venice for The Insult?",
+        "options":  [
+                        "The Volpi Cup for Best Actor",
+                        "The Golden Lion",
+                        "The Silver Lion",
+                        "The Special Jury Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "He plays Yasser, a Palestinian foreman.",
+        "source":  "https://www.rollingstone.com/tv-movies/tv-movie-reviews/the-insult-review-oscar-nominated-lebanese-legal-drama-crackles-with-intensity-198521/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed Los Olvidados (1950)?",
+        "options":  [
+                        "Luis BuÃ±uel",
+                        "Alfonso CuarÃ³n",
+                        "Pedro AlmodÃ³var",
+                        "Fernando Meirelles"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a Spanish director living in exile in Mexico.",
+        "source":  "https://en.wikipedia.org/wiki/Los_Olvidados",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Which award did Los Olvidados win at Cannes in 1951?",
+        "options":  [
+                        "Best Director",
+                        "The Palme d\u0027Or",
+                        "Best Actor",
+                        "Best Screenplay"
+                    ],
+        "answer":  0,
+        "explanation":  "The exact wording of the award varies by source.",
+        "source":  "https://www.festival-cannes.com/en/f/los-olvidados/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "On which book is Rabbit-Proof Fence based?",
+        "options":  [
+                        "Follow the Rabbit-Proof Fence by Doris Pilkington Garimara",
+                        "The Songlines by Bruce Chatwin",
+                        "Picnic at Hanging Rock",
+                        "Walkabout"
+                    ],
+        "answer":  0,
+        "explanation":  "The author is the daughter of Molly Craig.",
+        "source":  "https://en.wikipedia.com/wiki/Follow_the_Rabbit-Proof_Fence",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which policy does Rabbit-Proof Fence portray?",
+        "options":  [
+                        "The removal of mixed-race Aboriginal children from their families",
+                        "A gold-rush migration",
+                        "A wartime evacuation",
+                        "A livestock quarantine"
+                    ],
+        "answer":  0,
+        "explanation":  "It relates to what are called the Stolen Generations.",
+        "source":  "https://www.nfsa.gov.au/collection/curated/rabbit-proof-fence-stealing-children",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Claudius in the BBC series I, Claudius (1976)?",
+        "options":  [
+                        "Derek Jacobi",
+                        "John Hurt",
+                        "Brian Blessed",
+                        "Patrick Stewart"
+                    ],
+        "answer":  0,
+        "explanation":  "He won a BAFTA for the role.",
+        "source":  "https://en.wikipedia.com/wiki/I,_Claudius_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which author wrote the novels on which I, Claudius is based?",
+        "options":  [
+                        "Robert Graves",
+                        "Mary Renault",
+                        "Robert Harris",
+                        "Gore Vidal"
+                    ],
+        "answer":  0,
+        "explanation":  "They were published in 1934 and 1935.",
+        "source":  "https://en.wikipedia.com/wiki/I,_Claudius_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who is the subject of the documentary Won\u0027t You Be My Neighbor? (2018)?",
+        "options":  [
+                        "Fred Rogers",
+                        "Jim Henson",
+                        "Bob Ross",
+                        "Walt Disney"
+                    ],
+        "answer":  0,
+        "explanation":  "He hosted Mister Rogers\u0027 Neighborhood.",
+        "source":  "https://en.wikipedia.org/wiki/Won%27t_You_Be_My_Neighbor%3F_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What happened to Won\u0027t You Be My Neighbor? at the Oscars?",
+        "options":  [
+                        "It was not nominated for Best Documentary Feature",
+                        "It won Best Documentary Feature",
+                        "It was nominated and lost",
+                        "It won Best Original Song"
+                    ],
+        "answer":  0,
+        "explanation":  "Many observers were surprised, given its reviews and box office.",
+        "source":  "https://www.post-gazette.com/ae/tv-radio/2019/02/06/Tuned-In-Why-did-the-Oscars-snub-Fred-Rogers-documentary/stories/201902060014",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed Mass Effect 2?",
+        "options":  [
+                        "BioWare",
+                        "Bethesda",
+                        "Naughty Dog",
+                        "Valve"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2010.",
+        "source":  "https://Wikipedia.com/wiki/Mass_Effect_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the final mission of Mass Effect 2 called?",
+        "options":  [
+                        "The Suicide Mission",
+                        "The Last Stand",
+                        "The Final Hour",
+                        "The Reaper War"
+                    ],
+        "answer":  0,
+        "explanation":  "Squad members who are not loyal are more likely to die.",
+        "source":  "https://en.Wikipedia.com/wiki/Suicide_Mission_(Mass_Effect_2)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What is the name of the tokens that Carcassonne helped to popularise as a term?",
+        "options":  [
+                        "Meeples",
+                        "Pawns",
+                        "Cubes",
+                        "Pegs"
+                    ],
+        "answer":  0,
+        "explanation":  "The word is used for person-shaped tokens in many board games.",
+        "source":  "https://en.wikipedia.com/wiki/Carcassonne_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which award did Carcassonne win in 2001?",
+        "options":  [
+                        "Spiel des Jahres",
+                        "The Origins Award",
+                        "The Golden Geek",
+                        "The Game of the Year Gold"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the German game of the year award.",
+        "source":  "https://www.hans-im-glueck.de/en/game/carcassonne/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which band released the album The Joshua Tree in 1987?",
+        "options":  [
+                        "U2",
+                        "R.E.M.",
+                        "Simple Minds",
+                        "The Police"
+                    ],
+        "answer":  0,
+        "explanation":  "It was produced by Daniel Lanois and Brian Eno.",
+        "source":  "https://en.wikipedia.org/wiki/The_Joshua_Tree",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
+    },
+    {
+        "id":  "e25-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which Grammy did The Joshua Tree win in 1988?",
+        "options":  [
+                        "Album of the Year",
+                        "Record of the Year",
+                        "Best New Artist",
+                        "Song of the Year"
+                    ],
+        "answer":  0,
+        "explanation":  "It beat albums by Michael Jackson, Whitney Houston and Prince.",
+        "source":  "https://www.grammy.com/news/grammy-rewind-u2-win-their-first-ever-grammy-joshua-tree-1988/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  25
     }
 ]

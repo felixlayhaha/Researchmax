@@ -4063,5 +4063,185 @@
         "start":  "Read the first chapter, which is about Icarus and Daedalus, and the strange relationship between a father and a child.",
         "together":  "Afterwards, listen to a song from the musical, such as Ring of Keys, and compare it with the book.",
         "ask":  "How well can we ever know the person who raised us?"
+    },
+    {
+        "id":  "ent-pick-268",
+        "theme":  "e1",
+        "title":  "Taxi Driver",
+        "hook":  "A lonely night-shift cabbie in a decaying New York, and a film that is both uncomfortable and impossible to forget.",
+        "medium":  "Film · USA · 1976",
+        "body":  [
+                     "Directed by Martin Scorsese and written by Paul Schrader, Taxi Driver follows Travis Bickle, a Vietnam veteran played by Robert De Niro, who takes a job driving a taxi at night, because he cannot sleep. He observes the city with growing disgust and isolation, and his thoughts turn to violence. The cast includes Jodie Foster, then a teenager, as a young girl on the streets, Cybill Shepherd, Harvey Keitel and Albert Brooks.",
+                     "The film won the Palme d\u0027Or at the Cannes Film Festival in 1976, and was nominated for four Academy Awards, including Best Picture, Best Actor and Best Actress, and for Bernard Herrmann\u0027s score, which was his last work, since he died on the night after he finished recording it. The famous mirror scene, in which De Niro addresses his own reflection, is said to have been largely improvised, according to the people who made it. It is a dark film, with scenes of violence, and it deals with loneliness and obsession.",
+                     "It is a hard film to enjoy, and was controversial on release, and still raises questions about how a film should show a troubled person. It is also a portrait of a city at a low moment, and a study of how a person can be isolated while surrounded by people. Many later films owe it a debt."
+                 ],
+        "start":  "Watch it in the evening, with the lights low, and be aware that it contains violence and disturbing themes.",
+        "together":  "Afterwards, talk about whether the film wants you to sympathise with Travis, and why.",
+        "ask":  "Can a film show a disturbing character without endorsing him?"
+    },
+    {
+        "id":  "ent-pick-269",
+        "theme":  "e2",
+        "title":  "Breathless (À bout de souffle)",
+        "hook":  "A small-time thief, an American girl in Paris, and a film that broke the rules of editing and helped to launch a movement.",
+        "medium":  "Film · France · 1960",
+        "body":  [
+                     "Breathless was the first feature film of Jean-Luc Godard, a critic who had written for the magazine Cahiers du cinéma. The story, which came from an idea by François Truffaut, follows Michel, a petty criminal played by Jean-Paul Belmondo, who steals a car and kills a policeman, and then hides in Paris with Patricia, an American student and aspiring journalist, played by Jean Seberg. It is a short, fast, playful film, shot in the streets with a handheld camera.",
+                     "It is a leading work of the French New Wave, a group of young directors who made films outside the traditional studio system, with small budgets, real locations and a new freedom. Godard won the Silver Bear for Best Director at the Berlin Film Festival in 1960. The film is known for its jump cuts, in which the action leaps forward within a scene, which at the time seemed shocking, though the story that they were introduced by accident is described by some writers as a myth.",
+                     "The film looks at times like a love letter to the American gangster films that Godard admired, and at the same time is sceptical of them. It is a good film to see if you are interested in how the language of cinema has changed. It runs for about ninety minutes, and in French with subtitles."
+                 ],
+        "start":  "Watch it as a short, light evening film, without worrying about the plot.",
+        "together":  "Spot the jump cuts, and talk about whether they add energy or distract.",
+        "ask":  "Does breaking the rules of a form make it more honest, or just more noticeable?"
+    },
+    {
+        "id":  "ent-pick-270",
+        "theme":  "e3",
+        "title":  "Eat Drink Man Woman",
+        "hook":  "A retired master chef, three grown daughters and a Sunday dinner that says all the things that nobody can say aloud.",
+        "medium":  "Film · Taiwan · 1994",
+        "body":  [
+                     "Directed by Ang Lee, who also co-wrote the script with James Schamus and Hui-Ling Wang, Eat Drink Man Woman is set in Taipei. Mr Chu, played by Sihung Lung, is a widowed chef who cooks an elaborate banquet every Sunday for his three adult daughters. The film opens with a long sequence of preparing food, shown in loving detail, and the dishes become a language through which the family communicates, since they find it hard to talk about their feelings.",
+                     "The daughters are a chemistry teacher, an airline executive and a young woman who works in a restaurant, and each is at a point of change in her life, in work and love. The film is a comedy and a drama, and is the third of the films that Lee made about fathers and families in Taiwan and America. It was released in the United States in August 1994. It is a good choice if you like films about food, and it can make you hungry.",
+                     "The film\u0027s interest is in how a family changes, and how a father\u0027s love can be expressed in the care of cooking, even if he cannot say it. It is in Mandarin with subtitles, and it runs for just over two hours."
+                 ],
+        "start":  "Eat before you watch it, or have a meal ready for afterwards.",
+        "together":  "Choose a dish from the film and try to cook something like it.",
+        "ask":  "Who in your life says I love you through food?"
+    },
+    {
+        "id":  "ent-pick-271",
+        "theme":  "e4",
+        "title":  "Newton",
+        "hook":  "A conscientious clerk is sent to hold an election in a jungle village at risk of attack, and he insists on doing everything by the book.",
+        "medium":  "Film · India · 2017",
+        "body":  [
+                     "Newton is a Hindi-language black comedy directed by Amit V. Masurkar. Rajkummar Rao plays Newton Kumar, a young government clerk who is given the job of running a polling station in a remote part of Chhattisgarh, an area affected by a conflict with Maoist rebels. The soldiers sent with him think that the election is a formality, and that few people will vote, but Newton believes that the rules must be followed, and he tries to make it a real election.",
+                     "The film had its world premiere in the Forum section of the Berlin Film Festival in 2017, and was chosen as India\u0027s entry for the Academy Awards, in the foreign-language category, though it was not nominated. It has been praised for its humour, which is dry and understated, and for its portrayal of the gap between the ideals of democracy and the way that it works in practice. Rao\u0027s performance as the earnest Newton is the heart of it.",
+                     "The film does not take a side, and it does not tell you what to think about the conflict. It asks what a vote means, and who it is for. It runs for just over an hour and a half."
+                 ],
+        "start":  "Watch it with subtitles on, and pay attention to the conversations between the soldiers and Newton.",
+        "together":  "Talk about a time when following the rules was inconvenient, but felt right.",
+        "ask":  "Is it more admirable to follow rules strictly, or to know when to bend them?"
+    },
+    {
+        "id":  "ent-pick-272",
+        "theme":  "e5",
+        "title":  "The Insult",
+        "hook":  "A small argument over a drainpipe in Beirut turns into a court case that reopens the wounds of a whole country.",
+        "medium":  "Film · Lebanon · 2017",
+        "body":  [
+                     "Directed by Ziad Doueiri, The Insult begins with a quarrel between Tony, a Lebanese Christian mechanic played by Adel Karam, and Yasser, a Palestinian refugee who is a foreman on a building site, played by Kamel El Basha. A remark is made, an apology is demanded, and the dispute escalates until it ends up in a courtroom, where lawyers argue about the past and the whole country takes sides.",
+                     "The film was nominated for the Academy Award for Best Foreign Language Film, the first time that a Lebanese film had been nominated, and Kamel El Basha won the Volpi Cup for Best Actor at the Venice Film Festival. Its director was detained on his return to Lebanon, because of an earlier film that had been shot partly in Israel, and he was later cleared. The case adds an ironic layer to a film about the cost of grievance.",
+                     "The film is a courtroom drama, and a character study, and it is about how personal pride and political history can collide. It is in Arabic with subtitles, and runs for about one hundred and ten minutes."
+                 ],
+        "start":  "Watch it with no background knowledge, since the film explains what you need as it goes.",
+        "together":  "Discuss whether either man should have apologised first.",
+        "ask":  "When does an insult stop being about words?"
+    },
+    {
+        "id":  "ent-pick-273",
+        "theme":  "e6",
+        "title":  "Los Olvidados (The Young and the Damned)",
+        "hook":  "A harsh look at street children in Mexico City, made by a master of surrealism, and recognised by UNESCO as a world treasure.",
+        "medium":  "Film · Mexico · 1950",
+        "body":  [
+                     "Directed by Luis Buñuel, a Spanish filmmaker who was living in exile in Mexico, Los Olvidados follows a group of boys who live in the poor districts of Mexico City. Jaibo, a teenager who has escaped from a reform school, leads the gang, and he draws in Pedro, a boy who wants to be good, but who is hurt by his mother\u0027s rejection. The film does not offer an easy comfort, and it is unsentimental about poverty, which it shows as a cause of cruelty, and not as something noble.",
+                     "It was badly received at first in Mexico, where some people felt that it showed the country in a bad light, but it won the prize for Best Director at the Cannes Film Festival in 1951, and its reputation grew. It was added to UNESCO\u0027s Memory of the World Register in 2003. It has a dream sequence, a reminder of Buñuel\u0027s surrealist background, which breaks into the social realism.",
+                     "It is a short film, at around eighty minutes, in Spanish with subtitles, and it is a heartbreaking one. It is influential for later films about children in poverty, such as City of God."
+                 ],
+        "start":  "Watch it when you are in the mood for something serious, since it is not an easy film.",
+        "together":  "Talk about which moments felt realistic, and which felt like a dream.",
+        "ask":  "What does a society owe to the children it fails?"
+    },
+    {
+        "id":  "ent-pick-274",
+        "theme":  "e8",
+        "title":  "Rabbit-Proof Fence",
+        "hook":  "Three girls walk across a continent, to get home, in a film based on a true story that Australia was slow to face.",
+        "medium":  "Film · Australia · 2002",
+        "body":  [
+                     "Directed by Phillip Noyce, Rabbit-Proof Fence is based on the book Follow the Rabbit-Proof Fence, by Doris Pilkington Garimara, about her mother, Molly Craig. In 1931, Molly, then aged about fourteen, together with her younger sister Daisy and cousin Gracie, was taken from her family at Jigalong in Western Australia, under a policy by which mixed-race Aboriginal children were removed and sent to institutions to be trained for work and assimilation. The three escaped from the Moore River settlement, and walked for weeks, following the rabbit-proof fence that crosses the continent, to find their way back.",
+                     "The distance of the walk is usually given as about sixteen hundred kilometres, though sources differ. The film uses non-professional actors for the girls, and includes Kenneth Branagh as A. O. Neville, the official in charge, and the actor David Gulpilil. Some details were changed for the film, such as the fate of Gracie, who in life was taken again, and who did not make it home.",
+                     "The film helped to bring the story of what is called the Stolen Generations to a wide audience, and it is often used in schools. It is a story of endurance, and also of a policy that caused immense harm. It runs for about ninety minutes."
+                 ],
+        "start":  "Look at a map of Australia before you start, to see how far the girls walked.",
+        "together":  "Read about the national apology of 2008 afterwards.",
+        "ask":  "What does it take to keep going when you are far from home?"
+    },
+    {
+        "id":  "ent-pick-275",
+        "theme":  "e9",
+        "title":  "I, Claudius",
+        "hook":  "Poison, plots and a stammering emperor: the BBC drama that made ancient Rome feel like a family at war.",
+        "medium":  "TV series · UK · 1976",
+        "body":  [
+                     "I, Claudius is a BBC adaptation of two novels by Robert Graves, I, Claudius, published in 1934, and Claudius the God, which followed in 1935. The series was written by Jack Pulman, and directed by Herbert Wise, in thirteen episodes. It tells the story of the early Roman emperors, from Augustus to Claudius, as narrated by Claudius himself, a historian, who is thought to be a fool, but who survives because nobody takes him seriously.",
+                     "Derek Jacobi plays Claudius, with Siân Phillips as Livia, the scheming wife of Augustus, who is played by Brian Blessed, and John Hurt as the mad Caligula. The series won several BAFTA awards in 1977, including Best Actor for Jacobi and Best Actress for Phillips. It was shot largely in studio sets, and has a theatrical quality, which gives the performances room.",
+                     "It is a story of ambition and murder, with a sharp sense of humour, and it is a good introduction to the intrigues of the Julio-Claudian dynasty. Graves took his material from ancient historians such as Tacitus and Suetonius, who were hostile to the emperors, so it is best viewed as a drama. The episodes are about fifty minutes."
+                 ],
+        "start":  "Start with the first two episodes, which set up all the players.",
+        "together":  "Keep a family tree on paper as you go, and note who is poisoned by whom.",
+        "ask":  "Why do we find the villains of history so entertaining?"
+    },
+    {
+        "id":  "ent-pick-276",
+        "theme":  "e11",
+        "title":  "Won\u0027t You Be My Neighbor?",
+        "hook":  "A gentle documentary about a gentle man, and why his quiet kindness mattered so much to so many children.",
+        "medium":  "Documentary · USA · 2018",
+        "body":  [
+                     "Directed by Morgan Neville, Won\u0027t You Be My Neighbor? is about Fred Rogers, the creator and host of the children\u0027s television programme Mister Rogers\u0027 Neighborhood, which ran on American public television from 1968 to 2001. Rogers was an ordained minister who believed that television could be used to help children understand their feelings, and he spoke to them slowly, directly and honestly, about subjects that included fear, anger, death and divorce.",
+                     "The film uses archive footage, and interviews with family members, colleagues and others, including cellist Yo-Yo Ma, who was a guest on the show. It shows Rogers\u0027s testimony before the US Senate in 1969, when he persuaded a sceptical senator to support funding for public broadcasting, in a few minutes of quiet sincerity. It was a surprise success in cinemas, and one of the most successful documentaries of its kind. It was not nominated for the Oscar for Best Documentary Feature, which surprised many people, though it did win the Independent Spirit Award.",
+                     "The film does not make him into a saint, and shows his doubts as well. It is a moving film, which has been known to make audiences cry, and it asks what we owe to children, and to one another. It runs for just under two hours."
+                 ],
+        "start":  "Have tissues nearby, and choose a quiet evening.",
+        "together":  "Afterwards, each say one thing that someone taught you about feelings when you were a child.",
+        "ask":  "What would it look like to be quietly kind in public?"
+    },
+    {
+        "id":  "ent-pick-277",
+        "theme":  "e12",
+        "title":  "Mass Effect 2",
+        "hook":  "A space-opera role-playing game in which you spend the whole story building a team, and then find out who lives through the last mission.",
+        "medium":  "Video game · USA/Canada · 2010",
+        "body":  [
+                     "Developed by BioWare, Mass Effect 2 is the second game in a trilogy in which you play Commander Shepard, a soldier who must save the galaxy. In this chapter, Shepard is rebuilt by a human-supremacist organisation called Cerberus, and is sent to stop the Collectors, a mysterious alien force that is abducting entire human colonies. To do so, you recruit a team of specialists, from a soldier and a thief to a scientist and an assassin.",
+                     "The heart of the game is the loyalty missions, in which you help each member of the team to deal with a personal problem, and the final Suicide Mission, which is a long assault on the Collectors\u0027 base. The Suicide Mission is notable because the fate of your squad depends on your earlier choices, and any character, including Shepard, may die, if you have not prepared. Choices carry over into the third game, which is one reason people play the trilogy in order.",
+                     "It is a story-heavy game, with some combat, and it is best played with the others in the series, which can be bought together in a remastered collection. It can take thirty hours or more. It is a good game to share, with one person playing and the other advising, as choices come up."
+                 ],
+        "start":  "If you are new to the series, play the first game, or watch a short summary, before starting.",
+        "together":  "Take turns making the big choices, and see whether you agree on who to trust.",
+        "ask":  "Would you rather have a team that is loyal to you, or one that argues with you?"
+    },
+    {
+        "id":  "ent-pick-278",
+        "theme":  "e14",
+        "title":  "Carcassonne",
+        "hook":  "A tile-laying game in which you build a medieval landscape, one piece at a time, and which gave the hobby a word: meeple.",
+        "medium":  "Board game · Germany · 2000",
+        "body":  [
+                     "Designed by Klaus-Jürgen Wrede, and published in 2000 by the German company Hans im Glück, Carcassonne is named after the walled medieval town in southern France. On each turn you draw a square tile showing roads, fields, cities or cloisters, and add it to the board, which grows as the game goes on. You may place one of your small wooden followers on the new tile, as a knight, a thief, a monk or a farmer, to claim the feature that you have just joined.",
+                     "It won the Spiel des Jahres, the German game of the year, in 2001, and has sold millions of copies, in many languages. The rules were adjusted after the award, because the jury found the original version too complicated. The wooden pieces are the origin of the term meeple, a word for the person-shaped tokens used in many board games. There are also many expansions, which add new tiles and rules, but the basic game is the best place to start.",
+                     "It is easy to learn, plays in about thirty to forty-five minutes, and works well with two. There is some luck in the draw of tiles, and some tension, since the choice of where to place a tile can help or hurt the other player."
+                 ],
+        "start":  "Play the basic game first, and leave the expansions for later.",
+        "together":  "Try not to build the other player\u0027s city for them, and see if they notice.",
+        "ask":  "Do you play to win, or to see what the board becomes?"
+    },
+    {
+        "id":  "ent-pick-279",
+        "theme":  "e18",
+        "title":  "The Joshua Tree",
+        "hook":  "An Irish band turns its eyes on America, and makes an album of big sound and big questions that won the biggest prize in music.",
+        "medium":  "Album · Ireland · 1987",
+        "body":  [
+                     "The Joshua Tree is the fifth studio album by U2, produced by Daniel Lanois and Brian Eno, and released on 9 March 1987. The title comes from a desert tree of the American Southwest, and the album is influenced by the band\u0027s travels in the United States, and by American music and landscape, as well as by their interest in politics and faith. The Edge\u0027s guitar, which uses delay and echo to create a shimmering sound, is a defining feature.",
+                     "Its best-known songs include Where the Streets Have No Name, I Still Haven\u0027t Found What I\u0027m Looking For and With or Without You, which reached number one in the United States. At the Grammy Awards in March 1988, it won Album of the Year, and Best Rock Performance by a Duo or Group with Vocal, beating records by Michael Jackson, Whitney Houston and Prince, among others. It was U2\u0027s first Grammy.",
+                     "Some of the songs deal with serious subjects, such as conflict in Central America and the damage of addiction, but the sound is expansive. It is about fifty minutes long, and works best as a whole, listened to in order, with good speakers or headphones."
+                 ],
+        "start":  "Listen to it from beginning to end, without skipping, and with the lights low.",
+        "together":  "Pick the song that sounds most like a place, and say where you think it is.",
+        "ask":  "Can an album capture a country that the band is only visiting?"
     }
 ]
