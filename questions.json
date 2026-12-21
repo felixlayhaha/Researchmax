@@ -7940,5 +7940,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  10
+    },
+    {
+        "id":  "k11-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which mountain range did Hannibal cross with his army and war elephants in 218 BCE?",
+        "options":  [
+                        "The Pyrenees",
+                        "The Alps",
+                        "The Apennines",
+                        "The Atlas"
+                    ],
+        "answer":  1,
+        "explanation":  "Hannibal marched from Spain through Gaul and over the Alps to reach Italy.",
+        "source":  "https://www.history.com/articles/hannibal-crosses-alps",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "At which battle in 216 BCE did Hannibal win his greatest victory over the Romans?",
+        "options":  [
+                        "Zama",
+                        "Cannae",
+                        "Actium",
+                        "Marathon"
+                    ],
+        "answer":  1,
+        "explanation":  "Cannae is still studied as a classic example of tactical success. Hannibal himself was defeated at Zama in 202 BCE.",
+        "source":  "https://en.wikipedia.org/wiki/Hannibal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What is the Bayeux Tapestry really?",
+        "options":  [
+                        "A woven rug",
+                        "An embroidery stitched in wool on linen",
+                        "A painted mural",
+                        "A carved wooden frieze"
+                    ],
+        "answer":  1,
+        "explanation":  "A tapestry is woven on a loom, but this work is stitched with wool thread on linen.",
+        "source":  "https://en.wikipedia.org/wiki/Bayeux_Tapestry",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Who is thought to have commissioned the Bayeux Tapestry?",
+        "options":  [
+                        "Bishop Odo of Bayeux",
+                        "Harold Godwinson",
+                        "King Philip of France",
+                        "Edward the Confessor"
+                    ],
+        "answer":  0,
+        "explanation":  "Odo was William the Conqueror\u0027s half-brother, and appears in the story himself.",
+        "source":  "https://www.historyhit.com/culture/facts-about-the-bayeux-tapestry/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Why was the 1918 pandemic called the Spanish flu?",
+        "options":  [
+                        "It began in Spain",
+                        "Spain, a neutral country, reported on it freely while others censored the news",
+                        "Spanish soldiers carried it",
+                        "A Spanish doctor discovered it"
+                    ],
+        "answer":  1,
+        "explanation":  "Spain was neutral in the First World War and had a free press, so early reports came from there.",
+        "source":  "https://www.history.com/articles/why-was-it-called-the-spanish-flu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  3,
+        "question":  "What was unusual about who the 1918 flu killed?",
+        "options":  [
+                        "It only killed the very old",
+                        "It killed many healthy young adults",
+                        "It only affected soldiers",
+                        "It only killed children"
+                    ],
+        "answer":  1,
+        "explanation":  "Flu usually harms the very young and the old, but 1918 killed many people aged between about twenty and forty.",
+        "source":  "https://www.nationalgeographic.com/history/world-history-magazine/article/history-spanish-flu-pandemic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In which country is the Svalbard Global Seed Vault?",
+        "options":  [
+                        "Canada",
+                        "Norway",
+                        "Sweden",
+                        "Russia"
+                    ],
+        "answer":  1,
+        "explanation":  "It sits inside a mountain on Spitsbergen in the Norwegian archipelago of Svalbard.",
+        "source":  "https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Why was seed taken out of the Svalbard vault in 2015?",
+        "options":  [
+                        "A research centre in Syria needed to rebuild its collection after the war",
+                        "The vault was closing",
+                        "The seeds had spoiled",
+                        "A museum wanted them"
+                    ],
+        "answer":  0,
+        "explanation":  "ICARDA, which had been based in Aleppo, withdrew seed samples to rebuild its collections in Lebanon and Morocco.",
+        "source":  "https://www.npr.org/sections/thetwo-way/2015/09/23/442858657/syrian-civil-war-prompts-first-withdrawal-from-doomsday-seed-vault-in-the-arctic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What pattern appears on the screen in the double-slit experiment?",
+        "options":  [
+                        "Two bright bands",
+                        "A single bright spot",
+                        "Many bright and dark stripes",
+                        "No pattern"
+                    ],
+        "answer":  2,
+        "explanation":  "Waves passing through both slits overlap and make an interference pattern, even when electrons are sent through one at a time.",
+        "source":  "https://en.wikipedia.org/wiki/Double-slit_experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "What happens to the interference pattern if you detect which slit each electron goes through?",
+        "options":  [
+                        "It gets brighter",
+                        "It disappears",
+                        "It turns into a spiral",
+                        "Nothing changes"
+                    ],
+        "answer":  1,
+        "explanation":  "Finding out the path changes the result, and you get two bands instead.",
+        "source":  "https://en.wikipedia.org/wiki/Double-slit_experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "About how old did Clair Patterson calculate the Earth to be?",
+        "options":  [
+                        "4.55 billion years",
+                        "1 billion years",
+                        "10 billion years",
+                        "450 million years"
+                    ],
+        "answer":  0,
+        "explanation":  "Using lead isotopes in the Canyon Diablo meteorite, he arrived at a figure of about 4.55 billion years, which still stands.",
+        "source":  "https://en.wikipedia.org/wiki/Clair_Patterson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What problem did Patterson\u0027s lead contamination discover lead to him campaigning against?",
+        "options":  [
+                        "Leaded petrol",
+                        "Nuclear testing",
+                        "Plastic bags",
+                        "Acid rain"
+                    ],
+        "answer":  0,
+        "explanation":  "He found that lead in the environment came largely from petrol additives, and his work helped bring about the phase-out.",
+        "source":  "https://www.caltech.edu/news/getting-lead-out-47935",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is the axolotl famous for?",
+        "options":  [
+                        "Regrowing lost limbs",
+                        "Flying short distances",
+                        "Changing colour like a chameleon",
+                        "Living for 500 years"
+                    ],
+        "answer":  0,
+        "explanation":  "It can regenerate limbs, and parts of its spinal cord, heart and brain, usually without scarring.",
+        "source":  "https://www.mbl.edu/research/research-organisms/axolotl",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Where is the wild axolotl found?",
+        "options":  [
+                        "Lakes and canals around Xochimilco in Mexico",
+                        "The Amazon river",
+                        "The Nile delta",
+                        "Lake Baikal"
+                    ],
+        "answer":  0,
+        "explanation":  "It is native to just one place, and is critically endangered in the wild.",
+        "source":  "https://en.wikipedia.org/wiki/Axolotl",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "In Zeno\u0027s famous paradox, who races the tortoise?",
+        "options":  [
+                        "Hercules",
+                        "Achilles",
+                        "Odysseus",
+                        "Perseus"
+                    ],
+        "answer":  1,
+        "explanation":  "Achilles gives the tortoise a head start, and Zeno argues he can never catch it.",
+        "source":  "https://iep.utm.edu/zenos-paradoxes/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What is the modern way to solve Zeno\u0027s Achilles paradox?",
+        "options":  [
+                        "An infinite series can have a finite sum",
+                        "Motion is an illusion",
+                        "Time stops",
+                        "Infinity does not exist"
+                    ],
+        "answer":  0,
+        "explanation":  "One half plus one quarter plus one eighth and so on adds up to exactly one, so infinitely many steps can take a finite time.",
+        "source":  "https://en.wikipedia.org/wiki/Zeno%27s_paradoxes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Where was the first transistor demonstrated in 1947?",
+        "options":  [
+                        "Bell Labs",
+                        "IBM",
+                        "Intel",
+                        "MIT"
+                    ],
+        "answer":  0,
+        "explanation":  "Bardeen and Brattain made the first working point-contact transistor at Bell Telephone Laboratories.",
+        "source":  "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which semiconductor material was used in the first transistor?",
+        "options":  [
+                        "Silicon",
+                        "Germanium",
+                        "Carbon",
+                        "Copper"
+                    ],
+        "answer":  1,
+        "explanation":  "Two gold contacts were pressed onto a slab of germanium.",
+        "source":  "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which economist set out the principle of comparative advantage in 1817?",
+        "options":  [
+                        "Adam Smith",
+                        "David Ricardo",
+                        "John Maynard Keynes",
+                        "Karl Marx"
+                    ],
+        "answer":  1,
+        "explanation":  "Ricardo explained it using the example of English cloth and Portuguese wine.",
+        "source":  "https://en.wikipedia.org/wiki/Comparative_advantage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "According to comparative advantage, why can trade help even a country that is better at making everything?",
+        "options":  [
+                        "It should specialise where its advantage is largest, and everyone gains",
+                        "It should ban imports",
+                        "It should make only cheap goods",
+                        "It has nothing to gain"
+                    ],
+        "answer":  0,
+        "explanation":  "What matters is the opportunity cost, what is given up to make each good, rather than who is best in absolute terms.",
+        "source":  "https://www.econlib.org/library/Topics/HighSchool/BenefitsofTradeComparativeAdvantage.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "How many signatures are needed for a Swiss popular initiative to go to a national vote?",
+        "options":  [
+                        "10,000",
+                        "50,000",
+                        "100,000",
+                        "1 million"
+                    ],
+        "answer":  2,
+        "explanation":  "Citizens must collect 100,000 valid signatures within 18 months to propose a constitutional change.",
+        "source":  "https://www.ch.ch/en/votes-and-elections/popular-initiative",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "In what year did Swiss women gain the right to vote in federal elections?",
+        "options":  [
+                        "1921",
+                        "1945",
+                        "1971",
+                        "1991"
+                    ],
+        "answer":  2,
+        "explanation":  "Women got the national vote only in 1971, which is very late for a country with a long democratic tradition.",
+        "source":  "https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What is diffusion of responsibility?",
+        "options":  [
+                        "Each person in a group feels less responsible to act",
+                        "A person taking all the blame",
+                        "Sharing credit equally",
+                        "A fear of crowds"
+                    ],
+        "answer":  0,
+        "explanation":  "Darley and Latané found that the more people were present, the less likely any one of them was to help.",
+        "source":  "https://www.simplypsychology.org/darley-latane-study.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "k11-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "What do later investigations say about the original Kitty Genovese story?",
+        "options":  [
+                        "The number of witnesses and what they perceived was exaggerated",
+                        "It was entirely invented",
+                        "The attacker was never found",
+                        "The story was accurate in every detail"
+                    ],
+        "answer":  0,
+        "explanation":  "The count of thirty-eight silent witnesses was later found to be wrong, though the bystander effect itself has been shown in experiments.",
+        "source":  "https://www.simplypsychology.org/Kitty-Genovese.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Some Like It Hot?",
+        "options":  [
+                        "Billy Wilder",
+                        "Alfred Hitchcock",
+                        "Frank Capra",
+                        "John Ford"
+                    ],
+        "answer":  0,
+        "explanation":  "Wilder directed and co-wrote the film with I. A. L. Diamond.",
+        "source":  "https://en.wikipedia.org/wiki/Some_Like_It_Hot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What did the American Film Institute call Some Like It Hot?",
+        "options":  [
+                        "The funniest American film",
+                        "The best western",
+                        "The scariest film",
+                        "The most romantic film"
+                    ],
+        "answer":  0,
+        "explanation":  "It topped the AFI list of the 100 funniest American movies.",
+        "source":  "https://www.tcm.com/articles/afi-top-100/12759/some-like-it-hot-1959",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed Wings of Desire?",
+        "options":  [
+                        "Wim Wenders",
+                        "Werner Herzog",
+                        "Rainer Werner Fassbinder",
+                        "Fritz Lang"
+                    ],
+        "answer":  0,
+        "explanation":  "Wenders won the best director prize at Cannes in 1987.",
+        "source":  "https://en.wikipedia.org/wiki/Wings_of_Desire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which 1998 Hollywood film was a remake of Wings of Desire?",
+        "options":  [
+                        "City of Angels",
+                        "Ghost",
+                        "Heaven Can Wait",
+                        "Michael"
+                    ],
+        "answer":  0,
+        "explanation":  "It starred Nicolas Cage and Meg Ryan.",
+        "source":  "https://en.wikipedia.org/wiki/Wings_of_Desire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Oldboy?",
+        "options":  [
+                        "Park Chan-wook",
+                        "Bong Joon-ho",
+                        "Kim Ki-duk",
+                        "Lee Chang-dong"
+                    ],
+        "answer":  0,
+        "explanation":  "Park Chan-wook\u0027s film won the Grand Prix at Cannes in 2004.",
+        "source":  "https://en.wikipedia.org/wiki/Oldboy_(2003_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who chaired the Cannes jury in 2004 and championed Oldboy?",
+        "options":  [
+                        "Quentin Tarantino",
+                        "Steven Spielberg",
+                        "Martin Scorsese",
+                        "Ridley Scott"
+                    ],
+        "answer":  0,
+        "explanation":  "Tarantino was the jury president and made no secret of his admiration for the film.",
+        "source":  "https://www.irishtimes.com/culture/film/oldboy-an-established-classic-emerges-in-a-new-print-1.3971834",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who played the title role in Mother India?",
+        "options":  [
+                        "Nargis",
+                        "Madhubala",
+                        "Meena Kumari",
+                        "Waheeda Rehman"
+                    ],
+        "answer":  0,
+        "explanation":  "Nargis played Radha, the village woman at the centre of the story.",
+        "source":  "https://en.wikipedia.org/wiki/Mother_India",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "Mother India was nominated for an Oscar. Which film beat it, reportedly by a single vote?",
+        "options":  [
+                        "Nights of Cabiria",
+                        "Ben-Hur",
+                        "La Strada",
+                        "Bicycle Thieves"
+                    ],
+        "answer":  0,
+        "explanation":  "It lost to Fellini\u0027s Nights of Cabiria, according to multiple sources.",
+        "source":  "https://en.wikipedia.org/wiki/Mother_India",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What do the siblings share in Children of Heaven?",
+        "options":  [
+                        "A pair of shoes",
+                        "A bicycle",
+                        "A coat",
+                        "A schoolbook"
+                    ],
+        "answer":  0,
+        "explanation":  "After Ali loses Zahra\u0027s shoes, they take turns wearing his sneakers.",
+        "source":  "https://en.wikipedia.org/wiki/Children_of_Heaven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which Iranian director made Children of Heaven?",
+        "options":  [
+                        "Majid Majidi",
+                        "Abbas Kiarostami",
+                        "Asghar Farhadi",
+                        "Jafar Panahi"
+                    ],
+        "answer":  0,
+        "explanation":  "Majidi wrote and directed it, and it became the first Iranian film nominated for the Best Foreign Language Film Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Children_of_Heaven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What is Dora\u0027s job in Central Station?",
+        "options":  [
+                        "She writes letters for people who cannot write",
+                        "She sells tickets",
+                        "She is a train driver",
+                        "She runs a cafe"
+                    ],
+        "answer":  0,
+        "explanation":  "She works at Rio\u0027s main railway station, and then goes on a journey with an orphaned boy.",
+        "source":  "https://en.wikipedia.org/wiki/Central_Station_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Which top prize did Central Station win at the Berlin festival in 1998?",
+        "options":  [
+                        "Golden Bear",
+                        "Golden Lion",
+                        "Palme d\u0027Or",
+                        "Golden Globe"
+                    ],
+        "answer":  0,
+        "explanation":  "Fernanda Montenegro also won the Silver Bear for best actress.",
+        "source":  "https://en.wikipedia.org/wiki/Central_Station_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Don Draper in Mad Men?",
+        "options":  [
+                        "Jon Hamm",
+                        "Bryan Cranston",
+                        "James Gandolfini",
+                        "Hugh Laurie"
+                    ],
+        "answer":  0,
+        "explanation":  "Hamm won the lead actor Emmy for the role in 2015.",
+        "source":  "https://www.hollywoodreporter.com/tv/tv-news/emmys-jon-hamm-wins-mad-825348/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What kind of company does Mad Men take place in?",
+        "options":  [
+                        "An advertising agency",
+                        "A newspaper",
+                        "A bank",
+                        "A law firm"
+                    ],
+        "answer":  0,
+        "explanation":  "Sterling Cooper is a Madison Avenue agency in the 1960s.",
+        "source":  "https://en.wikipedia.org/wiki/Mad_Men",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Where does the heiress land after her paragliding accident in Crash Landing on You?",
+        "options":  [
+                        "North Korea",
+                        "Japan",
+                        "China",
+                        "Russia"
+                    ],
+        "answer":  0,
+        "explanation":  "A storm blows her over the border, and an army captain hides her.",
+        "source":  "https://en.wikipedia.org/wiki/Crash_Landing_on_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Which two actors star in Crash Landing on You?",
+        "options":  [
+                        "Hyun Bin and Son Ye-jin",
+                        "Lee Min-ho and Jun Ji-hyun",
+                        "Song Joong-ki and Song Hye-kyo",
+                        "Gong Yoo and Kim Go-eun"
+                    ],
+        "answer":  0,
+        "explanation":  "They play Captain Ri and the heiress Yoon Se-ri.",
+        "source":  "https://en.wikipedia.org/wiki/Crash_Landing_on_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is the name of the giant forest spirit in My Neighbor Totoro?",
+        "options":  [
+                        "Totoro",
+                        "Jiji",
+                        "No-Face",
+                        "Calcifer"
+                    ],
+        "answer":  0,
+        "explanation":  "Totoro became the mascot of Studio Ghibli.",
+        "source":  "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What is the Catbus in My Neighbor Totoro?",
+        "options":  [
+                        "A bus shaped like a giant cat",
+                        "A pet cat",
+                        "A school bus",
+                        "A cat café"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a fantastical animal vehicle that carries the girls through the night.",
+        "source":  "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which studio made the game Journey?",
+        "options":  [
+                        "thatgamecompany",
+                        "Naughty Dog",
+                        "Valve",
+                        "Bungie"
+                    ],
+        "answer":  0,
+        "explanation":  "Jenova Chen directed it, and it was released for PlayStation 3 in 2012.",
+        "source":  "https://en.wikipedia.org/wiki/Journey_(2012_video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  3,
+        "question":  "Journey\u0027s score was nominated for which award?",
+        "options":  [
+                        "A Grammy",
+                        "An Oscar",
+                        "A Pulitzer",
+                        "A Tony"
+                    ],
+        "answer":  0,
+        "explanation":  "Austin Wintory\u0027s soundtrack was nominated, and lost to The Girl with the Dragon Tattoo.",
+        "source":  "https://www.engadget.com/2013-02-11-journey-soundtrack-loses-grammy-to-girl-with-the-dragon-tattoo.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-021",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Tale of Genji?",
+        "options":  [
+                        "Murasaki Shikibu",
+                        "Sei Shonagon",
+                        "Lady Nijo",
+                        "Basho"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a lady of the Heian court in the early eleventh century.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-022",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "How many chapters does The Tale of Genji have?",
+        "options":  [
+                        "54",
+                        "12",
+                        "108",
+                        "24"
+                    ],
+        "answer":  0,
+        "explanation":  "Some scholars doubt that the last thirteen were written by Murasaki.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which band made the album Rumours?",
+        "options":  [
+                        "Fleetwood Mac",
+                        "The Eagles",
+                        "ABBA",
+                        "Genesis"
+                    ],
+        "answer":  0,
+        "explanation":  "The band recorded it while several members were going through breakups.",
+        "source":  "https://en.wikipedia.org/wiki/Rumours_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
+    },
+    {
+        "id":  "e11-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which major award did Rumours win?",
+        "options":  [
+                        "Grammy for Album of the Year",
+                        "Brit Award for Best Band",
+                        "Mercury Prize",
+                        "Pulitzer Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "It won at the 1978 Grammys and has sold about forty million copies or more.",
+        "source":  "https://en.wikipedia.org/wiki/Rumours_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  11
     }
 ]

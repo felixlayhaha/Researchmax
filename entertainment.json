@@ -1543,5 +1543,185 @@
         "start":  "Begin with a collected book and read ten strips a night, taking turns to read the speech bubbles.",
         "together":  "Invent your own Calvinball rule and use it for a whole day.",
         "ask":  "If you could talk to your childhood imaginary friend, what would you ask?"
+    },
+    {
+        "id":  "ent-pick-100",
+        "theme":  "e1",
+        "title":  "Some Like It Hot",
+        "hook":  "Two musicians dress as women to hide from the mob, in the comedy that the American Film Institute ranked the funniest ever.",
+        "medium":  "Film · USA · 1959",
+        "body":  [
+                     "Two Chicago jazz musicians, played by Tony Curtis and Jack Lemmon, accidentally witness a gangland murder in 1929. To escape, they disguise themselves as women and join an all-female band travelling to Florida. On the train they meet the singer and ukulele player Sugar Kane, played by Marilyn Monroe, and everything gets complicated, especially when a wealthy suitor starts to take a keen interest in Lemmon\u0027s character.",
+                     "Billy Wilder directed and co-wrote the film with I. A. L. Diamond. It was a hit, was nominated for six Oscars, and won one, for black-and-white costume design. Wilder famously shot it in black and white, partly because the makeup of the two men looked odd in colour. In a list by the American Film Institute, it was named the funniest American film of all time. It also has one of the most celebrated last lines in cinema, which is best discovered by watching.",
+                     "The pace is fast, the jokes are sharp, and Monroe is wonderful. Some of the humour is of its time, but the film\u0027s heart, about identity, masks and love, is still fresh."
+                 ],
+        "start":  "It runs a little over two hours, so choose a time when you can see it in one go.",
+        "together":  "Each name your favourite disguise from a film and then try to guess the other\u0027s.",
+        "ask":  "If you had to go undercover for a month, what character would you play?"
+    },
+    {
+        "id":  "ent-pick-101",
+        "theme":  "e2",
+        "title":  "Wings of Desire",
+        "hook":  "Angels listen to the thoughts of the people of Berlin, and one of them decides he would rather be human.",
+        "medium":  "Film · West Germany · 1987",
+        "body":  [
+                     "Damiel and Cassiel are angels who watch over Berlin. They are invisible to the adults, though children can sometimes see them, and they can hear the thoughts of people in the streets, libraries and trains. They record, comfort and listen, but cannot touch or change anything. Damiel, played by Bruno Ganz, begins to long for the things that humans take for granted, such as the taste of coffee and the feel of cold hands, and he falls in love with a trapeze artist, played by Solveig Dommartin.",
+                     "Wim Wenders directed, with the writer Peter Handke contributing poetry and dialogue, and won the best director prize at Cannes in 1987. Much of the film is in black and white, which is how the angels see the world, and it switches to colour when Damiel takes the plunge. It is also a portrait of a divided city before the fall of the Berlin Wall. Hollywood remade it in 1998 as City of Angels.",
+                     "It is slow and poetic, closer to a long meditation than a plot-driven story, but it has some of the loveliest images in modern cinema."
+                 ],
+        "start":  "Do not expect a fast plot; let the voices and pictures wash over you.",
+        "together":  "Afterwards, each tell the other one ordinary thing you would miss most if you could not feel it.",
+        "ask":  "If you could listen to the thoughts of a stranger for one minute, would you?"
+    },
+    {
+        "id":  "ent-pick-102",
+        "theme":  "e3",
+        "title":  "Oldboy",
+        "hook":  "A man is locked in a room for fifteen years without knowing why, then released with five days to find out who did it.",
+        "medium":  "Film · South Korea · 2003",
+        "body":  [
+                     "Oh Dae-su, played by Choi Min-sik, is a drunken businessman who is kidnapped and held in a hotel-like cell for fifteen years, with only a television for company. Then, one day, he is suddenly freed. With a mysterious phone and a strange mix of rage and confusion, he sets out to find his jailer, and to discover the reason for his imprisonment. The film is based on a Japanese manga.",
+                     "Park Chan-wook directed it, and it won the Grand Prix at Cannes in 2004, the first Korean film to do so. The jury president that year, Quentin Tarantino, was a vocal admirer. The film is known for its long hallway fight, shot in one continuous take, and for a twist that people still find shocking. It helped to bring Korean cinema to a global audience.",
+                     "Be warned: it is violent and disturbing, and not suitable for everyone. If you like intense thrillers, it is one of the best."
+                 ],
+        "start":  "Check that you are both comfortable with strong violence before you press play.",
+        "together":  "Pause before the final act and each write down your prediction of who is behind it all.",
+        "ask":  "If you were released after fifteen years, what is the first thing you would do?"
+    },
+    {
+        "id":  "ent-pick-103",
+        "theme":  "e4",
+        "title":  "Mother India",
+        "hook":  "The epic of a poor village woman who raises her sons through hardship, and nearly won India its first Oscar.",
+        "medium":  "Film · India · 1957",
+        "body":  [
+                     "Radha, played by Nargis, is a young bride in a village in India who is left with little after her husband loses his arms in an accident and then leaves. She brings up her sons alone, through floods, famine and cruel debt collectors, holding to her principles. As the sons grow up, one is gentle and the other furious, and Radha is faced with a terrible test of her values.",
+                     "Mehboob Khan directed the film, which he had earlier made in a smaller form, and it became a landmark of Indian cinema, a huge box-office success, and a symbol of the young nation. It was India\u0027s first submission for the Academy Award for Best Foreign Language Film, and it made the final five. According to many accounts, it lost to Federico Fellini\u0027s Nights of Cabiria by a single vote.",
+                     "It is a long, melodramatic film in the classic style of its time, with big songs, colour and emotions. Some of its view of women\u0027s roles looks old-fashioned today, but Nargis\u0027s performance is powerful."
+                 ],
+        "start":  "It runs close to three hours, so plan a break halfway.",
+        "together":  "Talk about which parts feel dated and which still hit home.",
+        "ask":  "What is one hardship that you think made your own family stronger?"
+    },
+    {
+        "id":  "ent-pick-104",
+        "theme":  "e5",
+        "title":  "Children of Heaven",
+        "hook":  "A boy loses his sister\u0027s only pair of shoes, and the two secretly share one pair, in a gentle film that touched the world.",
+        "medium":  "Film · Iran · 1997",
+        "body":  [
+                     "Ali, a young boy in Tehran, loses his sister Zahra\u0027s repaired shoes on an errand. Afraid of telling their poor parents, the children come up with a plan. She will wear his battered sneakers to school in the morning, and run home to hand them to him so that he can go to afternoon classes. Their secret works, though it keeps them running late. Then Ali hears about a race in which third prize is a new pair of shoes.",
+                     "Majid Majidi wrote and directed the film, using mostly non-professional child actors. It was the first Iranian film to be nominated for the Academy Award for Best Foreign Language Film, at the 1999 Academy Awards, and it lost to Life Is Beautiful. It is simple, warm and unsentimental, and it shows the daily life of families with little money with great affection.",
+                     "The film is short, and suitable for almost everyone. Look out for the final scene, which says so much without any words."
+                 ],
+        "start":  "Check for the subtitled version, as the film is in Persian.",
+        "together":  "After the film, talk about a time when you had to share something you did not want to.",
+        "ask":  "What is the most generous thing a sibling or friend ever did for you?"
+    },
+    {
+        "id":  "ent-pick-105",
+        "theme":  "e6",
+        "title":  "Central Station",
+        "hook":  "A bitter letter-writer at a Rio train station sets out across Brazil with an orphaned boy, in a road movie that won the Golden Bear.",
+        "medium":  "Film · Brazil · 1998",
+        "body":  [
+                     "Dora, a former schoolteacher played by Fernanda Montenegro, earns a living at Rio de Janeiro\u0027s main railway station by writing letters for people who cannot write. She is cynical, and she does not always post the letters. When one of her customers is killed, her nine-year-old son, Josué, is left alone, and Dora, reluctantly, agrees to take him to find his father in the north-east of the country. The journey changes them both.",
+                     "Walter Salles directed the film, which won the Golden Bear at the Berlin festival in 1998, and Montenegro won the Silver Bear for best actress. It was nominated for two Academy Awards, for best foreign language film, and for best actress, which made Montenegro the first Brazilian woman nominated in that category. The film also gives a view of Brazil\u0027s vast, varied landscapes, from the crowded city to the sun-baked backlands.",
+                     "It is moving without being sticky, and the relationship between the two leads feels true."
+                 ],
+        "start":  "A classic road movie, so settle in for a trip with plenty of detours.",
+        "together":  "Write a short letter to each other, as Dora\u0027s customers might have done, and read them out.",
+        "ask":  "Who would you write a letter to if you knew it would definitely be delivered?"
+    },
+    {
+        "id":  "ent-pick-106",
+        "theme":  "e9",
+        "title":  "Mad Men",
+        "hook":  "Life inside a 1960s New York advertising agency, and the man who sells the American dream while hiding his own past.",
+        "medium":  "TV series · USA · 2007–2015",
+        "body":  [
+                     "Don Draper, played by Jon Hamm, is the creative director of Sterling Cooper, a Madison Avenue advertising agency. He is brilliant, charming and mysterious, and he has constructed a perfect public image, with a house in the suburbs, a lovely wife and a successful career. But there are secrets in his past. Around him are colleagues such as Peggy Olson, a secretary who rises to be a copywriter, and Roger Sterling, a witty senior partner.",
+                     "Matthew Weiner created the series for the cable channel AMC, and it ran from 2007 to 2015. It was a critical triumph, and won the Emmy for Outstanding Drama Series four years in a row, a feat only a few shows have matched. Hamm himself won the lead actor Emmy in 2015, in the show\u0027s last year. The series is known for its period detail, such as the clothes, the offices and the smoke, and for how it uses the 1960s to ask about identity, work and changing roles for women.",
+                     "It is a slow burn, concerned more with character than with plot. Many viewers say that it takes a few episodes to get hooked, and then they cannot stop."
+                 ],
+        "start":  "Watch the first four episodes before you decide; it builds quietly.",
+        "together":  "Make up a slogan for something in your home, in the style of a 1960s ad.",
+        "ask":  "Who do you present yourself as at work, and how is that person different from you at home?"
+    },
+    {
+        "id":  "ent-pick-107",
+        "theme":  "e10",
+        "title":  "Crash Landing on You",
+        "hook":  "A South Korean heiress crashes her paraglider into North Korea, where a handsome army captain hides her, in a romance that swept the world.",
+        "medium":  "TV drama · South Korea · 2019",
+        "body":  [
+                     "Yoon Se-ri, played by Son Ye-jin, is a rich businesswoman who goes paragliding, and is blown by a tornado across the border into North Korea. She lands in a tree, and is found by Captain Ri Jeong-hyeok, played by Hyun Bin. Instead of handing her in, he decides to help her get back home. Meanwhile, the two fall in love, and they must both dodge suspicious neighbours, soldiers and a sharp-eyed officer.",
+                     "The drama was written by Park Ji-eun and aired on tvN in 2019 and 2020, over sixteen episodes. It became one of the highest-rated programmes in Korean cable television history, and found a worldwide audience on Netflix, where it was a hit in Japan, the Philippines and many other countries. Its blend of romance, comedy and suspense, and its gentle, affectionate look at village life in the North, was part of the appeal.",
+                     "At sixteen episodes, it is a commitment, but it is easy to binge. Keep some tissues handy for the later episodes."
+                 ],
+        "start":  "Plan to watch a few episodes at a time; the story is designed for that.",
+        "together":  "Try a Korean snack or meal that appears in the show while you watch.",
+        "ask":  "Who would you take a risk for, and what would you be willing to give up?"
+    },
+    {
+        "id":  "ent-pick-108",
+        "theme":  "e11",
+        "title":  "My Neighbor Totoro",
+        "hook":  "Two sisters move to the countryside and meet a giant, gentle forest spirit, in the film that gave Studio Ghibli its mascot.",
+        "medium":  "Animated film · Japan · 1988",
+        "body":  [
+                     "Satsuki and her younger sister Mei move with their father to an old house in the country, to be nearer to their mother, who is in hospital. In the garden they find tiny dust creatures, and in the woods, the huge, furry, soft-eyed Totoro, a spirit of the forest, who sleeps under a camphor tree. Together they ride on a Catbus, plant seeds in the night, and wait in the rain at a bus stop.",
+                     "Hayao Miyazaki wrote and directed the film, which was released in Japan in 1988 on a double bill with Grave of the Fireflies. It did modestly at the box office at first, but became a beloved classic, thanks to television and home video, and Totoro became the symbol of Studio Ghibli. There are no villains. The drama comes from the small fears of childhood, such as being lost or losing someone.",
+                     "It is short, gentle, and suitable for everyone. It is also a good choice for an evening when you want something comforting."
+                 ],
+        "start":  "Choose the version with the audio language that you prefer; both are good.",
+        "together":  "Afterwards, each describe your own imaginary forest spirit.",
+        "ask":  "What is the first place you remember feeling safe?"
+    },
+    {
+        "id":  "ent-pick-109",
+        "theme":  "e12",
+        "title":  "Journey",
+        "hook":  "A wordless game in which you cross a desert toward a distant mountain, sometimes alongside a stranger you cannot speak to.",
+        "medium":  "Video game · USA · 2012",
+        "body":  [
+                     "You play a robed figure in a vast desert, with a glowing mountain in the distance. There is no text, no tutorial and no speech. You move, glide over dunes and sing, and that is almost all. Along the way you may meet another player, anonymous and silent, who can join you for a while. The only way to communicate is through musical notes, and the game ends in one of the most affecting scenes in gaming.",
+                     "Thatgamecompany developed Journey, with Jenova Chen as creative director, and Sony released it for the PlayStation 3 in March 2012. The score by Austin Wintory was nominated for a Grammy Award, making it the only video game score nominated in the Grammys\u0027 category for visual media. Many players describe an emotional connection with a stranger they will never meet again.",
+                     "It takes about two hours to finish, so it can be played in one evening. If you have only one controller, one of you can play while the other watches."
+                 ],
+        "start":  "Play without reading anything about it first; the surprise is part of the experience.",
+        "together":  "Take turns at the controller, and see if you can guess what the music is saying.",
+        "ask":  "Think of a stranger who helped you without a word. What do you remember?"
+    },
+    {
+        "id":  "ent-pick-110",
+        "theme":  "e16",
+        "title":  "The Tale of Genji",
+        "hook":  "A thousand-year-old story about a prince at the Japanese imperial court, often called the world\u0027s first novel.",
+        "medium":  "Novel · Japan · c. 1010",
+        "body":  [
+                     "Hikaru Genji, the shining prince, is the son of an emperor, but is removed from the line of succession. He is handsome, talented and poetic, and the story follows his love affairs, his rivalries and his rise and fall at court in Heian-period Kyoto. Later chapters follow the next generation. The book is full of poems, seasons and delicate observations of feelings.",
+                     "It was written by Murasaki Shikibu, a lady of the court, in the early eleventh century. It has fifty-four chapters, and some scholars doubt that she wrote the last thirteen. It is often called the first novel, although that claim is debated. Arthur Waley produced the first English translation of the whole work in the 1920s and 1930s, and there are now several others, including those by Edward Seidensticker, Royall Tyler and Dennis Washburn.",
+                     "It is very long, so you do not need to read it all. Reading the first few chapters in a good modern translation, or watching an animated or manga version, is a good way to start."
+                 ],
+        "start":  "Start with the early chapters, and use a translation with notes.",
+        "together":  "Write a short poem for each other, as the characters do, about the weather today.",
+        "ask":  "Which of the old customs of courtship do you wish still existed?"
+    },
+    {
+        "id":  "ent-pick-111",
+        "theme":  "e18",
+        "title":  "Rumours",
+        "hook":  "An album made while its band members were breaking up with each other, which became one of the best-selling records ever.",
+        "medium":  "Album · UK/USA · 1977",
+        "body":  [
+                     "By the time Fleetwood Mac made Rumours, their relationships were falling apart. Christine and John McVie, who were married, were separating. Lindsey Buckingham and Stevie Nicks, who had been a couple for years, had broken up. Mick Fleetwood was going through a divorce. And they all had to work together in the studio. The songs reflect it, with Go Your Own Way, Dreams, The Chain, Don\u0027t Stop and Songbird, which turn their heartbreak into polished pop-rock.",
+                     "The album came out in February 1977, and it spent a long time at number one in the United States. It won the Grammy for Album of the Year, and has sold around forty million copies or more, depending on the source. Part of its appeal is that you can hear the tension between the singers, who are often writing about each other, with perfectly harmonised voices.",
+                     "It is about forty minutes long, and easy to listen to in one go. It is a good choice for an evening at home with no screens."
+                 ],
+        "start":  "Listen from beginning to end, with the lyrics in front of you for the first time.",
+        "together":  "Try to guess which song is about which person before looking it up.",
+        "ask":  "What is the best song you know that was written in the middle of a bad time?"
     }
 ]

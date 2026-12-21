@@ -2220,5 +2220,263 @@
                          "Look for the Harvard Program in Placebo Studies for more on the research."
                      ],
         "ask":  "Has a doctor\u0027s manner ever made you feel better or worse, regardless of the treatment?"
+    },
+    {
+        "id":  "top-100",
+        "title":  "Hannibal\u0027s march across the Alps",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "In 218 BCE a Carthaginian general led an army with war elephants over the Alps in autumn, and historians still argue about the way he went.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "Rome and Carthage were the two great powers of the western Mediterranean, and by 218 BCE they were heading for a second great war. The Carthaginian commander, Hannibal, was only in his late twenties, and he chose a plan that nobody on the Roman side expected. Rather than fight at sea, where Rome had the advantage, he would march an army from Spain, through southern Gaul, and over the Alps into Italy itself, so that the war would be fought on the Romans\u0027 own ground.",
+                     "The size of his force is uncertain, because the ancient sources and modern historians give different figures. Estimates run from about forty thousand soldiers to forty-six thousand, along with several thousand cavalry and thirty-seven war elephants. He first had to cross the River Rhone against local opposition, which meant getting the elephants over on rafts, a story the ancient historians tell with obvious relish. Then, at the foot of the mountains, came the hard part.",
+                     "The Greek historian Polybius, who wrote within a century or so of the events, and the Roman historian Livy, who wrote later, both describe the crossing. It took about fifteen or sixteen days according to Livy, in the autumn, when snow was already falling on the high passes. The army had to climb narrow tracks, fight off attacks by mountain tribes who threw rocks from the heights, and cross slippery slopes where men and animals fell to their deaths. Livy and others also tell a dramatic story about how Hannibal broke a rock blocked by a rockfall, by heating it with fire and pouring vinegar on it, though modern historians doubt that detail.",
+                     "The losses were severe. Sources disagree about how many men died, with some ancient accounts suggesting that Hannibal arrived in Italy with only about half of the infantry he had set out with, and a smaller number of horses. A recent study, which looked at the physical toll on soldiers who had to march over high ground with little food, estimated that men could have lost a large share of their body fat, which would help to explain the high death rate. Some estimates suggest that around thirty of the elephants survived to reach the plains, though that number is uncertain, and most of the animals did not live through the following winter.",
+                     "The route itself has never been settled. Scholars have proposed passes in the French and Italian Alps, from the Col du Clapier to the Col de la Traversette, and each has its defenders. In 2026, a study that calculated how much energy the army would have needed on different routes concluded that the Col de la Traversette would have been the least costly, which strengthens the case for it, but the authors did not claim to have solved the question. Traces of evidence on the ground, such as horse dung in the soil of a high pass, have been cited, but they remain debated.",
+                     "Whatever the route, the gamble worked, at least at first. Hannibal defeated Roman armies at the Trebia in 218 BCE and at Lake Trasimene in 217 BCE, and in 216 BCE he won the great victory at Cannae, which is still studied as a model of tactical success. Yet he never managed to take Rome, and the Romans, refusing to make peace, eventually carried the war to Africa. Hannibal was recalled to defend Carthage, and was defeated by Scipio Africanus at Zama in 202 BCE. His crossing of the Alps lives on as a symbol of daring, and of how an astonishing feat can still lead to a lost war."
+                 ],
+        "pointers":  [
+                         "Search for the 2026 energy-cost study of Hannibal\u0027s route, which was covered by Physics World.",
+                         "Polybius\u0027s account of the crossing is in Book 3 of his Histories, and it is free online."
+                     ],
+        "ask":  "What is the most daring plan you have ever made, and did it pay off?"
+    },
+    {
+        "id":  "top-101",
+        "title":  "The Bayeux Tapestry: a story in stitches",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "The most famous account of the Norman Conquest of 1066 is a 70-metre strip of linen, and it is not even a tapestry.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "In the Norman town of Bayeux there is a long strip of linen, about 68 metres in length and half a metre high, covered in embroidered pictures. It tells, in a series of scenes, the story of how William, Duke of Normandy, became King of England in 1066. It is called the Bayeux Tapestry, but strictly speaking, it is not a tapestry at all. A tapestry is woven on a loom, with the picture built into the cloth. This work is an embroidery, with wool thread stitched onto a linen background, and it is nearly a thousand years old.",
+                     "The story begins with Edward the Confessor, the childless king of England, and with Harold Godwinson, the powerful English earl, who travels to Normandy. The embroidery shows Harold swearing an oath to William, which the Normans later said he broke when he took the English crown after Edward\u0027s death. The scenes then move to the building of ships, the crossing of the Channel, and the Battle of Hastings, with its charging horsemen, falling soldiers and rows of archers. Latin inscriptions run along the pictures and explain what is happening.",
+                     "The best-known scene is the death of Harold. A figure with an arrow in his eye is widely taken to be the king, though it is debated whether the arrow stabbed the right man, since another figure nearby is shown being cut down by a horseman. Another striking scene shows a comet blazing across the sky above the court of the English king, with people pointing at it and a ship of ghostly shapes below. The comet is generally thought to be Halley\u0027s, which was seen in 1066, and which people at the time took as an omen.",
+                     "Who made it, and why? The most likely patron was Odo, the Bishop of Bayeux, who was half-brother to William, and who appears in the story himself. The work is thought to have been made soon after the conquest, perhaps between 1067 and 1079, and many scholars believe that it was embroidered by English needleworkers, possibly in Canterbury, because the style is related to English art of the time. The designers must have had good knowledge of the events, and the whole thing looks like a piece of Norman propaganda, though it also has some sympathy for the English.",
+                     "It has led an adventurous life. For centuries it was hung in Bayeux cathedral once a year, on special occasions. During the French Revolution it was nearly cut up to cover military wagons, and was saved by a local lawyer. In the Second World War, Nazi officials took an interest in it, because they saw it as part of a Germanic heritage. In the twenty-first century, it has been put under careful conservation, and it is expected to travel to the British Museum in 2026 for the first time in more than 900 years.",
+                     "What is remarkable is how much it tells us. It shows details of clothes, boats, weapons, castles, farming and feasts that are not recorded in other sources. It is one of the best visual records of the Middle Ages, and it has a feel of comic strip about it, with a border of animals and fables running above and below the main story. After nearly a thousand years, it still draws a reader along from one scene to the next, which is more than can be said of most history books."
+                 ],
+        "pointers":  [
+                         "The Bayeux Museum website has a free digital version of the whole embroidery that you can scroll through.",
+                         "The British Museum blog has a guide to what to look for in the scenes."
+                     ],
+        "ask":  "If someone embroidered the story of your life, which scene would you want in the centre?"
+    },
+    {
+        "id":  "top-102",
+        "title":  "The 1918 flu: the pandemic that was not Spanish",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "A disease that infected perhaps a third of the world got its name from the one country that was honest about it.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "In the spring of 1918, as the First World War ground on, a new strain of influenza began to spread. The first wave was relatively mild, and it passed with little notice. Then, in the autumn, a second wave struck that was far more deadly. It spread across the world with the movements of soldiers, sailors and trade, and by the time it faded, in 1919, it had infected an estimated five hundred million people, about a third of the world\u0027s population at the time.",
+                     "The death toll is hard to know, because records were poor and many countries were at war. The most common estimate is around fifty million deaths worldwide, though some scholars suggest it could have been as high as a hundred million, and others, using different methods, estimate fewer, perhaps around seventeen million. Even the lower figures make it one of the deadliest events in human history. At the upper end, it killed more people than both World Wars put together.",
+                     "One of its strangest features was who it killed. Influenza usually kills the very young and the very old, but the 1918 virus also killed many young, healthy adults, between twenty and forty years old. Researchers have suggested several reasons, including that the virus could trigger an overreaction of the immune system, which was strongest in the young, and that older people may have had some protection from exposure to an earlier flu. The conditions of war, with crowded camps, troop ships and trenches, helped it spread.",
+                     "Why is it called the Spanish flu? Not because it started in Spain. Spain was neutral in the war, and its newspapers were free to report on the disease, including the illness of King Alfonso XIII, in the spring of 1918. In the countries that were fighting, wartime censorship played down the epidemic to protect morale. So most of the early reports came from Spain, and people elsewhere got the impression that the disease had begun there. The name stuck, though it is still unpopular in Spain itself.",
+                     "Where did it start? Nobody knows for sure. Several places have been suggested, including the United States, with early cases recorded at an army camp in Kansas, as well as France and China. The origin remains debated, and the available evidence does not settle the question. Scientists did succeed in reconstructing the virus decades later, by extracting genetic material from preserved tissue samples and from the body of a victim buried in permafrost in Alaska, and showed it was an avian-origin H1N1 virus.",
+                     "The human side was grim. Hospitals ran out of beds, gravediggers could not keep up, and in some cities funerals were limited or banned. Many families lost several members within days, and children were orphaned in large numbers. Because the illness often struck quickly, with people falling ill in the morning and dying by night, it left a particular sense of dread.",
+                     "The response to the pandemic was uneven. Cities that imposed early measures, such as closing schools, banning public gatherings and requiring people to wear masks, often had lower death rates, though the details differ between places, and there was no vaccine or antiviral medicine. Health officials learned lessons, which helped shape later public health systems. It is also a story that was nearly forgotten for decades, overshadowed by the war. Today, with more attention paid to pandemics, the 1918 flu is seen as the model for how fast a new virus can spread, and for how much honest reporting matters."
+                 ],
+        "pointers":  [
+                         "The CDC and Our World in Data have summaries of the pandemic and the range of estimates.",
+                         "The Spanish flu virus was reconstructed from preserved samples, which is explained in several science news articles."
+                     ],
+        "ask":  "Why do you think a pandemic can be remembered so little compared to a war?"
+    },
+    {
+        "id":  "top-103",
+        "title":  "Svalbard Global Seed Vault: a backup for the world\u0027s crops",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "Deep in an Arctic mountain, in the permafrost, there is a vault holding hundreds of thousands of seed samples as insurance against disaster.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "On the island of Spitsbergen, in the Norwegian archipelago of Svalbard, about 1,300 kilometres from the North Pole, a tunnel goes into a frozen mountain. At the end of it, behind heavy doors, are three storage chambers. Inside are rows of shelves holding boxes of seeds from all over the world. This is the Svalbard Global Seed Vault, opened on 26 February 2008, and often called the doomsday vault, although its keepers do not like the nickname.",
+                     "The idea is simple: back-up. Around the world, there are about 1,700 gene banks, which store seeds of food crops such as wheat, rice, maize, potatoes and beans, as well as their wild relatives. Each one holds its own collection, and these can be lost to floods, fires, equipment failure, wars or neglect. The vault keeps duplicate samples as a last-resort safety net. Countries and institutions send their seeds, and they remain the owners. Norway pays for the facility, and an organisation called the Crop Trust supports its running costs and helps developing countries to send their seeds.",
+                     "Why Svalbard? The mountain is made of rock, and sits in permafrost, so the temperature stays below freezing even if the power fails. The seeds are kept at about minus eighteen degrees Celsius, which is the usual temperature for long-term seed storage. The site is high above sea level, so it is safe from rising seas, and it is far from the centres of conflict. The seeds are sealed in foil packages in boxes, and they can last for decades or even centuries, depending on the type of seed. Reports of the number of samples vary, but they are in the region of eight hundred and fifty to nine hundred thousand.",
+                     "The vault has been tested in real life. In 2015, it was used for the first time as a true backup. The International Center for Agricultural Research in the Dry Areas, which had been based in Aleppo, in Syria, asked for part of its collection back after the civil war made its gene bank impossible to maintain. Crates of seeds, about thirty-eight thousand samples, were sent from Svalbard, and used to rebuild collections at new sites in Lebanon and Morocco. Some of the new harvest was later returned to the vault, so the cycle was complete.",
+                     "There have also been problems. In 2017, melting permafrost and heavy rain caused water to flow into the entrance tunnel, although it did not reach the seeds. The authorities then rebuilt the entrance and improved drainage. It was a reminder that even a safe place can be affected by the changing climate that the vault was partly built to protect against.",
+                     "The seeds are not simply stored and forgotten. The depositing institutions retain ownership, and only they can request their boxes back. Each box is logged in a database, and the vault operators do not open them. The idea is the same as a safe-deposit box in a bank, except that the bank is carved into frozen rock at the edge of the inhabited world.",
+                     "The vault is a surprising mixture of science and symbolism. Its practical value is in protecting the genetic diversity of crops, which may hold traits for resistance to disease, drought or heat that farmers will need in the future. Its symbolic value is as a statement that countries can cooperate to protect something that belongs to everyone. Visitors cannot walk in, as it is closed to the public, but the entrance, a striking concrete wedge covered with reflective panels, is often photographed from outside, glowing in the Arctic light."
+                 ],
+        "pointers":  [
+                         "The Crop Trust website has photographs and a live count of the seed samples stored in the vault.",
+                         "NPR and Time covered the 2015 Syrian withdrawal in detail."
+                     ],
+        "ask":  "If you could send one seed to be kept safe for a thousand years, what would it be?"
+    },
+    {
+        "id":  "top-104",
+        "title":  "The double-slit experiment: light and matter behaving oddly",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "Fire single electrons at two narrow slits and they build up a pattern of waves, one dot at a time.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "Is light a stream of tiny particles, or a wave, like ripples on a pond? For centuries, scientists argued about it. Isaac Newton favoured particles. Then, in the early 1800s, an English polymath named Thomas Young did an experiment that seemed to settle the matter. He passed light through two narrow, closely spaced slits and let it fall on a screen. If light were made of particles, he reasoned, you would see two bright bands, one behind each slit. Instead he saw a pattern of many bright and dark stripes. This was just what would happen with waves, where the ripples from each slit overlap, reinforcing one another in some places and cancelling in others.",
+                     "Young presented his ideas to the Royal Society in 1801, and published his account of the experiment in 1807, though some historians have questioned whether he performed it in exactly the way later described. For a hundred years, it stood as proof that light is a wave. Then, early in the twentieth century, the picture became more complicated. Albert Einstein showed that light also comes in packets of energy, which we now call photons, to explain the photoelectric effect. Light seemed to be both a wave and a particle.",
+                     "The next surprise concerned matter. In 1927, scientists showed that electrons, which are particles, also produce wave-like patterns when they are scattered from crystals. The double-slit experiment could be done with electrons as well, and again an interference pattern appears. Here the experiment becomes truly strange. When electrons are fired one at a time, so that there is never more than one in the apparatus, each electron lands on the screen at a single point, as a particle would. But after many thousands have arrived, the dots build up into the same striped pattern of a wave.",
+                     "It is as though each electron somehow passes through both slits at once, interfering with itself. And if you try to find out which slit the electron actually goes through, by placing a detector at the slits, the interference pattern disappears, and you get two bands instead. The act of finding out which path the electron took changes the result. Physicist Richard Feynman said in his famous lectures of 1965 that this experiment contains the heart of quantum mechanics, and that it is impossible to explain in any classical way.",
+                     "The first experiment of this kind with single electrons has a disputed history. Physicists did electron interference experiments in the 1960s, but they could not isolate individual electrons. Later work, including experiments in 2012 and 2013 with single electrons and nanofabricated slits, showed the effect convincingly. Experiments have since been repeated with atoms and even large molecules containing hundreds of atoms, and the same effect has been seen.",
+                     "What does it all mean? Physicists agree about the maths, which predicts the results with extreme accuracy, but they do not agree about how to interpret it. Some say the wave describes probabilities, and that the particle only has a definite place when it is measured. Others suggest that the universe branches into many worlds. For most working physicists, it is enough that the theory works, and it underpins the technology of lasers, computer chips and medical scanners. But the double-slit experiment remains a reminder that the world at small scales does not behave the way our everyday experience suggests."
+                 ],
+        "pointers":  [
+                         "Search for videos of the single-electron double-slit experiment building up its pattern dot by dot.",
+                         "Feynman\u0027s Lectures on Physics, Volume 3, begins with a chapter on this experiment and is free online."
+                     ],
+        "ask":  "What would you want to ask a particle about which way it went?"
+    },
+    {
+        "id":  "top-105",
+        "title":  "Clair Patterson: the age of the Earth, and the lead in our air",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "A chemist set out to measure how old the planet is, and found that the lead in his laboratory was a far bigger discovery.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "How old is the Earth? Until the middle of the twentieth century, nobody could say for sure. Estimates varied widely, and the figure often quoted was about three billion years, based on rough models of how lead in rocks had changed over time. A young American chemist, Clair Patterson, took on the problem in the late 1940s as a graduate student at the University of Chicago, working with his supervisor, Harrison Brown. His method used the slow decay of uranium into lead.",
+                     "The principle is elegant. Uranium-238 decays very slowly into lead-206, and uranium-235 decays, a little faster, into lead-207. The rates are known. If you measure how much of each kind of lead there is in a sample, relative to the uranium that remains, you can work out how long the decay has been going on. The trouble is that the Earth itself is a poor sample, because its rocks have been melted, mixed and recycled over time. Patterson used meteorites instead, which are leftovers from the formation of the solar system, and which have not been altered in the same way.",
+                     "The key sample was a fragment of the Canyon Diablo meteorite, the iron meteorite that made Meteor Crater in Arizona. By measuring its lead isotopes with the help of a new instrument, and with careful calculations, Patterson announced in 1953 and published in 1956 that the age of the Earth was about 4.55 billion years. That figure has hardly changed since. It was one of the great scientific achievements of the century, and gave geology a firm timeline for the first time.",
+                     "But getting there was frustrating. Patterson found that his samples were always contaminated with far too much lead, which came from the environment. It was in the dust, the air, the water, and even in the chemicals and equipment he used. To get accurate measurements, he had to build one of the first clean laboratories, scrubbing surfaces, filtering air and using special ultra-pure materials. And the question began to nag him: where was all this lead coming from?",
+                     "The answer was unwelcome. At that time, lead was added to petrol, in the form of tetraethyl lead, to stop engines from knocking, and it was also found in paint, pipes and food cans. Patterson measured lead in ocean water, ice cores and ancient bones, and concluded that people today carry far more lead than was natural, hundreds of times more than in the past, and that it was dangerous. Industry, whose studies had said that lead levels were normal, was not pleased. He was reportedly dropped from research contracts and criticised, but he kept going.",
+                     "Patterson\u0027s story also shows how science and industry can clash. The companies that made leaded petrol funded much of the research on lead at the time, and the scientists they backed reported that the levels in people were normal. It took Patterson\u0027s careful measurements, made with his clean-room methods, to show that what had been called normal was in fact a recent and unnatural pollution.",
+                     "His work helped lead to the Clean Air Act of 1970 in the United States and to the phase-out of leaded petrol. In 1986, the Environmental Protection Agency banned lead in petrol. Since then, blood lead levels have fallen dramatically in many countries, and worldwide, leaded petrol was finally ended in 2021, when Algeria used up its last supplies. Patterson\u0027s career shows how a pure science question, about the age of a planet, can lead to a public health result, and how much it can cost to be the person who points out the problem."
+                 ],
+        "pointers":  [
+                         "The Caltech news story Getting the lead out, about Patterson\u0027s work, is a good short read.",
+                         "Search for the Canyon Diablo meteorite and Meteor Crater in Arizona."
+                     ],
+        "ask":  "What is a question you have been curious about that might turn out to matter in an unexpected way?"
+    },
+    {
+        "id":  "top-106",
+        "title":  "The axolotl: the salamander that regrows its own body",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A smiling Mexican amphibian can regrow a lost leg, parts of its heart and even bits of its brain, and it is nearly extinct in the wild.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "The axolotl, pronounced ACK-suh-lot-ul, is a salamander with a face that looks like it is permanently smiling. It has feathery gills on either side of its head, a wide flat mouth, and tiny eyes. It lives in the water all its life. Most salamanders hatch as larvae, then go through a metamorphosis, in which they lose their gills and move onto land as adults. The axolotl never does, and it stays in its youthful form, even when it becomes sexually mature. Biologists call this neoteny, and it is one of the reasons the animal is so unusual.",
+                     "The wild axolotl is native to just one place: the lakes and canals of the Xochimilco area, in the south of Mexico City. It is the remnant of a vast system of lakes that once surrounded the Aztec capital of Tenochtitlan, and the word axolotl comes from Nahuatl, the language of the Aztecs. The animal also appears in Aztec mythology, where it is linked to the god Xolotl. Today, though, its home has been drained, polluted, and invaded by non-native fish such as carp and tilapia, which eat the young. It is classed as critically endangered in the wild, and surveys have found very few individuals left.",
+                     "Yet in laboratories and in people\u0027s homes, axolotls are common. Scientists have bred them for more than a century, and they are one of the most important animals in research on regeneration. If an axolotl loses a leg, it grows a new one, complete with bones, muscles, nerves and skin, and with no scar. It can do the same with its tail and parts of its spinal cord. Reviews of the research also list parts of the brain, heart, lungs and jaws among the structures that can be regenerated, with varying degrees of completeness. Limb regeneration is especially well studied, and among animals with four limbs, the axolotl is the champion.",
+                     "How do they do it? When a limb is cut off, cells near the wound migrate to cover it, and then a cluster of cells called a blastema forms. These cells are able to turn into the various kinds of tissue that are needed, and they know, in a way that scientists are still working out, how to rebuild the right structure in the right place. Immune cells called macrophages seem to be essential, since when they are removed, regeneration fails. The animal\u0027s lack of scarring is thought to be part of the secret.",
+                     "The axolotl\u0027s genome, which was sequenced in 2018, turned out to be enormous, about ten times the size of the human genome, with huge stretches of repetitive material. Even so, researchers have been able to find genes involved in regeneration, and tools to modify them. The hope is that learning how the axolotl does this could one day help doctors to treat injuries or diseases in humans, for instance by encouraging damaged tissues to repair themselves rather than form scars. Humans can regenerate some tissues, such as the liver, but not whole limbs.",
+                     "There is a sad irony in all this. A creature that has taught us so much about healing is itself struggling to survive in the wild, and nearly all axolotls are now found in captivity. Conservation projects in Xochimilco are trying to restore clean canals and refuges, with help from local farmers and scientists. It is also worth knowing that, despite the popular image, the pink axolotl of pet shops is a laboratory variety, and wild ones are generally dark brown or olive. They are a good reminder that biology\u0027s most useful lessons sometimes come from the smallest and strangest animals."
+                 ],
+        "pointers":  [
+                         "The Marine Biological Laboratory website has a good overview of axolotls as a research organism.",
+                         "Look for conservation projects at Xochimilco, such as the Axolotl Museum and refuge programmes."
+                     ],
+        "ask":  "If you could regrow one part of your body, which would you choose first?"
+    },
+    {
+        "id":  "top-107",
+        "title":  "Zeno\u0027s paradoxes: why can\u0027t Achilles catch the tortoise?",
+        "genre":  "Mathematics \u0026 Logic",
+        "hook":  "A 2,500-year-old puzzle says that fast runners can never overtake slow ones, and it took centuries to say exactly what was wrong.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "In the fifth century BCE, the Greek philosopher Zeno of Elea came up with a set of arguments that appear to prove something absurd: that motion is impossible. Zeno belonged to a school founded by Parmenides, who taught that reality is a single, unchanging whole, and that change is an illusion. Zeno\u0027s puzzles were designed to defend this idea by showing that the common-sense alternative leads to contradictions. We know them mainly through Aristotle, who described them and tried to answer them.",
+                     "The most famous is Achilles and the tortoise. Achilles, the swiftest of Greek heroes, races a tortoise, and gives it a head start. By the time Achilles reaches the place where the tortoise started, the tortoise has moved on a little. By the time Achilles reaches that new place, the tortoise has moved a bit further. And so on, forever. Achilles keeps closing the gap, but there is always some gap left, so apparently he never catches up. Yet we know perfectly well that in reality, any fast runner will pass a slow one.",
+                     "A second argument, called the dichotomy, makes a similar point. To walk to the end of a path, you must first get halfway. Then you must get half of the remaining distance, then half of what remains, and so on. There are infinitely many steps to take, and surely nobody can complete an infinite number of tasks in a finite time. So you can never get started, let alone arrive. A third, the arrow, claims that an arrow in flight is, at any single instant, motionless, since in an instant it covers no distance. If it is at rest at every instant, how can it ever move?",
+                     "For a long time, answers were inconclusive. Aristotle argued that Zeno was wrong to treat distance as made of an actual infinity of parts. According to him, a line can be divided in half again and again, but only potentially, so a runner does not have to complete infinitely many separate tasks. This response was widely accepted until the nineteenth century, when mathematicians developed a more precise way of dealing with infinity.",
+                     "The modern answer is based on the idea of an infinite series with a finite sum. Add one half, plus one quarter, plus one eighth, and so on forever, and the total is exactly one. Each step takes less time than the one before, so the infinitely many steps of Achilles add up to a finite time, the moment at which he draws level with the tortoise. This works for the dichotomy, too. The mathematics was made rigorous through the idea of a limit, developed by Augustin-Louis Cauchy, Karl Weierstrass and others in the 1800s.",
+                     "Is that the end of the story? Not entirely. The convergent series settles the first two puzzles in mathematical terms, but it does not really deal with the arrow, which is about how motion can be defined at an instant, and which led to the modern treatment of velocity as a limit. Some philosophers also still ask whether space and time are really infinitely divisible, or whether, at tiny scales, there might be a smallest unit. Zeno\u0027s puzzles survive because they are a way of testing what we mean by infinity, and because they remind us that even simple ideas, like movement, can hide deep questions."
+                 ],
+        "pointers":  [
+                         "The Internet Encyclopedia of Philosophy has a thorough entry on Zeno\u0027s paradoxes.",
+                         "Search for animated demonstrations of the sum one half plus one quarter plus one eighth equalling one."
+                     ],
+        "ask":  "Can you think of another everyday thing that seems simple, but gets odd if you push on it?"
+    },
+    {
+        "id":  "top-108",
+        "title":  "The transistor: the invention behind everything digital",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "A tiny device, first demonstrated in a Bell Labs lab just before Christmas 1947, now exists in the billions inside every phone.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Before the transistor, electronics depended on vacuum tubes. These were glass bulbs, about the size of a small light bulb, containing a heated filament, and they could amplify signals and act as switches. Radios and early computers were built from them. But tubes were large, fragile, used a lot of power and gave off heat, and they burned out. The first general-purpose electronic computer, ENIAC, used about eighteen thousand of them and filled a large room. Engineers wanted something smaller and more reliable.",
+                     "The answer came from Bell Telephone Laboratories in New Jersey, which was then the research arm of the American telephone company. After the Second World War, a group led by William Shockley set out to build a solid-state amplifier, a device that could do the job of a vacuum tube using a solid material. The material they were interested in was a semiconductor, such as germanium or silicon, which conducts electricity partially, and whose behaviour can be controlled.",
+                     "Two members of the group, John Bardeen and Walter Brattain, made the breakthrough. In December 1947, they pressed two closely spaced gold contacts onto a slab of germanium, and found that a small signal applied at one contact could control a larger current at the other. The device amplified the signal by up to about a hundred times. On 16 December, they showed that it worked, and a week later, on 23 December, they demonstrated it to Bell Labs executives. Shockley later called it a magnificent Christmas present. The device was a point-contact transistor.",
+                     "The name, a blend of transfer and resistor, was suggested by another Bell Labs engineer, John Pierce. The company announced the device to the public in June 1948, at a press conference in New York. The press paid little attention at first, and the New York Times gave it a few paragraphs in a column about radio news. Meanwhile, Shockley, who was irritated that his name was not on the key patent, worked out a better design, the junction transistor, which was more robust and easier to make.",
+                     "In 1956, Bardeen, Brattain and Shockley shared the Nobel Prize in Physics for their research on semiconductors and their discovery of the transistor effect. Later, Shockley moved to California and founded a company that helped to start the area that became known as Silicon Valley, though his abrasive manner drove his best staff away, and several of them went on to found Fairchild Semiconductor, and later Intel. Bardeen went on to win a second Nobel Prize, for the theory of superconductivity, making him the only person to win the physics prize twice.",
+                     "Its first uses were modest. The earliest commercial products to use transistors were hearing aids in the early 1950s, followed by pocket radios, which were marketed as portable and robust. In 1954, a small company produced one of the first transistor radios to go on sale, and by the end of the decade the devices had begun to replace tubes in computers.",
+                     "The next big step was to put many transistors on one piece of silicon, forming an integrated circuit, which was invented independently by Jack Kilby and Robert Noyce around 1958 and 1959. Since then, transistors have been getting smaller and cheaper at an astonishing rate. A modern processor can contain tens of billions of them, each only a few nanometres across. The humble switch that was built from gold contacts and a lump of germanium has become the most manufactured object in history, and every computer, phone and digital device depends on it."
+                 ],
+        "pointers":  [
+                         "The Computer History Museum website has a detailed page on the invention of the point-contact transistor, with photographs.",
+                         "Search for pictures of the first transistor, the small paperclip-looking device built in 1947."
+                     ],
+        "ask":  "What would your life look like if all of the switches in your devices were as large as a light bulb?"
+    },
+    {
+        "id":  "top-109",
+        "title":  "Comparative advantage: why trade helps even the better producer",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "An idea from 1817 explains why a brilliant lawyer should not type her own letters, and why whole countries gain by trading.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Imagine a very good lawyer who also happens to be the fastest typist in her office. She could type her own documents faster than her assistant can. Should she do so? Most people would say no, because her time is better spent on legal work, where she can earn much more. That simple intuition is the core of an idea called comparative advantage, and it is considered one of the most important principles in economics. It was set out by the British economist David Ricardo in his book On the Principles of Political Economy and Taxation, in 1817.",
+                     "Ricardo\u0027s example was about two countries, England and Portugal, and two goods, wine and cloth. He supposed that Portugal was better than England at making both, needing fewer hours of labour for each unit. It might seem that Portugal had nothing to gain from trading with England. But Ricardo pointed out that what matters is not who is better in absolute terms, but what each country gives up to make each good, which economists now call the opportunity cost.",
+                     "In the standard version of the numbers, England needs a hundred hours of labour to make a unit of cloth and a hundred and twenty for a unit of wine, while Portugal needs ninety hours for cloth and eighty for wine. Portugal is more efficient at both, but its edge is bigger in wine. So Portugal should specialise in wine, and England in cloth. If they then trade, each country can end up with more of both goods than it could have produced alone, using the same total labour. Everyone gains, even the country that is less productive in everything.",
+                     "Notice what the idea does not say. It does not say that everybody gains in every circumstance, or that trade is painless. When a country opens up to trade, some industries shrink while others grow, and the workers in the shrinking ones may suffer, even if the country as a whole is better off. That is why trade is often politically controversial. The gains from trade are real, but they are not always evenly shared, and economists argue about how much help displaced workers need.",
+                     "The famous example has also been challenged by historians. The real-life trade of English cloth for Portuguese wine was shaped by the Methuen Treaty of 1703, and some scholars argue that it damaged Portugal\u0027s own textile industry rather than helping it. Modern economists also point out that Ricardo\u0027s model is simplified, ignoring things like changes in technology, economies of scale and the fact that comparative advantage can change over time, as a country learns to make new things. The opportunity cost explanation in the way it is taught today is a later reformulation, using ideas that Ricardo did not have.",
+                     "Even so, the principle holds up remarkably well, and it is used to explain everything from international trade agreements to why you might pay someone to mow your lawn, even if you could do it faster. It applies in households, too: the partner who is better at both cooking and cleaning might still do better by concentrating on the task where their advantage is greatest. According to a well-known story, when the economist Paul Samuelson asked the mathematician Stanislaw Ulam to name a proposition in the social sciences that is both true and not trivial, Ulam answered with comparative advantage."
+                 ],
+        "pointers":  [
+                         "The Library of Economics and Liberty has a clear introduction to comparative advantage, with worked examples.",
+                         "Search for Ricardo\u0027s original chapter on foreign trade in his 1817 book, which is free online."
+                     ],
+        "ask":  "What is one chore at home where one of you has a comparative advantage over the other?"
+    },
+    {
+        "id":  "top-110",
+        "title":  "Swiss direct democracy: voting several times a year",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "In Switzerland, ordinary citizens can overturn laws and change the constitution, and they are asked to vote on something a few times every year.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Most democracies are representative: citizens elect politicians, and the politicians make the decisions. Switzerland adds something extra. Alongside its parliament and government, it has a system of direct democracy, in which citizens regularly vote on specific questions of national policy, and can also force such votes to happen. Voters in Switzerland are asked to the polls several times a year, usually on four fixed dates, to decide on a handful of federal questions, as well as local and cantonal matters on the same ballot.",
+                     "There are two main tools. The first is the popular initiative. A group of citizens can propose a change to the federal constitution, and if they gather one hundred thousand valid signatures from eligible voters within eighteen months, the proposal must be put to a national vote. To pass, it needs a double majority: a majority of all voters, and also a majority of the cantons, the Swiss states. The initiative can only change the constitution, rather than propose an ordinary law, but constitutional texts in Switzerland can be quite detailed.",
+                     "The second tool is the optional referendum. When parliament passes a law, citizens have one hundred days to challenge it. If fifty thousand valid signatures are collected in that time, or if eight cantons ask for it, the law goes to a popular vote, and it takes effect only if a majority of voters accepts it. In some cases, such as changes to the constitution or joining certain international organisations, a vote is mandatory.",
+                     "The system has some interesting effects. Because any law can be challenged, the government and parliament have to try to build broad agreements before passing it, so that it is not overturned. This helps to explain why Switzerland has a tradition of consensus, and why the government is formed by a coalition of the main parties. Initiatives are rarely successful, since only a few dozen have been accepted since their introduction in 1891, but they are not pointless: even ones that fail can put new issues on the agenda, and they sometimes lead to a compromise proposal from parliament.",
+                     "The system also has its critics. Voters can be asked to decide on technical questions, and campaigns sometimes involve large amounts of money. Some of the results have been controversial, and critics claim that the system can be used against minorities. Others notice that turnout is often modest, at around forty to fifty percent. The system has also been slow to include everyone: Swiss women only got the right to vote at the federal level in 1971, which is very late for a country that prides itself on democracy.",
+                     "Switzerland is also a country of many levels. Besides the national votes, each of the 26 cantons has its own rules and often even more direct tools, and citizens vote on local matters such as school buildings, taxes and new roads. This means that voters become used to weighing practical questions, and that politics is, in a sense, a regular civic habit and not an occasional event.",
+                     "Still, many Swiss people say they value the system, and see it as part of their identity. Its roots go back to medieval village assemblies, some of which, such as the Landsgemeinde in a few cantons, still survive, in which citizens vote by raising their hands in the open air. For other countries, it offers both an inspiration and a warning: people can be trusted with big decisions, but it takes a lot of time, information, and a political culture that accepts losing a vote."
+                 ],
+        "pointers":  [
+                         "The Swiss government website ch.ch explains how initiatives and referendums work, in English.",
+                         "Swissinfo has regular explainers on each upcoming vote."
+                     ],
+        "ask":  "Which question would you most want to put to a vote of everybody in your country?"
+    },
+    {
+        "id":  "top-111",
+        "title":  "The bystander effect: why crowds may not help",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "A famous murder and a famous experiment both seem to show that we are less likely to help when others are watching, though the original story was exaggerated.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "In March 1964, a young woman named Kitty Genovese was attacked and killed outside her apartment building in Queens, New York. A report in The New York Times about two weeks later claimed that thirty-eight witnesses had watched or heard the attack, and that none of them had called the police. The story caused national shock and soul-searching. How could so many people stand by and do nothing? Editorials blamed the coldness of big-city life.",
+                     "Two psychologists in New York, John Darley and Bibb Latané, thought that there might be a different explanation, which had to do with the situation rather than the city. They suspected that the presence of other people might actually make it less likely that any one person would help. In 1968, they published a series of experiments. In the best-known, students believed they were taking part in a discussion over an intercom, with other students in separate rooms. During the discussion, one of the other participants appeared to have a seizure.",
+                     "The results were striking. When a student thought that he was the only other person who could hear the seizure, almost all of them left the room to seek help, and did so quickly. When the student believed that there were four others listening, far fewer reported the emergency, and they took longer. The more people they believed were present, the less likely any one person was to act. Darley and Latané called the key mechanism diffusion of responsibility: when others are present, each person feels less personally responsible, and assumes that someone else will take action.",
+                     "Later research found other contributing factors. People look to others to decide whether a situation is really an emergency, and if no one else seems alarmed, they may decide that it is not serious. This is sometimes called pluralistic ignorance. People may also worry about embarrassing themselves if they have misjudged. Together, these factors came to be known as the bystander effect, and it has been demonstrated in many studies over the years, though how strongly it appears depends on the situation.",
+                     "The Genovese story itself has not held up. Later investigations found that the number thirty-eight was exaggerated, and that the account of what the neighbours saw and heard was inaccurate. The attack took place in more than one location, in the dark, and many people heard only fragments, perhaps thinking it was a quarrel. At least one neighbour did call the police, and another went to help her. The case is still often cited as the origin of the bystander effect, but historians now regard the original reporting as seriously flawed.",
+                     "The experiments have also been criticised and refined. Some later studies find that when an emergency is clearly dangerous, bystanders are more, not less, likely to help, and that the effect can disappear when people can see one another and communicate. The general idea, that situations shape behaviour more than character does, remains one of the most influential ideas in social psychology.",
+                     "There is an encouraging side. Studies suggest that the bystander effect is weaker in clear, dangerous emergencies, and when the bystanders know each other. And since the effect is understood, it can be countered. If you are in an emergency and need help, experts advise picking out a single person, looking at them, and asking directly, you, in the blue jacket, please call an ambulance. And if you are a bystander, the lesson is simple: assume that nobody else has acted, and that it could be up to you."
+                 ],
+        "pointers":  [
+                         "Simply Psychology has summaries of both the Darley and Latané seizure study and the Genovese case.",
+                         "Search for the 2007 paper in American Psychologist that re-examined the Genovese story."
+                     ],
+        "ask":  "Have you ever hesitated to help because you assumed someone else would?"
     }
 ]
