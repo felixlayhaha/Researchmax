@@ -5314,5 +5314,269 @@
                          "The Oxford English Dictionary website has a history of the project."
                      ],
         "ask":  "Which word would you define in your own opinionated way, as Johnson did?"
+    },
+    {
+        "id":  "top-244",
+        "title":  "Grace Hopper and the first compilers",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "A mathematician who became a Navy rear admiral taught computers to understand something close to English, and in doing so changed how programs are written.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Grace Hopper was born in New York in 1906, and trained as a mathematician. She earned a doctorate at Yale in 1934, and taught at Vassar College. When the United States entered the Second World War, she joined the Navy Reserve, and was sent to Harvard, where she became one of the first programmers of the Mark I, a huge electromechanical calculator designed by Howard Aiken. It was one of the earliest large-scale automatic digital computers, and programming it meant punching long sequences of instructions into paper tape.",
+                     "After the war, Hopper worked on the UNIVAC, one of the first commercial computers. She became frustrated by the way every program had to be written in the machine\u0027s own numerical code, which was slow and error-prone. She had an idea: why not store commonly used pieces of code in a library, and have the computer assemble a program from them automatically? In 1952, her team developed a system called A-0. It is often described as the first compiler, although it worked more like a linker or loader, and Hopper herself used the word compiler for the tool that put together programs from pieces.",
+                     "She went further. She argued that programs should be written in a language close to ordinary English, which the machine would then translate into its own code. Many people told her that computers could only do arithmetic, and that this was impossible. She built a system called FLOW-MATIC, in the mid-1950s, which let programmers write instructions in English-like words, such as inputs and comparisons, for business data processing. It was one of the first languages of this kind.",
+                     "This work fed into COBOL, the Common Business-Oriented Language, whose specifications were developed in 1959 by a committee of people from industry and government. Hopper was an adviser, and her earlier work on FLOW-MATIC was one of the influences on the design. COBOL became one of the most widely used languages in business and government, and parts of it are said to still run in banking and administrative systems today, although estimates of how much vary.",
+                     "Hopper is also associated with the word bug. In September 1947, operators of the Harvard Mark II found a moth stuck in a relay, and taped it into the logbook, with the note that it was the first actual case of a bug being found. The term bug for a fault was already in use among engineers, and the story is often told with some exaggeration. But the log page survives, and it has become a famous piece of computing history, and Hopper enjoyed telling the story.",
+                     "Hopper remained in the Navy for decades. She was recalled to active duty after reaching retirement age, and retired as a rear admiral in 1986, at the age of seventy-nine, one of the oldest serving officers in the service. She was known for her sense of humour, and she liked to hand out pieces of wire about a foot long, to show how far light travels in a nanosecond, so that people would grasp why computers have to be small to be fast.",
+                     "She died in 1992. She is remembered as a pioneer who believed that machines should adapt to people, and not the other way around. A Navy ship and a supercomputer have been named after her, and the Grace Hopper Celebration is a large annual gathering for women in computing. Her habit of questioning the phrase we have always done it this way is still good advice."
+                 ],
+        "pointers":  [
+                         "The Yale news site has an article on Grace Murray Hopper\u0027s legacy.",
+                         "Search for the logbook page with the moth taped in it, held by the Smithsonian."
+                     ],
+        "ask":  "What everyday task would you teach a computer to do in plain English, if you could?"
+    },
+    {
+        "id":  "top-245",
+        "title":  "The Domesday Book: William the Conqueror counts his kingdom",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "Twenty years after the Norman Conquest, a king sent out commissioners to record every plough, mill and pig in England, and the result still survives.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "In 1066, William, Duke of Normandy, won the Battle of Hastings and became king of England. Over the next years, he gave much of the land to his Norman followers, and put down several rebellions. By 1085, the kingdom faced the threat of a Danish invasion, and William needed to know what resources he had to pay for his army. According to the Anglo-Saxon Chronicle, the king held a council at Gloucester at Christmas that year, and decided to send men all over England to find out what each landholder had.",
+                     "The survey was carried out in 1086, and it was extraordinary for its time. Commissioners went around the counties and asked questions, in front of juries made up of local men, both English and Norman. They wanted to know who held each manor, who had held it in the time of King Edward, before the Conquest, how many households, ploughs, mills, fishponds and woods there were, and what the land was worth. The Anglo-Saxon Chronicle, with a note of disapproval, says that not an ox, nor a cow, nor a pig was left out.",
+                     "The returns were gathered and condensed into a written record, in Latin. The result survives in two volumes. The first, known as Great Domesday, covers most of England, organised by county, with the king\u0027s lands first, followed by those of the great lords. The second, known as Little Domesday, is smaller in size, and covers Essex, Norfolk and Suffolk. It is more detailed, and it seems to represent an earlier stage in the process, before the information was shortened. Some areas, such as London and Winchester, and much of the far north, are not included.",
+                     "The name Domesday is a later one. At first, the record was called the book of the Exchequer, or the book of Winchester, where it was kept. It was later called Domesday, the Middle English form of Doomsday, because, as one medieval writer explained, its judgments were as final as those of the Last Judgment, and could not be appealed. People, it was said, could no more argue with what it said about their land than they could with God on the Day of Doom.",
+                     "For historians, it is an invaluable source. It shows a kingdom with perhaps over a million and a half people, most of them living in the countryside, and it records the great change in ownership that followed the Conquest, when a small group of Norman families took over from the English elite. It also records the existence of slaves, and of many kinds of peasants, with names, which gives a glimpse of ordinary lives. Place names in the book help to trace the history of villages that are still there.",
+                     "The Domesday Book was used for centuries as a record of who owned what, and cited in legal disputes, and it was consulted by the royal government. It was kept at Winchester and then in Westminster, and later in the Public Record Office, and it is now held by The National Archives at Kew, in London. In the 1980s, a project was launched to create a modern digital version of a survey of Britain, named after it, but it ran into problems of obsolete technology, a reminder that parchment can be more durable than the machines that follow.",
+                     "There are older surveys elsewhere, but few on this scale in medieval Europe. The Domesday inquiry reminds us of the power of knowing what is where, which is also the power of taxing it, and the unease that such counting can bring."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on the Domesday Book.",
+                         "The Open Domesday website lets you search for your own place in the survey."
+                     ],
+        "ask":  "If someone surveyed your street today, what would they record that would surprise future readers?"
+    },
+    {
+        "id":  "top-246",
+        "title":  "The Suez Crisis: the week the empires lost control",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "In 1956, Britain and France sent troops to retake a canal, and the United States forced them to stop, a moment that showed how the world\u0027s balance of power had shifted.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "The Suez Canal, opened in 1869, links the Mediterranean to the Red Sea across Egypt, and shortens the sea route between Europe and Asia. It was built by a company with mostly French and British ownership, and it was crucial to trade and oil supplies. By the 1950s, much of Europe\u0027s oil passed through it. Britain still had troops in the canal zone, as a legacy of its long influence in Egypt, though they were withdrawn under an agreement of 1954.",
+                     "In Egypt, a young army officer, Gamal Abdel Nasser, had come to power after the revolution of 1952, and he became a leader admired across the Arab world for his nationalism. He wanted money to build the Aswan High Dam on the Nile, and sought help from the United States and Britain. When they withdrew their offer in July 1956, Nasser responded on 26 July, by announcing that Egypt was nationalising the Suez Canal Company, and that its income would fund the dam. The company\u0027s owners would be compensated, he said.",
+                     "The British prime minister, Anthony Eden, and the French government, were furious. Eden compared Nasser to the dictators of the 1930s, and feared that British influence in the Middle East would collapse. France, which was fighting a war in Algeria, believed that Nasser was helping the rebels there. Secretly, the two countries met Israeli leaders at a villa at Sèvres, near Paris, in October, and agreed on a plan: Israel would attack Egypt, and Britain and France would then intervene, claiming to separate the combatants and protect the canal.",
+                     "Israel invaded the Sinai on 29 October 1956. Britain and France issued an ultimatum, and when Egypt did not comply, they began bombing Egyptian airfields, and landed troops at Port Said in early November. The operation was codenamed Musketeer. Militarily, it went reasonably well, but politically, it was a disaster. The Soviet Union threatened to intervene, and the United States, under President Eisenhower, was angry that its allies had acted without consulting it.",
+                     "The United States opposed the invasion at the United Nations, and put pressure on the British economy. Britain\u0027s currency was under strain, and Washington refused to support the pound unless the invasion stopped. Faced with this, and with divisions at home, Britain agreed to a ceasefire that came into effect at midnight on 6 to 7 November. A United Nations force, a new idea proposed by the Canadian diplomat Lester Pearson, who later won the Nobel Peace Prize for it, was sent to separate the sides, and the British and French withdrew by December.",
+                     "The consequences were large. Eden, who was ill, resigned in January 1957, and was replaced by Harold Macmillan. Nasser, though his army had been beaten, was seen as a victor, and his prestige soared. The crisis made clear that Britain and France could no longer act as great powers without American support, and it hastened the end of their empires in Africa and Asia. It also distracted the world\u0027s attention from the Soviet invasion of Hungary, which took place at the same time.",
+                     "For many people, Suez remains a lesson about the risk of acting on secret plans and old assumptions. The canal itself reopened in 1957 after being blocked by sunken ships, and it remains one of the busiest waterways in the world. In 2021, a single container ship ran aground in it, and showed how much of the world\u0027s trade still depends on this narrow channel."
+                 ],
+        "pointers":  [
+                         "The US State Department\u0027s Office of the Historian has an article on the Suez Crisis.",
+                         "The Imperial War Museums have an overview of why it mattered."
+                     ],
+        "ask":  "When is it wise for a country, or a person, to accept that the old way of doing things is over?"
+    },
+    {
+        "id":  "top-247",
+        "title":  "The Panama Canal: cutting a continent in two",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "Building a waterway across a narrow strip of jungle took two attempts, tens of thousands of lives and a campaign against mosquitoes.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "For centuries, travellers and traders imagined a shortcut between the Atlantic and Pacific oceans, across the narrow land of Central America. Ships going from New York to San Francisco had to sail around Cape Horn at the tip of South America, a journey of some 22,000 kilometres, and often dangerous. A canal across the isthmus of Panama would cut that by more than half. The Spanish had thought about it in the sixteenth century, and in the nineteenth, the demand grew as trade and migration increased.",
+                     "The first serious attempt was made by the French, led by Ferdinand de Lesseps, who had successfully built the Suez Canal. In 1881, work began in Panama, which was then part of Colombia. But Panama was not like Suez. It had mountains, heavy rain that caused landslides, and a river, the Chagres, that flooded. De Lesseps wanted a sea-level canal, with no locks, and it proved far too difficult. Worst of all was disease. Yellow fever and malaria killed many workers, and sources give figures of around twenty thousand deaths during the French effort, though counts differ. The company went bankrupt in 1889, and many French investors lost their savings.",
+                     "The United States took over in the early twentieth century. In 1903, Panama declared independence from Colombia, with the support of American warships, and quickly agreed to a treaty that gave the United States control of a zone across the isthmus. Work began in 1904. The Americans benefited from the lessons of the French, and from new scientific knowledge. A few years earlier, it had been shown that mosquitoes carry yellow fever and malaria.",
+                     "William Gorgas, an army doctor, led a massive campaign of sanitation. His crews drained pools, sprayed oil on standing water, installed screens, and fumigated houses. By 1906, yellow fever had virtually disappeared from the Canal Zone, and malaria was greatly reduced. This made it possible to keep a large workforce alive. Most of the labourers were brought from the Caribbean, especially Barbados, and many suffered from poor housing, low pay and discrimination, and still several thousand died from accidents and diseases. One count is of about 5,600 deaths during the American construction.",
+                     "The engineers also changed the plan. Instead of a sea-level canal, they chose one with locks, which lift ships to an artificial lake, Gatun Lake, created by damming the Chagres River, and lower them again on the other side. The largest excavation was the Culebra Cut, through the continental divide, where landslides constantly threatened to refill the channel. Huge steam shovels loaded the earth onto trains, which hauled it away, to be dumped elsewhere.",
+                     "The canal was officially opened to commercial traffic on 15 August 1914, though the outbreak of the First World War cancelled the planned celebrations. It saved ships thousands of kilometres, and became a vital link in world trade. The United States controlled the Canal Zone for decades, which caused resentment in Panama, and in 1977 a treaty agreed to hand over the canal, which took place at the end of 1999. Today, Panama runs the waterway, and it was widened with a new set of locks, opened in 2016.",
+                     "The canal is a story of engineering, but also of public health, and of the people whose labour is often forgotten. It also shows how a project that defeated one generation can succeed for another, when science changes what is possible."
+                 ],
+        "pointers":  [
+                         "The Linda Hall Library has a digital exhibition on the building of the Panama Canal.",
+                         "Search for the work of William Gorgas on mosquito control."
+                     ],
+        "ask":  "Which is the greater achievement: digging the canal, or keeping the diggers alive?"
+    },
+    {
+        "id":  "top-248",
+        "title":  "Why leaves turn red and gold in autumn",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "The colours that appear on the trees each autumn were there all along, hidden by green, except for the reds, which the tree makes at the last moment.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Every autumn, in temperate parts of the world, the leaves on many trees change from green to yellow, orange, red and brown, and then they fall. To understand why, it helps to know what makes leaves green in the first place. Leaves contain a pigment called chlorophyll, which absorbs light, mostly red and blue wavelengths, and uses its energy to make sugars from carbon dioxide and water. The light that is not absorbed, mostly green, is reflected, so we see the leaf as green.",
+                     "Chlorophyll is not permanent. It breaks down in sunlight, and the plant has to keep making more. During the spring and summer, the leaf makes new chlorophyll as fast as the old is lost. But in autumn, as the days get shorter and temperatures fall, the tree begins to prepare for winter. The leaves stop making chlorophyll, and the green gradually fades. The tree also withdraws valuable substances, such as nitrogen, from the leaves, and stores them in the trunk and roots for the next year.",
+                     "As the green disappears, other pigments are revealed. These are the carotenoids, which produce yellow and orange, and are the same substances that give colour to carrots and egg yolks. They were present in the leaf all along, but the chlorophyll hid them. This is why trees such as birches, hickories and many maples turn yellow and orange in autumn. The colours are always there, waiting for the green to go.",
+                     "The reds and purples are different. They come from pigments called anthocyanins, which are not present in the leaf during summer, but are newly made in autumn, from sugars that are trapped in the leaf. Scientists are still debating why trees do this, since the leaves are about to fall. One idea is that anthocyanins act as a kind of sunscreen, which protects leaves from damage by light while the tree withdraws its nutrients. Another is that red leaves may signal to insects that the tree is well defended, although the evidence is mixed.",
+                     "Weather affects the colours. A series of warm, sunny days and cool, but not freezing, nights tends to produce brilliant reds, since sugars are made in the daytime and trapped in the leaves at night. A cloudy, warm and wet autumn tends to give duller colours, and an early hard frost can kill leaves before they can turn. Drought and other stresses can also change the timing and the colour. This is why the quality of the display varies from year to year.",
+                     "Finally, the leaf falls. At the base of each leaf stalk, the tree forms a layer of cells known as the abscission zone. In autumn, the cells in this layer change, and the connection weakens, helped by plant hormones such as ethylene, until the leaf separates, leaving a scar on the twig. The tree seals the scar to protect itself against infection. Evergreen trees keep their leaves, and have other ways of surviving the winter.",
+                     "Parts of the world are famous for their autumn colours, especially the northeast of North America, and parts of Japan, Korea and northern Europe, where trees such as sugar maples and Japanese maples have particularly vivid reds. The next time you walk under a tree in the fall, you might think of it as a kind of slow chemistry experiment, in which a tree is saving its resources and putting on a show as a side effect."
+                 ],
+        "pointers":  [
+                         "The Harvard Forest has a detailed description of the process of leaf colour change.",
+                         "Collect leaves of different colours, and see how many shades you can find from one tree."
+                     ],
+        "ask":  "Which tree near you changes colour first each autumn, and what colour is it?"
+    },
+    {
+        "id":  "top-249",
+        "title":  "The great wildebeest migration",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "More than a million animals travel in a great circle across the plains of Tanzania and Kenya, following the rains, in one of the largest land migrations on Earth.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "The Serengeti ecosystem covers about thirty thousand square kilometres of grassland and woodland in northern Tanzania and southwestern Kenya. It is home to lions, elephants, giraffes and countless other species, but the most numerous large animals are wildebeest, a kind of antelope with a shaggy beard. Estimates put their number at around 1.5 million, together with hundreds of thousands of zebras and gazelles. Every year, the herds go on a long circular journey, known as the Great Migration.",
+                     "The migration is driven by food and water. The wildebeest are grazers, and they depend on fresh, short grass, which grows after rain. The herds follow the rain across the plains. The cycle is often described as clockwise, and it has no real beginning or end. In the early months of the year, the herds gather on the short grass plains of the southern Serengeti, near the Ngorongoro Conservation Area, where the grass is rich in minerals, and where most of the calves are born, usually between January and March.",
+                     "Within a few weeks, around half a million calves may be born, and a newborn wildebeest can stand within minutes, and run with the herd within a few hours, which is vital since predators are watching. Such synchronised births mean that predators cannot eat all the calves, since there are so many. As the dry season begins, around May and June, the herds move to the west and north, in search of water and grass, and they begin the long walk toward the northern Serengeti and the Masai Mara in Kenya.",
+                     "The most famous part of the journey is the crossing of the rivers, above all the Mara River, which usually takes place between July and October, though the timing varies with the rains. The herds gather on the bank, wait, and then plunge in, often at the same few places. The crossings are dangerous. There are strong currents, steep banks, and crocodiles, and many animals drown or are injured, although overall most cross successfully. Their bodies also feed the river and the scavengers, in a cycle of nutrients.",
+                     "By the end of the year, the herds return south, drawn by the short rains that fall in November and December, and the cycle begins again. The distance covered in a year is often given as roughly a thousand kilometres or more, although estimates vary, and the animals do not travel as a single column, but as a movement of many groups across the landscape.",
+                     "The migration shapes the whole ecosystem. The grazing and trampling keep the grass short and encourage new growth. Wildebeest dung fertilises the soil, and their movement supports predators, from lions and hyenas to vultures. Researchers have found that the herds even affect fire patterns, since by cropping the grass, they reduce the fuel for wildfires. Many species, in other words, depend on the herd.",
+                     "The migration faces threats. Fences, roads, farming at the edges of the parks, and the pressure of water use in the rivers all place limits on the animals. Conservationists and local communities work to protect the corridors that the herds use. Tourism provides income that supports this work, but crowds of vehicles at river crossings can also disturb the animals. The Serengeti is a World Heritage Site, and the migration is one of the natural wonders that people travel to see."
+                 ],
+        "pointers":  [
+                         "National Geographic has an article on how wildebeest reshape the Serengeti.",
+                         "Look for wildlife documentaries that follow a year of the migration."
+                     ],
+        "ask":  "Why do you think so many calves are born in the same few weeks?"
+    },
+    {
+        "id":  "top-250",
+        "title":  "Pascal, Fermat and the birth of probability",
+        "genre":  "Mathematics \u0026 Logic",
+        "hook":  "A gambler\u0027s question about an unfinished game sparked a series of letters that gave us the mathematics of chance.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "People have gambled for thousands of years, but for most of that time, nobody had a mathematical theory of chance. Dice, cards and lotteries were seen as matters of luck, or fate, and not as something that could be calculated. That changed in the middle of the seventeenth century, in France, through an exchange of letters between two of the best mathematicians of the age: Blaise Pascal and Pierre de Fermat.",
+                     "The story starts with a puzzle that was already old, known as the problem of points. Two players are playing a game of chance, in which the first to win a certain number of rounds takes the whole prize. The game is interrupted before either has won. How should the stakes be divided fairly? Suppose, for example, that the first to win six rounds gets the pot, and the game stops when one player has five wins and the other has three. A version of this puzzle appears in a book by the Italian Luca Pacioli in 1494, and other mathematicians had tried to solve it without a convincing answer.",
+                     "In 1654, the problem was put to Pascal by a gentleman and gambler named Antoine Gombaud, who called himself the Chevalier de Méré. Pascal, who was then in his early thirties, was already known as a mathematician and an inventor of a calculating machine. He wrote to Fermat, a lawyer in Toulouse, who did mathematics in his spare time. Their letters, which survive in part, show two different ways of thinking about the answer.",
+                     "The key insight was that the fair division should depend not on what had happened so far, but on what could happen from now on. You should imagine all the possible ways in which the game might finish, and count how many of them favour each player. If, in the example, one player is ahead, then in some possible continuations he wins, and in others the second wins, and the stakes should be split in the ratio of these chances. Fermat worked this out by listing the possible outcomes, and Pascal found a more efficient method, using the arrangement of numbers that we now call Pascal\u0027s triangle.",
+                     "The two men reached the same answers, which gave them confidence that the method was right. The result was a new idea: that uncertain events could be measured, and that a rational person could calculate the value of a future chance, which is today called expected value. The Dutch scientist Christiaan Huygens heard of the correspondence, and in 1657 published the first printed book on the subject, a short treatise on reasoning in games of chance.",
+                     "The theory grew rapidly. In the next centuries, mathematicians such as Jacob Bernoulli, Abraham de Moivre and Pierre-Simon Laplace developed probability into a branch of mathematics with application to insurance, statistics and science. Today, it underlies everything from weather forecasts to medical trials, the study of genetics, quantum physics and machine learning.",
+                     "Some historians have argued that gambling was less important to the origins of the field than the usual story suggests, and that the role of the Chevalier de Méré has been underestimated, but the exchange of 1654 remains the standard starting point. It shows that a good question, put to the right people, can be the start of a new field, and that sometimes a game left unfinished teaches us more than one that is completed."
+                 ],
+        "pointers":  [
+                         "The MacTutor history of mathematics archive has pages on Pascal and Fermat.",
+                         "Try the problem of points with two coins, and count the possible endings."
+                     ],
+        "ask":  "If a game is interrupted, is it fairer to divide the prize by what has happened or by what might have happened?"
+    },
+    {
+        "id":  "top-251",
+        "title":  "Lloyd\u0027s coffee house and the invention of modern insurance",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "In a London coffee house, ship owners and gamblers on the sea built a market for sharing risk that still operates three centuries later.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Trade by sea has always been a gamble. A ship carrying silk or sugar might make its owner rich, or it might sink in a storm, be taken by pirates or be wrecked on a reef. For centuries, merchants looked for ways to share that risk, so that one disaster would not ruin them. Some of the earliest forms of marine insurance appeared in the Italian trading cities, and in the late seventeenth century, London became the leading centre for it.",
+                     "The heart of that business was a coffee house. Coffee houses were a new feature of London life in the seventeenth century, and they were places to read the news, talk and do business. One of them was kept by a man named Edward Lloyd, which is first mentioned in 1688, in Tower Street, near the Thames, according to Lloyd\u0027s own history, though some writers give a slightly different date and a different street. It attracted sailors, merchants and ship owners, who came for the latest news about ships, cargoes and the weather.",
+                     "Lloyd offered more than coffee. He supplied information. He is said to have posted notices about arrivals and departures, and later, a newsletter called Lloyd\u0027s News was issued, with shipping information. Reliable news was vital to anyone who was deciding whether to insure a voyage. A merchant who wanted cover for a cargo could write the details on a slip of paper, and brokers would take it around the room, where individuals would write their names below it, and the amount of the risk they were willing to take, in return for a part of the fee, called a premium.",
+                     "The people who signed were called underwriters, because they wrote their names under the risk. Each took on only a small share, so no one person could be ruined by a single loss. This idea, the pooling of risk among many, is the basis of insurance today. It turns a danger that would be devastating to one person into a cost that can be shared by many. The system worked because of trust, and the underwriters were expected to pay up.",
+                     "Over the following century, the group of underwriters who met at Lloyd\u0027s grew, and in 1771, seventy-nine of them each put up a sum of money to rent rooms and form a society. In the nineteenth century, Parliament passed an Act to give Lloyd\u0027s a legal position, and the market expanded from ships to many other kinds of risk, including fire, earthquake and later aircraft, satellites and even the legs of famous dancers, though some of the more colourful stories are exaggerated.",
+                     "Lloyd\u0027s has several traditions. In its Underwriting Room, there is a bell, the Lutine Bell, taken from the French-built frigate HMS Lutine, which sank off the Dutch coast in 1799 carrying a cargo of gold and silver, which Lloyd\u0027s underwriters paid for. It was rung once for bad news about a ship, and twice for good news. It is now used mainly for ceremonies. Many of the old traditions survive in a new building in the City of London, designed by Richard Rogers and opened in 1986.",
+                     "The history of Lloyd\u0027s shows how a social place can become a market, and how information and trust are as important as capital. It also shows that a great institution may start with a simple idea: if enough people share a risk, no one has to carry it alone. That remains true every time someone buys a policy for a house or a car."
+                 ],
+        "pointers":  [
+                         "Lloyd\u0027s website has a history section on coffee and commerce.",
+                         "Search for the Lutine Bell and the story of the wreck of HMS Lutine."
+                     ],
+        "ask":  "What risk in your life would you be willing to share with many strangers, and what would you want in return?"
+    },
+    {
+        "id":  "top-252",
+        "title":  "Epictetus: the Stoic who had been a slave",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "A man who had been owned by another man taught that real freedom lies in how you respond to what happens, and not in what happens.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Epictetus was born around the middle of the first century CE in Hierapolis, a Greek city in what is now Turkey. As a young man, he was taken to Rome, where he was the slave of Epaphroditus, a freed slave who served as a secretary at the court of the emperor Nero. Accounts say that he walked with a limp. Some ancient stories say that his master broke his leg, though modern writers think that arthritis may be the cause, and it is not certain.",
+                     "Epaphroditus allowed him to attend the lectures of Musonius Rufus, a Roman philosopher who was a Stoic. Stoicism was a school of thought founded in Athens, around 300 BCE, which taught that the good life means living in accordance with reason and virtue, and that we should accept what is outside our control. Epictetus became a free man at some point, and began to teach philosophy in Rome himself. Then, around the year 93, the emperor Domitian expelled philosophers from the city, and Epictetus moved to Nicopolis, in northwest Greece, where he opened a school and taught until his death, in about 135.",
+                     "Epictetus wrote nothing himself, as far as we know. His teaching was recorded by one of his students, Arrian, who was later a Roman official and historian. Arrian wrote down a set of lectures and conversations, called the Discourses, of which four books survive, and a shorter summary, the Enchiridion, a word that means handbook, or something to hold in the hand. Some scholars have doubted how much of the text reflects the spoken words of Epictetus, and how much Arrian shaped them, but the voice that comes through is lively and direct.",
+                     "The central idea is a distinction between what is up to us and what is not. As the Enchiridion begins, some things are within our power, such as our opinions, our desires, our aversions and our choices, in short, our own actions. Other things are not, such as our body, our property, our reputation and the actions of others. Epictetus teaches that we will be unhappy if we try to control what we cannot, and free if we focus on what we can. Modern writers have called this the dichotomy of control, a phrase that Epictetus himself did not use.",
+                     "He applied this idea to everyday matters. If you are upset, he says, you should realise that it is not events that disturb us, but our judgements about them. If a person insults you, the insult is not the words, but your decision to take offence. Such a view can seem cold, but Epictetus saw it as a path to a calm and active life. He also insisted that we have duties to others, and that we should see ourselves as citizens of the world, and not merely of one city.",
+                     "His influence has been wide. The Roman emperor Marcus Aurelius read him, and the Meditations show his influence. In later centuries, his handbook was read by Christians and by humanists, and in modern times it has been used by soldiers, notably the American admiral James Stockdale, who credited it with helping him survive years as a prisoner of war in Vietnam. His ideas are also an ancestor of cognitive behavioural therapy, a link acknowledged by some of its founders.",
+                     "Epictetus had little in the way of possessions. He is said to have lived in a small house with few things, and to have used an earthenware lamp after his iron one was stolen. Whether or not every anecdote is true, he is a reminder that philosophy was once seen as a way of life, to be practised every day, and not only studied."
+                 ],
+        "pointers":  [
+                         "The Stanford Encyclopedia of Philosophy has an entry on Epictetus.",
+                         "Read the first page of the Enchiridion, which is short and available in many translations."
+                     ],
+        "ask":  "What is something that is bothering you which is outside your control, and what part of it is within it?"
+    },
+    {
+        "id":  "top-253",
+        "title":  "The First Folio: how Shakespeare\u0027s plays were saved",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "Seven years after Shakespeare died, two friends gathered his plays in one large book, and without it, half of them might have been lost.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "William Shakespeare died in 1616, in Stratford-upon-Avon. During his lifetime, about half of his plays had been printed in small, cheap books called quartos, often of poor quality, and some of them were probably produced without his permission. Many others existed only in the handwritten scripts that were used in the theatre, and which could easily be lost, damaged or burned. Theatre scripts were not generally considered literature, and Shakespeare himself, as far as we know, never prepared a collected edition of his work.",
+                     "The man who took on the task was a pair of Shakespeare\u0027s colleagues in the King\u0027s Men, the acting company in which he had been a partner. John Heminges and Henry Condell had performed with him for many years, and they are named in his will, which left them money to buy mourning rings. In 1623, they published Mr. William Shakespeares Comedies, Histories, \u0026 Tragedies, a large volume in the format known as a folio, which is now called the First Folio. Its printers were William and Isaac Jaggard.",
+                     "The book contains thirty-six plays. Of these, about eighteen had never been printed before. Among them are some of the most famous plays in the language, including Macbeth, The Tempest, Twelfth Night, Julius Caesar, As You Like It and The Taming of the Shrew. If it had not been for the Folio, we might not have them at all. Heminges and Condell wrote in a preface that they had collected the plays as a tribute to their friend, and they claimed that they had worked from his own papers, which was perhaps an exaggeration.",
+                     "The volume opens with a portrait of Shakespeare on its title page, engraved by Martin Droeshout, who was a young man and probably never met the writer. It also includes a poem by Ben Jonson, who wrote that Shakespeare was not of an age, but for all time, a line that is often quoted. Pericles was left out of the first printing, and so was The Two Noble Kinsmen, and they were later added to the canon by editors. Troilus and Cressida was added to the book at the last minute, in a process that left traces in the page numbering.",
+                     "A First Folio was an expensive book. The original price is thought to have been about a pound, which was a significant sum, and the print run is estimated at roughly 750 copies. Today, about 230 or so copies are known to survive, although different sources give slightly different figures, and the Folger Shakespeare Library in Washington holds more than eighty, which is about a third. A copy sold at auction in 2020 for about ten million dollars, a record for a work of literature at the time.",
+                     "Later editions followed, and over the centuries, editors have compared the Folio with the earlier quartos to decide what Shakespeare actually wrote. In some cases, such as King Lear and Hamlet, the versions differ greatly, and scholars still argue about which is closer to the original, or whether Shakespeare revised them himself. In this way, the Folio is not an end of the story, but the beginning of an endless conversation about the text.",
+                     "Heminges and Condell are not famous, but without their effort, our picture of Shakespeare would be very different. They remind us that the survival of great works often depends on the loyalty of friends and the work of editors and printers, and not only the genius of the author."
+                 ],
+        "pointers":  [
+                         "The Folger Shakespeare Library has pages on the First Folio and its surviving copies.",
+                         "The Folio has been digitised, and you can browse it online."
+                     ],
+        "ask":  "Which work of a friend or relative would you want to see preserved for future generations?"
+    },
+    {
+        "id":  "top-254",
+        "title":  "Día de Muertos: the festival that welcomes the dead",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "In Mexico, at the beginning of November, families set out food, flowers and candles, and invite their dead relatives home.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "Día de Muertos, the Day of the Dead, is one of the best-known traditions of Mexico, celebrated on 1 and 2 November, although preparations begin earlier, and in different regions the customs vary. It is not a sad occasion, nor is it a Mexican version of Halloween, though the dates are close. It is a time when families remember those who have died, and when, according to belief, the souls of the dead return to visit the living.",
+                     "The roots of the festival are complex. Before the Spanish arrived in the sixteenth century, the peoples of central Mexico, including the Aztecs, or Mexica, had their own rituals for the dead, and held that death was part of a cycle of life. After the conquest, the Catholic Church introduced All Saints Day on 1 November and All Souls Day on 2 November, and the older customs mixed with the new. In many places, 1 November is associated with the souls of children, and 2 November with those of adults, and the exact tradition varies by community.",
+                     "At the heart of the celebration is the ofrenda, an altar, made at home or in public spaces, to welcome the dead. It has photographs of the departed, candles, and offerings of their favourite foods and drinks, which may be a bowl of mole, tamales, a bottle of tequila, a cigarette or a toy for a child. It is decorated with papel picado, which is cut tissue paper, and with sugar skulls, and with bread known as pan de muerto. The belief is that the dead return to enjoy the essence of the food.",
+                     "The flower of the festival is the marigold, called cempasúchil, a name from the Nahuatl language. Its bright orange colour and strong smell are said to guide the souls from the cemetery to the family home, and petals are often scattered in a path from the door to the altar. Families also visit graves, clean them, decorate them with flowers, and sometimes spend the night there, with music and food. The mood is often festive, as families share stories about those who have gone.",
+                     "Skulls and skeletons are everywhere. The figure of La Catrina, an elegantly dressed skeleton lady, was created in the early twentieth century by the printmaker José Guadalupe Posada, as a satire on people who put on airs, and later was given a name and a fashionable hat by the painter Diego Rivera, in a mural. It has become a symbol of the holiday. The message is that death comes to everyone, rich or poor, and so we may as well laugh at it a little.",
+                     "The festival has attracted global attention. In 2008, UNESCO recognised the indigenous festivity dedicated to the dead as part of the intangible cultural heritage of humanity. The 2017 animated film Coco, which was inspired by it, brought it to a wide audience, though many Mexicans point out that it is a living tradition, with differences between towns, and not a single script. Some communities, such as Pátzcuaro in Michoacán, and Mixquic near Mexico City, are especially well known for their celebrations.",
+                     "The idea behind Día de Muertos is that people die twice, once when the body fails, and again when nobody remembers them. By telling stories and setting out their favourite food, the living keep the dead alive in memory. It is a gentle way to teach children about death, and a reminder to cherish those we love while they are with us."
+                 ],
+        "pointers":  [
+                         "NPR has an article on why marigolds are the iconic flower of the festival.",
+                         "Look for the prints of José Guadalupe Posada, who created La Calavera Catrina."
+                     ],
+        "ask":  "What food would you put on an altar for someone you miss?"
+    },
+    {
+        "id":  "top-255",
+        "title":  "The Hubble Space Telescope: the flawed mirror that was fixed",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "The most celebrated telescope in history started its career with blurry vision, and had to be given spectacles by astronauts.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "The idea of putting a telescope into space is older than the space age. In 1946, the astronomer Lyman Spitzer pointed out that a telescope above the atmosphere would see far more clearly, since the air blurs and absorbs light from the stars. It took decades for the idea to be realised. The Hubble Space Telescope, named after the astronomer Edwin Hubble, was built by NASA with the European Space Agency, and it was launched aboard the space shuttle Discovery in April 1990, after delays, including those caused by the Challenger disaster in 1986.",
+                     "Expectations were high, but within weeks, there was disappointment. The first images were blurred, and not as sharp as promised. Engineers soon found the cause: the main mirror, 2.4 metres across, had been ground to the wrong shape. The edge was too flat by about two micrometres, a fraction of the width of a human hair. The error, called spherical aberration, meant that light from a point did not come to a single focus. An investigation later found that a measuring device used in the testing had been assembled with a spacing error of about a millimetre, so the mirror was made very accurately, but to the wrong specification.",
+                     "The telescope was an embarrassment, and a target of jokes. But it was designed from the beginning to be serviced by astronauts, and this made a rescue possible. Since the flaw was precise and well understood, it could be corrected by adding optics which had the opposite error, rather as spectacles correct a lens in the eye. The solution was a device named COSTAR, the Corrective Optics Space Telescope Axial Replacement, which carried pairs of small mirrors on extendable arms, to correct the light before it reached the instruments. A new camera, which had its own correction built in, was installed as well.",
+                     "In December 1993, the shuttle Endeavour carried a team of astronauts to the telescope, and over five days of spacewalks, they installed the new camera and COSTAR, and made other repairs. When the first new pictures came back, they were sharp. The mission was considered a triumph, and restored the reputation of the project. Further servicing missions in 1997, 1999, 2002 and 2009 replaced instruments, gyroscopes and batteries, and kept Hubble working long beyond its planned lifetime. COSTAR was removed in 2009, since the later instruments had their own correction, and it is now in the collection of the Smithsonian.",
+                     "The results have been remarkable. Hubble helped to fix the age of the universe, at about 13.8 billion years, by allowing precise measurements of distances to galaxies. It showed that the expansion of the universe is speeding up, a discovery connected with dark energy, which was recognised with the Nobel Prize in Physics in 2011, and it was used to study planets around other stars, and to look at the atmospheres of some of them. It captured the Hubble Deep Field in 1995, a long exposure of a tiny patch of sky that revealed thousands of galaxies.",
+                     "Hubble is not alone. In the early 2020s, the James Webb Space Telescope, which observes infrared light, began to take over many of the roles of exploring the early universe, but the two telescopes work together, and Hubble continues to observe in visible and ultraviolet light. With no more servicing missions possible, it is gradually ageing, and its gyroscopes have been a particular issue, so operators have changed the way it is pointed to prolong its life.",
+                     "The story of Hubble shows how a failure can be turned into a success, through good design and a determined team. It also gave the public some of the most beautiful pictures in science, from the Pillars of Creation to distant galaxies, which continue to inspire people to look up."
+                 ],
+        "pointers":  [
+                         "NASA\u0027s Hubble site has a page on the mirror flaw and the first servicing mission.",
+                         "Search for the Hubble Deep Field image and count the galaxies."
+                     ],
+        "ask":  "What failure in your life turned out to be the beginning of something better?"
     }
 ]

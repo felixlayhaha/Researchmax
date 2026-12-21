@@ -18884,5 +18884,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  22
+    },
+    {
+        "id":  "k23-001",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which programming language, specified in 1959, was influenced by Grace Hopper\u0027s FLOW-MATIC?",
+        "options":  [
+                        "FORTRAN",
+                        "COBOL",
+                        "BASIC",
+                        "Pascal"
+                    ],
+        "answer":  1,
+        "explanation":  "COBOL, the Common Business-Oriented Language, was designed by a committee, and Hopper\u0027s earlier English-like language was one of its influences.",
+        "source":  "https://news.yale.edu/2017/02/10/grace-murray-hopper-1906-1992-legacy-innovation-and-service",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-002",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "On which machine was a moth found and taped into the logbook in 1947?",
+        "options":  [
+                        "Harvard Mark II",
+                        "ENIAC",
+                        "UNIVAC I",
+                        "Colossus"
+                    ],
+        "answer":  0,
+        "explanation":  "The moth was found in a relay of the Harvard Mark II, and the logbook note called it the first actual case of a bug being found.",
+        "source":  "https://www.computerhistory.org/tdih/august/1/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which year was the Domesday survey carried out in England?",
+        "options":  [
+                        "1066",
+                        "1086",
+                        "1100",
+                        "1215"
+                    ],
+        "answer":  1,
+        "explanation":  "It was planned at Gloucester in 1085 and carried out in 1086, on the orders of William the Conqueror.",
+        "source":  "https://www.worldhistory.org/Domesday_Book/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which county group is covered by Little Domesday?",
+        "options":  [
+                        "Norfolk, Suffolk and Essex",
+                        "Yorkshire and Lancashire",
+                        "Kent and Sussex",
+                        "Devon and Cornwall"
+                    ],
+        "answer":  0,
+        "explanation":  "Little Domesday covers Essex, Norfolk and Suffolk, and is more detailed than Great Domesday, which covers most of the rest of England.",
+        "source":  "https://en.wikipedia.com/wiki/Domesday",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which Egyptian leader nationalised the Suez Canal Company in July 1956?",
+        "options":  [
+                        "Anwar Sadat",
+                        "Gamal Abdel Nasser",
+                        "Hosni Mubarak",
+                        "Mohamed Naguib"
+                    ],
+        "answer":  1,
+        "explanation":  "Nasser announced the nationalisation on 26 July 1956, after the United States and Britain withdrew their offer to help fund the Aswan High Dam.",
+        "source":  "https://history.state.gov/milestones/1953-1960/suez",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What led Britain and France to accept a ceasefire at Suez in November 1956?",
+        "options":  [
+                        "Strong pressure from the United States, including financial pressure on Britain",
+                        "A Soviet invasion of Egypt",
+                        "Defeat in the battle of Port Said",
+                        "A vote in the British Parliament to abolish the army"
+                    ],
+        "answer":  0,
+        "explanation":  "Eisenhower\u0027s administration led the diplomatic push at the United Nations, and refused to help the pound until a ceasefire was agreed.",
+        "source":  "https://www.iwm.org.uk/history/why-was-the-suez-crisis-so-important",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which doctor led the campaign against yellow fever and malaria during the American construction of the Panama Canal?",
+        "options":  [
+                        "William Gorgas",
+                        "Walter Reed",
+                        "Carlos Finlay",
+                        "Robert Koch"
+                    ],
+        "answer":  0,
+        "explanation":  "Gorgas, an army doctor, drained and sprayed mosquito breeding sites, and yellow fever had virtually disappeared from the Canal Zone by 1906.",
+        "source":  "https://www.lindahall.org/william-gorgas/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Why did the American builders of the Panama Canal use locks rather than a sea-level channel?",
+        "options":  [
+                        "Locks lift ships to an artificial lake, Gatun Lake, which made the digging far easier",
+                        "The ocean levels are very different",
+                        "The French had already built the locks",
+                        "Locks were cheaper to maintain for ever"
+                    ],
+        "answer":  0,
+        "explanation":  "A lock canal with Gatun Lake avoided the huge excavation that defeated the French plan for a sea-level canal.",
+        "source":  "https://www.ebsco.com/research-starters/history/construction-begins-panama-canal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which pigment gives leaves their green colour?",
+        "options":  [
+                        "Carotene",
+                        "Chlorophyll",
+                        "Anthocyanin",
+                        "Xanthophyll"
+                    ],
+        "answer":  1,
+        "explanation":  "Chlorophyll absorbs red and blue light, and reflects green.",
+        "source":  "https://harvardforest.fas.harvard.edu/leaf-process",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which autumn leaf pigments are newly made in autumn, rather than uncovered?",
+        "options":  [
+                        "Carotenoids",
+                        "Anthocyanins",
+                        "Chlorophylls",
+                        "Melanins"
+                    ],
+        "answer":  1,
+        "explanation":  "The yellows and oranges of carotenoids are present all year and hidden by green, but anthocyanins, which give reds and purples, are made in autumn.",
+        "source":  "https://en.wikipedia.org/wiki/Autumn_leaf_color",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What kind of animal takes part in the Great Migration of the Serengeti in the largest numbers?",
+        "options":  [
+                        "Wildebeest",
+                        "Elephants",
+                        "Giraffes",
+                        "Buffalo"
+                    ],
+        "answer":  0,
+        "explanation":  "Around 1.5 million wildebeest, with zebras and gazelles, follow the rains in a clockwise circuit.",
+        "source":  "https://www.discoverwildlife.com/mammals/great-migration",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Roughly when are most wildebeest calves born in the southern Serengeti?",
+        "options":  [
+                        "January to March",
+                        "June to August",
+                        "September to October",
+                        "November to December"
+                    ],
+        "answer":  0,
+        "explanation":  "Calving takes place on the short-grass plains of the south early in the year, with many calves born in a few weeks.",
+        "source":  "https://www.nationalgeographic.com/animals/article/wildebeest-great-migration-africa-serengeti",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-013",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which two mathematicians corresponded in 1654 about the problem of points, helping to found probability theory?",
+        "options":  [
+                        "Pascal and Fermat",
+                        "Newton and Leibniz",
+                        "Euler and Bernoulli",
+                        "Gauss and Legendre"
+                    ],
+        "answer":  0,
+        "explanation":  "The letters between Blaise Pascal and Pierre de Fermat are widely seen as marking the birth of probability.",
+        "source":  "https://www.aps.org/apsnews/2009/07/pascal-letters-fermat-points",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-014",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Who first published a printed book on probability, building on the Pascal and Fermat letters, in 1657?",
+        "options":  [
+                        "Christiaan Huygens",
+                        "Jacob Bernoulli",
+                        "Pierre-Simon Laplace",
+                        "Gerolamo Cardano"
+                    ],
+        "answer":  0,
+        "explanation":  "Huygens wrote a short treatise on reasoning in games of chance.",
+        "source":  "https://en.wikipedia.org/wiki/Problem_of_points",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-015",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Where was the market that became Lloyd\u0027s of London first known to meet?",
+        "options":  [
+                        "A coffee house",
+                        "A church",
+                        "A bank vault",
+                        "A theatre"
+                    ],
+        "answer":  0,
+        "explanation":  "Edward Lloyd\u0027s coffee house is first recorded in 1688, and was a meeting place for ship owners and captains.",
+        "source":  "https://www.lloyds.com/about-lloyds/history/chapter-one",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-016",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Why are insurers at Lloyd\u0027s called underwriters?",
+        "options":  [
+                        "They wrote their names under the risk on a slip",
+                        "They worked below ground",
+                        "They signed under oath",
+                        "They lived under the same roof"
+                    ],
+        "answer":  0,
+        "explanation":  "Each underwriter signed beneath the details of the risk, taking a small share so that no one person bore the whole loss.",
+        "source":  "https://www.lloyds.com/about-lloyds/history/coffee-and-commerce",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-017",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What was Epictetus\u0027s status in Rome for part of his life?",
+        "options":  [
+                        "A slave",
+                        "A senator",
+                        "A soldier",
+                        "A merchant"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a slave of Epaphroditus, an administrator at Nero\u0027s court, before he became a free man and teacher.",
+        "source":  "https://plato.stanford.edu/entries/epictetus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-018",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Who recorded the Discourses of Epictetus?",
+        "options":  [
+                        "Arrian",
+                        "Marcus Aurelius",
+                        "Seneca",
+                        "Plutarch"
+                    ],
+        "answer":  0,
+        "explanation":  "Arrian, a student who later became a Roman official and historian, is credited with writing down the lectures.",
+        "source":  "https://plato.stanford.edu/entries/epictetus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-019",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "In what year was Shakespeare\u0027s First Folio published?",
+        "options":  [
+                        "1599",
+                        "1616",
+                        "1623",
+                        "1642"
+                    ],
+        "answer":  2,
+        "explanation":  "It appeared in 1623, seven years after his death.",
+        "source":  "https://www.folger.edu/what-shakespeare-first-folio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-020",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which two men, fellow actors in his company, compiled the First Folio?",
+        "options":  [
+                        "John Heminges and Henry Condell",
+                        "Ben Jonson and Christopher Marlowe",
+                        "Richard Burbage and Will Kemp",
+                        "Thomas Kyd and John Fletcher"
+                    ],
+        "answer":  0,
+        "explanation":  "Heminges and Condell collected thirty-six plays, about eighteen of which had never been printed.",
+        "source":  "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/shakespeares-works/shakespeares-first-folio/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-021",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "On which two dates is DÃ­a de Muertos mainly celebrated in Mexico?",
+        "options":  [
+                        "1 and 2 November",
+                        "31 October and 1 November",
+                        "24 and 25 December",
+                        "1 and 2 January"
+                    ],
+        "answer":  0,
+        "explanation":  "The dates are close to Halloween, but the festival is a joyful remembrance of the dead, linked to All Saints and All Souls days.",
+        "source":  "https://www.history.com/news/day-dead-dia-de-muertos-origins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-022",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which flower is the symbol of DÃ­a de Muertos, said to guide the souls to the ofrenda?",
+        "options":  [
+                        "Marigold (cempasÃºchil)",
+                        "Rose",
+                        "Orchid",
+                        "Lily"
+                    ],
+        "answer":  0,
+        "explanation":  "Its bright colour and smell are thought to attract the dead, and petals are scattered to make a path.",
+        "source":  "https://www.npr.org/2021/10/30/1050726374/why-marigolds-or-cempasuchil-are-the-iconic-flower-of-dia-de-los-muertos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-023",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What was wrong with the Hubble Space Telescope after its 1990 launch?",
+        "options":  [
+                        "Its main mirror had been ground to the wrong shape",
+                        "Its solar panels did not open",
+                        "It was in the wrong orbit",
+                        "Its camera had no power"
+                    ],
+        "answer":  0,
+        "explanation":  "The mirror edge was too flat by about two micrometres, causing spherical aberration.",
+        "source":  "https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "k23-024",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What did the 1993 servicing mission install to correct the blurred images?",
+        "options":  [
+                        "COSTAR corrective optics and a new camera",
+                        "A new mirror",
+                        "A larger telescope tube",
+                        "A replacement computer only"
+                    ],
+        "answer":  0,
+        "explanation":  "COSTAR placed small corrective mirrors in the light path, and the new camera had its own correction.",
+        "source":  "https://science.nasa.gov/mission/hubble/observatory/missions-to-hubble/servicing-mission-1",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which composer\u0027s music is at the centre of the film Amadeus?",
+        "options":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Bach",
+                        "Haydn"
+                    ],
+        "answer":  0,
+        "explanation":  "The film follows the rivalry between Mozart and Salieri, with scenes from Mozart\u0027s operas.",
+        "source":  "https://en.wikipedia.org/wiki/Amadeus_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many Academy Awards did Amadeus win?",
+        "options":  [
+                        "Three",
+                        "Five",
+                        "Eight",
+                        "Eleven"
+                    ],
+        "answer":  2,
+        "explanation":  "It won eight, including Best Picture, Best Director and Best Actor for F. Murray Abraham.",
+        "source":  "https://www.oscars.org/node/53016",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Which actor plays the Prince of Salina in The Leopard?",
+        "options":  [
+                        "Burt Lancaster",
+                        "Alain Delon",
+                        "Marlon Brando",
+                        "Orson Welles"
+                    ],
+        "answer":  0,
+        "explanation":  "Lancaster plays Don Fabrizio, with Delon as his nephew Tancredi and Claudia Cardinale as Angelica.",
+        "source":  "https://www.wikipedia.org/wiki/Il_Gattopardo_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which top prize did The Leopard win at Cannes in 1963?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Grand Prix of the Jury",
+                        "Best Director",
+                        "The Camera d\u0027Or"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Palme d\u0027Or, and is based on the novel by Giuseppe Tomasi di Lampedusa.",
+        "source":  "https://www.festival-cannes.com/en/festival/films/il-gattopardo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Which Shakespeare play is Kurosawa\u0027s Ran based on?",
+        "options":  [
+                        "Macbeth",
+                        "King Lear",
+                        "Hamlet",
+                        "Othello"
+                    ],
+        "answer":  1,
+        "explanation":  "It moves Lear to sixteenth-century Japan, with elements from the legends of MÅri Motonari.",
+        "source":  "https://en.wikipedia.org/wiki/Ran_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who won the Oscar for Best Costume Design for Ran?",
+        "options":  [
+                        "Emi Wada",
+                        "Eiko Ishioka",
+                        "Yoshiko Shimizu",
+                        "Sanzo Wada"
+                    ],
+        "answer":  0,
+        "explanation":  "Emi Wada won the Oscar, and Kurosawa received his only nomination for Best Director.",
+        "source":  "https://en.wikipedia.org/wiki/Ran_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "In which language is The Great Indian Kitchen made?",
+        "options":  [
+                        "Malayalam",
+                        "Hindi",
+                        "Tamil",
+                        "Bengali"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Malayalam-language film from Kerala, written and directed by Jeo Baby.",
+        "source":  "https://www.Wikipedia.org/wiki/The_Great_Indian_Kitchen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "In what year was a Tamil remake of The Great Indian Kitchen released?",
+        "options":  [
+                        "2019",
+                        "2021",
+                        "2023",
+                        "2025"
+                    ],
+        "answer":  2,
+        "explanation":  "A Tamil remake starring Mammootty and Jyothika was reported for 2023, and a Hindi remake called Mrs was announced.",
+        "source":  "https://www.Wikipedia.org/wiki/The_Great_Indian_Kitchen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Which Arthur Miller play do the couple rehearse in The Salesman?",
+        "options":  [
+                        "Death of a Salesman",
+                        "The Crucible",
+                        "A View from the Bridge",
+                        "All My Sons"
+                    ],
+        "answer":  0,
+        "explanation":  "The film follows two actors staging Death of a Salesman in Tehran.",
+        "source":  "https://en.wikipedia.com/wiki/The_Salesman_(2016_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which earlier Farhadi film was the first Iranian film to win the Oscar for Best Foreign Language Film?",
+        "options":  [
+                        "A Separation",
+                        "About Elly",
+                        "The Past",
+                        "Fireworks Wednesday"
+                    ],
+        "answer":  0,
+        "explanation":  "A Separation won in 2012, and The Salesman won in 2017.",
+        "source":  "https://www.sbs.com.au/news/article/irans-the-salesman-wins-oscar-as-farhadi-boycotts/xhq5ruu7u",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which country is The Official Story set?",
+        "options":  [
+                        "Argentina",
+                        "Chile",
+                        "Uruguay",
+                        "Brazil"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Argentina in 1983, in the last year of military rule.",
+        "source":  "https://en.wikipedia.org/wiki/The_Official_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "The Official Story was the first Latin American film to win which award?",
+        "options":  [
+                        "The Oscar for Best Foreign Language Film",
+                        "The Palme d\u0027Or",
+                        "The Golden Bear",
+                        "The Golden Lion"
+                    ],
+        "answer":  0,
+        "explanation":  "It won at the 58th Academy Awards in 1986.",
+        "source":  "https://en.wikipedia.org/wiki/The_Official_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which animation studio made Wallace and Gromit?",
+        "options":  [
+                        "Aardman Animations",
+                        "Pixar",
+                        "Studio Ghibli",
+                        "Laika"
+                    ],
+        "answer":  0,
+        "explanation":  "Aardman is based in Bristol, and Nick Park created the characters.",
+        "source":  "https://en.wikipedia.com/wiki/The_Wrong_Trousers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-014",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who is the villain in The Wrong Trousers?",
+        "options":  [
+                        "A penguin named Feathers McGraw",
+                        "A robot named Preston",
+                        "A fox named Victor",
+                        "A rabbit named Hutch"
+                    ],
+        "answer":  0,
+        "explanation":  "Feathers McGraw lodges with Wallace, and wants to steal a diamond using the techno-trousers.",
+        "source":  "https://wikipedia.com/wiki/The_Wrong_Trousers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which US state is the fictional town of Dillon in Friday Night Lights?",
+        "options":  [
+                        "Texas",
+                        "Ohio",
+                        "Georgia",
+                        "Oklahoma"
+                    ],
+        "answer":  0,
+        "explanation":  "The series was inspired by the book about high school football in Odessa, Texas.",
+        "source":  "https://en.wikipedia.com/wiki/Friday_Night_Lights_(TV_show)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who plays Coach Eric Taylor in Friday Night Lights?",
+        "options":  [
+                        "Kyle Chandler",
+                        "Bryan Cranston",
+                        "Jon Hamm",
+                        "Josh Brolin"
+                    ],
+        "answer":  0,
+        "explanation":  "Chandler won the Emmy for Lead Actor in a Drama in 2011.",
+        "source":  "https://emmys.com/shows/friday-night-lights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "In which Tokyo district is the diner in Midnight Diner located?",
+        "options":  [
+                        "Shinjuku",
+                        "Shibuya",
+                        "Ginza",
+                        "Asakusa"
+                    ],
+        "answer":  0,
+        "explanation":  "The diner has twelve seats and is open from midnight to seven in the morning.",
+        "source":  "https://www.Wikipedia.org/wiki/Midnight_Diner_(Japanese_TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "What is the one item on the menu at the diner in Midnight Diner?",
+        "options":  [
+                        "Pork miso soup",
+                        "Ramen",
+                        "Sushi",
+                        "Curry rice"
+                    ],
+        "answer":  0,
+        "explanation":  "Master serves pork miso soup, and will cook anything else if he has the ingredients.",
+        "source":  "https://wikiwand.com/en/articles/Midnight_Diner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What is the name of the underwater city in BioShock?",
+        "options":  [
+                        "Rapture",
+                        "Atlantis",
+                        "Columbia",
+                        "Arcadia"
+                    ],
+        "answer":  0,
+        "explanation":  "Rapture was built by Andrew Ryan as a city free from government and religion.",
+        "source":  "https://wikipedia.com/wiki/Andrew_Ryan_(BioShock)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which writer\u0027s philosophy is BioShock widely seen as a critique of?",
+        "options":  [
+                        "Ayn Rand",
+                        "Karl Marx",
+                        "Friedrich Nietzsche",
+                        "Thomas Hobbes"
+                    ],
+        "answer":  0,
+        "explanation":  "Andrew Ryan\u0027s name is a partial anagram of Ayn Rand, and the game examines Objectivism.",
+        "source":  "https://giantbomb.com/wiki/Characters/Andrew_Ryan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which artist\u0027s drawings of impossible architecture inspired Monument Valley?",
+        "options":  [
+                        "M. C. Escher",
+                        "Salvador Dali",
+                        "Piet Mondrian",
+                        "Rene Magritte"
+                    ],
+        "answer":  0,
+        "explanation":  "The game\u0027s description cites M. C. Escher, Japanese prints and minimalist 3D design.",
+        "source":  "https://en.wikipedia.com/wiki/Monument_Valley_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is the name of the main character in Monument Valley?",
+        "options":  [
+                        "Ida",
+                        "Ada",
+                        "Iris",
+                        "Mira"
+                    ],
+        "answer":  0,
+        "explanation":  "Ida is a silent princess who walks through optical-illusion architecture.",
+        "source":  "https://apps.apple.com/app/id728293409",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Under what pen name did Emily BrontÃ« publish Wuthering Heights?",
+        "options":  [
+                        "Ellis Bell",
+                        "Currer Bell",
+                        "Acton Bell",
+                        "George Eliot"
+                    ],
+        "answer":  0,
+        "explanation":  "Emily, Charlotte and Anne used the names Ellis, Currer and Acton Bell.",
+        "source":  "https://gutenberg.org/cache/epub/771/pg771-images.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
+    },
+    {
+        "id":  "e23-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who tells most of the story of Wuthering Heights to Mr Lockwood?",
+        "options":  [
+                        "Nelly Dean",
+                        "Isabella Linton",
+                        "Joseph",
+                        "Hindley Earnshaw"
+                    ],
+        "answer":  0,
+        "explanation":  "Nelly, the housekeeper at Thrushcross Grange, narrates the family history.",
+        "source":  "https://Www.wikipedia.org/wiki/Wuthering_Heights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  23
     }
 ]

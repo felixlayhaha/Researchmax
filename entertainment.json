@@ -3703,5 +3703,185 @@
         "start":  "Play the whole album in order without skipping, and save the title track for the end.",
         "together":  "Each choose a favourite song, and explain what it makes you feel.",
         "ask":  "Which song do you think will still be played in a hundred years?"
+    },
+    {
+        "id":  "ent-pick-244",
+        "theme":  "e1",
+        "title":  "Amadeus",
+        "hook":  "A court composer\u0027s envy of a young genius, told through the music of Mozart in a film that won eight Oscars.",
+        "medium":  "Film · USA · 1984",
+        "body":  [
+                     "Amadeus, directed by Miloš Forman, is based on the play by Peter Shaffer, which imagines the rivalry between Wolfgang Amadeus Mozart and Antonio Salieri, a respected composer at the Viennese court. The story is told by an old Salieri, who confesses that he was driven to jealousy by the sight of a vulgar, giggling young man to whom God had given the music that Salieri himself longed to write. Tom Hulce plays Mozart, and F. Murray Abraham plays Salieri.",
+                     "The film won eight Academy Awards, including Best Picture, Best Director, Best Adapted Screenplay and Best Actor for Abraham. It should be said that it is a drama and not a documentary. There is little evidence that Salieri murdered Mozart, or that the two were bitter enemies, and the rumour of poisoning is an old legend that the film uses for effect. The real Salieri was a significant musician and teacher, and his reputation has suffered unfairly from the story.",
+                     "What makes it a joy is the music. Scenes from Mozart\u0027s operas are staged with great care, and the Requiem, which was unfinished when he died, is shown in the closing scenes. Even if you do not know classical music, you will recognise much of it. The costumes, sets and locations in Prague give a vivid picture of the eighteenth century. It is long, and the director\u0027s cut is longer, but it moves quickly."
+                 ],
+        "start":  "Listen to the opening of Mozart\u0027s Symphony No. 25 in G minor, which you will hear in the first minutes.",
+        "together":  "After watching, pick one piece of Mozart\u0027s music from the film and listen to it again with your eyes closed.",
+        "ask":  "Is it harder to have a gift and see it wasted, or to see someone else have the gift you want?"
+    },
+    {
+        "id":  "ent-pick-245",
+        "theme":  "e2",
+        "title":  "The Leopard",
+        "hook":  "An aristocratic prince watches his world dissolve in nineteenth-century Sicily, in a film that ends with one of the longest and loveliest ball scenes ever shot.",
+        "medium":  "Film · Italy · 1963",
+        "body":  [
+                     "The Leopard, in Italian Il Gattopardo, was directed by Luchino Visconti and based on the novel by Giuseppe Tomasi di Lampedusa. It is set in Sicily in the 1860s, during the Risorgimento, when Garibaldi\u0027s forces brought about the unification of Italy. Burt Lancaster plays Don Fabrizio, the Prince of Salina, a thoughtful nobleman who sees that the old order is passing, and that his family must adapt in order to survive. Alain Delon plays his nephew Tancredi, and Claudia Cardinale plays Angelica, the daughter of a rich new landowner.",
+                     "The film won the Palme d\u0027Or at the Cannes Film Festival in 1963. It is known for its sumptuous costumes and sets, and for the long final sequence, a ball at a palace, in which the prince dances with Angelica, and then walks home alone through the dawn streets. Reports mention that the version shown at Cannes was longer than the one Visconti preferred, and several versions exist, so check which one you are watching.",
+                     "The famous line from the story is that if we want things to stay as they are, things will have to change. It is a story about power, class and ageing, and about how change can come from those who wish to keep their privileges. It is slow, and rewards viewers who like to take in the atmosphere."
+                 ],
+        "start":  "Read the first page of the novel online, or look up photos of the palace in Palermo where the ball was filmed.",
+        "together":  "Talk about which things in your own lives you would keep the same, and which you would let change.",
+        "ask":  "Is it wiser to hold on to the old world, or to change in order to keep what matters?"
+    },
+    {
+        "id":  "ent-pick-246",
+        "theme":  "e3",
+        "title":  "Ran",
+        "hook":  "Kurosawa\u0027s late masterpiece moves King Lear to feudal Japan, with armies in glowing colours and a king who loses everything.",
+        "medium":  "Film · Japan · 1985",
+        "body":  [
+                     "Ran, which means chaos in Japanese, was directed by Akira Kurosawa when he was in his seventies. It is based on Shakespeare\u0027s King Lear, with some elements taken from the legends of the sixteenth-century warlord Mōri Motonari, who is said to have taught his sons the lesson of the three arrows, which are strong when together. Tatsuya Nakadai plays Lord Hidetora, who divides his lands among his three sons, and then discovers that the gift sets them against each other and against him.",
+                     "The film is famous for its visuals. The armies wear bright coloured armour, in yellow, red and blue, which stand out against green hills and grey skies. The costume designer, Emi Wada, won an Oscar for her work, and Kurosawa received his only nomination for Best Director. One of the most remarkable scenes is a battle in which the music takes over from the sound of the fighting, so that the carnage is seen in near silence.",
+                     "It is a bleak film, which speaks of the cruelty of power and the blindness of old age, and its battles are violent. But it is also very beautiful, and the story, if you know King Lear, is a delight to see transformed. It runs for about two and a half hours, and it is best seen on a large screen if you can."
+                 ],
+        "start":  "Read a short summary of King Lear before watching, and look for the differences.",
+        "together":  "Choose which of the three sons you think had the best claim, and defend your choice.",
+        "ask":  "What would you give up in order to be able to retire in peace?"
+    },
+    {
+        "id":  "ent-pick-247",
+        "theme":  "e4",
+        "title":  "The Great Indian Kitchen",
+        "hook":  "A newlywed woman spends her days in the kitchen, in a quiet film that turned a household routine into a national conversation.",
+        "medium":  "Film · India (Malayalam) · 2021",
+        "body":  [
+                     "The Great Indian Kitchen is a Malayalam-language film written and directed by Jeo Baby, with Nimisha Sajayan and Suraj Venjaramoodu in the leading roles. A young woman, newly married, moves into her husband\u0027s family home in Kerala, and takes on the cooking and cleaning, as is expected. The film shows, in repeated scenes, the making of meals, the washing-up and the blocked kitchen sink, and the small ways in which the woman\u0027s work is taken for granted.",
+                     "It was made quickly and with a small budget, in a few weeks in 2020, and it first appeared on a small streaming platform, before becoming available more widely. Critics praised it, and it won the Kerala State Film Award for Best Film. Remakes have been made in other languages, including a Tamil version in 2023. The film is quiet, and it shows rather than tells, so its power builds as the routine repeats.",
+                     "It has no villain in the usual sense, and the characters are ordinary people, who act as they have been taught. That is part of what makes it uncomfortable and effective. You do not have to cook to watch it, but afterwards, you may look at your own household differently. It runs for about one hundred minutes."
+                 ],
+        "start":  "Watch it before a meal, and notice the food scenes with a fresh eye.",
+        "together":  "Afterwards, talk about who does which jobs at home, and whether it feels fair to both of you.",
+        "ask":  "Which household task do you think goes most unnoticed?"
+    },
+    {
+        "id":  "ent-pick-248",
+        "theme":  "e5",
+        "title":  "The Salesman",
+        "hook":  "An Iranian couple rehearsing Death of a Salesman are drawn into a story of revenge, in a film by the director of A Separation.",
+        "medium":  "Film · Iran · 2016",
+        "body":  [
+                     "The Salesman was written and directed by Asghar Farhadi. Emad and Rana, a married couple, are actors who are staging Arthur Miller\u0027s play Death of a Salesman in Tehran. When their building is damaged and they have to move, Rana is attacked in the new apartment by a stranger. Emad, who becomes obsessed with finding the man, begins to behave in ways that put his marriage and his own sense of decency at risk.",
+                     "At the Cannes Film Festival in 2016, the film won Best Screenplay for Farhadi and Best Actor for Shahab Hosseini. It won the Oscar for Best Foreign Language Film in 2017, the second for Farhadi, after A Separation in 2012. He did not attend the ceremony, in protest at the travel restrictions announced by the United States government, which affected Iranians, and a statement was read for him. The film is also notable for the way it echoes Miller\u0027s play, in which a man\u0027s pride is his ruin.",
+                     "Farhadi\u0027s films often ask what you would do in a situation in which there is no simple right answer, and The Salesman does so with tension and care. It is a slow-building drama, and its last scenes are hard to forget. It runs for about two hours."
+                 ],
+        "start":  "Read a short summary of Death of a Salesman first, so that you can notice the echoes.",
+        "together":  "Pause near the end, and each say what you think Emad should do.",
+        "ask":  "When does the desire for justice turn into something else?"
+    },
+    {
+        "id":  "ent-pick-249",
+        "theme":  "e6",
+        "title":  "The Official Story",
+        "hook":  "A comfortable teacher in Buenos Aires begins to ask where her adopted daughter came from, in the first Latin American film to win the Oscar for Best Foreign Language Film.",
+        "medium":  "Film · Argentina · 1985",
+        "body":  [
+                     "The Official Story, in Spanish La historia oficial, was directed by Luis Puenzo, and made in Argentina in 1983 and 1984, immediately after the end of military rule. Norma Aleandro plays Alicia, a history teacher, who lives a comfortable life with her husband and adopted daughter. As she hears stories from her students, and from an old friend who has returned from exile, she begins to ask uncomfortable questions about what her country has been hiding, and about her own family.",
+                     "The film is set against the background of the dictatorship that ruled Argentina from 1976 to 1983, during which thousands of people were made to disappear. The story touches on the cases of children born to women who were held in detention, and given to other families, though the film leaves its answers to be pieced together, so check a reliable history if you want the details. It won the Oscar for Best Foreign Language Film in 1986, and Aleandro was awarded Best Actress at Cannes, a prize she shared.",
+                     "It is a serious film, but also a very human one, and the central performance is quietly powerful. It shows how it is possible to live in a country for years without wanting to know what is happening, and how knowing changes everything. Its running time is about two hours."
+                 ],
+        "start":  "Read a short note about Argentina\u0027s military government and the Mothers of the Plaza de Mayo before you watch.",
+        "together":  "Discuss how you would react if you discovered that something you loved was built on a hidden wrong.",
+        "ask":  "How much do we owe it to ourselves to find out the truth, if it might break our lives?"
+    },
+    {
+        "id":  "ent-pick-250",
+        "theme":  "e11",
+        "title":  "Wallace and Gromit: The Wrong Trousers",
+        "hook":  "A cheese-loving inventor, his silent dog and a sinister penguin star in a half-hour clay animation that is among the best loved in Britain.",
+        "medium":  "Short film · UK · 1993",
+        "body":  [
+                     "The Wrong Trousers is the second film about Wallace and Gromit, made by Nick Park at Aardman Animations in Bristol. Wallace is a cheerful, cheese-loving inventor, and Gromit is his dog, who communicates through his eyebrows. To make money, Wallace takes in a lodger, a penguin named Feathers McGraw, who has an interest in the techno-trousers that Wallace has invented. Gromit realises that the new lodger is not what he seems.",
+                     "The film is made using stop-motion, in which clay models are moved a tiny amount for each frame. It took over a year to complete, with around twenty-four frames for each second of film, so it is a work of immense patience. It won the Oscar for Best Animated Short Film in 1994, according to most sources, and it is often placed among the best animated films of all time. The chase on a model railway, which is laid just ahead of the train as it moves, is famous.",
+                     "It is gentle and funny, and suitable for a wide audience. Watch for the details in the backgrounds, the jokes in the titles of the books on the shelves, and the way the characters show emotion without words. It takes less than half an hour, so you can easily watch the other short films in the series too."
+                 ],
+        "start":  "Pay attention to Gromit\u0027s face, and see how much he says without speaking.",
+        "together":  "Try to make a short stop-motion clip with a phone and some household objects.",
+        "ask":  "Which of your household objects would make the best villain?"
+    },
+    {
+        "id":  "ent-pick-251",
+        "theme":  "e9",
+        "title":  "Friday Night Lights",
+        "hook":  "A high school football team in a small Texas town, and a series that is really about families, hope and the people who hold a community together.",
+        "medium":  "TV series · USA · 2006 to 2011",
+        "body":  [
+                     "Friday Night Lights was developed for television by Peter Berg, from a book by H. G. Bissinger, about high school football in Odessa, Texas, which was also made into a film. The series is set in a fictional town, Dillon, where the local team is the centre of life. Kyle Chandler plays Coach Eric Taylor, and Connie Britton plays his wife, Tami, the school\u0027s guidance counsellor, and later its principal, and the pair are often described as one of the best marriages on television.",
+                     "Although the games are exciting, the show is mainly about the people around them: the quarterback, the injured player, the teenagers who feel stuck in the town, and the adults who try to help. It was filmed in a handheld, documentary style, with a lot of improvised dialogue, which gives it a natural feel. It ran for five seasons, was always at risk of cancellation because of low ratings, and had many fans among critics. Chandler won an Emmy for Lead Actor in 2011, and the writer Jason Katims won one for writing.",
+                     "You do not need to like sport to enjoy it, any more than you need to like fishing to enjoy a good fishing story. The first season is the strongest and most self-contained, and a good place to start. It is warm without being sentimental, and its message of looking after each other is one that it keeps on repeating."
+                 ],
+        "start":  "Begin with the pilot episode, and decide if you want to watch more by the end.",
+        "together":  "After an episode, each say which character you would most like as a neighbour.",
+        "ask":  "What is the thing in your town that everyone gathers around?"
+    },
+    {
+        "id":  "ent-pick-252",
+        "theme":  "e10",
+        "title":  "Midnight Diner: Tokyo Stories",
+        "hook":  "A tiny restaurant in Tokyo opens at midnight, and the owner cooks whatever you ask, while the customers tell their stories.",
+        "medium":  "TV series · Japan · 2009 onward",
+        "body":  [
+                     "Midnight Diner, in Japanese Shinya Shokudō, is based on the manga by Yarō Abe, which began in 2006. It is set in a small diner in the Shinjuku district of Tokyo, which is open from midnight until seven in the morning. The owner, known as Master, is played by Kaoru Kobayashi. The menu has only one item, pork miso soup, but he will cook anything for which he has the ingredients, if a customer asks.",
+                     "Each episode of about twenty minutes centres on a dish and a customer, such as a plain rice ball, a plate of sausages made to look like octopus, or a bowl of curry. The visitors include office workers, strippers, gangsters, lonely people and old friends, and their stories are small, touching and sometimes sad. The Japanese series began in 2009, and from 2016, new seasons were made with Netflix, as Midnight Diner: Tokyo Stories, and there is also a film.",
+                     "The show is a comfort, with a slow pace, the sound of food being prepared, and the sense of a refuge from the city. It will probably make you hungry. It is also a good way to learn about Japanese home cooking, since the episodes often end with a short description of the dish."
+                 ],
+        "start":  "Watch one episode after dinner, and see if you want to cook one of the dishes.",
+        "together":  "Choose one dish from an episode, and make it together at the weekend.",
+        "ask":  "What dish would you ask the Master to make for you at midnight?"
+    },
+    {
+        "id":  "ent-pick-253",
+        "theme":  "e12",
+        "title":  "BioShock",
+        "hook":  "An underwater city built on the belief that everyone should be free of all rules, which has gone terribly wrong.",
+        "medium":  "Video game · USA · 2007",
+        "body":  [
+                     "BioShock was created by Irrational Games, with Ken Levine as the creative director, and was released in 2007. You play a plane crash survivor who finds himself in Rapture, an art deco city on the floor of the Atlantic, built in the 1940s by the industrialist Andrew Ryan, as a place free from government and religion. By the time you arrive, in 1960, the city has fallen apart, with citizens driven mad by their experiments with genetic modifications.",
+                     "The game is widely seen as a critique of the philosophy of Objectivism, associated with the writer Ayn Rand, whose ideas inspired the founding of Rapture. The name Andrew Ryan is a partial anagram of Ayn Rand. Levine has said that he was interested in showing how such a society might fail, though readers disagree over how far the game is a criticism or simply a use of the ideas as a setting. At the centre of the story is a twist about choice and free will that is best discovered by playing.",
+                     "It is a first-person shooter, but its setting and storytelling are what set it apart, from the audio diaries scattered about the ruins, to the eerie sound of old songs. It is violent and has a horror atmosphere, so it is not for everyone. You can play the story at a gentle pace, and it can be finished in about ten to fifteen hours."
+                 ],
+        "start":  "Stop and listen to the recordings that you find, since they tell the story of the city.",
+        "together":  "One of you plays and the other reads the clues aloud, and then you swap.",
+        "ask":  "If you could build a city on any principle, what would its one rule be?"
+    },
+    {
+        "id":  "ent-pick-254",
+        "theme":  "e14",
+        "title":  "Monument Valley",
+        "hook":  "A silent princess walks through impossible buildings that you reshape with a finger, in a mobile game that feels like an Escher drawing come to life.",
+        "medium":  "Mobile game · UK · 2014",
+        "body":  [
+                     "Monument Valley was made by ustwo games, a studio in London, and was released in 2014 for tablets and phones. You guide a small princess named Ida through a series of architectural puzzles, by turning, sliding and rotating parts of the buildings. The key idea is that the structures obey the rules of optical illusion, like the impossible staircases in the drawings of M. C. Escher, so that two paths which do not meet in three dimensions can be connected when you look at them from the right angle.",
+                     "The game was a critical success. It was Apple\u0027s iPad Game of the Year for 2014 and won an Apple Design Award. It is short, about two hours, and its pastel colours, gentle music and minimal story make it a calm experience. A sequel, Monument Valley 2, followed in 2017, and the game later came to other platforms. Some reviewers have said that it is more of an interactive artwork than a puzzle game, since its puzzles are not very difficult.",
+                     "This makes it a good game to play together, since you can pass the device back and forth, or watch over each other\u0027s shoulders and suggest ideas. It is not about winning, but about enjoying a series of surprises, and the pleasure of seeing a puzzle come together."
+                 ],
+        "start":  "Play with headphones on, since the sound design is part of the experience.",
+        "together":  "Take turns on each level, and see if you can solve it before the other one.",
+        "ask":  "Which optical illusion do you find the most puzzling?"
+    },
+    {
+        "id":  "ent-pick-255",
+        "theme":  "e15",
+        "title":  "Wuthering Heights",
+        "hook":  "A stormy tale of love and revenge on the Yorkshire moors, written by a young woman who published under a man\u0027s name.",
+        "medium":  "Novel · UK · 1847",
+        "body":  [
+                     "Wuthering Heights is the only novel of Emily Brontë, who published it in 1847 under the pen name Ellis Bell. Her sisters Charlotte and Anne also used male-sounding pseudonyms, Currer and Acton Bell, to avoid the prejudices of the time. The novel was printed in a set with Anne\u0027s Agnes Grey. It is set on the Yorkshire moors, and tells the story of two houses, Wuthering Heights and Thrushcross Grange, and of the destructive passion between Catherine Earnshaw and Heathcliff, a foundling raised by her father.",
+                     "The story is told in an unusual way, by a stranger, Mr Lockwood, who rents the Grange, and then hears the history from the housekeeper, Nelly Dean. Readers have long debated how far Nelly can be trusted. The book was met with mixed reviews when it appeared, and some readers found it brutal and confusing, but it is now regarded as one of the greatest novels in English. Emily died in 1848, a year after its publication, aged thirty.",
+                     "It is not a conventional romance, and there is cruelty in it, as well as great poetry. Heathcliff is difficult to like, but impossible to forget. Read it with the moors in mind, since the weather and landscape are part of the story. It is not long, and it is available free in many editions."
+                 ],
+        "start":  "Read the first chapter, in which Lockwood visits Heathcliff, and see whether it hooks you.",
+        "together":  "Read a chapter aloud to each other on a stormy evening.",
+        "ask":  "Is Heathcliff a victim, a villain, or both?"
     }
 ]
