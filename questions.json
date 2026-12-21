@@ -15236,5 +15236,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  18
+    },
+    {
+        "id":  "k19-001",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Matsuo Basho wrote an account of his 1689 journey on foot through northern Honshu. By what title is it known in English?",
+        "options":  [
+                        "The Pillow Book",
+                        "The Narrow Road to the Deep North",
+                        "Essays in Idleness",
+                        "The Tale of Genji"
+                    ],
+        "answer":  1,
+        "explanation":  "Oku no Hosomichi, usually translated as The Narrow Road to the Deep North, mixes prose and poems. He travelled with his disciple Sora and spent years revising the text.",
+        "source":  "https://www.poetryfoundation.org/poets/basho",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-002",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Matsuo Basho, the master of the haiku, lived during which period of Japanese history?",
+        "options":  [
+                        "Heian period",
+                        "Edo period",
+                        "Meiji period",
+                        "Muromachi period"
+                    ],
+        "answer":  1,
+        "explanation":  "Basho lived from 1644 to 1694, in the Edo period, when the city of Edo, now Tokyo, was the seat of the shogunate.",
+        "source":  "https://www.poetryfoundation.org/poets/basho",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-003",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which Claude Monet painting gave the Impressionists their name, after a critic mocked it in 1874?",
+        "options":  [
+                        "Water Lilies",
+                        "Luncheon of the Boating Party",
+                        "Impression, Sunrise",
+                        "The Starry Night"
+                    ],
+        "answer":  2,
+        "explanation":  "Louis Leroy, writing in Le Charivari, used the title Impression, Sunrise to coin the insulting term impressionists. The painters later adopted the name themselves.",
+        "source":  "https://www.nga.gov/stories/articles/1874-birth-impressionism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-004",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Where was the first Impressionist exhibition held in April 1874?",
+        "options":  [
+                        "In the official Salon building",
+                        "In the Louvre",
+                        "In the former studio of the photographer Nadar",
+                        "In a Montmartre cabaret"
+                    ],
+        "answer":  2,
+        "explanation":  "The independent show, with no jury and no prizes, took place at 35 Boulevard des Capucines, in the former studio of Nadar.",
+        "source":  "https://www.nga.gov/stories/articles/1874-birth-impressionism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-005",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which New Orleans cornetist, active from about 1895 to 1906, is often called the first great figure of jazz?",
+        "options":  [
+                        "Louis Armstrong",
+                        "Buddy Bolden",
+                        "Jelly Roll Morton",
+                        "Miles Davis"
+                    ],
+        "answer":  1,
+        "explanation":  "Buddy Bolden led a band that mixed ragtime, blues and spirituals. He left no known recordings, so his fame rests on the memories of others.",
+        "source":  "https://www.nps.gov/jazz/learn/historyculture/bolden.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-006",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which group made the first jazz recordings, in New York in 1917?",
+        "options":  [
+                        "King Oliver\u0027s Creole Jazz Band",
+                        "Duke Ellington\u0027s Orchestra",
+                        "Louis Armstrong\u0027s Hot Five",
+                        "The Original Dixieland Jass Band"
+                    ],
+        "answer":  3,
+        "explanation":  "The Original Dixieland Jass Band, a group of white musicians from New Orleans, made the first commercial jazz records in 1917.",
+        "source":  "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-007",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What was the name of the camera tube developed by Philo Farnsworth for all-electronic television?",
+        "options":  [
+                        "Iconoscope",
+                        "Image dissector",
+                        "Kinescope",
+                        "Nipkow disc"
+                    ],
+        "answer":  1,
+        "explanation":  "Farnsworth filed a patent in January 1927 for the image dissector, and in 1934 the US Patent Office awarded him priority for it over RCA.",
+        "source":  "https://www.history.com/news/who-invented-television",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-008",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "John Logie Baird demonstrated television in London in the 1920s. What kind of system did he use?",
+        "options":  [
+                        "A mechanical system with a spinning disc",
+                        "An all-electronic cathode-ray system",
+                        "A laser scanning system",
+                        "A system using magnetic tape"
+                    ],
+        "answer":  0,
+        "explanation":  "Baird used a mechanical scanning disc, an idea descended from Paul Nipkow\u0027s 1884 patent. Electronic systems eventually replaced it.",
+        "source":  "https://www.history.com/news/who-invented-television",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-009",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "The English word beef comes from which source?",
+        "options":  [
+                        "Old Norse",
+                        "Latin directly",
+                        "Old English",
+                        "Anglo-French"
+                    ],
+        "answer":  3,
+        "explanation":  "Beef came from Anglo-French boeuf after the Norman Conquest, while the animal name cow is much older, from Old English.",
+        "source":  "https://www.merriam-webster.com/wordplay/norman-conquest-new-english-words",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-010",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which of these words for an animal, or its meat, comes from Old English rather than French?",
+        "options":  [
+                        "Pork",
+                        "Mutton",
+                        "Veal",
+                        "Sheep"
+                    ],
+        "answer":  3,
+        "explanation":  "Sheep is an old English word, while pork, mutton and veal came from French words for the meat.",
+        "source":  "https://www.merriam-webster.com/wordplay/norman-conquest-new-english-words",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-011",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Where was the Football Association founded, on 26 October 1863?",
+        "options":  [
+                        "Rugby School",
+                        "Sheffield FC\u0027s clubhouse",
+                        "Cambridge University",
+                        "The Freemasons\u0027 Tavern in London"
+                    ],
+        "answer":  3,
+        "explanation":  "Representatives of London clubs and schools met at the Freemasons\u0027 Tavern in Great Queen Street to agree on one set of rules.",
+        "source":  "https://www.thefa.com/about-football-association/who-we-are/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-012",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which two practices, banned by the early Football Association, led some clubs to leave and later found the Rugby Football Union?",
+        "options":  [
+                        "Corner kicks and throw-ins",
+                        "Handling the ball and hacking",
+                        "Offside and penalty kicks",
+                        "Goalkeepers and floodlights"
+                    ],
+        "answer":  1,
+        "explanation":  "Clubs that wanted to keep carrying the ball and kicking opponents\u0027 shins withdrew, and the Rugby Football Union was formed in 1871.",
+        "source":  "https://www.thefa.com/about-football-association/who-we-are/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-013",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What is the name of the workers\u0027 town near the Giza pyramids that Mark Lehner and colleagues excavated?",
+        "options":  [
+                        "Deir el-Medina",
+                        "Heit el-Ghurab",
+                        "Amarna",
+                        "Karnak"
+                    ],
+        "answer":  1,
+        "explanation":  "Heit el-Ghurab, meaning the Wall of the Crow, held barracks, bakeries and breweries, and it suggests a fed and organised workforce rather than slaves.",
+        "source":  "https://www.pbs.org/wgbh/nova/article/lehner-giza",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-014",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "The Diary of Merer, found in 2013 at Wadi al-Jarf, records the transport of what for the Great Pyramid of Khufu?",
+        "options":  [
+                        "Gold",
+                        "Limestone blocks",
+                        "Cedar logs",
+                        "Grain"
+                    ],
+        "answer":  1,
+        "explanation":  "Merer led a team of about forty men who shipped limestone along the Nile to Giza. The papyri are among the oldest inscribed papyri found in Egypt.",
+        "source":  "https://www.pbs.org/wgbh/nova/article/lehner-giza",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-015",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Who coined the term Silk Road, in 1877?",
+        "options":  [
+                        "Marco Polo",
+                        "Zhang Qian",
+                        "Ferdinand von Richthofen",
+                        "Ibn Battuta"
+                    ],
+        "answer":  2,
+        "explanation":  "The German geographer Ferdinand von Richthofen called the routes the Seidenstrasse. Historians often prefer the plural, Silk Roads.",
+        "source":  "https://www.worldhistory.org/Silk_Road/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-016",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Emperor Wu of Han sent Zhang Qian west around 138 BCE to seek allies against which people?",
+        "options":  [
+                        "The Mongols",
+                        "The Xiongnu",
+                        "The Romans",
+                        "The Persians"
+                    ],
+        "answer":  1,
+        "explanation":  "The Xiongnu, a nomadic confederation, threatened China\u0027s northern frontier. Zhang Qian\u0027s reports opened contact with Central Asia.",
+        "source":  "https://www.worldhistory.org/Silk_Road/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-017",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "On which date in 1991 did Mikhail Gorbachev resign as president of the Soviet Union?",
+        "options":  [
+                        "8 December",
+                        "25 December",
+                        "26 December",
+                        "18 August"
+                    ],
+        "answer":  1,
+        "explanation":  "Gorbachev announced his resignation on 25 December 1991, and the Soviet flag was lowered over the Kremlin that evening. The Soviet of the Republics voted the Union out of existence the next day.",
+        "source":  "https://www.history.com/articles/fall-of-soviet-union",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-018",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which leader famously stood on a tank in Moscow to oppose the failed hardliners\u0027 coup of August 1991?",
+        "options":  [
+                        "Mikhail Gorbachev",
+                        "Boris Yeltsin",
+                        "Leonid Kravchuk",
+                        "Stanislav Shushkevich"
+                    ],
+        "answer":  1,
+        "explanation":  "Boris Yeltsin, president of the Russian republic, led public resistance, and the coup collapsed within three days.",
+        "source":  "https://www.history.com/articles/fall-of-soviet-union",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-019",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Who received the 2019 Nobel Prize in Physics, in part, for finding the first planet around a Sun-like star, 51 Pegasi b?",
+        "options":  [
+                        "Aleksander Wolszczan and Dale Frail",
+                        "Michel Mayor and Didier Queloz",
+                        "Geoffrey Marcy and Paul Butler",
+                        "William Borucki and Natalie Batalha"
+                    ],
+        "answer":  1,
+        "explanation":  "Mayor and Queloz announced 51 Pegasi b in 1995, using the ELODIE spectrograph in France. Wolszczan and Frail had earlier found planets around a pulsar.",
+        "source":  "https://physicstoday.aip.org/news/51-pegasus-b",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-020",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "How did Mayor and Queloz detect 51 Pegasi b?",
+        "options":  [
+                        "By watching it cross the face of its star",
+                        "By photographing it directly",
+                        "By measuring the wobble of its star\u0027s light",
+                        "By its radio signals"
+                    ],
+        "answer":  2,
+        "explanation":  "They measured tiny shifts in the starlight, due to the Doppler effect, as the planet\u0027s gravity tugged the star back and forth every four days or so.",
+        "source":  "https://physicstoday.aip.org/news/51-pegasus-b",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-021",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What was the result of the 2016 match in Seoul between AlphaGo and Lee Sedol?",
+        "options":  [
+                        "AlphaGo won 5-0",
+                        "AlphaGo won 4-1",
+                        "Lee Sedol won 3-2",
+                        "Lee Sedol won 4-1"
+                    ],
+        "answer":  1,
+        "explanation":  "Lee Sedol won the fourth game with his move 78, but AlphaGo took the series four games to one.",
+        "source":  "https://deepmind.google/research/alphago/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-022",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which European champion did AlphaGo beat 5-0 in October 2015?",
+        "options":  [
+                        "Lee Sedol",
+                        "Ke Jie",
+                        "Fan Hui",
+                        "Demis Hassabis"
+                    ],
+        "answer":  2,
+        "explanation":  "Fan Hui\u0027s defeat was the first time that a computer had beaten a professional Go player in a full match.",
+        "source":  "https://deepmind.google/research/alphago/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which part of Henry Molaison\u0027s brain was largely removed in 1953, leaving him unable to form new memories?",
+        "options":  [
+                        "The cerebellum",
+                        "The medial temporal lobes, including the hippocampus",
+                        "The frontal lobes",
+                        "The occipital lobe"
+                    ],
+        "answer":  1,
+        "explanation":  "William Scoville removed parts of both medial temporal lobes to treat his epilepsy. The result was severe anterograde amnesia.",
+        "source":  "https://news.mit.edu/2013/suzanne-corkin-permanent-present-tense-0514",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "k19-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "H.M. improved at a mirror-tracing task with practice, though he never remembered practising. What did this show?",
+        "options":  [
+                        "Memory is stored evenly in the brain",
+                        "There are different memory systems",
+                        "The hippocampus is not needed for any memory",
+                        "Practice makes no difference to amnesia"
+                    ],
+        "answer":  1,
+        "explanation":  "Skills and habits, called procedural memory, depend on different structures from memory for events and facts.",
+        "source":  "https://news.mit.edu/2013/suzanne-corkin-permanent-present-tense-0514",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-001",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed the 1979 film Stalker?",
+        "options":  [
+                        "Sergei Eisenstein",
+                        "Andrei Tarkovsky",
+                        "Elem Klimov",
+                        "Nikita Mikhalkov"
+                    ],
+        "answer":  1,
+        "explanation":  "Tarkovsky directed Stalker, with a screenplay by Arkady and Boris Strugatsky.",
+        "source":  "https://www.criterion.com/current/posts/4739-stalker-meaning-and-making",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-002",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Stalker is loosely based on which novel by the Strugatsky brothers?",
+        "options":  [
+                        "Hard to Be a God",
+                        "Roadside Picnic",
+                        "Solaris",
+                        "Monday Begins on Saturday"
+                    ],
+        "answer":  1,
+        "explanation":  "Roadside Picnic, published in 1972, imagines a Zone left behind after a visit. Solaris is a novel by Stanislaw Lem.",
+        "source":  "https://www.criterion.com/current/posts/4739-stalker-meaning-and-making",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-003",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "In which town does the weatherman in Groundhog Day get stuck in a time loop?",
+        "options":  [
+                        "Woodstock, Illinois",
+                        "Salem, Massachusetts",
+                        "Punxsutawney, Pennsylvania",
+                        "Green Bay, Wisconsin"
+                    ],
+        "answer":  2,
+        "explanation":  "Phil Connors is sent to cover the festival in Punxsutawney, Pennsylvania.",
+        "source":  "https://www.slashfilm.com/groundhog-day-long-phil-connors-stuck-time-loop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-004",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Groundhog Day, and stated that the loop lasted about ten years?",
+        "options":  [
+                        "Ivan Reitman",
+                        "Harold Ramis",
+                        "John Hughes",
+                        "Rob Reiner"
+                    ],
+        "answer":  1,
+        "explanation":  "Harold Ramis said that Phil was stuck for about ten years, though fans have estimated far longer.",
+        "source":  "https://www.slashfilm.com/groundhog-day-long-phil-connors-stuck-time-loop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Burning (2018) is loosely based on which short story by Haruki Murakami?",
+        "options":  [
+                        "Sleep",
+                        "Barn Burning",
+                        "Norwegian Wood",
+                        "The Second Bakery Attack"
+                    ],
+        "answer":  1,
+        "explanation":  "Lee Chang-dong adapted Barn Burning, moving the story to modern South Korea.",
+        "source":  "https://variety.com/2018/film/news/cannes-burning-fipresci-prize-1202816760",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which prize did Burning win at the 2018 Cannes Film Festival?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Grand Prix",
+                        "The FIPRESCI Prize",
+                        "The Jury Prize"
+                    ],
+        "answer":  2,
+        "explanation":  "The international critics\u0027 federation, FIPRESCI, gave the film its prize. It also became the first Korean film on the Oscar shortlist of nine.",
+        "source":  "https://variety.com/2018/film/news/cannes-burning-fipresci-prize-1202816760",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "In which language is Kumbalangi Nights (2019) made?",
+        "options":  [
+                        "Tamil",
+                        "Telugu",
+                        "Malayalam",
+                        "Kannada"
+                    ],
+        "answer":  2,
+        "explanation":  "It is a Malayalam-language film from Kerala, directed by Madhu C. Narayanan.",
+        "source":  "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Kumbalangi Nights is set in a fishing village near which Indian city?",
+        "options":  [
+                        "Chennai",
+                        "Kochi",
+                        "Mumbai",
+                        "Goa"
+                    ],
+        "answer":  1,
+        "explanation":  "Kumbalangi is an islet on the outskirts of Kochi, in Kerala.",
+        "source":  "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "What is the title character\u0027s job in Hany Abu-Assad\u0027s film Omar?",
+        "options":  [
+                        "Teacher",
+                        "Baker",
+                        "Taxi driver",
+                        "Fisherman"
+                    ],
+        "answer":  1,
+        "explanation":  "Omar is a baker in the West Bank who climbs the separation barrier to meet his girlfriend, Nadia.",
+        "source":  "https://en.wikipedia.org/wiki/Omar_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which director of Omar had earlier been nominated for an Oscar for Paradise Now?",
+        "options":  [
+                        "Elia Suleiman",
+                        "Hany Abu-Assad",
+                        "Asghar Farhadi",
+                        "Nadine Labaki"
+                    ],
+        "answer":  1,
+        "explanation":  "Hany Abu-Assad was nominated for Paradise Now, and then again for Omar, in the Best Foreign Language Film category.",
+        "source":  "https://en.wikipedia.org/wiki/Omar_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "How many separate stories make up the Argentine anthology film Wild Tales?",
+        "options":  [
+                        "Three",
+                        "Four",
+                        "Six",
+                        "Eight"
+                    ],
+        "answer":  2,
+        "explanation":  "Wild Tales, by Damian Szifron, is made up of six stories about people pushed to the limit.",
+        "source":  "https://en.wikipedia.org/wiki/Wild_Tales_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "The Spanish company El Deseo co-produced Wild Tales. Which famous director founded it with his brother Agustin?",
+        "options":  [
+                        "Guillermo del Toro",
+                        "Pedro Almodovar",
+                        "Alejandro Amenabar",
+                        "Luis Bunuel"
+                    ],
+        "answer":  1,
+        "explanation":  "Pedro Almodovar and Agustin Almodovar run El Deseo.",
+        "source":  "https://en.wikipedia.org/wiki/Wild_Tales_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Who wrote and directed Hunt for the Wilderpeople (2016)?",
+        "options":  [
+                        "Peter Jackson",
+                        "Jane Campion",
+                        "Taika Waititi",
+                        "Andrew Niccol"
+                    ],
+        "answer":  2,
+        "explanation":  "Waititi adapted the book Wild Pork and Watercress, by Barry Crump.",
+        "source":  "https://en.wikipedia.org/wiki/Hunt_for_the_Wilderpeople",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Hunt for the Wilderpeople is based on which New Zealand novel?",
+        "options":  [
+                        "The Bone People",
+                        "Wild Pork and Watercress",
+                        "Once Were Warriors",
+                        "Man Alone"
+                    ],
+        "answer":  1,
+        "explanation":  "Barry Crump\u0027s novel Wild Pork and Watercress was published in 1986.",
+        "source":  "https://en.wikipedia.org/wiki/Hunt_for_the_Wilderpeople",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created the TV drama The West Wing?",
+        "options":  [
+                        "David Simon",
+                        "Aaron Sorkin",
+                        "Vince Gilligan",
+                        "Shonda Rhimes"
+                    ],
+        "answer":  1,
+        "explanation":  "Aaron Sorkin created the show, which ran on NBC from 1999 to 2006.",
+        "source":  "https://www.npr.org/2020/11/16/935428959/were-walking-and-talking-about-the-west-wing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "The West Wing popularised which filming technique, in which characters talk while moving through corridors?",
+        "options":  [
+                        "The whip pan",
+                        "The dolly zoom",
+                        "The Dutch angle",
+                        "The walk and talk"
+                    ],
+        "answer":  3,
+        "explanation":  "Director Thomas Schlamme filmed long takes of characters talking as they walked, and the term walk and talk became associated with the show.",
+        "source":  "https://www.npr.org/2020/11/16/935428959/were-walking-and-talking-about-the-west-wing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Reply 1988 is set in the year that Seoul hosted which event?",
+        "options":  [
+                        "The World Cup",
+                        "The Summer Olympic Games",
+                        "The Asian Games",
+                        "A World Expo"
+                    ],
+        "answer":  1,
+        "explanation":  "The drama is set in 1988, the year of the Seoul Olympics, in a close-knit neighbourhood in the north of the city.",
+        "source":  "https://www.wikiwand.com/en/Reply_1988",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "In which neighbourhood of Seoul is Reply 1988 set?",
+        "options":  [
+                        "Gangnam",
+                        "Itaewon",
+                        "Ssangmun-dong",
+                        "Myeongdong"
+                    ],
+        "answer":  2,
+        "explanation":  "Five childhood friends and their families live in Ssangmun-dong, in the Dobong district.",
+        "source":  "https://www.wikiwand.com/en/Reply_1988",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who created Tetris in 1984?",
+        "options":  [
+                        "Henk Rogers",
+                        "Alexey Pajitnov",
+                        "Shigeru Miyamoto",
+                        "Gunpei Yokoi"
+                    ],
+        "answer":  1,
+        "explanation":  "Alexey Pajitnov made the game while working at the Soviet Academy of Sciences in Moscow.",
+        "source":  "https://www.history.co.uk/articles/the-history-of-tetris",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which console came bundled with Tetris in North America and Europe in 1989?",
+        "options":  [
+                        "Nintendo Entertainment System",
+                        "Sega Genesis",
+                        "Game Boy",
+                        "Atari 2600"
+                    ],
+        "answer":  2,
+        "explanation":  "The Game Boy launched with Tetris, which helped the handheld to become a huge success.",
+        "source":  "https://www.history.co.uk/articles/the-history-of-tetris",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-021",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Animal Crossing: New Horizons launched on the Nintendo Switch in which month and year?",
+        "options":  [
+                        "November 2019",
+                        "March 2020",
+                        "September 2020",
+                        "June 2018"
+                    ],
+        "answer":  1,
+        "explanation":  "It launched on 20 March 2020, as lockdowns began, and became one of the biggest digital launches on a console.",
+        "source":  "https://www.nintendolife.com/news/2020/04/animal_crossing_new_horizons_sold_more_digital_units_in_a_single_month_than_any_console_game_in_history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-022",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which character in Animal Crossing: New Horizons offers loans for your house?",
+        "options":  [
+                        "Isabelle",
+                        "K.K. Slider",
+                        "Tom Nook",
+                        "Blathers"
+                    ],
+        "answer":  2,
+        "explanation":  "Tom Nook, a raccoon dog, runs the island\u0027s shop and gives players loans for home upgrades.",
+        "source":  "https://www.nintendolife.com/news/2020/04/animal_crossing_new_horizons_sold_more_digital_units_in_a_single_month_than_any_console_game_in_history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who narrates The Great Gatsby?",
+        "options":  [
+                        "Nick Carraway",
+                        "Jay Gatsby",
+                        "Tom Buchanan",
+                        "Meyer Wolfsheim"
+                    ],
+        "answer":  0,
+        "explanation":  "Nick Carraway, a young man from the Midwest, tells the story, as Gatsby\u0027s neighbour on Long Island.",
+        "source":  "https://www.npr.org/2021/01/02/952737126/opinion-the-great-gatsby-enters-public-domain-but-it-already-entered-our-hearts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
+    },
+    {
+        "id":  "e19-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which year did The Great Gatsby enter the US public domain?",
+        "options":  [
+                        "2011",
+                        "2021",
+                        "2005",
+                        "2018"
+                    ],
+        "answer":  1,
+        "explanation":  "Works published in 1925 entered the public domain in the United States on 1 January 2021.",
+        "source":  "https://www.npr.org/2021/01/02/952737126/opinion-the-great-gatsby-enters-public-domain-but-it-already-entered-our-hearts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  19
     }
 ]

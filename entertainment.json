@@ -2983,5 +2983,185 @@
         "start":  "Play the first song loudly, then listen to the rest in order.",
         "together":  "Choose your favourite line from the lyrics, and read it aloud to each other.",
         "ask":  "Why do artists risk upsetting their fans by changing their style?"
+    },
+    {
+        "id":  "ent-pick-196",
+        "theme":  "e2",
+        "title":  "Stalker",
+        "hook":  "A guide leads two men into a forbidden Zone, to a room said to grant your deepest wish, and the film asks what you would actually wish for.",
+        "medium":  "Film · USSR · 1979",
+        "body":  [
+                     "Stalker was directed by Andrei Tarkovsky, with a screenplay by Arkady and Boris Strugatsky, based loosely on their novel Roadside Picnic. A guide, called the Stalker, leads a Writer and a Professor into the Zone, a forbidden area where the rules of nature seem to have changed, in search of a room that is said to make a person\u0027s deepest wishes come true. Alexander Kaidanovsky plays the Stalker.",
+                     "The film is slow and hypnotic, with long takes and a few lines of dialogue, and it is more about faith, doubt and desire than about science fiction. The production was famously difficult. The first version of the film was reportedly shot on film stock that turned out to be unusable, and Tarkovsky shot it again, in Estonia, after earlier plans in Tajikistan were disrupted by an earthquake.",
+                     "Many viewers feel that the film grows in the mind long after it ends. It rewards patience and rewatching, and its question is a simple one: if a room could give you what you truly want, would you dare to enter?"
+                 ],
+        "start":  "Watch it in the evening with no distractions, and let the first section, in sepia tones, settle in. It is long, about two and a half hours.",
+        "together":  "Afterwards, each write down privately what you would wish for in the room, then compare. Did either of you change your answer after talking?",
+        "ask":  "Would you enter the room, knowing that it grants what you truly want, not what you say you want?"
+    },
+    {
+        "id":  "ent-pick-197",
+        "theme":  "e1",
+        "title":  "Groundhog Day",
+        "hook":  "A cynical weatherman relives the same day again and again, and slowly turns into a better person.",
+        "medium":  "Film · USA · 1993",
+        "body":  [
+                     "Groundhog Day was directed by Harold Ramis, from a script by Danny Rubin, and stars Bill Murray as Phil Connors, a sarcastic television weatherman sent to cover the Groundhog Day festival in Punxsutawney, Pennsylvania. He wakes up the next morning to find that it is the same day again, and it keeps happening. Andie MacDowell plays Rita, his producer.",
+                     "At first, Phil uses the loop for selfish fun, since actions seem to have no consequences. Then he grows despairing, and finally, he starts to use the time to learn, to help people, and to become kind. The film never explains why the loop happens, and it never says exactly how long it lasts. Director Ramis suggested about ten years, while fans who count the skills Phil learns have argued for much longer.",
+                     "The film is a comedy, and also a surprisingly thoughtful story about change. It has been compared to philosophical and religious ideas about self-improvement, and it has inspired many later time-loop stories."
+                 ],
+        "start":  "Watch it once for the jokes. It is light and short, about an hour and forty minutes, and good for a cosy night in.",
+        "together":  "Pick a day you would happily repeat, and a day you would not. Then ask what you would learn if you had a hundred repeats of an ordinary Tuesday.",
+        "ask":  "If you had to live one day forever, how would you spend it?"
+    },
+    {
+        "id":  "ent-pick-198",
+        "theme":  "e3",
+        "title":  "Burning",
+        "hook":  "A shy young man, a girl from his childhood and a wealthy stranger form a triangle in a slow, unsettling film that grows more mysterious with every scene.",
+        "medium":  "Film · South Korea · 2018",
+        "body":  [
+                     "Burning was directed by Lee Chang-dong, and is loosely based on a short story by Haruki Murakami, called Barn Burning. Yoo Ah-in plays Jong-su, a struggling aspiring writer, who meets Hae-mi, played by Jeon Jong-seo, a girl from his neighbourhood. When she returns from a trip abroad with a rich and charming man called Ben, played by Steven Yeun, the three become entangled. Ben confesses a strange hobby, of burning down greenhouses.",
+                     "The film premiered in competition at the Cannes Film Festival in 2018, where it did not win the top prize, but received the critics\u0027 FIPRESCI prize, and it was well reviewed. It was South Korea\u0027s submission for the Oscars, and became the first Korean film to reach the final shortlist of nine for Best Foreign Language Film, although it was not nominated.",
+                     "It is a mystery that refuses to give simple answers. Many viewers argue about what really happened, and the film seems to be about class, anger and the way we try to understand people we cannot read."
+                 ],
+        "start":  "Give it your full attention, since it is slow and subtle, at about two and a half hours. Watch it without reading about the plot first.",
+        "together":  "After the film, each of you write down what you think happened to Hae-mi, and compare notes. Then decide who you trust more, Jong-su or Ben.",
+        "ask":  "How much can we know about the people who are closest to us?"
+    },
+    {
+        "id":  "ent-pick-199",
+        "theme":  "e4",
+        "title":  "Kumbalangi Nights",
+        "hook":  "Four brothers in a messy house on the edge of Kochi try to become a family, in one of the warmest Malayalam films of recent years.",
+        "medium":  "Film · India (Malayalam) · 2019",
+        "body":  [
+                     "Kumbalangi Nights was the directing debut of Madhu C. Narayanan, with a script by Syam Pushkaran. It takes place in a small fishing village on the outskirts of Kochi, in Kerala, where four brothers, played by Soubin Shahir, Shane Nigam, Sreenath Bhasi and Mathew Thomas, live in an unfinished house without a mother or father. They do not get along, and they do not look after themselves very well.",
+                     "The film follows their quarrels, their love affairs and their slow learning to be a family. Fahadh Faasil plays a neighbour who seems like a model of the ideal man, but whose polite surface hides something much darker. The film uses this contrast to look at what we expect of masculinity, and it does so with humour and a gentle touch.",
+                     "It was a success with critics, and won the Kerala State Film Award for Best Film. It is a good entry point to the Malayalam film industry, which is known for its realism and its good writing."
+                 ],
+        "start":  "Watch with subtitles, since the dialogue is lively and colloquial. It runs for just over two hours.",
+        "together":  "Talk about which of the brothers is most like you, and which most like your partner, and why.",
+        "ask":  "What makes a group of people into a family?"
+    },
+    {
+        "id":  "ent-pick-200",
+        "theme":  "e5",
+        "title":  "Omar",
+        "hook":  "A young Palestinian baker climbs a wall every day to see the woman he loves, until a betrayal turns his life into a thriller.",
+        "medium":  "Film · Palestine · 2013",
+        "body":  [
+                     "Omar was directed by Hany Abu-Assad, and stars Adam Bakri as Omar, a baker in the West Bank who regularly climbs over the separation barrier to meet his girlfriend, Nadia. When he and two friends are drawn into a resistance plot, he is captured and pressured by an intelligence officer to become an informer. After that, nobody can be trusted, and the film builds into a tense story of loyalty and suspicion.",
+                     "The film was shown in the Un Certain Regard section at the Cannes Film Festival in 2013, where it won the Jury Prize, and was nominated for the Academy Award for Best Foreign Language Film. It was the second such nomination for its director, after Paradise Now in 2005.",
+                     "It works as a thriller and as a love story, and it shows what it is like to live where freedom of movement and of trust is constantly limited. It does not aim to preach, but it leaves a deep impression."
+                 ],
+        "start":  "Watch with subtitles. At about an hour and a half, it is fast-paced, and it is best to know little in advance.",
+        "together":  "After the film, discuss whether you would have made the same choices as Omar, and at what point you think he could have done something differently.",
+        "ask":  "What would you do if the people you love were used as leverage against you?"
+    },
+    {
+        "id":  "ent-pick-201",
+        "theme":  "e6",
+        "title":  "Wild Tales",
+        "hook":  "Six short stories about ordinary people pushed beyond their limits, each of them funnier and more shocking than the last.",
+        "medium":  "Film · Argentina · 2014",
+        "body":  [
+                     "Wild Tales, or Relatos salvajes, was written and directed by Damián Szifron. It is an anthology of six separate stories, linked by the theme of revenge and the loss of control. Characters in each story face an injustice, a humiliation or an insult, and instead of putting up with it, they take drastic action. The stories include an angry road-rage duel, a wedding that goes disastrously wrong, and a bureaucratic dispute about a parking ticket.",
+                     "The film was a hit in Argentina, and has been described as the most-watched Argentine film ever. It was nominated for the Academy Award for Best Foreign Language Film, and was shown in competition at Cannes in 2014. Pedro Almodóvar\u0027s company, El Deseo, was one of its producers. Ricardo Darín, one of Argentina\u0027s best-loved actors, appears in one of the stories.",
+                     "It is a dark comedy that invites you to laugh at things you would not normally dare to laugh at, and it is a good choice when you want something lively."
+                 ],
+        "start":  "A good film for a lively evening, since each story is separate. It runs just over two hours, with subtitles.",
+        "together":  "Vote on which of the six stories is the best, and which one you found most believable. Then talk about the last time you were truly furious.",
+        "ask":  "What is the small thing that would push you over the edge?"
+    },
+    {
+        "id":  "ent-pick-202",
+        "theme":  "e8",
+        "title":  "Hunt for the Wilderpeople",
+        "hook":  "A rebellious city kid and his grumpy foster uncle disappear into the New Zealand bush, and the whole country comes looking.",
+        "medium":  "Film · New Zealand · 2016",
+        "body":  [
+                     "Hunt for the Wilderpeople was written and directed by Taika Waititi, and is based on a novel by the New Zealand writer Barry Crump, called Wild Pork and Watercress. Julian Dennison plays Ricky Baker, a boy who has been moved around foster homes and who loves hip-hop. Sam Neill plays Hec, his foster uncle, a gruff man who lives in the country. After a misunderstanding, they flee into the wilderness, pursued by child welfare officials who treat them as dangerous.",
+                     "The film is a comedy, with much silliness and a lot of heart, and it shows the landscapes of New Zealand. It was shown at the Sundance Film Festival, and it became the highest-grossing New Zealand film at the time. Waititi later directed larger films, including some in the Marvel series, but many fans prefer this smaller one.",
+                     "It is a gentle story about two outsiders who learn to rely on each other."
+                 ],
+        "start":  "An easy and cheerful film at about an hour and forty minutes. It is good for a relaxed evening.",
+        "together":  "Talk about the people who made you feel like you belonged when you were younger, and ask each other what the best adventure you ever had was.",
+        "ask":  "Who gave you a home when you needed one?"
+    },
+    {
+        "id":  "ent-pick-203",
+        "theme":  "e9",
+        "title":  "The West Wing",
+        "hook":  "Quick talk, long corridors and a president who quotes poetry: a drama about the people who try to do good in politics.",
+        "medium":  "TV series · USA · 1999–2006",
+        "body":  [
+                     "The West Wing was created by Aaron Sorkin, and ran on NBC for seven seasons. It follows the staff of a fictional American president, Josiah Bartlet, played by Martin Sheen, as they deal with crises, speeches, budgets and scandals. The ensemble cast includes Allison Janney, Rob Lowe, Bradley Whitford and Richard Schiff.",
+                     "The show is known for its rapid, witty dialogue, and for the technique called the walk and talk, in which characters carry on long conversations while moving along corridors, filmed in long takes by the director Thomas Schlamme. It won the Emmy Award for Outstanding Drama Series four years in a row, in its first four seasons. Sorkin wrote most of the early episodes, and left after the fourth season.",
+                     "It is an idealistic drama, and some viewers find it too optimistic. But it remains popular as a story of smart people trying to make government work."
+                 ],
+        "start":  "Start with the pilot episode, which shows the whole cast in action, and then see if you are hooked. Each episode is about 45 minutes.",
+        "together":  "Pick a policy question, and each argue the opposite side for five minutes, as the characters would, and then talk about whether you changed your mind.",
+        "ask":  "Could you stay hopeful about public service if you had to work in it every day?"
+    },
+    {
+        "id":  "ent-pick-204",
+        "theme":  "e10",
+        "title":  "Reply 1988",
+        "hook":  "A year in a Seoul neighbourhood, five lifelong friends and their families, in a drama that will make you miss a time you never lived in.",
+        "medium":  "TV series · South Korea · 2015–2016",
+        "body":  [
+                     "Reply 1988 is the third drama in the Reply series on the Korean cable channel tvN, after Reply 1997 and Reply 1994. It was directed by Shin Won-ho, and written by Lee Woo-jung. It is set in 1988, the year of the Seoul Olympics, in a close-knit neighbourhood called Ssangmun-dong, where five teenage friends and their families live in a single alley. Lee Hye-ri plays Deok-sun, and Park Bo-gum plays Taek, a quiet young man who is a champion at the board game baduk.",
+                     "The series has twenty episodes, and ran from November 2015 to January 2016. It is a nostalgic story, with small events, such as sharing food between neighbours, school exams and first loves, but it was a huge hit, and its finale was among the most watched shows in the history of Korean cable television. A running mystery is who Deok-sun will marry.",
+                     "It is warm and funny, and it also shows a time in Korean history, when families were close and life was changing quickly."
+                 ],
+        "start":  "It is long, so treat it as a season to share. Watch the first two episodes, and see if you are hooked. Episodes are about 90 minutes.",
+        "together":  "Ask each other what neighbourhood or street from your childhood you remember most vividly, and what you would put in a time capsule.",
+        "ask":  "What small thing from your past do you miss the most?"
+    },
+    {
+        "id":  "ent-pick-205",
+        "theme":  "e14",
+        "title":  "Tetris",
+        "hook":  "A puzzle game made in a Soviet computing centre became the most famous game in the world, after a tangled fight over its rights.",
+        "medium":  "Game · USSR · 1984–1989",
+        "body":  [
+                     "Tetris was created in 1984 by Alexey Pajitnov, a computer engineer who worked at the Soviet Academy of Sciences in Moscow. The game asks you to rotate and place falling blocks, made of four squares, so that they form complete lines, which then disappear. It is simple to learn, and difficult to put down, and it spread first among computer enthusiasts, and then abroad.",
+                     "The rights to the game became the subject of a complicated struggle in the late 1980s, involving several western companies and the Soviet state agency Elorg. The game became a hit on the Nintendo Game Boy, which came out in 1989, and Tetris was included in the package in North America and Europe. Henk Rogers, who worked for a Japanese company, played an important part in securing the handheld rights, and in 1996 Pajitnov regained the rights to his own creation.",
+                     "Tetris has been released on almost every kind of device. Part of its appeal is that it asks little of the player, and yet it creates a calm and absorbing focus."
+                 ],
+        "start":  "Play a couple of rounds on a phone or console, or any free version. Then try a two-player mode.",
+        "together":  "Compete for a high score, and swap controllers after each game. Then see if you can stay calm when the blocks pile up.",
+        "ask":  "Why do you think such a simple game is so absorbing?"
+    },
+    {
+        "id":  "ent-pick-206",
+        "theme":  "e13",
+        "title":  "Animal Crossing: New Horizons",
+        "hook":  "A cosy island, a friendly raccoon with a loan, and a game that became a refuge for millions during the spring of 2020.",
+        "medium":  "Game · Japan · 2020",
+        "body":  [
+                     "Animal Crossing: New Horizons was developed and published by Nintendo for the Switch, and came out on 20 March 2020. You play as a villager who moves to a deserted island, and slowly builds a community, by collecting resources, crafting tools, decorating a home, and befriending animal neighbours. The shopkeeper Tom Nook offers loans for your house, and the music comes from the character K.K. Slider. The game runs in real time, so seasons and holidays follow the real calendar.",
+                     "The game came out at the start of pandemic lockdowns in many countries, and its sales were huge. Nintendo\u0027s records show that it sold millions of copies in its first weeks, and it was called one of the biggest digital launches in console game history. Many people used it to visit friends\u0027 islands, to hold virtual birthdays, and even to hold weddings.",
+                     "It is a game with no real winners and no strict goals, and its pleasure is in small routines, such as fishing, planting flowers and rearranging furniture."
+                 ],
+        "start":  "Start the game, name your island, and spend your first week doing small tasks each day. There is no rush.",
+        "together":  "Visit each other\u0027s islands, if you both play, and decorate a small space for the other. Or take turns designing one room.",
+        "ask":  "What would your perfect cosy island look like?"
+    },
+    {
+        "id":  "ent-pick-207",
+        "theme":  "e15",
+        "title":  "The Great Gatsby",
+        "hook":  "A mysterious millionaire throws lavish parties for one reason only, in the shortest and most famous novel of the Jazz Age.",
+        "medium":  "Novel · USA · 1925",
+        "body":  [
+                     "The Great Gatsby, by F. Scott Fitzgerald, was published in 1925. It is narrated by Nick Carraway, a young man from the Midwest who moves to Long Island, New York, and becomes the neighbour of Jay Gatsby, a wealthy man who holds extravagant parties. Gatsby is obsessed with Nick\u0027s cousin, Daisy Buchanan, who is married to the arrogant Tom, and he hopes to win her back. The green light at the end of Daisy\u0027s dock has become one of the best-known symbols in American literature.",
+                     "The novel did not sell well when it first came out, and Fitzgerald died in 1940 believing that it had failed. It became famous later, and is now a standard text in schools, with sales in the tens of millions. The novel entered the public domain in the United States on 1 January 2021, so it can be freely copied and adapted.",
+                     "It is short, at under two hundred pages, and it reads quickly, but it has many layers, about money, class, longing and the idea of reinventing oneself."
+                 ],
+        "start":  "You can read it over a weekend, or listen to an audiobook together. Free copies are widely available.",
+        "together":  "Read the last page aloud, and talk about what the green light means to each of you. Then ask what your own green light is.",
+        "ask":  "Is it possible to repeat the past, as Gatsby believed?"
     }
 ]
