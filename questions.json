@@ -2620,5 +2620,537 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  3
+    },
+    {
+        "id":  "k4-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Who first found the Antikythera mechanism\u0027s wreck, off a Greek island, in 1900?",
+        "options":  [
+                        "Sponge divers",
+                        "Treasure hunters from Italy",
+                        "Archaeologists on a survey",
+                        "Fishermen laying nets"
+                    ],
+        "answer":  0,
+        "explanation":  "Greek sponge divers sheltering from a storm found the shipwreck. The mechanism was recovered in the salvage that followed in 1901, and only about a third of it survives.",
+        "source":  "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "The Antikythera mechanism had a dial for the Saros cycle. What was it used to predict?",
+        "options":  [
+                        "Eclipses",
+                        "Harvest dates",
+                        "Planetary retrograde loops only",
+                        "Earthquakes"
+                    ],
+        "answer":  0,
+        "explanation":  "The Saros cycle is about 223 lunar months, after which eclipses of the Sun and Moon tend to repeat. Another dial tracked the 19-year Metonic cycle.",
+        "source":  "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-003",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "In the Ultimatum Game, what would a purely self-interested responder accept, according to simple economic theory?",
+        "options":  [
+                        "Any offer above zero",
+                        "Only half the pot",
+                        "Only offers above 30%",
+                        "Nothing, in order to punish the proposer"
+                    ],
+        "answer":  0,
+        "explanation":  "Any positive amount beats getting nothing. In real experiments, though, people often reject low offers to punish what feels unfair.",
+        "source":  "https://en.wikipedia.org/wiki/Ultimatum_game",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-004",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "Joseph Henrich and colleagues ran the Ultimatum Game in how many small-scale societies around the world?",
+        "options":  [
+                        "5",
+                        "15",
+                        "50",
+                        "150"
+                    ],
+        "answer":  1,
+        "explanation":  "They studied fifteen societies, including hunter-gatherers, herders and farmers. Mean offers ranged from about 26% to 58%, so there was no single universal pattern.",
+        "source":  "https://henrich.fas.harvard.edu/sites/scholar.harvard.edu/files/henrich/files/henrich_et_al_2004.pdf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-005",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Roman leader\u0027s war in Alexandria in 48 BCE led to a fire that damaged part of the city\u0027s book collections?",
+        "options":  [
+                        "Julius Caesar",
+                        "Augustus",
+                        "Pompey the Great",
+                        "Marcus Aurelius"
+                    ],
+        "answer":  0,
+        "explanation":  "Ancient writers disagree about how much was lost. Historians now think the Library declined gradually over centuries through funding cuts and neglect, with several fires along the way.",
+        "source":  "https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-006",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "The Library of Alexandria was part of a larger research institution. What was it called?",
+        "options":  [
+                        "The Mouseion",
+                        "The Lyceum",
+                        "The Academy",
+                        "The Serapeum"
+                    ],
+        "answer":  0,
+        "explanation":  "The Mouseion, the origin of the word \u0027museum\u0027, housed scholars supported by the Ptolemaic court. The Serapeum was a temple that later held a \u0027daughter library\u0027.",
+        "source":  "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-007",
+        "section":  "knowledge",
+        "genre":  "Earth Science",
+        "difficulty":  2,
+        "question":  "Which geological period came just before the Cambrian and has strange fossils like frond-shaped organisms?",
+        "options":  [
+                        "Ediacaran",
+                        "Jurassic",
+                        "Ordovician",
+                        "Permian"
+                    ],
+        "answer":  0,
+        "explanation":  "Ediacaran fossils, roughly 570 to 539 million years old, show that complex life existed before the Cambrian, though many forms are hard to place in any living group.",
+        "source":  "https://en.wikipedia.org/wiki/Ediacaran",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-008",
+        "section":  "knowledge",
+        "genre":  "Earth Science",
+        "difficulty":  2,
+        "question":  "The Burgess Shale, famous for Cambrian fossils with preserved soft tissue, is in which country?",
+        "options":  [
+                        "Canada",
+                        "China",
+                        "Australia",
+                        "Scotland"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies in the Canadian Rockies and was found in 1909. A similar site, Chengjiang in China, also preserves soft bodies.",
+        "source":  "https://en.wikipedia.org/wiki/Burgess_Shale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-009",
+        "section":  "knowledge",
+        "genre":  "Life Sciences",
+        "difficulty":  2,
+        "question":  "In a famous 2002 experiment, the New Caledonian crow Betty bent a piece of wire into what?",
+        "options":  [
+                        "A hook",
+                        "A ring",
+                        "A spiral",
+                        "A ladder"
+                    ],
+        "answer":  0,
+        "explanation":  "She used the hook to lift a small bucket of food out of a tube. Later work suggests the behaviour may build on innate tendencies, so what she understood is still debated.",
+        "source":  "https://en.wikipedia.org/wiki/New_Caledonian_crow",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-010",
+        "section":  "knowledge",
+        "genre":  "Life Sciences",
+        "difficulty":  1,
+        "question":  "In experiments inspired by Aesop\u0027s fable, crows raise the water level in a tube by doing what?",
+        "options":  [
+                        "Dropping stones into it",
+                        "Drinking from it",
+                        "Tipping it over",
+                        "Pouring more water in"
+                    ],
+        "answer":  0,
+        "explanation":  "Dropping stones displaces water and brings a floating treat within reach, which suggests some grasp of cause and effect.",
+        "source":  "https://en.wikipedia.org/wiki/New_Caledonian_crow",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-011",
+        "section":  "knowledge",
+        "genre":  "Religion \u0026 Myth",
+        "difficulty":  2,
+        "question":  "The Dead Sea Scrolls were written roughly between which two periods?",
+        "options":  [
+                        "3rd century BCE to 1st century CE",
+                        "1st to 5th century CE",
+                        "10th to 12th century CE",
+                        "7th to 3rd century BCE"
+                    ],
+        "answer":  0,
+        "explanation":  "That makes many of them about a thousand years older than the oldest previously known copies of the Hebrew Bible.",
+        "source":  "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-012",
+        "section":  "knowledge",
+        "genre":  "Religion \u0026 Myth",
+        "difficulty":  2,
+        "question":  "In which city is the Shrine of the Book, built to house the best-known Dead Sea Scrolls?",
+        "options":  [
+                        "Jerusalem",
+                        "Tel Aviv",
+                        "Amman",
+                        "Cairo"
+                    ],
+        "answer":  0,
+        "explanation":  "The Shrine of the Book is part of the Israel Museum and opened in 1965. It displays the Great Isaiah Scroll.",
+        "source":  "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-013",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "Which German economists published the first experimental study of the Ultimatum Game, in 1982?",
+        "options":  [
+                        "Güth, Schmittberger and Schwarze",
+                        "Kahneman and Tversky",
+                        "Nash and Selten",
+                        "Smith and Plott"
+                    ],
+        "answer":  0,
+        "explanation":  "Their experiments tested whether people really act to maximise their own gain. They were widely repeated afterwards.",
+        "source":  "https://en.wikipedia.org/wiki/Ultimatum_game",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "k4-014",
+        "section":  "knowledge",
+        "genre":  "Earth Science",
+        "difficulty":  3,
+        "question":  "Which naturalist worried that the sudden appearance of trilobites in the oldest fossil rocks was a problem for his theory?",
+        "options":  [
+                        "Charles Darwin",
+                        "Alfred Russel Wallace",
+                        "Georges Cuvier",
+                        "Carl Linnaeus"
+                    ],
+        "answer":  0,
+        "explanation":  "Darwin suggested the earlier fossils were missing because the record is incomplete. Later discoveries of Ediacaran fossils partly bore him out.",
+        "source":  "https://en.wikipedia.org/wiki/Cambrian_explosion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-001",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "difficulty":  1,
+        "question":  "Who played Rick Blaine in Casablanca (1942)?",
+        "options":  [
+                        "Humphrey Bogart",
+                        "Cary Grant",
+                        "James Stewart",
+                        "Clark Gable"
+                    ],
+        "answer":  0,
+        "explanation":  "Bogart\u0027s first romantic lead role. The film won three Oscars, including Best Picture, at the ceremony held in 1944.",
+        "source":  "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-002",
+        "section":  "entertainment",
+        "genre":  "Film",
+        "difficulty":  3,
+        "question":  "Casablanca was based on an unproduced stage play. What was it called?",
+        "options":  [
+                        "Everybody Comes to Rick\u0027s",
+                        "Café Américain",
+                        "Letters of Transit",
+                        "Lisbon Bound"
+                    ],
+        "answer":  0,
+        "explanation":  "The play by Murray Burnett and Joan Alison was bought by Warner Bros. The script was rewritten by several writers during filming.",
+        "source":  "https://en.wikipedia.org/wiki/Casablanca_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-003",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Parasite (2019) made Oscar history as the first Best Picture winner that was what?",
+        "options":  [
+                        "A non-English language",
+                        "A silent film",
+                        "An animated film",
+                        "A documentary"
+                    ],
+        "answer":  0,
+        "explanation":  "It was Korean-language, directed by Bong Joon-ho. It won four Oscars in 2020, including Best Director.",
+        "source":  "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-004",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Parasite was the first film from which country to win the Palme d\u0027Or at Cannes?",
+        "options":  [
+                        "South Korea",
+                        "Japan",
+                        "China",
+                        "Thailand"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Palme d\u0027Or at the 72nd Cannes Film Festival in 2019.",
+        "source":  "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-005",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "In the Hindi film Lagaan (2001), which sport do the villagers play to avoid paying a tax?",
+        "options":  [
+                        "Cricket",
+                        "Football",
+                        "Hockey",
+                        "Kabaddi"
+                    ],
+        "answer":  0,
+        "explanation":  "They are challenged by a British officer in the Raj. The film was nominated for the Best Foreign Language Film Oscar at the 2002 ceremony.",
+        "source":  "https://en.wikipedia.org/wiki/Lagaan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-006",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who composed the music of Lagaan?",
+        "options":  [
+                        "A. R. Rahman",
+                        "R. D. Burman",
+                        "Ravi Shankar",
+                        "Anu Malik"
+                    ],
+        "answer":  0,
+        "explanation":  "A. R. Rahman is one of India\u0027s best-known film composers. Aamir Khan, the lead actor, also produced the film.",
+        "source":  "https://en.wikipedia.org/wiki/Lagaan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-007",
+        "section":  "entertainment",
+        "genre":  "Indie Games",
+        "difficulty":  2,
+        "question":  "Stardew Valley was developed almost entirely by how many people?",
+        "options":  [
+                        "One",
+                        "Four",
+                        "Twelve",
+                        "Fifty"
+                    ],
+        "answer":  0,
+        "explanation":  "Eric Barone, working as ConcernedApe, spent around four years making it before the 2016 release. It has sold tens of millions of copies.",
+        "source":  "https://en.wikipedia.org/wiki/Stardew_Valley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-008",
+        "section":  "entertainment",
+        "genre":  "Indie Games",
+        "difficulty":  2,
+        "question":  "Stardew Valley was inspired by which Japanese farming series?",
+        "options":  [
+                        "Harvest Moon",
+                        "Animal Crossing",
+                        "Pokémon",
+                        "Zelda"
+                    ],
+        "answer":  0,
+        "explanation":  "Barone has cited Harvest Moon as the main inspiration for the game\u0027s farm-and-town design.",
+        "source":  "https://en.wikipedia.org/wiki/Stardew_Valley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-009",
+        "section":  "entertainment",
+        "genre":  "Comics \u0026 Graphic Novels",
+        "difficulty":  1,
+        "question":  "In Art Spiegelman\u0027s Maus, how are Jews drawn?",
+        "options":  [
+                        "As mice",
+                        "As cats",
+                        "As pigs",
+                        "As dogs"
+                    ],
+        "answer":  0,
+        "explanation":  "Germans are cats and Poles are pigs. The device draws attention to how people are sorted into categories.",
+        "source":  "https://en.wikipedia.org/wiki/Maus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-010",
+        "section":  "entertainment",
+        "genre":  "Comics \u0026 Graphic Novels",
+        "difficulty":  2,
+        "question":  "In 1992, Maus received a special Pulitzer Prize. What is notable about it?",
+        "options":  [
+                        "It is the only graphic novel to have received that honour",
+                        "It was the first book to win both a Pulitzer and a Nobel",
+                        "It was voted by readers",
+                        "It was awarded after the author\u0027s death"
+                    ],
+        "answer":  0,
+        "explanation":  "It was serialised from 1980 to 1991 and collected in two volumes.",
+        "source":  "https://en.wikipedia.org/wiki/Maus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-011",
+        "section":  "entertainment",
+        "genre":  "African Music",
+        "difficulty":  2,
+        "question":  "Fela Kuti created which style of music, mixing highlife, funk and jazz with long grooves?",
+        "options":  [
+                        "Afrobeat",
+                        "Soukous",
+                        "Juju",
+                        "Mbalax"
+                    ],
+        "answer":  0,
+        "explanation":  "Afrobeat tracks often run past ten minutes, with interlocking guitars, a horn section and call-and-response vocals.",
+        "source":  "https://en.wikipedia.org/wiki/Afrobeat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-012",
+        "section":  "entertainment",
+        "genre":  "African Music",
+        "difficulty":  2,
+        "question":  "In Fela Kuti\u0027s song \u0027Zombie\u0027 (1976), who are the \u0027zombies\u0027 being satirised?",
+        "options":  [
+                        "Soldiers who follow orders",
+                        "Politicians\u0027 advisers",
+                        "Rival musicians",
+                        "Foreign tourists"
+                    ],
+        "answer":  0,
+        "explanation":  "The song mocks soldiers as men who obey commands without thinking. The government responded with a violent raid on his compound.",
+        "source":  "https://en.wikipedia.org/wiki/Zombie_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-013",
+        "section":  "entertainment",
+        "genre":  "African Music",
+        "difficulty":  3,
+        "question":  "What did Fela Kuti call the compound in Lagos where he lived with his band and followers?",
+        "options":  [
+                        "The Kalakuta Republic",
+                        "The Shrine Kingdom",
+                        "Afrika Village",
+                        "The Lagos Commune"
+                    ],
+        "answer":  0,
+        "explanation":  "He declared it independent of the Nigerian state. Soldiers attacked and burned it in the late 1970s.",
+        "source":  "https://en.wikipedia.org/wiki/Kalakuta_Republic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
+    },
+    {
+        "id":  "e4-014",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Parasite?",
+        "options":  [
+                        "Bong Joon-ho",
+                        "Park Chan-wook",
+                        "Kim Ki-duk",
+                        "Lee Chang-dong"
+                    ],
+        "answer":  0,
+        "explanation":  "Bong also directed Memories of Murder, The Host and Snowpiercer.",
+        "source":  "https://en.wikipedia.org/wiki/Bong_Joon-ho",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  4
     }
 ]
