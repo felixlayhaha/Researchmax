@@ -3523,5 +3523,185 @@
         "start":  "Start with the pilot episode, which is only about twenty minutes. Listen to the first few before you decide.",
         "together":  "Make up the weather report for your own town, in the style of the show, and perform it for each other.",
         "ask":  "What strange thing in your own neighbourhood would you report on, if you had a radio show?"
+    },
+    {
+        "id":  "ent-pick-232",
+        "theme":  "e1",
+        "title":  "Pulp Fiction",
+        "hook":  "A crime film told out of order, full of long conversations, that changed what independent cinema could be.",
+        "medium":  "Film · USA · 1994",
+        "body":  [
+                     "Pulp Fiction was written and directed by Quentin Tarantino, and it weaves together several stories about criminals in Los Angeles: two hitmen, a boxer who double-crosses a gangster, and a pair of small-time robbers in a diner. The film is told out of chronological order, so that scenes you see near the end happened earlier, and one character appears alive after we have seen him die. It sounds confusing, but it plays like a puzzle that rewards attention.",
+                     "The film won the Palme d\u0027Or at the Cannes Film Festival in 1994, a result that many people did not expect, since a number of critics had predicted that Krzysztof Kieślowski\u0027s Three Colours: Red would win. At the Academy Awards, it was nominated in seven categories and won one, for Best Original Screenplay, shared by Tarantino and Roger Avary. John Travolta, Samuel L. Jackson and Uma Thurman were all nominated for acting awards, and the film helped to revive Travolta\u0027s career.",
+                     "Much of the pleasure lies in the dialogue, in which the characters talk about hamburgers, foot massages and pop songs in the midst of violence. The soundtrack mixes surf guitar, soul and rock, and it is as famous as the film. Be warned that the film is violent and has strong language, and that its style has been imitated, sometimes badly, for decades."
+                 ],
+        "start":  "Watch it once without trying to put the scenes in order, and just enjoy the conversations.",
+        "together":  "Afterwards, try to list the scenes in the order in which they happen in the story, and compare your lists.",
+        "ask":  "Which conversation in the film is the one you would most like to have overheard?"
+    },
+    {
+        "id":  "ent-pick-233",
+        "theme":  "e2",
+        "title":  "The Umbrellas of Cherbourg",
+        "hook":  "A musical in which every single line is sung, telling a simple love story with bright colours and a heartbreaking turn.",
+        "medium":  "Film · France · 1964",
+        "body":  [
+                     "Directed by Jacques Demy, with music by Michel Legrand, The Umbrellas of Cherbourg is a musical in which there is no spoken dialogue at all. Even ordinary exchanges, about the price of petrol or what to have for dinner, are sung. The story is set in the French port of Cherbourg, and follows a young woman who works in her mother\u0027s umbrella shop, and a young garage mechanic who loves her, until he is called up to fight in the war in Algeria.",
+                     "The film is a feast of colour. The walls of the houses and the clothes of the characters are painted in saturated pinks, blues and greens, which makes the film look like a candy box, though the story is far from sweet. It made the twenty-year-old Catherine Deneuve a star. It won the top prize at the Cannes Film Festival in 1964, and it received five Oscar nominations, including one for the song I Will Wait for You.",
+                     "The ending is quiet and sad, and has been much discussed. The film shows how life takes unexpected paths, and that being sensible and being in love do not always agree. If you do not usually like musicals, this is a good one to try, since the singing is so natural that you soon stop noticing it."
+                 ],
+        "start":  "Pick a rainy evening, and let the music wash over you for the first ten minutes before deciding.",
+        "together":  "Try to sing a short conversation from your day to each other, in the style of the film.",
+        "ask":  "Would you rather have a love that waits, or a life that moves on?"
+    },
+    {
+        "id":  "ent-pick-234",
+        "theme":  "e3",
+        "title":  "A Brighter Summer Day",
+        "hook":  "A four-hour portrait of teenagers in 1960s Taipei, which is both a gang story and a picture of a whole society.",
+        "medium":  "Film · Taiwan · 1991",
+        "body":  [
+                     "Edward Yang\u0027s A Brighter Summer Day runs for about four hours, and it is one of the great films of Taiwanese cinema. It is set in Taipei in the early 1960s, among families who fled mainland China after 1949, and who feel uncertain about their future. The central character is a schoolboy, played by Chang Chen in his first role, who is drawn into the world of teenage gangs and into a tragic relationship.",
+                     "The film is based on a real event, a killing of a girl by a teenage boy in Taipei, in 1961, which was widely reported at the time. Yang was himself a teenager in the city then, and he said that the case stayed with him. The film is full of period detail, such as American rock and roll heard on the radio, the title being taken from an Elvis Presley song, and it shows how a political situation presses on ordinary lives.",
+                     "For years, it was hard to see in good quality. In 2016, the Criterion Collection released a new restoration made from the original negative. Its length may seem daunting, but it is easy to follow, with a large cast of characters whom you come to know. Plan to watch it over two evenings, if you wish."
+                 ],
+        "start":  "Watch the first hour, and then decide whether to continue tonight or tomorrow.",
+        "together":  "Talk about which of the many characters you found most memorable and why.",
+        "ask":  "What shapes a teenager more: family, friends, or the times they live in?"
+    },
+    {
+        "id":  "ent-pick-235",
+        "theme":  "e4",
+        "title":  "Gully Boy",
+        "hook":  "A young man from a Mumbai slum finds his voice in rap, in a film that put Indian street hip hop on the big screen.",
+        "medium":  "Film · India · 2019",
+        "body":  [
+                     "Gully Boy is a Hindi-language film directed by Zoya Akhtar. Ranveer Singh plays Murad, a young man from a crowded neighbourhood in Mumbai, who writes poetry and feels trapped by his family\u0027s expectations and his poverty. When he meets an underground rapper, he starts to turn his everyday experiences into rhymes. Alia Bhatt plays his strong-willed girlfriend.",
+                     "The story is inspired by the lives of two real Indian rappers, Divine and Naezy, who came from similar backgrounds and who appear in the music of the film. It was India\u0027s official submission for the Oscars in the international feature category, although it did not make the final list of nominees. At the Filmfare Awards, it won a record number of prizes, reported as thirteen, including Best Film.",
+                     "What you will notice is the music. The raps are in a mixture of Hindi and Mumbai street slang, and the film shows how a language can be a way to claim space. You do not have to know anything about hip hop to enjoy it, because it is also a classic story about someone who dares to dream."
+                 ],
+        "start":  "Listen to the title song Apna Time Aayega before you watch, then see how it lands in the story.",
+        "together":  "Each write four lines of rhyme about your day, and read them out loud.",
+        "ask":  "What would you write about if you had to turn your own street into a song?"
+    },
+    {
+        "id":  "ent-pick-236",
+        "theme":  "e5",
+        "title":  "Once Upon a Time in Anatolia",
+        "hook":  "A long night of searching the Turkish steppe for a buried body turns into a quiet meditation on guilt and ordinary people.",
+        "medium":  "Film · Turkey · 2011",
+        "body":  [
+                     "Directed by Nuri Bilge Ceylan, this film follows a convoy of cars across the empty hills of central Anatolia at night. In them are a prosecutor, a doctor, a police commissioner and a murder suspect, who has said that he buried the victim, but cannot remember where. As the search drags on, the men talk about everyday matters, such as yoghurt and prostates, and slowly their private worries come out.",
+                     "The film shared the Grand Prix at the Cannes Film Festival in 2011, with The Kid with a Bike by the Dardenne brothers. It is slow, and it asks you to take your time, but the images are extraordinary, with headlamps cutting through the dark, and an apple rolling down a stream. The story draws on a real experience of one of the co-writers, and it is as much about a place as about a crime.",
+                     "It is not a thriller in the usual sense, and the answers it gives are quiet ones. If you enjoy films that observe people and let the silence speak, it will stay with you for a long time. Note that the running time is reported as either about 150 or about 157 minutes, depending on the source."
+                 ],
+        "start":  "Watch it in the evening with the lights low and the phones away.",
+        "together":  "Talk about which character you felt you understood best by the end.",
+        "ask":  "What does a long night with strangers reveal about a person?"
+    },
+    {
+        "id":  "ent-pick-237",
+        "theme":  "e6",
+        "title":  "Embrace of the Serpent",
+        "hook":  "Two explorers, thirty years apart, travel the Amazon with the same indigenous guide, in a film that questions who owns knowledge.",
+        "medium":  "Film · Colombia · 2015",
+        "body":  [
+                     "Embrace of the Serpent, directed by Ciro Guerra, tells two stories that alternate. In 1909, a German ethnologist, who is ill, travels up the Amazon in search of a sacred plant. In 1940, an American botanist makes a similar journey. Both are guided by Karamakate, a shaman who is the last of his people, and who is played by two actors, one as a young man and one as an old man.",
+                     "The film is inspired by the real diaries of the explorers Theodor Koch-Grünberg and Richard Evans Schultes. It was shot largely in black and white, which gives the jungle an eerie and timeless quality. It premiered at Cannes in 2015, where it won the Art Cinema Award, and it was the first Colombian film to be nominated for an Oscar, in the foreign language category.",
+                     "What makes it special is its point of view. Instead of treating the forest as a backdrop for the explorers, it asks what is lost when cultures meet, and what it means to carry knowledge from one world to another. The cast includes many indigenous people, and some of the languages spoken are rarely heard on screen."
+                 ],
+        "start":  "Look at a map of the Amazon basin before you begin, to see the scale of the river.",
+        "together":  "Discuss what each of you would take from the forest, and what you would leave.",
+        "ask":  "Who should decide how the knowledge of a culture is shared?"
+    },
+    {
+        "id":  "ent-pick-238",
+        "theme":  "e7",
+        "title":  "Moolaadé",
+        "hook":  "A woman in a West African village gives shelter to girls who flee a painful ritual, and the whole community is forced to choose.",
+        "medium":  "Film · Senegal, Burkina Faso, France · 2004",
+        "body":  [
+                     "Moolaadé was directed by the Senegalese filmmaker Ousmane Sembène, who is often called the father of African cinema. It is set in a village in Burkina Faso, where four girls run away to escape the practice of female genital cutting. They ask for protection from Collé, a woman who has refused to let her own daughter go through the ritual. She invokes the moolaadé, an ancient right of sanctuary, by stretching a coloured rope across her doorway.",
+                     "The drama that follows pits the elders, who want to keep the tradition, against the women who stand up for the girls. Sembène treats the subject with respect for the village and its people, and with humour as well as anger. The film won the Un Certain Regard prize at the Cannes Film Festival in 2004, and Sembène was in his eighties when he made it.",
+                     "It deals with a serious and distressing subject, and some of the scenes are difficult to watch. But it is also a story of courage and solidarity, filled with colour and music. It is a good introduction to a master of African cinema, whose other works include Black Girl and Xala."
+                 ],
+        "start":  "Read a short note about Ousmane Sembène before you watch.",
+        "together":  "Talk about the difference between respecting a tradition and keeping silent about harm.",
+        "ask":  "When is it right for an outsider, or an insider, to challenge a tradition?"
+    },
+    {
+        "id":  "ent-pick-239",
+        "theme":  "e8",
+        "title":  "The Piano",
+        "hook":  "A mute pianist arrives on the wild coast of nineteenth-century New Zealand, with a daughter and a piano that she refuses to leave behind.",
+        "medium":  "Film · New Zealand · 1993",
+        "body":  [
+                     "Jane Campion\u0027s The Piano tells the story of Ada, a Scottish woman who has chosen not to speak, who is sent to New Zealand for an arranged marriage. She travels with her young daughter, Flora, and her beloved piano, which her husband leaves on the beach. A neighbour, played by Harvey Keitel, strikes a bargain with her that changes all their lives. Holly Hunter plays Ada, and she communicates through her face, her hands and her music.",
+                     "The film shared the Palme d\u0027Or at the Cannes Film Festival in 1993 with Farewell My Concubine, and Campion became the first woman to win the prize, which remains the case for a solo winner. At the Oscars, it won three awards: Best Actress for Hunter, Best Supporting Actress for Anna Paquin, who was eleven, and Best Original Screenplay for Campion. Michael Nyman\u0027s score is one of the best known in film music.",
+                     "The setting, a muddy forest and a grey shore, is vividly shown, and the film is a story about desire and independence told in a Gothic style. It contains some mature and troubling scenes. Listen for how the piano is used to speak when words are not used."
+                 ],
+        "start":  "Listen to a few minutes of Michael Nyman\u0027s score first, and see if you are drawn in.",
+        "together":  "Discuss how you would communicate if you could not speak for a week.",
+        "ask":  "What do you think Ada\u0027s music says that her words could not?"
+    },
+    {
+        "id":  "ent-pick-240",
+        "theme":  "e9",
+        "title":  "Black Mirror",
+        "hook":  "A British anthology series of dark, near-future stories, each one a new world, and each asking what technology does to us.",
+        "medium":  "TV series · UK · 2011 to present",
+        "body":  [
+                     "Black Mirror was created by Charlie Brooker, a British writer and satirist. Each episode is a separate story, with a new cast and setting, usually imagining a near future in which a technology has gone wrong, or has revealed something troubling about us. The title refers to the dark screens of phones and televisions when they are switched off. The first two series were shown on Channel 4 from 2011, and later series were made for Netflix, from 2016.",
+                     "The episodes vary widely in tone. The first, The National Anthem, about a demand made to a prime minister, was shocking, and caused much debate. Others are tender, such as San Junipero, a love story set in a virtual seaside town, which won two Emmy Awards in 2017, including Outstanding Television Movie, and a writing award for Brooker. Because each episode stands alone, you can choose them in any order.",
+                     "Some episodes are grim, and a few contain disturbing scenes, so it is worth reading a short description before you pick. The series is a conversation starter, since it asks you to think about how you use your phone, what you share online, and what you would give up for convenience."
+                 ],
+        "start":  "Begin with San Junipero, which is a gentle introduction to the series.",
+        "together":  "After each episode, decide whether it is a warning, a joke or a prediction.",
+        "ask":  "Which technology in your life would you be willing to give up for a month?"
+    },
+    {
+        "id":  "ent-pick-241",
+        "theme":  "e12",
+        "title":  "Red Dead Redemption 2",
+        "hook":  "An outlaw gang is on the run at the end of the American frontier, in a game with an enormous world and a very human story.",
+        "medium":  "Video game · USA · 2018",
+        "body":  [
+                     "Red Dead Redemption 2 was made by Rockstar Games, and released in October 2018. It is set in 1899, when the age of the outlaw is ending, and the law and big business are closing in. You play Arthur Morgan, a member of the Van der Linde gang, who must decide where his loyalties lie as things start to fall apart. The game is a prequel to the original Red Dead Redemption.",
+                     "The scale of the game was a major selling point. The publisher reported that it had shipped over seventeen million copies in the first eight days, which is more than the original game had sold in its first eight years, though shipments are not the same as sales to players. It has since sold tens of millions of copies, and reported totals differ between sources. The game is admired for its detailed world, in which you can hunt, fish, camp and talk with the other members of the gang.",
+                     "Be aware that it is a long game, which can take sixty hours or more, and is rated for mature audiences, with violence. It moves at a slow pace, and rewards patience. If you play with a partner, one can drive while the other watches, since the story is a big part of the experience."
+                 ],
+        "start":  "Spend your first hour just riding and exploring the camp before following the missions.",
+        "together":  "Take turns at the controls, and let the other person choose how Arthur responds in conversations.",
+        "ask":  "What would you do if the life you knew was coming to an end?"
+    },
+    {
+        "id":  "ent-pick-242",
+        "theme":  "e14",
+        "title":  "Catan",
+        "hook":  "A board game about trading sheep for bricks, which started a revolution in how people play at home.",
+        "medium":  "Board game · Germany · 1995",
+        "body":  [
+                     "Catan, originally called Die Siedler von Catan, was designed by Klaus Teuber, a German dental technician, and first published in Germany in 1995. Players are settlers on an island made of hexagonal tiles that produce resources: wood, brick, wool, grain and ore. The aim is to build roads, settlements and cities, and the first to reach ten points wins. The board is different every time, because the tiles are shuffled.",
+                     "What sets it apart is that it is built on trading. On your turn, you can offer deals to others, and negotiation, bluffing and charm count as much as luck with the dice. It won the Spiel des Jahres, the German game of the year award, in 1995, and it helped to bring European style board games to an international audience. Reported sales vary by source and by year, but they are in the tens of millions of copies, one account putting it above forty million by 2023.",
+                     "It plays well with three or four, and the rules can be learned in about fifteen minutes. With two players, you may want to try a two-player variant. A game takes about an hour, and a good rule is to be generous in your trades early on, and strict later."
+                 ],
+        "start":  "Play the beginner setup suggested in the rulebook for your first game.",
+        "together":  "Agree on a house rule before you start, such as no trading in the last round.",
+        "ask":  "Would you rather be the generous trader, or the sharp bargainer?"
+    },
+    {
+        "id":  "ent-pick-243",
+        "theme":  "e18",
+        "title":  "Purple Rain",
+        "hook":  "Prince\u0027s 1984 album and film, which turned a Minneapolis musician into a worldwide star.",
+        "medium":  "Album and film · USA · 1984",
+        "body":  [
+                     "Purple Rain was released in June 1984 as the soundtrack to a film of the same name, which came out in July. It was Prince\u0027s first album credited to Prince and the Revolution, and its songs include When Doves Cry, Let\u0027s Go Crazy, I Would Die 4 U and the title ballad. The film, set in Minneapolis, tells a semi-autobiographical story of a young musician, called The Kid, who struggles with his family and his rivals.",
+                     "The record was a huge success. When Doves Cry became his first number one single in the United States, and the album stayed at the top of the Billboard 200 for twenty-four weeks. The film grossed more than sixty-eight million dollars in the United States and Canada, and the soundtrack won an Oscar for Best Original Song Score, a category that no longer exists, along with Grammy awards.",
+                     "The music mixes rock, funk, pop and soul, with a famous guitar solo at the end of the title track. When Doves Cry famously has no bass line, which was an unusual choice for a pop single. Listen to the album from start to finish, as it was meant to be heard, and then try the film, which has its flaws but is full of energy."
+                 ],
+        "start":  "Play the whole album in order without skipping, and save the title track for the end.",
+        "together":  "Each choose a favourite song, and explain what it makes you feel.",
+        "ask":  "Which song do you think will still be played in a hundred years?"
     }
 ]

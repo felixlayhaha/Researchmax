@@ -17972,5 +17972,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  21
+    },
+    {
+        "id":  "k22-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which theory of vision did Ibn al-Haytham argue for in his Book of Optics?",
+        "options":  [
+                        "Eyes send out rays that touch objects",
+                        "Light enters the eye from objects",
+                        "Vision happens only in the brain with no light involved",
+                        "Objects send out tiny copies of the eye"
+                    ],
+        "answer":  1,
+        "explanation":  "He argued for intromission: light comes from luminous bodies or is reflected from other objects and enters the eye, against Euclid and Ptolemy\u0027s extramission view.",
+        "source":  "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-002",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Ibn al-Haytham\u0027s Book of Optics gives an early description of which device?",
+        "options":  [
+                        "The telescope",
+                        "The camera obscura",
+                        "The microscope",
+                        "The sundial"
+                    ],
+        "answer":  1,
+        "explanation":  "The camera obscura projects an inverted image through a small hole, and he used it to show that light travels in straight lines.",
+        "source":  "https://en.wikipedia.org/wiki/Book_of_Optics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which year was the Treaty of Tordesillas signed by Spain and Portugal?",
+        "options":  [
+                        "1453",
+                        "1494",
+                        "1519",
+                        "1588"
+                    ],
+        "answer":  1,
+        "explanation":  "It was signed on 7 June 1494, after Columbus returned from his first voyage.",
+        "source":  "https://www.worldhistory.org/Treaty_of_Tordesillas/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Why did moving the Tordesillas line west give Portugal a claim to part of South America?",
+        "options":  [
+                        "The line ran 370 leagues west of Cape Verde, so the eastern bulge of Brazil fell on Portugal\u0027s side",
+                        "The pope gave Portugal all of South America",
+                        "Portugal had already settled Brazil",
+                        "Spain gave up its claims in a separate treaty"
+                    ],
+        "answer":  0,
+        "explanation":  "Because the line was set 370 leagues west of the Cape Verde Islands, the eastern bulge of what became Brazil lay on the Portuguese side.",
+        "source":  "https://en.unesco.org/memoryoftheworld/registry/613",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What name was given to the severe dust storm of 14 April 1935 in the American Great Plains?",
+        "options":  [
+                        "Black Sunday",
+                        "Red Tuesday",
+                        "Grey Monday",
+                        "Dark Friday"
+                    ],
+        "answer":  0,
+        "explanation":  "Black Sunday was one of the worst storms of the Dust Bowl, with millions of tonnes of topsoil estimated to have blown away.",
+        "source":  "https://www.history.com/this-day-in-history/april-14/a-major-dust-bowl-storm-strikes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which federal agency, led by Hugh Hammond Bennett, was created in 1935 to fight soil erosion?",
+        "options":  [
+                        "Soil Conservation Service",
+                        "Works Progress Administration",
+                        "Tennessee Valley Authority",
+                        "Farm Credit Bank"
+                    ],
+        "answer":  0,
+        "explanation":  "The Soil Conservation Service promoted contour ploughing, crop rotation and planting grass to hold the soil.",
+        "source":  "https://www.pbs.org/wgbh/americanexperience/features/dustbowl-drought/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "By what name was Mount Everest known in the Great Trigonometrical Survey before it was named?",
+        "options":  [
+                        "Peak I",
+                        "Peak XV",
+                        "Peak X",
+                        "Peak XX"
+                    ],
+        "answer":  1,
+        "explanation":  "It was called Peak XV, and in 1856 Andrew Waugh announced that it was the highest mountain in the world.",
+        "source":  "https://www.gpsworld.com/peak-xv-the-framework-that-measured-mount-everest/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What joint height of Mount Everest did Nepal and China announce in December 2020?",
+        "options":  [
+                        "8,848.86 metres",
+                        "8,611 metres",
+                        "8,900 metres",
+                        "8,844.43 metres"
+                    ],
+        "answer":  0,
+        "explanation":  "The 2020 figure of 8,848.86 metres was about 86 centimetres higher than the previously accepted 8,848 metres.",
+        "source":  "https://www.nationalgeographic.com/science/article/remeasuring-mount-everest-the-worlds-tallest-mountain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-009",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which principle did the Supreme Court establish in Marbury v. Madison in 1803?",
+        "options":  [
+                        "Presidential immunity",
+                        "Judicial review",
+                        "Equal protection",
+                        "Federal taxation"
+                    ],
+        "answer":  1,
+        "explanation":  "Judicial review is the power of courts to strike down laws that conflict with the Constitution.",
+        "source":  "https://www.archives.gov/milestone-documents/marbury-v-madison",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-010",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Who was Chief Justice when Marbury v. Madison was decided?",
+        "options":  [
+                        "John Jay",
+                        "John Marshall",
+                        "Roger Taney",
+                        "Oliver Ellsworth"
+                    ],
+        "answer":  1,
+        "explanation":  "John Marshall wrote the unanimous opinion, after serving as John Adams\u0027s secretary of state.",
+        "source":  "https://www.fjc.gov/history/cases/cases-that-shaped-the-federal-courts/marbury-v-madison",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-011",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What do psychologists call the tendency to get used to changes in circumstances, so that their emotional impact fades?",
+        "options":  [
+                        "Hedonic adaptation",
+                        "Confirmation bias",
+                        "Cognitive dissonance",
+                        "Anchoring"
+                    ],
+        "answer":  0,
+        "explanation":  "It is also called the hedonic treadmill, after work by Brickman and Campbell.",
+        "source":  "https://en.wikipedia.org/wiki/Hedonic_treadmill",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-012",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which two groups did the 1978 study by Brickman, Coates and Janoff-Bulman compare with a control group?",
+        "options":  [
+                        "Lottery winners and accident victims",
+                        "Athletes and musicians",
+                        "Students and teachers",
+                        "Twins raised apart and together"
+                    ],
+        "answer":  0,
+        "explanation":  "The study compared 22 lottery winners and 29 people paralysed in accidents with people who had experienced neither.",
+        "source":  "https://pubmed.ncbi.nlm.nih.gov/690806/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-013",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "In which 1785 work did Kant set out the categorical imperative?",
+        "options":  [
+                        "Critique of Pure Reason",
+                        "Groundwork of the Metaphysics of Morals",
+                        "Perpetual Peace",
+                        "Critique of Judgment"
+                    ],
+        "answer":  1,
+        "explanation":  "The Groundwork offers the categorical imperative as a test of the maxims behind our actions.",
+        "source":  "https://plato.stanford.edu/entries/kant-moral/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-014",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Kant\u0027s humanity formula says we should treat people as what?",
+        "options":  [
+                        "Always as an end, never merely as a means",
+                        "Always as a means to happiness",
+                        "Only as equals in wealth",
+                        "As servants of the state"
+                    ],
+        "answer":  0,
+        "explanation":  "Persons have dignity as rational agents, so they must not be used only as tools for our purposes.",
+        "source":  "https://plato.stanford.edu/entries/kant-moral/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-015",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Anansi the trickster spider comes from the folk tales of which people?",
+        "options":  [
+                        "The Akan",
+                        "The Maasai",
+                        "The Zulu",
+                        "The Yoruba"
+                    ],
+        "answer":  0,
+        "explanation":  "The Akan live in what is now Ghana and neighbouring countries, and the word anansi means spider.",
+        "source":  "https://en.wikipedia.org/wiki/Anansi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-016",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "In the best-known tale, from whom did Anansi obtain all the stories of the world?",
+        "options":  [
+                        "The sky god Nyame",
+                        "A river spirit",
+                        "His wife",
+                        "A leopard"
+                    ],
+        "answer":  0,
+        "explanation":  "Nyame set him difficult tasks, and the stories became known as Anansesem, or spider tales.",
+        "source":  "https://ebsco.com/research-starters/literature-and-writing/anansi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "How was Frida Kahlo able to paint self-portraits while she recovered in bed after her 1925 bus accident?",
+        "options":  [
+                        "A mirror was set above her bed",
+                        "She used photographs by her father",
+                        "She painted from memory only",
+                        "A model sat for her"
+                    ],
+        "answer":  0,
+        "explanation":  "A mirror was fixed above her bed, and self-portraits became a central theme of her work.",
+        "source":  "https://www.history.com/articles/frida-kahlo-bus-accident-art",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-018",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which 1939 Kahlo painting shows two versions of herself holding hands, with their hearts linked?",
+        "options":  [
+                        "The Broken Column",
+                        "The Two Fridas",
+                        "Henry Ford Hospital",
+                        "Self-Portrait with Thorn Necklace"
+                    ],
+        "answer":  1,
+        "explanation":  "It is often read as a response to her divorce from Diego Rivera.",
+        "source":  "https://www.biography.com/artists/frida-kahlo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-019",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Where did the party often called the birth of hip hop take place on 11 August 1973?",
+        "options":  [
+                        "1520 Sedgwick Avenue in the Bronx",
+                        "A club in Harlem",
+                        "A park in Brooklyn",
+                        "A theatre in Queens"
+                    ],
+        "answer":  0,
+        "explanation":  "DJ Kool Herc played at his sister Cindy\u0027s back-to-school party in the recreation room of the building.",
+        "source":  "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-020",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What did DJ Kool Herc do with two copies of the same record?",
+        "options":  [
+                        "Played them backwards",
+                        "Switched between them to extend the instrumental breaks",
+                        "Mixed them with live strings",
+                        "Played both at once in the same key"
+                    ],
+        "answer":  1,
+        "explanation":  "Extending the breaks gave dancers the part they loved most, and became the basis of hip hop music.",
+        "source":  "https://www.rollingstone.com/music/music-features/kool-herc-hip-hop-50-august-11-1973-1234802035/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which country is the earliest clear origin of chess, as the game chaturanga?",
+        "options":  [
+                        "India",
+                        "Greece",
+                        "China",
+                        "Egypt"
+                    ],
+        "answer":  0,
+        "explanation":  "Chaturanga was played in north India by about the sixth century CE.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_chess",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Where does the word checkmate come from?",
+        "options":  [
+                        "Persian shah mat",
+                        "Latin cum matrimonio",
+                        "Greek kheirmata",
+                        "Hindi chal mat"
+                    ],
+        "answer":  0,
+        "explanation":  "It is usually taken to mean that the king is helpless, or dead.",
+        "source":  "https://www.worldhistory.org/article/2793/the-history-of-chess/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-023",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "In what year was Samuel Johnson\u0027s Dictionary of the English Language published?",
+        "options":  [
+                        "1655",
+                        "1755",
+                        "1855",
+                        "1828"
+                    ],
+        "answer":  1,
+        "explanation":  "It appeared on 15 April 1755 and was the leading English dictionary for over a century.",
+        "source":  "https://www.ebsco.com/research-starters/literature-and-writing/samuel-johnsons-dictionary-published",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "k22-024",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What did Johnson admit in the preface to his dictionary about fixing the language?",
+        "options":  [
+                        "That it could not be done, since language changes",
+                        "That it was already complete",
+                        "That only the king could fix it",
+                        "That it needed an academy like France"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote that to enchain syllables and to lash the wind are equally the undertakings of pride.",
+        "source":  "https://www.neh.gov/humanities/2009/septemberoctober/feature/what-samuel-johnson-really-did",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Pulp Fiction?",
+        "options":  [
+                        "Martin Scorsese",
+                        "Quentin Tarantino",
+                        "David Fincher",
+                        "Oliver Stone"
+                    ],
+        "answer":  1,
+        "explanation":  "Tarantino directed it and co-wrote it with Roger Avary.",
+        "source":  "https://www.oscars.org/collection-highlights/pulp-fiction",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "For which Oscar did Pulp Fiction win, out of its seven nominations?",
+        "options":  [
+                        "Best Picture",
+                        "Best Original Screenplay",
+                        "Best Director",
+                        "Best Supporting Actor"
+                    ],
+        "answer":  1,
+        "explanation":  "Tarantino and Roger Avary won for the screenplay, the film\u0027s only win.",
+        "source":  "https://en.wikipedia.org/wiki/Pulp_Fiction",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "What is unusual about the dialogue in The Umbrellas of Cherbourg?",
+        "options":  [
+                        "It is all sung",
+                        "It is all in rhyme",
+                        "It is in three languages",
+                        "There is none"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a sung-through musical with no spoken dialogue.",
+        "source":  "https://en.wikipedia.org/wiki/The_Umbrellas_of_Cherbourg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who composed the music for The Umbrellas of Cherbourg?",
+        "options":  [
+                        "Michel Legrand",
+                        "Maurice Jarre",
+                        "Ennio Morricone",
+                        "Georges Delerue"
+                    ],
+        "answer":  0,
+        "explanation":  "Legrand\u0027s score established his reputation, and the song I Will Wait for You was nominated for an Oscar.",
+        "source":  "https://www.bfi.org.uk/features/umbrellas-cherbourg-turns-50",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed A Brighter Summer Day?",
+        "options":  [
+                        "Hou Hsiao-hsien",
+                        "Edward Yang",
+                        "Ang Lee",
+                        "Wong Kar-wai"
+                    ],
+        "answer":  1,
+        "explanation":  "Edward Yang made it in 1991, and it runs about four hours.",
+        "source":  "https://www.criterion.com/films/28596-a-brighter-summer-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which real event inspired A Brighter Summer Day?",
+        "options":  [
+                        "A 1961 killing in Taipei by a teenage boy",
+                        "A gang war in Hong Kong",
+                        "A shipwreck near Taiwan",
+                        "A typhoon in Taipei"
+                    ],
+        "answer":  0,
+        "explanation":  "The film draws on a crime that shocked Taiwan in 1961.",
+        "source":  "https://www.criterion.com/films/28596-a-brighter-summer-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "In which Indian city is Gully Boy set?",
+        "options":  [
+                        "Delhi",
+                        "Mumbai",
+                        "Kolkata",
+                        "Chennai"
+                    ],
+        "answer":  1,
+        "explanation":  "Murad lives in a crowded Mumbai neighbourhood.",
+        "source":  "https://en.wikipedia.org/wiki/Gully_Boy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which two real rappers inspired Gully Boy?",
+        "options":  [
+                        "Divine and Naezy",
+                        "Badshah and Honey Singh",
+                        "Raftaar and Emiway",
+                        "Kaam Bhaari and Seedhe Maut"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is inspired by the lives of the street rappers Divine and Naezy.",
+        "source":  "https://en.wikipedia.org/wiki/Gully_Boy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Once Upon a Time in Anatolia?",
+        "options":  [
+                        "Nuri Bilge Ceylan",
+                        "Fatih Akin",
+                        "Asghar Farhadi",
+                        "Elia Suleiman"
+                    ],
+        "answer":  0,
+        "explanation":  "Ceylan directed it in 2011.",
+        "source":  "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Anatolia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "At Cannes 2011, Once Upon a Time in Anatolia shared the Grand Prix with which film?",
+        "options":  [
+                        "The Kid with a Bike",
+                        "The Tree of Life",
+                        "Melancholia",
+                        "Drive"
+                    ],
+        "answer":  0,
+        "explanation":  "The Dardenne brothers\u0027 film shared the prize.",
+        "source":  "https://www.festival-cannes.com/en/2011/grand-prix-2/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which country was Embrace of the Serpent made?",
+        "options":  [
+                        "Colombia",
+                        "Chile",
+                        "Mexico",
+                        "Peru"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a Colombia, Venezuela and Argentina co-production directed by Ciro Guerra.",
+        "source":  "https://en.wikipedia.org/wiki/Embrace_of_the_Serpent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Embrace of the Serpent was the first film from which country nominated for an Oscar?",
+        "options":  [
+                        "Colombia",
+                        "Brazil",
+                        "Argentina",
+                        "Ecuador"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated in the foreign language category and was Colombia\u0027s first nominee.",
+        "source":  "https://en.wikipedia.org/wiki/Embrace_of_the_Serpent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-013",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Which filmmaker, often called the father of African cinema, directed MoolaadÃ©?",
+        "options":  [
+                        "Ousmane SembÃ¨ne",
+                        "Souleymane CissÃ©",
+                        "Abderrahmane Sissako",
+                        "Djibril Diop MambÃ©ty"
+                    ],
+        "answer":  0,
+        "explanation":  "SembÃ¨ne was in his eighties when he made it.",
+        "source":  "https://en.wikipedia.org/wiki/Moolaad%C3%A9",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-014",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Which Cannes prize did MoolaadÃ© win in 2004?",
+        "options":  [
+                        "Un Certain Regard prize",
+                        "Palme d\u0027Or",
+                        "Best Director",
+                        "Camera d\u0027Or"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Un Certain Regard prize.",
+        "source":  "https://www.festival-cannes.com/en/films/moolaade",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-015",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "How old was Anna Paquin when she won her Oscar for The Piano?",
+        "options":  [
+                        "Eleven",
+                        "Fifteen",
+                        "Seven",
+                        "Eighteen"
+                    ],
+        "answer":  0,
+        "explanation":  "She was eleven, the second youngest competitive Oscar winner after Tatum O\u0027Neal.",
+        "source":  "https://en.wikipedia.org/wiki/The_Piano",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-016",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "What distinction did Jane Campion earn at Cannes in 1993 for The Piano?",
+        "options":  [
+                        "First woman to win the Palme d\u0027Or",
+                        "First New Zealander to win the Camera d\u0027Or",
+                        "First director to win it twice",
+                        "First person to win without a script"
+                    ],
+        "answer":  0,
+        "explanation":  "She remains the only woman to have won the Palme d\u0027Or on her own.",
+        "source":  "https://www.screendaily.com/the-piano-1993/5098254.article",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-017",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created Black Mirror?",
+        "options":  [
+                        "Charlie Brooker",
+                        "Ricky Gervais",
+                        "Armando Iannucci",
+                        "Steven Moffat"
+                    ],
+        "answer":  0,
+        "explanation":  "Brooker is a British writer and satirist.",
+        "source":  "https://en.wikipedia.com/wiki/Black_Mirror",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "On which British channel did Black Mirror first air, before moving to Netflix?",
+        "options":  [
+                        "Channel 4",
+                        "BBC One",
+                        "ITV",
+                        "Sky One"
+                    ],
+        "answer":  0,
+        "explanation":  "The first two series aired on Channel 4 from 2011.",
+        "source":  "https://en.wikipedia.com/wiki/Black_Mirror",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which company made Red Dead Redemption 2?",
+        "options":  [
+                        "Rockstar Games",
+                        "Ubisoft",
+                        "Naughty Dog",
+                        "CD Projekt Red"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in October 2018.",
+        "source":  "https://www.fortune.com/2018/10/30/red-dead-redemption-2-sales-record",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Who do you play in Red Dead Redemption 2?",
+        "options":  [
+                        "John Marston",
+                        "Arthur Morgan",
+                        "Dutch van der Linde",
+                        "Micah Bell"
+                    ],
+        "answer":  1,
+        "explanation":  "Arthur Morgan is a member of the Van der Linde gang.",
+        "source":  "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who designed the board game Catan?",
+        "options":  [
+                        "Klaus Teuber",
+                        "Reiner Knizia",
+                        "Uwe Rosenberg",
+                        "Alan R. Moon"
+                    ],
+        "answer":  0,
+        "explanation":  "Teuber, a German dental technician, designed it.",
+        "source":  "https://en.wikipedia.org/wiki/Klaus_Teuber",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which award did Catan win in 1995?",
+        "options":  [
+                        "Spiel des Jahres",
+                        "Origins Award",
+                        "Golden Geek",
+                        "Mensa Select"
+                    ],
+        "answer":  0,
+        "explanation":  "The Spiel des Jahres is the German game of the year award.",
+        "source":  "https://en.wikipedia.org/wiki/Klaus_Teuber",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "In which city is the film Purple Rain set?",
+        "options":  [
+                        "Minneapolis",
+                        "Detroit",
+                        "Los Angeles",
+                        "New York"
+                    ],
+        "answer":  0,
+        "explanation":  "Prince came from Minneapolis, and the film is semi-autobiographical.",
+        "source":  "https://www.mnhs.org/mnopedia/search/index/purple-rain-film-and-album",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
+    },
+    {
+        "id":  "e22-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which Purple Rain single became Prince\u0027s first number one hit?",
+        "options":  [
+                        "When Doves Cry",
+                        "Purple Rain",
+                        "Kiss",
+                        "Raspberry Beret"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released about five weeks before the album.",
+        "source":  "https://en.wikipedia.org/wiki/Purple_Rain_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  22
     }
 ]

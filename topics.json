@@ -5047,5 +5047,272 @@
                          "The Vienna Musikverein has an exhibition on 200 years of the Ninth."
                      ],
         "ask":  "What piece of music would you want to be played if everyone in the world were listening?"
+    },
+    {
+        "id":  "top-232",
+        "title":  "Ibn al-Haytham and how we came to understand sight",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "A scholar in eleventh-century Cairo used experiments to show that we see because light enters the eye, overturning an idea that had lasted for over a thousand years.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "Ibn al-Haytham, known in Europe as Alhazen, was born in Basra, in what is now Iraq, around 965 CE, and worked for much of his life in Cairo, under the Fatimid dynasty. He was a mathematician and natural philosopher, who wrote on astronomy, geometry and optics. The most important of his works is the Book of Optics, in Arabic Kitab al-Manazir, in seven volumes, which is usually dated to the years from about 1011 to 1021. It became one of the most influential books in the history of science.",
+                     "One of the great puzzles at the time was how vision works. Some ancient thinkers, including Euclid and Ptolemy, held what is called the extramission theory, which says that the eye sends out rays that touch objects and bring back the sense of them. Others, such as Aristotle, favoured the idea that something travels from the object to the eye. Ibn al-Haytham argued firmly for the second view. He claimed that light comes from luminous bodies, or is reflected from other objects, and enters the eye, and that this is what makes sight possible.",
+                     "His arguments were not only philosophical. He reasoned from experience and tested his ideas. For example, he pointed out that looking at a bright light causes pain and afterimages in the eye, which is hard to explain if rays only go out. He also studied how light travels in straight lines, how it is reflected from mirrors, and how it is refracted, or bent, when passing from air into water or glass. He tried to describe these things with geometry and with measurements.",
+                     "The Book of Optics also gives an early and clear description of the camera obscura, the dark chamber with a small hole through which an inverted image of the outside world is projected onto a wall. He used it to show that light travels in straight lines, and that images are formed by the rays passing through the hole. The same principle later became the basis of the pinhole camera, and eventually of photography. He also analysed the structure of the eye, although some of his anatomical ideas were mistaken.",
+                     "Many historians praise Ibn al-Haytham for his method. He insisted that scientists should doubt authorities, test claims by experiment, and combine observation with reasoning. Some writers have called him the first true scientist, though this is a matter of opinion, and others point out that scientific habits of thought have many roots, and appear in other places. What is clear is that his approach was unusually systematic for his time.",
+                     "The Book of Optics was translated into Latin around the end of the twelfth century, or the beginning of the thirteenth, and it was read by European scholars including Roger Bacon, and, in the Renaissance, by artists and theorists who were interested in perspective. In the seventeenth century, Johannes Kepler built on this tradition when he explained how the lens of the eye forms an image on the retina.",
+                     "Ibn al-Haytham is also said to have spent a period under house arrest, after promising the caliph that he could regulate the flooding of the Nile, and then realising that this was impossible. The story is not well documented. But it reminds us that scientists in all ages have worked under pressures, and that ideas about light that we now teach to schoolchildren once needed to be argued for."
+                 ],
+        "pointers":  [
+                         "Nature has an article on the legacy of Ibn al-Haytham and his Book of Optics.",
+                         "Try making a pinhole camera from a box, to see an inverted image."
+                     ],
+        "ask":  "What simple experiment could you do at home to test an idea that everyone around you takes for granted?"
+    },
+    {
+        "id":  "top-233",
+        "title":  "The Treaty of Tordesillas: dividing the world between two kingdoms",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "In 1494, Spain and Portugal drew a line down the Atlantic and agreed that everything to one side was theirs, and everything to the other side belonged to their rival.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "In the fifteenth century, Portugal led the way in exploring the Atlantic coast of Africa. Its ships sailed ever further south, in search of gold, enslaved people and a sea route to Asia. Spain, which was newly united under Ferdinand and Isabella, joined the race later. When Christopher Columbus returned from his first voyage in 1493, claiming lands to the west, it was clear that the two Iberian powers might clash over who had the right to what he had found.",
+                     "They turned to the pope, who was seen as a judge of such disputes. Pope Alexander VI, who was Spanish by birth, issued a series of documents, called bulls, in 1493. One of them drew a line running from the North Pole to the South Pole, about one hundred leagues to the west of the Azores and the Cape Verde Islands, and gave Spain the rights to lands to the west of it that were not already held by a Christian ruler. Portugal objected, since this left its sea routes too restricted.",
+                     "Spain and Portugal negotiated directly. On 7 June 1494, they signed the Treaty of Tordesillas, in a small town in Spain. The line was moved west, to a distance of 370 leagues west of the Cape Verde Islands. Lands to the east of the line were to belong to Portugal, and those to the west to Spain. The move gave the Portuguese room to sail around Africa, and, as it turned out, it gave them a claim to the eastern bulge of South America, which became Brazil.",
+                     "There were practical problems. The treaty was vague about where the line lay, since a league could be measured in different ways, and from which island it should be measured. Even more seriously, sailors at the time had no reliable way to measure longitude, so it was hard to tell which side of the line a place was on. The question became more urgent when explorers reached the other side of the world, since a line drawn around the globe has to have two halves.",
+                     "That question came up in the Pacific. After the voyage of Ferdinand Magellan, which sailed around the world, Spain and Portugal quarrelled over the Moluccas, or Spice Islands. In 1529, they signed the Treaty of Zaragoza, which set an opposite line in the east. Portugal kept the Moluccas, in return for a payment to Spain. Sources differ on the exact placement of the line, which was also imprecise.",
+                     "Other powers did not accept the arrangement. The French king Francis I is said to have asked to see the clause in Adam\u0027s will that left the world to Spain and Portugal, though the story may be embellished. England, France and the Netherlands sent their own ships, and set up colonies in the Americas, and elsewhere. The treaty also ignored the people who already lived in the lands that were divided.",
+                     "The Treaty of Tordesillas is a striking example of how Europeans of the time imagined the world as something that could be divided up on a map. It helps to explain why Brazil speaks Portuguese, while most of Latin America speaks Spanish. The original document is kept in Portugal, and UNESCO has included it in its Memory of the World register."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on the Treaty of Tordesillas.",
+                         "UNESCO\u0027s Memory of the World register lists the treaty."
+                     ],
+        "ask":  "Why do you think the pope was asked to settle a dispute between two kings?"
+    },
+    {
+        "id":  "top-234",
+        "title":  "The Dust Bowl: the farming disaster that blew across America",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "In the 1930s, a drought and a plough turned the soil of the Great Plains into clouds that darkened cities a thousand miles away.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "The Great Plains of North America were once covered by native grasses, whose deep roots held the soil in place against the strong winds. For thousands of years, the grasslands supported bison, and the Indigenous peoples who hunted them. In the late nineteenth century, settlers moved in, encouraged by government land schemes. After the First World War, high prices for wheat and the arrival of tractors led many farmers to plough up millions of hectares of prairie, and to plant wheat, often with little thought for conservation.",
+                     "In 1930, a long drought began. It was one of a series of dry periods in the region, but the new conditions were especially harsh. Without the grasses to hold it, the dry topsoil began to blow away. The Great Depression, which had begun in 1929, made matters worse, since falling crop prices left farmers with no money to try different methods. From about 1931, severe dust storms became frequent, across parts of Oklahoma, Texas, Kansas, Colorado and New Mexico.",
+                     "The most famous storm took place on 14 April 1935, a day known as Black Sunday. A huge wall of dust swept across the southern plains, turning day into night. Reports say that millions of tonnes of topsoil were blown away. The day after, a journalist, Robert Geiger of the Associated Press, wrote about life in what he called the dust bowl, and the name stuck. Dust blew as far as Washington, DC, and ships far out in the Atlantic found it on their decks.",
+                     "Life in the region was grim. Dust got into homes, food and lungs. Many people, especially children and older people, suffered from respiratory illness, which was sometimes called dust pneumonia. Livestock died, crops failed, and banks foreclosed on farms. Tens of thousands of families left the region, many heading west to California, in search of work. They were often called Okies, although many were not from Oklahoma, and they faced hardship and prejudice when they arrived.",
+                     "The government responded. In 1935, the federal government created the Soil Conservation Service, led by Hugh Hammond Bennett, a soil scientist who had long warned about erosion. Farmers were encouraged to adopt practices such as contour ploughing, crop rotation, and leaving stubble in the fields, and some land was taken out of cultivation and replanted with grass. A programme to plant belts of trees, known as the Shelterbelt Project, aimed to slow the wind.",
+                     "The rains returned in 1939 and the early 1940s, and the worst of the Dust Bowl ended. The experience left a lasting mark on American culture. John Steinbeck\u0027s novel The Grapes of Wrath, published in 1939, told the story of a family who left for California, and Woody Guthrie wrote songs about the dust. Photographers such as Dorothea Lange recorded the faces of those who suffered.",
+                     "It is worth remembering that the people who lived through these years were not passive. Many farmers tried to hold on, and neighbours helped one another, with communities holding dances and gatherings even under a layer of dust. Others left, and the choice between staying and going was a painful one that families faced again and again.",
+                     "The Dust Bowl is often cited as an example of a disaster that was partly caused by human decisions, since a drought on its own might not have led to such damage. It remains a warning about land use and climate, and about the long-term cost of short-term gain. Farmers on the plains today still use the soil conservation methods that were developed in response."
+                 ],
+        "pointers":  [
+                         "PBS American Experience has a film and website about the Dust Bowl.",
+                         "Search for Dorothea Lange\u0027s photograph Migrant Mother."
+                     ],
+        "ask":  "What lesson from the Dust Bowl do you think we have not fully learned?"
+    },
+    {
+        "id":  "top-235",
+        "title":  "Measuring Everest: the mathematics of the highest mountain",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "A team of surveyors, working from hundreds of kilometres away with brass instruments, calculated the height of the tallest mountain on Earth, and they were off by only a few metres.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "In the early nineteenth century, the British East India Company began a massive project to map the Indian subcontinent. It was called the Great Trigonometric Survey, and it lasted for decades. The method was based on triangles. Surveyors measured a long baseline very accurately, and then used a heavy instrument called a theodolite to measure angles to distant points, which allowed them to calculate distances and heights by trigonometry. The work needed great precision, as well as patience and physical endurance.",
+                     "The Survey was led for some years by George Everest, a Welsh-born officer, who was Surveyor General of India from 1830 to 1843. His successor, Andrew Waugh, was in charge when the Himalayan peaks were measured. Because Nepal was closed to foreigners, the surveyors had to take readings from the plains of India, at distances of 150 to 200 kilometres. Several peaks were measured from different stations, and the results were collected in the Survey\u0027s offices in Dehradun and Calcutta.",
+                     "One peak was given the unglamorous name of Peak XV. The calculations by Indian mathematicians, among them Radhanath Sikdar, a brilliant mathematician who headed the computing office, suggested that it was taller than any other. The figures had to be adjusted for many factors, such as the curvature of the Earth and the bending of light rays by the atmosphere. In 1856, Waugh announced that Peak XV was the highest mountain in the world, at 29,002 feet, or about 8,840 metres.",
+                     "Waugh proposed that the mountain should be named after his predecessor, George Everest, who was reluctant, and who pointed out that the name could not be written in Hindi or pronounced easily by locals. But the name Mount Everest was adopted. The mountain already had local names, including Chomolungma in Tibetan, and Sagarmatha in Nepali. An often repeated story says that the height was exactly 29,000 feet, and that Waugh added two feet so that it would not look rounded, but this is a tale that may be exaggerated.",
+                     "The figure of 8,848 metres was derived from a later calculation by the Survey of India in the 1950s, and it became the accepted height. But there was a disagreement. Nepal measured the height including the snow cap at the summit, while China used the height of the rock, which was a few metres lower. The Earth\u0027s crust is also in motion, and the height of the mountain changes slightly over time, as the Himalayas continue to rise by a few millimetres a year, and large earthquakes may shift the peaks.",
+                     "In December 2020, Nepal and China announced a joint figure after each had remeasured the mountain, using modern techniques such as GPS and satellite measurements. The new height was 8,848.86 metres, which is a little under a metre above the previously accepted figure. The agreement ended a long dispute, and showed that cooperation could produce a result.",
+                     "The measurement of Everest is a story of the power of mathematics, but also of the role of Indian surveyors and computers, whose names were often forgotten. It also shows that even apparently fixed facts, such as the height of a mountain, depend on definitions and methods, and they can be refined. The next time you read the height of a mountain, it is worth asking exactly what was measured."
+                 ],
+        "pointers":  [
+                         "National Geographic has an article on the remeasurement of Everest in 2020.",
+                         "Search for Radhanath Sikdar and the Great Trigonometrical Survey."
+                     ],
+        "ask":  "Which famous number do you think might actually be less certain than it seems?"
+    },
+    {
+        "id":  "top-236",
+        "title":  "Marbury v. Madison: how courts gained the power to strike down laws",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "A dispute over a minor job in 1801 led to one of the most important decisions in American legal history.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "The United States Constitution, written in 1787, sets up three branches of government: the legislative, the executive and the judicial. It says that the Supreme Court is the highest court, but it does not say explicitly what the Court may do if it believes that a law passed by Congress conflicts with the Constitution. This power, called judicial review, is not spelled out. It was claimed by the Court in a case decided in 1803, which has become one of the best-known in American law.",
+                     "The case grew out of a bitter election. In 1800, Thomas Jefferson defeated the incumbent president, John Adams. In the last days of his term, Adams and the outgoing Congress created a number of new judicial posts, and Adams appointed supporters to fill them, including William Marbury, who was named a justice of the peace in the District of Columbia. These were known as the midnight appointments. Their commissions had to be signed and delivered, but some were not delivered before Jefferson took office in March 1801.",
+                     "Jefferson\u0027s new secretary of state, James Madison, refused to deliver the remaining commissions. Marbury and three others went to the Supreme Court, and asked it to order Madison to deliver them, using a type of order called a writ of mandamus. They relied on a section of the Judiciary Act of 1789, which seemed to give the Court the power to issue such writs directly. The chief justice at the time was John Marshall, who had been Adams\u0027s secretary of state, and who, in fact, had been responsible for delivering the commissions, which made the situation delicate.",
+                     "Marshall faced a dilemma. If the Court ordered Madison to deliver the commission, Jefferson\u0027s administration might simply ignore it, which would show that the Court was weak. If the Court refused, it would seem to give in to the president. He found a way out. In his opinion, he said that Marbury had a right to the commission, and that the law gave him a remedy. But then he held that the section of the 1789 Act that gave the Court the power to issue the writ went beyond what the Constitution allows, and was therefore void.",
+                     "In this way, Marshall gave up a small power, the ability to hear this kind of case directly, in order to establish a far greater one. He wrote that it is emphatically the province and duty of the judicial department to say what the law is, and that a law that is repugnant to the Constitution is void. The Court\u0027s decision was unanimous. Jefferson\u0027s party got the result it wanted, in that Marbury did not get his job, and so it did not object strongly.",
+                     "For decades, the Court did not use the power to strike down federal laws again, and the next time was in the Dred Scott decision of 1857. Over time, judicial review became a central feature of American government. The Court has used it to strike down laws on subjects from segregation to campaign finance, and its decisions are often controversial. Other countries have adopted similar systems, in different forms.",
+                     "Historians argue about whether Marshall invented a power that the framers had intended, or whether he made a political decision under pressure. Either way, the case shows how a major constitutional principle can arise from a small dispute, and from the skill of a judge in avoiding a trap."
+                 ],
+        "pointers":  [
+                         "The National Archives has a Milestone Documents page on Marbury v. Madison.",
+                         "The Federal Judicial Center describes the case in its Cases that Shaped the Federal Courts series."
+                     ],
+        "ask":  "Who do you think should have the final word on whether a law is constitutional: judges, legislators or voters?"
+    },
+    {
+        "id":  "top-237",
+        "title":  "Hedonic adaptation: why new things stop feeling new",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "We often expect that a big change in our lives will bring lasting happiness or sorrow, but the mind tends to adjust more than we think.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "Think about something you really wanted, such as a new phone, a new home or a promotion. When you got it, you probably felt delighted. But a few months later, it may have felt ordinary. Psychologists call this tendency hedonic adaptation. Hedonic comes from a Greek word for pleasure. The idea is that people get used to changes in their circumstances, so that both good and bad events have less impact on happiness over time than we expect.",
+                     "The idea has a long history, but one study from 1978 made it famous. The psychologists Philip Brickman, Dan Coates and Ronnie Janoff-Bulman compared 22 people who had won large sums in a lottery, 29 people who had become paralysed after accidents, and a group of people who had not experienced either event. The lottery winners did not report being much happier than others, and they took less pleasure from ordinary events such as chatting with a friend or reading a magazine. The accident victims were less happy than the others, but not as unhappy as one might expect.",
+                     "The researchers explained this in terms of contrast and habituation. After a lottery win, ordinary pleasures seem dull by contrast, and the new circumstances soon become the new normal. After a serious injury, the past looks bright, but over time, new routines and new sources of satisfaction appear. Brickman and the psychologist Donald Campbell had earlier compared this to a treadmill, on which people run to stay in the same place, and the term hedonic treadmill became popular.",
+                     "The study has been much discussed, and also criticised. It was small, and later analyses by economists have argued that it is often overstated, since the lottery winners in fact reported somewhat higher life satisfaction than the control group, though the difference was not statistically significant in the original sample. The accident victims were still less happy than average. And later research suggests that adaptation is not complete, nor equal for all kinds of events.",
+                     "The psychologist Ed Diener and others have argued that people do not return to a neutral point. Some life events, such as the death of a spouse or long-term unemployment, appear to leave a lasting effect on well-being, and recovery may be slow or partial. On the other hand, many people adapt to things such as a new income or a move to a nicer place faster than they predict. Our forecasts of our future feelings are often poor, especially for the positive changes we look forward to.",
+                     "This has practical consequences. If we adapt quickly to material goods, spending on experiences, relationships and helping others may bring more lasting satisfaction. Some research suggests that variety, and activities that engage us, can slow adaptation, because they keep things fresh. Gratitude practices, such as noting what you appreciate, are also said to help, although the evidence for the size of such effects is mixed.",
+                     "It may help to remember that adaptation is not a flaw. It protects us from being overwhelmed by bad news, and it lets us keep going after loss. The difficulty is only that it works in both directions, so the thrill of good news also fades, which is why savouring a good moment on purpose can be worth the effort.",
+                     "The lesson is not that nothing matters, but that we should be wary of the belief that one thing will make us permanently happy, or permanently miserable. The mind is a flexible organ, and it can find new ways to cope. But we can also make choices, about how we spend our time and attention, which affect how we feel."
+                 ],
+        "pointers":  [
+                         "Search for the 1978 paper Lottery winners and accident victims: is happiness relative?",
+                         "Daniel Gilbert\u0027s book Stumbling on Happiness explores how we mispredict our feelings."
+                     ],
+        "ask":  "What is something you once longed for which now feels completely ordinary?"
+    },
+    {
+        "id":  "top-238",
+        "title":  "Kant\u0027s categorical imperative: a test for right and wrong",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "What if you could decide whether an action is right by asking one simple question about what would happen if everyone did it?",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Immanuel Kant, who lived from 1724 to 1804, spent almost his whole life in the Prussian city of Königsberg, now Kaliningrad in Russia. He was one of the most influential thinkers of the Enlightenment, and made major contributions to metaphysics, knowledge and ethics. In 1785, he published a short book on moral philosophy, the Groundwork of the Metaphysics of Morals. It set out an approach to ethics that remains central to the subject today.",
+                     "Kant began from the idea of a good will. He argued that the only thing that is good without qualification is a good will, meaning the intention to do what is right because it is right. Talents like intelligence or courage can be used for evil, and happiness is not good if it is undeserved. For Kant, an action has real moral worth only if it is done from duty, and not merely out of inclination or because of the results.",
+                     "If duty is what matters, how do we know what our duty is? Kant said that moral rules must be universal and binding on all rational beings, whatever they may want. He called such a rule a categorical imperative, in contrast to a hypothetical imperative, which tells you what to do if you want a certain goal, such as: if you want to be healthy, exercise. A categorical imperative applies unconditionally.",
+                     "He gave several versions of it. The best known is the formula of universal law: act only according to that maxim whereby you can at the same time will that it should become a universal law. A maxim is the principle behind your action. The test is to ask whether you could consistently want everyone to act on that principle. For example, consider making a false promise to get a loan that you do not intend to repay. If everybody did this, promises would be meaningless, and no one would lend. So the maxim defeats itself, and the act is wrong.",
+                     "Another version is the formula of humanity. It says to act so that you treat humanity, whether in your own person or in that of another, always at the same time as an end and never merely as a means. In other words, we should not use people only as tools for our purposes. Persons have dignity, because they are rational agents who can set their own goals. Kant believed that the different formulas express the same underlying principle.",
+                     "Kant\u0027s ethics has been influential in discussions of human rights, and of why it can be wrong to use people, even if good results come from it. It has also been criticised. Critics ask what to do when duties conflict, or whether rules should really be followed regardless of consequences. In a famous example, Kant argued that it was wrong to lie even to a murderer asking where your friend is hiding, which many find hard to accept. Later philosophers have proposed ways to adapt his ideas.",
+                     "You do not need to be a Kantian to find the test useful. When tempted to make an exception for yourself, you can ask: what if everybody did this? And when you are dealing with others, you can ask whether you are treating them as people with their own aims, or as a means to yours."
+                 ],
+        "pointers":  [
+                         "The Stanford Encyclopedia of Philosophy has an entry on Kant\u0027s moral philosophy.",
+                         "Search for Kant\u0027s example of the lying promise in the Groundwork."
+                     ],
+        "ask":  "Can you think of a small thing that is fine to do once, but would be harmful if everyone did it?"
+    },
+    {
+        "id":  "top-239",
+        "title":  "Anansi: the spider who owns all the stories",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "A clever trickster from West Africa crossed the Atlantic with enslaved people, and became a hero in the Caribbean and beyond.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "Anansi is a trickster, a character in the folk tales of the Akan people, who live in what is now Ghana and neighbouring countries. His name is the Akan word for spider, and he is usually shown as a spider, or as a man with spider qualities. Anansi is small and physically weak, but he is clever and sly, and he uses his wits to outsmart bigger and stronger creatures. In some stories, he is greedy and foolish, and falls into his own traps, and in others, he is a hero who brings benefits to humanity.",
+                     "The best known story explains how Anansi got the stories of the world. In the beginning, the sky god, Nyame, owned all the stories, and kept them in a box. Anansi wanted them for himself, and went to the sky to ask for them. Nyame said that the price was high. Anansi must bring him certain creatures that were hard to catch, such as a python, a hornet swarm, and a leopard, though the details of the tasks vary in different versions. Anansi tricked each of them in turn, and delivered them to Nyame. The god gave him the stories, and from then on, they were called Anansesem, or spider tales.",
+                     "There are many other tales. In some, Anansi tries to hoard all the wisdom in the world in a pot, and then he decides to hide it at the top of a tree. He ties the pot to his front, which makes climbing hard, until his child points out that he would find it easier to carry it on his back. Furious, he throws the pot down, and the wisdom spills out and is scattered for everyone. These stories use humour to teach lessons about greed, pride and the value of sharing.",
+                     "The tales travelled across the Atlantic. Millions of Africans were taken to the Americas as enslaved people, and among them were Akan speakers, who carried their stories with them. Anansi became a favourite figure in the Caribbean, especially in Jamaica, where he is often called Brer Nancy or Anancy, and in Suriname, Curaçao and elsewhere. For enslaved people, a small and weak figure who defeats the powerful by cunning had a special appeal, and the stories offered a way to talk about resistance and survival.",
+                     "Anansi stories also influenced stories told in the southern United States. Some scholars see him as an ancestor of Brer Rabbit, the trickster of African American folklore, although the relationship between the traditions is complex. Folklorists such as Martha Warren Beckwith recorded Jamaican Anansi tales in the early twentieth century, and writers like Louise Bennett, the Jamaican poet, helped to keep the tradition alive in performance.",
+                     "In the twenty-first century, Anansi has appeared in children\u0027s books, in cartoons, in the novel Anansi Boys by Neil Gaiman, and in many retellings by authors of African and Caribbean heritage. The stories continue to be told in schools and at festivals, with audiences invited to join in with songs and call-and-response.",
+                     "Anansi shows how stories travel and change, and how people can carry their culture with them in difficult conditions. The next time you tell a story to someone, you might think about the way that stories belong to everyone, and about how a small character can win with a clever idea."
+                 ],
+        "pointers":  [
+                         "Search for Anansi stories collected by R. S. Rattray in Akan-Ashanti Folk Tales.",
+                         "Look for Gcina Mhlophe or Anansi tellers performing the tales."
+                     ],
+        "ask":  "Which small character in a story you loved as a child won by being clever instead of strong?"
+    },
+    {
+        "id":  "top-240",
+        "title":  "Frida Kahlo: painting pain, identity and Mexico",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "After a terrible accident, a young woman lying in bed with a mirror above her began to paint the face she knew best.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "Frida Kahlo was born in 1907 in Coyoacán, near Mexico City, in a house that would later be known as the Casa Azul, or the Blue House. Her father was a German-born photographer, and her mother was of Mexican heritage. As a child, she contracted polio, which left one of her legs thinner than the other. She was a bright student, and planned to study medicine, until an accident changed her life.",
+                     "On 17 September 1925, when she was eighteen, the bus in which she was travelling collided with a streetcar. She suffered terrible injuries, including a broken spine, pelvis and leg, and she needed many operations in her life. During her long recovery, which she spent mostly in bed, she began to paint. Her parents arranged for a special easel, and a mirror was set above her bed, so that she could use herself as a model. From then on, self-portraits were a major theme of her work.",
+                     "In 1929, Kahlo married the famous muralist Diego Rivera, who was more than twenty years older. Their relationship was passionate and tumultuous, with infidelities on both sides, and they divorced in 1939 and remarried in 1940. She travelled with him to the United States, where he painted murals in San Francisco, Detroit and New York. She was influenced by Mexican folk art, by Aztec and Catholic imagery, and by the broader currents of modern art.",
+                     "Her paintings are often small, direct and full of symbols. She painted herself with thorns around her neck, with a monkey on her shoulder, or with her heart exposed. The Two Fridas, from 1939, shows two versions of herself, seated side by side and holding hands, with their hearts linked by a vein. It is often interpreted as a response to her divorce. In The Broken Column, from 1944, she shows her torso opened to reveal a cracked column in place of her spine, with nails piercing her skin. Many of her works explore physical pain, loss and identity.",
+                     "She said that she painted herself because she was often alone, and because she was the subject that she knew best. The André Breton, the founder of Surrealism, called her art surrealist, but she rejected the label, saying that she painted her own reality, not her dreams. In 1938, a New York gallery held her first solo exhibition, and in 1939, she travelled to Paris, where the Louvre bought one of her paintings, a first for a twentieth-century Mexican artist, according to accounts, though details vary.",
+                     "Kahlo\u0027s health declined in her later years, and she had her right leg amputated in 1953. She died in 1954, aged forty-seven, at the Blue House. In her lifetime, she was known mainly as the wife of Rivera, but from the 1970s and 1980s, interest in her work grew. She became an icon, especially for feminists and for Mexican and Latino communities, and her image appears on stamps, on clothes and in films.",
+                     "The Casa Azul is now a museum. Visitors can see her studio, her clothing, her corsets painted with symbols, and her garden. Her story has been told in books and in a 2002 film starring Salma Hayek. It is worth looking at her paintings themselves, which are often smaller than people expect, and which reward close attention."
+                 ],
+        "pointers":  [
+                         "The Museo Frida Kahlo, the Blue House, has an official website.",
+                         "Search for the painting The Two Fridas at the Museo de Arte Moderno in Mexico City."
+                     ],
+        "ask":  "What would your self-portrait include if it could show more than your face?"
+    },
+    {
+        "id":  "top-241",
+        "title":  "11 August 1973: the party that gave birth to hip hop",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "A teenager with two turntables and his sister\u0027s back-to-school party in the Bronx started a culture that spread around the world.",
+        "theme":  "k16",
+        "minutes":  4,
+        "body":  [
+                     "In the early 1970s, the Bronx, in New York City, was a place of poverty, abandoned buildings and fires. Many landlords had neglected their properties, and jobs had gone. But the neighbourhoods were also full of creativity. Young people, many of them Black and Latino, made their own entertainment, in parks, in community rooms and on the streets. Block parties, with DJs playing records through large speakers, were an important part of life.",
+                     "On 11 August 1973, a party took place in the recreation room of an apartment building at 1520 Sedgwick Avenue. It was organised by Cindy Campbell, who wanted to raise money for new clothes for the school year, and the DJ was her brother, Clive Campbell, then eighteen, who was known as DJ Kool Herc. He had come to New York from Jamaica as a boy, and he had grown up with the sound system culture of the island, where DJs played huge speakers at parties.",
+                     "Herc noticed that dancers at parties reacted most strongly to the short instrumental sections of funk records, known as breaks, in which the singing stopped and the drums and the bass took over. He used two copies of the same record, and two turntables, to extend those breaks, switching back and forth from one to the other, so that the dancers could keep going. This technique, sometimes called the merry-go-round, gave dancers the sounds that they wanted, and became the basis of hip hop music.",
+                     "Others helped to shape the new form. His friend Coke La Rock spoke over the music, and his rhymes, which encouraged the dancers and the crowd, were an early example of what became rapping, or MCing. Dancers, who were called b-boys and b-girls, developed breakdancing, and young artists made graffiti on subway trains. These four elements, DJing, MCing, breaking and graffiti, are often considered the pillars of hip hop culture. Later, a fifth element, knowledge, was often added.",
+                     "Other pioneers came in after Herc. Grandmaster Flash developed a more precise way of mixing and scratching records. Afrika Bambaataa, a former gang leader, founded the Universal Zulu Nation, which promoted peace and creativity among young people. In 1979, the Sugarhill Gang\u0027s Rapper\u0027s Delight became one of the first rap records to reach a wide audience, and in the 1980s, artists such as Run-DMC, Public Enemy and LL Cool J brought hip hop to the mainstream.",
+                     "Historians point out that it is simplistic to say that hip hop had a single birthday. The elements developed gradually, with many people involved, and some of the details of that August night are remembered differently. But the party at Sedgwick Avenue has become a symbol, and the building is recognised as the birthplace of the genre. In 2023, the fiftieth anniversary was celebrated around the world.",
+                     "It is also worth noting how much of this happened by improvisation. The equipment was often borrowed or built from parts, the venues were rec rooms and parks, and the audience was made up of neighbours. A new art form grew out of what was at hand, and out of a community that wanted to dance.",
+                     "Today, hip hop is one of the most influential forms of popular culture, with a global audience and many local varieties, from Seoul to Lagos to Mumbai. It began as the music of young people making something out of limited means, and it still carries that spirit. If you want to hear where it began, look for the funk records of the early 1970s, and listen for the breaks."
+                 ],
+        "pointers":  [
+                         "Rolling Stone has an article on Kool Herc and the history of hip hop\u0027s first day.",
+                         "Search for the building at 1520 Sedgwick Avenue, which is recognised as hip hop\u0027s birthplace."
+                     ],
+        "ask":  "What do you think young people today are making out of limited means?"
+    },
+    {
+        "id":  "top-242",
+        "title":  "The long road of chess: from India to the world",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "A war game from sixth-century India crossed Persia, the Arab world and Europe, and gained its most powerful piece along the way.",
+        "theme":  "k20",
+        "minutes":  4,
+        "body":  [
+                     "Chess is one of the oldest games still played in much the same form. Its origins are not known for certain, but most historians trace it to India, where a game called chaturanga was played by about the sixth century CE. The name means the four limbs, a term that referred to the four parts of an ancient Indian army: infantry, cavalry, elephants and chariots. These became the pawns, knights, bishops and rooks of the modern game. The game was played on an eight-by-eight board, with a king and a counsellor at the centre.",
+                     "From India, the game passed to Persia, where it was called chatrang. Sources say that it was known at the Persian court by the seventh century. A famous legend says that an Indian ruler sent the game to the Persian king, along with a challenge that his wise men should work out how it was played, and that the Persians succeeded. It was in Persia that the custom arose of warning that the king was under attack, which is the origin of the word check, and of the idea of checkmate, from the Persian shah mat, which is usually taken to mean the king is helpless, or perhaps the king is dead.",
+                     "After the Arab conquest of Persia in the seventh century, chess spread across the Islamic world, where it was called shatranj. It became popular with scholars and rulers, and a body of writing on strategy and problems developed. Great players were celebrated, and the Abbasid court in Baghdad had famous masters. Pieces were often carved in abstract shapes, since many Muslims avoided figurative images, and some sets of this kind survive.",
+                     "Chess reached Europe by several routes, including Muslim Spain and Sicily, and through trade and the travels of Vikings and Byzantines. By about the year 1000, it was played at the courts and monasteries of Europe, and medieval writers used it as a metaphor for society. The pieces were adapted to European ideas. The vizier became a queen, and the elephant became a bishop in many places, and the board was marked with squares in alternating colours.",
+                     "In the late fifteenth century, probably in Spain, the rules changed so that the queen became the most powerful piece, able to move any distance in any direction, and the bishop gained its long diagonal move. The new game was faster and more dramatic, and it was called mad queen chess in some places. It established the basic rules that we use today. Later developments included standard notation, international tournaments, and in 1886, the first official World Chess Championship.",
+                     "In the twentieth century, chess became a field for national rivalry, and for the study of the mind. Soviet players dominated for decades. In 1972, Bobby Fischer won the world title from Boris Spassky, in a match watched around the world during the Cold War. In 1997, the computer Deep Blue defeated the champion Garry Kasparov, and in the following years, programs soared beyond human ability. Yet the game remains popular, with millions of players online.",
+                     "Chess is a good example of a game that spread because it was fun, and because each culture could find in it something of its own. If you play it, you take part in a conversation that has lasted for about fifteen hundred years."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on the history of chess.",
+                         "Search for the Lewis chessmen, medieval pieces found on a Scottish island."
+                     ],
+        "ask":  "Which piece on the chessboard do you identify with, and why?"
+    },
+    {
+        "id":  "top-243",
+        "title":  "Dr Johnson\u0027s Dictionary: one man and a language",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "In the eighteenth century, a writer with a team of six assistants set out to define the English language, and the work took him about eight years.",
+        "theme":  "k18",
+        "minutes":  4,
+        "body":  [
+                     "Before the eighteenth century, English had no authoritative dictionary. There were lists of hard words, and bilingual dictionaries, but nothing that tried to cover the language as a whole. Some writers complained that English was disorderly and changing, and called for an academy, like the one in France, to regulate it. In 1746, a group of London booksellers asked Samuel Johnson, a writer who had come to the capital from Lichfield some years before, to write a dictionary. He agreed for a fee of 1,575 guineas, from which he had to pay his assistants.",
+                     "Johnson was born in 1709, and he was a formidable character. He was tall and awkward, and suffered from tics and ill health. He had studied at Oxford, but had to leave because of lack of money, and he made a living by writing. He worked in a garret in Gough Square, in London, with a small number of helpers, who copied out passages. He expected to finish in three years, and when someone pointed out that the French Academy had needed forty scholars for forty years, he is said to have replied with a quip about the relative worth of Englishmen and Frenchmen.",
+                     "His method was to read widely, and to mark passages in books that illustrated the use of words. His assistants then copied the marked passages onto slips of paper, and arranged them in alphabetical order. This was a new approach, since Johnson used quotations from great writers, including Shakespeare, Milton and Dryden, to show how words were used, and the dictionary has about 114,000 of them, according to some counts. It was the first English dictionary to do this at such a scale.",
+                     "The Dictionary of the English Language was published on 15 April 1755, in two large volumes. It had around forty-two thousand words, which was modest compared with the actual size of the language. Johnson\u0027s definitions were often admirably clear, but he also allowed his opinions to show. His entry for oats described them as a grain which in England is generally given to horses, but in Scotland supports the people, and he defined a lexicographer as a writer of dictionaries, a harmless drudge.",
+                     "Johnson was a realist about language. In the preface, he admitted that he had begun with the hope of fixing the language, to stop it from changing, but had learned that this was not possible. He wrote that to enchain syllables, and to lash the wind, are equally the undertakings of pride. Words change in meaning and spelling, and the lexicographer can only record them. This view, that a dictionary should describe usage, has become the standard approach.",
+                     "The dictionary remained the leading authority for English for over a century. It influenced Noah Webster, who published his American Dictionary of the English Language in 1828, and it was a main inspiration for the Oxford English Dictionary, whose first parts appeared in 1884 and whose first complete edition was finished in 1928. Johnson received an honorary degree from Oxford and a pension from the king, but his wife died before the work was done, and he did not get rich.",
+                     "The next time you look up a word, you might think of the man in the garret, with his slips and his assistants. His dictionary is full of personality, and it shows that a dictionary can be a work of literature, and not just a reference book. It is available online, and it is a fascinating place to browse."
+                 ],
+        "pointers":  [
+                         "The Johnson\u0027s Dictionary Online website lets you search the 1755 text.",
+                         "The Oxford English Dictionary website has a history of the project."
+                     ],
+        "ask":  "Which word would you define in your own opinionated way, as Johnson did?"
     }
 ]
