@@ -3343,5 +3343,185 @@
         "start":  "Listen from beginning to end, in order, on good speakers or headphones. It lasts about thirty-six minutes.",
         "together":  "Listen to it without phones, and then pick your favourite song each. Talk about which lyric feels the most honest.",
         "ask":  "What do you think it takes to make something that is ahead of its time?"
+    },
+    {
+        "id":  "ent-pick-220",
+        "theme":  "e1",
+        "title":  "Back to the Future",
+        "hook":  "A teenager in a time-travelling car goes back to 1955, and accidentally gets in the way of his own parents falling in love.",
+        "medium":  "Film · USA · 1985",
+        "body":  [
+                     "Back to the Future was directed by Robert Zemeckis, who wrote the script with Bob Gale. Michael J. Fox plays Marty McFly, a teenager in 1985, who is sent back to 1955 in a car built by his eccentric friend, Doc Brown, played by Christopher Lloyd. The car is a DeLorean, which needs to reach 88 miles per hour to travel in time. In 1955, Marty meets his teenage parents, and he must make sure that they fall in love, or he will cease to exist.",
+                     "The film\u0027s first choice for Marty was Michael J. Fox, but he was busy with his television series Family Ties, so Eric Stoltz was cast, and filmed for several weeks. Zemeckis then decided that the casting was wrong, and Fox was brought in after all, with the production working around his schedule. The change was costly, but it worked, and the film was the biggest hit of 1985.",
+                     "The plot is tightly constructed, with jokes and details that return in surprising ways. It is a comedy, an adventure and a family story, and it has a warmth that has kept it popular across generations."
+                 ],
+        "start":  "Watch it first for the fun, at about an hour and fifty minutes. Then, if you like it, continue with the sequels.",
+        "together":  "Decide which year each of you would visit if you had a time machine, and what you would be careful not to touch.",
+        "ask":  "Would you want to meet your parents at your age?"
+    },
+    {
+        "id":  "ent-pick-221",
+        "theme":  "e2",
+        "title":  "Ida",
+        "hook":  "A young novice nun in 1960s Poland learns a family secret from the war, and sets out with her aunt to find the truth.",
+        "medium":  "Film · Poland · 2013",
+        "body":  [
+                     "Ida was directed by Paweł Pawlikowski, who wrote it with Rebecca Lenkiewicz. Set in Poland in 1962, it follows Anna, a young woman raised in a convent, who is about to take her vows. Before she does, she is told to visit her only living relative, an aunt named Wanda, a judge and a worldly woman. Wanda tells her that she is Jewish, and that her real name is Ida. The two women set off on a journey to learn what happened to Ida\u0027s parents during the war.",
+                     "The film is shot in black and white, in the old square format, with the characters often placed low in the frame. It has few words, and long silences, and it feels like a series of carefully composed photographs. Agata Trzebuchowska and Agata Kulesza play the leads. The film won the Oscar for Best Foreign Language Film in 2015, the first for Poland, and also received a nomination for cinematography.",
+                     "It is short, at around eighty minutes, and it is a quiet film about memory, faith, guilt and the weight of history. It leaves much unsaid."
+                 ],
+        "start":  "Watch it with subtitles, in a quiet room. At about eighty minutes, it is short and absorbing.",
+        "together":  "After the film, talk about the choice Ida makes at the end, and what you would have done in her place.",
+        "ask":  "How much should we want to know about the past, if it will change who we are?"
+    },
+    {
+        "id":  "ent-pick-222",
+        "theme":  "e3",
+        "title":  "Tampopo",
+        "hook":  "A truck driver helps a widow to make the perfect bowl of ramen, in a comedy that celebrates the pleasures of eating.",
+        "medium":  "Film · Japan · 1985",
+        "body":  [
+                     "Tampopo was written and directed by Juzo Itami. It is sometimes called the first ramen western, a joke on the term spaghetti western. A truck driver named Goro, played by Tsutomu Yamazaki, stops at a small noodle shop run by a widow, Tampopo, played by Nobuko Miyamoto, who was Itami\u0027s wife. Her ramen is poor, and the customers are few. Goro decides to help her to learn the art of making great noodles, with the support of an unusual group of helpers, including a retired chauffeur and a gangster in a white suit.",
+                     "Between the scenes of training, the film includes small episodes about food and desire, such as a lesson on how to eat noodles, a dying woman who cooks one last meal, and an erotic game with an egg yolk. These scenes have no direct link to the main story, but together they create a picture of how food is tied to life. A young Ken Watanabe appears in the cast.",
+                     "The film is a comedy, with a gentle heart. It is also a reminder that care and attention, whether in a bowl of soup or in a relationship, make a great deal of difference."
+                 ],
+        "start":  "Watch with subtitles, at about an hour and fifty minutes, and perhaps not on an empty stomach.",
+        "together":  "Cook or order ramen to eat during the film. Then say what dish you would put your whole effort into perfecting.",
+        "ask":  "What is the one dish that makes you feel completely cared for?"
+    },
+    {
+        "id":  "ent-pick-223",
+        "theme":  "e4",
+        "title":  "Dil Chahta Hai",
+        "hook":  "Three friends in Mumbai drift apart and come back together, in a film that changed how Hindi cinema showed young people.",
+        "medium":  "Film · India (Hindi) · 2001",
+        "body":  [
+                     "Dil Chahta Hai, which means the heart desires, was the first film directed by Farhan Akhtar, who also wrote it. It follows three close friends, played by Aamir Khan, Saif Ali Khan and Akshaye Khanna, who are young and well off, in Mumbai. They fall in love, argue and part, and their stories take them to Goa, Sydney and back. Preity Zinta and Dimple Kapadia play two of the women in their lives. The idea grew out of Akhtar\u0027s own travels, including his visits to Goa.",
+                     "The film was seen as a fresh take on friendship and romance, with modern urban characters, naturalistic dialogue and a sleek visual style, and it was released in August 2001. It was not a huge box office success, but it found a large audience and many admirers, and has gradually become a cult favourite. The soundtrack, by Shankar-Ehsaan-Loy, is also widely loved.",
+                     "It is long, at over three hours, with an interval, and it is a film to settle in with. It is about growing up, and about the friendships that matter."
+                 ],
+        "start":  "Plan an evening, since it runs for about three hours, with subtitles. The first half is mostly light.",
+        "together":  "Share stories of your own closest friendships, and what the funniest trip you took with friends was.",
+        "ask":  "Which friendship in your life would you most like to protect?"
+    },
+    {
+        "id":  "ent-pick-224",
+        "theme":  "e5",
+        "title":  "Taxi",
+        "hook":  "A banned director drives a cab through Tehran, with a camera on the dashboard, and the city climbs in.",
+        "medium":  "Film · Iran · 2015",
+        "body":  [
+                     "Taxi, sometimes called Taxi Tehran, was made by Jafar Panahi, one of Iran\u0027s best-known directors, who was banned from making films in 2010, and sentenced to a twenty-year ban on filmmaking and travelling. He made it secretly, in the semi-clandestine conditions under which he had made other films since. In it, Panahi himself plays a taxi driver, who picks up passengers around Tehran, and a small camera on the dashboard records what happens.",
+                     "The passengers include a man who supports the death penalty, a woman who teaches, a seller of pirated DVDs and a young girl, his niece, who has been set a school assignment to make a film. The conversations are funny and sharp, and they offer an image of daily life in Iran, and of the limits of what can be said and shown. It is not always clear what is staged and what is real.",
+                     "The film won the Golden Bear at the Berlin Film Festival in 2015, which was accepted by Panahi\u0027s niece, as he could not leave the country. It is a funny and moving film about the power of making art against the odds."
+                 ],
+        "start":  "Watch with subtitles, at about an hour and a half. It is a good film for conversation afterward.",
+        "together":  "Talk about which of the passengers stayed in your mind, and what you would film if you had to work with a single camera on a dashboard.",
+        "ask":  "What would you make, if you were told you were not allowed to?"
+    },
+    {
+        "id":  "ent-pick-225",
+        "theme":  "e6",
+        "title":  "Talk to Her",
+        "hook":  "Two men keep vigil beside two women in comas, in a film about love, loneliness and the limits of understanding another person.",
+        "medium":  "Film · Spain · 2002",
+        "body":  [
+                     "Talk to Her, in Spanish Hable con ella, was written and directed by Pedro Almodóvar. A nurse named Benigno, played by Javier Cámara, has spent years looking after Alicia, a young dancer in a coma, played by Leonor Watling. At a clinic, he meets Marco, a writer, played by Darío Grandinetti, whose girlfriend, a bullfighter, is also in a coma. The two men form a friendship, in which Benigno encourages Marco to talk to the woman he loves.",
+                     "The film opens and closes with dance pieces by the choreographer Pina Bausch, and Almodóvar has said that the opening piece, Café Müller, inspired the film. It moves through time in a non-linear way, and it includes a silent-film episode within the story. It has been admired for its tender tone, but some of its plot has stirred strong debate, and viewers may find parts of it deeply troubling.",
+                     "Almodóvar won the Academy Award for Best Original Screenplay for it, and was also nominated as director. It is a complex and unsettling film, which asks hard questions about consent and love."
+                 ],
+        "start":  "This is a film for an evening when you can talk afterwards. It has some adult themes, and runs for about an hour and fifty minutes.",
+        "together":  "Afterwards, discuss which of the characters you felt most sympathy for, and whether your opinion changed as the film went on.",
+        "ask":  "Can you love someone you do not really know?"
+    },
+    {
+        "id":  "ent-pick-226",
+        "theme":  "e7",
+        "title":  "Hotel Rwanda",
+        "hook":  "A hotel manager shelters over a thousand people during the 1994 genocide, in a film that brought a horrifying history to a wide audience, and also provoked debate.",
+        "medium":  "Film · UK/South Africa/Italy · 2004",
+        "body":  [
+                     "Hotel Rwanda was directed by Terry George, and tells a story from the genocide in Rwanda in 1994, in which about eight hundred thousand people, mostly Tutsi, were killed in about a hundred days. Don Cheadle plays Paul Rusesabagina, the manager of a luxury hotel in Kigali, who shelters hundreds of people, using his contacts and his diplomacy to keep them safe. Sophie Okonedo plays his wife, Tatiana. The film received Academy Award nominations for Cheadle, Okonedo and the screenplay.",
+                     "The film brought attention to the genocide and to the failure of the world to intervene. But its account of the events has been disputed. Some survivors and Rwandan officials have said that it exaggerates the role of Rusesabagina, and that it misrepresents other people involved, including the UN commander Roméo Dallaire. Rusesabagina himself has supported the film. It is best seen as a dramatised story, not a documentary.",
+                     "Watch it with that in mind, and perhaps follow it with a documentary or a book by Rwandan survivors. It can be harrowing, and it is not an easy watch."
+                 ],
+        "start":  "This is a difficult film, with scenes of violence, at about two hours. Choose a time when you are ready for it.",
+        "together":  "Afterwards, read or watch something from the perspective of a Rwandan survivor, and talk about what the film leaves out.",
+        "ask":  "How do we make sure a dramatised version of history does not replace the real one?"
+    },
+    {
+        "id":  "ent-pick-227",
+        "theme":  "e11",
+        "title":  "Grizzly Man",
+        "hook":  "A man who spent thirteen summers living among wild bears left behind hundreds of hours of video, and a filmmaker tried to make sense of them.",
+        "medium":  "Documentary · USA/Germany · 2005",
+        "body":  [
+                     "Grizzly Man was directed by the German filmmaker Werner Herzog. It is about Timothy Treadwell, an American who spent many summers living among grizzly bears in Katmai National Park in Alaska. In October 2003, he and his girlfriend, Amie Huguenard, were killed by a bear. Treadwell had filmed himself and the bears for years, and Herzog built the film from that footage, interviews with people who knew him, and his own commentary.",
+                     "Herzog does not simply admire Treadwell. He is moved by his passion for the animals and the beauty of the footage, but he is also troubled by what he sees as a sentimental view of nature. In his narration, he says that he sees in the bears not a secret kinship, but an overwhelming indifference. The film premiered at the Sundance Film Festival in 2005, where it won a prize.",
+                     "It is a film about obsession, and about how we see the wild. It is also about what a documentary can and cannot show, as Herzog chooses not to play the audio of the fatal attack."
+                 ],
+        "start":  "It lasts about an hour and forty minutes. It deals with death, and some viewers may find it upsetting.",
+        "together":  "Talk about whether you felt more sympathy or more criticism for Treadwell, and why. Then talk about what you think of Herzog\u0027s own view.",
+        "ask":  "Is it possible to love wild animals without trying to turn them into something human?"
+    },
+    {
+        "id":  "ent-pick-228",
+        "theme":  "e16",
+        "title":  "The Wind-Up Bird Chronicle",
+        "hook":  "A man looks for his missing cat, and then his missing wife, and finds himself at the bottom of a dry well, in a long and strange novel by Haruki Murakami.",
+        "medium":  "Novel · Japan · 1994–1995",
+        "body":  [
+                     "The Wind-Up Bird Chronicle was published in Japanese in three volumes in 1994 and 1995, and the English translation by Jay Rubin appeared in 1997. It begins with a simple event. Toru Okada, an unemployed man, is asked by his wife, Kumiko, to look for their missing cat. Then, Kumiko herself disappears. As he searches, he meets a set of odd characters, including a teenage neighbour, a pair of psychic sisters, and an old soldier who tells stories about the war in Manchuria.",
+                     "The novel mixes the everyday with the surreal and the historical. Toru spends time in a dry well, and in a mysterious hotel room in a dream-like place. A recurring thread is the history of Japan\u0027s war in China, including the battle of Nomonhan in 1939, and the violence that haunts later generations. Murakami has said that he did not plan the story in advance.",
+                     "It is long, and does not give simple answers. It is an atmospheric book that rewards readers who enjoy mystery without resolution, and it is often seen as among his best."
+                 ],
+        "start":  "It is a big book, at around six hundred pages in English, so it is one for a few weeks of reading. Read a chapter or two each night.",
+        "together":  "Read a chapter at the same time, and compare your guesses about what is going on. Swap theories about the meaning of the well.",
+        "ask":  "What would you do if the person closest to you vanished without explanation?"
+    },
+    {
+        "id":  "ent-pick-229",
+        "theme":  "e17",
+        "title":  "One Piece",
+        "hook":  "A boy who can stretch like rubber sets out to find the greatest treasure in the world, in the best-selling manga series of all time.",
+        "medium":  "Manga · Japan · 1997–",
+        "body":  [
+                     "One Piece is a manga written and drawn by Eiichiro Oda, which began in Weekly Shonen Jump in 1997. It follows Monkey D. Luffy, a boy who gains the power to stretch his body, after eating a magical fruit. He sets out to find the treasure called One Piece, so that he can become the King of the Pirates. Along the way, he builds a crew of friends, the Straw Hat Pirates, each with their own dream, and they sail an ocean of strange islands.",
+                     "The series is known for its inventive world, its large cast, and its emphasis on friendship, freedom and dreams. It has run for more than a quarter of a century and has more than a hundred volumes. Guinness World Records recognised it as the comic series with the most copies published by a single author, and Shueisha announced in 2022 that it had passed 500 million copies in circulation worldwide.",
+                     "The size of the series can seem daunting. But the early volumes are a good place to start, and they are full of humour, adventure and emotion."
+                 ],
+        "start":  "Read the first volume, which is quick. If you prefer to watch, the anime has also been running for many years.",
+        "together":  "Decide which crew member each of you would be, and what dream you would sail for. Then share the first volume.",
+        "ask":  "What is the dream that you would never give up on?"
+    },
+    {
+        "id":  "ent-pick-230",
+        "theme":  "e19",
+        "title":  "Fairuz",
+        "hook":  "A voice that has been a part of mornings across the Arab world for generations, and for many Lebanese, the sound of home.",
+        "medium":  "Music · Lebanon · 1950s–",
+        "body":  [
+                     "Fairuz, also spelled Fayrouz, is a Lebanese singer, who is widely loved across the Arab world. She began her career in the 1950s, and found fame through her work with the Rahbani brothers, Assi and Mansour, a pair of composers and writers, who created songs, plays and musicals for her. Her first major concert was at the Baalbeck International Festival in 1957, in the ruins of an ancient Roman temple complex, and she performed there many times.",
+                     "Her songs mix Arabic and Levantine folk tradition with elements of Western music, and they often evoke village life, love and longing for the homeland. During Lebanon\u0027s civil war, from 1975 to 1990, she became a symbol of unity for many people, as she refused to take sides, and she stayed largely out of the public eye. Her son, Ziad Rahbani, who died in 2025, became a well-known composer and playwright in his own right.",
+                     "Listening to Fairuz is a good way to begin to explore Arabic music. Her voice is clear and unhurried, and it carries a sense of calm and dignity."
+                 ],
+        "start":  "Start with a morning playlist of her best-known songs, such as Li Beirut, and play it while having breakfast.",
+        "together":  "Choose a song, and without reading the translation, say what mood you think it carries. Then read the lyrics together.",
+        "ask":  "What voice do you associate with the feeling of home?"
+    },
+    {
+        "id":  "ent-pick-231",
+        "theme":  "e20",
+        "title":  "Welcome to Night Vale",
+        "hook":  "A community radio show from a desert town where every conspiracy theory is true, and the weather report is a song.",
+        "medium":  "Podcast · USA · 2012–",
+        "body":  [
+                     "Welcome to Night Vale is a fiction podcast, created by Joseph Fink and Jeffrey Cranor, and first released in June 2012. It is presented as a community radio broadcast from the fictional town of Night Vale, a place in the American Southwest where strange things happen every day. The host is Cecil Palmer, voiced by Cecil Baldwin, who reports on the news, announcements from the mysterious City Council, and the weather, which is a piece of music by a different artist each episode.",
+                     "The tone is deadpan and absurd. Hooded figures live in the dog park,. But under the humour, there are warm themes about community and about the odd comfort of belonging in a strange place. The show became one of the first major hits of the podcast world, with live tours, books and a large fan community.",
+                     "The episodes are short, at about twenty to thirty minutes, and can be enjoyed at any time. It is a good choice for a car journey, or for settling down in the evening."
+                 ],
+        "start":  "Start with the pilot episode, which is only about twenty minutes. Listen to the first few before you decide.",
+        "together":  "Make up the weather report for your own town, in the style of the show, and perform it for each other.",
+        "ask":  "What strange thing in your own neighbourhood would you report on, if you had a radio show?"
     }
 ]

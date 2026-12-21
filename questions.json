@@ -17060,5 +17060,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  20
+    },
+    {
+        "id":  "k21-001",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which plant did Gregor Mendel use for his experiments on heredity?",
+        "options":  [
+                        "Sweet pea flowers",
+                        "Garden pea",
+                        "Maize",
+                        "Snapdragon"
+                    ],
+        "answer":  1,
+        "explanation":  "Mendel bred garden peas at the monastery in Brno from about 1856 to 1863, and counted many thousands of plants.",
+        "source":  "https://www.nationalgeographic.com/science/article/gregor-mendel-genetics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-002",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "When Mendel crossed tall peas with short peas, what did he find in the first generation?",
+        "options":  [
+                        "All were short",
+                        "All were tall",
+                        "Half were tall and half short",
+                        "All were medium height"
+                    ],
+        "answer":  1,
+        "explanation":  "The short trait seemed to vanish, but it reappeared in about a quarter of the next generation, a ratio of roughly three to one.",
+        "source":  "https://www.nationalgeographic.com/science/article/gregor-mendel-genetics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-003",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which two elements did Marie and Pierre Curie announce in 1898?",
+        "options":  [
+                        "Uranium and thorium",
+                        "Polonium and radium",
+                        "Radon and actinium",
+                        "Francium and radium"
+                    ],
+        "answer":  1,
+        "explanation":  "Polonium was named after Marie\u0027s native Poland, and radium after the Latin word for ray.",
+        "source":  "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-004",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Marie Curie is the only person to have won Nobel Prizes in which pair of fields?",
+        "options":  [
+                        "Physics and Medicine",
+                        "Physics and Chemistry",
+                        "Chemistry and Peace",
+                        "Chemistry and Literature"
+                    ],
+        "answer":  1,
+        "explanation":  "She shared the 1903 Physics prize and won the 1911 Chemistry prize on her own.",
+        "source":  "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-005",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which Korean king is credited with the creation of Hangul, completed around 1443?",
+        "options":  [
+                        "Taejo",
+                        "Sejong",
+                        "Gojong",
+                        "Sejo"
+                    ],
+        "answer":  1,
+        "explanation":  "King Sejong, who ruled from 1418 to 1450, promulgated the alphabet in 1446.",
+        "source":  "https://www.worldhistory.org/Sejong_the_Great/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-006",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What are the basic consonant letters of Hangul modelled on?",
+        "options":  [
+                        "Animals",
+                        "The speech organs used to pronounce them",
+                        "Chinese radicals",
+                        "Constellations"
+                    ],
+        "answer":  1,
+        "explanation":  "The design was explained in writing, which is unusual for a writing system. The vowels are built from a dot, a horizontal line and a vertical line.",
+        "source":  "https://en.wikipedia.org/wiki/Hunminjeongeum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-007",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Who deposed the last western Roman emperor, Romulus Augustulus, in 476 CE?",
+        "options":  [
+                        "Attila",
+                        "Alaric",
+                        "Odoacer",
+                        "Theodoric"
+                    ],
+        "answer":  2,
+        "explanation":  "Odoacer, a Germanic general, deposed the teenage emperor and ruled Italy, while acknowledging the eastern emperor in name.",
+        "source":  "https://www.worldhistory.org/article/835/fall-of-the-western-roman-empire/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-008",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What happened to the eastern half of the Roman Empire after 476?",
+        "options":  [
+                        "It collapsed in the same year",
+                        "It continued for almost another thousand years",
+                        "It merged with Persia",
+                        "It split into three kingdoms"
+                    ],
+        "answer":  1,
+        "explanation":  "The Eastern Roman, or Byzantine, Empire lasted until the Ottoman conquest of Constantinople in 1453.",
+        "source":  "https://www.worldhistory.org/article/835/fall-of-the-western-roman-empire/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-009",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which American naval officer arrived in Edo Bay in 1853 with a fleet of warships to press Japan to open to trade?",
+        "options":  [
+                        "Matthew Perry",
+                        "Ulysses Grant",
+                        "George Dewey",
+                        "John Paul Jones"
+                    ],
+        "answer":  0,
+        "explanation":  "Perry\u0027s steam-powered warships showed that Japan could not resist by force, and the treaties that followed shook the shogunate.",
+        "source":  "https://www.history.com/articles/meiji-restoration",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-010",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What name is given to the 1868 statement in which the Meiji leaders promised that knowledge would be sought all over the world?",
+        "options":  [
+                        "The Charter Oath",
+                        "The Imperial Rescript",
+                        "The Kanagawa Treaty",
+                        "The Constitution of Seventeen Articles"
+                    ],
+        "answer":  0,
+        "explanation":  "The Charter Oath set out the aims of the new government and the course of Japan\u0027s modernisation.",
+        "source":  "https://www.history.com/articles/meiji-restoration",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-011",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "In which part of China did the first paper money, called jiaozi, appear around the 11th century?",
+        "options":  [
+                        "Sichuan",
+                        "Guangdong",
+                        "Manchuria",
+                        "Shandong"
+                    ],
+        "answer":  0,
+        "explanation":  "Merchants in Chengdu began using paper certificates because iron coins were so heavy, and the government later took over the issue.",
+        "source":  "https://www.worldhistory.org/article/3002/paper-money-in-song-china/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-012",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What problem often followed when governments in China printed too many paper notes?",
+        "options":  [
+                        "Deflation",
+                        "Inflation",
+                        "A shortage of paper",
+                        "Higher interest on coins"
+                    ],
+        "answer":  1,
+        "explanation":  "Overissue lowered the value of the notes, a lesson about trust that applies to every kind of money.",
+        "source":  "https://www.worldhistory.org/article/3002/paper-money-in-song-china/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-013",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "What was the motto of the Women\u0027s Social and Political Union, founded by Emmeline Pankhurst in 1903?",
+        "options":  [
+                        "Votes for women",
+                        "Deeds, not words",
+                        "No taxation without representation",
+                        "Freedom or death"
+                    ],
+        "answer":  1,
+        "explanation":  "The suffragettes used militant tactics, in contrast to the peaceful suffragists led by Millicent Fawcett.",
+        "source":  "https://www.nationalarchives.gov.uk/explore-the-collection/stories/emmeline-pankhurst",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-014",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In which year did British women get the vote on the same terms as men, at age 21?",
+        "options":  [
+                        "1918",
+                        "1928",
+                        "1948",
+                        "1908"
+                    ],
+        "answer":  1,
+        "explanation":  "The Equal Franchise Act of 1928 followed the 1918 act, which gave the vote to women over 30 who met a property qualification.",
+        "source":  "https://www.nationalarchives.gov.uk/explore-the-collection/stories/emmeline-pankhurst",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-015",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Which psychologist led the Stanford Prison Experiment in 1971?",
+        "options":  [
+                        "Stanley Milgram",
+                        "Philip Zimbardo",
+                        "Solomon Asch",
+                        "Albert Bandura"
+                    ],
+        "answer":  1,
+        "explanation":  "Zimbardo set up a mock prison at Stanford, and the study was halted after six days.",
+        "source":  "https://www.timeshighereducation.com/news/re-engaging-stanford-prison-experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-016",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What did Thibault Le Texier\u0027s archival research suggest about the Stanford Prison Experiment?",
+        "options":  [
+                        "Guards had been coached and encouraged",
+                        "Prisoners were also paid more",
+                        "The study was never actually held",
+                        "No participant ever left early"
+                    ],
+        "answer":  0,
+        "explanation":  "He reported that the guards were given instructions, and that staff encouraged harshness, which undermines the claim that the situation alone caused the behaviour.",
+        "source":  "https://www.sciencealert.com/famous-1971-prison-experiment-wasnt-what-most-of-us-thought",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-017",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What does the Nguni proverb umuntu ngumuntu ngabantu roughly mean?",
+        "options":  [
+                        "A person is a person through other people",
+                        "Wisdom comes with age",
+                        "The strong protect the weak",
+                        "Every person must work"
+                    ],
+        "answer":  0,
+        "explanation":  "It expresses the idea at the heart of ubuntu, that our humanity is formed through our relations with others.",
+        "source":  "https://en.wikipedia.org/wiki/Ubuntu_philosophy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-018",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which archbishop frequently invoked ubuntu as chair of South Africa\u0027s Truth and Reconciliation Commission?",
+        "options":  [
+                        "Desmond Tutu",
+                        "Trevor Huddleston",
+                        "Oscar Romero",
+                        "Mangosuthu Buthelezi"
+                    ],
+        "answer":  0,
+        "explanation":  "Tutu linked ubuntu with forgiveness in his book No Future Without Forgiveness.",
+        "source":  "https://iep.utm.edu/hunhu-ubuntu-southern-african-thought/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-019",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "What are the West African bards who perform the Epic of Sundiata called?",
+        "options":  [
+                        "Griots",
+                        "Scribes",
+                        "Marabouts",
+                        "Troubadours"
+                    ],
+        "answer":  0,
+        "explanation":  "Griots, or jeli, are hereditary storytellers and musicians who keep history and genealogy alive.",
+        "source":  "https://www.bu.edu/africa/outreach/teachingresources/history/ancient-to-medieval-history/k_o_mali/sundiata-an-epic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-020",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Sundiata defeated the sorcerer-king Sumanguru at which battle, traditionally dated to about 1235?",
+        "options":  [
+                        "Kirina",
+                        "Kumbi",
+                        "Timbuktu",
+                        "Gao"
+                    ],
+        "answer":  0,
+        "explanation":  "The Battle of Kirina led to the founding of the Mali Empire.",
+        "source":  "https://en.wikipedia.org/wiki/Epic_of_Sundiata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-021",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What outside structure at Chartres carries the thrust of the vault to the ground, allowing thinner walls and bigger windows?",
+        "options":  [
+                        "Flying buttress",
+                        "Buttress tower",
+                        "Barrel vault",
+                        "Dome"
+                    ],
+        "answer":  0,
+        "explanation":  "Flying buttresses, rib vaults and pointed arches are the key features of Gothic architecture.",
+        "source":  "https://www.worldhistory.org/Chartres_Cathedral/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-022",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What happened to Chartres Cathedral in June 1194 that led to its rebuilding?",
+        "options":  [
+                        "A fire",
+                        "An earthquake",
+                        "A flood",
+                        "A siege"
+                    ],
+        "answer":  0,
+        "explanation":  "Only the crypt, the west facade and its towers are said to have survived the fire.",
+        "source":  "https://www.worldhistory.org/Chartres_Cathedral/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-023",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "In which city did Beethoven\u0027s Ninth Symphony premiere, in May 1824?",
+        "options":  [
+                        "Berlin",
+                        "Vienna",
+                        "Bonn",
+                        "Leipzig"
+                    ],
+        "answer":  1,
+        "explanation":  "The first performance was at the KÃ¤rntnertor Theatre, after friends persuaded Beethoven to stay in Vienna.",
+        "source":  "https://www.history.com/this-day-in-history/beethoven-ninth-symphony-debuts-vienna",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "k21-024",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Whose poem Ode to Joy provides the words of the finale of Beethoven\u0027s Ninth?",
+        "options":  [
+                        "Goethe",
+                        "Schiller",
+                        "Heine",
+                        "Holderlin"
+                    ],
+        "answer":  1,
+        "explanation":  "Friedrich Schiller wrote the poem in 1785, and Beethoven made changes to the text.",
+        "source":  "https://www.history.com/this-day-in-history/beethoven-ninth-symphony-debuts-vienna",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which actor replaced Eric Stoltz as Marty McFly in Back to the Future?",
+        "options":  [
+                        "Tom Hanks",
+                        "Michael J. Fox",
+                        "Matthew Broderick",
+                        "Charlie Sheen"
+                    ],
+        "answer":  1,
+        "explanation":  "Fox had been the first choice but was busy with Family Ties, and he took over after Stoltz was let go.",
+        "source":  "https://www.syfy.com/syfy-wire/back-to-the-future-why-michael-j-fox-replaced-eric-stotlz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Back to the Future (1985)?",
+        "options":  [
+                        "Steven Spielberg",
+                        "Robert Zemeckis",
+                        "Joe Dante",
+                        "Ron Howard"
+                    ],
+        "answer":  1,
+        "explanation":  "Robert Zemeckis co-wrote the script with Bob Gale.",
+        "source":  "https://www.syfy.com/syfy-wire/back-to-the-future-why-michael-j-fox-replaced-eric-stotlz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which award did the Polish film Ida win in 2015?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Oscar for Best Foreign Language Film",
+                        "The Golden Lion",
+                        "The Golden Bear"
+                    ],
+        "answer":  1,
+        "explanation":  "It was the first Oscar for Poland in that category.",
+        "source":  "https://www.sbs.com.au/news/article/poland-takes-home-its-first-oscar/ud1lg7zy7",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "In what format and colour was Ida shot?",
+        "options":  [
+                        "Black and white, in a square frame",
+                        "Colour, in widescreen",
+                        "Colour, in 3D",
+                        "Black and white, in widescreen"
+                    ],
+        "answer":  0,
+        "explanation":  "The film uses a 1.33 aspect ratio, and the characters are often placed low in the frame.",
+        "source":  "https://en.wikipedia.org/wiki/Ida_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "What kind of food is at the centre of Juzo Itami\u0027s film Tampopo?",
+        "options":  [
+                        "Sushi",
+                        "Ramen",
+                        "Tempura",
+                        "Curry"
+                    ],
+        "answer":  1,
+        "explanation":  "The film is described as a ramen western, a play on the term spaghetti western.",
+        "source":  "https://en.wikipedia.org/wiki/Tampopo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What is the occupation of the character Goro, who helps Tampopo?",
+        "options":  [
+                        "Truck driver",
+                        "Chef",
+                        "Teacher",
+                        "Police officer"
+                    ],
+        "answer":  0,
+        "explanation":  "Tsutomu Yamazaki plays the truck driver who helps the widow to improve her noodles.",
+        "source":  "https://en.wikipedia.org/wiki/Tampopo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Dil Chahta Hai (2001), his first film?",
+        "options":  [
+                        "Karan Johar",
+                        "Farhan Akhtar",
+                        "Zoya Akhtar",
+                        "Rajkumar Hirani"
+                    ],
+        "answer":  1,
+        "explanation":  "Farhan Akhtar wrote and directed the film, which was produced by Ritesh Sidhwani.",
+        "source":  "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which Indian coastal state do the friends in Dil Chahta Hai visit, an idea that came from the director\u0027s own travels?",
+        "options":  [
+                        "Goa",
+                        "Kerala",
+                        "Gujarat",
+                        "Odisha"
+                    ],
+        "answer":  0,
+        "explanation":  "The Goa trip is one of the best-loved sections of the film.",
+        "source":  "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "In the film Taxi, what job does Jafar Panahi play?",
+        "options":  [
+                        "Taxi driver",
+                        "Teacher",
+                        "Lawyer",
+                        "Journalist"
+                    ],
+        "answer":  0,
+        "explanation":  "He drives around Tehran, with a camera on the dashboard recording the passengers.",
+        "source":  "https://www.thewrap.com/jafar-panahi-wins-berlin-film-fests-golden-bear-for-taxi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Which major prize did Taxi win at the 2015 Berlin Film Festival?",
+        "options":  [
+                        "The Golden Bear",
+                        "The Silver Bear",
+                        "The Golden Lion",
+                        "The Palme d\u0027Or"
+                    ],
+        "answer":  0,
+        "explanation":  "Panahi\u0027s niece accepted the prize, as he was not allowed to leave Iran.",
+        "source":  "https://www.thewrap.com/jafar-panahi-wins-berlin-film-fests-golden-bear-for-taxi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed Talk to Her (2002)?",
+        "options":  [
+                        "Alejandro Amenabar",
+                        "Pedro Almodovar",
+                        "Guillermo del Toro",
+                        "Carlos Saura"
+                    ],
+        "answer":  1,
+        "explanation":  "Almodovar won the Academy Award for Best Original Screenplay for the film.",
+        "source":  "https://en.wikipedia.org/wiki/Talk_to_Her",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  3,
+        "question":  "Which choreographer\u0027s dance pieces open and close Talk to Her?",
+        "options":  [
+                        "Pina Bausch",
+                        "Martha Graham",
+                        "Maurice Bejart",
+                        "Merce Cunningham"
+                    ],
+        "answer":  0,
+        "explanation":  "Almodovar has said that Cafe Muller, a piece by Pina Bausch, inspired the film.",
+        "source":  "https://en.wikipedia.org/wiki/Talk_to_Her",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-013",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Which actor plays Paul Rusesabagina in Hotel Rwanda?",
+        "options":  [
+                        "Denzel Washington",
+                        "Don Cheadle",
+                        "Forest Whitaker",
+                        "Idris Elba"
+                    ],
+        "answer":  1,
+        "explanation":  "Cheadle was nominated for an Academy Award for the role.",
+        "source":  "https://en.wikipedia.org/wiki/Hotel_Rwanda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-014",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "In what year does the genocide depicted in Hotel Rwanda take place?",
+        "options":  [
+                        "1984",
+                        "1994",
+                        "2004",
+                        "1974"
+                    ],
+        "answer":  1,
+        "explanation":  "Roughly 800,000 people, mostly Tutsi, were killed in about a hundred days in 1994.",
+        "source":  "https://en.wikipedia.org/wiki/Hotel_Rwanda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-015",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed the documentary Grizzly Man (2005)?",
+        "options":  [
+                        "Errol Morris",
+                        "Werner Herzog",
+                        "Michael Moore",
+                        "Ken Burns"
+                    ],
+        "answer":  1,
+        "explanation":  "Herzog built the film from Timothy Treadwell\u0027s own video footage.",
+        "source":  "https://www.sundance.org/blogs/20-years-later-grizzly-man-still-stuns-filmmakers-and-audiences-alike/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-016",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "In which US state was Timothy Treadwell filming the bears in Grizzly Man?",
+        "options":  [
+                        "Montana",
+                        "Alaska",
+                        "Wyoming",
+                        "Washington"
+                    ],
+        "answer":  1,
+        "explanation":  "He lived among grizzlies in Katmai National Park, in Alaska.",
+        "source":  "https://www.sundance.org/blogs/20-years-later-grizzly-man-still-stuns-filmmakers-and-audiences-alike/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-017",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who is the author of The Wind-Up Bird Chronicle?",
+        "options":  [
+                        "Kenzaburo Oe",
+                        "Haruki Murakami",
+                        "Banana Yoshimoto",
+                        "Yukio Mishima"
+                    ],
+        "answer":  1,
+        "explanation":  "The novel was published in Japanese in 1994 and 1995.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wind-Up_Bird_Chronicle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-018",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What does Toru Okada first look for at the start of The Wind-Up Bird Chronicle?",
+        "options":  [
+                        "His cat",
+                        "His job",
+                        "His passport",
+                        "His father"
+                    ],
+        "answer":  0,
+        "explanation":  "Then his wife, Kumiko, disappears as well.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wind-Up_Bird_Chronicle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-019",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created the manga One Piece?",
+        "options":  [
+                        "Masashi Kishimoto",
+                        "Eiichiro Oda",
+                        "Akira Toriyama",
+                        "Tite Kubo"
+                    ],
+        "answer":  1,
+        "explanation":  "Oda began the series in Weekly Shonen Jump in 1997.",
+        "source":  "https://www.guinnessworldrecords.com/news/2023/10/one-piece-the-record-of-the-mega-popular-manga-series-explained-760171",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-020",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is the name of the main character of One Piece?",
+        "options":  [
+                        "Monkey D. Luffy",
+                        "Naruto Uzumaki",
+                        "Son Goku",
+                        "Ichigo Kurosaki"
+                    ],
+        "answer":  0,
+        "explanation":  "Luffy gained a rubber body after eating a magical fruit, and wants to be the King of the Pirates.",
+        "source":  "https://www.guinnessworldrecords.com/news/2023/10/one-piece-the-record-of-the-mega-popular-manga-series-explained-760171",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-021",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "In which country was the singer Fairuz born and raised?",
+        "options":  [
+                        "Egypt",
+                        "Lebanon",
+                        "Syria",
+                        "Jordan"
+                    ],
+        "answer":  1,
+        "explanation":  "Fairuz is Lebanese, and is known throughout the Arab world.",
+        "source":  "https://theculturetrip.com/asia/lebanon/articles/fairuz-and-the-baalbeck-international-festival",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-022",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "At which festival, held among Roman ruins, did Fairuz give her first major concert in 1957?",
+        "options":  [
+                        "Baalbeck International Festival",
+                        "Carthage Festival",
+                        "Jerash Festival",
+                        "Fes Festival"
+                    ],
+        "answer":  0,
+        "explanation":  "She performed there many times with the Rahbani brothers.",
+        "source":  "https://theculturetrip.com/asia/lebanon/articles/fairuz-and-the-baalbeck-international-festival",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "What kind of broadcast does Welcome to Night Vale imitate?",
+        "options":  [
+                        "A community radio show",
+                        "A TV news bulletin",
+                        "A stand-up comedy special",
+                        "A sports commentary"
+                    ],
+        "answer":  0,
+        "explanation":  "Host Cecil Palmer reports the news, announcements and the weather from a strange desert town.",
+        "source":  "https://www.npr.org/2015/02/26/389073035/welcome-to-night-vale-tales-from-the-cryptids",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
+    },
+    {
+        "id":  "e21-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Who created Welcome to Night Vale?",
+        "options":  [
+                        "Joseph Fink and Jeffrey Cranor",
+                        "Ira Glass and Sarah Koenig",
+                        "Alex Blumberg and Matt Lieber",
+                        "Dan Harmon and Justin Roiland"
+                    ],
+        "answer":  0,
+        "explanation":  "The two created the podcast, which was first released in 2012.",
+        "source":  "https://www.npr.org/2015/02/26/389073035/welcome-to-night-vale-tales-from-the-cryptids",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  21
     }
 ]

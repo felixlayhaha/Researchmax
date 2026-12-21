@@ -4776,5 +4776,276 @@
                          "Search for the Fairtrade and Rainforest Alliance cocoa programmes."
                      ],
         "ask":  "Would you drink chocolate the way the Maya did, bitter and spiced with chilli?"
+    },
+    {
+        "id":  "top-220",
+        "title":  "Mendel\u0027s peas: the monk who found the rules of heredity",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "An Augustinian friar counted thousands of pea plants in a monastery garden, and discovered patterns that were ignored for decades.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Before the twentieth century, people had little idea how traits pass from parents to children. A common belief was that offspring were a blend of the two parents, like mixing two colours of paint. But blending raised problems, since it suggested that variation should disappear over time. Gregor Mendel, born in 1822 in what is now the Czech Republic, was not trained as a biologist. He became an Augustinian friar in Brno, studied science and mathematics in Vienna, and later taught at a local school. In the monastery garden, he began a long experiment with the garden pea.",
+                     "Peas were an excellent choice. They grow quickly, they can be bred in large numbers, and they have clear, simple traits, such as tall or short stems, round or wrinkled seeds, and yellow or green seeds. Mendel started with plants that always produced the same trait when bred among themselves, called true-breeding lines. Then he crossed plants with contrasting traits, for example tall with short, and counted the offspring. From about 1856 to 1863, he worked with many thousands of plants, and the sources give figures of around 28,000 to 30,000.",
+                     "The results did not look like blending. When he crossed a tall plant with a short one, all of the first generation were tall. The short trait had not vanished. When he bred these tall plants among themselves, the short trait reappeared in about a quarter of the next generation, giving a ratio of roughly three tall plants to one short. Mendel concluded that each plant carries two copies of a hereditary factor for each trait, one from each parent, and that some factors are dominant, and others recessive.",
+                     "He also crossed plants that differed in two traits at once, such as seed shape and seed colour, and found that the traits were inherited independently of each other in the cases he studied. These ideas became known as the laws of segregation and independent assortment. Today, we call his hereditary factors genes. His use of numbers was new, since he treated heredity as a matter of probabilities and ratios, and not as an unpredictable mixture.",
+                     "Mendel presented his findings to the Natural History Society of Brno in 1865, and published them the next year in the society\u0027s journal. The paper was read by few people, and it had little effect. In 1868, he became the abbot of the monastery, and his administrative duties took up much of his time, so he did not continue the experiments. He died in 1884, without having seen his work recognised.",
+                     "In 1900, three European botanists, Hugo de Vries, Carl Correns and Erich von Tschermak, reported results similar to his, and referred to his earlier paper. Historians debate how independent their discoveries were. The English biologist William Bateson then championed Mendel\u0027s work and coined the word genetics. Combined with the study of chromosomes, Mendel\u0027s rules became the foundation of modern genetics.",
+                     "His story is often told as one of a neglected genius, and there is truth in that, though some details have been simplified. His work was known to some scientists in his lifetime, but its importance was not understood until the science had caught up. It is a reminder that careful counting and a good experimental design can reveal deep truths about nature, even in a small garden."
+                 ],
+        "pointers":  [
+                         "The National Geographic has an article on how Mendel\u0027s pea experiments created modern genetics.",
+                         "Search for Mendel\u0027s 1866 paper, Experiments on Plant Hybridization."
+                     ],
+        "ask":  "What everyday pattern do you think someone could discover by simply counting carefully for years?"
+    },
+    {
+        "id":  "top-221",
+        "title":  "Marie Curie and the discovery of radioactivity",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "A young Polish scientist working in a leaking shed in Paris found two new elements, and became the first person to win two Nobel Prizes.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "Maria Skłodowska was born in Warsaw in 1867, when Poland was divided among foreign empires, and women were barred from universities there. She worked as a governess to help pay for her sister\u0027s medical studies, and then, in 1891, she moved to Paris to study physics and mathematics at the Sorbonne. She lived in poverty, and she studied hard, finishing at the top of her class in physics. In 1895, she married the physicist Pierre Curie, and she became known as Marie Curie.",
+                     "In 1896, the French physicist Henri Becquerel found that uranium salts gave off mysterious rays that could darken a photographic plate, even in the dark. Curie chose to study this phenomenon for her doctoral research. She measured the rays with a sensitive instrument developed by Pierre and his brother, and she discovered that the strength of the radiation depended only on the amount of uranium present, not on its chemical form. She concluded that the radiation was a property of the atoms themselves. She coined the word radioactivity.",
+                     "She also noticed something odd. A mineral called pitchblende was more radioactive than the uranium in it could explain. She suspected that it contained a new and more active element. Pierre put aside his own work to join her. In 1898, they announced the discovery of two new elements, polonium, which she named after her native Poland, and radium. Isolating them took years of hard physical work, with tonnes of ore processed in a poorly equipped shed, to obtain a tiny quantity of radium salt.",
+                     "In 1903, the Nobel Prize in Physics was awarded jointly to Becquerel and to Pierre and Marie Curie, for the discovery of radioactivity. Marie was the first woman to win a Nobel Prize, and it is said that Pierre insisted that she be included, after the committee first planned to leave her out. In 1906, Pierre was killed in a street accident, struck by a horse-drawn wagon. Marie took over his professorship at the Sorbonne, becoming the first woman to teach there.",
+                     "In 1911, she was awarded the Nobel Prize in Chemistry on her own, for the discovery of radium and polonium and for isolating radium. She remains the only person to have won Nobel Prizes in two different scientific fields. During the First World War, she developed mobile X-ray units, nicknamed little Curies, which she and her daughter Irène took to the front, to help surgeons locate bullets and shrapnel in wounded soldiers.",
+                     "At the time, the dangers of radiation were not understood. The Curies carried radioactive samples in their pockets, and kept them in their workspace, and Marie suffered from health problems for years. She died in 1934 of a blood disease, probably caused by long exposure to radiation. Her daughter Irène Joliot-Curie went on to win a Nobel Prize in Chemistry in 1935, with her husband, Frédéric.",
+                     "Stories like this are rarely as tidy as the textbooks suggest. Different sources emphasise different details, and later writers have often smoothed over the doubts. Taking a moment to ask who wrote an account, and when, is a useful habit, and it often turns a familiar tale into a more interesting one.",
+                     "Radioactivity changed medicine and physics, giving us radiation therapy, nuclear power and ways of dating ancient objects. Marie Curie\u0027s story is also a story about determination in the face of prejudice, and about a sense of public purpose. She chose not to patent her process for isolating radium, so that scientists could use it freely."
+                 ],
+        "pointers":  [
+                         "The Nobel Prize website has biographies and her Nobel lectures.",
+                         "Search for the Musée Curie in Paris, which preserves her laboratory."
+                     ],
+        "ask":  "What would you keep working on for years if you believed that something important was hidden in it?"
+    },
+    {
+        "id":  "top-222",
+        "title":  "Hangul: the alphabet designed by a king",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "Most writing systems grew slowly and messily over centuries, but the Korean alphabet was deliberately designed, and its inventor explained why.",
+        "theme":  "k18",
+        "minutes":  4,
+        "body":  [
+                     "For many centuries, the Koreans wrote in classical Chinese, using Chinese characters. Chinese characters are difficult to learn, since each has to be memorised, and the language they represent is very different from spoken Korean. Only the elite, who had the time to study, could read and write well, and most ordinary people remained illiterate. Korean scholars had developed ways of using Chinese characters to write Korean, but these were awkward and not widely used.",
+                     "King Sejong, who ruled Korea from 1418 to 1450, was a patron of learning and science. He founded a research body, the Hall of Worthies, in 1420, which gathered scholars at the court. Sejong decided that Korea needed a writing system that suited its own language, and that ordinary people could learn easily. Records show that the new alphabet was completed by about 1443, and promulgated in 1446, in a text called the Hunminjeongeum, which means the correct sounds for the instruction of the people.",
+                     "There is some debate about how much of the work was done by Sejong himself and how much by his scholars. Official records and the preface of a later explanatory text emphasise that he invented it himself, but the Hall of Worthies is also said to have contributed. Because of a lack of records, it is not known exactly when the work began. What is clear is that the alphabet was designed with great care, and the logic of its design was explained in writing, which is unusual.",
+                     "The design is ingenious. The basic consonant letters imitate the shape of the speech organs when they pronounce the sound. For example, the letter for the sound g or k is said to resemble the tongue\u0027s root raised towards the back of the mouth. Additional letters were made by adding strokes to the basic ones to show related sounds. The vowels are built from three elements, a dot for heaven, a horizontal line for earth, and a vertical line for a human being, combined in different ways.",
+                     "The letters are grouped into syllable blocks, so that each block looks like a single Chinese character, although it is made up of letters. A modern Korean learner can master the alphabet in a few hours, and the system is widely praised by linguists as one of the most scientific writing systems in the world. The linguist Geoffrey Sampson has called it one of the great intellectual achievements of humankind, though such praise is a matter of opinion.",
+                     "The new alphabet was not welcomed by everyone. Many scholars of the elite regarded it as vulgar, and some objected strongly, since the use of Chinese characters was a mark of education. For centuries, it was used mainly by women and commoners, and was sometimes disparaged. Only in the late nineteenth and twentieth centuries, as a sense of national identity grew, did it become the official script of Korea, and the name Hangul was popularised.",
+                     "Today, Hangul is celebrated in both Koreas, with Hangul Day on 9 October in South Korea and a similar day on 15 January in North Korea. The story of its creation shows that writing is not just a natural growth but can be a deliberate act of design, and that making knowledge accessible can be a form of kindness."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on King Sejong the Great.",
+                         "Search for the Hunminjeongeum Haerye, the explanatory text, which is a UNESCO Memory of the World document."
+                     ],
+        "ask":  "If you could redesign one thing about the way we write, what would you change?"
+    },
+    {
+        "id":  "top-223",
+        "title":  "476: did Rome really fall in a day?",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "The year the last western emperor was deposed is one of the most famous dates in history, and yet the people who lived through it may barely have noticed.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "The traditional date for the fall of the Western Roman Empire is 476 CE. In that year, a barbarian general named Odoacer, the commander of a force of soldiers of various Germanic origins, deposed the teenage emperor Romulus Augustulus in Ravenna, the capital of the western empire. The boy was not killed, but sent to live on a pension in southern Italy. Odoacer sent the imperial regalia to the eastern emperor in Constantinople, and ruled Italy as a king, at least in practice, while acknowledging the eastern emperor in name.",
+                     "Romulus was a figurehead. His father, a general named Orestes, had put him on the throne in 475, after overthrowing a previous emperor, and he held little real power. By then, the western empire had been shrinking for decades. Britain had been abandoned in the early fifth century. Goths, Vandals, Franks and others had settled inside the borders, often as allies of Rome, but sometimes as enemies. The Vandals took North Africa, one of the richest provinces, in the 430s, and the city of Rome had been sacked in 410 and again in 455.",
+                     "Why does 476 get the attention? The date was popularised by later writers, and fixed by historians of the eighteenth century, such as Edward Gibbon, whose History of the Decline and Fall of the Roman Empire was published from 1776. It gave a simple marker for a long process. But many modern historians stress that it was not seen as a dramatic end by contemporaries. Odoacer kept much of the Roman administration, including the senate and the law, and life for many people continued with little change.",
+                     "Some scholars prefer other dates. They point to the crossing of the Rhine by barbarian groups in 406 or 407, the sack of Rome in 410, or the loss of North Africa. Others consider that the real end of Roman rule in Italy came with the long wars of the emperor Justinian in the sixth century, which devastated the peninsula. The question of when Rome fell depends on what we mean by Rome, whether it was a city, an emperor, an army, an administration, or a civilisation.",
+                     "The eastern half of the empire, ruled from Constantinople, continued for almost another thousand years, until the Ottoman conquest in 1453. We call it the Byzantine Empire, but its people called themselves Romans. The eastern emperors regarded themselves as the heirs of the whole empire, and they never gave up the claim to the west. In this sense, the Roman Empire did not end in 476, but changed form.",
+                     "Historians have long debated the causes of the fall of the west. Proposed factors include military pressure from outside, political instability and civil wars, economic problems, the cost of defence, plague, and climate change. Some argue that the empire was destroyed by outside forces, while others argue that it was a case of slow transformation, as Roman and Germanic cultures blended to form the medieval world.",
+                     "The question of why Rome fell remains popular because it seems to hold lessons for our own time. But it is worth remembering that there are many answers, and that the people who lived through those years would have found the question hard to answer. They did not know that they were living at the end of an era."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on the fall of the Western Roman Empire.",
+                         "Search for Edward Gibbon\u0027s The History of the Decline and Fall of the Roman Empire."
+                     ],
+        "ask":  "How would you know if you were living through the end of an era?"
+    },
+    {
+        "id":  "top-224",
+        "title":  "The Meiji Restoration: Japan remakes itself in a generation",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "In the space of a few decades, a country of samurai and shoguns became an industrial power, and it did so by choice.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "For about two and a half centuries, from the early seventeenth century, Japan was ruled by the Tokugawa shoguns, military leaders who held real power, while the emperor lived in Kyoto as a figurehead. The country followed a policy of limited contact with the outside world, allowing trade only through a few ports, with the Dutch and the Chinese. Society was divided into rigid classes, with the samurai at the top, and the economy was based on rice. The period was peaceful and prosperous, but it left Japan technologically behind the West.",
+                     "In 1853, the American naval officer Matthew Perry arrived in Edo Bay with a fleet of warships, carrying a letter from the US president that demanded the opening of Japan to trade. His ships, which were steam-powered and armed with heavy guns, showed that Japan could not resist by force. In 1854, and again in later treaties, Japan agreed to open ports to foreign ships. These agreements, which were unequal and seen as humiliating, caused anger and a crisis of confidence in the shogunate.",
+                     "Opposition grew, particularly in two powerful domains in the south and west, Satsuma and Chōshū, whose samurai leaders called for restoring the emperor to power, and expelling the foreigners. In 1866, the two former rivals formed an alliance. In late 1867, the last shogun, Tokugawa Yoshinobu, offered to return his powers to the emperor. In January 1868, the young Emperor Meiji, who was fifteen, was proclaimed as the ruler, and a brief civil war, called the Boshin War, ended with the defeat of the shogun\u0027s supporters.",
+                     "Although the slogan was expel the barbarians, the new leaders soon realised that Japan needed to learn from the West. In the Charter Oath of 1868, the emperor promised that knowledge would be sought throughout the world. The government abolished the feudal domains and replaced them with prefectures, ended the hereditary privileges of the samurai, and introduced conscription. It built railways, telegraph lines, factories and a modern school system, and hired foreign advisers.",
+                     "From 1871 to 1873, a large mission headed by Iwakura Tomomi, a senior official, travelled to the United States and Europe to study institutions and to try to renegotiate the unequal treaties. The members came back convinced that Japan must industrialise quickly. In 1889, Japan adopted a constitution, modelled partly on that of Prussia, and in 1890, it held its first elections for a parliament, though the right to vote was limited.",
+                     "The changes had costs. Many samurai lost their income and status, and some rebelled, most notably in the Satsuma Rebellion of 1877, led by Saigō Takamori, which was crushed by the new conscript army. Rapid industrialisation brought hardship for workers and farmers, and Japan\u0027s military power would be used for expansion, including wars with China in 1894 to 1895 and Russia in 1904 to 1905, and the colonisation of Korea and Taiwan.",
+                     "Stories like this are rarely as tidy as the textbooks suggest. Different sources emphasise different details, and later writers have often smoothed over the doubts. Taking a moment to ask who wrote an account, and when, is a useful habit, and it often turns a familiar tale into a more interesting one.",
+                     "The Meiji Restoration is often seen as one of the most successful programmes of modernisation in history. But it is also a reminder that rapid change involves both creation and destruction, and that the same energy that built a modern state later served an aggressive empire."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on the Meiji Restoration.",
+                         "Search for the Charter Oath of 1868."
+                     ],
+        "ask":  "What would you be willing to give up, as a society, in order to catch up quickly?"
+    },
+    {
+        "id":  "top-225",
+        "title":  "Paper money: how Song China invented banknotes",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "Merchants in Sichuan got tired of hauling heavy strings of coins, and a new kind of money was born.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Early money was made of metal. In China, a typical form was a coin of bronze or iron with a hole in the middle, so that coins could be strung together. By the tenth and eleventh centuries, during the Song dynasty, the economy was growing fast. There was a large amount of trade, and a growing urban population, and so the need for money grew. But coins were heavy, and a large purchase might require carrying hundreds of strings, which was inconvenient and risky.",
+                     "The problem was particularly acute in Sichuan, in the south-west, where iron coins were used. Iron coins were so heavy and of such low value that a merchant might need a cart to carry the money for a purchase. According to historians, merchants in the city of Chengdu began, around the eleventh century, to deposit their coins with trusted shops, and to receive paper certificates in return. The certificates could be exchanged for coins on demand, or used to settle debts. They were called jiaozi.",
+                     "At first, jiaozi were issued by private merchants. But some of the merchants went bankrupt, and when they could not honour their notes, there were disputes and lawsuits. In response, the government stepped in. Sources say that around 1023, the authorities took over the issuing of the certificates, and set up an office to manage them. The notes were printed with woodblocks, with designs and seals to prevent counterfeiting, and they were issued for a fixed period, and were to be exchanged for new ones after a few years.",
+                     "The government soon learned how easy it was to print money. When it needed to pay for armies and other expenses, it was tempted to issue more notes than it had coins to back them. The result was inflation, and the value of the notes fell. Later, in the Southern Song, paper money called huizi spread across much of the country, and it also suffered from overissue. The experience was a lesson on a central problem of money: that trust is as important as the material.",
+                     "Paper money reached its greatest scale under the Mongol Yuan dynasty. Kublai Khan\u0027s government issued paper currency from 1260, and made it the main form of money across the empire, backed by silver at first. The Venetian traveller Marco Polo, who visited in the thirteenth century, wrote with astonishment about the Great Khan\u0027s paper money, and its acceptance throughout his territory. Later, as the Yuan government printed too many notes, inflation grew, and it contributed to the dynasty\u0027s difficulties.",
+                     "Paper money reached Europe much later. Sweden issued the first European banknotes in 1661, and in the following centuries, banks and governments adopted paper currency. Today, most money exists as numbers in bank accounts, with cash a small part, but the underlying idea is the same one that Sichuan merchants faced: money is a promise, and it works only as long as people believe in it.",
+                     "Stories like this are rarely as tidy as the textbooks suggest. Different sources emphasise different details, and later writers have often smoothed over the doubts. Taking a moment to ask who wrote an account, and when, is a useful habit, and it often turns a familiar tale into a more interesting one.",
+                     "The story of the jiaozi shows how new technology and old problems meet. A better way of recording debts solved the problem of heavy coins, but it created the problem of a government\u0027s temptation to spend more than it had. It is a lesson that economists continue to teach."
+                 ],
+        "pointers":  [
+                         "The World History Encyclopedia has an article on paper money in Song China.",
+                         "Search for Marco Polo\u0027s description of the Great Khan\u0027s paper money."
+                     ],
+        "ask":  "What do you think makes people trust a piece of paper, or a number on a screen, as money?"
+    },
+    {
+        "id":  "top-226",
+        "title":  "The suffragettes: how British women won the vote",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "For decades, polite requests failed, and then a group of women decided that deeds, not words, were needed.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "In the nineteenth century, women in Britain could not vote in parliamentary elections. Campaigns for women\u0027s suffrage began in the 1860s, with petitions to Parliament and the formation of societies. The largest was the National Union of Women\u0027s Suffrage Societies, led by Millicent Fawcett, which used peaceful methods, such as meetings, lobbying and petitions. The activists were known as suffragists. By the early twentieth century, they had made progress in winning public support, but Parliament repeatedly failed to pass a law.",
+                     "In 1903, Emmeline Pankhurst, with her daughters Christabel and Sylvia, founded the Women\u0027s Social and Political Union in Manchester. Its motto was deeds, not words. The members, who were called suffragettes by a newspaper in 1906, began to use militant tactics. They interrupted political meetings, held demonstrations, and chained themselves to railings. Later, some turned to window-smashing, arson attacks on empty buildings and the destruction of property. They sought publicity, and the willingness to go to prison.",
+                     "When suffragettes were jailed, many went on hunger strike, to be treated as political prisoners. The government\u0027s response was to force-feed them, a painful and dangerous procedure, which caused public outrage. In 1913, Parliament passed the so-called Cat and Mouse Act, which allowed hunger-striking prisoners to be released when weak, and then rearrested once they recovered. The treatment of the prisoners earned sympathy for some, while the property destruction lost support among others.",
+                     "One of the best-known events took place at the Epsom Derby in June 1913, when Emily Wilding Davison ran onto the course and was struck by the king\u0027s horse. She died a few days later. Historians still debate what she intended, since her purse and a return ticket were found with her, and some think that she was aiming to attach a banner. Her funeral drew huge crowds, and she became a martyr for the cause.",
+                     "When the First World War broke out in 1914, the WSPU suspended its campaign and supported the war effort. Women took on jobs in factories, on farms, in transport and in hospitals, and their contribution changed attitudes. In February 1918, the Representation of the People Act gave the vote to women over thirty who met certain property qualifications, and to all men over twenty-one. About 8.4 million women gained the vote. In the same year, women could stand for Parliament.",
+                     "Full equality came in 1928, with the Equal Franchise Act, which gave women the vote on the same terms as men, at the age of twenty-one. Emmeline Pankhurst died in June 1928, only weeks before the act was passed. Historians continue to debate how much the militant campaign helped or hindered the cause, as against the work of the suffragists and the effect of the war.",
+                     "Stories like this are rarely as tidy as the textbooks suggest. Different sources emphasise different details, and later writers have often smoothed over the doubts. Taking a moment to ask who wrote an account, and when, is a useful habit, and it often turns a familiar tale into a more interesting one.",
+                     "If you want to explore further, the best place to begin is with the original documents or the people who studied them closely. Museums, libraries and university websites often put their material online for free, and a short visit can show how much more there is to learn than a single article can hold.",
+                     "The history of the suffrage movement is a reminder that rights are rarely handed out freely. It also raises uncomfortable questions about methods, since the suffragettes broke laws to change them. Whether they were right to do so is a question people still discuss, and it has echoes in later movements."
+                 ],
+        "pointers":  [
+                         "The UK Parliament website has a timeline of women\u0027s suffrage.",
+                         "Search for the National Archives\u0027 story on Emmeline Pankhurst."
+                     ],
+        "ask":  "When, if ever, is it justified to break a law in order to change it?"
+    },
+    {
+        "id":  "top-227",
+        "title":  "The Stanford Prison Experiment and what is left of it",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "One of the most famous studies in psychology turned out to be much shakier than its legend suggests.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "In August 1971, the psychologist Philip Zimbardo and his team at Stanford University set up a mock prison in the basement of a campus building. About two dozen young men, mostly university students who had answered an advertisement, were randomly assigned to be either guards or prisoners, and paid about fifteen dollars a day. The plan was to run the study for two weeks. The question was whether ordinary people would behave cruelly if they were put into a situation that encouraged it.",
+                     "According to the standard account, the results were dramatic. The guards became more and more abusive, forcing prisoners to do humiliating tasks, and depriving them of sleep. Several of the prisoners suffered severe stress, and one had to be released early. The experiment was stopped after six days, rather than fourteen, when a visiting psychologist, Christina Maslach, who later married Zimbardo, objected strongly to what she saw. Zimbardo concluded that the situation, not the personalities, had caused the brutality.",
+                     "The study became famous. It was featured in textbooks, documentaries and films, and used to explain events such as the abuse of prisoners at Abu Ghraib in 2004, where Zimbardo served as an expert witness. It seemed to show how easily good people can do bad things. Yet, from the beginning, the study had critics, who pointed out that it was not a controlled experiment in the usual sense, that the sample was small, and that the participants might have been acting as they thought was expected.",
+                     "In recent years, more detailed criticism has emerged. Among others, the French researcher Thibault Le Texier examined the archives, including recordings and notes, and published his findings in a 2018 book, and in a 2019 paper in American Psychologist. He reported that the guards had been coached before the experiment, that they were given instructions about how to treat prisoners, and that staff encouraged more harshness from those who were too lenient. Some participants later said that they had been playing a role.",
+                     "Zimbardo has rejected these criticisms, and argued that the critics ignore evidence, and that the guards\u0027 behaviour went beyond the instructions. The dispute is not fully settled, but most psychologists now accept that the study cannot support the strong claim that situations automatically turn people into abusers. It is better seen as a demonstration of what can happen when authorities set the tone, and people feel permitted to follow it.",
+                     "Another study, the BBC Prison Study of 2002, by Alex Haslam and Stephen Reicher, tried to examine similar questions, and found that the guards did not simply become brutal. Instead, they found that the way groups formed and the leadership of the situation shaped behaviour. This research suggests that people are not just passive products of a situation, but that identity and leadership matter.",
+                     "Stories like this are rarely as tidy as the textbooks suggest. Different sources emphasise different details, and later writers have often smoothed over the doubts. Taking a moment to ask who wrote an account, and when, is a useful habit, and it often turns a familiar tale into a more interesting one.",
+                     "The story of the Stanford Prison Experiment is a reminder that a striking result is not the same thing as a solid one, and that scientists, too, can be taken in by a good story. It is still taught, but now more often as a case study in how not to run experiments, and in how a narrative can outlive its evidence."
+                 ],
+        "pointers":  [
+                         "Search for Thibault Le Texier\u0027s paper Debunking the Stanford Prison Experiment.",
+                         "The BBC Prison Study by Haslam and Reicher offers a different perspective."
+                     ],
+        "ask":  "Why do you think we find the idea that good people turn bad so easy to believe?"
+    },
+    {
+        "id":  "top-228",
+        "title":  "Ubuntu: a person is a person through other people",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "A word from the languages of southern Africa expresses an idea about community that has influenced ethics and politics far beyond the region.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Ubuntu is a word from the Nguni languages of southern Africa, such as Zulu and Xhosa, and it is related to the idea of humanity. It is best known through a proverb, umuntu ngumuntu ngabantu, which is usually translated as a person is a person through other people. In Shona, a related word is hunhu, and in Sotho and Tswana, botho. The phrase I am because we are is often used as a short version, but it is a loose paraphrase, not a literal translation.",
+                     "The core idea is that a person\u0027s identity is formed through relations with others. In this view, we do not first exist as isolated individuals, who then decide to form groups. Instead, we become fully human by taking part in a community, by recognising others, and being recognised. A person with ubuntu is generous, hospitable, compassionate and aware of their obligations. By contrast, to be cruel, or to ignore the needs of others, is to lack humanity.",
+                     "Philosophers from the region have developed these ideas as an ethical and political theory. Academic writing on ubuntu as a philosophy has grown since the late twentieth century. Early discussions are credited to writers such as Stanlake Samkange, who wrote on hunhu or ubuntu in 1980, and later scholars such as Mogobe Ramose have argued that ubuntu is the basis of African ethics and a way of understanding being itself. Others, such as Thaddeus Metz, have tried to express ubuntu\u0027s moral principles in terms that can be debated by philosophers around the world.",
+                     "Ubuntu gained international attention in the 1990s, in the context of the end of apartheid in South Africa. The idea appeared in the postscript to the 1993 interim constitution, which spoke of a need for understanding but not for vengeance, a need for reparation but not for retaliation, and a need for ubuntu but not for victimisation. Archbishop Desmond Tutu, who chaired the Truth and Reconciliation Commission, frequently invoked ubuntu, and linked it with forgiveness and the restoration of relationships, in his book No Future Without Forgiveness.",
+                     "The concept has been used and criticised in various ways. Some critics argue that it is too vague, or that it can be used to demand conformity to the group, and to suppress individual rights and dissent. Defenders reply that the idea does not deny the value of the individual, but sees it in connection with others, and that a good community is one in which each person\u0027s dignity is respected. Some also warn against treating it as the single African philosophy, since the continent has many traditions.",
+                     "Ubuntu has spread into other areas, from business management to education and technology. A popular computer operating system, Ubuntu, is named after it. The meaning can become diluted when it is used as a slogan, but the idea behind it remains challenging for those raised in individualist cultures. It asks whether our greatest achievements, and our deepest wounds, are really ours alone.",
+                     "You do not need to be from southern Africa to find the idea useful. Most of us can think of people who made us who we are, such as a teacher, a friend, a parent or a stranger who was kind. Ubuntu invites us to see these debts not as burdens, but as the substance of a human life."
+                 ],
+        "pointers":  [
+                         "The Internet Encyclopedia of Philosophy has an entry on Hunhu/Ubuntu in southern African thought.",
+                         "Search for Desmond Tutu\u0027s book No Future Without Forgiveness."
+                     ],
+        "ask":  "Who are the people through whom you became who you are?"
+    },
+    {
+        "id":  "top-229",
+        "title":  "Sundiata: the epic of the founder of Mali",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "For centuries, West African bards have told the story of a lame boy who became a king, and the story is still performed today.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "The Epic of Sundiata is a poem of the Mande peoples of West Africa, which tells the story of Sundiata Keita, the founder of the Mali Empire in the thirteenth century. It is not a single fixed text but a tradition, which has been performed and passed on by bards called griots, or jeli in the Mande languages. These professional storytellers, musicians and keepers of genealogies belong to hereditary families, and they have preserved the history and values of their societies for generations.",
+                     "The story begins with a prophecy. A king of the Mande is told that he will have a son by an ugly woman, named Sogolon, who will become a great ruler. The king marries Sogolon, a hunchbacked woman who is said to be the buffalo woman, and she gives birth to Sundiata. As a child, he cannot walk, and he is mocked and mistreated. His mother and he suffer humiliation, especially from the king\u0027s first wife, who has a son of her own. Then, one day, he rises, and grasps an iron bar, and bends it, and stands.",
+                     "After the king\u0027s death, Sundiata\u0027s half-brother takes the throne, and the family is exiled, and wanders from place to place. Meanwhile, a sorcerer-king named Sumanguru, or Soumaoro, has conquered the Mande lands and rules harshly. Sundiata, who has grown up in exile, gathers allies and an army, and returns to challenge him. At the Battle of Kirina, which historians generally date to about 1235, he defeats Sumanguru, and goes on to found the Mali Empire.",
+                     "How much of the epic is historical is debated. Soumaoro Kanté was a real ruler of the Sosso people, and the battle of Kirina probably took place. But the miraculous elements, such as Sundiata\u0027s rise from paralysis and the magical powers of the characters, belong to legend. Written sources about early Mali are limited, and the best known are the Arabic accounts of the fourteenth century, including those of Ibn Khaldun and Ibn Battuta. The epic therefore offers a view of the past from within the culture.",
+                     "There are many versions, each shaped by the griot who tells them. The best-known written version in English comes from Djibril Tamsir Niane, a Guinean historian, who recorded the account told by the griot Mamadou Kouyaté in the 1950s, and published it in French in 1960. It was translated into English by G. D. Pickett as Sundiata: An Epic of Old Mali. It is widely read in schools and universities.",
+                     "The epic also records a code of conduct. Tradition says that after his victory, Sundiata proclaimed an oral constitution, called the Kouroukan Fouga, which set out rules for social relations, the roles of the clans, and the protection of life and property. Scholars discuss its date and authenticity, and in 2009, UNESCO recognised it as part of the intangible cultural heritage of humanity.",
+                     "Stories like this are rarely as tidy as the textbooks suggest. Different sources emphasise different details, and later writers have often smoothed over the doubts. Taking a moment to ask who wrote an account, and when, is a useful habit, and it often turns a familiar tale into a more interesting one.",
+                     "Sundiata is a story about overcoming scorn, and about the responsibilities of a leader. It also shows the importance of oral tradition, in which a story lives through performance, not on the page. Griots still perform it today, and each performance is slightly different, shaped by the audience and the moment."
+                 ],
+        "pointers":  [
+                         "Boston University\u0027s African Studies Center has teaching resources on Sundiata.",
+                         "Search for the English translation by D. T. Niane and G. D. Pickett."
+                     ],
+        "ask":  "What stories from your family or culture have been passed on by word of mouth?"
+    },
+    {
+        "id":  "top-230",
+        "title":  "Chartres Cathedral: a medieval skyscraper of light",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "After a fire in 1194, builders raised a cathedral so quickly and so perfectly that it became the model of Gothic architecture.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "Gothic architecture arose in northern France in the twelfth century. Earlier churches in the Romanesque style had thick walls, small windows and rounded arches, which created a dark, heavy interior. The new Gothic builders wanted height and light. Their key ideas included the pointed arch, which directs weight more efficiently, the rib vault, a framework of stone ribs that supports the ceiling, and the flying buttress, an arch outside the building that carries the thrust of the vault to the ground. Together, these allowed thinner walls and large windows.",
+                     "Chartres, a town about eighty kilometres south-west of Paris, was a major place of pilgrimage. It held a relic believed to be the tunic of the Virgin Mary. The cathedral had been rebuilt and enlarged several times, and a fire in June 1194 destroyed much of the town, and most of the cathedral. According to accounts, only the crypt, the west facade and its towers survived. The people were reportedly in despair, until the relic was found intact, which was taken as a sign that the Virgin wanted a new and greater church.",
+                     "The rebuilding began at once, and it was remarkably fast. The main structure was largely complete within about thirty years, and the cathedral was consecrated in 1260. Because the work was done in a short time, and by a single group of builders, the building has a unity of design that is rare among medieval cathedrals. It follows a plan with a tall nave, with three levels, and a high vaulted ceiling, supported by flying buttresses. Chartres was among the first great churches to use flying buttresses systematically.",
+                     "The most famous feature of Chartres is its stained glass. Much of the original thirteenth-century glass survives, which is exceptional, and one source counts around 170 windows. The glass tells stories from the Bible and from the lives of saints, in brilliant colours, and the blue is so celebrated that it is known as Chartres blue. For people who could not read, the windows were a kind of picture book, but they were also meant to fill the church with a mystical light.",
+                     "The sculpture is also remarkable. The west facade, known as the Royal Portal, has figures of kings and queens, carved in the mid-twelfth century, with elongated bodies and calm faces. They belong to the earlier building that survived the fire. Later, the north and south portals added many more statues. The cathedral also has a famous labyrinth set in the floor of the nave, which pilgrims could walk, perhaps as a symbolic journey.",
+                     "The building has survived wars and revolutions. It was spared in the French Revolution, and in the Second World War, an American officer is said to have gone to check whether the German army was using the towers, and thereby helped to save it from bombardment, though stories like this are hard to verify. In recent years, a long project of cleaning and restoring the interior has revealed brighter colours, and some visitors find it controversial.",
+                     "Chartres is a place where technology, belief and art came together. Medieval builders had no calculators or computers, but they developed rules and geometry that allowed them to build upward, and to turn stone into something that seems to float. Many visitors say that the experience of stepping inside, and seeing the coloured light fall on the stone floor, is unforgettable."
+                 ],
+        "pointers":  [
+                         "UNESCO lists Chartres Cathedral as a World Heritage Site.",
+                         "Search for Abbot Suger\u0027s Saint-Denis, an early example of Gothic design."
+                     ],
+        "ask":  "What building has ever made you stop and look up in silence?"
+    },
+    {
+        "id":  "top-231",
+        "title":  "Beethoven\u0027s Ninth: a symphony with a choir",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "A composer who could no longer hear wrote a piece that ends with a great chorus singing about the brotherhood of mankind.",
+        "theme":  "k16",
+        "minutes":  4,
+        "body":  [
+                     "By the early 1820s, Ludwig van Beethoven, born in Bonn in 1770, was almost completely deaf. His hearing had been getting worse since his late twenties, and he had come close to despair, as he wrote in a famous letter, the Heiligenstadt Testament, in 1802. But he went on composing. He used conversation books, in which friends wrote their side of conversations, and a number of these survive. His last great works, including the Ninth Symphony, were written in a world of silence, as far as outer sound was concerned.",
+                     "The symphony is in four movements. The first is dramatic and stormy, beginning with a mysterious murmur that grows into a powerful theme. The second is a fast scherzo, with driving rhythms for the timpani. The third is a slow and tender movement. Then comes the finale, which begins by recalling the earlier movements, and rejecting them one by one, before a baritone voice sings a new line: O friends, not these sounds, but let us strike up more pleasant and joyful ones.",
+                     "The finale sets words from the Ode to Joy, a poem by Friedrich Schiller written in 1785, with some changes by Beethoven. A solo quartet and a full chorus join the orchestra, which was unprecedented in a symphony. The poem speaks of joy as a divine spark, and of the brotherhood of all people. Beethoven had admired it since his youth, and he is said to have thought about setting it for decades. The melody he created is simple and almost hymn-like, and it builds in layers through the finale.",
+                     "The symphony premiered on 7 May 1824 at the Kärntnertor Theatre in Vienna. Beethoven had intended to hold the first performance in Berlin, but friends and admirers persuaded him to stay in Vienna. The orchestra and chorus were a mix of professionals and amateurs, and there was little time for rehearsal. Beethoven stood on the stage, but the real conducting was done by Michael Umlauf, and the musicians were told to follow his beat, not the composer\u0027s.",
+                     "According to a well-known account, at the end of the performance, Beethoven was still facing the orchestra, beating time, and did not hear the applause, until one of the soloists turned him around to see the cheering audience. The story is often repeated, though details vary between sources. What is certain is that the audience was enthusiastic, and that the symphony soon became recognised as a landmark in music.",
+                     "The Ninth has been used for many purposes. It has been performed at moments of celebration, such as the fall of the Berlin Wall in 1989, when Leonard Bernstein conducted it with the word Freiheit, or freedom, in place of Freude, or joy. The melody of the finale, without words, was adopted as the anthem of the European Union, and of the Council of Europe. It has also been used in films and in advertising, and has sometimes been claimed by political movements of different kinds.",
+                     "The compact disc, according to a popular story, was designed to hold seventy-four minutes so that it could contain the Ninth Symphony, although the story is disputed. Whether or not that is true, it shows the status of the work. It remains a symbol of hope in difficult times, and a reminder that great art may come from someone who, in the ordinary sense, can no longer listen."
+                 ],
+        "pointers":  [
+                         "Search for Schiller\u0027s poem An die Freude, and compare it with Beethoven\u0027s text.",
+                         "The Vienna Musikverein has an exhibition on 200 years of the Ninth."
+                     ],
+        "ask":  "What piece of music would you want to be played if everyone in the world were listening?"
     }
 ]
