@@ -22532,5 +22532,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  26
+    },
+    {
+        "id":  "k27-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "At which battle in 331 BCE did Alexander the Great defeat Darius III decisively?",
+        "options":  [
+                        "Gaugamela",
+                        "Marathon",
+                        "Thermopylae",
+                        "Actium"
+                    ],
+        "answer":  0,
+        "explanation":  "It was fought in what is now Iraq.",
+        "source":  "https://www.history.com/news/alexander-the-great-key-battles-empire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which city did Alexander the Great die in 323 BCE?",
+        "options":  [
+                        "Babylon",
+                        "Alexandria",
+                        "Pella",
+                        "Persepolis"
+                    ],
+        "answer":  0,
+        "explanation":  "He was about thirty-two, and the cause of death is unknown.",
+        "source":  "https://www.history.com/topics/ancient-history/alexander-the-great",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which room of the Palace of Versailles was the 1919 treaty signed?",
+        "options":  [
+                        "The Hall of Mirrors",
+                        "The Throne Room",
+                        "The Royal Chapel",
+                        "The Opera"
+                    ],
+        "answer":  0,
+        "explanation":  "It was signed on 28 June 1919.",
+        "source":  "https://en.Wikipedia.com/wiki/Versailles_Treaty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What is Article 231 of the Treaty of Versailles often called?",
+        "options":  [
+                        "The war guilt clause",
+                        "The disarmament clause",
+                        "The Rhineland clause",
+                        "The League clause"
+                    ],
+        "answer":  0,
+        "explanation":  "Historians say it was meant to provide a legal basis for reparations.",
+        "source":  "https://en.wikipedia.org/wiki/Article_231_of_the_Treaty_of_Versailles",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What are the two main ingredients, besides oxygen, in most bioluminescence?",
+        "options":  [
+                        "Luciferin and luciferase",
+                        "Chlorophyll and carotene",
+                        "Hemoglobin and myoglobin",
+                        "Keratin and collagen"
+                    ],
+        "answer":  0,
+        "explanation":  "Luciferase is an enzyme that helps luciferin react with oxygen.",
+        "source":  "https://www.oceanexplorer.noaa.gov:443/explorations/15biolum/background/biolum/biolum.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which single-celled organisms often cause glowing waves at the sea surface?",
+        "options":  [
+                        "Dinoflagellates",
+                        "Diatoms",
+                        "Foraminifera",
+                        "Radiolarians"
+                    ],
+        "answer":  0,
+        "explanation":  "They flash when the water around them is disturbed.",
+        "source":  "https://www.ebsco.com/research-starters/chemistry/animal-bioluminescence",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-007",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which Greek mathematician proved that there are infinitely many primes?",
+        "options":  [
+                        "Euclid",
+                        "Archimedes",
+                        "Pythagoras",
+                        "Eratosthenes"
+                    ],
+        "answer":  0,
+        "explanation":  "It is Proposition 20 of Book IX of the Elements.",
+        "source":  "https://primes.utm.edu/notes/proofs/infinite/euclids.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-008",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What is 2 x 3 x 5 + 1, the number used in Euclid\u0027s argument for the list 2, 3, 5?",
+        "options":  [
+                        "31",
+                        "30",
+                        "32",
+                        "35"
+                    ],
+        "answer":  0,
+        "explanation":  "It is not divisible by 2, 3 or 5, and it is itself prime.",
+        "source":  "https://en.wikipedia.org/wiki/Euclid%27s_theorem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-009",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which organisation set the first international passport standards in 1920?",
+        "options":  [
+                        "The League of Nations",
+                        "The United Nations",
+                        "The Red Cross",
+                        "The Hague Court"
+                    ],
+        "answer":  0,
+        "explanation":  "It held a conference in Paris in October 1920.",
+        "source":  "https://en.wikipedia.org/wiki/Passport",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-010",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "After which Norwegian explorer was the passport for stateless refugees named?",
+        "options":  [
+                        "Fridtjof Nansen",
+                        "Roald Amundsen",
+                        "Thor Heyerdahl",
+                        "Leif Erikson"
+                    ],
+        "answer":  0,
+        "explanation":  "The League of Nations issued Nansen passports from 1922.",
+        "source":  "https://www.nationalgeographic.com/history/article/a-history-of-the-passport",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-011",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "How many Noble Truths did the Buddha teach in his first sermon?",
+        "options":  [
+                        "Four",
+                        "Three",
+                        "Eight",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "They are usually summarised as suffering, its cause, its end and the path.",
+        "source":  "https://tricycle.org/magazine/the-first-sermon-of-the-buddha",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-012",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Where was the Buddha\u0027s first sermon given?",
+        "options":  [
+                        "The Deer Park at Sarnath",
+                        "Bodh Gaya",
+                        "Lumbini",
+                        "Kushinagar"
+                    ],
+        "answer":  0,
+        "explanation":  "It was addressed to five former companions.",
+        "source":  "https://www.Wikipedia.org/wiki/Sermon_in_the_Deer_Park",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-013",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "In which novel did Sherlock Holmes first appear?",
+        "options":  [
+                        "A Study in Scarlet",
+                        "The Hound of the Baskervilles",
+                        "The Sign of the Four",
+                        "The Valley of Fear"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1887.",
+        "source":  "https://WWW.wikipedia.org/wiki/Sherlock_Holmes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-014",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "In which story did Conan Doyle send Holmes over the Reichenbach Falls in 1893?",
+        "options":  [
+                        "The Final Problem",
+                        "The Empty House",
+                        "A Scandal in Bohemia",
+                        "The Red-Headed League"
+                    ],
+        "answer":  0,
+        "explanation":  "Holmes returned in 1903 after public pressure.",
+        "source":  "https://ebsco.com/research-starters/literature-and-writing/sherlock-holmes-arthur-conan-doyle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Who made the oldest surviving photograph of a scene from nature, View from the Window at Le Gras?",
+        "options":  [
+                        "NicÃ©phore NiÃ©pce",
+                        "Louis Daguerre",
+                        "Fox Talbot",
+                        "Eadweard Muybridge"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made around 1826 or 1827.",
+        "source":  "https://www.hrc.utexas.edu/niepce-heliograph/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which process was announced by Daguerre in 1839?",
+        "options":  [
+                        "The daguerreotype",
+                        "The calotype",
+                        "Heliography",
+                        "The cyanotype"
+                    ],
+        "answer":  0,
+        "explanation":  "It used a silver-coated copper plate and needed minutes, not hours.",
+        "source":  "https://smarthistory.org/joseph-nicephore-niepce-view-from-the-window-at-le-gras",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-017",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "On which sketch show did The Simpsons first appear as shorts in 1987?",
+        "options":  [
+                        "The Tracey Ullman Show",
+                        "Saturday Night Live",
+                        "In Living Color",
+                        "MADtv"
+                    ],
+        "answer":  0,
+        "explanation":  "Matt Groening created the shorts.",
+        "source":  "https://www.npr.org/2017/04/19/524542090/30-years-later-the-simpsons-are-a-part-of-the-american-family",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-018",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What was the title of the first full Simpsons episode, broadcast on 17 December 1989?",
+        "options":  [
+                        "Simpsons Roasting on an Open Fire",
+                        "Bart the Genius",
+                        "Homer\u0027s Odyssey",
+                        "Krusty Gets Busted"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a Christmas special.",
+        "source":  "https://www.historyhit.com/culture/first-episode-simpsons-airs/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-019",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which country is coffee thought to have originated?",
+        "options":  [
+                        "Ethiopia",
+                        "Brazil",
+                        "Colombia",
+                        "Vietnam"
+                    ],
+        "answer":  0,
+        "explanation":  "Wild coffee grows in the highlands of south-western Ethiopia.",
+        "source":  "https://EN.wikipedia.com/wiki/History_of_coffee",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-020",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What were English coffeehouses nicknamed in the seventeenth century?",
+        "options":  [
+                        "Penny universities",
+                        "Gossip halls",
+                        "Tea schools",
+                        "Bean banks"
+                    ],
+        "answer":  0,
+        "explanation":  "A penny bought a dish of coffee and conversation.",
+        "source":  "https://www.thecollector.com/history-coffee-surprising-facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-021",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "To which people does the Popol Vuh belong?",
+        "options":  [
+                        "The K\u0027iche\u0027 Maya",
+                        "The Aztecs",
+                        "The Inca",
+                        "The Olmec"
+                    ],
+        "answer":  0,
+        "explanation":  "They live in the highlands of Guatemala.",
+        "source":  "https://en.wikipedia.org/wiki/Popol_Vuh",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-022",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What are the first true humans made from in the Popol Vuh?",
+        "options":  [
+                        "Maize dough",
+                        "Wood",
+                        "Clay",
+                        "Stone"
+                    ],
+        "answer":  0,
+        "explanation":  "Earlier attempts using mud and wood failed.",
+        "source":  "https://www.penn.museum/sites/paintedmetaphors/popol-vuh.php",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-023",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In what part of the spectrum does the James Webb Space Telescope mainly observe?",
+        "options":  [
+                        "Infrared",
+                        "Ultraviolet",
+                        "X-ray",
+                        "Radio"
+                    ],
+        "answer":  0,
+        "explanation":  "Light from the earliest galaxies is stretched into the infrared.",
+        "source":  "https://www.planetary.org/space-missions/james-webb-space-telescope",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "k27-024",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Where is the James Webb Space Telescope located?",
+        "options":  [
+                        "Near the second Lagrange point, L2",
+                        "In low Earth orbit",
+                        "On the Moon",
+                        "In orbit around Mars"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about 1.5 million km from Earth.",
+        "source":  "https://www.planetary.org/articles/jwst-launch-guide",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed The Shining (1980)?",
+        "options":  [
+                        "Stanley Kubrick",
+                        "Brian De Palma",
+                        "John Carpenter",
+                        "Wes Craven"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on a novel by Stephen King.",
+        "source":  "https://screenrant.com/shining-movie-stephen-king-hate-reason-why/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What did Stephen King do in response to Kubrick\u0027s film?",
+        "options":  [
+                        "He wrote and produced his own TV miniseries in 1997",
+                        "He sued the studio",
+                        "He directed a remake",
+                        "He wrote a sequel to the film"
+                    ],
+        "answer":  0,
+        "explanation":  "He later praised the sequel film Doctor Sleep.",
+        "source":  "https://www.cbr.com/why-stephen-king-hates-stanley-kubrick-shining/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "What type of vessel is the setting of Das Boot?",
+        "options":  [
+                        "A submarine",
+                        "A battleship",
+                        "A bomber",
+                        "A lifeboat"
+                    ],
+        "answer":  0,
+        "explanation":  "It is U-96, in the Atlantic.",
+        "source":  "https://en.wikipedia.org/wiki/Das_Boot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed Das Boot?",
+        "options":  [
+                        "Wolfgang Petersen",
+                        "Werner Herzog",
+                        "Rainer Werner Fassbinder",
+                        "Volker SchlÃ¶ndorff"
+                    ],
+        "answer":  0,
+        "explanation":  "He adapted the novel by Lothar-GÃ¼nther Buchheim.",
+        "source":  "https://www.Wikipedia.com/wiki/Das_Boot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Spring, Summer, Fall, Winter... and Spring?",
+        "options":  [
+                        "Kim Ki-duk",
+                        "Bong Joon-ho",
+                        "Park Chan-wook",
+                        "Lee Chang-dong"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in a floating Buddhist monastery.",
+        "source":  "https://Www.wikipedia.org/wiki/Spring,_Summer,_Fall,_Winter..._and_Spring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "How many parts does the film have?",
+        "options":  [
+                        "Five",
+                        "Four",
+                        "Three",
+                        "Seven"
+                    ],
+        "answer":  0,
+        "explanation":  "One for each season, and a return to spring.",
+        "source":  "https://www.wikiwand.com/en/articles/Spring,_Summer,_Fall,_Winter..._and_Spring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who plays the pianist in Andhadhun?",
+        "options":  [
+                        "Ayushmann Khurrana",
+                        "Rajkummar Rao",
+                        "Shahid Kapoor",
+                        "Ranveer Singh"
+                    ],
+        "answer":  0,
+        "explanation":  "He shared the National Award for Best Actor.",
+        "source":  "https://en.wikipedia.org/wiki/Andhadhun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Andhadhun was inspired by a short film from which country?",
+        "options":  [
+                        "France",
+                        "Japan",
+                        "Italy",
+                        "Spain"
+                    ],
+        "answer":  0,
+        "explanation":  "The short was The Piano Tuner.",
+        "source":  "https://en.wikipedia.org/wiki/Andhadhun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Which country was Theeb the first film to be nominated for an Oscar from?",
+        "options":  [
+                        "Jordan",
+                        "Egypt",
+                        "Saudi Arabia",
+                        "Morocco"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated for Best Foreign Language Film.",
+        "source":  "https://en.wikipedia.org/wiki/Theeb",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "In which year is Theeb set?",
+        "options":  [
+                        "1916",
+                        "1948",
+                        "1967",
+                        "1899"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set during the First World War and the Arab Revolt.",
+        "source":  "https://en.wikipedia.org/wiki/Theeb",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "In which city is District 9 set?",
+        "options":  [
+                        "Johannesburg",
+                        "Cape Town",
+                        "Lagos",
+                        "Nairobi"
+                    ],
+        "answer":  0,
+        "explanation":  "Aliens are held in a camp below their ship.",
+        "source":  "https://en.wikipedia.com/wiki/District_9",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "How many Oscar nominations did District 9 receive, including Best Picture?",
+        "options":  [
+                        "Four",
+                        "One",
+                        "Seven",
+                        "Two"
+                    ],
+        "answer":  0,
+        "explanation":  "The others were adapted screenplay, editing and visual effects.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_accolades_received_by_District_9",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Who wrote and directed Boy (2010)?",
+        "options":  [
+                        "Taika Waititi",
+                        "Jane Campion",
+                        "Peter Jackson",
+                        "Andrew Dominik"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set on the east coast of New Zealand in 1984.",
+        "source":  "https://www.Wikipedia.org/wiki/Boy_(2010_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which pop star does the title character of Boy idolise?",
+        "options":  [
+                        "Michael Jackson",
+                        "Prince",
+                        "Madonna",
+                        "Elvis Presley"
+                    ],
+        "answer":  0,
+        "explanation":  "The film is set in 1984.",
+        "source":  "https://teara.govt.nz/en/video/37587/boy-by-taika-waititi-2010",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Buffy Summers in Buffy the Vampire Slayer?",
+        "options":  [
+                        "Sarah Michelle Gellar",
+                        "Alyson Hannigan",
+                        "Kristy Swanson",
+                        "Eliza Dushku"
+                    ],
+        "answer":  0,
+        "explanation":  "The show ran from 1997 to 2003.",
+        "source":  "https://en.wikipedia.com/wiki/BtVS",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who created Buffy the Vampire Slayer as a television series?",
+        "options":  [
+                        "Joss Whedon",
+                        "Chris Carter",
+                        "Aaron Sorkin",
+                        "J. J. Abrams"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered on the WB in March 1997.",
+        "source":  "https://www.history.com/this-day-in-history/march-10/the-wb-premieres-its-first-hit-show",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio developed Skyrim?",
+        "options":  [
+                        "Bethesda Game Studios",
+                        "BioWare",
+                        "CD Projekt Red",
+                        "Ubisoft"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in November 2011.",
+        "source":  "https://en.wikipedia.com/wiki/Skyrim",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the player character in Skyrim called?",
+        "options":  [
+                        "The Dragonborn",
+                        "The Chosen One",
+                        "The Nerevarine",
+                        "The Hero of Kvatch"
+                    ],
+        "answer":  0,
+        "explanation":  "The Dragonborn can absorb the power of dragons.",
+        "source":  "https://en.wikipedia.com/wiki/Skyrim",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who designed the board game Ticket to Ride?",
+        "options":  [
+                        "Alan R. Moon",
+                        "Klaus Teuber",
+                        "Reiner Knizia",
+                        "Uwe Rosenberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published by Days of Wonder in 2004.",
+        "source":  "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which award did Ticket to Ride win in 2004?",
+        "options":  [
+                        "Spiel des Jahres",
+                        "Game of the Year at the BAFTAs",
+                        "The Golden Joystick",
+                        "The Hugo Award"
+                    ],
+        "answer":  0,
+        "explanation":  "It also won the Origins Award for best board game.",
+        "source":  "https://icv2.com/articles/games/view/5175/days-wonder-wins-top-german-award",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-021",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which band released OK Computer in 1997?",
+        "options":  [
+                        "Radiohead",
+                        "Blur",
+                        "Oasis",
+                        "Pulp"
+                    ],
+        "answer":  0,
+        "explanation":  "It was produced by Nigel Godrich.",
+        "source":  "https://Www.wikipedia.org/wiki/OK_Computer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-022",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which Grammy did OK Computer win in 1998?",
+        "options":  [
+                        "Best Alternative Music Album",
+                        "Album of the Year",
+                        "Best Rock Album",
+                        "Best New Artist"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also nominated for Album of the Year.",
+        "source":  "https://www.grammy.com/awards/categories/best-alternative-music-album/1998/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-023",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which instrument did Astor Piazzolla play?",
+        "options":  [
+                        "The bandoneon",
+                        "The violin",
+                        "The guitar",
+                        "The piano accordion"
+                    ],
+        "answer":  0,
+        "explanation":  "It is central to tango.",
+        "source":  "https://en.wikipedia.com/wiki/Piazzolla",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
+    },
+    {
+        "id":  "e27-024",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Which French teacher advised Piazzolla to build on tango?",
+        "options":  [
+                        "Nadia Boulanger",
+                        "Olivier Messiaen",
+                        "Darius Milhaud",
+                        "Pierre Boulez"
+                    ],
+        "answer":  0,
+        "explanation":  "He studied with her in Paris from 1954.",
+        "source":  "https://bibliotheques.paris.fr/astor-piazzolla-larchitecte-du-nuevo-tango.aspx",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  27
     }
 ]

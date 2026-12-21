@@ -4423,5 +4423,185 @@
         "start":  "Read the first volume, which is closest to the film.",
         "together":  "Compare it with the film, if you can, and decide which you prefer.",
         "ask":  "Can an enemy turn out to be something that you did not understand?"
+    },
+    {
+        "id":  "ent-pick-292",
+        "theme":  "e1",
+        "title":  "The Shining",
+        "hook":  "A writer, a snowed-in hotel and a long hallway: Stanley Kubrick\u0027s horror film, which its own author disliked.",
+        "medium":  "Film · UK/USA · 1980",
+        "body":  [
+                     "Directed by Stanley Kubrick and based on Stephen King\u0027s 1977 novel, The Shining stars Jack Nicholson as Jack Torrance, a writer who takes a job as the winter caretaker of the remote Overlook Hotel, with his wife Wendy, played by Shelley Duvall, and their young son Danny. As the snow closes in, the hotel begins to work on the family, and Jack\u0027s mind begins to unravel.",
+                     "Stephen King has long been critical of the film. His complaints include the casting of Nicholson, since the actor seemed unstable from the start, and the film\u0027s coldness compared with the novel. King wrote his own television miniseries version in 1997. His view of Kubrick\u0027s film has softened a little, and he praised the later sequel Doctor Sleep. Whatever one thinks of the adaptation, the film is a landmark of the horror genre, with striking images and a sense of dread built through long takes.",
+                     "It runs for about two hours and twenty minutes, and it contains scary and violent scenes. It is best watched at night, with the sound up, and with company."
+                 ],
+        "start":  "Watch it in the evening, with the lights off, and with someone beside you.",
+        "together":  "Count the strange details in the hotel\u0027s layout and see who spots the most.",
+        "ask":  "Is a film that the author hates still a good adaptation?"
+    },
+    {
+        "id":  "ent-pick-293",
+        "theme":  "e2",
+        "title":  "Das Boot",
+        "hook":  "Forty-odd men in a steel tube under the Atlantic, and a film that makes you feel every minute of the pressure.",
+        "medium":  "Film · West Germany · 1981",
+        "body":  [
+                     "Written and directed by Wolfgang Petersen, Das Boot follows the crew of a German submarine, U-96, on a patrol in the Atlantic during the Second World War. It is based on the 1973 novel by Lothar-Günther Buchheim, who served as a war correspondent aboard the real U-96. Jürgen Prochnow plays the captain, and Herbert Grönemeyer the young war correspondent who joins the crew.",
+                     "The film received six Academy Award nominations, including for directing and adapted screenplay, which was a record for a German film for decades. It is notable for its claustrophobic camerawork, which follows the crew through the narrow spaces of the boat, and for its portrayal of sailors as ordinary men, and not as heroes or villains. Several versions exist, including the theatrical cut, a longer director\u0027s cut from 1997, and a television miniseries from 1985, so choose one to suit your time.",
+                     "It is a tense and sad film about the cost of war. It is in German, with subtitles, and the theatrical version is about two and a half hours."
+                 ],
+        "start":  "Choose the theatrical version if you have an evening, and the director\u0027s cut if you have more.",
+        "together":  "Afterwards, talk about which moment felt the most real.",
+        "ask":  "Can a war film ever be against war, if it is exciting?"
+    },
+    {
+        "id":  "ent-pick-294",
+        "theme":  "e3",
+        "title":  "Spring, Summer, Fall, Winter... and Spring",
+        "hook":  "A monk, a boy and a floating temple on a lake: a quiet film that follows a life through the seasons.",
+        "medium":  "Film · South Korea/Germany · 2003",
+        "body":  [
+                     "Directed by Kim Ki-duk, this film is set in a Buddhist monastery that floats on a lake, surrounded by mountains. It has five parts, one for each season, and a return to spring. In each, an old monk and his young pupil face a new stage of life. The boy grows into a restless young man, and goes out into the world, and returns, years later, in autumn, with a past that he must atone for.",
+                     "There is very little dialogue, and the images carry the story. The setting is a real floating hermitage on a lake in the mountains, and the changing seasons are filmed with care. It is one of the best-known Korean films abroad, though it did poorly at the box office in Korea. The film contains some disturbing moments, including cruelty to animals, which are brief but real, and a sexual relationship, so it is not entirely gentle.",
+                     "It runs for about an hour and forty minutes, with subtitles, and it is best seen at a calm moment, when you can pay attention."
+                 ],
+        "start":  "Pick a quiet evening and turn off your phones.",
+        "together":  "After each season, say what you think the character has learned, and what he has not.",
+        "ask":  "What would your life look like if you told it by seasons?"
+    },
+    {
+        "id":  "ent-pick-295",
+        "theme":  "e4",
+        "title":  "Andhadhun",
+        "hook":  "A pianist who pretends to be blind sees a murder, and has to keep pretending, in a thriller that keeps changing its mind.",
+        "medium":  "Film · India · 2018",
+        "body":  [
+                     "Directed by Sriram Raghavan, Andhadhun, which means blind tune, stars Ayushmann Khurrana as Akash, a pianist who pretends to be blind, in the hope of inspiring his audience. When he goes to play for a former film star, played by Tabu, he discovers a crime, and must decide whether to reveal that he can see. Radhika Apte plays a restaurant owner who befriends him. It is a black comedy and a thriller, with plot turns that few viewers will predict.",
+                     "The film won three National Film Awards in India, for Best Hindi Film, for adapted screenplay, and for Best Actor, which Khurrana shared with Vicky Kaushal. The story was adapted from a French short film, The Piano Tuner, by Olivier Treiner. The music includes old Hindi film songs, which add to the mood. It is a film that rewards watching without knowing too much.",
+                     "It runs for about two hours and twenty minutes, in Hindi with subtitles, and it has some violence."
+                 ],
+        "start":  "Do not read the plot summary first.",
+        "together":  "Pause at the midpoint and each guess what happens next.",
+        "ask":  "How long could you keep up a lie when it was the only safe thing to do?"
+    },
+    {
+        "id":  "ent-pick-296",
+        "theme":  "e5",
+        "title":  "Theeb",
+        "hook":  "A Bedouin boy follows his brother into the desert in 1916, and learns what the world has become.",
+        "medium":  "Film · Jordan · 2014",
+        "body":  [
+                     "Directed by Naji Abu Nowar, Theeb, which means wolf, is set in the Arabian desert in 1916, during the First World War and the Arab Revolt. A young Bedouin boy, Theeb, follows his older brother, who is guiding a British officer to a well on the route of the Hejaz railway. The journey goes wrong, and the boy must survive in a land where the old ways of life are being replaced.",
+                     "The film was the first Jordanian film to be nominated for the Academy Award for Best Foreign Language Film. It also won a BAFTA for Outstanding Debut by a British Writer, Director or Producer, for Abu Nowar and his producer, and a prize at the Venice Film Festival. Much of the cast was made up of Bedouin people from the area where the film was shot, who were not professional actors. It is often described as a desert western, with a sense of space and silence.",
+                     "It runs for about an hour and forty minutes, in Arabic with subtitles. It contains some violence, and suits an evening when you want a quiet and serious film."
+                 ],
+        "start":  "Watch it on the largest screen you can, since the landscape is part of the story.",
+        "together":  "Talk about how the boy changes from the beginning to the end.",
+        "ask":  "What does a child learn first when the adults around them cannot protect them?"
+    },
+    {
+        "id":  "ent-pick-297",
+        "theme":  "e7",
+        "title":  "District 9",
+        "hook":  "Aliens stranded above Johannesburg are held in a camp, and a bureaucrat is sent to evict them.",
+        "medium":  "Film · South Africa/New Zealand · 2009",
+        "body":  [
+                     "Directed by Neill Blomkamp, who grew up in South Africa, District 9 imagines that a giant alien spaceship has been stuck above Johannesburg for twenty years, and that its inhabitants, nicknamed prawns, are held in a slum called District 9. Wikus, a mild-mannered official played by Sharlto Copley, is put in charge of moving them to a new camp, and an accident changes his life.",
+                     "The film grew out of Blomkamp\u0027s earlier short film, Alive in Joburg. Peter Jackson was one of the producers. It was nominated for four Academy Awards, including Best Picture, which was unusual for a science fiction film, and for a first-time director. The story is an allegory of apartheid and of how societies treat refugees, and the film uses a mix of documentary-style footage and action.",
+                     "It has strong violence and language. It runs for about an hour and fifty minutes, and it works best for people who like their science fiction with something to say."
+                 ],
+        "start":  "Watch it knowing that it is both an action film and a satire.",
+        "together":  "Talk about which real-world events the film reminds you of.",
+        "ask":  "How quickly do we decide that someone is not like us?"
+    },
+    {
+        "id":  "ent-pick-298",
+        "theme":  "e8",
+        "title":  "Boy",
+        "hook":  "An eleven-year-old Michael Jackson fan on the east coast of New Zealand in 1984, and the father who turns up after years in prison.",
+        "medium":  "Film · New Zealand · 2010",
+        "body":  [
+                     "Written and directed by Taika Waititi, Boy is set in a small, poor Māori community on the east coast of New Zealand in 1984. Boy, a dreamy eleven-year-old who loves Michael Jackson, lives with his grandmother and younger brother. When she goes away for a week, his father Alamein, who has been away in prison, returns with his gang, and Boy has to face the gap between his imagination and reality.",
+                     "The film is funny and warm, with a sadness underneath, and it is carried by the performances of its young cast, many of whom were non-professional actors. When it was released, it set new records for a New Zealand film at the local box office, until it was overtaken in 2016 by Waititi\u0027s later film, Hunt for the Wilderpeople. It also contains a good deal of the music of the period.",
+                     "It is short, at about an hour and a half, and mostly in English, with some Māori. It is a good choice for an evening when you want laughs with a bit of heart."
+                 ],
+        "start":  "Watch it together on a night when you need cheering up.",
+        "together":  "Share a childhood hero that turned out to be more complicated.",
+        "ask":  "Is it better to love an imaginary parent than to know a real one?"
+    },
+    {
+        "id":  "ent-pick-299",
+        "theme":  "e9",
+        "title":  "Buffy the Vampire Slayer",
+        "hook":  "A teenage girl is chosen to fight vampires, and high school turns out to be the real hell.",
+        "medium":  "TV series · USA · 1997–2003",
+        "body":  [
+                     "Created by Joss Whedon, Buffy the Vampire Slayer ran for seven seasons, from 1997 to 2003, on the WB and then UPN networks, and it starred Sarah Michelle Gellar as Buffy Summers, a high school student who is the latest in a line of Slayers, young women with the power to fight vampires and demons. She is helped by her friends, Willow, Xander and Giles, a school librarian, and she has an ongoing relationship with the vampire Angel.",
+                     "The series mixes horror, comedy and teenage drama, and uses its monsters as metaphors for the problems of growing up. It has also been praised for its dialogue, its serial storytelling and its experiments with form, such as Hush, a largely silent episode, and Once More, with Feeling, a musical. It had a spinoff, Angel, and has been the subject of much academic writing.",
+                     "It is long, with 144 episodes. Some of the early special effects look dated, and the show contains violence and some dark themes. If you want to start, the first season is short, and the second is where many fans say it takes off."
+                 ],
+        "start":  "Start with season one, and give it at least four episodes.",
+        "together":  "Pick your favourite monster-of-the-week metaphor.",
+        "ask":  "What is the scariest thing about being a teenager?"
+    },
+    {
+        "id":  "ent-pick-300",
+        "theme":  "e12",
+        "title":  "The Elder Scrolls V: Skyrim",
+        "hook":  "A world that you are free to wander, with dragons, mountains and a thousand things to get distracted by.",
+        "medium":  "Video game · USA · 2011",
+        "body":  [
+                     "Developed by Bethesda Game Studios and released in November 2011, Skyrim is the fifth main game in the Elder Scrolls series. You play as the Dragonborn, a person who can absorb the power of dragons, in the northern province of Skyrim, which is in the middle of a civil war. The main story is about the return of dragons, but much of the pleasure lies in exploring, joining factions, and following your own interests.",
+                     "The game was a huge success, selling over thirty million copies by 2016, and more than sixty million by later reports, with many re-releases on different platforms. It won more than two hundred Game of the Year awards according to its publisher. Downloadable content, including Dragonborn, added more places. The community has made thousands of modifications, and the game has a famous soundtrack by Jeremy Soule.",
+                     "It is an enormous game, and can take hundreds of hours. It is easy to start, and a good one for two people to share, with one playing and one navigating. Some bugs are well known and have become part of the charm."
+                 ],
+        "start":  "Start by ignoring the main quest and wandering for an hour.",
+        "together":  "Each choose a character type, and compare adventures.",
+        "ask":  "Do you play to finish the story, or to see what is over the next hill?"
+    },
+    {
+        "id":  "ent-pick-301",
+        "theme":  "e14",
+        "title":  "Ticket to Ride",
+        "hook":  "Collect cards, claim train routes across a map, and try not to get blocked: a gateway game that welcomes beginners.",
+        "medium":  "Board game · USA · 2004",
+        "body":  [
+                     "Designed by Alan R. Moon and published by Days of Wonder in 2004, Ticket to Ride is a railway-themed board game for two to five players. Each player collects coloured cards that they use to claim routes between cities on a map of North America, and tries to complete secret destination tickets. The longest continuous route earns a bonus, and the player with the most points at the end wins.",
+                     "It won the Spiel des Jahres, the German game of the year, in 2004, and the Origins Award for best board game that year. It has since spawned many versions, with maps of Europe, Asia and other places. The rules can be explained in a few minutes, and a game takes about forty-five to sixty minutes. The tension comes from the fact that a route you need may be taken by someone else.",
+                     "It is a friendly game, which can be played at a leisurely pace, and works well with two. Start with the original map."
+                 ],
+        "start":  "Read the rules aloud together, and play a practice round.",
+        "together":  "Try not to block your partner\u0027s route, and see how long you can hold out.",
+        "ask":  "Do you plan your route in advance, or take what comes?"
+    },
+    {
+        "id":  "ent-pick-302",
+        "theme":  "e18",
+        "title":  "OK Computer",
+        "hook":  "Anxiety about technology, speed and the modern world, set to guitars that sound like they are falling apart and coming together.",
+        "medium":  "Album · UK · 1997",
+        "body":  [
+                     "OK Computer is the third album by the English band Radiohead, produced by Nigel Godrich, and released in 1997. It was recorded partly in the band\u0027s rehearsal space in Oxfordshire and partly in a mansion in Bath. Its songs, including Paranoid Android, Karma Police, No Surprises and Lucky, deal with alienation, consumerism and the sense of being overwhelmed by the machinery of modern life.",
+                     "The album was nominated for Album of the Year and won the Grammy for Best Alternative Music Album at the 1998 ceremony. It has sold millions of copies, and it is often placed on lists of the greatest albums of all time. The band\u0027s next album, Kid A, took a more experimental direction, and was also nominated at the Grammys.",
+                     "The sound is large and moody, and some of the songs change shape several times. It is about fifty-three minutes, and best heard in order, with good headphones, at a time when you can give it your attention."
+                 ],
+        "start":  "Listen to it from the first track to the last, without interruption.",
+        "together":  "Pick the line that you find the most unsettling, and say why.",
+        "ask":  "Does the future look worse than it used to, or only louder?"
+    },
+    {
+        "id":  "ent-pick-303",
+        "theme":  "e19",
+        "title":  "Astor Piazzolla: Nuevo Tango",
+        "hook":  "A bandoneon player from Buenos Aires took the tango away from the dance floor, and made it into concert music.",
+        "medium":  "Music · Argentina · 1950s–1990",
+        "body":  [
+                     "Astor Piazzolla was born in Argentina in 1921, grew up partly in New York, and became a virtuoso of the bandoneon, a type of accordion that is central to tango. In 1954, he won a grant from the French government and went to Paris to study with the famous teacher Nadia Boulanger, who, the story goes, encouraged him to build on his own tradition, and to return to tango and the bandoneon, instead of imitating European concert music.",
+                     "Back in Buenos Aires, he developed what is called nuevo tango, which added elements of jazz and classical music, with dissonance, counterpoint and improvisation, to the traditional forms. Traditionalists were angry, but his work gained a following. Among his best-known pieces are Adiós Nonino, written after the death of his father, Libertango from 1974, and Oblivion, from 1984. He also composed a series on the Four Seasons of Buenos Aires.",
+                     "A good way to start is with a compilation of the best-known pieces, or with the recording of Adiós Nonino. The music is intense and romantic, and has influenced many performers in classical and jazz."
+                 ],
+        "start":  "Begin with Adiós Nonino and Libertango, and then explore.",
+        "together":  "Listen with your eyes closed, and say what story each piece tells.",
+        "ask":  "When does breaking with a tradition honour it?"
     }
 ]
