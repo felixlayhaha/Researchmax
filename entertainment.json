@@ -523,5 +523,101 @@
         "start":  "Listen to the title track first, with the volume up. Then play the second track, \"Mister Follow Follow\", which is a similar groove with its own message.",
         "together":  "Dance in the kitchen. It is hard to listen to this music while standing still.",
         "ask":  "Can music change a government? Can you think of a song that has made you see something differently?"
+    },
+    {
+        "id":  "ent-pick-034",
+        "theme":  "e2",
+        "title":  "The Seventh Seal",
+        "medium":  "Film · Sweden · 1957",
+        "hook":  "A knight home from the Crusades challenges Death to a game of chess.",
+        "body":  [
+                     "*The Seventh Seal* (*Det sjunde inseglet*) was written and directed by Ingmar Bergman. It is set in medieval Sweden during the plague. Antonius Block, a knight played by Max von Sydow, returns from the Crusades with his cynical squire to find the land ravaged by disease and fear. When Death, a pale, black-cloaked figure played by Bengt Ekerot, comes for him, Block proposes a game of chess. As long as the game continues, he lives.",
+                     "The chess scenes are among the most recognisable images in cinema, but the film is not only about Death. On the road, Block meets a company of travelling actors, a young family, a flagellant procession, and a woman accused of witchcraft. Each is a different way of facing the end: with faith, with doubt, with joy or with despair. Block himself is a man who wants to know whether God exists, and cannot find a clear answer.",
+                     "It is a serious film, but it also has humour, and some of the squire\u0027s lines are very funny. It is short, at about ninety-six minutes, and the black and white photography is beautiful. The role launched von Sydow\u0027s international career.",
+                     "Many later films have referred to it or parodied it, which is a good reason to see the original. You do not need to know anything about Bergman beforehand."
+                 ],
+        "start":  "Look for a restored version, and watch it in Swedish with subtitles. It is short enough for a single evening.",
+        "together":  "After the film, play a quick game of chess, or a card game, and see how it feels to play with something at stake.",
+        "ask":  "If you could ask Death one question, and be sure of an honest answer, what would it be?"
+    },
+    {
+        "id":  "ent-pick-035",
+        "theme":  "e8",
+        "title":  "Uncle Boonmee Who Can Recall His Past Lives",
+        "medium":  "Film · Thailand · 2010",
+        "hook":  "A dying farmer spends his last days with ghosts of the people he has lost.",
+        "body":  [
+                     "This film by the Thai director Apichatpong Weerasethakul won the Palme d\u0027Or at the 2010 Cannes Film Festival, the first Thai film to do so. It was inspired by a book by a Buddhist abbot, *A Man Who Can Recall His Past Lives*, and it begins with a quiet scene: Boonmee, a farmer and beekeeper in northern Thailand, is suffering from a serious kidney illness and knows that he does not have long to live.",
+                     "He goes to his farm with his sister-in-law and nephew. At dinner, the ghost of his late wife appears at the table, and then his son, who disappeared years ago, returns in the form of a creature of the jungle, with glowing red eyes. Nobody is frightened. They simply make room, and talk. Later, Boonmee goes with them into a cave in the hills, which he believes is where he was first born.",
+                     "It is a slow, gentle film, and it does not explain itself. There is a long, strange sequence involving a princess and a catfish, and scenes that blur memory and dream and the supernatural. It is best watched as a kind of meditation, with the sounds of the jungle as part of the experience. Despite the title, Boonmee does not actually recall his past lives in a clear way, and the film is more about how death can be received with calm.",
+                     "It will not suit everyone, and it is not fast. But those who like it often find it stays with them for a long time."
+                 ],
+        "start":  "Watch it in the evening, with the lights low and no phones. Let it set its own pace.",
+        "together":  "Afterwards, each say which scene you found most memorable, and what you think it meant.",
+        "ask":  "What would it be like to have the people you have lost sit down at dinner for one more evening? What would you talk about?"
+    },
+    {
+        "id":  "ent-pick-036",
+        "theme":  "e9",
+        "title":  "The Wire",
+        "medium":  "TV series · USA · 2002–2008",
+        "hook":  "A cop show that gradually turns into a portrait of an entire American city.",
+        "body":  [
+                     "*The Wire* ran on HBO for five seasons, from 2002 to 2008, with sixty episodes. It was created by David Simon, a former police reporter at the *Baltimore Sun*, together with Ed Burns, a former Baltimore detective. It starts as a police procedural about a team of detectives trying to take down a drug organisation by wiretapping its phones, and then grows into something much bigger.",
+                     "Each season widens the lens. The first looks at the drug trade and the police. The second moves to the shipping docks and the working-class men who work there. The third looks at city politics, the fourth at the school system, and the fifth at the newspapers. Together they show how institutions, from gangs to government departments, shape the lives of the people inside them, and how hard it is to change anything.",
+                     "It is known for its large and brilliant ensemble cast, many of them little-known actors at the time, and for characters who are neither heroes nor villains. It never explains itself, and viewers often say that they need a few episodes before they find their footing. It was never a ratings hit when it aired, but it has gained a huge reputation since, and is often named as one of the greatest television dramas ever made.",
+                     "It contains violence, strong language and mature themes. It rewards patience, and it is better to watch the episodes in order."
+                 ],
+        "start":  "Give it at least three episodes before deciding. If you are lost in the first one, you are not alone.",
+        "together":  "Watch one or two episodes a night, and talk about which characters you sympathise with and why.",
+        "ask":  "Which institution in the show do you think is the hardest to change, and why?"
+    },
+    {
+        "id":  "ent-pick-037",
+        "theme":  "e14",
+        "title":  "Return of the Obra Dinn",
+        "medium":  "Video game · USA · 2018",
+        "hook":  "A ship returns with every soul on board dead, and you must work out who died and how.",
+        "body":  [
+                     "*Return of the Obra Dinn* is a mystery game made by Lucas Pope, who had earlier made *Papers, Please*. It was released for PC on 18 October 2018. You play an insurance investigator in the early nineteenth century. The merchant ship *Obra Dinn* disappeared in 1803 and has now drifted back into port in 1807, with no living crew. Your job is to establish the fate of every person who was aboard.",
+                     "You are given a book listing the passengers and crew, with blanks, and a magic pocket watch that, when you hold it near a body, lets you hear the last moments before the person died and then step into a frozen scene of the death. From these you have to work out who is who, and who killed whom. There is no hand-holding. You have to notice clues such as accents, clothes, the places where people stand, and which language is spoken.",
+                     "The look of the game is unforgettable. It uses only two colours, in a style inspired by early black-and-white Macintosh computers, and it gives the whole game a haunting, engraved feel. It won several awards, including the Seumas McNally Grand Prize at the Independent Games Festival.",
+                     "It is a game of patience and attention, and it is a great one for two people to play together, with one holding the book and the other watching the screen, since it is all about spotting small details."
+                 ],
+        "start":  "Play it on PC or console, in a quiet room. Keep a pencil and paper nearby for your own notes.",
+        "together":  "Take turns at the controls, and argue about each guess before you commit it to the book.",
+        "ask":  "Which death in the ship\u0027s story surprised you most, and what was the clue that you missed?"
+    },
+    {
+        "id":  "ent-pick-038",
+        "theme":  "e20",
+        "title":  "Serial, Season One",
+        "medium":  "Podcast · USA · 2014",
+        "hook":  "One reporter spends a year re-examining a 1999 murder case, and a new kind of audio storytelling takes off.",
+        "body":  [
+                     "*Serial* is a podcast hosted by the journalist Sarah Koenig and produced by Koenig and Julie Snyder. It started in 2014 as a spin-off from the radio programme *This American Life*. The first season, over twelve episodes, looks at the murder of a Baltimore high school student, Hae Min Lee, in 1999, and the conviction of her former boyfriend, Adnan Syed, who has always said that he is innocent.",
+                     "Koenig does not claim to have the answer. She follows the case week by week, talking to witnesses, lawyers, friends and Syed himself, who speaks from prison, and she keeps changing her mind about what she believes. The stories do not add up neatly, and the pleasure of the series lies partly in sorting through what is certain and what is not. It is a good introduction to the idea that memory is unreliable and that evidence can be read in different ways.",
+                     "It was a huge success and is often credited with bringing podcasts to the mainstream. In 2015, it became the first podcast to win a Peabody Award. It also sparked debate about the ethics of telling a real crime as entertainment, since the case involved a real victim and a real family. The case continued in the courts long after the series ended, and you may want to read about that afterwards.",
+                     "It is serious in tone, and deals with murder, but it is carefully made and can be listened to in order over a week or so."
+                 ],
+        "start":  "Start with episode one, and try to listen without searching for the outcome in advance.",
+        "together":  "After each episode, each write down your verdict, and see how often it changes.",
+        "ask":  "How much doubt is enough to question a verdict? What would you want to know before deciding?"
+    },
+    {
+        "id":  "ent-pick-039",
+        "theme":  "e18",
+        "title":  "Abbey Road",
+        "medium":  "Album · UK · The Beatles · 1969",
+        "hook":  "The last album the Beatles recorded together, and one of their best.",
+        "body":  [
+                     "*Abbey Road*, released on 26 September 1969, was the Beatles\u0027 eleventh studio album. It was the last one they recorded together, though not the last they released, since *Let It Be*, mostly recorded earlier in 1969, came out in 1970. The sessions were made at EMI Studios in London, and the band named the album after the street. The cover, of the four of them crossing the zebra crossing outside, is one of the most famous photographs in pop music.",
+                     "The first side includes songs such as \"Come Together\", with its famous bass line, and George Harrison\u0027s \"Something\", a love song that became one of the most covered Beatles songs. The second side is best known for a long medley of short songs, run together, which builds to a final section, with a drum solo by Ringo Starr and a closing sequence of guitar duels and the line about love taken equals love made. Harrison also contributed \"Here Comes the Sun\", which is one of the most loved songs of the whole catalogue.",
+                     "The recording was made at a time when the band was strained and close to breaking up, but you would not guess it from the music, which is polished and warm. The album also made use of new technology, including a Moog synthesiser.",
+                     "It is best listened to in order, on a good pair of speakers, from the first track to the last."
+                 ],
+        "start":  "Listen to the whole of side two without skipping. The medley is meant to be heard as one piece.",
+        "together":  "Pick your favourite song each, and explain why before you reveal them at the same time.",
+        "ask":  "Why do you think so many bands produce their best work just before they split up?"
     }
 ]
