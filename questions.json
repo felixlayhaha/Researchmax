@@ -15,7 +15,8 @@
         "answer":  1,
         "explanation":  "Baghdad sits on the Tigris. The Euphrates runs roughly parallel to the west, and together the two rivers define Mesopotamia (\u0027the land between the rivers\u0027).",
         "source":  "https://en.wikipedia.org/wiki/Baghdad",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "sci-001",
@@ -33,7 +34,8 @@
         "answer":  2,
         "explanation":  "Nitrogen is about 78% of the air. Oxygen is about 21%, and argon is just under 1%.",
         "source":  "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "his-001",
@@ -51,7 +53,8 @@
         "answer":  2,
         "explanation":  "The stone carries one decree in hieroglyphs, Demotic and Greek. Champollion announced his breakthrough in 1822, using the readable Greek text as a guide.",
         "source":  "https://en.wikipedia.org/wiki/Rosetta_Stone",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-001",
@@ -69,7 +72,8 @@
         "answer":  1,
         "explanation":  "Bong Joon-ho directed it. It was the first non-English-language film to win the Academy Award for Best Picture.",
         "source":  "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-002",
@@ -87,7 +91,8 @@
         "answer":  0,
         "explanation":  "It is a Senegalese film directed by Djibril Diop Mambety, about two young lovers who dream of leaving Dakar for Paris.",
         "source":  "https://en.wikipedia.org/wiki/Touki_Bouki",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "geo-002",
@@ -105,7 +110,8 @@
         "answer":  1,
         "explanation":  "Canberra is a purpose-built capital. The Constitution required it to be in New South Wales but at least 100 miles from Sydney, a compromise that kept it clear of both Sydney and Melbourne.",
         "source":  "https://en.wikipedia.org/wiki/Canberra",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "geo-003",
@@ -123,7 +129,8 @@
         "answer":  1,
         "explanation":  "Kilimanjaro stands in Tanzania and rises to about 5,895 metres. It is often seen from Kenya, which causes the mix-up.",
         "source":  "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "geo-004",
@@ -141,7 +148,8 @@
         "answer":  1,
         "explanation":  "Vatican City covers roughly 0.44 square kilometres, smaller than Monaco.",
         "source":  "https://en.wikipedia.org/wiki/Vatican_City",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "geo-005",
@@ -159,7 +167,8 @@
         "answer":  0,
         "explanation":  "The Bering Strait lies between Russia (Chukotka) and Alaska. Its narrowest point is about 82 km wide, though some sources round it to 85 km.",
         "source":  "https://en.wikipedia.org/wiki/Bering_Strait",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "sci-002",
@@ -177,7 +186,8 @@
         "answer":  2,
         "explanation":  "About 299,792 km per second, close enough to 300,000 for most purposes.",
         "source":  "https://en.wikipedia.org/wiki/Speed_of_light",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "sci-003",
@@ -195,7 +205,8 @@
         "answer":  1,
         "explanation":  "Au comes from the Latin aurum. Ag is silver.",
         "source":  "https://en.wikipedia.org/wiki/Gold",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "sci-004",
@@ -213,7 +224,8 @@
         "answer":  2,
         "explanation":  "The Great Red Spot is a storm on Jupiter that has been observed for well over a century.",
         "source":  "https://en.wikipedia.org/wiki/Great_Red_Spot",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "sci-005",
@@ -231,7 +243,8 @@
         "answer":  2,
         "explanation":  "Mitochondria produce most of the cell\u0027s ATP, its usable energy.",
         "source":  "https://en.wikipedia.org/wiki/Mitochondrion",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "sci-006",
@@ -249,7 +262,8 @@
         "answer":  1,
         "explanation":  "Diamond scores 10 on the Mohs scale. Hardness is not toughness: a diamond can still shatter.",
         "source":  "https://en.wikipedia.org/wiki/Mohs_scale_of_mineral_hardness",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "his-002",
@@ -267,7 +281,8 @@
         "answer":  2,
         "explanation":  "The wall opened on 9 November 1989. It had been built in 1961.",
         "source":  "https://en.wikipedia.org/wiki/Berlin_Wall",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "his-003",
@@ -285,7 +300,8 @@
         "answer":  1,
         "explanation":  "Qin Shi Huang unified the warring states and standardised writing, weights and measures.",
         "source":  "https://en.wikipedia.org/wiki/Qin_Shi_Huang",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "his-004",
@@ -303,7 +319,8 @@
         "answer":  1,
         "explanation":  "King John agreed to it at Runnymede in June 1215 (traditionally 15 June), limiting royal power over the barons.",
         "source":  "https://en.wikipedia.org/wiki/Magna_Carta",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "his-005",
@@ -321,7 +338,8 @@
         "answer":  2,
         "explanation":  "The Inca built it in the 15th century in the Andes of Peru.",
         "source":  "https://en.wikipedia.org/wiki/Machu_Picchu",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "mat-001",
@@ -339,7 +357,8 @@
         "answer":  2,
         "explanation":  "Each number is the sum of the previous two: 5 + 8 = 13. This is the Fibonacci sequence.",
         "source":  "https://en.wikipedia.org/wiki/Fibonacci_sequence",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "mat-002",
@@ -357,7 +376,8 @@
         "answer":  0,
         "explanation":  "Andrew Wiles announced a proof in 1993, repaired a gap, and published the final version in 1995.",
         "source":  "https://en.wikipedia.org/wiki/Fermat\u0027s_Last_Theorem",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "eco-001",
@@ -375,7 +395,8 @@
         "answer":  1,
         "explanation":  "Tulip prices soared in the 1630s and then crashed, and it is the classic textbook bubble. Historians such as Anne Goldgar argue the real scale and damage were much smaller than the legend.",
         "source":  "https://en.wikipedia.org/wiki/Tulip_mania",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "psy-001",
@@ -393,7 +414,8 @@
         "answer":  1,
         "explanation":  "Philip Zimbardo ran it. The study is now widely criticised for its methods and conclusions.",
         "source":  "https://en.wikipedia.org/wiki/Stanford_prison_experiment",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "psy-002",
@@ -411,7 +433,8 @@
         "answer":  2,
         "explanation":  "Pavlov studied dogs and found they salivated at a signal paired with food.",
         "source":  "https://en.wikipedia.org/wiki/Classical_conditioning",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "phi-001",
@@ -429,7 +452,8 @@
         "answer":  1,
         "explanation":  "Descartes, in Latin: cogito, ergo sum.",
         "source":  "https://en.wikipedia.org/wiki/Cogito,_ergo_sum",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "lit-001",
@@ -447,7 +471,8 @@
         "answer":  1,
         "explanation":  "The Colombian author published it in 1967. It is a landmark of magical realism.",
         "source":  "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "lit-002",
@@ -465,7 +490,8 @@
         "answer":  1,
         "explanation":  "Murasaki Shikibu wrote it in the early 11th century (estimates range from about 1008 to 1021) while serving at the Heian court. It is widely regarded as the world\u0027s first novel.",
         "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "art-001",
@@ -483,7 +509,8 @@
         "answer":  1,
         "explanation":  "Van Gogh painted it in 1889 while staying at an asylum in Saint-Remy.",
         "source":  "https://en.wikipedia.org/wiki/The_Starry_Night",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "lan-001",
@@ -501,7 +528,8 @@
         "answer":  2,
         "explanation":  "Mandarin has the most native speakers. English has the most speakers overall when second-language users are counted.",
         "source":  "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "rel-001",
@@ -519,7 +547,8 @@
         "answer":  1,
         "explanation":  "The Kaaba stands within the Great Mosque of Mecca and is the direction Muslims face in prayer.",
         "source":  "https://en.wikipedia.org/wiki/Kaaba",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "soc-001",
@@ -537,7 +566,8 @@
         "answer":  2,
         "explanation":  "Chess descends from chaturanga, played in India by about the 6th century CE.",
         "source":  "https://en.wikipedia.org/wiki/History_of_chess",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-003",
@@ -555,7 +585,8 @@
         "answer":  1,
         "explanation":  "Kurosawa directed it. It inspired the American western The Magnificent Seven.",
         "source":  "https://en.wikipedia.org/wiki/Seven_Samurai",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-004",
@@ -573,7 +604,8 @@
         "answer":  0,
         "explanation":  "Satyajit Ray made it his debut. It began the Apu Trilogy.",
         "source":  "https://en.wikipedia.org/wiki/Pather_Panchali_(film)",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-005",
@@ -591,7 +623,8 @@
         "answer":  0,
         "explanation":  "Hayao Miyazaki of Studio Ghibli directed it. It is a story of nature and industry in conflict.",
         "source":  "https://en.wikipedia.org/wiki/Princess_Mononoke",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-006",
@@ -609,7 +642,8 @@
         "answer":  1,
         "explanation":  "It is a South Korean series created by Hwang Dong-hyuk.",
         "source":  "https://en.wikipedia.org/wiki/Squid_Game",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-007",
@@ -627,7 +661,8 @@
         "answer":  0,
         "explanation":  "It is Thai, directed by Apichatpong Weerasethakul.",
         "source":  "https://en.wikipedia.org/wiki/Uncle_Boonmee_Who_Can_Recall_His_Past_Lives",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-008",
@@ -645,7 +680,8 @@
         "answer":  1,
         "explanation":  "Nollywood is centred in Lagos, Nigeria, and is among the world\u0027s largest film industries by output.",
         "source":  "https://en.wikipedia.org/wiki/Cinema_of_Nigeria",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-009",
@@ -663,7 +699,8 @@
         "answer":  0,
         "explanation":  "Marjane Satrapi tells of her childhood in Iran during the Islamic Revolution.",
         "source":  "https://en.wikipedia.org/wiki/Persepolis_(comics)",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-010",
@@ -681,7 +718,8 @@
         "answer":  1,
         "explanation":  "Chinua Achebe wrote it about an Igbo village before and during colonisation.",
         "source":  "https://en.wikipedia.org/wiki/Things_Fall_Apart",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-011",
@@ -699,7 +737,8 @@
         "answer":  1,
         "explanation":  "Salman Rushdie\u0027s novel follows children born at the moment of India\u0027s independence.",
         "source":  "https://en.wikipedia.org/wiki/Midnight\u0027s_Children",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-012",
@@ -717,7 +756,8 @@
         "answer":  0,
         "explanation":  "Orhan Pamuk wrote it; he won the Nobel Prize in Literature in 2006.",
         "source":  "https://en.wikipedia.org/wiki/My_Name_Is_Red",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-013",
@@ -735,7 +775,8 @@
         "answer":  1,
         "explanation":  "Sayaka Murata wrote it and won Japan\u0027s Akutagawa Prize for it.",
         "source":  "https://en.wikipedia.org/wiki/Convenience_Store_Woman",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-014",
@@ -753,7 +794,8 @@
         "answer":  1,
         "explanation":  "She was Egyptian, and her concerts were broadcast across the Arab world.",
         "source":  "https://en.wikipedia.org/wiki/Umm_Kulthum",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-015",
@@ -771,7 +813,8 @@
         "answer":  1,
         "explanation":  "Afrobeat blends West African rhythms with jazz and funk, and Fela used it for political protest.",
         "source":  "https://en.wikipedia.org/wiki/Fela_Kuti",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-016",
@@ -789,7 +832,8 @@
         "answer":  2,
         "explanation":  "It emerged in Brazil in the late 1950s. Joao Gilberto\u0027s Chega de Saudade (1959) is a defining record.",
         "source":  "https://en.wikipedia.org/wiki/Bossa_nova",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-017",
@@ -807,7 +851,8 @@
         "answer":  2,
         "explanation":  "He was born in Puerto Rico and is a leading reggaeton and Latin trap artist.",
         "source":  "https://en.wikipedia.org/wiki/Bad_Bunny",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-018",
@@ -825,7 +870,8 @@
         "answer":  0,
         "explanation":  "Qawwali is a Sufi devotional form from South Asia, and Nusrat brought it to world audiences.",
         "source":  "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-019",
@@ -843,7 +889,8 @@
         "answer":  1,
         "explanation":  "City pop is Japanese. Mariya Takeuchi\u0027s Plastic Love found a new audience online decades later.",
         "source":  "https://en.wikipedia.org/wiki/City_pop",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-020",
@@ -861,7 +908,8 @@
         "answer":  1,
         "explanation":  "It was made by CD Projekt Red of Poland and released in 2015.",
         "source":  "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-021",
@@ -879,7 +927,8 @@
         "answer":  1,
         "explanation":  "Satoshi Tajiri, whose childhood bug-collecting inspired the idea. The first games came out in 1996.",
         "source":  "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-022",
@@ -897,7 +946,8 @@
         "answer":  0,
         "explanation":  "Team Cherry, based in Adelaide, Australia, made it.",
         "source":  "https://en.wikipedia.org/wiki/Hollow_Knight",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-023",
@@ -915,7 +965,8 @@
         "answer":  1,
         "explanation":  "Teuber was German. The game first came out in 1995.",
         "source":  "https://en.wikipedia.org/wiki/Catan",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-024",
@@ -933,7 +984,8 @@
         "answer":  2,
         "explanation":  "Go began in China. Tradition puts it at 2,500 or more years old, but the earliest surviving boards date to the Han dynasty (about 2,000 years ago). It later spread to Korea and Japan.",
         "source":  "https://en.wikipedia.org/wiki/Go_(game)",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-025",
@@ -951,7 +1003,8 @@
         "answer":  1,
         "explanation":  "It is about the Holocaust and won a special Pulitzer Prize in 1992.",
         "source":  "https://en.wikipedia.org/wiki/Maus",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-026",
@@ -969,7 +1022,8 @@
         "answer":  1,
         "explanation":  "Miles Davis led the sessions. It is often named the best-selling jazz album.",
         "source":  "https://en.wikipedia.org/wiki/Kind_of_Blue",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "ent-027",
@@ -987,7 +1041,8 @@
         "answer":  1,
         "explanation":  "Radiohead released it, an album about technology and alienation.",
         "source":  "https://en.wikipedia.org/wiki/OK_Computer",
-        "checked":  true
+        "checked":  true,
+        "batch":  1
     },
     {
         "id":  "geo-006",
@@ -1005,7 +1060,8 @@
         "answer":  2,
         "explanation":  "Lake Baikal in Siberia reaches a maximum depth of about 1,642 m. Lake Tanganyika is usually ranked second at roughly 1,470 m.",
         "source":  "https://en.wikipedia.org/wiki/Lake_Baikal",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "geo-007",
@@ -1023,7 +1079,8 @@
         "answer":  3,
         "explanation":  "Sweden is usually credited with about 267,000 islands, only around 1,000 of them inhabited. Norway is a close second, and exact counts vary with how an \u0027island\u0027 is defined.",
         "source":  "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_islands",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "geo-008",
@@ -1041,7 +1098,8 @@
         "answer":  0,
         "explanation":  "The Sargasso Sea, in the North Atlantic, is edged by the Gulf Stream and other currents of the North Atlantic gyre. NOAA calls it the only sea with no land boundary, and its edges shift with the seasons.",
         "source":  "https://en.wikipedia.org/wiki/Sargasso_Sea",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "geo-009",
@@ -1059,7 +1117,8 @@
         "answer":  2,
         "explanation":  "Thimphu sits at about 2,300 m. Flights serve it through Paro Airport. The government moved there from Punakha in the 1950s, and it was formally declared the capital in 1961.",
         "source":  "https://en.wikipedia.org/wiki/Thimphu",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "geo-010",
@@ -1077,7 +1136,8 @@
         "answer":  1,
         "explanation":  "The Atacama is the driest non-polar desert. Parts of the Antarctic McMurdo Dry Valleys are drier, but those are a polar desert.",
         "source":  "https://en.wikipedia.org/wiki/Atacama_Desert",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-006",
@@ -1095,7 +1155,8 @@
         "answer":  3,
         "explanation":  "Musa ruled the Mali Empire, whose wealth came largely from taxing the salt and gold trades. Popular claims that he was the richest person ever (figures like $400 billion) are guesses, because scholars cannot put a reliable number on his wealth.",
         "source":  "https://en.wikipedia.org/wiki/Mansa_Musa",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-007",
@@ -1113,7 +1174,8 @@
         "answer":  0,
         "explanation":  "The Abbasids defeated the Tang on the Talas River in Central Asia. A popular tale says Chinese prisoners carried papermaking west afterwards, but paper is now thought to have reached Samarkand before the battle.",
         "source":  "https://en.wikipedia.org/wiki/Battle_of_Talas",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-008",
@@ -1131,7 +1193,8 @@
         "answer":  2,
         "explanation":  "The emperor\u0027s declaration came on 3 January 1868. Some historians date the start to 1867, when the shogunate handed back power, and the Meiji era name began in October 1868.",
         "source":  "https://en.wikipedia.org/wiki/Meiji_Restoration",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-009",
@@ -1149,7 +1212,8 @@
         "answer":  3,
         "explanation":  "The Peace of Westphalia was two treaties, signed at Osnabrück and Münster. It did not end every conflict: France and Spain kept fighting until 1659.",
         "source":  "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-010",
@@ -1167,7 +1231,8 @@
         "answer":  0,
         "explanation":  "Cleopatra was the last active ruler of the Ptolemaic Kingdom. After her death Egypt became a Roman province.",
         "source":  "https://en.wikipedia.org/wiki/Cleopatra",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-011",
@@ -1185,7 +1250,8 @@
         "answer":  1,
         "explanation":  "Babur defeated Ibrahim Lodi, the Sultan of Delhi, at Panipat in April 1526. His use of gunpowder weapons was a major factor.",
         "source":  "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "his-012",
@@ -1203,7 +1269,8 @@
         "answer":  3,
         "explanation":  "New Zealand did so in 1893. Some smaller territories, such as the Isle of Man, had enfranchised some women earlier, which is why the wording says \u0027self-governing country\u0027.",
         "source":  "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "sci-007",
@@ -1221,7 +1288,8 @@
         "answer":  1,
         "explanation":  "Tungsten melts at 3,422 °C. Carbon survives hotter, but it sublimes instead of melting at normal pressure.",
         "source":  "https://en.wikipedia.org/wiki/Tungsten",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "sci-008",
@@ -1239,7 +1307,8 @@
         "answer":  2,
         "explanation":  "Dried-out tardigrades (water bears) flew on the FOTON-M3 capsule. Many survived the vacuum, but far fewer survived vacuum combined with solar UV radiation.",
         "source":  "https://en.wikipedia.org/wiki/Tardigrades_in_space",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "sci-009",
@@ -1257,7 +1326,8 @@
         "answer":  0,
         "explanation":  "Hydrogen is about three-quarters of ordinary matter by mass, with helium second. Together they make up the overwhelming majority.",
         "source":  "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "sci-010",
@@ -1275,7 +1345,8 @@
         "answer":  1,
         "explanation":  "Maxwell\u0027s equations unified electricity and magnetism and predicted waves travelling at the speed of light. Hertz later generated and detected such waves in the lab.",
         "source":  "https://en.wikipedia.org/wiki/Maxwell%27s_equations",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "mat-003",
@@ -1293,7 +1364,8 @@
         "answer":  3,
         "explanation":  "The identity ties together 0, 1, π, e and i. Euler may never have written it in exactly this form, but it follows from his formula e^(ix) = cos x + i sin x.",
         "source":  "https://en.wikipedia.org/wiki/Euler%27s_identity",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "mat-004",
@@ -1311,7 +1383,8 @@
         "answer":  2,
         "explanation":  "Euler showed that no walk can cross each of Königsberg\u0027s seven bridges exactly once, by reducing the map to nodes and edges.",
         "source":  "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "psy-003",
@@ -1329,7 +1402,8 @@
         "answer":  0,
         "explanation":  "Festinger argued that holding inconsistent beliefs creates discomfort that people are driven to reduce. The idea first appeared in When Prophecy Fails (1956), co-written with others.",
         "source":  "https://en.wikipedia.org/wiki/Leon_Festinger",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "phi-002",
@@ -1347,7 +1421,8 @@
         "answer":  1,
         "explanation":  "Kant\u0027s first Critique asks how synthetic a priori judgments are possible. A second edition followed in 1787.",
         "source":  "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "eco-002",
@@ -1365,7 +1440,8 @@
         "answer":  2,
         "explanation":  "Schumpeter described innovation as the engine of capitalism, constantly making old industries obsolete. The phrase itself is credited to Werner Sombart in 1913.",
         "source":  "https://en.wikipedia.org/wiki/Creative_destruction",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "lan-002",
@@ -1383,7 +1459,8 @@
         "answer":  3,
         "explanation":  "Basque is generally treated as Europe\u0027s only living language isolate. Finnish and Hungarian are Uralic, and Albanian is its own branch of Indo-European.",
         "source":  "https://en.wikipedia.org/wiki/Basque_language",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "lan-003",
@@ -1401,7 +1478,8 @@
         "answer":  1,
         "explanation":  "Zamenhof published it under the pseudonym \u0027Dr. Esperanto\u0027, and the language took its name from that. Esperanto Day on 26 July marks the book\u0027s publication.",
         "source":  "https://en.wikipedia.org/wiki/Unua_Libro",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "rel-002",
@@ -1419,7 +1497,8 @@
         "answer":  0,
         "explanation":  "Amaterasu Ōmikami is the sun goddess, and Ise Grand Shrine is dedicated to her. Her sacred symbol there is a mirror.",
         "source":  "https://en.wikipedia.org/wiki/Amaterasu",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "art-002",
@@ -1437,7 +1516,8 @@
         "answer":  2,
         "explanation":  "Gropius merged two existing Weimar schools in 1919. The Bauhaus later moved to Dessau and then Berlin, and the Nazis closed it in 1933.",
         "source":  "https://en.wikipedia.org/wiki/Bauhaus",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "art-003",
@@ -1455,7 +1535,8 @@
         "answer":  1,
         "explanation":  "Gamelan is the traditional ensemble music of Java and Bali in Indonesia. Javanese styles are usually slower and more meditative, and Balinese ones faster and more interlocking.",
         "source":  "https://en.wikipedia.org/wiki/Gamelan",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-028",
@@ -1473,7 +1554,8 @@
         "answer":  3,
         "explanation":  "Yeelen shared the Jury Prize that year with Shinran: Path to Purity. Some sources call it the first African film to win a Cannes prize, but Algeria\u0027s Chronicle of the Years of Fire had won the Palme d\u0027Or in 1975, so that claim needs a qualifier.",
         "source":  "https://en.wikipedia.org/wiki/Yeelen",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-029",
@@ -1491,7 +1573,8 @@
         "answer":  0,
         "explanation":  "It was Sembène\u0027s directorial debut and won the Jean Vigo Prize. \u0027First\u0027 is a qualified claim: he had already made a short, Borom Sarret, in 1963.",
         "source":  "https://en.wikipedia.org/wiki/Black_Girl_(1966_film)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-030",
@@ -1509,7 +1592,8 @@
         "answer":  1,
         "explanation":  "Atlantics (Atlantique) is about young men leaving Senegal for Europe and the women they leave behind. Diop was the first Black woman director in competition for the top prize at Cannes.",
         "source":  "https://en.wikipedia.org/wiki/Atlantics_(film)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-031",
@@ -1527,7 +1611,8 @@
         "answer":  3,
         "explanation":  "Gavin Hood\u0027s Tsotsi, about a Johannesburg gang leader, won at the 78th Academy Awards. Some lists call it the 2005 award, since that was the film\u0027s year.",
         "source":  "https://en.wikipedia.org/wiki/Tsotsi",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-032",
@@ -1545,7 +1630,8 @@
         "answer":  2,
         "explanation":  "The Kenya Film Classification Board banned Rafiki over its lesbian love story. The legal fight over the ban continued for years.",
         "source":  "https://en.wikipedia.org/wiki/Rafiki_(film)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-033",
@@ -1563,7 +1649,8 @@
         "answer":  1,
         "explanation":  "Gareth Evans is Welsh. He went to Indonesia in 2007 to shoot a documentary on the martial art pencak silat, which led to the film.",
         "source":  "https://en.wikipedia.org/wiki/The_Raid_(2011_film)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-034",
@@ -1581,7 +1668,8 @@
         "answer":  3,
         "explanation":  "Ilo Ilo follows a Filipina domestic helper and a boy in Singapore during the late-1990s Asian financial crisis. The Caméra d\u0027Or goes to the best first feature.",
         "source":  "https://en.wikipedia.org/wiki/Ilo_Ilo",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-035",
@@ -1599,7 +1687,8 @@
         "answer":  0,
         "explanation":  "Eiko Kadono wrote the novel, illustrated by Akiko Hayashi, and won the Hans Christian Andersen Award in 2018. It grew into a series of eight books.",
         "source":  "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service_(novel)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-036",
@@ -1617,7 +1706,8 @@
         "answer":  2,
         "explanation":  "Lucas Pope\u0027s game is set in 1982 Arstotzka, which has just ended a war with neighbouring Kolechia. You check documents while trying to feed your family on your wages.",
         "source":  "https://en.wikipedia.org/wiki/Papers,_Please",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-037",
@@ -1635,7 +1725,8 @@
         "answer":  1,
         "explanation":  "Toby Fox built the game over about 32 months and funded it through Kickstarter. Lucas Pope made Papers, Please, and Eric Barone made Stardew Valley.",
         "source":  "https://en.wikipedia.org/wiki/Undertale",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-038",
@@ -1653,7 +1744,8 @@
         "answer":  3,
         "explanation":  "Supergiant Games is an independent studio founded in 2009. Hades left early access on 17 September 2020.",
         "source":  "https://en.wikipedia.org/wiki/Hades_(video_game)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-039",
@@ -1671,7 +1763,8 @@
         "answer":  2,
         "explanation":  "Azul was designed by Michael Kiesling and won the 2018 Spiel des Jahres. Players decorate the walls of the Royal Palace of Évora, and the name comes from the Portuguese tiles.",
         "source":  "https://en.wikipedia.org/wiki/Azul_(board_game)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-040",
@@ -1689,7 +1782,8 @@
         "answer":  3,
         "explanation":  "Matt Leacock began designing it in 2004. Players work together against four spreading diseases. The 2003 SARS outbreak was part of the inspiration.",
         "source":  "https://en.wikipedia.org/wiki/Pandemic_(board_game)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-041",
@@ -1707,7 +1801,8 @@
         "answer":  1,
         "explanation":  "Marco Polo describes 55 cities to the emperor. The book deliberately takes apart the genre of travel writing that The Travels of Marco Polo belongs to.",
         "source":  "https://en.wikipedia.org/wiki/Invisible_Cities",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-042",
@@ -1725,7 +1820,8 @@
         "answer":  3,
         "explanation":  "Professor Woland arrives in Moscow with a retinue and sets up a show at the Variety Theatre. The novel was published in censored form in the magazine Moskva in 1966–67.",
         "source":  "https://en.wikipedia.org/wiki/The_Master_and_Margarita",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-043",
@@ -1743,7 +1839,8 @@
         "answer":  2,
         "explanation":  "Juan Preciado travels to Comala to find his father, Pedro Páramo. Macondo is Gabriel García Márquez\u0027s town, and García Márquez said he read Rulfo\u0027s novel repeatedly.",
         "source":  "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-044",
@@ -1761,7 +1858,8 @@
         "answer":  1,
         "explanation":  "Salih was Sudanese. The novel was serialised in the Beirut magazine Hiwar in 1966 and is often read as a postcolonial answer to Heart of Darkness.",
         "source":  "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-045",
@@ -1779,7 +1877,8 @@
         "answer":  0,
         "explanation":  "The story starts in 1910 near Busan under Japanese rule and follows Sunja\u0027s family to Osaka. It draws on the history of Zainichi Koreans, the ethnic Korean community in Japan.",
         "source":  "https://en.wikipedia.org/wiki/Pachinko_(novel)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-046",
@@ -1797,7 +1896,8 @@
         "answer":  1,
         "explanation":  "After an explosion destroys Tokyo and triggers World War III, a new city, Neo-Tokyo, is built on artificial islands in Tokyo Bay. The story is set in 2030.",
         "source":  "https://en.wikipedia.org/wiki/Akira_(manga)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-047",
@@ -1815,7 +1915,8 @@
         "answer":  2,
         "explanation":  "Tropicália challenged Brazil\u0027s military dictatorship, and Veloso and Gil were arrested and exiled at the end of 1968. Its collective album is Tropicália: ou Panis et Circencis (1968).",
         "source":  "https://en.wikipedia.org/wiki/Tropic%C3%A1lia_(movement)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-048",
@@ -1833,7 +1934,8 @@
         "answer":  2,
         "explanation":  "Violeta Parra wrote it for her 1966 album Las últimas composiciones, the last she released before her death in 1967. Joan Baez and many others later covered it.",
         "source":  "https://en.wikipedia.org/wiki/Gracias_a_la_vida",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-049",
@@ -1851,7 +1953,8 @@
         "answer":  0,
         "explanation":  "Tinariwen formed in 1979 and are associated with northern Mali. Their guitar-driven style, called assouf, can mean longing or nostalgia.",
         "source":  "https://en.wikipedia.org/wiki/Tinariwen",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-050",
@@ -1869,7 +1972,8 @@
         "answer":  1,
         "explanation":  "It was recorded in Havana in March 1996 and released in September 1997. Wim Wenders later made a documentary about the musicians.",
         "source":  "https://en.wikipedia.org/wiki/Buena_Vista_Social_Club_(album)",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     },
     {
         "id":  "ent-051",
@@ -1887,6 +1991,7 @@
         "answer":  2,
         "explanation":  "The dalang works the leather puppets behind a lit screen and leads the performance. UNESCO inscribed Indonesian wayang on its intangible heritage list in 2008.",
         "source":  "https://en.wikipedia.org/wiki/Wayang_kulit",
-        "checked":  true
+        "checked":  true,
+        "batch":  2
     }
 ]

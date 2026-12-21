@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Together – Quiz</title>
+<title>Together – Daily quiz</title>
 <link rel="stylesheet" href="site.css">
 <style>
   .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
   .pill { background:rgba(255,255,255,.16); backdrop-filter:blur(6px); border-radius:999px; padding:8px 14px; font-size:.9rem; }
-  select { font:inherit; padding:6px 10px; border-radius:8px; border:0; }
   .opts { margin-top:4px; }
   button.opt { display:block; width:100%; text-align:left; padding:14px 16px; margin:10px 0; border:2px solid rgba(255,255,255,.35);
     background:rgba(255,255,255,.93); color:#2a2622; border-radius:12px; font:inherit; font-size:1.02rem; cursor:pointer; }
@@ -16,48 +15,84 @@
   button.opt.ok { background:#d8f3e3; border-color:#1f9d55; }
   button.opt.bad { background:#fbdcd8; border-color:#c0392b; }
   .hero h1.q { font-size:1.55rem; }
-  .after { margin-top:6px; }
-  .after .box p { font-size:.98rem; }
   .after a { color:#a14429; }
   button.primary { border:0; border-radius:999px; padding:12px 22px; margin-top:14px; font:inherit; font-weight:600; background:#fff; color:#2a2622; cursor:pointer; }
+  .dots { display:flex; gap:6px; }
+  .dots i { width:12px; height:12px; border-radius:50%; background:rgba(255,255,255,.25); display:block; }
+  .dots i.now { background:#fff; }
+  .dots i.ok { background:#4cd08a; }
+  .dots i.bad { background:#ff7b72; }
+  .result { text-align:center; padding:26px 20px; border-radius:18px; background:rgba(255,255,255,.12); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.25); }
+  .result .big { font-size:3.2rem; font-weight:800; margin:6px 0; }
+  .result p { margin:4px 0; color:#e9e2f2; }
+  h2.arch { margin:28px 0 10px; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#d9d0e8; }
+  .archive { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+  .archive button { text-align:left; border:1px solid rgba(255,255,255,.25); border-radius:12px; background:rgba(255,255,255,.1); backdrop-filter:blur(6px);
+    color:#fff; padding:10px 12px; font:inherit; cursor:pointer; }
+  .archive button:hover { background:rgba(255,255,255,.2); }
+  .archive button.sel { border-color:#fff; background:rgba(255,255,255,.22); }
+  .archive small { display:block; opacity:.8; margin-top:2px; }
 </style>
 </head>
 <body>
 <main>
   <a class="home" href="index.html">← Home</a>
   <div class="bar">
-    <label class="pill">Section:
-      <select id="section">
-        <option value="all">Everything</option>
-        <option value="knowledge">Knowledge</option>
-        <option value="entertainment">Entertainment</option>
-      </select>
-    </label>
-    <span class="pill" id="score">Score: 0 / 0</span>
+    <span class="pill" id="title">Daily quiz</span>
+    <span class="dots" id="dots"></span>
   </div>
   <div id="quiz">Loading questions…</div>
+  <h2 class="arch" id="archHead">Earlier quizzes</h2>
+  <div class="archive" id="archive"></div>
 </main>
 <script src="site.js"></script>
 <script>
 const T = window.Together, $ = id => document.getElementById(id);
-let bank = [], current = null, right = 0, asked = 0;
+const PER_DAY = 5;
+const START = Math.floor(Date.UTC(2026, 11, 21) / 86400000); // first quiz day
+const KEY = 'together.days';
 
-function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+let order = [];          // stable question order for the whole site
+let day = 0;             // epoch-day being played
+let qs = [], i = 0, right = 0, marks = [], practice = false;
 
-function saveScore() { try { localStorage.setItem('together.score', JSON.stringify({ right, asked })); } catch (e) {} }
+function hash(s) { let h = 2166136261; for (let k = 0; k < s.length; k++) { h ^= s.charCodeAt(k); h = Math.imul(h, 16777619); } return h >>> 0; }
+function shuffle(a) { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; }
+function loadDays() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
+function saveDay(d, rec) { const all = loadDays(); all[d] = rec; try { localStorage.setItem(KEY, JSON.stringify(all)); } catch (e) {} }
 
-function next() {
-  const sec = $('section').value;
-  const pool = bank.filter(q => q.checked === true && (sec === 'all' || q.section === sec));
-  if (!pool.length) { $('quiz').textContent = 'No questions in this section yet.'; return; }
-  current = pool[Math.floor(Math.random() * pool.length)];
-  const th = T.themeForQuestion(current);
-  const opts = shuffle(current.options.map((text, i) => ({ text, correct: i === current.answer })));
+// Questions for a day. Order is by batch first (older questions stay put), then a stable hash,
+// so already-played days do not change when new questions are added later.
+function questionsFor(d) {
+  const n = order.length, base = (d - START) * PER_DAY, out = [];
+  for (let k = 0; k < PER_DAY && k < n; k++) out.push(order[(((base + k) % n) + n) % n]);
+  return out;
+}
+function dayName(d) { return new Date(d * 86400000).toLocaleDateString(undefined, { weekday:'short', day:'numeric', month:'short', timeZone:'UTC' }); }
+
+function startDay(d) {
+  day = d; i = 0; right = 0; marks = [];
+  const rec = loadDays()[d];
+  practice = !!(rec && rec.done);
+  qs = questionsFor(d);
+  $('title').textContent = (d === T.dayNumber(0) ? 'Today' : dayName(d)) + ' · 5 questions' + (practice ? ' · practice' : '');
+  renderArchive();
+  if (practice) { showDone(true); } else { showQ(); }
+}
+
+function drawDots() {
+  $('dots').innerHTML = qs.map((_, k) => '<i class="' + (marks[k] === 1 ? 'ok' : marks[k] === 0 ? 'bad' : k === i ? 'now' : '') + '"></i>').join('');
+}
+
+function showQ() {
+  const q = qs[i], th = T.themeForQuestion(q);
+  const opts = shuffle(q.options.map((text, k) => ({ text, correct: k === q.answer })));
+  drawDots();
   $('quiz').innerHTML =
     '<div class="hero" id="hero"><div class="glyph">' + th.glyph + '</div>' +
-    '<div class="tag" style="color:' + th.acc + '">' + T.esc(current.genre) + '</div>' +
-    '<h1 class="q" style="font-family:\'' + th.font + '\',serif">' + T.esc(current.question) + '</h1></div>' +
-    '<div class="opts" id="opts"></div><div class="after" id="after"></div>';
+    '<div class="tag" style="color:' + th.acc + '">Question ' + (i + 1) + ' of ' + qs.length + ' · ' + T.esc(q.genre) + '</div>' +
+    '<h1 class="q" style="font-family:\'' + th.font + '\',serif">' + T.esc(q.question) + '</h1></div>' +
+    '<div class="opts" id="opts"></div><div id="after"></div>';
   T.applyTheme($('hero'), th);
   opts.forEach(o => {
     const b = document.createElement('button');
@@ -68,20 +103,63 @@ function next() {
 }
 
 function answer(btn, correct, opts) {
-  asked++; if (correct) right++; saveScore();
-  [...document.querySelectorAll('button.opt')].forEach((b, i) => { b.disabled = true; if (opts[i].correct) b.classList.add('ok'); });
+  const q = qs[i];
+  marks[i] = correct ? 1 : 0; if (correct) right++;
+  [...document.querySelectorAll('button.opt')].forEach((b, k) => { b.disabled = true; if (opts[k].correct) b.classList.add('ok'); });
   if (!correct) btn.classList.add('bad');
-  $('score').textContent = 'Score: ' + right + ' / ' + asked;
+  drawDots();
+  const last = i === qs.length - 1;
   $('after').innerHTML =
-    '<div class="box"><h2>' + (correct ? 'Correct' : 'Not quite') + '</h2><p>' + T.esc(current.explanation) +
-    ' <a href="' + T.esc(current.source) + '" target="_blank" rel="noopener">Read more</a></p></div>' +
-    '<button class="primary" id="nextBtn">Next question →</button>';
-  $('nextBtn').onclick = next;
+    '<div class="box"><h2>' + (correct ? 'Correct' : 'Not quite') + '</h2><p>' + T.esc(q.explanation) +
+    ' <a href="' + T.esc(q.source) + '" target="_blank" rel="noopener">Read more</a></p></div>' +
+    '<button class="primary" id="nextBtn">' + (last ? 'See my score →' : 'Next question →') + '</button>';
+  $('nextBtn').onclick = () => { if (last) finish(); else { i++; showQ(); } };
 }
 
-$('section').onchange = next;
-fetch('questions.json').then(r => r.json()).then(d => { bank = d; next(); })
-  .catch(() => { $('quiz').textContent = 'Could not load questions.json. Open this page through GitHub Pages or a local server.'; });
+function finish() {
+  if (!practice) saveDay(day, { right, total: qs.length, done: true });
+  showDone(false);
+  renderArchive();
+}
+
+function showDone(isReplay) {
+  const rec = loadDays()[day];
+  const r = isReplay && rec ? rec.right : right, t = qs.length;
+  $('dots').innerHTML = '';
+  $('quiz').innerHTML =
+    '<div class="result"><div style="font-size:2.4rem">' + (r === t ? '🏆' : r >= 3 ? '🎉' : '👏') + '</div>' +
+    '<div class="big">' + r + ' / ' + t + '</div>' +
+    '<p>' + (isReplay ? 'You already played this day. This was your score.' : (practice ? 'Practice round: your first score still counts.' : 'Saved to your score on this device.')) + '</p>' +
+    '<p><button class="primary" id="again">Play again for practice</button></p>' +
+    '<p><a href="leaderboard.html" style="color:#fff">See the leaderboard →</a></p></div>';
+  $('again').onclick = () => { practice = true; i = 0; right = 0; marks = []; $('title').textContent = dayName(day) + ' · practice'; showQ(); };
+}
+
+function renderArchive() {
+  const today = Math.max(T.dayNumber(0), START), saved = loadDays();
+  let h = '';
+  for (let d = today; d >= START; d--) {
+    const rec = saved[d];
+    h += '<button data-d="' + d + '" class="' + (d === day ? 'sel' : '') + '">' + (d === today ? 'Today' : dayName(d)) +
+      '<small>' + (rec && rec.done ? rec.right + ' / ' + rec.total + ' ✓' : 'Not played') + '</small></button>';
+  }
+  $('archive').innerHTML = h;
+  $('archHead').textContent = today > START ? 'Earlier quizzes' : 'Earlier quizzes (they will appear here as days pass)';
+  document.querySelectorAll('.archive button').forEach(b => b.onclick = () => { startDay(+b.dataset.d); window.scrollTo(0, 0); });
+}
+
+fetch('questions.json').then(r => r.json()).then(d => {
+  // per batch: shuffle each section by stable hash, then alternate knowledge / entertainment so every day is a mix
+  const ok = d.filter(q => q.checked === true), batches = [...new Set(ok.map(q => q.batch || 1))].sort((a, b) => a - b);
+  order = [];
+  batches.forEach(b => {
+    const byHash = (x, y) => hash(x.id) - hash(y.id);
+    const kn = ok.filter(q => (q.batch || 1) === b && q.section === 'knowledge').sort(byHash);
+    const en = ok.filter(q => (q.batch || 1) === b && q.section !== 'knowledge').sort(byHash);
+    for (let k = 0; k < Math.max(kn.length, en.length); k++) { if (kn[k]) order.push(kn[k]); if (en[k]) order.push(en[k]); }
+  });
+  startDay(Math.max(T.dayNumber(0), START));
+}).catch(() => { $('quiz').textContent = 'Could not load questions.json. Open this page through GitHub Pages or a local server.'; });
 </script>
 </body>
 </html>

@@ -57,7 +57,12 @@ const sample = [
 ];
 // your own score on this device from the quiz
 let me = null;
-try { const s = JSON.parse(localStorage.getItem('together.score') || 'null'); if (s && s.asked) me = { name:'You (this device)', pts:s.right, note:s.right + ' of ' + s.asked, you:true }; } catch (e) {}
+try {
+  const days = JSON.parse(localStorage.getItem('together.days') || '{}');
+  let right = 0, total = 0;
+  Object.keys(days).forEach(k => { if (days[k].done) { right += days[k].right; total += days[k].total; } });
+  if (total) me = { name:'You (this device)', pts:right, note:right + ' of ' + total, you:true };
+} catch (e) {}
 const all = sample.map(x => ({ ...x })).concat(me ? [me] : []).sort((a, b) => b.pts - a.pts);
 
 const medals = ['🥇', '🥈', '🥉'];
