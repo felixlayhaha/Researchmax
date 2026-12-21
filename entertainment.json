@@ -2083,5 +2083,185 @@
         "start":  "It is meant to be heard from beginning to end, so put on headphones or sit in a quiet room.",
         "together":  "Play it with no phones, and talk about which track you liked best.",
         "ask":  "Which of the album\u0027s themes, time, money or madness, feels closest to your own life right now?"
+    },
+    {
+        "id":  "ent-pick-136",
+        "theme":  "e1",
+        "title":  "2001: A Space Odyssey",
+        "hook":  "A slow, strange and beautiful film that goes from the dawn of humanity to a computer that will not open the pod bay doors.",
+        "medium":  "Film · UK/USA · 1968",
+        "body":  [
+                     "Stanley Kubrick\u0027s 2001: A Space Odyssey was developed together with the science fiction writer Arthur C. Clarke, who wrote the novel alongside the screenplay. It begins with a tribe of apes who encounter a mysterious black monolith, jumps to a future with space stations and a mission to Jupiter, and ends in a sequence that is still debated. There is very little dialogue, and the pace is slow, because Kubrick wanted to create an experience as much as tell a story.",
+                     "The film\u0027s special effects, supervised by Douglas Trumbull among others, were done without computers, with models, front projection and clever mechanical tricks, including a giant rotating set for the scenes inside the spaceship. They still look astonishing, and they won the Oscar for visual effects. The use of classical music, including Richard Strauss\u0027s Also sprach Zarathustra and the Blue Danube waltz, became legendary.",
+                     "At the centre of the voyage is HAL 9000, a calm and polite computer, voiced by Douglas Rain, who begins to behave strangely. HAL has become one of the great characters of cinema, and a symbol of fears about artificial intelligence. It is a film that asks big questions, and it rewards viewers who let it wash over them."
+                 ],
+        "start":  "Watch on the biggest screen you have, with the sound up, and without distractions.",
+        "together":  "After the film, each of you explains your own interpretation of the ending, then compare.",
+        "ask":  "Do you think a machine could ever be trusted with a life-or-death decision?"
+    },
+    {
+        "id":  "ent-pick-137",
+        "theme":  "e2",
+        "title":  "Battleship Potemkin",
+        "hook":  "A silent film from 1925 about a mutiny, whose staircase massacre changed how films are edited.",
+        "medium":  "Film · USSR · 1925",
+        "body":  [
+                     "Sergei Eisenstein\u0027s Battleship Potemkin was made to celebrate the twentieth anniversary of the failed Russian revolution of 1905. It dramatises a real mutiny aboard a Russian naval vessel, where sailors rebelled against their officers after being served rotten meat, and then found support from the people of the port city of Odessa. It was a piece of Soviet propaganda, but also a laboratory for new ideas about film.",
+                     "Eisenstein believed that meaning could be created by the clash of images, a technique known as montage, and nowhere is it more striking than in the Odessa Steps sequence, in which soldiers march down a huge staircase, firing at fleeing civilians, while a baby carriage rolls out of control. The scene is not historically accurate, since the massacre did not happen that way, but it is one of the most famous and imitated in film history, and has been referenced in many later movies.",
+                     "The film was widely praised abroad, and was banned in several countries for fear that it would encourage revolt. It is short, about seventy minutes, and, as a silent film, easy to watch with any soundtrack that you like."
+                 ],
+        "start":  "Find a restored version with a good musical score, and watch it in one sitting.",
+        "together":  "Pick a favourite shot, and talk about why the editing made you feel the way you did.",
+        "ask":  "Can a film be a work of art and propaganda at the same time?"
+    },
+    {
+        "id":  "ent-pick-138",
+        "theme":  "e3",
+        "title":  "Drive My Car",
+        "hook":  "A theatre director with a private grief hires a quiet young woman to drive his red Saab, and they begin to talk.",
+        "medium":  "Film · Japan · 2021",
+        "body":  [
+                     "Ryusuke Hamaguchi\u0027s Drive My Car is adapted from a short story by Haruki Murakami, with elements from two others. Yusuke Kafuku, an actor and stage director, is still grieving for his wife, who died suddenly. Two years later, he travels to Hiroshima to direct a multilingual production of Chekhov\u0027s Uncle Vanya, and the festival insists that he be driven by a young woman called Misaki, who is reserved and exact. During the long drives in his car, he listens to a tape of his late wife reading the lines of the play.",
+                     "The film is three hours long, but it flows easily, and it is full of conversations that reveal the characters little by little. The play\u0027s rehearsals, with actors speaking Japanese, Korean, Mandarin, and Korean Sign Language, are a particular pleasure. It is a film about listening, about guilt and secrets, and about how art can help us to carry them.",
+                     "It won the award for best screenplay at Cannes in 2021, and then the Oscar for best international feature in 2022, and was also nominated for best picture, which was a first for a Japanese film. It is an excellent introduction to contemporary Japanese cinema."
+                 ],
+        "start":  "Plan an evening for it, because it is long, and the opening credits come after about forty minutes.",
+        "together":  "Talk about the people you find it easiest to be honest with, and why.",
+        "ask":  "Do we understand the people we love better after they are gone, or never?"
+    },
+    {
+        "id":  "ent-pick-139",
+        "theme":  "e4",
+        "title":  "Dangal",
+        "hook":  "A former wrestler trains his two daughters to become champions in a village where girls are expected to marry young.",
+        "medium":  "Film · India · 2016",
+        "body":  [
+                     "Dangal is based on the real story of Mahavir Singh Phogat, a former wrestler from a village in Haryana, northern India, who trained his daughters Geeta and Babita to become wrestlers, in a sport that was dominated by men. Aamir Khan plays Mahavir, and the film shows the family\u0027s struggles, including the disapproval of neighbours, the hard training regimen, and the conflict between father and daughters about the best way to win. It is a rousing sports film, but also a story about ambition, family and prejudice.",
+                     "Geeta went on to win a gold medal at the Commonwealth Games in 2010, the first Indian woman to win in wrestling at that event, and her sister Babita also won medals at the Games. The film was directed by Nitesh Tiwari, and the actors Fatima Sana Shaikh and Sanya Malhotra, who play the grown-up sisters, trained seriously for months to make the wrestling scenes convincing.",
+                     "It was a huge success, and became one of the highest-grossing Indian films ever, including a surprising hit in China. Some viewers note that it centres the father, and that the daughters\u0027 own voices are less heard, which is a good topic to discuss after watching."
+                 ],
+        "start":  "It is in Hindi, with English subtitles available on several streaming services, and runs for about two and a half hours.",
+        "together":  "Have a go at an arm wrestle afterwards, and talk about a goal you have been working towards.",
+        "ask":  "When does pushing someone to succeed become pushing too hard?"
+    },
+    {
+        "id":  "ent-pick-140",
+        "theme":  "e5",
+        "title":  "Incendies",
+        "hook":  "Twins are told in their mother\u0027s will to find a father they thought was dead and a brother they never knew existed.",
+        "medium":  "Film · Canada/France · 2010",
+        "body":  [
+                     "Denis Villeneuve\u0027s Incendies, which means fires in French, is based on a play by the Lebanese-Canadian writer Wajdi Mouawad. After the death of their mother, Nawal, twin siblings in Montreal receive two letters, one for the father they have never met, and one for a brother they did not know about. Jeanne, a maths student, and her brother Simon travel to the Middle East to follow the traces of their mother\u0027s life, which unfolds in a parallel story in a country that is never named but resembles Lebanon during its civil war.",
+                     "The film is dark, and it deals with war, religious conflict and cruelty, though it is not sensational. Its power comes from the structure, in which the past and the present are woven together, and from the performance of Lubna Azabal as Nawal. The story builds to a revelation that is meant to be shocking, and it is best to know as little as possible beforehand.",
+                     "It was nominated for the Academy Award for best foreign language film, and Villeneuve went on to direct Arrival, Blade Runner 2049 and Dune. Many viewers consider Incendies one of his best works."
+                 ],
+        "start":  "It deals with violence and a very painful subject, so choose a time when you are ready for a heavy film.",
+        "together":  "After watching, take a walk, and talk about what you would have done in the twins\u0027 place.",
+        "ask":  "Is it better to know a painful truth about your family, or to leave it buried?"
+    },
+    {
+        "id":  "ent-pick-141",
+        "theme":  "e6",
+        "title":  "Pedro Páramo",
+        "hook":  "A man goes to a village to find his father, and discovers that almost everyone he meets is dead.",
+        "medium":  "Novel · Mexico · 1955",
+        "body":  [
+                     "Juan Rulfo\u0027s Pedro Páramo is a short novel, about a hundred pages, that has had an enormous influence on Latin American literature. The narrator, Juan Preciado, promises his dying mother that he will go to Comala to find his father, Pedro Páramo. When he arrives, he finds a ghost town, full of whispers and voices of the dead, who tell him about the man who ruled the village by force and money.",
+                     "The structure is fragmented. The timelines shift, and it is not always clear who is speaking, or whether they are alive. The reader has to piece the story together like a puzzle, and that is part of the pleasure. Rulfo\u0027s prose is spare and poetic, with the dry landscape and the heat of rural Mexico as a constant background. The novel deals with power, love and the legacy of violence in the countryside after the Mexican Revolution.",
+                     "Gabriel García Márquez said that he read the book soon after arriving in Mexico City, and that it opened the way for him to write One Hundred Years of Solitude. It has been adapted for film several times, most recently in a Netflix version released in 2024."
+                 ],
+        "start":  "Read it in one or two sittings, as the short sections can be confusing if you stop for too long.",
+        "together":  "Take turns reading a section aloud, and try to work out together who is speaking.",
+        "ask":  "What do we owe to the places and people that made us, even when they hurt us?"
+    },
+    {
+        "id":  "ent-pick-142",
+        "theme":  "e7",
+        "title":  "Half of a Yellow Sun",
+        "hook":  "A houseboy, a professor\u0027s partner and an English writer live through the rise and fall of Biafra.",
+        "medium":  "Novel · Nigeria · 2006",
+        "body":  [
+                     "Chimamanda Ngozi Adichie\u0027s second novel is set in Nigeria in the 1960s, before and during the civil war that followed the secession of Biafra in 1967. The story is told by three characters in alternating chapters: Ugwu, a thirteen-year-old village boy who becomes a servant for a radical university professor, Odenigbo; Olanna, Odenigbo\u0027s partner and the daughter of a wealthy family; and Richard, a shy Englishman who is in love with Olanna\u0027s twin sister, Kainene.",
+                     "The novel moves between the optimistic years after independence and the later period of the war, when the characters face hunger, bombing and loss. The title refers to the flag of Biafra, which had a rising sun. Adichie has said that her own grandfathers died in the war, and that the book is about people rather than politics, showing how a historic event can shatter friendships, marriages and families.",
+                     "It won the Orange Prize for Fiction in 2007, which is now known as the Women\u0027s Prize for Fiction. It was later made into a film, but the book is better, and it is a readable and moving introduction to a part of history that is not widely known outside Africa."
+                 ],
+        "start":  "The first pages, with Ugwu\u0027s arrival, are a gentle entry into a long novel, about 430 pages.",
+        "together":  "Choose a character each to follow, and compare notes when you finish.",
+        "ask":  "How do ordinary people keep their relationships alive when history falls apart around them?"
+    },
+    {
+        "id":  "ent-pick-143",
+        "theme":  "e8",
+        "title":  "The Act of Killing",
+        "hook":  "The leaders of Indonesian death squads are invited to re-enact their killings in the style of their favourite movies.",
+        "medium":  "Documentary · Denmark/Indonesia/UK · 2012",
+        "body":  [
+                     "In 1965 and 1966, after a failed coup attempt in Indonesia, the army and civilian groups carried out a campaign of mass killings of people accused of being communists. Estimates of the number killed range from hundreds of thousands to a million or more. The perpetrators were never punished, and in many places they were treated as heroes. Joshua Oppenheimer\u0027s film The Act of Killing follows some of these men, in particular Anwar Congo, a former gangster who personally killed many people in North Sumatra.",
+                     "Oppenheimer\u0027s idea was to ask them to dramatise their own crimes, in any style they liked, and they chose to stage them as scenes from gangster films, westerns and musicals, with costumes and make-up. The result is surreal and disturbing, and it shows how they talk about what they did, and, slowly, how some of them begin to feel the weight of it. The final scenes are among the most unsettling in documentary.",
+                     "The film was nominated for the Academy Award for best documentary feature, and Werner Herzog was an executive producer. It prompted discussion in Indonesia, where many people watched it online. It is a challenging film, but a very important one."
+                 ],
+        "start":  "This is a film with disturbing material, so be prepared, and perhaps have a break in mind.",
+        "together":  "Afterwards, talk about why the filmmaker chose to give the killers the freedom to tell their story.",
+        "ask":  "Can a person who has done terrible things ever face them honestly?"
+    },
+    {
+        "id":  "ent-pick-144",
+        "theme":  "e13",
+        "title":  "Ico",
+        "hook":  "A boy with horns leads a mysterious girl by the hand through a crumbling castle, in one of the quietest and most moving games ever made.",
+        "medium":  "Video game · Japan · 2001",
+        "body":  [
+                     "Ico, designed by Fumito Ueda for the PlayStation 2, is a game with very little talking and almost no on-screen display. You play a boy who was born with horns and has been locked in a castle as a sacrifice. He meets Yorda, a girl who is also a prisoner, and who speaks a language that he cannot understand. The two escape together, and the game is about protecting her from shadow creatures, solving puzzles, and above all, holding her hand.",
+                     "The hand-holding is the central idea. Ueda wanted to create a bond between the characters without words, and the game does it by making you responsible for Yorda, who cannot fight or climb without help. The castle is a beautiful, misty place of stone and light, with an eerie calm. Ueda has called his approach design by subtraction, removing anything that does not contribute to the feeling.",
+                     "It was not a big commercial success when it came out, but critics loved it, and it influenced many designers. Ueda went on to make Shadow of the Colossus and The Last Guardian. Ico is short, around eight hours, and it is a good first step if you want to see how games can be art."
+                 ],
+        "start":  "A remastered version for the PlayStation 3, and a PS2 version that is still playable, are the most common ways to play.",
+        "together":  "Take turns at the controller, and the other person plays the part of Yorda by pointing the way.",
+        "ask":  "What makes a silent bond between two characters feel real?"
+    },
+    {
+        "id":  "ent-pick-145",
+        "theme":  "e17",
+        "title":  "The Sandman",
+        "hook":  "The lord of dreams escapes after seventy years of captivity, and goes about putting his kingdom back together.",
+        "medium":  "Comic series · UK/USA · 1989 to 1996",
+        "body":  [
+                     "Neil Gaiman\u0027s The Sandman ran for seventy-five issues, from 1989 to 1996, and it is one of the best-loved comics of its time. It follows Morpheus, also called Dream, one of seven immortal beings known as the Endless, who also include Death, Desire, Despair, Delirium, Destruction and Destiny. In the first story, he is captured and held prisoner by an occultist for decades. When he escapes, he finds that his realm has fallen into disrepair, and that he has to restore it.",
+                     "The series is a mix of mythology, horror, history and character study. Individual stories take Dream to ancient Rome, Elizabethan England and Hell, and meet figures from Shakespeare to Lucifer. Death, who appears as a cheerful young woman in black, is one of the favourite characters. The artwork, by several illustrators, and the unusual cover collages by Dave McKean, helped to give the series its distinct look.",
+                     "The Sandman was published by DC Comics, and later by its adult imprint Vertigo. It was also adapted into a Netflix series in 2022. It is available in ten collected volumes, and the best way to start is with the first, Preludes and Nocturnes, although many fans say that the series becomes richer from the second or third volume."
+                 ],
+        "start":  "Start with the first volume, which is also available as an audiobook.",
+        "together":  "Read a volume each, then swap and discuss which of the Endless you would like to meet.",
+        "ask":  "If you could meet one of the Endless, which would you choose?"
+    },
+    {
+        "id":  "ent-pick-146",
+        "theme":  "e19",
+        "title":  "Nusrat Fateh Ali Khan: Mustt Mustt",
+        "hook":  "The greatest voice of qawwali, the devotional music of Pakistan, meets Western guitars and drums.",
+        "medium":  "Album · Pakistan/UK · 1990",
+        "body":  [
+                     "Nusrat Fateh Ali Khan, who was born in Faisalabad, Pakistan, in 1948, came from a family of qawwali singers, and became the best-known performer of this form of Sufi devotional music. Qawwali is performed by a group, with a lead singer, a chorus that claps in rhythm, and harmonium and tabla, and it builds slowly, over many minutes, towards an ecstatic climax. Nusrat\u0027s voice, with its power, speed and improvisation, earned him the title Shahenshah-e-Qawwali, the king of kings of qawwali.",
+                     "Mustt Mustt, released in 1990 on Peter Gabriel\u0027s Real World label, was his first fusion album, produced by the Canadian guitarist Michael Brook. It sets his singing against a background of electronic textures and Western rhythms. The title track, which was later remixed and became a club hit, shows how well the ancient music adapts to modern sounds, without losing its spiritual force. Nusrat had come to the attention of Western audiences through the WOMAD festival and his work with Gabriel.",
+                     "He died in 1997 at the age of forty-eight, but his influence continues. If you want to hear him in a traditional setting, try one of his live recordings, and then listen to Mustt Mustt to hear the contrast."
+                 ],
+        "start":  "Play the title track first, then go on to a long live qawwali from the 1980s.",
+        "together":  "Close your eyes and listen to one long track, and say afterwards what you felt.",
+        "ask":  "Can you enjoy music deeply when you do not understand a word of the language?"
+    },
+    {
+        "id":  "ent-pick-147",
+        "theme":  "e20",
+        "title":  "Hannah Gadsby: Nanette",
+        "hook":  "A stand-up show that starts as comedy and turns into something else, about humour, art and trauma.",
+        "medium":  "Stand-up special · Australia · 2018",
+        "body":  [
+                     "Hannah Gadsby is a comedian from Tasmania, Australia, who trained as an art historian, and in Nanette she announces that she is going to quit comedy. The show begins with jokes about growing up as a lesbian in a small town, but she explains that the way jokes are built, with a set-up and a punchline, forces her to cut off her stories in the middle, and so to downplay her pain. Over the course of the hour, she tells the rest of the story.",
+                     "The performance mixes comedy with an art history lecture, in which she criticises Pablo Picasso and the way that the art world has treated women, and then moves into a powerful, serious and angry section about the treatment of gay people and her own experiences of violence. The audience is led from laughter to silence, and she turns the idea of a comedy show inside out. It is a fascinating example of how a live performance can make people see something differently.",
+                     "Netflix released it in 2018, and it was a global talking point. It won a Peabody Award and an Emmy for writing, and it received a huge amount of both praise and criticism. Whatever you think of it, it is a bold piece of work, and a good conversation starter."
+                 ],
+        "start":  "It runs for about an hour and nine minutes, and it includes strong themes, so watch it when you are ready to talk.",
+        "together":  "Talk about the moment that the show changed for you, and why.",
+        "ask":  "Can a joke ever tell the whole truth about something painful?"
     }
 ]

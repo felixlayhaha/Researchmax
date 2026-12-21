@@ -10676,5 +10676,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  13
+    },
+    {
+        "id":  "k14-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "The Cyrus Cylinder records Cyrus the Great\u0027s conquest of which city in 539 BCE?",
+        "options":  [
+                        "Babylon",
+                        "Athens",
+                        "Jerusalem",
+                        "Nineveh"
+                    ],
+        "answer":  0,
+        "explanation":  "The clay cylinder, found in 1879, describes Cyrus taking Babylon.",
+        "source":  "https://en.wikipedia.org/wiki/Cyrus_Cylinder",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "Where is the Cyrus Cylinder kept?",
+        "options":  [
+                        "The British Museum",
+                        "The Louvre",
+                        "The National Museum of Iran",
+                        "The Pergamon Museum"
+                    ],
+        "answer":  0,
+        "explanation":  "It has been in the British Museum since its discovery, though it has been lent abroad.",
+        "source":  "https://www.britishmuseum.org/collection/object/W_1880-0617-1941",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "The Battle of Lepanto in 1571 was fought mainly between the Holy League and which empire?",
+        "options":  [
+                        "The Ottoman Empire",
+                        "The Mongol Empire",
+                        "The Mughal Empire",
+                        "The Byzantine Empire"
+                    ],
+        "answer":  0,
+        "explanation":  "The Holy League\u0027s fleet defeated the Ottoman fleet.",
+        "source":  "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which future author of Don Quixote was wounded at Lepanto?",
+        "options":  [
+                        "Miguel de Cervantes",
+                        "Lope de Vega",
+                        "Luis de Góngora",
+                        "Francisco de Quevedo"
+                    ],
+        "answer":  0,
+        "explanation":  "Cervantes fought at Lepanto and was wounded in the hand.",
+        "source":  "https://en.wikipedia.org/wiki/Miguel_de_Cervantes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "The Marshall Plan was announced in a 1947 speech at which university?",
+        "options":  [
+                        "Harvard",
+                        "Yale",
+                        "Princeton",
+                        "Columbia"
+                    ],
+        "answer":  0,
+        "explanation":  "George C. Marshall spoke at Harvard\u0027s commencement on 5 June 1947.",
+        "source":  "https://en.wikipedia.org/wiki/Marshall_Plan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  3,
+        "question":  "Roughly how much aid did the Marshall Plan provide over about four years?",
+        "options":  [
+                        "About 13 billion dollars",
+                        "About 1 billion dollars",
+                        "About 130 billion dollars",
+                        "About 500 million dollars"
+                    ],
+        "answer":  0,
+        "explanation":  "Around thirteen billion dollars, mostly in grants.",
+        "source":  "https://history.state.gov/milestones/1945-1952/marshall-plan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Venice\u0027s buildings stand on foundations of what?",
+        "options":  [
+                        "Wooden piles driven into the mud",
+                        "Concrete rafts",
+                        "Solid limestone",
+                        "Steel columns"
+                    ],
+        "answer":  0,
+        "explanation":  "Wooden piles reach a firmer clay layer, and little oxygen means slow decay.",
+        "source":  "https://en.wikipedia.org/wiki/Venice",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the name of the barrier system built to protect Venice from high tides?",
+        "options":  [
+                        "MOSE",
+                        "DELTA",
+                        "THAMES",
+                        "AQUA"
+                    ],
+        "answer":  0,
+        "explanation":  "MOSE consists of mobile gates at the lagoon inlets.",
+        "source":  "https://en.wikipedia.org/wiki/MOSE_Project",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What famous words did Jim Lovell say after the Apollo 13 explosion?",
+        "options":  [
+                        "Houston, we\u0027ve had a problem",
+                        "One small step",
+                        "The Eagle has landed",
+                        "Mayday, mayday"
+                    ],
+        "answer":  0,
+        "explanation":  "Lovell reported a problem after an oxygen tank exploded.",
+        "source":  "https://en.wikipedia.org/wiki/Apollo_13",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "What problem did the Apollo 13 crew solve using plastic bags, cardboard and duct tape?",
+        "options":  [
+                        "A carbon dioxide filter mismatch",
+                        "A fuel leak",
+                        "A broken antenna",
+                        "A cracked window"
+                    ],
+        "answer":  0,
+        "explanation":  "Square command module filters did not fit the lunar module\u0027s round openings.",
+        "source":  "https://en.wikipedia.org/wiki/Apollo_13",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which chemicals were the main cause of the Antarctic ozone hole?",
+        "options":  [
+                        "CFCs",
+                        "Carbon dioxide",
+                        "Methane",
+                        "Sulphur dioxide"
+                    ],
+        "answer":  0,
+        "explanation":  "Chlorofluorocarbons release chlorine atoms that destroy ozone.",
+        "source":  "https://en.wikipedia.org/wiki/Ozone_depletion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Which treaty, signed in 1987, phased out ozone-depleting substances?",
+        "options":  [
+                        "The Montreal Protocol",
+                        "The Kyoto Protocol",
+                        "The Paris Agreement",
+                        "The Basel Convention"
+                    ],
+        "answer":  0,
+        "explanation":  "The Montreal Protocol has been ratified by every country.",
+        "source":  "https://en.wikipedia.org/wiki/Montreal_Protocol",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which bird is famous for the longest migration of any animal, from Arctic to Antarctic?",
+        "options":  [
+                        "Arctic tern",
+                        "Albatross",
+                        "Swallow",
+                        "Snow goose"
+                    ],
+        "answer":  0,
+        "explanation":  "Arctic terns fly roughly 70,000 kilometres a year.",
+        "source":  "https://en.wikipedia.org/wiki/Arctic_tern",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What device allowed researchers to track Arctic terns\u0027 routes in 2010?",
+        "options":  [
+                        "Tiny light-level geolocators",
+                        "Radar",
+                        "Satellite collars",
+                        "Drones"
+                    ],
+        "answer":  0,
+        "explanation":  "Geolocators weighing about a gram recorded light levels to estimate position.",
+        "source":  "https://en.wikipedia.org/wiki/Arctic_tern",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "What are the next two numbers in the Fibonacci sequence 1, 1, 2, 3, 5, 8, 13?",
+        "options":  [
+                        "21 and 34",
+                        "18 and 23",
+                        "21 and 29",
+                        "26 and 39"
+                    ],
+        "answer":  0,
+        "explanation":  "Each number is the sum of the previous two: 8 plus 13 is 21, and 13 plus 21 is 34.",
+        "source":  "https://en.wikipedia.org/wiki/Fibonacci_sequence",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "The ratio of successive Fibonacci numbers approaches which value?",
+        "options":  [
+                        "About 1.618",
+                        "About 3.14",
+                        "About 2.718",
+                        "About 1.414"
+                    ],
+        "answer":  0,
+        "explanation":  "It approaches the golden ratio.",
+        "source":  "https://en.wikipedia.org/wiki/Golden_ratio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What was the first product scanned with a UPC barcode in 1974?",
+        "options":  [
+                        "A pack of chewing gum",
+                        "A can of soup",
+                        "A box of cereal",
+                        "A bottle of cola"
+                    ],
+        "answer":  0,
+        "explanation":  "A pack of Wrigley\u0027s Juicy Fruit gum in Troy, Ohio.",
+        "source":  "https://en.wikipedia.org/wiki/Barcode",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "The first barcode design, patented by Woodland and Silver, was what shape?",
+        "options":  [
+                        "Circular, like a bull\u0027s eye",
+                        "Rectangular",
+                        "Triangular",
+                        "Square"
+                    ],
+        "answer":  0,
+        "explanation":  "The rectangular UPC came later.",
+        "source":  "https://en.wikipedia.org/wiki/Barcode",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "The Dutch East India Company, founded in 1602, is considered the first of what?",
+        "options":  [
+                        "Publicly traded company",
+                        "Central bank",
+                        "Insurance firm",
+                        "Trade union"
+                    ],
+        "answer":  0,
+        "explanation":  "It sold shares to the public, which could be traded in Amsterdam.",
+        "source":  "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "What was the abbreviation of the Dutch East India Company?",
+        "options":  [
+                        "VOC",
+                        "WIC",
+                        "EIC",
+                        "DEI"
+                    ],
+        "answer":  0,
+        "explanation":  "VOC stands for Vereenigde Oostindische Compagnie.",
+        "source":  "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Who chaired the UN Commission on Human Rights that drafted the Universal Declaration?",
+        "options":  [
+                        "Eleanor Roosevelt",
+                        "Dag Hammarskjöld",
+                        "Winston Churchill",
+                        "Charles de Gaulle"
+                    ],
+        "answer":  0,
+        "explanation":  "Eleanor Roosevelt chaired the commission.",
+        "source":  "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "How many articles does the Universal Declaration of Human Rights contain?",
+        "options":  [
+                        "30",
+                        "10",
+                        "50",
+                        "100"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a preamble and thirty articles.",
+        "source":  "https://en.wikipedia.org/wiki/Universal_Declaration_of_Human_Rights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What does REM stand for in REM sleep?",
+        "options":  [
+                        "Rapid eye movement",
+                        "Random energy mode",
+                        "Restful evening mind",
+                        "Repeated eye motion"
+                    ],
+        "answer":  0,
+        "explanation":  "REM sleep is marked by rapid eye movements and vivid dreams.",
+        "source":  "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "k14-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "Which theory says dreams are the brain\u0027s attempt to make sense of random brainstem signals?",
+        "options":  [
+                        "Activation-synthesis",
+                        "Wish fulfilment",
+                        "Threat simulation",
+                        "Collective unconscious"
+                    ],
+        "answer":  0,
+        "explanation":  "Hobson and McCarley proposed it in the 1970s.",
+        "source":  "https://en.wikipedia.org/wiki/Activation-synthesis_hypothesis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed 2001: A Space Odyssey?",
+        "options":  [
+                        "Stanley Kubrick",
+                        "Steven Spielberg",
+                        "Ridley Scott",
+                        "George Lucas"
+                    ],
+        "answer":  0,
+        "explanation":  "Kubrick made the film with Arthur C. Clarke.",
+        "source":  "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What is the name of the computer in 2001: A Space Odyssey?",
+        "options":  [
+                        "HAL 9000",
+                        "Skynet",
+                        "Mother",
+                        "Deep Thought"
+                    ],
+        "answer":  0,
+        "explanation":  "HAL 9000 was voiced by Douglas Rain.",
+        "source":  "https://en.wikipedia.org/wiki/HAL_9000",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Battleship Potemkin was directed by whom?",
+        "options":  [
+                        "Sergei Eisenstein",
+                        "Andrei Tarkovsky",
+                        "Dziga Vertov",
+                        "Fritz Lang"
+                    ],
+        "answer":  0,
+        "explanation":  "Eisenstein made it in 1925.",
+        "source":  "https://en.wikipedia.org/wiki/Battleship_Potemkin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which sequence in Battleship Potemkin is its most famous?",
+        "options":  [
+                        "The Odessa Steps",
+                        "The chariot race",
+                        "The shower scene",
+                        "The train arrival"
+                    ],
+        "answer":  0,
+        "explanation":  "Soldiers fire on civilians on a staircase, with a baby carriage rolling down.",
+        "source":  "https://en.wikipedia.org/wiki/Odessa_Steps",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Drive My Car is adapted from a story by which author?",
+        "options":  [
+                        "Haruki Murakami",
+                        "Yukio Mishima",
+                        "Kenzaburo Oe",
+                        "Banana Yoshimoto"
+                    ],
+        "answer":  0,
+        "explanation":  "Ryusuke Hamaguchi adapted Murakami\u0027s story.",
+        "source":  "https://en.wikipedia.org/wiki/Drive_My_Car_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  3,
+        "question":  "Which Chekhov play is rehearsed in Drive My Car?",
+        "options":  [
+                        "Uncle Vanya",
+                        "The Seagull",
+                        "Three Sisters",
+                        "The Cherry Orchard"
+                    ],
+        "answer":  0,
+        "explanation":  "Yusuke directs a multilingual Uncle Vanya.",
+        "source":  "https://en.wikipedia.org/wiki/Drive_My_Car_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who plays Mahavir Singh Phogat in Dangal?",
+        "options":  [
+                        "Aamir Khan",
+                        "Shah Rukh Khan",
+                        "Salman Khan",
+                        "Hrithik Roshan"
+                    ],
+        "answer":  0,
+        "explanation":  "Aamir Khan plays the wrestler-turned-coach.",
+        "source":  "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "What sport do the sisters in Dangal compete in?",
+        "options":  [
+                        "Wrestling",
+                        "Boxing",
+                        "Badminton",
+                        "Archery"
+                    ],
+        "answer":  0,
+        "explanation":  "Geeta and Babita Phogat are wrestlers.",
+        "source":  "https://en.wikipedia.org/wiki/Dangal_(2016_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed Incendies?",
+        "options":  [
+                        "Denis Villeneuve",
+                        "Christopher Nolan",
+                        "Xavier Dolan",
+                        "Atom Egoyan"
+                    ],
+        "answer":  0,
+        "explanation":  "Villeneuve adapted Wajdi Mouawad\u0027s play.",
+        "source":  "https://en.wikipedia.org/wiki/Incendies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  3,
+        "question":  "Incendies was nominated for the Oscar in which category?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Original Screenplay"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated at the 83rd Academy Awards.",
+        "source":  "https://en.wikipedia.org/wiki/Incendies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "Pedro Páramo was written by which Mexican author?",
+        "options":  [
+                        "Juan Rulfo",
+                        "Octavio Paz",
+                        "Carlos Fuentes",
+                        "Gabriel García Márquez"
+                    ],
+        "answer":  0,
+        "explanation":  "Rulfo published it in 1955.",
+        "source":  "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  3,
+        "question":  "Which writer said Pedro Páramo opened the way to One Hundred Years of Solitude?",
+        "options":  [
+                        "Gabriel García Márquez",
+                        "Mario Vargas Llosa",
+                        "Jorge Luis Borges",
+                        "Isabel Allende"
+                    ],
+        "answer":  0,
+        "explanation":  "García Márquez read it in Mexico City in 1961.",
+        "source":  "https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-013",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Half of a Yellow Sun is set during which conflict?",
+        "options":  [
+                        "The Nigerian Civil War",
+                        "The Rwandan Genocide",
+                        "The Mau Mau uprising",
+                        "The Angolan Civil War"
+                    ],
+        "answer":  0,
+        "explanation":  "It covers Biafra\u0027s secession in 1967 to 1970.",
+        "source":  "https://en.wikipedia.org/wiki/Half_of_a_Yellow_Sun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-014",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  3,
+        "question":  "Who wrote Half of a Yellow Sun?",
+        "options":  [
+                        "Chimamanda Ngozi Adichie",
+                        "Chinua Achebe",
+                        "Wole Soyinka",
+                        "Ben Okri"
+                    ],
+        "answer":  0,
+        "explanation":  "Adichie published it in 2006.",
+        "source":  "https://en.wikipedia.org/wiki/Chimamanda_Ngozi_Adichie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-015",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "The Act of Killing is about mass killings in which country?",
+        "options":  [
+                        "Indonesia",
+                        "Cambodia",
+                        "Vietnam",
+                        "Philippines"
+                    ],
+        "answer":  0,
+        "explanation":  "It concerns the 1965 to 1966 killings.",
+        "source":  "https://en.wikipedia.org/wiki/The_Act_of_Killing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-016",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  3,
+        "question":  "The Act of Killing was nominated for an Oscar in which category?",
+        "options":  [
+                        "Best Documentary Feature",
+                        "Best Picture",
+                        "Best Foreign Language Film",
+                        "Best Director"
+                    ],
+        "answer":  0,
+        "explanation":  "It was nominated at the 2014 Academy Awards.",
+        "source":  "https://en.wikipedia.org/wiki/The_Act_of_Killing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-017",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Who designed the game Ico?",
+        "options":  [
+                        "Fumito Ueda",
+                        "Hideo Kojima",
+                        "Shigeru Miyamoto",
+                        "Hidetaka Miyazaki"
+                    ],
+        "answer":  0,
+        "explanation":  "Ueda also made Shadow of the Colossus.",
+        "source":  "https://en.wikipedia.org/wiki/Ico",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-018",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What is the name of the girl the hero protects in Ico?",
+        "options":  [
+                        "Yorda",
+                        "Zelda",
+                        "Aeris",
+                        "Ashley"
+                    ],
+        "answer":  0,
+        "explanation":  "Ico and Yorda escape a castle hand in hand.",
+        "source":  "https://en.wikipedia.org/wiki/Ico",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-019",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who wrote The Sandman comic series?",
+        "options":  [
+                        "Neil Gaiman",
+                        "Alan Moore",
+                        "Frank Miller",
+                        "Grant Morrison"
+                    ],
+        "answer":  0,
+        "explanation":  "Gaiman wrote all 75 issues.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-020",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  3,
+        "question":  "Who created the covers for the entire run of The Sandman?",
+        "options":  [
+                        "Dave McKean",
+                        "Jim Lee",
+                        "Bill Sienkiewicz",
+                        "Todd McFarlane"
+                    ],
+        "answer":  0,
+        "explanation":  "McKean made multimedia collage covers for all 75 issues.",
+        "source":  "https://en.wikipedia.org/wiki/Dave_McKean",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-021",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Nusrat Fateh Ali Khan was a master of which musical form?",
+        "options":  [
+                        "Qawwali",
+                        "Ghazal",
+                        "Flamenco",
+                        "Fado"
+                    ],
+        "answer":  0,
+        "explanation":  "Qawwali is Sufi devotional music.",
+        "source":  "https://en.wikipedia.org/wiki/Nusrat_Fateh_Ali_Khan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-022",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  3,
+        "question":  "Which label released Mustt Mustt in 1990?",
+        "options":  [
+                        "Real World",
+                        "Island",
+                        "Blue Note",
+                        "Sun Records"
+                    ],
+        "answer":  0,
+        "explanation":  "Peter Gabriel\u0027s Real World label.",
+        "source":  "https://en.wikipedia.org/wiki/Mustt_Mustt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Hannah Gadsby, creator of Nanette, comes from which Australian state?",
+        "options":  [
+                        "Tasmania",
+                        "Victoria",
+                        "Queensland",
+                        "Western Australia"
+                    ],
+        "answer":  0,
+        "explanation":  "Gadsby was born in Tasmania.",
+        "source":  "https://en.wikipedia.org/wiki/Hannah_Gadsby",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
+    },
+    {
+        "id":  "e14-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  3,
+        "question":  "Which artist does Gadsby criticise in Nanette?",
+        "options":  [
+                        "Pablo Picasso",
+                        "Vincent van Gogh",
+                        "Claude Monet",
+                        "Salvador Dali"
+                    ],
+        "answer":  0,
+        "explanation":  "She draws on her art history background to critique Picasso.",
+        "source":  "https://en.wikipedia.org/wiki/Hannah_Gadsby:_Nanette",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  14
     }
 ]
