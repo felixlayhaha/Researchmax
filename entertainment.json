@@ -3163,5 +3163,185 @@
         "start":  "You can read it over a weekend, or listen to an audiobook together. Free copies are widely available.",
         "together":  "Read the last page aloud, and talk about what the green light means to each of you. Then ask what your own green light is.",
         "ask":  "Is it possible to repeat the past, as Gatsby believed?"
+    },
+    {
+        "id":  "ent-pick-208",
+        "theme":  "e1",
+        "title":  "The Princess Bride",
+        "hook":  "A grandfather reads a fairy tale to a sick grandson, and it turns out to be about true love, swordfights and the meaning of the word inconceivable.",
+        "medium":  "Film · USA · 1987",
+        "body":  [
+                     "The Princess Bride was directed by Rob Reiner, and the screenplay was written by William Goldman, who adapted it from his own 1973 novel. The story is framed as a book that a grandfather reads to his grandson, and inside it, a farm boy named Westley, played by Cary Elwes, sets out to rescue his true love, Buttercup, played by Robin Wright, from a scheming prince, played by Chris Sarandon.",
+                     "Along the way, Westley is helped by a group of memorable characters, including the Spanish swordsman Inigo Montoya, played by Mandy Patinkin, and the gentle giant Fezzik, played by André the Giant. Wallace Shawn plays the scheming Vizzini, who keeps using the word inconceivable. The film is full of quotable lines, from Inigo\u0027s rehearsed speech to a six-fingered man, to the exchange of as you wish.",
+                     "The film did only modestly at the box office, but it became a beloved favourite on home video. It is a rare mix of comedy, romance and adventure that works for both children and adults, and it is gently self-aware, but never cynical."
+                 ],
+        "start":  "A perfect film for a cosy night, at about an hour and a half. No preparation needed.",
+        "together":  "Pick a favourite line each, and use it in conversation at least once during the week. Then decide who would be Westley, and who Buttercup, in a rescue.",
+        "ask":  "What would you cross a Fire Swamp for?"
+    },
+    {
+        "id":  "ent-pick-209",
+        "theme":  "e2",
+        "title":  "La Dolce Vita",
+        "hook":  "A journalist drifts through the nights of Rome, among stars, aristocrats and photographers, in the film that gave us the word paparazzi.",
+        "medium":  "Film · Italy · 1960",
+        "body":  [
+                     "La Dolce Vita, meaning the sweet life, was directed by Federico Fellini, and stars Marcello Mastroianni as Marcello, a journalist who moves through seven days and nights of Rome\u0027s high society. The film is made of episodes, including a visit by a glamorous American actress, played by Anita Ekberg, whose late-night wade in the Trevi Fountain became one of the most famous scenes in cinema.",
+                     "One of Marcello\u0027s friends is a news photographer named Paparazzo, played by Walter Santesso, and his name gave rise to the term paparazzi. Fellini said that the name was taken from somewhere, though accounts differ on the source. The film won the Palme d\u0027Or at the Cannes Film Festival in 1960.",
+                     "It is a long, rich film, at nearly three hours, and it shows a society in search of pleasure, while something empty lies underneath. It is a portrait of celebrity and spiritual restlessness that still feels modern."
+                 ],
+        "start":  "It is long, so choose a quiet evening. Watch with subtitles, and let the episodes wash over you.",
+        "together":  "After the film, talk about which scene you would most like to step into, and which one you would run from.",
+        "ask":  "Is pleasure enough to build a life on?"
+    },
+    {
+        "id":  "ent-pick-210",
+        "theme":  "e3",
+        "title":  "Memories of Murder",
+        "hook":  "Two detectives in a rural Korean town hunt a serial killer with few clues, in a film that mixes dark comedy with real dread.",
+        "medium":  "Film · South Korea · 2003",
+        "body":  [
+                     "Memories of Murder was directed by Bong Joon-ho, who later made Parasite. It is based on a real series of murders, which took place around the town of Hwaseong in the late 1980s and early 1990s, when forensic science in South Korea was limited, and police techniques were crude. Song Kang-ho plays a local detective who relies on instinct, and Kim Sang-kyung plays a detective from Seoul, who relies on documents and logic.",
+                     "The film\u0027s tone moves from comedy to horror, and it shows the frustrations of an investigation that cannot find an answer. It is also a portrait of South Korea under military rule, in an era of power cuts and drills. The film became a hit, and is now considered one of the best Korean films ever made.",
+                     "The real case remained unsolved for years. In 2019, police announced that DNA evidence linked a man already in prison for another crime to the murders, and he confessed, though the statute of limitations had expired. The film\u0027s ending has taken on new meaning."
+                 ],
+        "start":  "Watch it with subtitles, at about two hours ten minutes. It deals with violence against women, so it is best to be in the right mood.",
+        "together":  "After the film, discuss what you thought of the ending, and whether it changes when you know what happened later.",
+        "ask":  "How does a story feel different when you know the real case was solved?"
+    },
+    {
+        "id":  "ent-pick-211",
+        "theme":  "e4",
+        "title":  "Piku",
+        "hook":  "A grumpy father, a patient daughter and a taxi owner share a road trip from Delhi to Kolkata, in a comedy about ageing and family duty.",
+        "medium":  "Film · India (Hindi) · 2015",
+        "body":  [
+                     "Piku was directed by Shoojit Sircar, and written by Juhi Chaturvedi. Amitabh Bachchan plays Bhaskor Banerjee, an elderly Bengali widower who is obsessed with his health, especially his digestion, and who is impossible to live with. Deepika Padukone plays his daughter, Piku, an architect who cares for him, and Irrfan Khan plays Rana, the owner of a taxi service, who ends up driving them to Kolkata.",
+                     "The film is a comedy about ordinary things: bickering over meals, medical complaints and the duties of grown-up children to their parents. What makes it work is the warmth of the three performances, and the sharp observation of Bengali family life. Padukone won the Filmfare Award for Best Actress for the role.",
+                     "It is a gentle film that shows love as a series of small acts, often expressed in complaints, and it treats the subject of caring for older parents with humour and respect."
+                 ],
+        "start":  "Watch with subtitles, at about two hours. It has some toilet humour, but it is mostly warm.",
+        "together":  "Talk about your parents\u0027 funniest habits, and how you want to look after each other when you are older.",
+        "ask":  "What does it mean to look after someone who makes it hard?"
+    },
+    {
+        "id":  "ent-pick-212",
+        "theme":  "e5",
+        "title":  "The Band\u0027s Visit",
+        "hook":  "An Egyptian police orchestra gets lost in the Israeli desert, and an evening of awkward hospitality turns into something tender.",
+        "medium":  "Film · Israel · 2007",
+        "body":  [
+                     "The Band\u0027s Visit was written and directed by Eran Kolirin. A small Egyptian police orchestra arrives in Israel to play at an Arab cultural centre, but a mix-up at the airport sends them to the wrong town, a remote place in the desert, with no hotel and no bus until morning. Sasson Gabai plays the formal, dignified conductor, Tawfiq, and Ronit Elkabetz plays Dina, the owner of a small restaurant, who offers to host them.",
+                     "The film moves slowly and quietly, with a gentle humour. The characters speak English together, as a common language, and it reveals loneliness and small kindnesses. Nothing dramatic happens, but over a night, strangers come to understand each other a little. The film was shown in the Un Certain Regard section at Cannes in 2007.",
+                     "In 2017, it was turned into a Broadway musical, with music and lyrics by David Yazbek, which won the Tony Award for Best Musical in 2018."
+                 ],
+        "start":  "Watch with subtitles, at about an hour and a half. It is quiet and rewards patience.",
+        "together":  "Talk about a time when you were lost, and a stranger was kind to you. Then play a favourite song for each other.",
+        "ask":  "What can music say when two people do not share a language?"
+    },
+    {
+        "id":  "ent-pick-213",
+        "theme":  "e11",
+        "title":  "Kirikou and the Sorceress",
+        "hook":  "A newborn boy, no bigger than a finger, saves his village from a sorceress, in a French animated film drawn from West African folk tales.",
+        "medium":  "Film · France/Belgium · 1998",
+        "body":  [
+                     "Kirikou and the Sorceress was written and directed by Michel Ocelot, a French animator who lived part of his childhood in Guinea. It is based on a West African folk tale. A baby named Kirikou is born, already able to speak and walk, and he sets out to learn why the sorceress, Karaba, has been terrorising his village by drying up the spring and taking the men. He is tiny, but he is clever, and his curiosity helps him to understand her.",
+                     "The animation is flat and colourful, in a style inspired by African art, and the soundtrack was composed by the Senegalese musician Youssou N\u0027Dour, using traditional instruments. The story is a fable about courage, kindness and the hidden pain behind cruelty. It was a great success in France, and led to sequels and a stage musical.",
+                     "It is a good film to share with a younger audience, though some scenes show nudity in a natural village setting, which is not unusual in the culture it depicts. It offers a different image of Africa from the one many films do."
+                 ],
+        "start":  "A short film of about seventy minutes, in French with subtitles or dubbed. A good first animated film from outside the usual studios.",
+        "together":  "Tell each other a folk tale or fable you remember from childhood, and what it taught you.",
+        "ask":  "What changes when you ask why someone is cruel, instead of just fighting them?"
+    },
+    {
+        "id":  "ent-pick-214",
+        "theme":  "e8",
+        "title":  "The Castle",
+        "hook":  "A family in a modest house by an airport takes on the government, armed only with decency, a lawyer who is out of his depth, and the vibe.",
+        "medium":  "Film · Australia · 1997",
+        "body":  [
+                     "The Castle was directed by Rob Sitch, and written by a group from the Melbourne comedy team Working Dog. It follows the Kerrigan family, led by Darryl Kerrigan, played by Michael Caton, a tow truck driver, who loves his home, which is next to an airport and under power lines. When authorities try to buy the land for an airport expansion, Darryl refuses to move, and fights to defend his home.",
+                     "The film is a gentle comedy, with deadpan jokes and affectionate observation of suburban life. Darryl\u0027s devotion to his family and his modest house is comic, and also moving. His lawyer, Dennis Denuto, is famous for arguing a point based on the vibe of the constitution. The film was made quickly on a small budget, and has become one of the best-loved Australian films, often voted as the movie that best represents the country.",
+                     "It is a story about home, and about the difference between a house and a castle. It is also a defence of ordinary people against officials who see only a plot of land."
+                 ],
+        "start":  "It is short, at about an hour and twenty minutes, with an easy and friendly humour.",
+        "together":  "Imagine the house you would defend at all costs, and what would be in it. Then quote your favourite line.",
+        "ask":  "What makes a place feel like home, and not just a house?"
+    },
+    {
+        "id":  "ent-pick-215",
+        "theme":  "e9",
+        "title":  "Sherlock",
+        "hook":  "A modern Sherlock Holmes texts, blogs and solves crimes in London, in a series that makes Conan Doyle\u0027s stories feel new.",
+        "medium":  "TV series · UK · 2010–2017",
+        "body":  [
+                     "Sherlock was created by Mark Gatiss and Steven Moffat, and updates Arthur Conan Doyle\u0027s stories to the present day. Benedict Cumberbatch plays Sherlock Holmes, a brilliant consulting detective, and Martin Freeman plays Dr John Watson, an army doctor back from Afghanistan, who becomes his flatmate and friend. Andrew Scott plays Moriarty, his opponent.",
+                     "The series is made up of episodes of about an hour and a half, which are like short films. Each of them borrows from a Conan Doyle story, but changes it, and uses on-screen text to show Sherlock\u0027s thinking. It ran for four series between 2010 and 2017, with a special in 2016, and made the leads into stars.",
+                     "The early episodes are widely seen as the strongest, while the later ones got more complicated and divisive. It is entertaining and clever, and a good introduction to a character who has been adapted for over a century."
+                 ],
+        "start":  "Start with the first episode, A Study in Pink, and see if you are hooked. Each episode is about ninety minutes.",
+        "together":  "Test each other\u0027s powers of deduction. Look at a stranger in a cafe, or a photo, and say what you can deduce about their life, then see how wrong you are.",
+        "ask":  "What detail do you think people notice about you, but you never notice yourself?"
+    },
+    {
+        "id":  "ent-pick-216",
+        "theme":  "e10",
+        "title":  "Mushishi",
+        "hook":  "A wandering healer travels through a quiet, old Japan, helping people troubled by strange living things that lie between life and nature.",
+        "medium":  "Anime · Japan · 2005",
+        "body":  [
+                     "Mushishi is an anime based on a manga by Yuki Urushibara, which began in 1999 and ran until 2008. The hero is Ginko, a man who travels from village to village, to help people who are affected by mushi, a primitive kind of living thing that most people cannot see. Mushi are not monsters or ghosts, but part of nature, and their effects on people can be strange and sad, but are rarely evil.",
+                     "The series is mostly made of self-contained stories, with one story per episode, set in a time that seems like a mix of different periods in the Japanese countryside. The pace is slow and the art is soft and detailed, and the music is calm. The anime adapted the first twenty-six chapters of the manga, although it showed them in a different order. The manga received a Kodansha Manga Award in 2006.",
+                     "It is a series for quiet evenings, which treats the relationship between people and nature with respect, and does not try to deliver battles or villains."
+                 ],
+        "start":  "Watch a single episode as a calm end to the day. You can start with any of the early ones, as they are independent.",
+        "together":  "Watch one episode each night for a week, and talk about which story stayed with you. Then go for a quiet walk outdoors.",
+        "ask":  "What unseen thing in nature do you think we understand least?"
+    },
+    {
+        "id":  "ent-pick-217",
+        "theme":  "e12",
+        "title":  "Minecraft",
+        "hook":  "A world of blocks that you can mine, build and explore with no instructions, which became the best-selling game of its era.",
+        "medium":  "Game · Sweden · 2009–",
+        "body":  [
+                     "Minecraft was created by the Swedish programmer Markus Persson, known as Notch, and first released in early versions in 2009. It was later developed by the studio Mojang. In the game, the world is made of blocks, and the player can gather resources, craft tools and build structures. There are creatures, including some dangerous ones at night, but there is no fixed goal, and players create their own.",
+                     "The game was a surprise success. In 2014, Microsoft bought Mojang for 2.5 billion dollars. By the mid 2020s, Mojang reported more than three hundred million copies sold, which makes it one of the best-selling games of all time, along with Tetris. It has been used in schools, and by architects, and in countless videos.",
+                     "In survival mode, it is a game of risk and resourcefulness, and in creative mode, it is a limitless box of blocks. It is a rare game in which two people can build anything together, without needing to compete."
+                 ],
+        "start":  "Start a new world in creative mode, which is gentle and has no danger. Then try survival, once you are comfortable.",
+        "together":  "Build a house together, with a room for each of you, and decide what goes inside. Then try to survive your first night.",
+        "ask":  "If you could build anything without limits, what would it be?"
+    },
+    {
+        "id":  "ent-pick-218",
+        "theme":  "e13",
+        "title":  "The Legend of Zelda: Ocarina of Time",
+        "hook":  "A boy with a magic ocarina travels between two eras of Hyrule, in the game that many critics have called the best ever made.",
+        "medium":  "Game · Japan · 1998",
+        "body":  [
+                     "Ocarina of Time was released by Nintendo for the Nintendo 64 in late 1998. It was produced by Shigeru Miyamoto and directed by a team including Eiji Aonuma and Yoshiaki Koizumi, with music by Koji Kondo. The hero, Link, travels through the kingdom of Hyrule, solves puzzles in dungeons, plays songs on an ocarina, and travels in time between his childhood and adulthood to stop the villain Ganondorf.",
+                     "It was one of the first games to bring the series into three dimensions, and it introduced ideas that others copied, such as a system that lets the player lock onto an enemy, so that the camera and the controls follow the target. It received exceptional reviews. On the review aggregator Metacritic, it holds a score of 99, which is the highest ever recorded for a video game, according to Guinness World Records.",
+                     "It is long and old, and its graphics show their age, but its sense of adventure and discovery remains. It has been re-released and remade, and is available through Nintendo\u0027s online services."
+                 ],
+        "start":  "Expect to spend around twenty-five hours on the main story. Start with the first forest area, and allow yourself to get lost.",
+        "together":  "One of you plays, and the other reads the clues and suggests ideas. Swap at each dungeon.",
+        "ask":  "If you could go back in time to a younger version of yourself, what would you tell them?"
+    },
+    {
+        "id":  "ent-pick-219",
+        "theme":  "e18",
+        "title":  "Pet Sounds",
+        "hook":  "A young songwriter shut himself in a studio with the best session musicians in Los Angeles, and made a pop record that changed what pop could be.",
+        "medium":  "Album · USA · 1966",
+        "body":  [
+                     "Pet Sounds is the eleventh studio album by the Beach Boys, released in May 1966. The group was known for songs about surf, cars and girls, but this album was different. Its main creator was Brian Wilson, who stopped touring to focus on the studio. While the other band members were on tour in Japan, he recorded the backing tracks with Los Angeles session players, known as the Wrecking Crew, and wrote lyrics with Tony Asher. Wilson has said that he was inspired by the Beatles\u0027 Rubber Soul.",
+                     "The songs are about love, doubt and growing up, with unusual instruments, including strings, harpsichord, bicycle bells, and even dog barks, which may help to explain its title. They include Wouldn\u0027t It Be Nice and God Only Knows, which Paul McCartney has called one of the most beautiful songs ever written. The album sold modestly at first, but its reputation grew.",
+                     "The record influenced the Beatles, and George Martin has said that Sgt. Pepper was an attempt to equal it. It is now often placed near the top of lists of the greatest albums."
+                 ],
+        "start":  "Listen from beginning to end, in order, on good speakers or headphones. It lasts about thirty-six minutes.",
+        "together":  "Listen to it without phones, and then pick your favourite song each. Talk about which lyric feels the most honest.",
+        "ask":  "What do you think it takes to make something that is ahead of its time?"
     }
 ]

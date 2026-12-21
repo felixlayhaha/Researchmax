@@ -16148,5 +16148,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  19
+    },
+    {
+        "id":  "k20-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which city did Hypatia teach philosophy and mathematics?",
+        "options":  [
+                        "Athens",
+                        "Rome",
+                        "Alexandria",
+                        "Constantinople"
+                    ],
+        "answer":  2,
+        "explanation":  "Hypatia taught in Alexandria, in Egypt, and was killed by a mob in March 415 CE.",
+        "source":  "https://www.worldhistory.org/Hypatia_of_Alexandria/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which famous library did Hypatia\u0027s death have no connection to, as it no longer existed in her lifetime?",
+        "options":  [
+                        "The Library of Alexandria",
+                        "The Library of Pergamon",
+                        "The Library of Celsus",
+                        "The Library of Ashurbanipal"
+                    ],
+        "answer":  0,
+        "explanation":  "Popular accounts link her death to the burning of the Library of Alexandria, but that library had ceased to exist long before her time.",
+        "source":  "https://www.worldhistory.org/Hypatia_of_Alexandria/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "On what date in 1804 did Jean-Jacques Dessalines declare the independence of Haiti?",
+        "options":  [
+                        "14 July",
+                        "1 January",
+                        "4 July",
+                        "25 December"
+                    ],
+        "answer":  1,
+        "explanation":  "Dessalines declared independence on 1 January 1804, after the defeat of Napoleon\u0027s expedition.",
+        "source":  "https://www.history.com/articles/toussaint-louverture-haiti-revolution",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which leader of the Haitian Revolution, born enslaved, was captured by the French and died in prison in France in 1803?",
+        "options":  [
+                        "Henri Christophe",
+                        "Toussaint Louverture",
+                        "Jean-Jacques Dessalines",
+                        "Alexandre Petion"
+                    ],
+        "answer":  1,
+        "explanation":  "Toussaint Louverture was captured by trickery in 1802 and died in a French prison in April 1803.",
+        "source":  "https://www.history.com/articles/toussaint-louverture-haiti-revolution",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-005",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Why is the writing system called cuneiform?",
+        "options":  [
+                        "It was named after its inventor",
+                        "It is made of wedge-shaped marks",
+                        "It was written on stone cones",
+                        "It was first used in a city called Cuneus"
+                    ],
+        "answer":  1,
+        "explanation":  "The name comes from the Latin word cuneus, meaning wedge, because the signs are made of wedge-shaped impressions in clay.",
+        "source":  "https://www.worldhistory.org/cuneiform",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-006",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which trilingual inscription of the Persian king Darius I helped scholars to decipher cuneiform?",
+        "options":  [
+                        "The Rosetta Stone",
+                        "The Behistun Inscription",
+                        "The Cyrus Cylinder",
+                        "The Code of Hammurabi"
+                    ],
+        "answer":  1,
+        "explanation":  "The Behistun Inscription was written in Old Persian, Elamite and Babylonian. Grotefend, Rawlinson and Hincks were among those who made progress with it.",
+        "source":  "https://www.worldhistory.org/cuneiform",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Roughly what share of the world\u0027s earthquakes occur along the Pacific Ring of Fire?",
+        "options":  [
+                        "About 10 percent",
+                        "About 30 percent",
+                        "About 60 percent",
+                        "About 90 percent"
+                    ],
+        "answer":  3,
+        "explanation":  "About 90 percent of earthquakes and about three quarters of active volcanoes are found along the Ring of Fire.",
+        "source":  "https://education.nationalgeographic.org/resource/plate-tectonics-ring-fire/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What process, in which one tectonic plate sinks beneath another, drives much of the activity of the Ring of Fire?",
+        "options":  [
+                        "Subduction",
+                        "Erosion",
+                        "Continental drift",
+                        "Sea-floor spreading"
+                    ],
+        "answer":  0,
+        "explanation":  "Subduction zones produce the largest earthquakes and the volcanic arcs of the Pacific rim.",
+        "source":  "https://education.nationalgeographic.org/resource/plate-tectonics-ring-fire/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-009",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which two psychologists published prospect theory in 1979?",
+        "options":  [
+                        "Milton Friedman and Anna Schwartz",
+                        "Richard Thaler and Cass Sunstein",
+                        "Daniel Kahneman and Amos Tversky",
+                        "Herbert Simon and Allen Newell"
+                    ],
+        "answer":  2,
+        "explanation":  "Kahneman and Tversky proposed that people judge outcomes as gains or losses relative to a reference point.",
+        "source":  "https://www.simplypsychology.org/prospect-theory.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-010",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "In prospect theory, what is loss aversion?",
+        "options":  [
+                        "Losses feel worse than equal gains feel good",
+                        "People always avoid all risk",
+                        "People prefer large losses to small ones",
+                        "Gains matter more than losses"
+                    ],
+        "answer":  0,
+        "explanation":  "Experiments suggest that losses weigh more heavily than gains of the same size, perhaps about twice as much.",
+        "source":  "https://www.simplypsychology.org/prospect-theory.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-011",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "What does the Latin phrase habeas corpus roughly mean?",
+        "options":  [
+                        "You shall have the body",
+                        "The law is equal",
+                        "Let justice be done",
+                        "By the people"
+                    ],
+        "answer":  0,
+        "explanation":  "A writ of habeas corpus lets a detained person ask a court to examine whether the detention is lawful.",
+        "source":  "https://fordham.edu/halsall/mod/1679habeascorp.asp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-012",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which English law of 1679 set time limits and penalties to strengthen the writ of habeas corpus?",
+        "options":  [
+                        "The Bill of Rights",
+                        "The Petition of Right",
+                        "The Habeas Corpus Act",
+                        "The Act of Settlement"
+                    ],
+        "answer":  2,
+        "explanation":  "The 1679 Act closed loopholes, such as moving prisoners to places beyond the reach of the courts.",
+        "source":  "https://fordham.edu/halsall/mod/1679habeascorp.asp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-013",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "In The Myth of Sisyphus, what did Albert Camus call the clash between human longing for meaning and the silence of the world?",
+        "options":  [
+                        "The sublime",
+                        "The absurd",
+                        "The categorical imperative",
+                        "The will to power"
+                    ],
+        "answer":  1,
+        "explanation":  "Camus argued that we should live with the absurd, in revolt and freedom, without false hope.",
+        "source":  "https://plato.stanford.edu/entries/camus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-014",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which philosopher and writer was Camus\u0027s friend, and then rival, who accepted the label existentialist, which Camus rejected?",
+        "options":  [
+                        "Simone Weil",
+                        "Jean-Paul Sartre",
+                        "Maurice Merleau-Ponty",
+                        "Raymond Aron"
+                    ],
+        "answer":  1,
+        "explanation":  "Sartre and Camus fell out in 1951 after Camus published The Rebel.",
+        "source":  "https://plato.stanford.edu/entries/camus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-015",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "What was the name of the London playhouse where many of Shakespeare\u0027s plays were staged, which burned down in 1613?",
+        "options":  [
+                        "The Rose",
+                        "The Globe",
+                        "The Swan",
+                        "The Curtain"
+                    ],
+        "answer":  1,
+        "explanation":  "A cannon fired during a performance of Henry VIII is said to have set the thatched roof on fire.",
+        "source":  "https://shakespeare.org.uk/explore-shakespeare/shakespedia/shakespeares-globe-theatre",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-016",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What were the standing spectators in the yard of the Globe called?",
+        "options":  [
+                        "Groundlings",
+                        "Gallants",
+                        "Penny players",
+                        "Pitmen"
+                    ],
+        "answer":  0,
+        "explanation":  "Ordinary people paid a penny to stand in the yard close to the stage, and were known as groundlings.",
+        "source":  "https://shakespeare.org.uk/explore-shakespeare/shakespedia/shakespeares-globe-theatre",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which synthetic pigment, newly available in Japan in the 1820s, features strongly in Hokusai\u0027s Great Wave?",
+        "options":  [
+                        "Prussian blue",
+                        "Ultramarine",
+                        "Cobalt violet",
+                        "Indigo lake"
+                    ],
+        "answer":  0,
+        "explanation":  "Prussian blue, imported from Europe, was combined with traditional indigo in the print.",
+        "source":  "https://www.artic.edu/articles/1139/10-things-to-know-about-the-great-wave",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-018",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which French composer put a detail of Hokusai\u0027s Great Wave on the cover of his orchestral work La Mer?",
+        "options":  [
+                        "Maurice Ravel",
+                        "Claude Debussy",
+                        "Erik Satie",
+                        "Gabriel Faure"
+                    ],
+        "answer":  1,
+        "explanation":  "Debussy kept a copy of the print in his studio and chose it for the cover of the 1905 first edition.",
+        "source":  "https://www.metmuseum.org/perspectives/debussy-la-mer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-019",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "Which studio made Toy Story, the first fully computer-animated feature film?",
+        "options":  [
+                        "DreamWorks",
+                        "Pixar",
+                        "Blue Sky",
+                        "Illumination"
+                    ],
+        "answer":  1,
+        "explanation":  "Pixar made the film in partnership with Disney, and it opened in November 1995.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/774361-first-pixar-film.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-020",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  3,
+        "question":  "John Lasseter received which honour for leading the making of Toy Story?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "A Special Achievement Academy Award",
+                        "The Golden Bear",
+                        "A Best Director Oscar"
+                    ],
+        "answer":  1,
+        "explanation":  "He received a Special Achievement Award for the first fully computer-animated feature.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/774361-first-pixar-film.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-021",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What do corals expel when the water gets too warm, causing them to bleach?",
+        "options":  [
+                        "Their skeletons",
+                        "Zooxanthellae algae",
+                        "Their larvae",
+                        "Their tentacles"
+                    ],
+        "answer":  1,
+        "explanation":  "The algae living inside the coral give it colour and food, and when they are expelled, the coral turns white.",
+        "source":  "https://www.gbrmpa.gov.au/learn/reef-health/coral-bleaching",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-022",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which major cause is mainly responsible for mass coral bleaching events?",
+        "options":  [
+                        "Marine heatwaves",
+                        "Volcanic ash",
+                        "Oil tankers",
+                        "Tidal waves"
+                    ],
+        "answer":  0,
+        "explanation":  "Marine heatwaves cause mass bleaching, where many reefs are severely bleached over a wide area.",
+        "source":  "https://www.gbrmpa.gov.au/learn/reef-health/coral-bleaching",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What was the name of the drink that the Aztecs made from cacao?",
+        "options":  [
+                        "Chicha",
+                        "Xocolatl",
+                        "Pulque",
+                        "Atole"
+                    ],
+        "answer":  1,
+        "explanation":  "Xocolatl was a bitter drink, largely reserved for elites, and cacao beans were also used as currency.",
+        "source":  "https://www.history.com/articles/history-of-chocolate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "k20-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Which Dutch chemist patented, in 1828, a method of pressing cocoa butter out of roasted beans to make cocoa powder?",
+        "options":  [
+                        "Daniel Peter",
+                        "Coenraad van Houten",
+                        "Rodolphe Lindt",
+                        "Henri Nestle"
+                    ],
+        "answer":  1,
+        "explanation":  "Van Houten\u0027s process made a powder that mixed more easily with liquids, known as Dutch process cocoa.",
+        "source":  "https://www.history.com/articles/history-of-chocolate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed The Princess Bride (1987)?",
+        "options":  [
+                        "Rob Reiner",
+                        "Ron Howard",
+                        "Robert Zemeckis",
+                        "John Hughes"
+                    ],
+        "answer":  0,
+        "explanation":  "Rob Reiner directed the film, from a screenplay by William Goldman based on his own novel.",
+        "source":  "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actor plays Inigo Montoya in The Princess Bride?",
+        "options":  [
+                        "Cary Elwes",
+                        "Mandy Patinkin",
+                        "Wallace Shawn",
+                        "Christopher Guest"
+                    ],
+        "answer":  1,
+        "explanation":  "Mandy Patinkin plays the Spanish swordsman looking for the six-fingered man.",
+        "source":  "https://en.wikipedia.org/wiki/The_Princess_Bride_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Which Italian director made La Dolce Vita (1960)?",
+        "options":  [
+                        "Luchino Visconti",
+                        "Federico Fellini",
+                        "Michelangelo Antonioni",
+                        "Vittorio De Sica"
+                    ],
+        "answer":  1,
+        "explanation":  "Fellini\u0027s film won the Palme d\u0027Or at the 1960 Cannes Film Festival.",
+        "source":  "https://en.wikipedia.org/wiki/La_Dolce_Vita",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "The name of which character in La Dolce Vita gave rise to the word paparazzi?",
+        "options":  [
+                        "Paparazzo, a news photographer",
+                        "Marcello, a journalist",
+                        "Steiner, an intellectual",
+                        "Maddalena, an heiress"
+                    ],
+        "answer":  0,
+        "explanation":  "Walter Santesso played the photographer named Paparazzo.",
+        "source":  "https://en.wikipedia.org/wiki/La_Dolce_Vita",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Memories of Murder (2003)?",
+        "options":  [
+                        "Park Chan-wook",
+                        "Lee Chang-dong",
+                        "Bong Joon-ho",
+                        "Kim Jee-woon"
+                    ],
+        "answer":  2,
+        "explanation":  "Bong Joon-ho, who later made Parasite, directed this film based on the Hwaseong murders.",
+        "source":  "https://www.koreatimes.co.kr/www/nation/2019/09/251_275787.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "In what year did South Korean police identify a suspect in the real Hwaseong murders, using DNA evidence?",
+        "options":  [
+                        "2003",
+                        "2011",
+                        "2019",
+                        "2023"
+                    ],
+        "answer":  2,
+        "explanation":  "Police named a man already in prison for another crime, in September 2019, and he confessed, though the statute of limitations had expired.",
+        "source":  "https://www.koreatimes.co.kr/www/nation/2019/09/251_275787.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which actor plays the grumpy father, Bhaskor Banerjee, in Piku?",
+        "options":  [
+                        "Amitabh Bachchan",
+                        "Irrfan Khan",
+                        "Naseeruddin Shah",
+                        "Anupam Kher"
+                    ],
+        "answer":  0,
+        "explanation":  "Amitabh Bachchan plays the elderly Bengali widower, opposite Deepika Padukone as his daughter.",
+        "source":  "https://en.wikipedia.org/wiki/Piku",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "The road trip in Piku travels from Delhi to which city?",
+        "options":  [
+                        "Mumbai",
+                        "Kolkata",
+                        "Chennai",
+                        "Jaipur"
+                    ],
+        "answer":  1,
+        "explanation":  "The family drives to Kolkata, with a taxi owner played by Irrfan Khan.",
+        "source":  "https://en.wikipedia.org/wiki/Piku",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "In The Band\u0027s Visit, which country does the police orchestra come from?",
+        "options":  [
+                        "Jordan",
+                        "Lebanon",
+                        "Egypt",
+                        "Iraq"
+                    ],
+        "answer":  2,
+        "explanation":  "An Egyptian police band arrives in Israel and ends up in the wrong town.",
+        "source":  "https://en.wikipedia.org/wiki/The_Band%27s_Visit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "The Band\u0027s Visit was adapted into a Broadway musical that won which award in 2018?",
+        "options":  [
+                        "The Tony Award for Best Musical",
+                        "The Pulitzer Prize for Drama",
+                        "The Olivier Award for Best Musical",
+                        "The Grammy for Album of the Year"
+                    ],
+        "answer":  0,
+        "explanation":  "The musical, with music and lyrics by David Yazbek, won the Best Musical Tony at the 72nd Tony Awards.",
+        "source":  "https://en.wikipedia.org/wiki/The_Band%27s_Visit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who composed the soundtrack of Kirikou and the Sorceress?",
+        "options":  [
+                        "Ravi Shankar",
+                        "Youssou N\u0027Dour",
+                        "Fela Kuti",
+                        "Salif Keita"
+                    ],
+        "answer":  1,
+        "explanation":  "The Senegalese musician Youssou N\u0027Dour used traditional African instruments for the score.",
+        "source":  "https://en.wikipedia.org/wiki/Kirikou_and_the_Sorceress",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Kirikou and the Sorceress was directed by which French animator?",
+        "options":  [
+                        "Sylvain Chomet",
+                        "Michel Ocelot",
+                        "Rene Laloux",
+                        "Jacques Tati"
+                    ],
+        "answer":  1,
+        "explanation":  "Michel Ocelot made the film, inspired by a West African folk tale.",
+        "source":  "https://en.wikipedia.org/wiki/Kirikou_and_the_Sorceress",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "In The Castle (1997), what is the family\u0027s home near?",
+        "options":  [
+                        "A railway line",
+                        "An airport",
+                        "A mine",
+                        "A harbour"
+                    ],
+        "answer":  1,
+        "explanation":  "The Kerrigans live next to an airport, and fight to stop the government from buying their land.",
+        "source":  "https://www.sbs.com.au/movies/article/2017/04/10/castle-cheat-sheet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "What phrase does the lawyer Dennis Denuto use in his argument about the constitution in The Castle?",
+        "options":  [
+                        "The spirit",
+                        "The vibe",
+                        "The letter",
+                        "The heart"
+                    ],
+        "answer":  1,
+        "explanation":  "It\u0027s the vibe is one of the most quoted lines in Australian film.",
+        "source":  "https://www.sbs.com.au/movies/article/2017/04/10/castle-cheat-sheet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Sherlock Holmes in the BBC series Sherlock?",
+        "options":  [
+                        "Jeremy Brett",
+                        "Benedict Cumberbatch",
+                        "Martin Freeman",
+                        "Andrew Scott"
+                    ],
+        "answer":  1,
+        "explanation":  "Benedict Cumberbatch plays Holmes, with Martin Freeman as Watson.",
+        "source":  "https://www.pbs.org/wgbh/masterpiece/shows/sherlock-s4",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which two people created the series Sherlock?",
+        "options":  [
+                        "Steven Moffat and Mark Gatiss",
+                        "Russell T Davies and Steven Moffat",
+                        "Mark Gatiss and Andrew Scott",
+                        "Peter Morgan and Julian Fellowes"
+                    ],
+        "answer":  0,
+        "explanation":  "Moffat and Gatiss updated Conan Doyle\u0027s stories to the present day.",
+        "source":  "https://www.pbs.org/wgbh/masterpiece/shows/sherlock-s4",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What are the strange living things that Ginko deals with in Mushishi?",
+        "options":  [
+                        "Yokai",
+                        "Mushi",
+                        "Kami",
+                        "Oni"
+                    ],
+        "answer":  1,
+        "explanation":  "Mushi are a primitive form of life, a part of nature, that most people cannot see.",
+        "source":  "https://en.wikipedia.org/wiki/Mushishi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Who created the manga Mushishi?",
+        "options":  [
+                        "Naoko Takeuchi",
+                        "Yuki Urushibara",
+                        "Rumiko Takahashi",
+                        "Hiromu Arakawa"
+                    ],
+        "answer":  1,
+        "explanation":  "Yuki Urushibara wrote and drew the series, which ran from 1999 to 2008.",
+        "source":  "https://en.wikipedia.org/wiki/Mushishi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which company bought Mojang, the maker of Minecraft, in 2014 for 2.5 billion dollars?",
+        "options":  [
+                        "Google",
+                        "Microsoft",
+                        "Sony",
+                        "Amazon"
+                    ],
+        "answer":  1,
+        "explanation":  "Microsoft announced the purchase in September 2014.",
+        "source":  "https://www.pbs.org/newshour/economy/minecraft-to-join-microsoft-in-2-5-billion-deal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Who created the original Minecraft?",
+        "options":  [
+                        "Markus Persson",
+                        "Hideo Kojima",
+                        "Jens Bergensten",
+                        "Gabe Newell"
+                    ],
+        "answer":  0,
+        "explanation":  "Markus Persson, known as Notch, began the game in 2009, and later left Mojang.",
+        "source":  "https://www.pbs.org/newshour/economy/minecraft-to-join-microsoft-in-2-5-billion-deal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-021",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "On which console was The Legend of Zelda: Ocarina of Time released in 1998?",
+        "options":  [
+                        "Super Nintendo",
+                        "Nintendo 64",
+                        "GameCube",
+                        "Game Boy"
+                    ],
+        "answer":  1,
+        "explanation":  "It was one of the first games in the series in three dimensions.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/455351-most-critically-acclaimed-videogame-metacritic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-022",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  3,
+        "question":  "What Metacritic score does Ocarina of Time hold, the highest recorded for a video game?",
+        "options":  [
+                        "95",
+                        "97",
+                        "99",
+                        "100"
+                    ],
+        "answer":  2,
+        "explanation":  "Guinness World Records lists it as the only game with a Metascore of 99.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/455351-most-critically-acclaimed-videogame-metacritic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which band released the album Pet Sounds in 1966?",
+        "options":  [
+                        "The Beatles",
+                        "The Rolling Stones",
+                        "The Beach Boys",
+                        "The Byrds"
+                    ],
+        "answer":  2,
+        "explanation":  "Brian Wilson produced the album, which was released in May 1966.",
+        "source":  "https://www.mentalfloss.com/article/59457/15-facts-about-pet-sounds",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
+    },
+    {
+        "id":  "e20-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which Beatles album inspired Brian Wilson to make Pet Sounds?",
+        "options":  [
+                        "Revolver",
+                        "Rubber Soul",
+                        "Help!",
+                        "Abbey Road"
+                    ],
+        "answer":  1,
+        "explanation":  "Wilson has said that hearing Rubber Soul in 1965 inspired him, and the Beatles in turn were inspired by Pet Sounds for Sgt. Pepper.",
+        "source":  "https://www.mentalfloss.com/article/59457/15-facts-about-pet-sounds",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  20
     }
 ]
