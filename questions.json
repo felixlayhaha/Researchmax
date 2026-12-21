@@ -11588,5 +11588,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  14
+    },
+    {
+        "id":  "k15-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which city did the Code of Hammurabi\u0027s stele originate as a royal monument?",
+        "options":  [
+                        "Babylon",
+                        "Thebes",
+                        "Troy",
+                        "Persepolis"
+                    ],
+        "answer":  0,
+        "explanation":  "Hammurabi was king of Babylon; the stele was later carried off to Susa.",
+        "source":  "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which god is shown giving Hammurabi the symbols of authority on the stele?",
+        "options":  [
+                        "Shamash",
+                        "Zeus",
+                        "Ra",
+                        "Odin"
+                    ],
+        "answer":  0,
+        "explanation":  "Shamash was the Babylonian sun god and god of justice.",
+        "source":  "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "The Medici family made their fortune in which trade?",
+        "options":  [
+                        "Banking",
+                        "Shipbuilding",
+                        "Spices",
+                        "Glass"
+                    ],
+        "answer":  0,
+        "explanation":  "The Medici Bank was among the largest in Europe.",
+        "source":  "https://en.wikipedia.org/wiki/Medici_Bank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  3,
+        "question":  "Which Medici ruler of Florence was known as the Magnificent?",
+        "options":  [
+                        "Lorenzo",
+                        "Cosimo",
+                        "Giovanni",
+                        "Piero"
+                    ],
+        "answer":  0,
+        "explanation":  "Lorenzo ruled Florence from 1469 to 1492 and was a patron of artists.",
+        "source":  "https://en.wikipedia.org/wiki/Lorenzo_de%27_Medici",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Norman Borlaug received which Nobel Prize for his work on wheat?",
+        "options":  [
+                        "Peace",
+                        "Chemistry",
+                        "Medicine",
+                        "Economics"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the Nobel Peace Prize in 1970.",
+        "source":  "https://www.nobelprize.org/prizes/peace/1970/borlaug/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  3,
+        "question":  "What kind of wheat helped drive the Green Revolution?",
+        "options":  [
+                        "Dwarf, high-yielding varieties",
+                        "Giant tall varieties",
+                        "Wild ancient grains",
+                        "Genetically engineered wheat"
+                    ],
+        "answer":  0,
+        "explanation":  "Short-stemmed varieties did not fall over under heavy grain.",
+        "source":  "https://en.wikipedia.org/wiki/Green_Revolution",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Roughly how long ago did the African Humid Period end, turning the green Sahara back to desert?",
+        "options":  [
+                        "About 5,000 to 6,000 years ago",
+                        "About 500 years ago",
+                        "About 50,000 years ago",
+                        "About 100,000 years ago"
+                    ],
+        "answer":  0,
+        "explanation":  "The Green Sahara lasted from about 11,000 to 5,000 years ago.",
+        "source":  "https://en.wikipedia.org/wiki/African_humid_period",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "What orbital cycle mainly drives the greening of the Sahara?",
+        "options":  [
+                        "Precession",
+                        "Eclipses",
+                        "Solar flares",
+                        "Continental drift"
+                    ],
+        "answer":  0,
+        "explanation":  "Precession of Earth\u0027s axis changes the strength of the African monsoon about every 21,000 years.",
+        "source":  "https://en.wikipedia.org/wiki/African_humid_period",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Why does the Moon always show the same face to Earth?",
+        "options":  [
+                        "It is tidally locked",
+                        "It does not rotate",
+                        "It is flat",
+                        "Earth blocks its other side"
+                    ],
+        "answer":  0,
+        "explanation":  "Its rotation period equals its orbital period.",
+        "source":  "https://en.wikipedia.org/wiki/Tidal_locking",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which probe took the first photographs of the Moon\u0027s far side in 1959?",
+        "options":  [
+                        "Luna 3",
+                        "Apollo 8",
+                        "Ranger 7",
+                        "Chang\u0027e 4"
+                    ],
+        "answer":  0,
+        "explanation":  "The Soviet probe Luna 3 photographed the far side in October 1959.",
+        "source":  "https://en.wikipedia.org/wiki/Luna_3",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "According to endosymbiotic theory, mitochondria were once what?",
+        "options":  [
+                        "Free-living bacteria",
+                        "Viruses",
+                        "Fungal spores",
+                        "Algae"
+                    ],
+        "answer":  0,
+        "explanation":  "Margulis argued they were engulfed bacteria that became permanent partners.",
+        "source":  "https://en.wikipedia.org/wiki/Endosymbiont",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Which biologist championed endosymbiotic theory in her 1967 paper?",
+        "options":  [
+                        "Lynn Margulis",
+                        "Rosalind Franklin",
+                        "Barbara McClintock",
+                        "Rachel Carson"
+                    ],
+        "answer":  0,
+        "explanation":  "Her paper was rejected by many journals before being published.",
+        "source":  "https://en.wikipedia.org/wiki/Lynn_Margulis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What process lets hydrothermal vent bacteria make food without sunlight?",
+        "options":  [
+                        "Chemosynthesis",
+                        "Photosynthesis",
+                        "Fermentation",
+                        "Osmosis"
+                    ],
+        "answer":  0,
+        "explanation":  "They use chemical energy from compounds such as hydrogen sulphide.",
+        "source":  "https://en.wikipedia.org/wiki/Chemosynthesis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "Which submersible explored the first hydrothermal vents in 1977?",
+        "options":  [
+                        "Alvin",
+                        "Trieste",
+                        "Nautile",
+                        "Deepsea Challenger"
+                    ],
+        "answer":  0,
+        "explanation":  "Alvin dived at the Galápagos Rift.",
+        "source":  "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "In the classic prisoner\u0027s dilemma, what is each player\u0027s best individual choice?",
+        "options":  [
+                        "Betray the other",
+                        "Stay silent",
+                        "Flip a coin",
+                        "Confess only if asked twice"
+                    ],
+        "answer":  0,
+        "explanation":  "Betrayal is best whatever the other does, yet mutual betrayal is worse than mutual silence.",
+        "source":  "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "Which simple strategy won Robert Axelrod\u0027s repeated prisoner\u0027s dilemma tournament?",
+        "options":  [
+                        "Tit for tat",
+                        "Always betray",
+                        "Always cooperate",
+                        "Random choice"
+                    ],
+        "answer":  0,
+        "explanation":  "Tit for tat cooperates first, then copies the opponent\u0027s last move.",
+        "source":  "https://en.wikipedia.org/wiki/Tit_for_tat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Hedy Lamarr and George Antheil patented a system based on what idea?",
+        "options":  [
+                        "Frequency hopping",
+                        "Radar",
+                        "Fibre optics",
+                        "Touchscreens"
+                    ],
+        "answer":  0,
+        "explanation":  "It was meant to stop torpedo control signals from being jammed.",
+        "source":  "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "What device inspired Antheil\u0027s idea for synchronising the frequency changes?",
+        "options":  [
+                        "Player piano roll",
+                        "Telegraph",
+                        "Gramophone",
+                        "Typewriter"
+                    ],
+        "answer":  0,
+        "explanation":  "He suggested a punched paper roll like those used in player pianos.",
+        "source":  "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What event in January 1923 worsened German hyperinflation?",
+        "options":  [
+                        "The French and Belgian occupation of the Ruhr",
+                        "The Wall Street Crash",
+                        "The Treaty of Versailles signing",
+                        "The Berlin Airlift"
+                    ],
+        "answer":  0,
+        "explanation":  "Passive resistance and subsidies were paid by printing money.",
+        "source":  "https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "What new currency helped end the German hyperinflation in late 1923?",
+        "options":  [
+                        "The Rentenmark",
+                        "The Euro",
+                        "The Deutsche Mark",
+                        "The Thaler"
+                    ],
+        "answer":  0,
+        "explanation":  "One Rentenmark equalled a trillion old marks.",
+        "source":  "https://en.wikipedia.org/wiki/Rentenmark",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "How did Athens choose many of its officials and jurors?",
+        "options":  [
+                        "By lottery",
+                        "By birth",
+                        "By military exam",
+                        "By purchase"
+                    ],
+        "answer":  0,
+        "explanation":  "Sortition was seen as the most democratic method.",
+        "source":  "https://en.wikipedia.org/wiki/Athenian_democracy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "What was ostracism in Athens?",
+        "options":  [
+                        "A vote to exile a citizen for ten years",
+                        "A tax on the rich",
+                        "A military draft",
+                        "A religious festival"
+                    ],
+        "answer":  0,
+        "explanation":  "Citizens scratched names on pottery fragments called ostraka.",
+        "source":  "https://en.wikipedia.org/wiki/Ostracism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What name is given to the feeling of a limb that has been amputated?",
+        "options":  [
+                        "Phantom limb",
+                        "Ghost nerve",
+                        "Echo sensation",
+                        "Residual reflex"
+                    ],
+        "answer":  0,
+        "explanation":  "The term was coined by Silas Weir Mitchell.",
+        "source":  "https://en.wikipedia.org/wiki/Phantom_limb",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "k15-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "Which scientist popularised the mirror box treatment for phantom limb pain?",
+        "options":  [
+                        "V. S. Ramachandran",
+                        "Oliver Sacks",
+                        "Antonio Damasio",
+                        "Eric Kandel"
+                    ],
+        "answer":  0,
+        "explanation":  "He reported the technique in the mid-1990s.",
+        "source":  "https://en.wikipedia.org/wiki/Vilayanur_S._Ramachandran",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays the photographer in Hitchcock\u0027s Rear Window?",
+        "options":  [
+                        "James Stewart",
+                        "Cary Grant",
+                        "Gregory Peck",
+                        "Humphrey Bogart"
+                    ],
+        "answer":  0,
+        "explanation":  "Stewart plays L. B. Jefferies, stuck with a broken leg.",
+        "source":  "https://en.wikipedia.org/wiki/Rear_Window",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Rear Window was shot almost entirely on what?",
+        "options":  [
+                        "A single large studio set",
+                        "Real Greenwich Village streets",
+                        "A ship",
+                        "A desert location"
+                    ],
+        "answer":  0,
+        "explanation":  "A courtyard of dozens of apartments was built at Paramount.",
+        "source":  "https://en.wikipedia.org/wiki/Rear_Window",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "In what colours is La Haine filmed?",
+        "options":  [
+                        "Black and white",
+                        "Full colour",
+                        "Sepia",
+                        "Red tint only"
+                    ],
+        "answer":  0,
+        "explanation":  "Kassovitz used black and white for a gritty look.",
+        "source":  "https://en.wikipedia.org/wiki/La_haine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  3,
+        "question":  "La Haine won the best director prize for Mathieu Kassovitz at which festival?",
+        "options":  [
+                        "Cannes",
+                        "Venice",
+                        "Berlin",
+                        "Locarno"
+                    ],
+        "answer":  0,
+        "explanation":  "He won at Cannes in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/La_haine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Shoplifters won the top prize at which festival in 2018?",
+        "options":  [
+                        "Cannes",
+                        "Venice",
+                        "Sundance",
+                        "Toronto"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Palme d\u0027Or.",
+        "source":  "https://en.wikipedia.org/wiki/Shoplifters_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Shoplifters?",
+        "options":  [
+                        "Hirokazu Kore-eda",
+                        "Akira Kurosawa",
+                        "Takeshi Kitano",
+                        "Hayao Miyazaki"
+                    ],
+        "answer":  0,
+        "explanation":  "Kore-eda is known for films about families.",
+        "source":  "https://en.wikipedia.org/wiki/Hirokazu_Kore-eda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Gangs of Wasseypur is set around which Indian coal town?",
+        "options":  [
+                        "Dhanbad",
+                        "Mumbai",
+                        "Jaipur",
+                        "Chennai"
+                    ],
+        "answer":  0,
+        "explanation":  "The story follows rival families in the Dhanbad coal belt.",
+        "source":  "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "Who directed Gangs of Wasseypur?",
+        "options":  [
+                        "Anurag Kashyap",
+                        "Karan Johar",
+                        "Rajkumar Hirani",
+                        "Mira Nair"
+                    ],
+        "answer":  0,
+        "explanation":  "Kashyap co-wrote it with Zeishan Quadri.",
+        "source":  "https://en.wikipedia.org/wiki/Anurag_Kashyap",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed Paradise Now?",
+        "options":  [
+                        "Hany Abu-Assad",
+                        "Asghar Farhadi",
+                        "Elia Suleiman",
+                        "Nuri Bilge Ceylan"
+                    ],
+        "answer":  0,
+        "explanation":  "Abu-Assad also made Omar.",
+        "source":  "https://en.wikipedia.org/wiki/Paradise_Now",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  3,
+        "question":  "Paradise Now won which award in 2006?",
+        "options":  [
+                        "Golden Globe for Best Foreign Language Film",
+                        "Oscar for Best Picture",
+                        "Palme d\u0027Or",
+                        "BAFTA for Best Film"
+                    ],
+        "answer":  0,
+        "explanation":  "It also received an Oscar nomination.",
+        "source":  "https://en.wikipedia.org/wiki/Paradise_Now",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed Volver?",
+        "options":  [
+                        "Pedro Almodóvar",
+                        "Guillermo del Toro",
+                        "Luis Buñuel",
+                        "Alejandro Amenábar"
+                    ],
+        "answer":  0,
+        "explanation":  "Volver stars Penélope Cruz and Carmen Maura.",
+        "source":  "https://en.wikipedia.org/wiki/Volver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  3,
+        "question":  "In Volver, which region of Spain is the family village in?",
+        "options":  [
+                        "La Mancha",
+                        "Catalonia",
+                        "Galicia",
+                        "Andalusia"
+                    ],
+        "answer":  0,
+        "explanation":  "Almodóvar drew on his childhood in La Mancha.",
+        "source":  "https://en.wikipedia.org/wiki/Volver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which actor plays Logan Roy in Succession?",
+        "options":  [
+                        "Brian Cox",
+                        "Jeremy Strong",
+                        "Kieran Culkin",
+                        "Alan Ruck"
+                    ],
+        "answer":  0,
+        "explanation":  "Cox plays the family patriarch.",
+        "source":  "https://en.wikipedia.org/wiki/Succession_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who created Succession?",
+        "options":  [
+                        "Jesse Armstrong",
+                        "David Chase",
+                        "Vince Gilligan",
+                        "Aaron Sorkin"
+                    ],
+        "answer":  0,
+        "explanation":  "Armstrong is a British writer.",
+        "source":  "https://en.wikipedia.org/wiki/Jesse_Armstrong",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-015",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Flee is about a refugee from which country?",
+        "options":  [
+                        "Afghanistan",
+                        "Syria",
+                        "Iraq",
+                        "Somalia"
+                    ],
+        "answer":  0,
+        "explanation":  "Amin escapes Kabul and eventually reaches Denmark.",
+        "source":  "https://en.wikipedia.org/wiki/Flee_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-016",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Flee was the first film nominated for Oscars in which three categories?",
+        "options":  [
+                        "Documentary, Animated Feature and International Feature",
+                        "Picture, Director and Screenplay",
+                        "Animated Feature, Score and Song",
+                        "Documentary, Editing and Sound"
+                    ],
+        "answer":  0,
+        "explanation":  "No film had been nominated in all three before.",
+        "source":  "https://en.wikipedia.org/wiki/Flee_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which studio made The Witcher 3?",
+        "options":  [
+                        "CD Projekt Red",
+                        "BioWare",
+                        "Bethesda",
+                        "Ubisoft"
+                    ],
+        "answer":  0,
+        "explanation":  "CD Projekt Red is based in Poland.",
+        "source":  "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the name of the protagonist of The Witcher 3?",
+        "options":  [
+                        "Geralt of Rivia",
+                        "Aragorn",
+                        "Link",
+                        "Commander Shepard"
+                    ],
+        "answer":  0,
+        "explanation":  "Geralt is a monster hunter called a witcher.",
+        "source":  "https://en.wikipedia.org/wiki/Geralt_of_Rivia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Beloved?",
+        "options":  [
+                        "Toni Morrison",
+                        "Alice Walker",
+                        "Maya Angelou",
+                        "Zora Neale Hurston"
+                    ],
+        "answer":  0,
+        "explanation":  "Morrison won the Pulitzer in 1988 and the Nobel in 1993.",
+        "source":  "https://en.wikipedia.org/wiki/Beloved_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Which real woman inspired the story of Beloved?",
+        "options":  [
+                        "Margaret Garner",
+                        "Harriet Tubman",
+                        "Sojourner Truth",
+                        "Rosa Parks"
+                    ],
+        "answer":  0,
+        "explanation":  "Garner escaped slavery in 1856 and killed her child when about to be captured.",
+        "source":  "https://en.wikipedia.org/wiki/Margaret_Garner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-021",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "What is the name of the death god in Death Note?",
+        "options":  [
+                        "Ryuk",
+                        "Light",
+                        "Kira",
+                        "Misa"
+                    ],
+        "answer":  0,
+        "explanation":  "Ryuk drops the notebook into the human world.",
+        "source":  "https://en.wikipedia.org/wiki/Death_Note",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-022",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Who is the detective who opposes Light in Death Note?",
+        "options":  [
+                        "L",
+                        "Near",
+                        "Mello",
+                        "Watari"
+                    ],
+        "answer":  0,
+        "explanation":  "L is an eccentric genius detective.",
+        "source":  "https://en.wikipedia.org/wiki/L_(Death_Note)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Which public radio station in New York originated Radiolab?",
+        "options":  [
+                        "WNYC",
+                        "NPR",
+                        "WBEZ",
+                        "KCRW"
+                    ],
+        "answer":  0,
+        "explanation":  "Jad Abumrad started it on WNYC.",
+        "source":  "https://en.wikipedia.org/wiki/Radiolab",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
+    },
+    {
+        "id":  "e15-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  3,
+        "question":  "Who was Radiolab\u0027s long-time co-host alongside Jad Abumrad?",
+        "options":  [
+                        "Robert Krulwich",
+                        "Ira Glass",
+                        "Roman Mars",
+                        "Terry Gross"
+                    ],
+        "answer":  0,
+        "explanation":  "Krulwich retired from co-hosting in 2020.",
+        "source":  "https://en.wikipedia.org/wiki/Robert_Krulwich",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  15
     }
 ]
