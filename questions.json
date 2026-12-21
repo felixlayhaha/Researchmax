@@ -9764,5 +9764,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  12
+    },
+    {
+        "id":  "k13-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "The excavated Bronze Age town of Akrotiri was buried by the eruption of which volcano?",
+        "options":  [
+                        "Thera (Santorini)",
+                        "Vesuvius",
+                        "Etna",
+                        "Krakatoa"
+                    ],
+        "answer":  0,
+        "explanation":  "Akrotiri, on the island of Thera, was buried under pumice and ash by the Minoan eruption.",
+        "source":  "https://en.wikipedia.org/wiki/Minoan_eruption",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "Radiocarbon dating of the Thera eruption points to a date about a century or more earlier than which traditional method\u0027s estimate?",
+        "options":  [
+                        "The archaeological pottery chronology tied to Egypt",
+                        "Ice core counting",
+                        "Written Greek records",
+                        "Dendrochronology of Greek oaks"
+                    ],
+        "answer":  0,
+        "explanation":  "Archaeologists traditionally dated it to about 1500 BCE through pottery links to Egypt; radiocarbon suggests around 1600 BCE or earlier.",
+        "source":  "https://en.wikipedia.org/wiki/Minoan_eruption",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which city was the leading town of the Hanseatic League?",
+        "options":  [
+                        "Hamburg",
+                        "Lübeck",
+                        "Bergen",
+                        "Cologne"
+                    ],
+        "answer":  1,
+        "explanation":  "Lübeck, on the Baltic, led the Hanse and hosted its last assembly in 1669.",
+        "source":  "https://en.wikipedia.org/wiki/Hanseatic_League",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What was the Hanseatic trading post in London called?",
+        "options":  [
+                        "The Staple",
+                        "The Steelyard",
+                        "The Bourse",
+                        "The Guildhall"
+                    ],
+        "answer":  1,
+        "explanation":  "The Steelyard was the Hanse\u0027s London Kontor, closed in the 1590s.",
+        "source":  "https://en.wikipedia.org/wiki/Hanseatic_League",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In what year did the Soviet blockade of West Berlin begin?",
+        "options":  [
+                        "1945",
+                        "1948",
+                        "1953",
+                        "1961"
+                    ],
+        "answer":  1,
+        "explanation":  "The blockade began on 24 June 1948 and was lifted on 12 May 1949.",
+        "source":  "https://en.wikipedia.org/wiki/Berlin_Blockade",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What did US pilot Gail Halvorsen drop to Berlin\u0027s children on small parachutes?",
+        "options":  [
+                        "Sweets",
+                        "Books",
+                        "Toys",
+                        "Soap"
+                    ],
+        "answer":  0,
+        "explanation":  "He dropped chewing gum and candy on handkerchief parachutes, earning the name Candy Bomber.",
+        "source":  "https://en.wikipedia.org/wiki/Gail_Halvorsen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Challenger Deep, the deepest known point in the ocean, lies in which trench?",
+        "options":  [
+                        "Puerto Rico Trench",
+                        "Java Trench",
+                        "Mariana Trench",
+                        "Tonga Trench"
+                    ],
+        "answer":  2,
+        "explanation":  "Challenger Deep is in the Mariana Trench in the western Pacific, nearly 11 kilometres deep.",
+        "source":  "https://en.wikipedia.org/wiki/Challenger_Deep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which two men first reached the bottom of Challenger Deep in 1960?",
+        "options":  [
+                        "Jacques Cousteau and Auguste Piccard",
+                        "Jacques Piccard and Don Walsh",
+                        "James Cameron and Victor Vescovo",
+                        "Robert Ballard and Don Walsh"
+                    ],
+        "answer":  1,
+        "explanation":  "Jacques Piccard and Don Walsh descended in the bathyscaphe Trieste on 23 January 1960.",
+        "source":  "https://en.wikipedia.org/wiki/Challenger_Deep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What are pulsars, as explained after Jocelyn Bell\u0027s discovery?",
+        "options":  [
+                        "Rapidly spinning neutron stars",
+                        "Distant galaxies",
+                        "Black hole jets only",
+                        "Alien radio beacons"
+                    ],
+        "answer":  0,
+        "explanation":  "Pulsars are rotating neutron stars that sweep beams of radio waves past the Earth like lighthouses.",
+        "source":  "https://en.wikipedia.org/wiki/Pulsar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Who shared the 1974 Nobel Prize in Physics for work linked to the discovery of pulsars, while Jocelyn Bell was not included?",
+        "options":  [
+                        "Antony Hewish and Martin Ryle",
+                        "Fred Hoyle and Martin Ryle",
+                        "Thomas Gold and Antony Hewish",
+                        "Stephen Hawking and Roger Penrose"
+                    ],
+        "answer":  0,
+        "explanation":  "Hewish and Ryle shared the prize; Bell Burnell, then his student, was excluded.",
+        "source":  "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which hormone, first used on a patient in Toronto in 1922, treats diabetes?",
+        "options":  [
+                        "Adrenaline",
+                        "Insulin",
+                        "Thyroxine",
+                        "Cortisol"
+                    ],
+        "answer":  1,
+        "explanation":  "Insulin extracts first treated Leonard Thompson in January 1922.",
+        "source":  "https://en.wikipedia.org/wiki/Insulin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Which member of the Toronto team developed the method that purified insulin enough for human use?",
+        "options":  [
+                        "James Collip",
+                        "Charles Best",
+                        "Alexander Fleming",
+                        "Howard Florey"
+                    ],
+        "answer":  0,
+        "explanation":  "The biochemist James Collip purified the extract in the winter of 1921 to 1922.",
+        "source":  "https://en.wikipedia.org/wiki/James_Collip",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Who typically leads a family group of elephants?",
+        "options":  [
+                        "The oldest male",
+                        "The matriarch",
+                        "The youngest female",
+                        "A rotating council of bulls"
+                    ],
+        "answer":  1,
+        "explanation":  "An older female, the matriarch, leads the group and carries knowledge of water and danger.",
+        "source":  "https://en.wikipedia.org/wiki/Elephant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "Elephants communicate over long distances using low rumbles that are below the range of human hearing. What is this called?",
+        "options":  [
+                        "Ultrasound",
+                        "Infrasound",
+                        "Echolocation",
+                        "Resonance"
+                    ],
+        "answer":  1,
+        "explanation":  "Infrasound can travel for kilometres through air and ground.",
+        "source":  "https://en.wikipedia.org/wiki/Elephant_cognition",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "The periodical cicada cycles of 13 and 17 years share what mathematical property?",
+        "options":  [
+                        "Both are prime numbers",
+                        "Both are perfect squares",
+                        "Both are even",
+                        "Both are multiples of 3"
+                    ],
+        "answer":  0,
+        "explanation":  "Both are primes, which may reduce overlap with predators and other broods.",
+        "source":  "https://en.wikipedia.org/wiki/Periodical_cicadas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "How often would 13-year and 17-year broods emerge in the same year?",
+        "options":  [
+                        "Every 30 years",
+                        "Every 221 years",
+                        "Every 100 years",
+                        "Every 34 years"
+                    ],
+        "answer":  1,
+        "explanation":  "13 times 17 equals 221, so the two cycles coincide only once every 221 years.",
+        "source":  "https://en.wikipedia.org/wiki/Periodical_cicadas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What were the two letters of the first message sent over the ARPANET in 1969?",
+        "options":  [
+                        "HI",
+                        "LO",
+                        "OK",
+                        "AB"
+                    ],
+        "answer":  1,
+        "explanation":  "The system crashed while Charley Kline was typing login, so only LO arrived.",
+        "source":  "https://en.wikipedia.org/wiki/ARPANET",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "Who sent the first email between computers on a network in 1971, choosing the @ sign?",
+        "options":  [
+                        "Ray Tomlinson",
+                        "Tim Berners-Lee",
+                        "Vint Cerf",
+                        "Robert Taylor"
+                    ],
+        "answer":  0,
+        "explanation":  "Ray Tomlinson of BBN used the at sign to separate user from machine.",
+        "source":  "https://en.wikipedia.org/wiki/Ray_Tomlinson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which bank founded by Muhammad Yunus pioneered microloans in Bangladesh?",
+        "options":  [
+                        "Grameen Bank",
+                        "Barclays",
+                        "Bank of Dhaka",
+                        "Standard Chartered"
+                    ],
+        "answer":  0,
+        "explanation":  "Grameen Bank and Yunus shared the 2006 Nobel Peace Prize.",
+        "source":  "https://en.wikipedia.org/wiki/Grameen_Bank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "Grameen\u0027s group lending model relied mainly on which feature instead of collateral?",
+        "options":  [
+                        "Peer pressure and mutual support in borrower groups",
+                        "Government guarantees",
+                        "Gold deposits",
+                        "Land titles"
+                    ],
+        "answer":  0,
+        "explanation":  "Borrowers formed groups that met weekly and supported each other\u0027s repayment.",
+        "source":  "https://en.wikipedia.org/wiki/Grameen_Bank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "The Peace of Westphalia in 1648 ended which war?",
+        "options":  [
+                        "The Hundred Years\u0027 War",
+                        "The Thirty Years\u0027 War",
+                        "The Seven Years\u0027 War",
+                        "The War of the Roses"
+                    ],
+        "answer":  1,
+        "explanation":  "The treaties of Münster and Osnabrück ended the Thirty Years\u0027 War in the Holy Roman Empire.",
+        "source":  "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "Historians who call the Westphalian system a myth argue that the treaties:",
+        "options":  [
+                        "Did not establish state sovereignty as a general principle",
+                        "Created the United Nations",
+                        "Abolished the Holy Roman Empire",
+                        "Banned all religious wars forever"
+                    ],
+        "answer":  0,
+        "explanation":  "The texts do not mention sovereignty as a principle, and the Empire lasted until 1806.",
+        "source":  "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which psychologist developed the theory of cognitive dissonance?",
+        "options":  [
+                        "Leon Festinger",
+                        "B. F. Skinner",
+                        "Carl Rogers",
+                        "Stanley Milgram"
+                    ],
+        "answer":  0,
+        "explanation":  "Festinger set out the theory in 1957.",
+        "source":  "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "k13-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "In the 1959 Festinger and Carlsmith experiment, which participants rated a boring task as more enjoyable?",
+        "options":  [
+                        "Those paid one dollar to say it was fun",
+                        "Those paid twenty dollars to say it was fun",
+                        "Those paid nothing",
+                        "Those who refused to lie"
+                    ],
+        "answer":  0,
+        "explanation":  "With little external reason for lying, they reduced dissonance by changing their own attitude.",
+        "source":  "https://en.wikipedia.org/wiki/Cognitive_dissonance",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed the 1958 film Vertigo?",
+        "options":  [
+                        "Orson Welles",
+                        "Alfred Hitchcock",
+                        "Billy Wilder",
+                        "Stanley Kubrick"
+                    ],
+        "answer":  1,
+        "explanation":  "Alfred Hitchcock directed Vertigo, starring James Stewart and Kim Novak.",
+        "source":  "https://en.wikipedia.org/wiki/Vertigo_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which film did Vertigo replace as number one in the 2012 Sight and Sound critics\u0027 poll?",
+        "options":  [
+                        "Citizen Kane",
+                        "Casablanca",
+                        "The Godfather",
+                        "2001: A Space Odyssey"
+                    ],
+        "answer":  0,
+        "explanation":  "Citizen Kane had topped the poll for fifty years.",
+        "source":  "https://en.wikipedia.org/wiki/Vertigo_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which instrument plays the entire score of The Third Man?",
+        "options":  [
+                        "Zither",
+                        "Violin",
+                        "Accordion",
+                        "Piano"
+                    ],
+        "answer":  0,
+        "explanation":  "Anton Karas played the zither score.",
+        "source":  "https://en.wikipedia.org/wiki/The_Third_Man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who plays Harry Lime in The Third Man?",
+        "options":  [
+                        "Joseph Cotten",
+                        "Trevor Howard",
+                        "Orson Welles",
+                        "Carol Reed"
+                    ],
+        "answer":  2,
+        "explanation":  "Orson Welles plays Harry Lime, appearing late in the film.",
+        "source":  "https://en.wikipedia.org/wiki/The_Third_Man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Akira Kurosawa\u0027s Ikiru was partly inspired by which Tolstoy work?",
+        "options":  [
+                        "The Death of Ivan Ilyich",
+                        "War and Peace",
+                        "Anna Karenina",
+                        "Resurrection"
+                    ],
+        "answer":  0,
+        "explanation":  "The 1886 novella The Death of Ivan Ilyich inspired the story of a dying official.",
+        "source":  "https://en.wikipedia.org/wiki/Ikiru",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  3,
+        "question":  "In Ikiru, what does Watanabe fight to have built?",
+        "options":  [
+                        "A children\u0027s park",
+                        "A hospital",
+                        "A school",
+                        "A railway station"
+                    ],
+        "answer":  0,
+        "explanation":  "He pushes city hall to build a children\u0027s playground, where he dies on a swing.",
+        "source":  "https://en.wikipedia.org/wiki/Ikiru",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "The film Masaan is set mainly in which Indian city on the Ganges?",
+        "options":  [
+                        "Varanasi",
+                        "Delhi",
+                        "Kolkata",
+                        "Patna"
+                    ],
+        "answer":  0,
+        "explanation":  "Masaan follows two stories in Varanasi, where Hindus cremate their dead.",
+        "source":  "https://en.wikipedia.org/wiki/Masaan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "Masaan premiered at which festival, winning the FIPRESCI critics\u0027 prize in its Un Certain Regard section?",
+        "options":  [
+                        "Cannes",
+                        "Venice",
+                        "Berlin",
+                        "Toronto"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered at Cannes in 2015 and won two prizes.",
+        "source":  "https://en.wikipedia.org/wiki/Masaan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed and starred in the Lebanese film Caramel?",
+        "options":  [
+                        "Nadine Labaki",
+                        "Hany Abu-Assad",
+                        "Asghar Farhadi",
+                        "Elia Suleiman"
+                    ],
+        "answer":  0,
+        "explanation":  "Caramel is Nadine Labaki\u0027s 2007 debut feature.",
+        "source":  "https://en.wikipedia.org/wiki/Caramel_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Where is most of Caramel set?",
+        "options":  [
+                        "A beauty salon in Beirut",
+                        "A cafe in Cairo",
+                        "A bakery in Tunis",
+                        "A hotel in Damascus"
+                    ],
+        "answer":  0,
+        "explanation":  "Five women meet around a Beirut beauty salon.",
+        "source":  "https://en.wikipedia.org/wiki/Caramel_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "The Secret in Their Eyes won the Oscar for best foreign language film for which country?",
+        "options":  [
+                        "Argentina",
+                        "Spain",
+                        "Mexico",
+                        "Chile"
+                    ],
+        "answer":  0,
+        "explanation":  "It was Argentina\u0027s second win in the category.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  3,
+        "question":  "Which film was widely tipped as the favourite that The Secret in Their Eyes beat for the 2010 Oscar?",
+        "options":  [
+                        "The White Ribbon",
+                        "A Prophet",
+                        "Ajami",
+                        "Il Divo"
+                    ],
+        "answer":  0,
+        "explanation":  "Michael Haneke\u0027s The White Ribbon was thought to be the front-runner.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_in_Their_Eyes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the Doctor\u0027s time-travelling ship called?",
+        "options":  [
+                        "The TARDIS",
+                        "The Enterprise",
+                        "The Millennium Falcon",
+                        "The Nautilus"
+                    ],
+        "answer":  0,
+        "explanation":  "The TARDIS looks like a police box outside and is bigger inside.",
+        "source":  "https://en.wikipedia.org/wiki/TARDIS",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which year did Doctor Who first air on the BBC?",
+        "options":  [
+                        "1963",
+                        "1971",
+                        "1979",
+                        "1985"
+                    ],
+        "answer":  0,
+        "explanation":  "The first episode aired in November 1963, with William Hartnell as the Doctor.",
+        "source":  "https://en.wikipedia.org/wiki/Doctor_Who",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-015",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Waltz with Bashir is about which war?",
+        "options":  [
+                        "The 1982 Lebanon War",
+                        "The Six-Day War",
+                        "The Gulf War",
+                        "The Yom Kippur War"
+                    ],
+        "answer":  0,
+        "explanation":  "Ari Folman explores his lost memories of the 1982 Lebanon War.",
+        "source":  "https://en.wikipedia.org/wiki/Waltz_with_Bashir",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-016",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Waltz with Bashir won the Golden Globe in which category?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Animated Film",
+                        "Best Documentary",
+                        "Best Director"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Golden Globe for best foreign language film and was Oscar-nominated.",
+        "source":  "https://en.wikipedia.org/wiki/Waltz_with_Bashir",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What is the signature tool in Half-Life 2 that lets you pick up and throw objects?",
+        "options":  [
+                        "The gravity gun",
+                        "The portal gun",
+                        "The grappling hook",
+                        "The crowbar"
+                    ],
+        "answer":  0,
+        "explanation":  "The gravity gun is the game\u0027s physics tool.",
+        "source":  "https://en.wikipedia.org/wiki/Half-Life_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which Valve platform did Half-Life 2 require players to install at launch?",
+        "options":  [
+                        "Steam",
+                        "Origin",
+                        "Battle.net",
+                        "Epic Games Store"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first major game to require Steam.",
+        "source":  "https://en.wikipedia.org/wiki/Half-Life_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Under what pen name was Jane Eyre first published?",
+        "options":  [
+                        "Currer Bell",
+                        "George Eliot",
+                        "Acton Bell",
+                        "Ellis Bell"
+                    ],
+        "answer":  0,
+        "explanation":  "Charlotte Brontë published it as Currer Bell in 1847.",
+        "source":  "https://en.wikipedia.org/wiki/Jane_Eyre",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Which 1966 novel tells the story of Rochester\u0027s first wife from her point of view?",
+        "options":  [
+                        "Wide Sargasso Sea",
+                        "Rebecca",
+                        "The Wife in the Attic",
+                        "Villette"
+                    ],
+        "answer":  0,
+        "explanation":  "Jean Rhys\u0027s Wide Sargasso Sea reimagines Bertha Mason\u0027s story.",
+        "source":  "https://en.wikipedia.org/wiki/Wide_Sargasso_Sea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-021",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Season of Migration to the North was written by an author from which country?",
+        "options":  [
+                        "Sudan",
+                        "Egypt",
+                        "Lebanon",
+                        "Nigeria"
+                    ],
+        "answer":  0,
+        "explanation":  "Tayeb Salih was Sudanese; the novel was first published in 1966.",
+        "source":  "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-022",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  3,
+        "question":  "Season of Migration to the North reverses the journey in which Conrad novel?",
+        "options":  [
+                        "Heart of Darkness",
+                        "Lord Jim",
+                        "Nostromo",
+                        "The Secret Agent"
+                    ],
+        "answer":  0,
+        "explanation":  "Instead of a European going to Africa, an African goes to Europe.",
+        "source":  "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Whose 1973 album features a prism splitting light on its cover?",
+        "options":  [
+                        "Pink Floyd",
+                        "Led Zeppelin",
+                        "The Rolling Stones",
+                        "Queen"
+                    ],
+        "answer":  0,
+        "explanation":  "The Dark Side of the Moon, with a cover designed by Hipgnosis.",
+        "source":  "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
+    },
+    {
+        "id":  "e13-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  3,
+        "question":  "The Dark Side of the Moon was recorded at which London studio?",
+        "options":  [
+                        "Abbey Road Studios",
+                        "Olympic Studios",
+                        "Trident Studios",
+                        "Sun Studios"
+                    ],
+        "answer":  0,
+        "explanation":  "It was recorded at Abbey Road with the engineer Alan Parsons.",
+        "source":  "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  13
     }
 ]

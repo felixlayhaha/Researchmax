@@ -1903,5 +1903,185 @@
         "start":  "Start with the pilot, and give it at least four episodes.",
         "together":  "Choose a favourite character, and argue about whether they are a villain.",
         "ask":  "Do you think people can really change?"
+    },
+    {
+        "id":  "ent-pick-124",
+        "theme":  "e1",
+        "title":  "Vertigo",
+        "hook":  "A retired detective is hired to follow a woman, and falls into an obsession that ends in a vertiginous twist.",
+        "medium":  "Film · USA · 1958",
+        "body":  [
+                     "Alfred Hitchcock\u0027s Vertigo stars James Stewart as Scottie, a San Francisco detective who has retired because of a fear of heights, and Kim Novak as the mysterious woman he is asked to follow. It was not a great success when it came out, and for years it was seen as a lesser Hitchcock. Then its reputation climbed, and in the Sight and Sound critics\u0027 poll of 2012 it replaced Citizen Kane as the greatest film ever made, a position it had held for fifty years.",
+                     "What makes it special is how it feels. The camera movements, the colours of San Francisco, the swirling spirals of the title sequence and the dreamlike pace all put you inside Scottie\u0027s obsession. The film has a famous visual trick, a camera effect that makes the background seem to stretch while the subject stays still, which conveys the sensation of vertigo itself.",
+                     "It is also a bleak and strange love story, about how we try to remake people into the image we want. It is better to know little about the plot beforehand, because the middle of the film changes everything, and a second viewing is a different experience."
+                 ],
+        "start":  "Watch it in the evening, with the lights low, and without looking up the plot.",
+        "together":  "Afterwards, discuss when you first realised what was going on, and whether you felt sympathy for Scottie.",
+        "ask":  "Is it possible to love someone without wanting to change them?"
+    },
+    {
+        "id":  "ent-pick-125",
+        "theme":  "e2",
+        "title":  "The Third Man",
+        "hook":  "An American writer arrives in postwar Vienna to find that his friend has died, and nothing about the story adds up.",
+        "medium":  "Film · UK · 1949",
+        "body":  [
+                     "Carol Reed\u0027s The Third Man, written by Graham Greene, is set in Vienna just after the Second World War, when the city was divided into four zones run by the Americans, British, French and Soviets. Joseph Cotten plays Holly Martins, a pulp writer who comes to see his old friend Harry Lime, only to learn that Harry has just died in a street accident. Martins begins to ask questions, and the answers do not fit.",
+                     "The film is famous for its look: tilted camera angles, deep shadows, wet cobblestones and the ruined city, which is a character in itself. The score, played entirely on the zither by Anton Karas, whom Reed heard in a Vienna wine tavern, is unlike anything else in cinema, and the theme became a hit in its own right. It won the top prize at the Cannes festival of 1949.",
+                     "Orson Welles appears late, as Harry Lime, in one of the great entrances in film, and gets a short speech about cuckoo clocks that he is said to have written himself. The story is a thriller, but it is also about friendship, loyalty and the moral grey areas of the postwar world."
+                 ],
+        "start":  "Find a version with subtitles on, as some of the German dialogue is deliberately not translated.",
+        "together":  "Talk about what you would do if you discovered that a friend had done something terrible.",
+        "ask":  "How far would you go to protect a friend whose actions you cannot defend?"
+    },
+    {
+        "id":  "ent-pick-126",
+        "theme":  "e3",
+        "title":  "Ikiru",
+        "hook":  "A tired bureaucrat learns he has only months to live, and finally decides to do something that matters.",
+        "medium":  "Film · Japan · 1952",
+        "body":  [
+                     "Akira Kurosawa is best known for his samurai epics, but Ikiru, which means to live, is a quiet story set in an ordinary Tokyo city office. Takashi Shimura plays Kanji Watanabe, a middle-aged official who has spent thirty years stamping documents and passing requests from one desk to another. When he learns that he has stomach cancer, he is lost, and tries first to find meaning in drink and nightlife, then in a friendship with a lively young colleague.",
+                     "The film was inspired in part by Leo Tolstoy\u0027s novella The Death of Ivan Ilyich, and it makes a bold choice in its structure, as the main character dies about two thirds of the way through, and the rest of the film is about how people remember him. What he does with his last months, which involves a muddy plot of land and a children\u0027s playground, is simple and moving.",
+                     "The scene in which Watanabe sits on a swing in the snow, singing an old love song, is among the best known in Japanese cinema. The film is about work, bureaucracy and regret, but it is not depressing: it is ultimately about what we do with the time we have."
+                 ],
+        "start":  "It is two and a half hours long, so settle in; the pace is gentle, and it rewards patience.",
+        "together":  "After watching, each of you can name one small thing you have been putting off, and agree to do it this week.",
+        "ask":  "What would you do differently if you knew you had only a year?"
+    },
+    {
+        "id":  "ent-pick-127",
+        "theme":  "e4",
+        "title":  "Masaan",
+        "hook":  "Two stories in the holy city of Varanasi, one about shame and one about love, flow together beside the Ganges.",
+        "medium":  "Film · India · 2015",
+        "body":  [
+                     "Masaan, directed by Neeraj Ghaywan in his first feature, is set in Varanasi, the ancient city on the banks of the Ganges where Hindus come to cremate their dead. There are two main stories. In one, a young woman, played by Richa Chadha, is caught up in a scandal after a police raid on a hotel room, and she and her father must deal with a corrupt policeman. In the other, a young man from a family of cremation workers, played by Vicky Kaushal in his first film role, falls in love with a girl from a higher caste.",
+                     "The film premiered in the Un Certain Regard section at the Cannes festival in 2015, where it won the critics\u0027 prize, and a prize for promising directors. It was praised for its sensitivity, and its willingness to show the pressures on young people in small-town India, from caste to the judgment of neighbours, without melodrama.",
+                     "The Ganges and the burning ghats are present throughout, and the film uses them quietly, as a reminder of endings and new beginnings. The music, including songs with poems by the writer Varun Grover, is often mentioned by viewers as one of the highlights."
+                 ],
+        "start":  "Watch with the Hindi audio and English subtitles.",
+        "together":  "Talk about how the two storylines connect, and which character you felt closest to.",
+        "ask":  "How much do the expectations of other people shape the lives we choose?"
+    },
+    {
+        "id":  "ent-pick-128",
+        "theme":  "e5",
+        "title":  "Caramel",
+        "hook":  "Five women meet in a Beirut beauty salon, share secrets, and try to find their own paths.",
+        "medium":  "Film · Lebanon · 2007",
+        "body":  [
+                     "Caramel, called Sukkar Banat in Arabic, is the first film by Nadine Labaki, who also stars in it. It is set in a small beauty salon in Beirut, where the women who work and visit exchange gossip and confidences. Layale, who runs the salon, is having an affair with a married man. Nisrine is worried about her wedding night, because she is not a virgin. Rima is attracted to a woman. Jamale is afraid of growing old, and an older seamstress cares for her sister.",
+                     "The title refers to the sugar-based wax used for hair removal, which the women make in the salon, and which is a symbol of the sweet and sticky nature of life. The film was shown at the Cannes festival in 2007, in the Directors\u0027 Fortnight section, and became a hit, and was Lebanon\u0027s entry for the Oscar for best foreign language film.",
+                     "What is special is its warmth. The film shows women in Lebanon as funny, brave and stubborn, and the city as a place of daily life rather than a news story. Labaki went on to make Where Do We Go Now? and Capernaum, which won a prize at Cannes in 2018."
+                 ],
+        "start":  "It is a light but touching film, a good choice for a relaxed evening.",
+        "together":  "Talk about which of the five stories made you laugh and which made you sad.",
+        "ask":  "Who are the people you tell your secrets to, and why them?"
+    },
+    {
+        "id":  "ent-pick-129",
+        "theme":  "e6",
+        "title":  "The Secret in Their Eyes",
+        "hook":  "A retired court investigator returns to a murder case from 25 years ago that he cannot forget.",
+        "medium":  "Film · Argentina · 2009",
+        "body":  [
+                     "In El secreto de sus ojos, directed by Juan José Campanella, Ricardo Darín plays Benjamín Espósito, a retired criminal court employee who decides to write a novel about a brutal murder that he investigated in the 1970s. As he goes back through the case, with the help of his former boss, played by Soledad Villamil, whom he has loved for decades without saying so, he discovers that the past is not as closed as he thought.",
+                     "The film is based on a novel by Eduardo Sacheri, and it is both a thriller and a love story. It is set against the background of Argentina in the 1970s, when the country was moving into a period of political violence and military dictatorship, and the characters feel the pressure of the times. A long take in a football stadium, which seems to be filmed in one shot, is one of the most talked about scenes.",
+                     "It won the Academy Award for best foreign language film in 2010, beating the favourite, Michael Haneke\u0027s The White Ribbon. It was the second Argentine film to win the prize."
+                 ],
+        "start":  "Watch it with subtitles, and try to keep track of the names in the first half hour.",
+        "together":  "Afterwards, discuss the ending, and whether justice was done.",
+        "ask":  "Is it better to forgive an old wrong or to put it right?"
+    },
+    {
+        "id":  "ent-pick-130",
+        "theme":  "e9",
+        "title":  "Doctor Who",
+        "hook":  "A time-travelling alien in a blue police box has been saving the universe on British television since 1963.",
+        "medium":  "TV series · UK · 1963 to present",
+        "body":  [
+                     "Doctor Who began on the BBC in November 1963, the day after President Kennedy was assassinated, as a children\u0027s educational programme about a mysterious old man who travels through time and space in a ship called the TARDIS, which looks like a police telephone box from the outside and is much bigger on the inside. The Doctor, who comes from the planet Gallifrey, is a Time Lord. When he is badly hurt, he can regenerate, taking on a new face and personality, an idea first used in 1966 when the original actor, William Hartnell, became too ill to continue.",
+                     "That clever device allowed the show to continue with many actors in the lead role, and made it the longest-running science fiction series in the world, according to Guinness World Records. The first run lasted until 1989. It was revived in 2005 under the writer Russell T Davies, with Christopher Eccleston as the Doctor, and has continued, with more regenerations and new companions, ever since. It also gave us the Daleks, the Cybermen and many other memorable monsters.",
+                     "A good place to start is the revival from 2005, which was designed for new viewers. The show can be silly, scary and moving by turns, and it has a wonderful belief in curiosity, kindness and the power of a good idea."
+                 ],
+        "start":  "Start with the first episode of the 2005 series, called Rose, and see how you feel after three or four episodes.",
+        "together":  "Pick a place and a time in history where you would like the TARDIS to take you.",
+        "ask":  "If you could visit any moment in the past, where would you go and what would you do?"
+    },
+    {
+        "id":  "ent-pick-131",
+        "theme":  "e11",
+        "title":  "Waltz with Bashir",
+        "hook":  "A filmmaker tries to recover his lost memories of the 1982 Lebanon War, in an animated documentary.",
+        "medium":  "Animated documentary · Israel · 2008",
+        "body":  [
+                     "Ari Folman served as a young soldier in the Israeli army during the 1982 war in Lebanon. Decades later, he realised that he had almost no memories of it, apart from a recurring dream. In Waltz with Bashir, he interviews old comrades and friends, trying to rebuild what happened, and especially his role during the massacre at the Sabra and Shatila refugee camps in Beirut, in which Lebanese Christian militiamen killed many Palestinian and Lebanese civilians, while Israeli forces were nearby.",
+                     "The whole film is animated, in a striking style based on illustrations, with flat, painted colours and a dreamlike feel. This allows it to show memories, hallucinations and dreams in a way that live action could not, and the unexpected final scene brings in real footage. It is a film about how memory works, and how we protect ourselves from things that are too painful to remember.",
+                     "It won the Golden Globe for best foreign language film, and was nominated for the Oscar in the same category, though it did not win. It was widely discussed, including in the Arab world, and it is one of the most distinctive war films of its era."
+                 ],
+        "start":  "It is intense and disturbing in places, so choose a time when you are able to talk afterwards.",
+        "together":  "Discuss why animation might be the right way to show a memory.",
+        "ask":  "How reliable are your own memories of the worst days of your life?"
+    },
+    {
+        "id":  "ent-pick-132",
+        "theme":  "e12",
+        "title":  "Half-Life 2",
+        "hook":  "You are a silent physicist in a city under alien occupation, armed with a crowbar and a gun that picks up objects.",
+        "medium":  "Video game · USA · 2004",
+        "body":  [
+                     "Half-Life 2, made by Valve and released in November 2004, is a first-person shooter that is as much about storytelling and physics as shooting. You play Gordon Freeman, a scientist who wakes up in City 17, an Eastern European-looking city controlled by an alien empire called the Combine, and by its human administrator, Dr Breen. With the help of a resistance that includes the brave Alyx Vance, you fight your way across the country.",
+                     "The game was built on a new engine, called Source, which allowed objects to behave realistically, and the central tool is the gravity gun, which lets you pick up and throw almost anything. Puzzles and battles are built around this, and it became one of the best-known tools in gaming. The characters\u0027 faces were also much more expressive than was usual, which made Alyx one of the most beloved characters in video games.",
+                     "It was a critical triumph, and won many game of the year awards. It was also the first major game to require the Steam platform to be installed, which caused some complaints at the time, but Steam went on to dominate PC gaming."
+                 ],
+        "start":  "It is an old game, but it runs on most computers, and is easy to find on Steam, often at a low price.",
+        "together":  "Take turns at the controls, and the person who is not playing can suggest solutions to the puzzles.",
+        "ask":  "What makes a game feel like a place you have really been to?"
+    },
+    {
+        "id":  "ent-pick-133",
+        "theme":  "e15",
+        "title":  "Jane Eyre",
+        "hook":  "An orphan girl becomes a governess, falls in love with her mysterious employer, and discovers a secret in the attic.",
+        "medium":  "Novel · UK · 1847",
+        "body":  [
+                     "Jane Eyre was published in 1847 by Charlotte Brontë under the male pen name Currer Bell, and it was an immediate bestseller. It tells the story of Jane, an orphan who is mistreated by her aunt, sent to a harsh charity school called Lowood, and then becomes a governess at Thornfield Hall, where she meets the brooding Mr Rochester. The story is told by Jane herself in a direct and honest voice, which was something new for a heroine of the period.",
+                     "It is a love story, with a gothic atmosphere of mysterious laughter at night, a fire, and a wedding that does not go as planned. But it is also a story about independence. Jane insists on being treated as an equal, and refuses to be a mistress, even when she loves. Her speech to Rochester about her feelings and equality is one of the great moments in Victorian fiction.",
+                     "The novel has been adapted many times, and it inspired a response, the novel Wide Sargasso Sea by Jean Rhys, published in 1966, which tells the story of Rochester\u0027s first wife from her point of view. The famous line, Reader, I married him, is still quoted today."
+                 ],
+        "start":  "Many free editions are available online, and it reads quickly, in short chapters.",
+        "together":  "Read it aloud, a chapter at a time, and discuss at the end of each one.",
+        "ask":  "What does it mean to be someone\u0027s equal in a relationship?"
+    },
+    {
+        "id":  "ent-pick-134",
+        "theme":  "e16",
+        "title":  "Season of Migration to the North",
+        "hook":  "A Sudanese man returns from studying in England to his village and meets a stranger with a secret past in Europe.",
+        "medium":  "Novel · Sudan · 1966",
+        "body":  [
+                     "Tayeb Salih\u0027s short novel, first published in Arabic in 1966, is one of the most important novels in modern Arabic literature. The narrator, who has studied in England, returns to his village on the Nile in Sudan and meets a stranger, Mustafa Sa\u0027eed, who has also been in Europe. Mustafa slowly reveals his story, of coming to London as a brilliant young man in the 1920s, becoming a lecturer and charming and hurting a series of Englishwomen.",
+                     "The book is about the aftermath of colonialism, about what it does to people who are caught between two worlds, and about how the relationship between East and West can turn into a battle of desire and revenge. It reverses the story of Joseph Conrad\u0027s Heart of Darkness, in which a European travels into Africa, as an African travels to Europe.",
+                     "The novel was banned in Sudan for a period because of its sexual content, and today it is widely read. It is brief and poetic, and it has been translated into more than thirty languages. It often appears on lists of the best Arabic novels of the twentieth century."
+                 ],
+        "start":  "It is about 150 pages, so you can read it in a couple of evenings.",
+        "together":  "Discuss whether the narrator is a reliable guide to Mustafa\u0027s story.",
+        "ask":  "Can a person truly belong to two cultures at once?"
+    },
+    {
+        "id":  "ent-pick-135",
+        "theme":  "e18",
+        "title":  "The Dark Side of the Moon",
+        "hook":  "An album about madness, time and money that stayed on the American charts for longer than almost any other.",
+        "medium":  "Album · UK · 1973",
+        "body":  [
+                     "Pink Floyd\u0027s The Dark Side of the Moon was released in March 1973, and it is a concept album, with songs that flow into one another, about the pressures of modern life: time, money, conflict and mental illness. It was recorded at Abbey Road Studios in London, with the engineer Alan Parsons, and it used cutting-edge studio techniques, such as tape loops of cash registers and clocks, and early synthesisers, to open the song Money, which is in an unusual seven-beat rhythm.",
+                     "The album\u0027s cover, designed by Storm Thorgerson and his Hipgnosis studio, shows a prism that splits white light into a rainbow, and is among the most recognised in music. Inside, the music moves from heartbeats and ticking clocks to the soaring vocals of The Great Gig in the Sky and the quiet close of Eclipse.",
+                     "Its commercial success was extraordinary. It went to number one in the United States, and then stayed on the Billboard 200 chart for 741 consecutive weeks, until 1988. Its total of weeks on the chart is far higher than any other album, and it has sold more than forty million copies worldwide."
+                 ],
+        "start":  "It is meant to be heard from beginning to end, so put on headphones or sit in a quiet room.",
+        "together":  "Play it with no phones, and talk about which track you liked best.",
+        "ask":  "Which of the album\u0027s themes, time, money or madness, feels closest to your own life right now?"
     }
 ]
