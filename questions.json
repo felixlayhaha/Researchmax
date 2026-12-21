@@ -14324,5 +14324,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  17
+    },
+    {
+        "id":  "k18-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "How many letters did the Phoenician alphabet have?",
+        "options":  [
+                        "12",
+                        "22",
+                        "26",
+                        "32"
+                    ],
+        "answer":  1,
+        "explanation":  "It had twenty-two letters, all consonants, written right to left.",
+        "source":  "https://www.worldhistory.org/article/17/the-phoenician-alphabet--language/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What did the Greeks do with Phoenician letters for sounds that Greek did not use?",
+        "options":  [
+                        "Dropped them",
+                        "Used them to write vowels",
+                        "Turned them into numbers",
+                        "Made them silent"
+                    ],
+        "answer":  1,
+        "explanation":  "The Greeks reassigned those letters to vowels, for example aleph became alpha.",
+        "source":  "https://www.worldhistory.org/alphabet/.md",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which city\u0027s siege did Joan of Arc help to lift in 1429?",
+        "options":  [
+                        "Paris",
+                        "Orléans",
+                        "Calais",
+                        "Rouen"
+                    ],
+        "answer":  1,
+        "explanation":  "The siege of Orléans was lifted in May 1429.",
+        "source":  "https://www.history.com/topics/middle-ages/siege-of-orleans",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which city was Joan of Arc tried and burned in 1431?",
+        "options":  [
+                        "Reims",
+                        "Chinon",
+                        "Compiègne",
+                        "Rouen"
+                    ],
+        "answer":  3,
+        "explanation":  "She was tried at Rouen and burned there on 30 May 1431.",
+        "source":  "https://www.history.com/articles/saint-joan-of-arc",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which British lawyer drew the borders for the Partition of India in 1947?",
+        "options":  [
+                        "Cyril Radcliffe",
+                        "Lord Mountbatten",
+                        "Clement Attlee",
+                        "Stafford Cripps"
+                    ],
+        "answer":  0,
+        "explanation":  "Sir Cyril Radcliffe had about five weeks to draw the boundary lines.",
+        "source":  "https://www.Wikipedia.org/wiki/Radcliffe_line",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which two provinces were divided by the Radcliffe Line?",
+        "options":  [
+                        "Sindh and Gujarat",
+                        "Punjab and Bengal",
+                        "Kashmir and Assam",
+                        "Bihar and Bombay"
+                    ],
+        "answer":  1,
+        "explanation":  "Punjab and Bengal were split between India and Pakistan.",
+        "source":  "https://www.aljazeera.com/news/2017/8/17/how-were-the-india-pakistan-partition-borders-drawn",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "The Afar triple junction joins the East African Rift with which two seas?",
+        "options":  [
+                        "Red Sea and Gulf of Aden",
+                        "Black Sea and Caspian",
+                        "Arabian Sea and Bay of Bengal",
+                        "Mediterranean and Red Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "The Red Sea and Gulf of Aden form the other two arms.",
+        "source":  "https://www.Wikipedia.com/wiki/Afar_Triple_Junction",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which Tanzanian gorge in the rift region is a key site for human evolution?",
+        "options":  [
+                        "Olduvai Gorge",
+                        "Victoria Falls",
+                        "Ngorongoro Pass",
+                        "Serengeti Gorge"
+                    ],
+        "answer":  0,
+        "explanation":  "Olduvai Gorge was studied by the Leakey family.",
+        "source":  "https://education.nationalgeographic.org/resource/rift-valley/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which two researchers discovered the cosmic microwave background in 1964?",
+        "options":  [
+                        "Hubble and Humason",
+                        "Penzias and Wilson",
+                        "Hawking and Penrose",
+                        "Bell and Hewish"
+                    ],
+        "answer":  1,
+        "explanation":  "Arno Penzias and Robert Wilson at Bell Labs shared the 1978 Nobel Prize.",
+        "source":  "https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  3,
+        "question":  "About what temperature is the cosmic microwave background today?",
+        "options":  [
+                        "2.7 kelvin",
+                        "27 kelvin",
+                        "270 kelvin",
+                        "0.27 kelvin"
+                    ],
+        "answer":  0,
+        "explanation":  "The cosmic microwave background is about 2.7 kelvin.",
+        "source":  "https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Edward Jenner\u0027s first vaccine used material from which disease?",
+        "options":  [
+                        "Chickenpox",
+                        "Cowpox",
+                        "Measles",
+                        "Plague"
+                    ],
+        "answer":  1,
+        "explanation":  "Cowpox material gave protection against smallpox.",
+        "source":  "https://www.nlm.nih.gov/exhibition/smallpox/sp_vaccination.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "From which Latin word does the term vaccine derive?",
+        "options":  [
+                        "Vacca, meaning cow",
+                        "Vacuum, meaning empty",
+                        "Vita, meaning life",
+                        "Venenum, meaning poison"
+                    ],
+        "answer":  0,
+        "explanation":  "Vaccine comes from vacca, the Latin word for cow.",
+        "source":  "https://www.ebsco.com/research-starters/history/jenner-develops-smallpox-vaccination",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which whales are famous for singing long, structured songs?",
+        "options":  [
+                        "Blue whales",
+                        "Humpback whales",
+                        "Sperm whales",
+                        "Orcas"
+                    ],
+        "answer":  1,
+        "explanation":  "Male humpback whales sing songs with phrases and themes.",
+        "source":  "https://www.nationalgeographic.com/animals/article/humpback-songs-archival-save-the-whales-ceti-roger-payne",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "In what year did the journal Science publish Payne and McVay\u0027s analysis of humpback whale songs?",
+        "options":  [
+                        "1951",
+                        "1961",
+                        "1971",
+                        "1981"
+                    ],
+        "answer":  2,
+        "explanation":  "Their paper Songs of Humpback Whales appeared in Science in 1971.",
+        "source":  "https://EN.wikipedia.com/wiki/Songs_of_the_Humpback_Whale_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What did Cantor\u0027s diagonal argument show about the real numbers?",
+        "options":  [
+                        "They are uncountable",
+                        "They are finite",
+                        "They are all rational",
+                        "They are countable"
+                    ],
+        "answer":  0,
+        "explanation":  "No list can contain all the real numbers between zero and one.",
+        "source":  "https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which mathematician strongly opposed Cantor\u0027s ideas?",
+        "options":  [
+                        "David Hilbert",
+                        "Leopold Kronecker",
+                        "Kurt Gödel",
+                        "Bertrand Russell"
+                    ],
+        "answer":  1,
+        "explanation":  "Leopold Kronecker was a leading opponent, while Hilbert defended Cantor.",
+        "source":  "https://Www.Wikipedia.org/wiki/Cantorian",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which 1977 system, named for its inventors\u0027 initials, is a public-key cryptosystem?",
+        "options":  [
+                        "AES",
+                        "RSA",
+                        "DES",
+                        "SHA"
+                    ],
+        "answer":  1,
+        "explanation":  "RSA stands for Rivest, Shamir and Adleman.",
+        "source":  "https://www.schneier.com/essays/archives/1998/04/the_secret_story_of.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "Which British agency later said its staff had invented public-key cryptography earlier?",
+        "options":  [
+                        "MI5",
+                        "GCHQ",
+                        "Bletchley Trust",
+                        "The Met Office"
+                    ],
+        "answer":  1,
+        "explanation":  "GCHQ announced in 1997 that Ellis, Cocks and Williamson had found the ideas earlier.",
+        "source":  "https://www.schneier.com/essays/archives/1998/04/the_secret_story_of.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "In which US state was the 1944 Bretton Woods conference held?",
+        "options":  [
+                        "New York",
+                        "New Hampshire",
+                        "Massachusetts",
+                        "Virginia"
+                    ],
+        "answer":  1,
+        "explanation":  "It met at the Mount Washington Hotel in New Hampshire.",
+        "source":  "https://www.imf.org/en/blogs/articles/2021/08/16/from-the-history-books-the-rethinking-of-the-international-monetary-system",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "In 1971, which president suspended the dollar\u0027s convertibility to gold?",
+        "options":  [
+                        "Lyndon Johnson",
+                        "Gerald Ford",
+                        "Richard Nixon",
+                        "Jimmy Carter"
+                    ],
+        "answer":  2,
+        "explanation":  "Nixon announced it on 15 August 1971.",
+        "source":  "https://cepr.org/article/operation-and-demise-bretton-woods",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-021",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Who is credited with the first systematic account of utilitarianism?",
+        "options":  [
+                        "Immanuel Kant",
+                        "Jeremy Bentham",
+                        "Aristotle",
+                        "Friedrich Nietzsche"
+                    ],
+        "answer":  1,
+        "explanation":  "Jeremy Bentham, later developed by John Stuart Mill.",
+        "source":  "https://plato.stanford.edu/archives/Win2023/entries/utilitarianism-history/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-022",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What distinction did Mill add to Bentham\u0027s utilitarianism?",
+        "options":  [
+                        "Between rich and poor",
+                        "Between higher and lower pleasures",
+                        "Between nations",
+                        "Between acts and omissions"
+                    ],
+        "answer":  1,
+        "explanation":  "Mill held that pleasures differ in quality as well as quantity.",
+        "source":  "https://iep.utm.edu/history-of-utilitarianism/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-023",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is the name of the war fought in the Mahabharata?",
+        "options":  [
+                        "Kurukshetra",
+                        "Lanka",
+                        "Panipat",
+                        "Ayodhya"
+                    ],
+        "answer":  0,
+        "explanation":  "The Kurukshetra War is fought between the Pandavas and the Kauravas.",
+        "source":  "https://www.wikiwand.com/en/Mahabharata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "k18-024",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which section of the Mahabharata records Krishna\u0027s teaching to Arjuna?",
+        "options":  [
+                        "The Upanishads",
+                        "The Bhagavad Gita",
+                        "The Vedas",
+                        "The Puranas"
+                    ],
+        "answer":  1,
+        "explanation":  "The Bhagavad Gita is set just before the battle.",
+        "source":  "https://ebsco.com/research-starters/literature-and-writing/mahabharata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Blade Runner?",
+        "options":  [
+                        "James Cameron",
+                        "Ridley Scott",
+                        "Steven Spielberg",
+                        "George Lucas"
+                    ],
+        "answer":  1,
+        "explanation":  "Ridley Scott directed the 1982 film.",
+        "source":  "https://Wikipedia.com/wiki/Blade_Runner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which Philip K. Dick novel is Blade Runner based on?",
+        "options":  [
+                        "Ubik",
+                        "Do Androids Dream of Electric Sheep?",
+                        "A Scanner Darkly",
+                        "The Man in the High Castle"
+                    ],
+        "answer":  1,
+        "explanation":  "The film is based loosely on Do Androids Dream of Electric Sheep?",
+        "source":  "https://tcm.com/tcmdb/title/2134910/blade-runner-the-final-cut",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed the 1927 film Metropolis?",
+        "options":  [
+                        "F. W. Murnau",
+                        "Fritz Lang",
+                        "Sergei Eisenstein",
+                        "Robert Wiene"
+                    ],
+        "answer":  1,
+        "explanation":  "Fritz Lang directed it at UFA in Germany.",
+        "source":  "https://www.rogerebert.com/reviews/great-movie-metropolis-2010-restoration-1927",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  3,
+        "question":  "In which city was a near-complete print of Metropolis found in 2008?",
+        "options":  [
+                        "Moscow",
+                        "Buenos Aires",
+                        "Madrid",
+                        "Prague"
+                    ],
+        "answer":  1,
+        "explanation":  "A 16mm print turned up in the Museo del Cine in Buenos Aires.",
+        "source":  "https://www.npr.org/2008/07/21/92728652/long-lost-reels-of-1927s-metropolis-recovered",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed the 1953 film Ugetsu?",
+        "options":  [
+                        "Akira Kurosawa",
+                        "Yasujiro Ozu",
+                        "Kenji Mizoguchi",
+                        "Mikio Naruse"
+                    ],
+        "answer":  2,
+        "explanation":  "Kenji Mizoguchi directed it, and it won the Silver Lion at Venice.",
+        "source":  "https://en.wikipedia.org/wiki/Ugetsu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  3,
+        "question":  "Which actress plays the ghostly Lady Wakasa in Ugetsu?",
+        "options":  [
+                        "Setsuko Hara",
+                        "Machiko Kyo",
+                        "Hideko Takamine",
+                        "Kinuyo Tanaka"
+                    ],
+        "answer":  1,
+        "explanation":  "Machiko Kyo plays Lady Wakasa; Kinuyo Tanaka plays Miyagi.",
+        "source":  "https://www.criterion.com/current/posts/966-ugetsu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which demon guards the treasure in Tumbbad?",
+        "options":  [
+                        "Ravana",
+                        "Hastar",
+                        "Bhasma",
+                        "Vetala"
+                    ],
+        "answer":  1,
+        "explanation":  "Hastar is the demon in the Hindi folk horror film.",
+        "source":  "https://en.wikipedia.org/wiki/Tumbbad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  3,
+        "question":  "At which festival did Tumbbad open the Critics\u0027 Week in 2018?",
+        "options":  [
+                        "Cannes",
+                        "Berlin",
+                        "Venice",
+                        "Toronto"
+                    ],
+        "answer":  2,
+        "explanation":  "It was the first Indian film to open Venice\u0027s Critics\u0027 Week.",
+        "source":  "https://thefilmstage.com/reviews/venice-review-tumbbad-brings-myth-into-reality/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-009",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who directed Moonlight?",
+        "options":  [
+                        "Ryan Coogler",
+                        "Barry Jenkins",
+                        "Spike Lee",
+                        "Steve McQueen"
+                    ],
+        "answer":  1,
+        "explanation":  "Barry Jenkins directed the 2016 film.",
+        "source":  "https://www.npr.org/2017/02/27/517412145/a-shocking-ending-caps-a-big-oscar-night-for-moonlight",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-010",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Which film was mistakenly announced as Best Picture before Moonlight won?",
+        "options":  [
+                        "Arrival",
+                        "La La Land",
+                        "Hidden Figures",
+                        "Fences"
+                    ],
+        "answer":  1,
+        "explanation":  "La La Land was announced in error because of the wrong envelope.",
+        "source":  "https://www.cbsnews.com/sanfrancisco/news/best-picture-stunner-after-major-gaffe/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-011",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Who directed Mad Max: Fury Road?",
+        "options":  [
+                        "Peter Weir",
+                        "George Miller",
+                        "Baz Luhrmann",
+                        "Taika Waititi"
+                    ],
+        "answer":  1,
+        "explanation":  "George Miller created the Mad Max series in 1979.",
+        "source":  "https://www.Wikipedia.com/wiki/Mad_Max:_Fury_Road",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-012",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "How many Oscars did Mad Max: Fury Road win?",
+        "options":  [
+                        "Three",
+                        "Four",
+                        "Six",
+                        "Ten"
+                    ],
+        "answer":  2,
+        "explanation":  "It won six, in technical categories.",
+        "source":  "https://www.screenaustralia.gov.au/sa/Screen-News/2016/03-01-mad-max-fury-road-dominates-technical-oscars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the town in Parks and Recreation?",
+        "options":  [
+                        "Springfield",
+                        "Pawnee",
+                        "Scranton",
+                        "Stars Hollow"
+                    ],
+        "answer":  1,
+        "explanation":  "The show is set in Pawnee, Indiana.",
+        "source":  "https://en.wikipedia.org/wiki/Leslie_Knope",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who plays Leslie Knope?",
+        "options":  [
+                        "Tina Fey",
+                        "Amy Poehler",
+                        "Mindy Kaling",
+                        "Rashida Jones"
+                    ],
+        "answer":  1,
+        "explanation":  "Amy Poehler plays Leslie Knope.",
+        "source":  "https://Www.Wikipedia.org/wiki/Rat_Mouse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Who created Hunter x Hunter?",
+        "options":  [
+                        "Eiichiro Oda",
+                        "Yoshihiro Togashi",
+                        "Masashi Kishimoto",
+                        "Hajime Isayama"
+                    ],
+        "answer":  1,
+        "explanation":  "Yoshihiro Togashi began the manga in 1998.",
+        "source":  "https://Www.wikipedia.org/wiki/HunterXHunter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "Which studio made the 2011 Hunter x Hunter anime?",
+        "options":  [
+                        "Madhouse",
+                        "Bones",
+                        "Toei",
+                        "Ghibli"
+                    ],
+        "answer":  0,
+        "explanation":  "Madhouse made the series that ran from 2011 to 2014.",
+        "source":  "https://Www.wikipedia.org/wiki/HunterXHunter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Who designed the original Civilization game?",
+        "options":  [
+                        "Will Wright",
+                        "Sid Meier",
+                        "Peter Molyneux",
+                        "John Romero"
+                    ],
+        "answer":  1,
+        "explanation":  "Sid Meier, with Bruce Shelley, designed it in 1991.",
+        "source":  "https://knowyourmeme.com/memes/nuclear-gandhi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  3,
+        "question":  "Which phrase became slang among Civilization players?",
+        "options":  [
+                        "One more turn",
+                        "Press start",
+                        "Just one level",
+                        "Next age"
+                    ],
+        "answer":  0,
+        "explanation":  "One more turn describes the game\u0027s absorbing pull.",
+        "source":  "https://wikiwand.com/en/articles/Nuclear_Gandhi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-019",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Who created Pokémon?",
+        "options":  [
+                        "Shigeru Miyamoto",
+                        "Satoshi Tajiri",
+                        "Hideo Kojima",
+                        "Masahiro Sakurai"
+                    ],
+        "answer":  1,
+        "explanation":  "Satoshi Tajiri founded Game Freak and directed Red and Green.",
+        "source":  "https://scmp.com/yp/discover/entertainment/tech-gaming/article/3059725/brief-history-pokemon-red-and-green-nintendo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-020",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "How many Pokémon were in the original Pokédex?",
+        "options":  [
+                        "100",
+                        "151",
+                        "251",
+                        "386"
+                    ],
+        "answer":  1,
+        "explanation":  "The original games had 151 species.",
+        "source":  "https://www.gameinformer.com/b/features/archive/2016/12/25/pok-233-mon-red-amp-blue-a-look-back-at-the-20-year-journey-to-catch-em-all.aspx",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of Hamlet\u0027s uncle, who has married his mother?",
+        "options":  [
+                        "Polonius",
+                        "Claudius",
+                        "Laertes",
+                        "Fortinbras"
+                    ],
+        "answer":  1,
+        "explanation":  "Claudius murdered Hamlet\u0027s father and took the throne.",
+        "source":  "https://www.folger.edu/shakespeares-works/hamlet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "What is the 1603 first printing of Hamlet known as?",
+        "options":  [
+                        "The First Folio",
+                        "The First Quarto",
+                        "The Globe Edition",
+                        "The Bad Folio"
+                    ],
+        "answer":  1,
+        "explanation":  "The First Quarto of 1603 is shorter than later texts.",
+        "source":  "https://Www.wikipedia.org/wiki/Hamlet_Q1",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which song opens Bob Dylan\u0027s Highway 61 Revisited?",
+        "options":  [
+                        "Desolation Row",
+                        "Like a Rolling Stone",
+                        "Tombstone Blues",
+                        "Ballad of a Thin Man"
+                    ],
+        "answer":  1,
+        "explanation":  "Like a Rolling Stone opens the album.",
+        "source":  "https://Wikipedia.com/wiki/Highway_61_Revisited",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
+    },
+    {
+        "id":  "e18-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which musician, not a regular organist, played the organ on Like a Rolling Stone?",
+        "options":  [
+                        "Mike Bloomfield",
+                        "Al Kooper",
+                        "Garth Hudson",
+                        "Bobby Gregg"
+                    ],
+        "answer":  1,
+        "explanation":  "Al Kooper sat at the organ during the June 1965 session.",
+        "source":  "https://www.rollingstone.com/music/music-news/bob-dylan-recorded-like-a-rolling-stone-50-years-ago-today-65422/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  18
     }
 ]

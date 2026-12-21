@@ -2803,5 +2803,185 @@
         "start":  "Watch the original first, then the remake a few days later.",
         "together":  "List the differences between the two versions, and argue about which has the better ending.",
         "ask":  "What happens to your sense of self when you must play a part for years?"
+    },
+    {
+        "id":  "ent-pick-184",
+        "theme":  "e1",
+        "title":  "Blade Runner",
+        "hook":  "A tired detective hunts artificial humans through a rain-soaked future Los Angeles, in a film that looked like nothing before it.",
+        "medium":  "Film · USA · 1982",
+        "body":  [
+                     "Blade Runner was directed by Ridley Scott, from a screenplay by Hampton Fancher and David Peoples, and is loosely based on the novel Do Androids Dream of Electric Sheep? by Philip K. Dick. Harrison Ford plays Rick Deckard, a former police officer whose job is to track down and retire replicants, artificial beings that look and act like humans and that have escaped from off-world colonies. Rutger Hauer plays Roy Batty, the leader of a group of replicants who have come to Earth looking for more life.",
+                     "The film was not a hit when it came out, and critics were divided. Over the years, it grew into a cult favourite, and it is now widely seen as one of the most influential science fiction films ever made. Its dense, neon-lit, rainy city, and the synthesiser score by Vangelis, have shaped the look of countless later works. There are several versions of the film, and the 2007 Final Cut is the one on which Scott had full control.",
+                     "Beyond its look, the film asks a lasting question: what makes someone human? The replicants, who have short lives and feelings, are often more alive than the humans who hunt them. It is a slow, moody film, so it is best seen in the evening, with the sound turned up."
+                 ],
+        "start":  "Choose the Final Cut, and watch it in the dark.",
+        "together":  "Argue about whether Deckard is human, then check what you think after the end.",
+        "ask":  "What makes a being deserve to be treated as a person?"
+    },
+    {
+        "id":  "ent-pick-185",
+        "theme":  "e2",
+        "title":  "Metropolis",
+        "hook":  "A silent film from 1927 imagined a city of towers for the rich and machines for the workers, and its images have never stopped influencing cinema.",
+        "medium":  "Film · Germany · 1927",
+        "body":  [
+                     "Metropolis was directed by Fritz Lang, from a script by his wife Thea von Harbou, and was made at the UFA studios in Germany. It is set in a future city divided between a ruling class, who live in towering buildings above the ground, and workers, who labour in huge underground machine halls. The son of the city\u0027s master falls in love with Maria, a woman who preaches patience to the workers, and discovers the situation below. A scientist builds a robot that looks like Maria, and it is used to cause chaos.",
+                     "The film was extremely ambitious and expensive for its time, and its effects, sets and crowd scenes were astonishing. The robot, played by Brigitte Helm, is one of the most famous images in film history, and influenced later figures such as C-3PO. After its release, the film was cut and re-edited in many versions, and for decades, it was thought that large parts were lost. In 2008, a copy of a nearly complete version was found in a museum archive in Buenos Aires, and a restoration with this footage was released in 2010.",
+                     "The story is simple, and its message, that the head and the hands need a heart to mediate, is naive. But watching it is a chance to see the foundations of science fiction cinema in action. It is best to find the restored version, with its original score."
+                 ],
+        "start":  "Look for the 2010 restoration, which includes the footage found in Argentina.",
+        "together":  "Choose a scene to compare with a modern science fiction film you both know.",
+        "ask":  "What do you think cinema of a hundred years ago can still teach us?"
+    },
+    {
+        "id":  "ent-pick-186",
+        "theme":  "e3",
+        "title":  "Ugetsu",
+        "hook":  "Two peasants in sixteenth-century Japan chase wealth and glory during a civil war, and find ghosts and sorrow.",
+        "medium":  "Film · Japan · 1953",
+        "body":  [
+                     "Ugetsu, or Ugetsu Monogatari, was directed by Kenji Mizoguchi, and is based on stories from a collection by the eighteenth-century writer Ueda Akinari, called Tales of Moonlight and Rain. It is set in the chaos of the civil wars of the sixteenth century. Genjuro, a potter, and Tobei, a farmer, leave their wives in a village, in search of profit and status. Genjuro meets a mysterious noblewoman, Lady Wakasa, played by Machiko Kyo, who seduces him, and Tobei obtains a samurai\u0027s armour by deceit.",
+                     "The film moves from realism to the supernatural without any seam, and it is famous for its long, flowing camera movements and its misty, painterly images. The cinematographer was Kazuo Miyagawa. It won the Silver Lion at the Venice Film Festival in 1953, and introduced Western audiences to Japanese cinema alongside films like Rashomon.",
+                     "It is a story about ambition and what it costs the people who are left behind. Its ghost story is delicate rather than frightening, and its ending is quiet and moving. It is a very good film to watch late at night."
+                 ],
+        "start":  "Pay attention to the scene on the lake, with the boat in the mist.",
+        "together":  "Talk about which of the two men you feel more sympathy for.",
+        "ask":  "What is the cost of chasing after something that you think will make your life better?"
+    },
+    {
+        "id":  "ent-pick-187",
+        "theme":  "e4",
+        "title":  "Tumbbad",
+        "hook":  "A man searches for a hidden treasure guarded by a forgotten god in a rain-soaked Indian village, in one of the most striking horror films of recent years.",
+        "medium":  "Film · India · 2018",
+        "body":  [
+                     "Tumbbad is a Hindi-language folk horror film, directed by Rahi Anil Barve, and co-directed by Adesh Prasad, with Anand Gandhi as creative director. It took years to make, and its production was long and difficult. It is set in a village called Tumbbad, in early twentieth-century India, and follows Vinayak, played by Sohum Shah, who sets out to find a treasure hidden by a demon. The demon is called Hastar, a fallen god from Indian mythology, and the treasure comes at a great price.",
+                     "It opened the Critics\u0027 Week at the Venice Film Festival in 2018, the first Indian film to do so, and it is praised for its photography, by Pankaj Kumar, which received an award at the Sitges festival in Spain. The film uses darkness, rain and mud to create an atmosphere that is quite unlike most Indian cinema, and it is less about jump scares than about a growing dread.",
+                     "Its central idea is greed, which is passed from one generation to the next, and the film treats it as a kind of curse. It is a film to watch if you like dark fairy tales, and if you do not mind some disturbing images."
+                 ],
+        "start":  "Watch it in the dark, with the subtitles on, and give it your full attention.",
+        "together":  "Talk afterwards about what the film says about greed.",
+        "ask":  "Is greed a choice, or something that is passed on?"
+    },
+    {
+        "id":  "ent-pick-188",
+        "theme":  "e7",
+        "title":  "Moonlight",
+        "hook":  "A boy growing up in Miami is shown at three points in his life, in a quiet, tender film that won the Oscar for Best Picture.",
+        "medium":  "Film · USA · 2016",
+        "body":  [
+                     "Moonlight was directed by Barry Jenkins, and is based on an unproduced play, In Moonlight Black Boys Look Blue, by Tarell Alvin McCraney. It follows a character called Chiron, in three chapters of his life: as a quiet child, as a teenager and as an adult. He grows up in a poor neighbourhood in Miami, with a mother who struggles with addiction, and he finds an unexpected father figure in a local drug dealer, played by Mahershala Ali. The film is about identity, masculinity and the need to be seen.",
+                     "It won three Oscars, including Best Picture, in a moment that became famous for a mix-up on stage, when La La Land was announced by mistake before the error was corrected. The mix-up has often overshadowed the film\u0027s quiet strength. It is a very visual film, with rich colours and close, intimate camera work, and it relies on silence and looks as much as on dialogue.",
+                     "It is a gentle film, but it deals with serious themes, including bullying and loneliness, and it can be emotionally demanding. It is a good choice for an evening when you want to feel something, and want to talk afterwards."
+                 ],
+        "start":  "Do not read the plot in advance, and let the three chapters unfold.",
+        "together":  "Afterwards, talk about which of the three chapters stayed with you most.",
+        "ask":  "How does a person become who they are, when everyone around them expects something else?"
+    },
+    {
+        "id":  "ent-pick-189",
+        "theme":  "e8",
+        "title":  "Mad Max: Fury Road",
+        "hook":  "A two-hour chase through a desert wasteland, built from real vehicles and stunts, won six Oscars.",
+        "medium":  "Film · Australia, USA · 2015",
+        "body":  [
+                     "Mad Max: Fury Road was directed by George Miller, who created the original Mad Max in 1979, and is the fourth film in the series. Tom Hardy plays Max, a loner in a world ruined by war, but the real lead is Furiosa, played by Charlize Theron, a one-armed warrior who flees a tyrant, Immortan Joe, with his wives in a heavy tanker truck, the War Rig. Most of the film is a chase, with very little dialogue, and the story is told mostly through action and images.",
+                     "Miller had the idea many years earlier, and it took a long time to make. The film uses real vehicles and practical stunts, with computer effects used to enhance them rather than replace them, although there were also many digital effects shots. The result was widely praised, and it won six Academy Awards, including for production design, costume design, editing, and makeup and hairstyling, as well as sound. It was nominated for Best Picture.",
+                     "It is an action film, but with a surprising amount of thought about power, survival and hope. It is loud, fast and visually inventive, and it is a good film to watch on a big screen. You do not need to have seen the earlier films."
+                 ],
+        "start":  "Watch it with good sound, and as large a screen as you can find.",
+        "together":  "Make a list of the things in the film that are real, and what you think is digital, and then check.",
+        "ask":  "What do you think is the secret of telling a story with very few words?"
+    },
+    {
+        "id":  "ent-pick-190",
+        "theme":  "e9",
+        "title":  "Parks and Recreation",
+        "hook":  "An endlessly enthusiastic local government official fights to build a park in a small Indiana town, in a comedy that is kind-hearted to the bone.",
+        "medium":  "TV series · USA · 2009 to 2015",
+        "body":  [
+                     "Parks and Recreation was created by Greg Daniels and Michael Schur, and aired on NBC from 2009 to 2015. It is set in Pawnee, Indiana, a fictional small town, and follows Leslie Knope, played by Amy Poehler, a mid-level official in the parks department who is devoted to public service and to her town. It is filmed in the style of a documentary, with characters talking to the camera, as in The Office, on which Daniels and Schur also worked.",
+                     "The supporting cast is excellent, and includes Nick Offerman as Ron Swanson, a libertarian who hates government, Aziz Ansari as Tom Haverford, Rashida Jones as Ann Perkins, and Chris Pratt as Andy Dwyer. The first season is regarded as weaker, and many fans suggest that you begin with the second. The show develops into a warm comedy about friendship and work, and its optimism about people who care is its great strength.",
+                     "It is a good show to watch together, since the episodes are short and the humour is gentle. It can be a pleasant antidote to cynicism."
+                 ],
+        "start":  "Start with season two if you want the best of the show, and go back to season one later.",
+        "together":  "Each choose a character who is most like the other, and explain why.",
+        "ask":  "Can a show about kindness be funny without being sarcastic?"
+    },
+    {
+        "id":  "ent-pick-191",
+        "theme":  "e10",
+        "title":  "Hunter x Hunter",
+        "hook":  "A boy sets out to become a Hunter and find his father, in a series that grows from an adventure into something far darker and more thoughtful.",
+        "medium":  "Manga and anime · Japan · 1998 onwards",
+        "body":  [
+                     "Hunter x Hunter is a manga by Yoshihiro Togashi, which began serialisation in Weekly Shonen Jump in 1998. It follows Gon Freecss, a boy who learns that his father, whom he thought was dead, is a famous Hunter, a kind of elite adventurer who can explore dangerous places and pursue rare things. Gon takes the Hunter exam, where he befriends Killua, a young assassin, Kurapika and Leorio, and the four set out on a series of adventures. There have been two anime adaptations, and the one made by Madhouse, which aired from 2011 to 2014 over 148 episodes, is generally preferred.",
+                     "The series is known for its clever systems of rules, in which the characters\u0027 special powers have specific rules and limits, so that fights are won by planning as much as by strength. It is also known for moving away from the usual formula of this kind of story. A long arc about monstrous insect-like creatures, called Chimera Ants, is a favourite among fans, and asks difficult questions about what makes someone human.",
+                     "Togashi is also known for his health problems and long breaks in publication, so the manga is unfinished, and its status has changed from time to time. The anime stops at an earlier point, and is a satisfying watch on its own. It is a good choice if you like clever fantasy adventure with real emotional stakes."
+                 ],
+        "start":  "Start with the 2011 anime, and watch the first Hunter exam arc.",
+        "together":  "Choose which of the four friends you would most like to travel with.",
+        "ask":  "What makes a rivalry between friends strengthen their bond?"
+    },
+    {
+        "id":  "ent-pick-192",
+        "theme":  "e12",
+        "title":  "Civilization",
+        "hook":  "A strategy game in which you guide a people from the stone age to the space age, and always want just one more turn.",
+        "medium":  "Video game · USA · 1991 onwards",
+        "body":  [
+                     "Sid Meier\u0027s Civilization was released in 1991 by MicroProse, and was designed by Sid Meier and Bruce Shelley. In it, you lead a civilisation from its beginnings, founding cities, developing technologies, managing resources, trading and fighting, and trying to win by conquest, culture, science or a race into space. It is a turn-based game, so you can think carefully at each step. The series has continued for decades, with several sequels, and the most recent versions are available on modern computers and consoles.",
+                     "The game is famous for being so absorbing that the phrase one more turn has become part of gaming slang. The sense of watching a small village grow into a global power, with each choice affecting what follows, is what draws players in. A famous story about the leader Gandhi, who is supposed to turn into a nuclear-armed aggressor because of a numerical bug, is widely repeated, but the evidence for it in the original game is doubtful, and the later joke has been made into a deliberate feature by the designers.",
+                     "The games are best played slowly, over many evenings, and are a good fit for a couple who enjoy planning. Some versions are available with multiplayer modes, or you can take turns at a single computer."
+                 ],
+        "start":  "Pick a recent version, set it to an easy level, and play on a small map.",
+        "together":  "Share a game, taking turns, and decide on a long-term strategy together.",
+        "ask":  "If you could start a civilisation from scratch, what would you do differently?"
+    },
+    {
+        "id":  "ent-pick-193",
+        "theme":  "e13",
+        "title":  "Pokémon Red and Blue",
+        "hook":  "A young trainer sets out to catch 151 creatures, and a generation of players began trading and battling with a cable between two Game Boys.",
+        "medium":  "Video game · Japan · 1996 and 1998",
+        "body":  [
+                     "Pokémon Red and Green were released in Japan in February 1996 for the Nintendo Game Boy, by the developer Game Freak, and were created by Satoshi Tajiri. A third version, Blue, followed in Japan the same year, and the games were released in North America in 1998 as Red and Blue. In them, you play a young trainer who sets out from a small town to catch and train creatures called Pokémon, to battle the gym leaders, and to become the champion of the region, while trying to complete a Pokédex of 151 species.",
+                     "The central idea was that no player could catch them all in one game. Each version has some Pokémon that are exclusive, so players needed to trade with friends using the Game Link Cable, which connects two Game Boys. This made it a social experience, and helped it to spread in playgrounds around the world. It was the start of a franchise that now includes dozens of games, an animated series, trading cards and films.",
+                     "The original games are simple compared with modern ones, but they are still charming. They are available in various forms today, and remakes and re-releases make it easy to try them. It is a game that has a lot of nostalgic value, and can be a good way to share a childhood memory with someone."
+                 ],
+        "start":  "Pick a starter Pokémon, and try to find the first gym by exploring the grass.",
+        "together":  "Take turns choosing which Pokémon to add to the team.",
+        "ask":  "What made this game so successful at getting people to play together?"
+    },
+    {
+        "id":  "ent-pick-194",
+        "theme":  "e15",
+        "title":  "Hamlet",
+        "hook":  "A prince is told by a ghost to avenge his father\u0027s murder, and he cannot decide what to do.",
+        "medium":  "Play · England · around 1600",
+        "body":  [
+                     "Hamlet is a tragedy by William Shakespeare, probably written between 1599 and 1601, and it is his longest play. Prince Hamlet of Denmark is visited by the ghost of his father, who tells him that he was murdered by his brother Claudius, who has since taken the throne and married Hamlet\u0027s mother, Gertrude. Hamlet swears to take revenge, but he hesitates, and spends much of the play questioning himself, feigning madness, and testing the truth of the ghost\u0027s story with a play within the play.",
+                     "The play contains some of the most famous lines in English, including the soliloquy that begins to be or not to be, and the scene in the graveyard with the skull of the jester Yorick. It also has memorable characters, such as Ophelia, Polonius, Horatio, and the gravediggers. It is a play full of questions about action and thought, grief, corruption and death. Scholars still argue about its meaning, and many actors have taken on the role of Hamlet as a high point of their career.",
+                     "The earliest printed version, from 1603, is much shorter than later versions, and is sometimes called the bad quarto. Modern editions are usually based on the longer texts. If you have not read or seen it before, a film or a live performance is a good way in, and many recordings are available, including stage productions filmed in theatres."
+                 ],
+        "start":  "Watch a filmed stage production, or read the play aloud with the text open.",
+        "together":  "Take roles for the first scene on the battlements, and read it aloud.",
+        "ask":  "Is Hamlet\u0027s delay a weakness or a form of conscience?"
+    },
+    {
+        "id":  "ent-pick-195",
+        "theme":  "e18",
+        "title":  "Highway 61 Revisited",
+        "hook":  "In 1965, Bob Dylan plugged in an electric guitar and made an album that began with one of the most famous songs in rock history.",
+        "medium":  "Album · USA · 1965",
+        "body":  [
+                     "Highway 61 Revisited, released in August 1965 on Columbia Records, is the sixth studio album by Bob Dylan. It opens with Like a Rolling Stone, a long, scornful song whose recording sessions in June 1965 are the stuff of legend. Mike Bloomfield played lead guitar, and Al Kooper, who had come to watch, was invited to sit at the organ and played the swirling part that defines the sound, even though he said that he was not an organist. The single came out in July, and became one of the most celebrated songs of the rock era.",
+                     "The album marked Dylan\u0027s move from acoustic folk to electric rock, which had upset some of his folk fans, who booed his electric set at the Newport Folk Festival that summer. It is full of surreal, witty lyrics, with characters such as Mr. Jones, and a closing track, Desolation Row, that is a long acoustic piece. It reached number three on the American album charts, and has been ranked among the greatest albums.",
+                     "It is an album that rewards close listening, and it is good to read the lyrics as you listen. Dylan\u0027s voice is not for everyone, but the energy of the music, and the band\u0027s fresh sound, are hard to resist."
+                 ],
+        "start":  "Play the first song loudly, then listen to the rest in order.",
+        "together":  "Choose your favourite line from the lyrics, and read it aloud to each other.",
+        "ask":  "Why do artists risk upsetting their fans by changing their style?"
     }
 ]
