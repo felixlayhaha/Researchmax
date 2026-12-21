@@ -337,5 +337,142 @@
                          "Search for Simner and colleagues\u0027 2006 paper on prevalence."
                      ],
         "ask":  "What colour is Monday for you? Compare notes with your partner. Do you agree? Do you each think you chose the colour or just knew it?"
+    },
+    {
+        "id":  "top-016",
+        "title":  "Göbekli Tepe: the temple that rewrote the timeline",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "Giant carved stones, raised around 9500 BCE by people we thought were still wandering hunters.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "On a hilltop in south-eastern Turkey, near the city of Şanlıurfa, stand rings of enormous T-shaped stone pillars. The tallest are several metres high and weigh many tons. Many are carved with animals: foxes, snakes, boars, birds, scorpions. The site is called **Göbekli Tepe**, and it is dated to roughly 9500 BCE. That is about 6,000 years before Stonehenge and Egypt\u0027s pyramids, and around the time the last ice age was giving way to a warmer world.",
+                     "Locals had known the hill for generations, and surveys in the 1960s had written it off as a scatter of medieval graves. Then, in the mid-1990s, the German archaeologist Klaus Schmidt looked again. He noticed worked flint and fragments of limestone that did not look like an ordinary hilltop, and began excavating in 1995. Over the next two decades his team uncovered circular enclosures, each built around a pair of tall central pillars with smaller pillars set in the surrounding wall.",
+                     "What stunned archaeologists was the date. The traditional story of human progress ran in a neat order: people first learned to farm, settled in villages, and only then had the surplus and organisation to build monuments. Göbekli Tepe seemed to turn that order upside down. It looked like large-scale building by communities that had, as far as we knew, not yet become farmers. Schmidt famously summed up his view in a line often quoted as: first came the temple, then the city.",
+                     "The pillars themselves carry a clue. Many are stylised human figures: the T-shaped top is a head, and some of the shafts have carved arms, hands and belts. Whoever made them wanted these stones to be people, or at least to represent beings who were present at gatherings.",
+                     "The great question is what the place was for. Schmidt believed it was a ritual centre, a place where scattered groups met for ceremonies and feasts, and that nobody lived there permanently. That interpretation was influential and made the site world-famous. But it has since been challenged. Critics have pointed out that the finds include grinding tools, flint working, animal bones from food, and water-collection installations. After Schmidt\u0027s death in 2014, the excavation team led by Lee Clare and colleagues has argued that the evidence is more consistent with a settlement, one where people lived and worked, and where the carved enclosures were one part of a more ordinary life. Debate continues about whether the site should be called a temple at all.",
+                     "A second open question is what these people ate. Evidence suggests they were hunters and foragers who gathered wild grains, and perhaps were beginning to cultivate them. Whether it was the effort of building and feeding big gatherings that pushed communities toward farming, or farming that made the gatherings possible, is still not settled. One researcher has called it the billion-dollar question.",
+                     "Then, around 8000 BCE, the site was deliberately buried under rubble and soil. We do not know why. Some think it was a ritual closing; others that the site had simply fallen out of use. Only a small part of the hill has been dug, and ground-penetrating surveys suggest many more enclosures lie beneath the surface.",
+                     "It is a good example of how archaeology works. A single discovery can upset a tidy story, and the first big theory is rarely the last. What looks like certainty in a documentary may be one team\u0027s best reading of difficult evidence. The stones are real. Everything we say about the minds behind them is still a hypothesis."
+                 ],
+        "pointers":  [
+                         "Archaeology magazine has a feature called \"Last Stand of the Hunter-Gatherers?\" that sets out the newer view of the site.",
+                         "National Geographic\u0027s 2011 article on Göbekli Tepe is a good account of Schmidt\u0027s original interpretation, and is worth reading beside the newer work."
+                     ],
+        "ask":  "Which do you find more convincing: that people built this place to meet for ritual, or that they lived there and simply built it? What would you want to dig up to decide?"
+    },
+    {
+        "id":  "top-017",
+        "title":  "The Great Oxidation Event: when life poisoned the planet",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "About 2.4 billion years ago, tiny organisms changed the air, and almost certainly wiped out much of what lived then.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "The air you are breathing is about one-fifth oxygen. It was not always so. For roughly the first two billion years of Earth\u0027s history, there was almost no free oxygen in the atmosphere. Life was microbial, and much of it relied on chemistry that did not need oxygen at all. Then something changed, in what geologists call the **Great Oxidation Event**, sometimes called the Great Oxygenation Event.",
+                     "The cause was a group of bacteria called **cyanobacteria**. They had evolved a trick called oxygenic photosynthesis, using sunlight to turn carbon dioxide and water into sugars, and releasing oxygen as waste. This is the same basic process plants use today. Indeed, the chloroplasts in plant cells are descended from cyanobacteria that were swallowed by an early cell.",
+                     "The oxygen did not pile up at once. For a long stretch, it was mopped up as quickly as it was made. The oceans held huge amounts of dissolved iron, and when oxygen met iron, the iron rusted and sank. The result is visible today in rocks called **banded iron formations**: layers of red and grey, laid down on ancient sea floors. They are an important source of the world\u0027s iron ore. Much of the iron we use in steel was, in a sense, rusted by ancient microbes.",
+                     "Eventually the iron and other chemical sinks were used up. Oxygen began to accumulate in the air, with the main rise usually placed around 2.4 billion years ago. The timing is spread out, and scientists argue over the details, but the broad picture is that Earth\u0027s atmosphere changed profoundly over some hundreds of millions of years.",
+                     "For many organisms of the time, this was a disaster. Oxygen is a reactive, corrosive gas, and the microbes that had evolved without it were poisoned by it. Those that could not adapt retreated to places without oxygen, such as deep mud and sediments, where their descendants still live today. Because the event is inferred to have killed off a large share of the living world, it is sometimes described as a mass extinction, though it rarely appears in the usual lists, which only cover the last half-billion years.",
+                     "There may have been a deep freeze as well. The early atmosphere likely contained methane, a powerful greenhouse gas. Oxygen destroys methane. As oxygen rose, methane may have fallen, and the planet cooled. Rocks from around 2.45 to 2.2 billion years ago, such as the Huronian glacial deposits in Canada, record episodes of glaciation. Some scientists link these closely to the oxygen rise; the mechanism is debated, and it remains an open research question.",
+                     "The long-term consequences were enormous, though they took a very long time to arrive. Oxygen allows a far more efficient way of extracting energy from food than the older, oxygen-free chemistry did. That higher energy budget is part of what made large, active, complex organisms possible, and eventually animals. Oxygen in the upper atmosphere also forms the ozone layer, which shields the surface from ultraviolet light. The world we know is, to a large degree, built on a catastrophe that happened to microbes.",
+                     "The lesson is a sobering one: life changes the planet, sometimes in ways that are bad for the life already there. It also puts present-day concern about our own atmospheric changes in a longer perspective, as one more chapter in a very old story, even if one with a much faster pace."
+                 ],
+        "pointers":  [
+                         "Look up \"banded iron formation\" images. Samples of the striped rock are on display in many natural history museums.",
+                         "Geology courses often cover this under \"the Proterozoic\"; many university lecture notes are freely available online."
+                     ],
+        "ask":  "If you could go back and watch one moment in Earth\u0027s history, would you choose this one? What would you want to see, and what would you need to wear?"
+    },
+    {
+        "id":  "top-018",
+        "title":  "Benford\u0027s law: why so many numbers start with 1",
+        "genre":  "Mathematics \u0026 Logic",
+        "hook":  "In many real-world data sets, about 30 per cent of numbers start with a 1, and only about 5 per cent start with a 9.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "Pick a thick book of statistics, such as the populations of towns, the lengths of rivers, or the figures in a company\u0027s accounts. Look at the first digit of each number. You might expect each digit from 1 to 9 to turn up about one time in nine. In a surprising number of data sets, they do not. The digit 1 leads about 30 per cent of the time, 2 about 18 per cent, and so on down to 9, which leads only about 4.6 per cent of the time. This is **Benford\u0027s law**.",
+                     "The law is named after the physicist Frank Benford, who described it in a paper in 1938, after noticing that the early pages of his book of logarithm tables were more worn than the later ones. But it had been spotted earlier. In 1881, the astronomer and mathematician Simon Newcomb had made exactly the same observation from exactly the same kind of evidence: people were looking up numbers beginning with 1 more often than those beginning with 9. Stigler\u0027s law of eponymy, the joke that nothing is named after its true discoverer, holds up once again.",
+                     "Why should it be true? One way to see it is through growth. Imagine a number that grows steadily by 10 per cent a year, starting at 1. To get from 1 to 2, it has to double, which takes about seven years. To get from 2 to 3, it needs only to grow by half, which takes about four years. From 8 to 9, a small step of about one-eighth, it takes barely a year. From 9 to 10, it takes about the same. So the number spends a long time with a leading 1, and relatively little time with a leading 9. Averaged over time, the leading digits come out in exactly the Benford proportions, given by a formula involving logarithms: the chance of leading digit d is the base-10 logarithm of one plus one over d.",
+                     "This tells us when to expect the law to work. It tends to hold for data that spreads over several orders of magnitude and arises from multiplicative processes, like populations, prices and financial transactions. It fails for data confined to a narrow band, such as adult heights in centimetres, which start overwhelmingly with 1, or for numbers assigned by a rule, such as telephone numbers or lottery tickets.",
+                     "The most famous use of Benford\u0027s law is in detecting fraud. People who make up numbers tend to spread digits too evenly, or to avoid certain patterns, because we have an intuition that \"random\" means \"all digits equally likely\". Auditors and forensic accountants can check whether the first digits of the entries in a set of accounts, expense claims or invoices follow the expected pattern. If they don\u0027t, that is a reason to look more closely. Tax authorities and researchers have used the method to screen for irregularities, and it has been applied to anything from financial statements to scientific data.",
+                     "It is important to be clear about what it can and cannot do. A deviation from Benford\u0027s law is a **flag**, not proof. There are many innocent reasons why a data set might not fit: it may be too small, confined to a narrow range, or shaped by rules such as price thresholds. Conversely, a clever fraudster who knows the law can generate figures that fit it. The method has also been misused in public arguments, where a mismatch in a data set that should never have followed the law is held up as evidence of cheating. Statisticians generally treat that kind of reasoning with scepticism.",
+                     "The charm of Benford\u0027s law is that it is both strange and everyday. It shows that the numbers around us are not arranged at random, and that scale and growth leave a signature in the digits. Next time you glance at a list of figures, you may find yourself counting the ones."
+                 ],
+        "pointers":  [
+                         "Try it yourself: take the populations of 50 countries or the heights of 50 buildings from any list online, and tally the first digits.",
+                         "The Journal of Accountancy has a readable article by Mark Nigrini on using the law in audits."
+                     ],
+        "ask":  "Write down 20 \"random\" numbers each, without thinking too hard. Check the first digits. Does either of you match Benford\u0027s pattern, or do you spread them too evenly?"
+    },
+    {
+        "id":  "top-019",
+        "title":  "The \"wood wide web\": do trees really talk through fungi?",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A beautiful idea about forests, and a live scientific argument about how much of it is true.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "Most land plants, including most trees, form a partnership with fungi in the soil. Thin fungal threads grow around and into the roots, and they reach out into the surrounding soil, collecting water and nutrients such as phosphorus and nitrogen that the roots cannot reach so well. In return, the plant gives the fungus sugars made by photosynthesis. These partnerships are called **mycorrhizae**, and they are real, ancient and very widespread. Few scientists doubt that they matter to forests.",
+                     "The more dramatic claim is about connections between trees. Fungal threads from one tree can join up with those of another, forming what are known as **common mycorrhizal networks**. The idea is that these networks act as an underground internet, allowing trees to share carbon and nutrients, to pass warnings about pests, and even to support their offspring. In the popular imagination, the biggest trees became \"mother trees\" nursing their seedlings through the fungal web. The phrase **wood wide web** caught on.",
+                     "Much of this picture comes from the work of the forest ecologist Suzanne Simard, who published a well-known paper in the journal *Nature* in 1997. Her team showed that carbon labelled in one tree species could be found in neighbouring trees of another species, which was consistent with transfer through fungal connections. She later popularised the idea in talks and in her 2021 book *Finding the Mother Tree*, and her ideas inspired fiction, documentaries and a lot of public affection for forests.",
+                     "In 2023, a team of researchers, Justine Karst, Melanie Jones and Jason Hoeksema, published a critical review in the journal *Nature Ecology \u0026 Evolution*. They examined the field evidence for three popular claims: that common mycorrhizal networks are widespread in forests, that they help seedlings to survive and grow, and that trees use them to send signals and recognise relatives. Their conclusion was that the evidence for each is much weaker than often claimed. In the field studies they reviewed, resources can move underground, but it is not clear that the fungal network is what causes the transfer, and seedlings often do not benefit from being connected. They also argued that a small number of positive studies had been cited again and again, while less supportive results were neglected, a pattern known as citation bias.",
+                     "Simard has replied that the review criticises a narrower claim than the one she makes. In her view, the critique takes aim at the idea that the fungal network is the only route of exchange, which she says she has never claimed. She welcomes more research. Hoeksema has said that the jury is still out on how important common networks are in forests. One of the review\u0027s authors, Melanie Jones, was herself a co-author of Simard\u0027s 1997 paper, so this is a disagreement within the field, not outsiders attacking.",
+                     "There are also practical reasons why it is hard to settle. Forests are enormous, messy places. You can label carbon and watch it move, but telling whether it moved through fungal threads, through the soil, or through a different route is difficult. You can cut the connections and watch what happens, but you also change the soil. Good evidence in this field takes years.",
+                     "What does the disagreement leave us with? The safest summary is this. Fungi are essential to the growth and survival of most trees. Resources can move between plants underground. Whether trees use fungal networks to \"talk\", to \"care for\" kin or to warn each other is not established, and may turn out to be true in some places and not others.",
+                     "It is also a nice example of how science handles a beautiful story. The idea got a lot of attention because it is appealing, and then it got tested harder because it got so much attention. That is not a failure of science. It is how it is supposed to work."
+                 ],
+        "pointers":  [
+                         "Nature published a news feature in 2024 on the dispute, which sets out both sides fairly.",
+                         "The University of Alberta has a plain-language piece, \"Do trees really talk to each other through underground fungal networks?\""
+                     ],
+        "ask":  "Why do you think the \"mother tree\" story spread so much more easily than the careful scientific caveats? Which stories do you tend to believe because they are nice?"
+    },
+    {
+        "id":  "top-020",
+        "title":  "The Gettier problem: when you\u0027re right for the wrong reasons",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "A three-page paper in 1963 broke a definition of knowledge that had stood for over two thousand years.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "What is the difference between knowing something and merely believing it? A very old answer, often traced to Plato, goes like this. To **know** something, three things must be true. First, it must actually be true. Second, you must believe it. Third, you must have good reason for believing it: it must be *justified*. This is known as the **justified true belief** account of knowledge, and for a very long time it seemed obviously right. You cannot know something false. You cannot know something you do not believe. And a lucky guess, even if true, does not count as knowledge.",
+                     "In 1963, a philosopher named Edmund Gettier published a paper in the journal *Analysis* called \"Is Justified True Belief Knowledge?\". It was only a few pages long. It described two cases in which someone has a justified, true belief, and yet clearly does not know.",
+                     "Here is the flavour of the first one. Smith and Jones have both applied for a job. Smith has strong evidence that Jones will get it: the company president has told him so. He has also just counted the coins in Jones\u0027s pocket, and there are ten. So Smith reasonably forms the belief that the man who will get the job has ten coins in his pocket. As it turns out, Smith himself gets the job, and, unknown to him, he also happens to have ten coins in his own pocket. His belief is true. It is justified by good evidence. But it is hard to say that Smith *knew* it, since it is true by sheer coincidence, for reasons completely different from the ones he had.",
+                     "The second case works similarly. Smith has good reason to think his colleague Jones owns a Ford: Jones has always driven one. From that, Smith infers \"either Jones owns a Ford, or Brown is in Barcelona\", picking a place for Brown completely at random. Jones, in fact, does not own a Ford. But by pure chance, Brown really is in Barcelona. So the sentence is true, and Smith had good grounds for it, yet he only got there by luck. Again, a justified true belief, and again it does not feel like knowledge.",
+                     "The same structure can be built in everyday settings. You look at a clock that has stopped, but happens to show the right time at the moment you glance at it. Your belief about the time is true, and you have justification, since clocks are normally reliable. Yet you do not seem to know the time. A later and famous variant describes a driver in a region full of cardboard barn façades who happens to look at the one real barn. He sees a real barn and believes so, truly, but is he said to know it, given how easily he could have been wrong?",
+                     "The upshot is that justification plus truth plus belief is not enough. Something about the *connection* between the belief and the truth is missing. Luck is getting in the way.",
+                     "Philosophers have been trying to repair or replace the definition ever since. Some propose a fourth condition, such as that your belief must not depend on a false assumption. Others say your belief must be causally connected to the fact, or must come from a reliable process, or that it must track the truth, so that you would not believe it if it were false. Each fix has met new counterexamples. A few thinkers have given up on defining knowledge in terms of simpler parts, and treat knowledge as a basic notion. There is no agreed answer, more than sixty years later.",
+                     "What makes it such a good puzzle is that you can feel the intuition in your own head. You know, straight away, that Smith did not really know. But it is surprisingly hard to say why."
+                 ],
+        "pointers":  [
+                         "The Internet Encyclopedia of Philosophy has a clear entry titled \"Gettier Problems\".",
+                         "Gettier\u0027s original paper is short enough to read in ten minutes, and copies are widely available online."
+                     ],
+        "ask":  "Can you think of a time you were right for the wrong reasons? Did you feel afterwards that you had really known it?"
+    },
+    {
+        "id":  "top-021",
+        "title":  "The Kuleshov effect: how editing makes faces feel",
+        "genre":  "Pop Culture \u0026 Media",
+        "hook":  "The same expressionless face can look hungry, grieving or tender, depending on what you saw just before.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Watch any film, and you are being manipulated by editing, usually without noticing. One of the oldest and best-known ideas in film theory describes how. It is called the **Kuleshov effect**, after the Soviet filmmaker Lev Kuleshov, who worked in the 1910s and 1920s.",
+                     "The classic story goes like this. Kuleshov took a shot of a well-known actor, Ivan Mozzhukhin, looking more or less neutral and expressionless. He then cut that same shot together with different images: a bowl of soup, a child in a coffin, a woman on a couch. Audiences supposedly praised the actor\u0027s subtle performance. They saw hunger when the face followed the soup, grief when it followed the coffin and desire when it followed the woman, even though the face never changed.",
+                     "The conclusion drawn was powerful. Meaning in film, Kuleshov and his followers argued, comes not just from what is in a shot but from how shots are put together. A shot is like a word, and the editing is the grammar. This idea fed into the Soviet school of montage, and into every film editor\u0027s toolkit since. It is the reason an over-the-shoulder cut to a letter, a gun or a sunset tells you what a character is thinking without a word being said.",
+                     "There is a catch. The original film is lost. We know about the experiment mostly from the later accounts of Kuleshov himself and of his students, such as the director Vsevolod Pudovkin, and those accounts do not agree. They differ on exactly which images were used and how the experiment was run. Film historians now treat the famous story with some caution, and some suspect it grew in the telling.",
+                     "Psychologists have tried to test the effect with modern methods. The results are mixed. Some early attempts found that viewers did read emotion into faces according to what came before. Others found weak or no effects, or effects only for some emotions or some viewers. In 2016, Daniel Barratt and colleagues reran the experiment more carefully, with film clips and eye tracking. They concluded that some form of the effect does exist, but it was smaller and less consistent than the legend suggests. In some settings, many viewers rated the face as neutral whichever image came before it.",
+                     "This is likely because real viewers do not see a face in isolation. Context matters, but so do the actor\u0027s actual expression, music, the story so far and what we expect. A neutral face is rarely truly neutral, either. Tiny muscle movements may carry hints that the cut then amplifies.",
+                     "So what should we take from it? A reasonable summary is that editing does shape how we read a face, a scene and a character, but not as simply or as powerfully as the neat legend says. The core idea, that juxtaposition creates meaning, is still true of cinema, of photo captions and of news headlines paired with images. The tidy experiment may be less reliable than its reputation.",
+                     "The next time a film makes you feel something at a quiet close-up, try to notice what the camera showed you just before. You might catch the effect in the act."
+                 ],
+        "pointers":  [
+                         "The 2016 replication paper is titled \"Does the Kuleshov Effect Really Exist? Revisiting a Classic Film Experiment on Facial Expressions and Emotional Contexts\".",
+                         "Search for videos that recreate the Kuleshov experiment with different images, then decide how you read the face."
+                     ],
+        "ask":  "Find a still of a neutral face and take turns suggesting a sentence or image that comes before it. How much does each one change what you see?"
     }
 ]
