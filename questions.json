@@ -33476,5 +33476,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  37
+    },
+    {
+        "id":  "k38-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which Assyrian king gathered a great library of clay tablets at Nineveh?",
+        "options":  [
+                        "Ashurbanipal",
+                        "Hammurabi",
+                        "Nebuchadnezzar",
+                        "Sargon of Akkad"
+                    ],
+        "answer":  0,
+        "explanation":  "He ruled in the seventh century BCE and could read cuneiform.",
+        "source":  "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Who identified the flood story from the Nineveh tablets in 1872?",
+        "options":  [
+                        "George Smith",
+                        "Howard Carter",
+                        "Heinrich Schliemann",
+                        "Arthur Evans"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a self-taught British Museum assyriologist.",
+        "source":  "https://www.nationalgeographic.com/history/article/history-gilgamesh-epic-discovery",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What was the name of Ching Shih\u0027s pirate fleet?",
+        "options":  [
+                        "The Red Flag Fleet",
+                        "The Black Sail Fleet",
+                        "The Golden Dragon Fleet",
+                        "The Blue Banner Fleet"
+                    ],
+        "answer":  0,
+        "explanation":  "It was named for its main banner.",
+        "source":  "https://en.wikipedia.org/wiki/Ching_Shih",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What happened to most of Ching Shih\u0027s pirates in 1810?",
+        "options":  [
+                        "They accepted an amnesty and mostly walked free",
+                        "They were executed",
+                        "They were exiled to Macau",
+                        "They sailed to Vietnam"
+                    ],
+        "answer":  0,
+        "explanation":  "Many were even taken into government service.",
+        "source":  "https://en.wikipedia.org/wiki/Ching_Shih",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which year did CERN announce the discovery of a Higgs-like particle?",
+        "options":  [
+                        "2012",
+                        "2008",
+                        "2000",
+                        "2019"
+                    ],
+        "answer":  0,
+        "explanation":  "The announcement was made on 4 July.",
+        "source":  "https://home.cern/news/press-release/cern/cern-experiments-observe-particle-consistent-long-sought-higgs-boson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-006",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What threshold of statistical significance is the standard for claiming a discovery in particle physics?",
+        "options":  [
+                        "Five sigma",
+                        "One sigma",
+                        "Two sigma",
+                        "Ten sigma"
+                    ],
+        "answer":  0,
+        "explanation":  "Both ATLAS and CMS reached it for the new particle.",
+        "source":  "https://home.cern/news/press-release/cern/cern-experiments-observe-particle-consistent-long-sought-higgs-boson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "In which hospital was ether first publicly demonstrated as a surgical anaesthetic in 1846?",
+        "options":  [
+                        "Massachusetts General Hospital",
+                        "St Thomas\u0027 Hospital",
+                        "Johns Hopkins Hospital",
+                        "Hotel Dieu in Paris"
+                    ],
+        "answer":  0,
+        "explanation":  "The room is now called the Ether Dome.",
+        "source":  "https://www.massgeneral.org/museum/exhibits/ether-dome",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which dentist administered the ether in the 1846 demonstration?",
+        "options":  [
+                        "William T. G. Morton",
+                        "Horace Wells",
+                        "Crawford Long",
+                        "John Snow"
+                    ],
+        "answer":  0,
+        "explanation":  "The surgeon was John Collins Warren.",
+        "source":  "https://en.wikipedia.org/wiki/Ether_Dome",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-009",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "What are Yap\u0027s rai stones made of?",
+        "options":  [
+                        "Limestone",
+                        "Granite",
+                        "Jade",
+                        "Basalt"
+                    ],
+        "answer":  0,
+        "explanation":  "They were quarried on the islands of Palau.",
+        "source":  "https://en.wikipedia.org/wiki/Rai_stones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-010",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "How was ownership of a large rai stone usually changed?",
+        "options":  [
+                        "By agreement, recorded in oral history",
+                        "By physically moving it",
+                        "By a written deed",
+                        "By drawing lots"
+                    ],
+        "answer":  0,
+        "explanation":  "The stones themselves were rarely moved.",
+        "source":  "https://en.wikipedia.org/wiki/Rai_stones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-011",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "On what date was the Treaty of Waitangi first signed in 1840?",
+        "options":  [
+                        "6 February",
+                        "4 July",
+                        "1 January",
+                        "15 June"
+                    ],
+        "answer":  0,
+        "explanation":  "The date is now New Zealand\u0027s national day, Waitangi Day.",
+        "source":  "https://nzhistory.govt.nz/politics/treaty/read-the-treaty/differences-between-the-texts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-012",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which word in the MÄori text of the Treaty is usually contrasted with \u0027sovereignty\u0027 in the English text?",
+        "options":  [
+                        "Kawanatanga",
+                        "Whenua",
+                        "Rangatira",
+                        "Mana"
+                    ],
+        "answer":  0,
+        "explanation":  "It is commonly translated as governorship.",
+        "source":  "https://tepapa.govt.nz/digital-museum/explore-digital-museum/treaty-waitangi/treaty-close/content-treaty-waitangi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-013",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which philosopher introduced the \u0027veil of ignorance\u0027 in A Theory of Justice?",
+        "options":  [
+                        "John Rawls",
+                        "Immanuel Kant",
+                        "Robert Nozick",
+                        "John Stuart Mill"
+                    ],
+        "answer":  0,
+        "explanation":  "The book was published in 1971.",
+        "source":  "https://plato.stanford.edu/entries/original-position/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-014",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which part of Rawls\u0027s second principle says inequalities must benefit the least advantaged?",
+        "options":  [
+                        "The difference principle",
+                        "The harm principle",
+                        "The categorical imperative",
+                        "The golden mean"
+                    ],
+        "answer":  0,
+        "explanation":  "It sits alongside fair equality of opportunity.",
+        "source":  "https://plato.stanford.edu/entries/original-position/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-015",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "In what language was Beowulf originally written?",
+        "options":  [
+                        "Old English",
+                        "Latin",
+                        "Old Norse",
+                        "Middle English"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the longest surviving poem in the language.",
+        "source":  "https://en.wikipedia.org/wiki/Beowulf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-016",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "What damaged the only surviving Beowulf manuscript in 1731?",
+        "options":  [
+                        "A fire at Ashburnham House",
+                        "A flood",
+                        "Insect damage",
+                        "A theft"
+                    ],
+        "answer":  0,
+        "explanation":  "Almost two thousand letters were lost from its edges.",
+        "source":  "https://lithub.com/how-close-did-we-come-to-losing-beowulf-forever/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which architect designed Fallingwater?",
+        "options":  [
+                        "Frank Lloyd Wright",
+                        "Le Corbusier",
+                        "Mies van der Rohe",
+                        "Frank Gehry"
+                    ],
+        "answer":  0,
+        "explanation":  "He designed it in 1935.",
+        "source":  "https://en.wikipedia.org/wiki/Fallingwater",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-018",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What is unusual about where Fallingwater sits?",
+        "options":  [
+                        "Partly over a waterfall on Bear Run",
+                        "On top of a mountain peak",
+                        "Inside a cave",
+                        "On a floating platform"
+                    ],
+        "answer":  0,
+        "explanation":  "The stream runs beneath the house.",
+        "source":  "https://en.wikipedia.org/wiki/Fallingwater",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-019",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which pope does tradition credit with inventing Gregorian chant?",
+        "options":  [
+                        "Gregory I",
+                        "Leo X",
+                        "Urban II",
+                        "Pius V"
+                    ],
+        "answer":  0,
+        "explanation":  "Historians regard that story as legend.",
+        "source":  "https://aleteia.org/2021/08/30/gregory-the-great-did-not-invent-gregorian-chant/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-020",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What symbols were used to write early chant melodies?",
+        "options":  [
+                        "Neumes",
+                        "Tablature",
+                        "Hieroglyphs",
+                        "Rune letters"
+                    ],
+        "answer":  0,
+        "explanation":  "They acted as prompts for melodies already memorised.",
+        "source":  "https://www.medievalists.net/2021/07/introduction-gregorian-chant/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-021",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "In the rubber hand illusion, what is stroked at the same time as the rubber hand?",
+        "options":  [
+                        "The person\u0027s hidden real hand",
+                        "The person\u0027s foot",
+                        "The experimenter\u0027s hand",
+                        "A mirror"
+                    ],
+        "answer":  0,
+        "explanation":  "The match between seeing and feeling creates the illusion.",
+        "source":  "https://www.doi.org/10.1038/35784",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-022",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In which journal did Botvinick and Cohen publish the rubber hand illusion in 1998?",
+        "options":  [
+                        "Nature",
+                        "The Lancet",
+                        "Science Daily",
+                        "Cell"
+                    ],
+        "answer":  0,
+        "explanation":  "The paper was a one-page letter.",
+        "source":  "https://www.doi.org/10.1038/35784",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "How many gold medals did Jesse Owens win at the 1936 Berlin Olympics?",
+        "options":  [
+                        "Four",
+                        "Two",
+                        "Three",
+                        "Five"
+                    ],
+        "answer":  0,
+        "explanation":  "The 100 m, 200 m, long jump and 4 x 100 m relay.",
+        "source":  "https://www.history.com/this-day-in-history/august-9/owens-wins-4th-gold-medal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "k38-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which later athlete matched Owens\u0027s four athletics golds at one Games, in 1984?",
+        "options":  [
+                        "Carl Lewis",
+                        "Usain Bolt",
+                        "Michael Johnson",
+                        "Bob Beamon"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the same four events in Los Angeles.",
+        "source":  "https://en.wikipedia.org/wiki/Jesse_Owens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which film won Best Adapted Screenplay at the 2011 Oscars for Aaron Sorkin?",
+        "options":  [
+                        "The Social Network",
+                        "The King\u0027s Speech",
+                        "Inception",
+                        "True Grit"
+                    ],
+        "answer":  0,
+        "explanation":  "It also won Best Original Score and Best Film Editing.",
+        "source":  "https://en.wikipedia.org/wiki/The_Social_Network",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which two musicians won the Oscar for the score of The Social Network?",
+        "options":  [
+                        "Trent Reznor and Atticus Ross",
+                        "Hans Zimmer and Danny Elfman",
+                        "Daft Punk",
+                        "Thom Yorke and Jonny Greenwood"
+                    ],
+        "answer":  0,
+        "explanation":  "Reznor is the leader of Nine Inch Nails.",
+        "source":  "https://en.wikipedia.org/wiki/The_Social_Network",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed The Great Beauty?",
+        "options":  [
+                        "Paolo Sorrentino",
+                        "Federico Fellini",
+                        "Luca Guadagnino",
+                        "Roberto Benigni"
+                    ],
+        "answer":  0,
+        "explanation":  "It was filmed in Rome.",
+        "source":  "https://en.wikipedia.org/wiki/The_Great_Beauty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "What Oscar did The Great Beauty win?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Cinematography"
+                    ],
+        "answer":  0,
+        "explanation":  "It won at the 86th Academy Awards.",
+        "source":  "https://variety.com/2014/film/news/italy-cheers-foreign-oscar-victory-for-paolo-sorrentinos-beauty-1201124195",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "What activity does the hero take up in Shall We Dance?",
+        "options":  [
+                        "Ballroom dancing",
+                        "Judo",
+                        "Calligraphy",
+                        "Karaoke"
+                    ],
+        "answer":  0,
+        "explanation":  "He first notices a woman at a dance school window.",
+        "source":  "https://en.wikipedia.org/wiki/Shall_We_Dance%3F_(1996_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Shall We Dance?",
+        "options":  [
+                        "Masayuki Suo",
+                        "Akira Kurosawa",
+                        "Hirokazu Kore-eda",
+                        "Takeshi Kitano"
+                    ],
+        "answer":  0,
+        "explanation":  "It swept the 20th Japan Academy Film Prize.",
+        "source":  "https://en.wikipedia.org/wiki/Masayuki_Suo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-007",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Rayuela (Hopscotch)?",
+        "options":  [
+                        "Julio CortÃ¡zar",
+                        "Gabriel GarcÃ­a MÃ¡rquez",
+                        "Jorge Luis Borges",
+                        "Isabel Allende"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1963.",
+        "source":  "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-008",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What does the opening Table of Instructions in Hopscotch offer the reader?",
+        "options":  [
+                        "Two ways to read the chapters",
+                        "A glossary of slang",
+                        "A map of Paris",
+                        "A family tree"
+                    ],
+        "answer":  0,
+        "explanation":  "One path goes from chapter 1 to 56, the other hops through all 155.",
+        "source":  "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-009",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which console was Wii Sports made for?",
+        "options":  [
+                        "The Wii",
+                        "The Xbox 360",
+                        "The PlayStation 2",
+                        "The GameCube"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a launch title in 2006.",
+        "source":  "https://en.wikipedia.org/wiki/Wii_Sports",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-010",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which of these sports is NOT in Wii Sports?",
+        "options":  [
+                        "Basketball",
+                        "Tennis",
+                        "Bowling",
+                        "Boxing"
+                    ],
+        "answer":  0,
+        "explanation":  "The five sports are tennis, baseball, bowling, golf and boxing.",
+        "source":  "https://en.wikipedia.org/wiki/Wii_Sports",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who presents the comedy show Taskmaster?",
+        "options":  [
+                        "Greg Davies",
+                        "Jimmy Carr",
+                        "Stephen Fry",
+                        "Richard Osman"
+                    ],
+        "answer":  0,
+        "explanation":  "Alex Horne is his assistant.",
+        "source":  "https://en.wikipedia.org/wiki/Taskmaster_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "How many contestants are there in each series of Taskmaster?",
+        "options":  [
+                        "Five",
+                        "Three",
+                        "Eight",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "Mostly comedians.",
+        "source":  "https://en.wikipedia.org/wiki/Taskmaster_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which sport is at the centre of Haikyu!!?",
+        "options":  [
+                        "Volleyball",
+                        "Basketball",
+                        "Baseball",
+                        "Tennis"
+                    ],
+        "answer":  0,
+        "explanation":  "The team is at Karasuno High School.",
+        "source":  "https://en.wikipedia.org/wiki/Haikyu!!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-014",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which magazine serialised the Haikyu!! manga?",
+        "options":  [
+                        "Weekly Shonen Jump",
+                        "Monthly Shonen Magazine",
+                        "Ribon",
+                        "Weekly Shonen Sunday"
+                    ],
+        "answer":  0,
+        "explanation":  "The manga ran from 2012 to 2020.",
+        "source":  "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=15683",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Station Eleven?",
+        "options":  [
+                        "Emily St. John Mandel",
+                        "Margaret Atwood",
+                        "Cormac McCarthy",
+                        "Kazuo Ishiguro"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 2014.",
+        "source":  "https://en.wikipedia.org/wiki/Station_Eleven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which award did Station Eleven win in 2015?",
+        "options":  [
+                        "The Arthur C. Clarke Award",
+                        "The Booker Prize",
+                        "The Pulitzer Prize",
+                        "The Hugo Award"
+                    ],
+        "answer":  0,
+        "explanation":  "It was also a National Book Award finalist.",
+        "source":  "https://electricliterature.com/station-eleven-by-emily-st-john-mandel-wins-arthur-c-clarke-award/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-017",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which Kate Bush song reached UK number one in 2022 after Stranger Things?",
+        "options":  [
+                        "Running Up That Hill",
+                        "Wuthering Heights",
+                        "Babooshka",
+                        "Cloudbusting"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first released in 1985.",
+        "source":  "https://www.officialcharts.com/chart-news/kate-bushs-running-up-that-hill-is-official-charts-number-1-single-singer-becomes-3-x-official-charts-record-breaker-with-stranger-things-success__36605/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-018",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which album contains Running Up That Hill?",
+        "options":  [
+                        "Hounds of Love",
+                        "The Kick Inside",
+                        "The Dreaming",
+                        "Never for Ever"
+                    ],
+        "answer":  0,
+        "explanation":  "It is her fifth studio album.",
+        "source":  "https://en.wikipedia.org/wiki/Hounds_of_Love",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-019",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Which radio programme\u0027s episode inspired the Planet Money podcast?",
+        "options":  [
+                        "This American Life",
+                        "Serial",
+                        "Radiolab",
+                        "The Daily"
+                    ],
+        "answer":  0,
+        "explanation":  "The episode was The Giant Pool of Money.",
+        "source":  "https://en.wikipedia.org/wiki/Planet_Money",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-020",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In which year was Planet Money launched?",
+        "options":  [
+                        "2008",
+                        "1998",
+                        "2015",
+                        "2020"
+                    ],
+        "answer":  0,
+        "explanation":  "It was created to explain the financial crisis.",
+        "source":  "https://en.wikipedia.org/wiki/Planet_Money",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-021",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who presented the 1980 television series Cosmos?",
+        "options":  [
+                        "Carl Sagan",
+                        "Neil deGrasse Tyson",
+                        "David Attenborough",
+                        "Stephen Hawking"
+                    ],
+        "answer":  0,
+        "explanation":  "He co-wrote it with Ann Druyan and Steven Soter.",
+        "source":  "https://www.wikipedia.org/wiki/Cosmos:_A_Personal_Voyage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-022",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What is the name of the vehicle Sagan uses to travel through space in Cosmos?",
+        "options":  [
+                        "The Ship of the Imagination",
+                        "The Starship Enterprise",
+                        "The Voyager",
+                        "The Time Machine"
+                    ],
+        "answer":  0,
+        "explanation":  "It is shaped like a dandelion seed.",
+        "source":  "https://ebsco.com/research-starters/visual-arts/cosmos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which Disney character stars in The Sorcerer\u0027s Apprentice segment of Fantasia?",
+        "options":  [
+                        "Mickey Mouse",
+                        "Donald Duck",
+                        "Goofy",
+                        "Pinocchio"
+                    ],
+        "answer":  0,
+        "explanation":  "He was the only previously established Disney character in the film.",
+        "source":  "https://en.wikipedia.org/wiki/Fantasia_(1940_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
+    },
+    {
+        "id":  "e38-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which conductor led the music for Fantasia?",
+        "options":  [
+                        "Leopold Stokowski",
+                        "Leonard Bernstein",
+                        "Arturo Toscanini",
+                        "Herbert von Karajan"
+                    ],
+        "answer":  0,
+        "explanation":  "Seven segments were played by the Philadelphia Orchestra.",
+        "source":  "https://en.wikipedia.org/wiki/Fantasia_(1940_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  38
     }
 ]

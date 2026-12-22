@@ -6583,5 +6583,185 @@
         "start":  "Know as little as you can about it beforehand. The story is best discovered as it unfolds.",
         "together":  "After the film, find and listen to one of his songs.",
         "ask":  "How many artists might be famous somewhere without knowing it?"
+    },
+    {
+        "id":  "ent-pick-436",
+        "theme":  "e1",
+        "title":  "The Social Network",
+        "hook":  "A dorm-room website becomes a giant company, and two lawsuits try to decide who really made it.",
+        "medium":  "Film · USA · 2010",
+        "body":  [
+                     "The Social Network is a drama directed by David Fincher, with a script by Aaron Sorkin based on a book about the founding of Facebook. Jesse Eisenberg plays Mark Zuckerberg, and the story is told through two legal depositions and flashbacks to Harvard in 2003.",
+                     "It is less a technology story than a story about friendship, ambition and betrayal. The dialogue is fast and sharp, and the film is famous for its opening scene, a breakup conversation in a bar. The makers have said that it dramatises events and does not claim to be a documentary, so it is best seen as a portrait and not as a record.",
+                     "At the 83rd Academy Awards it won three Oscars: Best Adapted Screenplay for Sorkin, Best Original Score for Trent Reznor and Atticus Ross, and Best Film Editing. It lost Best Picture to The King\u0027s Speech."
+                 ],
+        "start":  "Pay attention to the first scene. Almost everything the film is about is already in it.",
+        "together":  "Afterwards, talk about which character you sympathised with, and whether you changed your mind by the end.",
+        "ask":  "Can you build something together with a friend and stay friends?"
+    },
+    {
+        "id":  "ent-pick-437",
+        "theme":  "e2",
+        "title":  "The Great Beauty",
+        "hook":  "A charming writer wanders through the parties and ruins of Rome and wonders what he has done with his life.",
+        "medium":  "Film · Italy · 2013",
+        "body":  [
+                     "La grande bellezza, or The Great Beauty, is a drama directed and co-written by Paolo Sorrentino. Toni Servillo plays Jep Gambardella, a writer who, on his sixty-fifth birthday, reflects on how Rome\u0027s beauty has paralysed his talent. Filming took place in Rome from August 2012, and the film was shown in competition at Cannes in 2013.",
+                     "It is a film of long, gorgeous scenes: rooftop parties, empty palaces, saints and street performers. Jep is witty and tired, and the story is a series of encounters rather than a plot. Critics have often compared it to Fellini\u0027s La dolce vita, which is a good film to know about, though not necessary.",
+                     "It won the Oscar for Best Foreign Language Film at the 86th Academy Awards, as well as a Golden Globe and a BAFTA in the same category."
+                 ],
+        "start":  "Let it wash over you. It is a mood, and the pleasure is in the scenes more than the story.",
+        "together":  "Choose one scene each that you found most beautiful, and explain why.",
+        "ask":  "Is it possible to be surrounded by beauty and still feel empty?"
+    },
+    {
+        "id":  "ent-pick-438",
+        "theme":  "e3",
+        "title":  "Shall We Dance?",
+        "hook":  "A tired Tokyo accountant sees a woman at a dance studio window and signs up for ballroom lessons in secret.",
+        "medium":  "Film · Japan · 1996",
+        "body":  [
+                     "Shall We Dance? (Shall we ダンス?) is a romantic comedy-drama written and directed by Masayuki Suo. Koji Yakusho plays a mild office worker who, on his commute, sees a melancholy woman at the window of a ballroom dancing school, played by Tamiyo Kusakari. He enrols in the class, and hides it from his family.",
+                     "The comedy comes from how hard it is, in Japan of the time, for a man to take up something as public and physical as ballroom dancing. Behind it is a gentle story about loneliness, and about doing something just because you love it. The supporting cast of dance students is a delight.",
+                     "It dominated the 20th Japan Academy Film Prize in 1997, winning thirteen awards, including Best Film, Best Actor and Best Actress. A Hollywood remake came out in 2004."
+                 ],
+        "start":  "Try the original before the American remake. It is quieter, and funnier.",
+        "together":  "After the film, try a few steps of any dance in the living room. Laughing is allowed.",
+        "ask":  "What is something you would love to try, but would be embarrassed to be seen doing?"
+    },
+    {
+        "id":  "ent-pick-439",
+        "theme":  "e6",
+        "title":  "Hopscotch (Rayuela)",
+        "hook":  "A novel that you can read in order, or hop through in a different order, as if playing a game.",
+        "medium":  "Novel · Argentina · 1963",
+        "body":  [
+                     "Rayuela, translated as Hopscotch, is a novel by the Argentine writer Julio Cortázar, published in Spanish in 1963. It follows Horacio Oliveira, an Argentine who lives in Paris with his lover, La Maga, and drinks and listens to jazz with a circle of bohemian friends. Later he returns to Buenos Aires.",
+                     "Its most famous feature is its structure. The book begins with a Table of Instructions. It can be read straight through, from chapter 1 to 56, and stopped there, or the reader can hop through all 155 chapters in a different order set out by the author. Cortázar himself described it as a counter-novel.",
+                     "It is a demanding but playful book, full of jokes, jazz, philosophy and digression. Many readers love it for the freedom it offers."
+                 ],
+        "start":  "Read the Table of Instructions first, then choose which way you will try. You can come back to the other path later.",
+        "together":  "Read the first two chapters aloud to each other, and decide which order to try.",
+        "ask":  "Does a story need to be read in order to be a story?"
+    },
+    {
+        "id":  "ent-pick-440",
+        "theme":  "e12",
+        "title":  "Wii Sports",
+        "hook":  "A simple game of tennis, bowling and boxing that brought grandparents and grandchildren into the same room.",
+        "medium":  "Video game · Japan · 2006",
+        "body":  [
+                     "Wii Sports is a sports collection made by Nintendo and released in 2006 as a launch title for the Wii console. It offers simplified, motion-controlled versions of five sports: tennis, baseball, bowling, golf and boxing. Players swing the controller as if holding a racket or a ball.",
+                     "It was packed in with the console in most regions. Nintendo reportedly did not expect people to buy a Wii just for it. Instead it became a worldwide phenomenon, and sources give sales of around 82 to 83 million copies, which makes it the best-selling game on the Wii and one of the best-selling games of all time, though its exact rank varies by source.",
+                     "Players use Mii avatars, which they create themselves, and that adds to the sense of fun and personality. Its charm is that nobody needs to learn complicated controls."
+                 ],
+        "start":  "Play bowling first. It is the easiest to learn and the most competitive.",
+        "together":  "Hold a small tournament and give a silly prize to whoever loses most gracefully.",
+        "ask":  "What makes a game work for people who do not usually play games?"
+    },
+    {
+        "id":  "ent-pick-441",
+        "theme":  "e9",
+        "title":  "Taskmaster",
+        "hook":  "Five comedians are given silly tasks, such as getting a potato as far as possible, and a stern judge awards points.",
+        "medium":  "TV series · UK · 2015-",
+        "body":  [
+                     "Taskmaster is a British comedy panel show created by Alex Horne and presented by Greg Davies, with Horne as his assistant. It began in 2015 after the channel Dave bought the rights to the idea. In each series, five comedians complete a set of unusual tasks, which are filmed, and Davies, as the Taskmaster, judges the results and awards points, while Horne sets the tasks and keeps the score.",
+                     "The charm is in the small details: a literal reading of the instructions, a clever loophole, or a spectacular failure. The tasks are often something that you could try at home with household items. Series counts and episode counts differ between listings, since the show has run for many years.",
+                     "It has a loyal following in several countries, and there are versions in other countries as well as a junior edition."
+                 ],
+        "start":  "Any series will do. Start with one that has comedians you already like.",
+        "together":  "Make up your own task with items from your kitchen and judge the results.",
+        "ask":  "Is there a right way to read an instruction, or only a clever one?"
+    },
+    {
+        "id":  "ent-pick-442",
+        "theme":  "e11",
+        "title":  "Haikyu!!",
+        "hook":  "A very short boy with a very big jump joins a high school volleyball team to prove that height is not everything.",
+        "medium":  "Anime · Japan · 2014",
+        "body":  [
+                     "Haikyu!! is a sports anime based on the manga by Haruichi Furudate, which was serialised in Weekly Shonen Jump from 2012 to 2020. The first television series was produced by Production I.G and directed by Susumu Mitsunaka. It aired in 2014 with 25 episodes and adapts the first eight volumes of the manga.",
+                     "The story follows Shoyo Hinata, a small boy who dreams of becoming a great volleyball player. He joins the team of Karasuno High School, where he must learn to work with a talented but arrogant setter. The matches are exciting, and the series is as much about teamwork and growth as about winning.",
+                     "Further seasons followed, and the story continued until the final series, To the Top and later parts."
+                 ],
+        "start":  "Begin with episode one. The first match is a good test of whether it is for you.",
+        "together":  "Watch two episodes and then try a game of volleyball, with a balloon if you have no ball.",
+        "ask":  "What do you do when you are told you are not tall enough, or fast enough, to do the thing you love?"
+    },
+    {
+        "id":  "ent-pick-443",
+        "theme":  "e15",
+        "title":  "Station Eleven",
+        "hook":  "After a flu pandemic ends the world, a troupe of actors travels from town to town performing Shakespeare.",
+        "medium":  "Novel · Canada/USA · 2014",
+        "body":  [
+                     "Station Eleven is a novel by Emily St. John Mandel, published in 2014. It is set in the near future in a world devastated by a virus. A troupe of Shakespearean actors travels around the Great Lakes region, performing for the small communities that survive. The story moves between time periods and connects the survivors to a famous actor, Arthur Leander, who died on stage during King Lear.",
+                     "It is not a story about gore or survival tactics. It is a quiet book about memory, art and what we choose to save. The motto of the troupe, which it takes from Star Trek, is that survival is insufficient.",
+                     "It was a finalist for the 2014 National Book Award, and won the Arthur C. Clarke Award in 2015, along with other honours. It was later adapted as a television series."
+                 ],
+        "start":  "Read the first chapter. It is a very strong opening.",
+        "together":  "If the world ended, what one book, song or film would you want to keep? Compare answers.",
+        "ask":  "What is worth saving when everything else is lost?"
+    },
+    {
+        "id":  "ent-pick-444",
+        "theme":  "e18",
+        "title":  "Hounds of Love",
+        "hook":  "Kate Bush\u0027s 1985 album, with the song that returned to number one in 2022 after thirty-seven years.",
+        "medium":  "Album · UK · 1985",
+        "body":  [
+                     "Hounds of Love is the fifth studio album by Kate Bush. It was released in 1985, and its first single, Running Up That Hill, reached number three in the UK chart. It has a distinctive structure: one side contains separate songs, and the other forms a suite.",
+                     "In June 2022, after being featured in the fourth season of the television series Stranger Things, Running Up That Hill reached number one in the UK chart. It had a gap of 44 years since her first number one, Wuthering Heights in 1978, which is the longest gap between number ones in the Official Charts history. It also became the most-streamed song on Spotify in the United States, the UK and globally at one point.",
+                     "The album is admired for its mix of pop melody and unusual production, and it is often listed among the great albums of the 1980s."
+                 ],
+        "start":  "Listen to side one first, then the second side in a single sitting, with no distractions.",
+        "together":  "Take turns choosing the song you think sounds most like a story, and say what happens in it.",
+        "ask":  "Why do some old songs suddenly find a new audience?"
+    },
+    {
+        "id":  "ent-pick-445",
+        "theme":  "e20",
+        "title":  "Planet Money",
+        "hook":  "An NPR podcast that was born from one very good radio hour about the financial crisis.",
+        "medium":  "Podcast · USA · 2008-",
+        "body":  [
+                     "Planet Money is an economics podcast from NPR. It grew from The Giant Pool of Money, an episode of This American Life that aired on 9 May 2008, and was created by Alex Blumberg and Adam Davidson to explain the financial crisis. The podcast launched in September 2008.",
+                     "The Giant Pool of Money won a Peabody Award, and the judges praised its arresting clarity in explaining the financial crisis, and for being so early. Davidson also won a George Polk Award for the reporting.",
+                     "Its approach is to tell stories about money and the economy in plain language: why people buy things, how prices are set, what happens when markets fail. Episodes are short and often funny."
+                 ],
+        "start":  "Begin with The Giant Pool of Money, if you want to understand where the show began.",
+        "together":  "Choose any episode and, afterwards, each explain it in two sentences to see who understood it best.",
+        "ask":  "What would you like someone to explain to you about money?"
+    },
+    {
+        "id":  "ent-pick-446",
+        "theme":  "e11",
+        "title":  "Cosmos: A Personal Voyage",
+        "hook":  "Carl Sagan takes viewers on a ship of the imagination from the Earth to the edge of the universe.",
+        "medium":  "TV documentary · USA · 1980",
+        "body":  [
+                     "Cosmos: A Personal Voyage is a thirteen-part television series written by Carl Sagan, Ann Druyan and Steven Soter, with Sagan as presenter. It was produced by KCET and shown on PBS in 1980 and 1981. Sources give slightly different dates for the first broadcast, in late September or early October 1980.",
+                     "In the first episode, Sagan boards a ship of the imagination, shaped like a dandelion seed. The series also introduces the cosmic calendar, which squeezes the history of the universe into a single year, so that humans appear only in the last seconds. It covers astronomy, biology, history and philosophy.",
+                     "It won a Peabody Award, and sources disagree on how many Emmys it won, two or three. It was among the most widely watched series in public television history."
+                 ],
+        "start":  "Start with the first episode, The Shores of the Cosmic Ocean.",
+        "together":  "Try to work out where on the cosmic calendar your own birthday would fall, as a joke.",
+        "ask":  "How does it feel to think about the size of the universe?"
+    },
+    {
+        "id":  "ent-pick-447",
+        "theme":  "e11",
+        "title":  "Fantasia",
+        "hook":  "Disney\u0027s 1940 experiment: eight pieces of classical music turned into animation, with Mickey as the apprentice.",
+        "medium":  "Film · USA · 1940",
+        "body":  [
+                     "Fantasia is an animated anthology film made by Walt Disney, released in 1940. It has eight segments, each set to a piece of classical music conducted by Leopold Stokowski, and seven of them were played by the Philadelphia Orchestra. It began as a plan for a short film with Mickey Mouse, but costs rose and it turned into a feature.",
+                     "The Sorcerer\u0027s Apprentice, with Mickey Mouse, is the best-known segment, and Mickey was the only previously established Disney character in the finished film. The soundtrack was recorded on multiple channels and played using a system called Fantasound, which is generally credited as the first commercial stereo film sound.",
+                     "It was first shown as a roadshow in a small number of cities, with details varying by source, and it is still shown and loved."
+                 ],
+        "start":  "Begin with The Sorcerer\u0027s Apprentice, then watch whichever segment looks most unusual.",
+        "together":  "Put on one of the pieces of music and draw what you imagine, then compare.",
+        "ask":  "What picture does a piece of music put in your head?"
     }
 ]
