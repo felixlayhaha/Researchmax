@@ -8820,5 +8820,200 @@
                   ],
         "together":  "Talk about how much a film can reveal by not showing the main event.",
         "ask":  "How well do you know the people you trust?"
+    },
+    {
+        "id":  "ent-pick-585",
+        "theme":  "e15",
+        "title":  "Don Quixote",
+        "hook":  "A middle aged gentleman reads so many tales of knights that he sets out to be one, and takes a farmer for a squire and a windmill for a giant.",
+        "medium":  "Novel · Spain · 1605 and 1615",
+        "body":  [
+                     "Don Quixote was written by Miguel de Cervantes, and published in two parts, in 1605 and 1615. Its hero, Alonso Quijano, is a country gentleman from La Mancha who reads so many books about chivalry that he loses his wits, renames himself Don Quixote and rides out to right wrongs, on a thin horse called Rocinante. He is joined by a farmer, Sancho Panza, who is promised an island to govern.",
+                     "The best known episode is the attack on the windmills, which the knight mistakes for giants. Again and again, what he sees and what is there come apart, and the humour comes from the gap. But Cervantes also makes the pair more and more human. Sancho becomes wiser, and Don Quixote, in spite of his follies, shows courage and kindness. In the second part, the characters know that they are in a published book.",
+                     "Cervantes had been a soldier, was wounded at the battle of Lepanto and was held captive in Algiers for five years, and he wrote the book late in life. It is often called the first modern novel, and it has been translated into more than sixty languages. It is long, but the episodes can be read separately, and many readers find that it is funnier than they expected."
+                 ],
+        "start":  "Read the first twenty chapters of Part One, up to the adventure of the windmills.",
+        "together":  "Choose a modern windmill, an everyday thing that someone might mistake for a giant.",
+        "ask":  "Is it madness or heroism to believe in a better world that others cannot see?"
+    },
+    {
+        "id":  "ent-pick-586",
+        "theme":  "e15",
+        "title":  "Harry Potter and the Philosopher\u0027s Stone",
+        "hook":  "An orphan living under a staircase learns on his eleventh birthday that he is a wizard, and goes to a school for magic.",
+        "medium":  "Novel · UK · 1997",
+        "body":  [
+                     "Harry Potter and the Philosopher\u0027s Stone is the first novel by J. K. Rowling, published in Britain in 1997 by Bloomsbury. In the United States, it appeared a year later as Harry Potter and the Sorcerer\u0027s Stone. It tells of Harry, a boy who lives with his unkind relatives, the Dursleys, and who discovers that he is famous in the magical world, because he survived an attack by the dark wizard Voldemort when he was a baby.",
+                     "At Hogwarts School of Witchcraft and Wizardry, he makes friends with Ron Weasley and Hermione Granger, learns to fly on a broomstick and plays Quidditch, and discovers a plot to steal a stone that grants eternal life. It is a school story, a mystery and a fantasy, with a strong sense of humour, and the themes of friendship and courage.",
+                     "Rowling wrote much of it in cafes in Edinburgh, and the manuscript was turned down by a number of publishers before it was accepted. The series grew to seven books and sold hundreds of millions of copies. It is a gentle book to read aloud together, and the first one is shorter than the later ones."
+                 ],
+        "start":  "Read the first chapter, The Boy Who Lived, which sets the tone.",
+        "together":  "Decide which house of Hogwarts you would be sorted into, and explain why.",
+        "ask":  "What makes a story about a child at school feel as large as a story about the end of the world?"
+    },
+    {
+        "id":  "ent-pick-587",
+        "theme":  "e18",
+        "title":  "I Put a Spell on You by Nina Simone",
+        "hook":  "A pianist trained for the concert hall turns jazz, blues and soul into some of the most compelling songs of the 1960s.",
+        "medium":  "Album · USA · 1965",
+        "body":  [
+                     "Nina Simone was born Eunice Waymon in North Carolina in 1933, and trained as a classical pianist, hoping to become the first major Black concert pianist in America. When she was unable to pay for further study, she began to sing and play in a bar in Atlantic City, and chose a stage name to hide it from her family. Her music mixed classical technique, jazz, gospel and blues.",
+                     "I Put a Spell on You is an album from 1965, which includes the title song, written by Screamin\u0027 Jay Hawkins, as well as Feeling Good, from a musical. Her deep, rich voice carries a mixture of anger, tenderness and pride, and she sings with a power that few others have matched. She was also a fierce civil rights activist, and in 1964, she wrote Mississippi Goddam.",
+                     "The album is a good way into her work, and several of its songs have been used in films and advertisements. She died in France in 2003. It is a record to listen to with the lights low and without interruption."
+                 ],
+        "start":  "Listen to the title track, and then Feeling Good.",
+        "together":  "Talk about which song moved you the most and what you felt in your body as you listened.",
+        "ask":  "Can a voice carry as much meaning as a speech?"
+    },
+    {
+        "id":  "ent-pick-588",
+        "theme":  "e20",
+        "title":  "Hadestown",
+        "hook":  "The old Greek story of Orpheus and Eurydice is retold as a folk opera, in a hard, hungry world where the way to the underworld is a train.",
+        "medium":  "Musical · USA · 2019",
+        "body":  [
+                     "Hadestown began as a folk album by the singer songwriter Anais Mitchell, released in 2010, and grew into a stage musical, which opened Off Broadway in 2016 and reached Broadway in 2019. It retells the ancient myth of Orpheus, a poet and musician, who goes to the underworld to bring back his love, Eurydice, who has died. Hades, the king of the dead, will let her return on one condition, that Orpheus must walk ahead of her and not look back.",
+                     "In this version, the underworld is a kind of factory town, ruled by Hades, with workers who have signed away their freedom. The story is narrated by the god Hermes, and told with a jazz and folk band on the stage, with songs such as Wait for Me and Way Down Hadestown. It is a tale about poverty, hope, love and the power of song.",
+                     "The musical was directed by Rachel Chavkin, and won eight Tony Awards in 2019, including Best Musical. The cast album is a good place to start, and tells the story in full. It is a gentle, moving show, even if you know how the myth ends."
+                 ],
+        "start":  "Listen to Wait for Me and Why We Build the Wall from the cast album.",
+        "together":  "Discuss whether you would have looked back.",
+        "ask":  "Why do we keep retelling myths whose endings we already know?"
+    },
+    {
+        "id":  "ent-pick-589",
+        "theme":  "e1",
+        "title":  "Cabaret",
+        "hook":  "In Berlin in 1931, a young singer at a seedy nightclub sings and laughs as the Nazis rise outside.",
+        "medium":  "Film · USA · 1972",
+        "body":  [
+                     "Cabaret is a musical film directed by Bob Fosse, set in Berlin in 1931, in the last months of the Weimar Republic. Sally Bowles, played by Liza Minnelli, is an American singer at the Kit Kat Klub, who falls in love with a young English writer, Brian, played by Michael York. The nightclub is presided over by a sinister Master of Ceremonies, played by Joel Grey.",
+                     "The songs, by John Kander and Fred Ebb, take place only on the stage of the club, and they comment on the story outside it, as the city is changing, and the Nazi party grows stronger. The film is based on a stage musical, which in turn was inspired by Goodbye to Berlin, a book by Christopher Isherwood, who lived in Berlin in those years.",
+                     "It won eight Academy Awards, including Best Director for Fosse and Best Actress for Minnelli, though it lost the Best Picture award to The Godfather. Its mixture of glitter and dread has been much admired. It is an adult film, with serious themes, and an ideal one for an evening of great songs and thought."
+                 ],
+        "start":  "Watch the opening number, Willkommen, and notice the use of mirrors.",
+        "together":  "Talk about how a joyful song can sit beside a sad story.",
+        "ask":  "How do people carry on with ordinary life when something terrible is coming?"
+    },
+    {
+        "id":  "ent-pick-590",
+        "theme":  "e2",
+        "title":  "Aguirre, the Wrath of God",
+        "hook":  "A band of Spanish conquistadors drifts down an Amazon tributary in search of El Dorado, as their leader descends into madness.",
+        "medium":  "Film · West Germany · 1972",
+        "body":  [
+                     "Aguirre, the Wrath of God is a film by the German director Werner Herzog. It is set in 1560, and follows an expedition of Spanish soldiers, led by Gonzalo Pizarro, who descend the Andes into the Amazon jungle, looking for the golden city of El Dorado. When the party is held up, a small group sets off by raft down the river, under the command of Lope de Aguirre, a ruthless officer, who takes over, and who dreams of founding his own empire.",
+                     "Aguirre is played by Klaus Kinski, whose intense performance has become famous. The film was shot on location in Peru, under harsh conditions, with a small crew, on rafts on a real river. The sense of exhaustion, fear and mad ambition is real, and the camera makes the jungle seem both beautiful and threatening. The music, by the German band Popol Vuh, is eerie and memorable.",
+                     "The film has been called one of the great works of German cinema. The ending, on a raft full of monkeys, is unforgettable. It is not a film for everyone, as it is slow, but it is rewarding for those who like a hypnotic mood."
+                 ],
+        "start":  "Watch the opening scene, in which the soldiers descend a mountain path in a long line.",
+        "together":  "Talk about what drives people to chase a dream, even when it seems clear that it will fail.",
+        "ask":  "Where does ambition become obsession?"
+    },
+    {
+        "id":  "ent-pick-591",
+        "theme":  "e9",
+        "title":  "Borgen",
+        "hook":  "A Danish politician from a small party unexpectedly becomes prime minister, and tries to hold together her government and her family.",
+        "medium":  "TV series · Denmark · 2010",
+        "body":  [
+                     "Borgen is a Danish television drama, created by Adam Price, and broadcast by DR from 2010 to 2013, with a fourth season in 2022. The title means the castle, which is the nickname of the Christiansborg Palace in Copenhagen, where the parliament, the prime minister and the Supreme Court are all housed. The series is set in the world of Danish politics, at the top of government, and in the media.",
+                     "Birgitte Nyborg, played by Sidse Babett Knudsen, is the leader of a small centrist party, the Moderates. After an unexpected election result, she becomes the first female prime minister of Denmark. The show follows the compromises that she must make, her relations with advisers and journalists, and what the job does to her marriage and her children.",
+                     "The series was admired for its realism, its complex characters and its coalition politics. It was a hit in the United Kingdom and elsewhere, where it helped to popularise Nordic drama. It is in Danish with subtitles, and it is a good choice for those who like political stories without too much melodrama."
+                 ],
+        "start":  "Watch the first episode, which sets out the election and the surprise.",
+        "together":  "Talk about which of Nyborg\u0027s choices you would have made differently.",
+        "ask":  "Is it possible to stay true to your principles and still win?"
+    },
+    {
+        "id":  "ent-pick-592",
+        "theme":  "e9",
+        "title":  "Call My Agent!",
+        "hook":  "At a Paris talent agency, the agents keep their famous clients happy, their business afloat and their own lives from falling apart.",
+        "medium":  "TV series · France · 2015",
+        "body":  [
+                     "Call My Agent!, in French Dix pour cent, which means ten percent, is a French comedy drama broadcast from 2015 to 2020, over four seasons. It is set in a Paris talent agency, called ASK, where a team of agents looks after the careers of actors. The trouble begins when the founder of the agency dies suddenly, and his staff must save the business from being sold.",
+                     "Each episode features a real French or international star, playing a version of themselves, who has a problem that the agents must solve. Guests have included Juliette Binoche, Jean Dujardin, Isabelle Adjani and Sigourney Weaver. The humour comes from the contrast between the vanity of the stars and the tireless efforts of the agents, and also from the romances and rivalries among the agents themselves.",
+                     "The show was a success in France and, on Netflix, around the world, and led to adaptations in several countries, including Ten Percent in Britain. It is light and clever, and gives a glimpse of the French film world. It is in French, with subtitles or dubbing."
+                 ],
+        "start":  "Watch the first episode, with the guest star Cecile de France.",
+        "together":  "Pick a famous person whom you would like to see play themselves, and invent their crisis.",
+        "ask":  "How much of a public image is the person, and how much is the work?"
+    },
+    {
+        "id":  "ent-pick-593",
+        "theme":  "e10",
+        "title":  "Pachinko",
+        "hook":  "Four generations of a Korean family move between Korea and Japan across the twentieth century, in a series that speaks several languages.",
+        "medium":  "TV series · USA/South Korea/Japan · 2022",
+        "body":  [
+                     "Pachinko is a drama series made by Apple TV Plus, based on the novel of the same name by Min Jin Lee, published in 2017. The title refers to a Japanese gambling game, played on a vertical pinball machine, which became associated with the Korean community in Japan. The story begins in a fishing village in Korea in the 1910s, when the country was under Japanese rule, and follows a young woman, Sunja, who emigrates to Japan.",
+                     "The series moves between two time periods, with the older Sunja played by Youn Yuh-jung, who won an Academy Award for the film Minari, and a young Sunja, played by Kim Min-ha. In the later period, her grandson Solomon, played by Jin Ha, returns to Japan. The dialogue is in Korean, Japanese and English, in the languages that the characters speak.",
+                     "The series looks at questions of identity, belonging and prejudice, and the history of Koreans who were brought to Japan, and who faced discrimination for generations. It has been praised for its cast and its beauty. It is a slow, emotional drama, best seen in order."
+                 ],
+        "start":  "Watch the first episode, and notice how the title sequence uses dance.",
+        "together":  "Talk about what it means to be from a place that you have never lived in, or that does not want you.",
+        "ask":  "What do we pass on to our grandchildren, apart from our names?"
+    },
+    {
+        "id":  "ent-pick-594",
+        "theme":  "e11",
+        "title":  "Up",
+        "hook":  "A grumpy old widower ties thousands of balloons to his house and flies to South America, with an eager boy scout stowed away.",
+        "medium":  "Animated film · USA · 2009",
+        "body":  [
+                     "Up is a Pixar animated film directed by Pete Docter. Carl Fredricksen, a retired balloon salesman, is seventy eight years old, and is about to be moved to a retirement home after the death of his wife, Ellie. Instead, he fills thousands of balloons with helium, and makes his house fly to Paradise Falls in South America, a place that he and Ellie always dreamed of seeing. He does not know that a young Wilderness Explorer named Russell is on the porch.",
+                     "The first ten minutes, with almost no dialogue, tell the story of the couple\u0027s marriage, from their first meeting to old age, and are among the best remembered moments in animation. The rest of the story is an adventure with a talking dog called Dug, a giant bird and an old explorer. It is funny and exciting, and beneath it, it is about grief and finding a way to carry on.",
+                     "Up opened the Cannes Film Festival in 2009, the first animated film to do so. It won the Academy Award for Best Animated Feature, and Michael Giacchino\u0027s score also won an Oscar. It is a good film for all ages, though be prepared with tissues."
+                 ],
+        "start":  "Watch the opening montage, which lasts about four minutes.",
+        "together":  "Talk about a dream that you have put aside, and what it would take to pursue it.",
+        "ask":  "Is the adventure that we are waiting for already in our own house?"
+    },
+    {
+        "id":  "ent-pick-595",
+        "theme":  "e3",
+        "title":  "Castle in the Sky",
+        "hook":  "A girl who is falling from the sky with a glowing crystal meets a miner\u0027s boy, and they search for the legendary floating island of Laputa.",
+        "medium":  "Animated film · Japan · 1986",
+        "body":  [
+                     "Castle in the Sky is an animated film written and directed by Hayao Miyazaki, and the first film produced by Studio Ghibli. Sheeta, a young girl with a magic crystal pendant, is chased by government agents and by sky pirates. She floats gently to the ground and is caught by Pazu, a boy who works in a mine. Together they set out to find Laputa, a mythical city that floats in the air.",
+                     "The name Laputa comes from Gulliver\u0027s Travels by Jonathan Swift, which also has a flying island. The film is full of airships, flying machines and wide landscapes, and it shows Miyazaki\u0027s love of flight and his concern for the way that technology can be used for harm. The score, by Joe Hisaishi, began a famous collaboration with the director.",
+                     "The film was not a large hit on release, but it has become a favourite around the world, and has influenced many later works in games and animation. It is an adventure that suits all ages, with a clear moral about nature and power, and a glorious sense of wonder."
+                 ],
+        "start":  "Watch the scene in which Sheeta first descends from the sky.",
+        "together":  "Discuss what you think the film is saying about technology and nature.",
+        "ask":  "What would you do if you found a hidden city above the clouds?"
+    },
+    {
+        "id":  "ent-pick-596",
+        "theme":  "e14",
+        "title":  "Wordle",
+        "hook":  "A word puzzle created by one man for his partner, which spread to millions of people in a few weeks.",
+        "medium":  "Game · USA · 2021",
+        "body":  [
+                     "Wordle is a word game created by a software engineer in Brooklyn, Josh Wardle, as a gift for his partner, Palak Shah, who loved word games. In the game, you have six tries to guess a hidden five letter word. After each guess, the letters turn green if they are in the right place, yellow if they are in the word but in the wrong place, and grey if they are not in the word at all.",
+                     "There is only one puzzle a day, the same for everyone, and when you finish, you can share your result as a grid of coloured squares, without giving away the answer. This gave the game a social side, and in January 2022, it spread on social media. By then, millions of people were playing each day. The New York Times bought it that month, for a sum reported to be in the low seven figures.",
+                     "It is a good game for a couple to play every morning, and to compare the results. It takes only a few minutes, and teaches a little about the way that letters work together. The simple rules show how good design can be elegant."
+                 ],
+        "start":  "Play today\u0027s puzzle on your own, and then compare your first guesses.",
+        "together":  "Choose a starting word together and explain the logic of your choice.",
+        "ask":  "What makes a tiny game with one puzzle a day so hard to put down?"
+    },
+    {
+        "id":  "ent-pick-597",
+        "theme":  "e15",
+        "title":  "Neuromancer",
+        "hook":  "A burnt out hacker is hired for one last job in a world of corporations, artificial intelligence and a shared virtual space called the matrix.",
+        "medium":  "Novel · USA/Canada · 1984",
+        "body":  [
+                     "Neuromancer is the first novel by William Gibson, published in 1984. Its hero, Case, was once a brilliant computer hacker who could move through cyberspace, a shared virtual world, until his employers damaged his nervous system as a punishment. He is hired by a mysterious patron, Armitage, who offers to repair him in return for his help in a dangerous task.",
+                     "The book is set in a future of enormous corporations and gangs, with scenes in Tokyo, Istanbul and an orbiting colony. It introduced many ideas and words that are now familiar, including cyberspace, which Gibson first used in a short story in 1982, and the idea of the matrix as a global computer network. It also created the genre of cyberpunk, in which high technology meets low life.",
+                     "Neuromancer won the three major science fiction awards, the Hugo, the Nebula and the Philip K. Dick Award, and influenced films such as The Matrix. It is dense and stylish, and best read in a few sittings. It is interesting to see how much it predicted of the internet, though Gibson wrote it on a typewriter, and said that he knew little about computers."
+                 ],
+        "start":  "Read the opening chapter, with the famous first line about the sky above the port.",
+        "together":  "Talk about what Gibson got right about the future, and what he got wrong.",
+        "ask":  "Is the internet more like a place or a tool?"
     }
 ]

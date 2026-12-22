@@ -13176,5 +13176,308 @@
                          "The Museum of London and the Natural History Museum have materials on the history of air pollution."
                      ],
         "ask":  "How much risk do we accept as normal, until something forces us to see it?"
+    },
+    {
+        "id":  "top-585",
+        "title":  "Machu Picchu: the city in the clouds that the Spanish never found",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "High on a ridge in the Andes, an Inca estate built around 1450 survived the conquest because the invaders never learned that it existed.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Machu Picchu sits on a narrow ridge about 2,430 metres above sea level, in the Andes of Peru, with the Urubamba River curling far below. Its name in the Quechua language is usually translated as old peak. The site was built around 1450 by the Inca, probably as a royal estate for the emperor Pachacuti, who expanded the Inca realm from a small kingdom around Cusco into a vast empire. It was a place of retreat, with palaces, temples, terraces and houses for the workers and servants who maintained it.",
+                     "The setting is dramatic. The ridge is surrounded by steep green mountains, and often wrapped in cloud. The Inca shaped the mountain itself. They cut hundreds of terraces into the slopes, which stopped landslides and provided small fields for crops such as maize and potatoes. They built channels and fountains that carried water from a spring through the whole site, and they added drainage that has worked for more than five centuries in a rainy climate.",
+                     "The stonework is the most famous feature. Many of the walls are made of granite blocks cut so precisely that they fit together without mortar, and a knife blade can hardly be pushed between them. Some stones have many angles, and others lean slightly inwards, a technique that helps the walls to survive earthquakes, which are common in the region. The Inca had no iron tools and no wheels, so they used stone hammers, bronze tools, ramps and a large workforce.",
+                     "Within the site, there are special structures. The Temple of the Sun has a curved wall and a window that lines up with the sun at the winter solstice. A carved rock called the Intihuatana is often described as a sundial or an astronomical marker, though its exact purpose is debated. There is also a Temple of the Three Windows, and a sacred plaza. The site was both a practical estate and a ritual one, aligned with the sky and the mountains, which the Inca revered.",
+                     "Machu Picchu was abandoned in the sixteenth century, probably a few decades after it was built, around the time of the Spanish conquest and an outbreak of disease. The Spanish never mentioned it in their records, and it was not looted or destroyed as were so many other Inca sites. Local farmers knew of it, and a few families lived and farmed on its terraces, but the wider world did not.",
+                     "In 1911, an American academic and explorer, Hiram Bingham of Yale University, was led to the site by a local boy and a farmer named Melchor Arteaga. Bingham took photographs and wrote about it, and a National Geographic issue in 1913 made it famous. He later took thousands of objects to Yale for study, which Peru claimed back for decades, and many were returned by agreement in 2011 and 2012. Bingham believed that he had found the lost city of Vilcabamba, but this is now thought to be elsewhere.",
+                     "Today, Machu Picchu is Peru\u0027s best known attraction. It was listed as a UNESCO World Heritage Site in 1983, and in 2007 was voted one of the new seven wonders of the world in a popular poll. Visitors have reached about a million and a half in some years, which places a strain on the stone and the paths. The authorities have introduced time slots and daily limits, and many people come by train or on foot along the Inca Trail. The site is a reminder of an empire that built great things without writing or the wheel."
+                 ],
+        "pointers":  [
+                         "UNESCO has a World Heritage entry for Historic Sanctuary of Machu Picchu.",
+                         "The Britannica has an article on Machu Picchu.",
+                         "The book Turn Right at Machu Picchu, by Mark Adams, retraces Bingham\u0027s expedition."
+                     ],
+        "ask":  "Why do some places survive history, while others are lost?"
+    },
+    {
+        "id":  "top-586",
+        "title":  "Neutron stars: a mountain\u0027s mass in the space of a city",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "When a giant star collapses, its core can be crushed into a ball about twenty kilometres wide, so dense that a sugar cube of it would outweigh a mountain.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "A neutron star is what is left after a massive star dies in a supernova explosion. Stars like our Sun end their lives more quietly, as white dwarfs. But a star that begins with about eight to twenty times the mass of the Sun runs out of fuel and its core can no longer hold up against gravity. The core collapses in a fraction of a second, and the outer layers are blown off in a supernova. If the leftover core has between about one and a half and a little over two times the mass of the Sun, it becomes a neutron star.",
+                     "The result is extraordinary. The core\u0027s mass is squeezed into a sphere only about twenty kilometres across, about the size of a city. The matter is so dense that the electrons and protons are pushed together to form neutrons, which are packed tightly like a giant atomic nucleus. A teaspoon of neutron star material would have a mass of billions of tonnes. The gravity at the surface is hundreds of billions of times stronger than on Earth, and the star is almost perfectly round, with mountains only a few millimetres high.",
+                     "The idea was proposed in 1934 by the astronomers Walter Baade and Fritz Zwicky, who suggested that supernovae might create such objects. At the time, it seemed like pure theory, and no one expected to see one. Then, in 1967, a young research student at the University of Cambridge, Jocelyn Bell, noticed an odd signal in the data from a new radio telescope. It was a series of regular pulses, about one and a third seconds apart, like a ticking clock.",
+                     "At first, the team half joked that it might be a message from an alien civilisation, and nicknamed it LGM, for Little Green Men. Soon they found more such sources, and realised that they were natural. They were neutron stars, spinning rapidly, with beams of radio waves sweeping across space like the beam of a lighthouse. Each time the beam crosses the Earth, we detect a pulse. The objects were called pulsars. Her supervisor, Antony Hewish, shared the Nobel Prize in Physics in 1974 for the discovery, and many people think that Bell Burnell, as she later became, should have shared in it.",
+                     "Pulsars are among the most accurate clocks in nature. Some spin hundreds of times a second, with the fastest known rotating at over seven hundred times per second, and their timing is so regular that astronomers use them to test theories of gravity. A network of pulsars has even been used to look for gravitational waves, the ripples in space and time that were predicted by Einstein.",
+                     "Some neutron stars have magnetic fields a thousand trillion times stronger than the Earth\u0027s, and are called magnetars. These can release sudden bursts of energy, and in December 2004, a giant flare from a magnetar called SGR 1806 20 reached the Earth from about fifty thousand light years away, and was bright enough to disturb the upper atmosphere.",
+                     "In August 2017, astronomers recorded the first gravitational waves from a collision of two neutron stars, followed by a flash of light, which was seen by telescopes around the world. The merger created heavy elements such as gold and platinum, and it showed that such collisions are one of the places in the universe where those metals are made. The gold in a ring may well have been forged in an event of this kind, billions of years ago."
+                 ],
+        "pointers":  [
+                         "NASA has pages on neutron stars and pulsars.",
+                         "The Nobel Prize website has the 1974 physics prize and Antony Hewish\u0027s lecture.",
+                         "The LIGO and Virgo collaborations have information about the 2017 neutron star merger."
+                     ],
+        "ask":  "What does it say about the universe that the metals we treasure were made in a collision?"
+    },
+    {
+        "id":  "top-587",
+        "title":  "Fireflies: the cold light that blinks in the dark",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A beetle that makes light with almost no heat has been flashing messages to its mates for millions of years, and in some places whole forests flash in time.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "On a warm summer night, a field of tiny flashing lights is one of the most magical sights in nature. Fireflies, also called lightning bugs, are not flies but beetles, belonging to a family called Lampyridae. There are about two thousand species around the world, found on every continent except Antarctica. They are best known for their ability to make light, a process called bioluminescence.",
+                     "The light comes from a chemical reaction in special cells in the abdomen. A molecule called luciferin combines with oxygen, in the presence of an enzyme called luciferase and a molecule that supplies energy, ATP. The reaction produces light with almost no heat. This is why the glow is called cold light, and it is remarkably efficient, with nearly all of the energy turned into light, while a normal light bulb wastes most of its energy as heat.",
+                     "The flashes are used to communicate. In many species, males fly around flashing a particular pattern, and females, sitting in the grass, answer with their own flash. Each species has its own code, with a unique pattern of timing and number of flashes, so that they can find the right mate. Some species glow steadily, and in others, only the larvae and the wingless females glow, giving them the name glow worms.",
+                     "There are also deceptions. Females of a genus called Photuris sometimes imitate the flash signals of other species, in order to lure males in, and then eat them. This provides them with defensive chemicals, called lucibufagins, which fireflies use to protect themselves from predators. The light itself also serves as a warning, since most fireflies taste unpleasant, and birds learn to avoid them.",
+                     "Some of the most remarkable displays are in the fireflies that flash in unison. In the Great Smoky Mountains of the United States, males of the species Photinus carolinus flash in synchronised bursts for a few weeks in early summer, and the park holds a lottery for those who want to watch. In the mangrove forests of Southeast Asia, in places such as Malaysia and Thailand, thousands of fireflies of the genus Pteroptyx gather in the trees and flash in time, so that a whole tree seems to pulse.",
+                     "Fireflies spend most of their life as larvae, living in soil, leaf litter or near water, and feeding on snails, slugs and worms. They may stay in that form for one or two years, and only live as adults for a few weeks. This means that they need undisturbed habitats, with moist soil and tall grass.",
+                     "Many scientists are concerned that firefly numbers are declining. The causes include loss of habitat, pesticides and especially light pollution, since artificial light at night can interfere with the flash signals, and make it harder for them to find mates. Simple steps such as turning off outdoor lights, leaving some grass uncut and avoiding chemicals can help. The luciferase enzyme has also been useful in medicine, where it is used to show when genes are active and to study disease. Few creatures combine so much beauty with so much practical value.",
+                     "People can help fireflies in simple ways. Many parks and nature centres run firefly watching evenings, and citizen science projects such as Firefly Watch ask volunteers to count the flashes in their gardens and send in the data, which helps researchers to track changes from year to year. The best viewing is usually in June and July, on warm, humid nights away from street lights, and it is worth letting your eyes adjust to the dark for a few minutes before you look."
+                 ],
+        "pointers":  [
+                         "The Xerces Society has a firefly conservation page.",
+                         "The Great Smoky Mountains National Park has information on synchronous fireflies.",
+                         "The Britannica has an article on fireflies."
+                     ],
+        "ask":  "What small things in your neighbourhood would disappear if the lights never went off?"
+    },
+    {
+        "id":  "top-588",
+        "title":  "Charles Dickens: the novelist who wrote in weekly instalments",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "A boy sent to work in a factory at twelve became the most popular writer in the English speaking world, by publishing his novels a few chapters at a time.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "Charles Dickens was born in 1812 in Portsmouth, on the south coast of England, and grew up in a family that was often short of money. When he was twelve, his father was sent to the Marshalsea debtors\u0027 prison in London, and the boy was sent to work in a factory that made boot blacking, pasting labels on bottles, for six shillings a week. The experience lasted only months, but he never forgot it, and kept it secret for most of his life. It shaped his sympathy for poor children and his anger at injustice.",
+                     "He educated himself, worked as a legal clerk and then as a journalist reporting on Parliament, and in 1836 began a series of comic sketches that turned into his first novel, The Pickwick Papers. It was published in monthly parts, each with illustrations, and the sales rose from a few hundred to forty thousand. By the age of twenty five, he was famous. Over the next three decades, he wrote more than a dozen major novels, including Oliver Twist, Nicholas Nickleby, David Copperfield, Bleak House, Hard Times, A Tale of Two Cities and Great Expectations.",
+                     "Most of his books first appeared in instalments, either monthly or weekly, in magazines or in parts. This shaped his style. Each part had to end in a way that would bring readers back, with a cliffhanger, a mystery or a joke, and he had to keep many characters and plots in the air. He could also respond to reaction from his readers while still writing, and sometimes changed the course of the story. It was a bit like the way that a television series is made today.",
+                     "His characters are some of the best known in literature: the orphan Oliver Twist asking for more, the miser Ebenezer Scrooge, the ever optimistic Mr Micawber, the sinister Fagin, the proud Miss Havisham and the villain Uriah Heep. Their names are often adjectives, as in Dickensian, to describe a picture of squalor or of good humour. He had a gift for names and for descriptions of London, with its fogs, slums, courts and prisons.",
+                     "His writing was also a form of social criticism. In Oliver Twist, he attacked the workhouse system under the Poor Law. In Bleak House, he exposed the slowness of the courts, in the endless case of Jarndyce and Jarndyce. In Hard Times, he criticised an education system and an industrial society that valued facts over feeling. His novels reached a large public, and helped to stir concern about child labour, poverty and debt.",
+                     "A Christmas Carol, published in December 1843, was a short story of ghosts and redemption, in which the mean Scrooge is reformed by the visits of three spirits. It sold out within days, and helped to shape the way that Christmas is celebrated in the English speaking world, with its emphasis on generosity and family. Dickens was also a great performer, and from 1858 he gave public readings of his work, with theatrical voices, to packed halls in Britain and America, and these tours wore out his health.",
+                     "He died on 9 June 1870, at his home in Kent, after a stroke, at the age of fifty eight, leaving his last novel, The Mystery of Edwin Drood, unfinished. He was buried in Westminster Abbey, in the Poets\u0027 Corner. Readers still love him for his humour and his compassion, and his novels remain in print around the world. He remains a model for how a popular storyteller can also hold up a mirror to a society."
+                 ],
+        "pointers":  [
+                         "The Charles Dickens Museum in London has a website on his life and works.",
+                         "The Britannica has an article on Charles Dickens.",
+                         "The book Charles Dickens: A Life, by Claire Tomalin, is a respected biography."
+                     ],
+        "ask":  "Can a story be both popular entertainment and a force for change?"
+    },
+    {
+        "id":  "top-589",
+        "title":  "Antoni Gaudi: the architect who copied nature",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "A Catalan architect covered Barcelona in curves, mosaics and towers, and spent more than forty years on one church that is still being finished.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "Antoni Gaudi was born in 1852 in the region of Catalonia in Spain, probably in Reus or nearby, to a family of coppersmiths. He grew up with a feeling for metal, form and space, and a love of the countryside. He moved to Barcelona to study architecture, and graduated in 1878. A famous remark by the director of the school is often quoted, that he did not know whether they were giving the diploma to a genius or to a madman.",
+                     "Gaudi worked at a time when Barcelona was a rich and growing city, and Catalan culture was undergoing a revival. He became a leading figure of the style called Modernisme, the Catalan version of Art Nouveau. But he developed a style of his own. Instead of straight lines, he used curves, spirals and arches shaped like a hanging chain, called catenary arches, which are strong because they follow the natural way that weight is carried. He once said that the straight line belongs to men, and the curved one to God.",
+                     "Nature was his teacher. He studied trees, bones, shells and mountains, and used their forms in his buildings. At the Casa Batllo, the roof is shaped like the back of a dragon, with scales made of ceramic tiles, and the balconies look like masks or skulls. At the Casa Mila, nicknamed La Pedrera, the stone quarry, the facade ripples like a wave, and the chimneys on the roof look like helmeted figures. In the Park Guell, a hillside garden, he made benches covered in colourful broken tiles in a technique called trencadis.",
+                     "He also designed his structures to be practical. He used natural light and air flow to cool buildings, and he made models using strings and weights, hung upside down, to find the best shape of an arch. Models like these helped him to work out forms that were difficult to draw. His designs were often built by craftsmen using local materials such as brick, stone, wrought iron and glass, and he worked closely with them on site.",
+                     "His great work is the Basilica of the Sagrada Familia, which he took over in 1883, a year after it was begun. It was meant to be a church paid for by donations, and the design became more and more ambitious. Its spires reach for the sky, its columns branch like trees, and its facades are covered in sculpture telling the story of the life of Christ. From about 1914, he devoted himself to it almost entirely, and even lived on the site.",
+                     "On 7 June 1926, Gaudi was crossing the street on his way to church when he was hit by a tram. He was not recognised, since he was dressed simply, and taxis refused to take him, so he was taken to a hospital for the poor. He died three days later, at the age of seventy three. His funeral drew huge crowds, and he is buried in the crypt of the Sagrada Familia.",
+                     "The church was far from complete when he died, and work has continued for nearly a century, with funds from ticket sales, and with the help of new tools such as computer modelling. The aim was to finish the main structure by around 2026, the hundredth anniversary of his death, though some of the sculpture and details will take longer. Seven of his works are UNESCO World Heritage Sites. His buildings are a reminder that architecture can be playful as well as practical, and that nature remains a rich source of ideas."
+                 ],
+        "pointers":  [
+                         "The Sagrada Familia website has the history and the building progress.",
+                         "UNESCO has a World Heritage entry for the Works of Antoni Gaudi.",
+                         "The book Gaudi: A Biography, by Gijs van Hensbergen, is a readable life."
+                     ],
+        "ask":  "Can a building be a work of art and also a good place to live?"
+    },
+    {
+        "id":  "top-590",
+        "title":  "LEGO: a carpenter\u0027s toy that took over the world",
+        "genre":  "Pop Culture \u0026 Media",
+        "hook":  "A Danish woodworker named his company with two words that mean play well, and then built a brick that fits together with every brick made since 1958.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "The story of LEGO begins in a small workshop in the Danish village of Billund. In 1932, a carpenter named Ole Kirk Christiansen, who had been hit by the economic depression, started making wooden toys such as ducks, yo yos and trucks. In 1934, he chose a name for his company by combining two Danish words, leg godt, meaning play well. Only later did he notice that the word lego could also be understood in Latin as I put together.",
+                     "After the Second World War, Christiansen bought a machine that could mould plastic, and in 1949 the company began to make plastic bricks, called Automatic Binding Bricks, which were inspired by a British toy by Kiddicraft. They had studs on top, and could be joined, but they did not hold together well and had little success at first. The company continued to make wooden toys as well, until a fire in 1960 destroyed the warehouse where they were stored. After that, it focused on plastic.",
+                     "The key invention came on 28 January 1958, when the company patented the modern brick, with hollow tubes on the underside that clutch the studs of the other bricks. The brick held together with a satisfying click, but could be pulled apart easily. It was invented by Godtfred Kirk Christiansen, Ole\u0027s son, who ran the firm after his father. The great virtue of the system is that it is compatible. A brick made in 1958 still fits with one made today.",
+                     "The company also set high standards. The bricks are made to a tolerance of a few thousandths of a millimetre, which is why they fit so well and do not wear out. In 1978, the minifigure was introduced, a small figure with a yellow face, movable arms and legs, and a smile, and it gave the system characters, so children could tell stories. Theme sets followed, such as Town, Castle, Space and Pirates, along with Technic for gears and motors, and Duplo for toddlers.",
+                     "In the early 2000s, the company ran into serious trouble. It had expanded into many products, and was losing money. It made a recovery by returning to its main business, by simplifying its product range, and by working with fans. The Lego Movie of 2014 was a hit, and was followed by video games, theme parks called Legoland and sets based on films such as Star Wars and Harry Potter. Adults also became buyers, with sets for architecture, flowers and spacecraft.",
+                     "LEGO has also become a medium for learning and creativity. Teachers use it to teach engineering and robotics, and there are competitions in which young people build robots with Mindstorms kits. Therapists use it to help children who find social situations hard. Artists such as Nathan Sawaya build full sized sculptures from bricks, and people share their designs online.",
+                     "The company is still owned by the Christiansen family, and is based in Billund. It has worked to make its bricks from more sustainable materials, with a target of removing oil from its products in the future, though the results of experiments have been mixed. LEGO shows how a simple, well made product, which allows people to invent their own uses, can last for generations.",
+                     "There is a human side to the bricks, too. The company employs designers in Billund, London, Boston and other places, who test new sets with children, and the fans who build and share their own models have a strong community. Every year, enthusiasts gather at conventions to show enormous creations, such as full size cars, and the company runs a programme called Ideas, in which fans can propose sets, which are produced if they win enough votes. It is a reminder that a good toy is not finished until a child, or a grown up, takes it and makes it their own."
+                 ],
+        "pointers":  [
+                         "The LEGO Group has a history page on its website.",
+                         "The Britannica has an article on LEGO.",
+                         "The book Brick by Brick, by David Robertson and Bill Breen, tells the story of the company\u0027s turnaround."
+                     ],
+        "ask":  "Why do the toys that let us build our own things last longest?"
+    },
+    {
+        "id":  "top-591",
+        "title":  "The first World Cup: Uruguay 1930",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Thirteen teams sailed to Montevideo, some for two weeks across the Atlantic, to play in the first football world championship.",
+        "theme":  "k20",
+        "minutes":  4,
+        "body":  [
+                     "By the late 1920s, football was the most popular sport in the world, and the Olympic football tournament, which had been won by Uruguay in 1924 and 1928, had been a great success. But the Olympics were for amateurs, and the game was moving towards professionalism. The president of the international federation FIFA, a Frenchman named Jules Rimet, had long dreamed of a competition of its own, open to all the best players. In 1929, FIFA decided to hold the first World Cup in 1930.",
+                     "The choice of the host fell on Uruguay. There were good reasons. The country was the reigning Olympic champion, and in 1930, it was celebrating the hundredth anniversary of its first constitution. It also offered to pay the travel costs for the teams, and to build a new stadium, the Estadio Centenario, in the capital, Montevideo, which had space for about ninety thousand people.",
+                     "Travel was a problem. In those days, the only way to reach South America from Europe was by ship, and the journey took about two weeks. European teams were reluctant to be away from their jobs for so long, and many declined. In the end, only four teams from Europe took part, France, Belgium, Romania and Yugoslavia, and the rest of the thirteen teams came from the Americas. The Romanian team, it is said, was selected by the king, Carol II, who also arranged for the players to get time off from work.",
+                     "The opening matches took place on 13 July 1930, when France played Mexico, and the French player Lucien Laurent scored the first goal in the history of the World Cup. The matches were played in two stadiums, and some had small crowds. The United States, which fielded a team of strong, tough players, reached the semi final, and lost to Argentina by six goals to one.",
+                     "The final, on 30 July 1930, was between the hosts and their neighbour across the River Plate, Argentina, who were old rivals. The atmosphere was tense, with many Argentines crossing the river by boat, and there were reports that the two sides could not agree on which ball to use. In the end, they played the first half with an Argentine ball, and the second half with a Uruguayan ball. Argentina led by two goals to one at half time, but Uruguay came back to win by four goals to two, in front of about 68,000 people.",
+                     "The winners were awarded the trophy that was named after Jules Rimet. It stayed in use until 1970, when Brazil, after winning for the third time, kept it for good. It was later stolen in Brazil, in 1983, and has never been found. A new trophy was made for later tournaments. Uruguay\u0027s win was celebrated with a national holiday, and the country went on to win the title again in 1950.",
+                     "The first World Cup was small, but it began a tradition that has grown into one of the biggest events in the world. The 2022 tournament in Qatar reached billions of viewers, and the competition has grown to forty eight teams in 2026. The story of the first one shows how a bold idea, and a determined host, can start something that outlasts its founders.",
+                     "A few other details are remembered with fondness. The French and Belgian teams, who travelled on the same ship, were joined by the referee Jules Rimet himself, who brought the trophy in his luggage. The matches were also recorded on film, which gives us a glimpse of the players, in their heavy boots and long shorts, and the crowds in their hats and ties. Football has changed enormously since, but many of the rules and the sense of national pride that began that July still sound very familiar."
+                 ],
+        "pointers":  [
+                         "FIFA has a history of the 1930 World Cup on its website.",
+                         "The Britannica has an article on the 1930 World Cup.",
+                         "The book Soccer in Sun and Shadow, by Eduardo Galeano, has a famous account of the early years."
+                     ],
+        "ask":  "How can a sport that began with thirteen teams become something that the whole world watches?"
+    },
+    {
+        "id":  "top-592",
+        "title":  "Kahneman and Tversky: the two friends who mapped our mental shortcuts",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "Two Israeli psychologists showed that people make predictable mistakes in judging chances, and a Nobel Prize in economics followed.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "In the late 1960s, two young psychologists at the Hebrew University of Jerusalem began a conversation that lasted for years. Daniel Kahneman was a quiet, doubtful man who had been born in Tel Aviv in 1934 and raised in France, where he survived the Second World War as a Jewish child. Amos Tversky, born in 1937 in Israel, was a confident, quick witted former paratrooper. They were very different, but they found that they could think better together than alone.",
+                     "At the time, most economists assumed that people are rational, and that they weigh costs and benefits in a consistent way. Kahneman and Tversky tested this with simple questions. They found that people do not act like calculators. Instead, they use mental shortcuts, called heuristics, which usually work well but can lead to systematic errors, known as biases.",
+                     "Their 1974 paper in the journal Science described three of these shortcuts. In the first, called representativeness, people judge the probability of something by how much it resembles a stereotype. In the second, availability, they judge how likely something is by how easily examples come to mind, so that people overestimate the risk of plane crashes after seeing news of one. In the third, anchoring, a number mentioned at the start affects later guesses, even when it is random.",
+                     "One of their famous examples is the Linda problem. Participants were told that Linda is thirty one, single, outspoken and bright, and that she studied philosophy and cared about social justice. They were asked which was more likely, that Linda is a bank teller, or that she is a bank teller and active in the feminist movement. Most chose the second, although it cannot be more probable than the first, since it adds a condition. It shows how a good story can beat logic.",
+                     "In 1979, they published a theory of how people make decisions when they face risk, which they called prospect theory. Its central discovery is loss aversion. Losing a hundred dollars hurts more than gaining a hundred dollars pleases, usually by about a factor of two. The theory also shows that people care about changes from a starting point, not just final totals, and that the way a choice is framed, as a gain or a loss, can change what people choose.",
+                     "Tversky died of cancer in 1996, at the age of fifty nine. In 2002, Kahneman received the Nobel Memorial Prize in Economic Sciences, and said that he would have shared it with Tversky, had he lived, since the prize is not awarded after death. In 2011, Kahneman published a bestselling book, Thinking, Fast and Slow, which describes two modes of thought, a fast, automatic one that he called System 1, and a slow, deliberate one called System 2. He died in March 2024.",
+                     "The partnership was the subject of The Undoing Project, a book by Michael Lewis. Their work helped to found the field of behavioural economics, and has influenced medicine, law, finance and government policy, where it has been used to design better choices, for example by making saving for retirement the default. Some of their findings have been challenged in replication studies, but the main insight stands. We are not as rational as we think, but knowing the traps can help us to avoid them.",
+                     "There is also a personal side to the story. The two men were said to finish each other\u0027s sentences, and they often wrote their papers together, taking turns at the keyboard, and even tossing a coin to decide the order of their names. The friendship cooled in the 1980s, when Tversky received more attention, but the two were reconciled before his death. Kahneman said later that working with Tversky was the best time of his life, and that the idea of two people thinking as one was the real discovery."
+                 ],
+        "pointers":  [
+                         "The Nobel Prize website has the 2002 economics prize and Kahneman\u0027s biography.",
+                         "The book Thinking, Fast and Slow, by Daniel Kahneman, is a popular summary of the work.",
+                         "The book The Undoing Project, by Michael Lewis, tells the story of the friendship."
+                     ],
+        "ask":  "Which mental shortcut do you rely on most often, and when has it led you astray?"
+    },
+    {
+        "id":  "top-593",
+        "title":  "Louis Braille: the teenager who gave the blind a way to read",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "A boy blinded in a childhood accident invented, at fifteen, a system of six raised dots that is still used around the world.",
+        "theme":  "k18",
+        "minutes":  4,
+        "body":  [
+                     "Louis Braille was born in 1809 in the village of Coupvray, near Paris, the son of a saddler. At the age of three, while playing in his father\u0027s workshop, he injured one of his eyes with a sharp tool called an awl. The wound became infected, and the infection spread to the other eye, so that by the age of five, he was completely blind. In those days, a blind child had few opportunities, and was often reduced to begging.",
+                     "Louis was clever and eager to learn, and with the help of a local priest and a teacher, he did well at the village school. At ten, he won a place at the Royal Institute for Blind Youth in Paris, one of the first schools of its kind. There, the pupils learned to read by feeling large raised letters, which were pressed into paper. This system was very slow, as the books were huge and heavy, and it was not possible for the blind to write for themselves.",
+                     "In 1821, a visitor came to the school. Charles Barbier, a retired army captain, had invented a system called night writing, so that soldiers could send messages in the dark, without speaking or using a light. It used a grid of twelve raised dots to represent sounds. Barbier hoped it would also be useful to the blind. The students tried it, and it was easier to feel than letters, but it was too complicated, since a twelve dot cell was larger than a fingertip can feel in a single touch.",
+                     "Louis, who was twelve, saw the problem, and set about improving it. He worked on it for years in his free time, using the same awl that had blinded him. By the age of fifteen, in 1824, he had devised a cell of only six dots, arranged in two columns of three. Each letter, number or punctuation mark was given a pattern of dots. With six dots, there are sixty three possible combinations, enough for the alphabet, punctuation and more. A fingertip could read a whole cell at once.",
+                     "He became a teacher at the Institute, and in 1829 published the first book describing the method, with further editions later, and he added signs for mathematics and music. He was also a fine organist, and played in Paris churches. Some of the school\u0027s directors, however, did not like the code, and for a time it was banned from the classroom, because they wanted the blind to use the same letters as the sighted. The pupils kept using it in secret.",
+                     "Louis Braille died of tuberculosis in 1852, at the age of forty three. Two years later, the Institute officially adopted his system, and it began to spread across Europe and America. In 1952, on the hundredth anniversary of his death, his body was moved to the Pantheon in Paris, where great figures of France are buried, but his hands were kept in his village, as a sign of the place of his work.",
+                     "Today, Braille is used in almost every language. It can be written with a slate and stylus, a Perkins typewriter or an electronic display, and it appears on signs, lift buttons, medicine packages and banknotes. It has been adapted to music, mathematics and computer code. Although audio books and screen readers are widespread, many blind people say that Braille is essential for literacy, spelling and independence. A system by a teenager has lasted two centuries, and it is a reminder that those who face a problem are often best placed to solve it."
+                 ],
+        "pointers":  [
+                         "The Britannica has an article on Louis Braille.",
+                         "The American Foundation for the Blind has pages on the history of Braille.",
+                         "The Royal National Institute of Blind People and the Braille Authority have resources on how Braille works."
+                     ],
+        "ask":  "What other tools were invented by the people who needed them most?"
+    },
+    {
+        "id":  "top-594",
+        "title":  "The Buddha: the prince who left his palace",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "According to the tradition, a sheltered young man in the foothills of the Himalayas saw four sights, left his home and spent years searching for an answer to suffering.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "The man who became the Buddha was born as Siddhartha Gautama, in a place called Lumbini, in what is now southern Nepal. His family belonged to a clan called the Shakya, and his father was a ruler or an important chief. Historians are not sure when he lived, but the traditional dates are the sixth to the fifth century before the common era, though some scholars now place his death a little later. Most of what we know comes from texts written down some time after his death, so the story contains both history and legend.",
+                     "According to the tradition, Siddhartha was brought up in luxury and kept away from the sight of suffering. He married and had a son. But at the age of twenty nine, he went out of the palace and saw four things, an old man, a sick man, a dead body and a wandering holy man. The first three showed him that old age, illness and death come to all, and the fourth suggested that there might be a way out. He left his home that night, and gave up his comfortable life.",
+                     "For about six years, he studied with teachers and tried severe fasting and self denial, until he was weak and almost starving. He then decided that this extreme path was no better than a life of luxury, and he found a middle way. He sat under a fig tree, in a place now called Bodh Gaya, in northern India, and resolved to stay until he understood. After a night of meditation, he is said to have reached enlightenment, which means a full awakening. He was about thirty five. From then on he was called the Buddha, meaning the awakened one.",
+                     "His first sermon was given at Sarnath, near Varanasi, to five former companions. In it, he set out the core of his teaching, the Four Noble Truths. The first is that life involves suffering, or dissatisfaction. The second is that suffering has a cause, which is craving and attachment. The third is that suffering can end. And the fourth is that there is a path to its end, called the Noble Eightfold Path, which includes right understanding, right action, right effort and right mindfulness, among other things.",
+                     "He taught for about forty five years, travelling around northern India with a growing group of monks and nuns, called the sangha, and with lay followers. He spoke in simple language, and often used parables and examples. He rejected the caste system as a measure of worth, and emphasised that each person must test the teaching for themselves. He is said to have died at the age of about eighty, in a place called Kushinagar, after a meal, and his last words were to strive on with diligence.",
+                     "After his death, his teaching spread. In the third century before the common era, the Indian emperor Ashoka supported Buddhism and sent missionaries to Sri Lanka and beyond. Over time, it developed into several main traditions: Theravada, found mainly in Sri Lanka and Southeast Asia, Mahayana, found in China, Korea, Japan and Vietnam, and Vajrayana, found in Tibet and Mongolia. Buddhism almost disappeared from India for centuries, but it flourished elsewhere in Asia.",
+                     "Today there are hundreds of millions of Buddhists in the world, and many more who have been influenced by its practices, such as meditation and mindfulness. It is a religion without a creator god in the usual sense, and it is sometimes described as a philosophy or a way of life. The central idea, that we can reduce suffering by understanding the mind, remains attractive to people of all backgrounds."
+                 ],
+        "pointers":  [
+                         "The Britannica has an article on the Buddha.",
+                         "Access to Insight and the Pali Text Society have translations of early Buddhist texts.",
+                         "The book What the Buddha Taught, by Walpola Rahula, is a classic short introduction."
+                     ],
+        "ask":  "Is it wisdom to look for the end of suffering, or does suffering teach us what matters?"
+    },
+    {
+        "id":  "top-595",
+        "title":  "Halloween: from the Celtic new year to trick or treat",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "A festival of the dead on the last night of October has been through many forms, from bonfires in Ireland to costumes in American suburbs.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "Halloween, celebrated on 31 October, is now a popular festival of costumes, sweets and spooky decorations. Its roots go back more than a thousand years. The name is a shortened form of All Hallows\u0027 Eve, the evening before All Hallows\u0027 Day, or All Saints\u0027 Day, on 1 November, a Christian feast to honour saints. But many of its customs seem to come from older traditions in the Celtic lands of Ireland, Scotland and Wales.",
+                     "The old Celtic year was divided into two main seasons, the light half and the dark half. The festival that marked the beginning of the dark half, around the end of October and the start of November, was called Samhain in Irish. It was the time when the harvest was over, cattle were brought down from the pastures and winter was coming. People lit bonfires, held feasts, and believed that the boundary between the living and the dead was thin, so that spirits could cross over. Some scholars caution that our knowledge of ancient Samhain comes mainly from medieval Irish texts, and is incomplete.",
+                     "When Christianity spread to the Celtic lands, the Church placed All Saints\u0027 Day on 1 November, and in the tenth century, All Souls\u0027 Day was added on 2 November, to pray for the souls of the dead. Many older customs continued under a new form. In medieval Britain and Ireland, poor people went from door to door, on All Souls\u0027 Day, offering prayers for the dead in exchange for small cakes, called soul cakes, a custom called souling. In Scotland and Ireland, young people went guising, dressing up in disguise and performing songs or tricks in return for food or coins.",
+                     "The carved lantern is also an old tradition. In Ireland and Britain, people carved turnips, mangel wurzels and potatoes, and put a candle inside, possibly to ward off spirits. A folk tale told of a man called Stingy Jack, who tricked the devil and was condemned to wander the earth with only a burning coal in a hollowed turnip, which is why such lanterns were called jack o\u0027lanterns. When Irish and Scottish immigrants went to North America in the nineteenth century, especially after the Irish famine of the 1840s, they brought the customs with them, and found that the pumpkin, which was native and plentiful, was easier to carve.",
+                     "In the United States, Halloween began to be a community event in the late nineteenth and early twentieth century, with parties, games and pranks. By the 1920s and 1930s, there was a problem with vandalism, and communities tried to channel the energy into more organised events. The custom of children going door to door and saying trick or treat became widespread after the Second World War, when sugar rationing ended, and sweets became cheaper.",
+                     "Today, Halloween is celebrated in many countries, including Canada, Ireland, Britain, Australia and parts of Europe, Latin America and Asia, often in a commercial form. It is a big business, with billions spent each year on costumes, sweets and decorations. In some places, it has been controversial, with debates about costumes that mock cultures, and about the dangers to children.",
+                     "It should not be confused with the Mexican Day of the Dead, on 1 and 2 November, which has its own roots in Indigenous and Catholic traditions, and is a joyful time for families to honour and remember their dead with altars, flowers and food. In both cases, people use stories of the dead to celebrate the living, and to face their fears with humour."
+                 ],
+        "pointers":  [
+                         "The Britannica has an article on Halloween.",
+                         "The Library of Congress has a page on the history of Halloween traditions.",
+                         "The book The Stations of the Sun, by Ronald Hutton, has a scholarly chapter on Hallowe\u0027en."
+                     ],
+        "ask":  "Why do we like to be frightened, when we know that we are safe?"
+    },
+    {
+        "id":  "top-596",
+        "title":  "Singapore: from a fishing outpost to a city state",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "A small island with no natural resources, expelled from Malaysia in 1965, became one of the richest countries per person in the world.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Singapore is a small island at the southern tip of the Malay Peninsula, about the size of a large city, with an area of around 735 square kilometres. It has no natural resources to speak of, not even enough fresh water, and a population that today is nearly six million. Yet it is one of the richest countries in the world per person, and one of the busiest ports. How it got there is one of the more discussed stories in modern political history.",
+                     "In 1819, a British official of the East India Company, Sir Stamford Raffles, landed on the island, which was then lightly settled, and saw its potential as a trading post on the route between India and China. He agreed with a local ruler to set up a base, and Singapore soon became a free port, without customs duties, attracting merchants from China, India, Malaysia and Europe. It became a British colony, and the population was a mixture of Chinese, Malays, Indians and others, a mix that remains.",
+                     "During the Second World War, Japan invaded the island in February 1942, in a campaign that British leaders called a disaster, and occupied it for three and a half years. After the war, Britain returned, but the demand for self rule grew. In 1959, Singapore became self governing, and Lee Kuan Yew, a Cambridge educated lawyer, became the first prime minister, leading the People\u0027s Action Party. In 1963, Singapore joined with Malaya, Sabah and Sarawak to form Malaysia.",
+                     "The union did not last. There were tensions over race, politics and economics, with riots in 1964, and the Malaysian leaders came to see the arrangement as unworkable. On 9 August 1965, Singapore separated from Malaysia, and became an independent republic. In a televised press conference, Lee, who was deeply moved, wept. He later called it a moment of anguish. The future looked bleak, with high unemployment and no hinterland.",
+                     "The government chose to open the economy to the world. It offered incentives to foreign companies to build factories, invested in ports and an airport, and trained workers. It also built public housing on a large scale, through the Housing and Development Board, which today houses about four fifths of the population in flats that most people own on long leases. It made English the common working language, alongside Mandarin, Malay and Tamil, and it set up a strong civil service with a reputation for honesty.",
+                     "The results have been striking. In 1965, income per person was a few hundred dollars. Today, it is among the highest in the world, and Singapore is a hub for finance, shipping, aviation and technology. It has one of the best education systems and some of the longest life expectancies. The first prime minister, Lee, served until 1990, and his son Lee Hsien Loong was prime minister from 2004 to 2024, when he was succeeded by Lawrence Wong.",
+                     "The model has also been criticised. The People\u0027s Action Party has ruled continuously since 1959, and critics argue that the government restricts political opposition, the media and public protest, and uses strict laws, such as on public order and defamation. Supporters answer that the system has delivered stability and prosperity. Singapore is a case that raises large questions about how states develop, and about the balance between freedom and order."
+                 ],
+        "pointers":  [
+                         "The National Library Board of Singapore has an online encyclopaedia, Singapore Infopedia.",
+                         "The Britannica has an article on Singapore.",
+                         "The book From Third World to First, by Lee Kuan Yew, is his own account of the transformation."
+                     ],
+        "ask":  "What would you give up, if anything, for security and prosperity?"
+    },
+    {
+        "id":  "top-597",
+        "title":  "George Orwell and the language of power",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "A writer who had served as a colonial policeman and fought in a civil war gave English the words Big Brother, doublethink and Orwellian.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "George Orwell was the pen name of Eric Arthur Blair, who was born in 1903 in Motihari, in British India, where his father worked in the opium department of the colonial government. The family returned to England when he was a baby, and he went to Eton on a scholarship. He did not go on to university. Instead, he joined the Indian Imperial Police in Burma in 1922, and served for five years. He came to hate the work, and the part that he played in an empire, and he later described the experience in the essay Shooting an Elephant and the novel Burmese Days.",
+                     "In 1927, he resigned and went to live among the poor in London and Paris, working as a dishwasher and tramping with vagrants, an experience he described in Down and Out in Paris and London, published in 1933 under the name Orwell for the first time. He also wrote about the miners of northern England, in The Road to Wigan Pier. In 1936, he went to Spain to report on the Civil War, and ended up fighting with a left wing militia. He was shot in the throat by a sniper, and survived. He saw how the left was divided, and how the communists suppressed rivals, and he described it in Homage to Catalonia.",
+                     "These experiences made him a committed democratic socialist and a fierce critic of totalitarianism, in whatever form. His most famous books are two short, fierce works of fiction. Animal Farm, published in 1945, is a fable about a revolution on a farm, in which the animals overthrow the farmer, only to be ruled by the pigs, who declare that all animals are equal, but some are more equal than others. It was a satire of the Russian Revolution and Stalin. Many publishers refused it at first, because the Soviet Union was an ally in the war.",
+                     "Nineteen Eighty-Four, published in June 1949, imagines a future in which a party rules the country of Oceania. Its leader is known as Big Brother, and there are telescreens that watch every move. Winston Smith, who works at the Ministry of Truth, rewriting history, begins a secret love affair and a private rebellion, and is eventually broken by the Thought Police in Room 101. The book introduced a vocabulary, including doublethink, thoughtcrime, Newspeak and memory hole, which has entered everyday speech.",
+                     "Orwell was just as concerned about the use of language. In his 1946 essay Politics and the English Language, he argued that vague, inflated writing is used to hide the truth, and that political language is designed to make lies sound truthful. He gave a set of six rules for clear writing, including never using a long word where a short one will do, and cutting out any word that can be cut. The essay is still used in writing courses.",
+                     "Orwell wrote much of Nineteen Eighty-Four on the remote Scottish island of Jura, while he was ill with tuberculosis. He died in London on 21 January 1950, at the age of forty six, a few months after it was published. He had asked to be buried in the churchyard of an English village, and a friend arranged a grave at Sutton Courtenay in Oxfordshire.",
+                     "The word Orwellian is now used to describe surveillance, propaganda and the manipulation of truth. Sales of Nineteen Eighty-Four rise whenever there is news of government monitoring or false statements. Orwell\u0027s lasting message is that freedom depends on the ability to say plainly what is true, and to go on saying it."
+                 ],
+        "pointers":  [
+                         "The Orwell Foundation has a website with his essays, diaries and biography.",
+                         "The Britannica has an article on George Orwell.",
+                         "The book Orwell: The Authorised Biography, by Bernard Crick, is a full account of his life."
+                     ],
+        "ask":  "Why does plain language matter so much for freedom?"
     }
 ]

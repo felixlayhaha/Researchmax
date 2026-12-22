@@ -44420,5 +44420,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  49
+    },
+    {
+        "id":  "k50-001",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which mountain range is Machu Picchu?",
+        "options":  [
+                        "The Andes",
+                        "The Alps",
+                        "The Rockies",
+                        "The Himalayas"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Peru.",
+        "source":  "https://whc.unesco.org/en/list/274/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-002",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which American explorer made Machu Picchu famous in 1911?",
+        "options":  [
+                        "Hiram Bingham",
+                        "Neil Armstrong",
+                        "Howard Carter",
+                        "Robert Peary"
+                    ],
+        "answer":  0,
+        "explanation":  "He was from Yale University.",
+        "source":  "https://www.britannica.com/place/Machu-Picchu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-003",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What is a neutron star?",
+        "options":  [
+                        "The collapsed core of a massive star",
+                        "A very young star",
+                        "A planet made of metal",
+                        "A type of comet"
+                    ],
+        "answer":  0,
+        "explanation":  "It remains after a supernova.",
+        "source":  "https://science.nasa.gov/universe/neutron-stars/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-004",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which student discovered the first pulsars in 1967?",
+        "options":  [
+                        "Jocelyn Bell",
+                        "Marie Curie",
+                        "Vera Rubin",
+                        "Cecilia Payne"
+                    ],
+        "answer":  0,
+        "explanation":  "She worked at Cambridge.",
+        "source":  "https://www.britannica.com/biography/Jocelyn-Bell-Burnell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What kind of animal is a firefly?",
+        "options":  [
+                        "A beetle",
+                        "A fly",
+                        "A moth",
+                        "A bee"
+                    ],
+        "answer":  0,
+        "explanation":  "It belongs to the family Lampyridae.",
+        "source":  "https://www.britannica.com/animal/firefly-insect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-006",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the chemical that fireflies use to make light called?",
+        "options":  [
+                        "Luciferin",
+                        "Chlorophyll",
+                        "Melanin",
+                        "Keratin"
+                    ],
+        "answer":  0,
+        "explanation":  "It reacts with oxygen.",
+        "source":  "https://www.britannica.com/animal/firefly-insect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-007",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which Dickens novel features the miser Ebenezer Scrooge?",
+        "options":  [
+                        "A Christmas Carol",
+                        "Oliver Twist",
+                        "Hard Times",
+                        "Bleak House"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1843.",
+        "source":  "https://www.britannica.com/biography/Charles-Dickens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-008",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "How were most of Dickens\u0027s novels first published?",
+        "options":  [
+                        "In weekly or monthly instalments",
+                        "As a single volume",
+                        "Only on stage",
+                        "As newspaper poems"
+                    ],
+        "answer":  0,
+        "explanation":  "This shaped his style.",
+        "source":  "https://www.britannica.com/biography/Charles-Dickens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-009",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which unfinished church is Antoni Gaudi best known for?",
+        "options":  [
+                        "The Sagrada Familia",
+                        "Notre Dame",
+                        "Saint Peter\u0027s Basilica",
+                        "Westminster Abbey"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Barcelona.",
+        "source":  "https://sagradafamilia.org/en/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-010",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What kind of arch did Gaudi often use, shaped like a hanging chain?",
+        "options":  [
+                        "A catenary arch",
+                        "A pointed arch",
+                        "A horseshoe arch",
+                        "A round arch"
+                    ],
+        "answer":  0,
+        "explanation":  "It follows the natural line of weight.",
+        "source":  "https://www.britannica.com/biography/Antoni-Gaudi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-011",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "In which country did LEGO begin?",
+        "options":  [
+                        "Denmark",
+                        "Germany",
+                        "Sweden",
+                        "Switzerland"
+                    ],
+        "answer":  0,
+        "explanation":  "It started in Billund.",
+        "source":  "https://www.lego.com/en-us/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-012",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What does the name LEGO come from?",
+        "options":  [
+                        "Two Danish words meaning play well",
+                        "A Latin word for brick",
+                        "The founder\u0027s surname",
+                        "A German word for toy"
+                    ],
+        "answer":  0,
+        "explanation":  "Leg godt.",
+        "source":  "https://www.lego.com/en-us/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-013",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which country hosted and won the first World Cup in 1930?",
+        "options":  [
+                        "Uruguay",
+                        "Brazil",
+                        "Argentina",
+                        "Italy"
+                    ],
+        "answer":  0,
+        "explanation":  "The final was in Montevideo.",
+        "source":  "https://www.britannica.com/event/1930-World-Cup",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-014",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "How many teams took part in the first World Cup?",
+        "options":  [
+                        "13",
+                        "8",
+                        "16",
+                        "24"
+                    ],
+        "answer":  0,
+        "explanation":  "Only four came from Europe.",
+        "source":  "https://www.britannica.com/event/1930-World-Cup",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-015",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Which psychologist won the 2002 Nobel prize in economics for work with Amos Tversky?",
+        "options":  [
+                        "Daniel Kahneman",
+                        "Sigmund Freud",
+                        "Carl Jung",
+                        "B. F. Skinner"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote Thinking, Fast and Slow.",
+        "source":  "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-016",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What does loss aversion mean?",
+        "options":  [
+                        "Losses hurt more than equal gains please",
+                        "People love taking risks",
+                        "People forget losses quickly",
+                        "Gains matter more than losses"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a part of prospect theory.",
+        "source":  "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/biographical/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-017",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "How many dots are in a Braille cell?",
+        "options":  [
+                        "Six",
+                        "Four",
+                        "Eight",
+                        "Twelve"
+                    ],
+        "answer":  0,
+        "explanation":  "They are in two columns of three.",
+        "source":  "https://www.britannica.com/topic/Braille-writing-system",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-018",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "How old was Louis Braille when he devised his system?",
+        "options":  [
+                        "Fifteen",
+                        "Five",
+                        "Thirty",
+                        "Fifty"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in 1824.",
+        "source":  "https://www.britannica.com/biography/Louis-Braille",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-019",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Under which kind of tree is the Buddha said to have attained enlightenment?",
+        "options":  [
+                        "A fig tree (bodhi tree)",
+                        "An oak",
+                        "A banyan only",
+                        "A pine"
+                    ],
+        "answer":  0,
+        "explanation":  "It was at Bodh Gaya.",
+        "source":  "https://www.britannica.com/biography/Buddha-founder-of-Buddhism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-020",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What are the Four Noble Truths about?",
+        "options":  [
+                        "Suffering and how to end it",
+                        "The creation of the world",
+                        "Rules of kingship",
+                        "The names of the gods"
+                    ],
+        "answer":  0,
+        "explanation":  "He taught them at Sarnath.",
+        "source":  "https://www.britannica.com/topic/Four-Noble-Truths",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-021",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What was the old Celtic festival that Halloween partly comes from?",
+        "options":  [
+                        "Samhain",
+                        "Beltane",
+                        "Imbolc",
+                        "Lughnasa"
+                    ],
+        "answer":  0,
+        "explanation":  "It marked the start of winter.",
+        "source":  "https://www.britannica.com/topic/Halloween",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year did Singapore become independent?",
+        "options":  [
+                        "1965",
+                        "1945",
+                        "1959",
+                        "1975"
+                    ],
+        "answer":  0,
+        "explanation":  "It separated from Malaysia.",
+        "source":  "https://www.britannica.com/place/Singapore",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-023",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which novel by George Orwell features Big Brother?",
+        "options":  [
+                        "Nineteen Eighty-Four",
+                        "Animal Farm",
+                        "Burmese Days",
+                        "Homage to Catalonia"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1949.",
+        "source":  "https://www.britannica.com/biography/George-Orwell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "k50-024",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which animals rule the farm in Orwell\u0027s Animal Farm?",
+        "options":  [
+                        "Pigs",
+                        "Horses",
+                        "Dogs",
+                        "Sheep"
+                    ],
+        "answer":  0,
+        "explanation":  "They say some animals are more equal.",
+        "source":  "https://www.britannica.com/topic/Animal-Farm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Don Quixote?",
+        "options":  [
+                        "Miguel de Cervantes",
+                        "Lope de Vega",
+                        "Federico Garcia Lorca",
+                        "Gabriel Garcia Marquez"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a Spanish writer.",
+        "source":  "https://www.britannica.com/topic/Don-Quixote-novel-by-Cervantes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does Don Quixote mistake windmills for?",
+        "options":  [
+                        "Giants",
+                        "Dragons",
+                        "Soldiers",
+                        "Castles"
+                    ],
+        "answer":  0,
+        "explanation":  "It is his most famous adventure.",
+        "source":  "https://www.britannica.com/topic/Don-Quixote-novel-by-Cervantes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which school does Harry attend in the first Harry Potter book?",
+        "options":  [
+                        "Hogwarts",
+                        "Beauxbatons",
+                        "Durmstrang",
+                        "Ilvermorny"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a school of witchcraft and wizardry.",
+        "source":  "https://www.britannica.com/topic/Harry-Potter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which year was Harry Potter and the Philosopher\u0027s Stone first published?",
+        "options":  [
+                        "1997",
+                        "1987",
+                        "2001",
+                        "1993"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from Bloomsbury.",
+        "source":  "https://www.britannica.com/topic/Harry-Potter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-005",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who wrote the song I Put a Spell on You that Nina Simone recorded?",
+        "options":  [
+                        "Screamin\u0027 Jay Hawkins",
+                        "Ray Charles",
+                        "Otis Redding",
+                        "Sam Cooke"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote it in 1956.",
+        "source":  "https://en.wikipedia.org/wiki/I_Put_a_Spell_on_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-006",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Which Greek myth is retold in Hadestown?",
+        "options":  [
+                        "Orpheus and Eurydice",
+                        "Perseus and Medusa",
+                        "Theseus and the Minotaur",
+                        "Icarus"
+                    ],
+        "answer":  0,
+        "explanation":  "The hero must not look back.",
+        "source":  "https://en.wikipedia.org/wiki/Hadestown",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-007",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "How many Tony Awards did Hadestown win in 2019?",
+        "options":  [
+                        "Eight",
+                        "Two",
+                        "Five",
+                        "Eleven"
+                    ],
+        "answer":  0,
+        "explanation":  "They included Best Musical.",
+        "source":  "https://en.wikipedia.org/wiki/Hadestown",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed the film Cabaret?",
+        "options":  [
+                        "Bob Fosse",
+                        "Stanley Kubrick",
+                        "Francis Ford Coppola",
+                        "Vincente Minnelli"
+                    ],
+        "answer":  0,
+        "explanation":  "He also directed All That Jazz.",
+        "source":  "https://en.wikipedia.org/wiki/Cabaret_(1972_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actress played Sally Bowles in the film Cabaret?",
+        "options":  [
+                        "Liza Minnelli",
+                        "Barbra Streisand",
+                        "Julie Andrews",
+                        "Judy Garland"
+                    ],
+        "answer":  0,
+        "explanation":  "She won an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Cabaret_(1972_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-010",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Aguirre, the Wrath of God?",
+        "options":  [
+                        "Werner Herzog",
+                        "Wim Wenders",
+                        "Rainer Werner Fassbinder",
+                        "Fritz Lang"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a German director.",
+        "source":  "https://en.wikipedia.org/wiki/Aguirre,_the_Wrath_of_God",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-011",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which actor played Aguirre?",
+        "options":  [
+                        "Klaus Kinski",
+                        "Max von Sydow",
+                        "Bruno Ganz",
+                        "Mads Mikkelsen"
+                    ],
+        "answer":  0,
+        "explanation":  "He was known for an intense style.",
+        "source":  "https://en.wikipedia.org/wiki/Aguirre,_the_Wrath_of_God",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which city is Borgen mainly set?",
+        "options":  [
+                        "Copenhagen",
+                        "Oslo",
+                        "Stockholm",
+                        "Helsinki"
+                    ],
+        "answer":  0,
+        "explanation":  "The title refers to the castle there.",
+        "source":  "https://en.wikipedia.org/wiki/Borgen_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What job does Birgitte Nyborg win in Borgen?",
+        "options":  [
+                        "Prime minister",
+                        "Foreign minister",
+                        "Mayor",
+                        "President"
+                    ],
+        "answer":  0,
+        "explanation":  "She is the first woman to hold it in the series.",
+        "source":  "https://en.wikipedia.org/wiki/Borgen_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What does Dix pour cent, the French title of Call My Agent!, mean?",
+        "options":  [
+                        "Ten percent",
+                        "Ten stars",
+                        "Ten agents",
+                        "Ten days"
+                    ],
+        "answer":  0,
+        "explanation":  "It refers to an agent\u0027s commission.",
+        "source":  "https://en.wikipedia.org/wiki/Call_My_Agent!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In Call My Agent!, who plays the famous clients?",
+        "options":  [
+                        "Real actors playing themselves",
+                        "Fictional actors only",
+                        "Animated characters",
+                        "Unknown extras"
+                    ],
+        "answer":  0,
+        "explanation":  "Stars like Juliette Binoche appear.",
+        "source":  "https://en.wikipedia.org/wiki/Call_My_Agent!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "Which novel is the series Pachinko based on?",
+        "options":  [
+                        "Pachinko by Min Jin Lee",
+                        "Kafka on the Shore",
+                        "Norwegian Wood",
+                        "Snow Country"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 2017.",
+        "source":  "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What lifts the house in Up?",
+        "options":  [
+                        "Balloons",
+                        "A hurricane",
+                        "A rocket",
+                        "Giant birds"
+                    ],
+        "answer":  0,
+        "explanation":  "Thousands of them.",
+        "source":  "https://en.wikipedia.org/wiki/Up_(2009_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which film festival did Up open in 2009?",
+        "options":  [
+                        "Cannes",
+                        "Venice",
+                        "Sundance",
+                        "Berlin"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first animated film to open it.",
+        "source":  "https://en.wikipedia.org/wiki/Up_(2009_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-019",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Castle in the Sky?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Isao Takahata",
+                        "Mamoru Hosoda",
+                        "Makoto Shinkai"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first Studio Ghibli film.",
+        "source":  "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-020",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What is the floating island in Castle in the Sky called?",
+        "options":  [
+                        "Laputa",
+                        "Atlantis",
+                        "Avalon",
+                        "Lilliput"
+                    ],
+        "answer":  0,
+        "explanation":  "The name comes from Gulliver\u0027s Travels.",
+        "source":  "https://en.wikipedia.org/wiki/Castle_in_the_Sky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many guesses do you get in Wordle?",
+        "options":  [
+                        "Six",
+                        "Four",
+                        "Eight",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "The word has five letters.",
+        "source":  "https://en.wikipedia.org/wiki/Wordle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which newspaper bought Wordle in 2022?",
+        "options":  [
+                        "The New York Times",
+                        "The Guardian",
+                        "The Washington Post",
+                        "The Wall Street Journal"
+                    ],
+        "answer":  0,
+        "explanation":  "The price was reported to be in the low seven figures.",
+        "source":  "https://en.wikipedia.org/wiki/Wordle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Neuromancer?",
+        "options":  [
+                        "William Gibson",
+                        "Philip K. Dick",
+                        "Isaac Asimov",
+                        "Ursula K. Le Guin"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1984.",
+        "source":  "https://en.wikipedia.org/wiki/Neuromancer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
+    },
+    {
+        "id":  "e50-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which genre did Neuromancer help to create?",
+        "options":  [
+                        "Cyberpunk",
+                        "Steampunk",
+                        "Space opera",
+                        "Gothic horror"
+                    ],
+        "answer":  0,
+        "explanation":  "It mixes high technology with low life.",
+        "source":  "https://en.wikipedia.org/wiki/Neuromancer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  50
     }
 ]
