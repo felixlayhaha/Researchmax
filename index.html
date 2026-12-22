@@ -66,9 +66,9 @@
     </a>
     <a class="tile board" href="groups.html">
       <div class="big">🏆</div>
-      <div class="kicker" data-i18n="tile.l.kicker">Compete</div>
-      <h2 data-i18n="tile.l.title">Leaderboard</h2>
-      <p data-i18n="tile.l.sub">See who's ahead.</p>
+      <div class="kicker" data-i18n="tile.l.kicker">Together</div>
+      <h2 data-i18n="tile.l.title">Groups</h2>
+      <p data-i18n="tile.l.sub">Chat, compete and share a wallpaper with your people.</p>
     </a>
   </div>
 
@@ -87,8 +87,10 @@
 <script src="site.js"></script>
 <script src="config.js"></script>
 <script src="cloud.js"></script>
+<script src="reads.js"></script>
 <script>
 const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);
+window.addEventListener('load', () => window.TogetherReads.badges()); window.addEventListener('langchange', () => window.TogetherReads.badges());
 
 $('pick').onclick = () => $('file').click();
 $('file').onchange = e => {

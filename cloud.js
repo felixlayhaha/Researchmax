@@ -99,6 +99,8 @@
     syncScores,
     syncGames,
     gameBoard: code => rpc('game_board', { p_code: code }),
+    submitReads: (kinds, days) => rpc('submit_reads', { p_kinds: kinds, p_days: days }),
+    groupReads: code => rpc('group_reads', { p_code: code }),
     streakOf
   };
 })();
