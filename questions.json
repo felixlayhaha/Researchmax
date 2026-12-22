@@ -40772,5 +40772,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  45
+    },
+    {
+        "id":  "k46-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "What was the original name of the Colosseum?",
+        "options":  [
+                        "The Flavian Amphitheatre",
+                        "The Circus Maximus",
+                        "The Golden House",
+                        "The Forum Arena"
+                    ],
+        "answer":  0,
+        "explanation":  "It was named after the dynasty that built it.",
+        "source":  "https://www.britannica.com/topic/Colosseum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What was the awning that shaded the Colosseum called?",
+        "options":  [
+                        "The velarium",
+                        "The hypogeum",
+                        "The cavea",
+                        "The podium"
+                    ],
+        "answer":  0,
+        "explanation":  "Sailors operated it.",
+        "source":  "https://www.britannica.com/topic/Colosseum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which city was the capital of the Byzantine Empire?",
+        "options":  [
+                        "Constantinople",
+                        "Athens",
+                        "Rome",
+                        "Alexandria"
+                    ],
+        "answer":  0,
+        "explanation":  "It is now called Istanbul.",
+        "source":  "https://www.britannica.com/topic/Varangian-Guard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which Norwegian prince served in the Varangian Guard before becoming king?",
+        "options":  [
+                        "Harald Hardrada",
+                        "Erik the Red",
+                        "Cnut the Great",
+                        "Olaf Tryggvason"
+                    ],
+        "answer":  0,
+        "explanation":  "He died at Stamford Bridge in 1066.",
+        "source":  "https://www.britannica.com/topic/Varangian-Guard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did the Hindenburg disaster occur?",
+        "options":  [
+                        "1937",
+                        "1929",
+                        "1945",
+                        "1912"
+                    ],
+        "answer":  0,
+        "explanation":  "It happened at Lakehurst, New Jersey.",
+        "source":  "https://airandspace.si.edu/collection-objects/hindenburg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which gas filled the Hindenburg?",
+        "options":  [
+                        "Hydrogen",
+                        "Helium",
+                        "Methane",
+                        "Oxygen"
+                    ],
+        "answer":  0,
+        "explanation":  "It is highly flammable.",
+        "source":  "https://airandspace.si.edu/collection-objects/hindenburg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which Venezuelan lake is famous for its almost constant lightning?",
+        "options":  [
+                        "Lake Maracaibo",
+                        "Lake Titicaca",
+                        "Lake Victoria",
+                        "Lake Nicaragua"
+                    ],
+        "answer":  0,
+        "explanation":  "The lightning occurs where the Catatumbo River enters it.",
+        "source":  "https://earthobservatory.nasa.gov/images/84991/lightning-capital-of-the-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "About how many nights a year does Catatumbo lightning occur?",
+        "options":  [
+                        "About 260",
+                        "About 20",
+                        "About 100",
+                        "About 365"
+                    ],
+        "answer":  0,
+        "explanation":  "It occurs for hours at a time.",
+        "source":  "https://earthobservatory.nasa.gov/images/84991/lightning-capital-of-the-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Whose moons did Ole Romer use to show that light has a finite speed?",
+        "options":  [
+                        "Jupiter\u0027s",
+                        "Mars\u0027s",
+                        "Saturn\u0027s",
+                        "Earth\u0027s"
+                    ],
+        "answer":  0,
+        "explanation":  "The moon was Io.",
+        "source":  "https://www.britannica.com/biography/Ole-Romer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "About how fast does light travel?",
+        "options":  [
+                        "300,000 km per second",
+                        "3,000 km per second",
+                        "30,000 km per second",
+                        "3 million km per second"
+                    ],
+        "answer":  0,
+        "explanation":  "Romer\u0027s era figures were somewhat lower.",
+        "source":  "https://www.britannica.com/biography/Ole-Romer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "In which year did Mount St Helens erupt?",
+        "options":  [
+                        "1980",
+                        "1950",
+                        "1991",
+                        "2004"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in May.",
+        "source":  "https://www.usgs.gov/volcanoes/mount-st-helens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "In which US state is Mount St Helens?",
+        "options":  [
+                        "Washington",
+                        "Oregon",
+                        "Alaska",
+                        "Hawaii"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in the Cascade Range.",
+        "source":  "https://www.usgs.gov/volcanoes/mount-st-helens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "On which island did the thylacine survive until the 1930s?",
+        "options":  [
+                        "Tasmania",
+                        "New Zealand",
+                        "Madagascar",
+                        "Borneo"
+                    ],
+        "answer":  0,
+        "explanation":  "It is an island state of Australia.",
+        "source":  "https://australian.museum/learn/animals/mammals/thylacine/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What kind of animal was the thylacine?",
+        "options":  [
+                        "A marsupial",
+                        "A dog",
+                        "A cat",
+                        "A rodent"
+                    ],
+        "answer":  0,
+        "explanation":  "Females carried young in a pouch.",
+        "source":  "https://australian.museum/learn/animals/mammals/thylacine/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "What is the mistake of expecting red after many blacks called?",
+        "options":  [
+                        "The gambler\u0027s fallacy",
+                        "The sunk cost fallacy",
+                        "The base rate fallacy",
+                        "The halo effect"
+                    ],
+        "answer":  0,
+        "explanation":  "It is also called the Monte Carlo fallacy.",
+        "source":  "https://www.britannica.com/topic/gamblers-fallacy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "How many pockets does a European roulette wheel have?",
+        "options":  [
+                        "37",
+                        "36",
+                        "38",
+                        "40"
+                    ],
+        "answer":  0,
+        "explanation":  "Numbers 0 to 36.",
+        "source":  "https://www.britannica.com/topic/gamblers-fallacy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What did Percy Spencer notice melting in his pocket?",
+        "options":  [
+                        "A candy bar",
+                        "A pencil",
+                        "A coin",
+                        "A candle"
+                    ],
+        "answer":  0,
+        "explanation":  "He was working near a magnetron.",
+        "source":  "https://www.britannica.com/technology/microwave-oven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What was the first commercial microwave oven called?",
+        "options":  [
+                        "The Radarange",
+                        "The Magnetron",
+                        "The Amana Quick",
+                        "The Raycook"
+                    ],
+        "answer":  0,
+        "explanation":  "Raytheon introduced it in 1947.",
+        "source":  "https://www.britannica.com/technology/microwave-oven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which country had the hundred trillion dollar banknote?",
+        "options":  [
+                        "Zimbabwe",
+                        "Venezuela",
+                        "Germany",
+                        "Argentina"
+                    ],
+        "answer":  0,
+        "explanation":  "It was issued in 2009.",
+        "source":  "https://www.britannica.com/money/hyperinflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Roughly how fast must prices rise per month to be called hyperinflation?",
+        "options":  [
+                        "More than 50 percent",
+                        "More than 5 percent",
+                        "More than 10 percent",
+                        "More than 100 percent"
+                    ],
+        "answer":  0,
+        "explanation":  "The usual definition is a monthly rate above that figure.",
+        "source":  "https://www.britannica.com/money/hyperinflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which battle shocked Henry Dunant into founding the Red Cross movement?",
+        "options":  [
+                        "Solferino",
+                        "Waterloo",
+                        "Gettysburg",
+                        "Sedan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was fought in 1859 in Italy.",
+        "source":  "https://www.icrc.org/en/who-we-are/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In which year was the first Geneva Convention signed?",
+        "options":  [
+                        "1864",
+                        "1914",
+                        "1949",
+                        "1801"
+                    ],
+        "answer":  0,
+        "explanation":  "Twelve states signed.",
+        "source":  "https://www.icrc.org/en/who-we-are/history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-023",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which philosopher wrote I think, therefore I am?",
+        "options":  [
+                        "Rene Descartes",
+                        "Immanuel Kant",
+                        "John Locke",
+                        "Baruch Spinoza"
+                    ],
+        "answer":  0,
+        "explanation":  "He was French.",
+        "source":  "https://plato.stanford.edu/entries/descartes/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "k46-024",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "In which country is the Kumbh Mela held?",
+        "options":  [
+                        "India",
+                        "Nepal",
+                        "Sri Lanka",
+                        "Thailand"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Hindu festival at river sites.",
+        "source":  "https://ich.unesco.org/en/RL/kumbh-mela-01258",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Sam Spade in The Maltese Falcon?",
+        "options":  [
+                        "Humphrey Bogart",
+                        "Cary Grant",
+                        "James Cagney",
+                        "Edward G. Robinson"
+                    ],
+        "answer":  0,
+        "explanation":  "He also starred in Casablanca.",
+        "source":  "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed The Maltese Falcon?",
+        "options":  [
+                        "John Huston",
+                        "Orson Welles",
+                        "Howard Hawks",
+                        "Alfred Hitchcock"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first film as director.",
+        "source":  "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1941_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who plays Monsieur Hulot in Mon Oncle?",
+        "options":  [
+                        "Jacques Tati",
+                        "Louis de Funes",
+                        "Fernandel",
+                        "Pierre Richard"
+                    ],
+        "answer":  0,
+        "explanation":  "He also directed the film.",
+        "source":  "https://en.wikipedia.org/wiki/Mon_Oncle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Which Academy Award did Mon Oncle win?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Actor"
+                    ],
+        "answer":  0,
+        "explanation":  "It won in 1959.",
+        "source":  "https://en.wikipedia.org/wiki/Mon_Oncle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Poetry (2010)?",
+        "options":  [
+                        "Lee Chang-dong",
+                        "Bong Joon-ho",
+                        "Park Chan-wook",
+                        "Kim Ki-duk"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made Burning.",
+        "source":  "https://en.wikipedia.org/wiki/Poetry_(2010_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What health problem does Mija face in Poetry?",
+        "options":  [
+                        "Early Alzheimer\u0027s disease",
+                        "Blindness",
+                        "Deafness",
+                        "Heart disease"
+                    ],
+        "answer":  0,
+        "explanation":  "She starts to forget words.",
+        "source":  "https://en.wikipedia.org/wiki/Poetry_(2010_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which author wrote the novel on which Guide is based?",
+        "options":  [
+                        "R. K. Narayan",
+                        "Rabindranath Tagore",
+                        "Premchand",
+                        "Salman Rushdie"
+                    ],
+        "answer":  0,
+        "explanation":  "He also created the town of Malgudi.",
+        "source":  "https://en.wikipedia.org/wiki/Guide_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who plays Raju in Guide?",
+        "options":  [
+                        "Dev Anand",
+                        "Raj Kapoor",
+                        "Dilip Kumar",
+                        "Amitabh Bachchan"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a charming tourist guide.",
+        "source":  "https://en.wikipedia.org/wiki/Guide_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Offside (2006)?",
+        "options":  [
+                        "Jafar Panahi",
+                        "Abbas Kiarostami",
+                        "Asghar Farhadi",
+                        "Majid Majidi"
+                    ],
+        "answer":  0,
+        "explanation":  "He has been banned from filmmaking in Iran.",
+        "source":  "https://en.wikipedia.org/wiki/Offside_(2006_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What sport are the girls trying to watch in Offside?",
+        "options":  [
+                        "Football",
+                        "Basketball",
+                        "Volleyball",
+                        "Wrestling"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a World Cup qualifier.",
+        "source":  "https://en.wikipedia.org/wiki/Offside_(2006_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who directed Pixote?",
+        "options":  [
+                        "Hector Babenco",
+                        "Fernando Meirelles",
+                        "Walter Salles",
+                        "Glauber Rocha"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born in Argentina and worked in Brazil.",
+        "source":  "https://en.wikipedia.org/wiki/Pixote",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "In which Brazilian city is Pixote set?",
+        "options":  [
+                        "Sao Paulo",
+                        "Rio de Janeiro",
+                        "Brasilia",
+                        "Salvador"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the biggest city in the country.",
+        "source":  "https://en.wikipedia.org/wiki/Pixote",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-013",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who directed and starred in Lionheart (2018)?",
+        "options":  [
+                        "Genevieve Nnaji",
+                        "Funke Akindele",
+                        "Ramsey Nouah",
+                        "Kunle Afolayan"
+                    ],
+        "answer":  0,
+        "explanation":  "She is one of Nollywood\u0027s biggest stars.",
+        "source":  "https://en.wikipedia.org/wiki/Lionheart_(2018_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-014",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Why was Lionheart disqualified from the Oscars race?",
+        "options":  [
+                        "Most of its dialogue is in English",
+                        "It was too short",
+                        "It was a documentary",
+                        "It had been released earlier"
+                    ],
+        "answer":  0,
+        "explanation":  "The rules required a language other than English.",
+        "source":  "https://en.wikipedia.org/wiki/Lionheart_(2018_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which war is MASH set?",
+        "options":  [
+                        "The Korean War",
+                        "The Vietnam War",
+                        "The Second World War",
+                        "The Gulf War"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a field hospital comedy.",
+        "source":  "https://en.wikipedia.org/wiki/MASH_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who plays Hawkeye Pierce?",
+        "options":  [
+                        "Alan Alda",
+                        "Henry Winkler",
+                        "Tom Hanks",
+                        "Ted Danson"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote and directed episodes.",
+        "source":  "https://en.wikipedia.org/wiki/MASH_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which real book inspired The Secret of Kells?",
+        "options":  [
+                        "The Book of Kells",
+                        "The Book of Hours",
+                        "The Lindisfarne Gospels",
+                        "The Domesday Book"
+                    ],
+        "answer":  0,
+        "explanation":  "It is kept at Trinity College Dublin.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_of_Kells",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which studio made The Secret of Kells?",
+        "options":  [
+                        "Cartoon Saloon",
+                        "Aardman",
+                        "Studio Ghibli",
+                        "Pixar"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based in Kilkenny.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_of_Kells",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What is the hero of The Secret of Monkey Island called?",
+        "options":  [
+                        "Guybrush Threepwood",
+                        "Larry Laffer",
+                        "Sam",
+                        "Manny Calavera"
+                    ],
+        "answer":  0,
+        "explanation":  "He wants to become a pirate.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "How are duels won in The Secret of Monkey Island?",
+        "options":  [
+                        "By trading insults",
+                        "By fast reflexes",
+                        "By dice rolls",
+                        "By cheating"
+                    ],
+        "answer":  0,
+        "explanation":  "You learn the right comeback.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_of_Monkey_Island",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What can you not see in Hanabi?",
+        "options":  [
+                        "Your own cards",
+                        "The table",
+                        "The other players",
+                        "The score"
+                    ],
+        "answer":  0,
+        "explanation":  "You hold them facing away from you.",
+        "source":  "https://en.wikipedia.org/wiki/Hanabi_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which award did Hanabi win in 2013?",
+        "options":  [
+                        "Spiel des Jahres",
+                        "Game of the Year",
+                        "Golden Joystick",
+                        "Hugo Award"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a top German prize for family games.",
+        "source":  "https://en.wikipedia.org/wiki/Hanabi_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who played The Koln Concert?",
+        "options":  [
+                        "Keith Jarrett",
+                        "Bill Evans",
+                        "Thelonious Monk",
+                        "Herbie Hancock"
+                    ],
+        "answer":  0,
+        "explanation":  "He is an American pianist.",
+        "source":  "https://en.wikipedia.org/wiki/The_K%C3%B6ln_Concert",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
+    },
+    {
+        "id":  "e46-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "In which city is the Fringe festival held every August?",
+        "options":  [
+                        "Edinburgh",
+                        "London",
+                        "Dublin",
+                        "Glasgow"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the capital of Scotland.",
+        "source":  "https://en.wikipedia.org/wiki/Edinburgh_Festival_Fringe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  46
     }
 ]
