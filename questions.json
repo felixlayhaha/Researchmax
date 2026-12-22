@@ -32564,5 +32564,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  36
+    },
+    {
+        "id":  "k37-001",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What did Marie Tharp notice running along the crest of the Mid-Atlantic Ridge?",
+        "options":  [
+                        "A rift valley",
+                        "A volcano chain",
+                        "A coral reef",
+                        "An ice sheet"
+                    ],
+        "answer":  0,
+        "explanation":  "The V-shaped notch suggested the crust was being pulled apart.",
+        "source":  "https://www.aip.org/history-programs/niels-bohr-library/ex-libris-universum/marie-tharps-discovery-mid-ocean-ridge-rift",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-002",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which painter helped produce the 1977 World Ocean Floor map from Tharp and Heezen\u0027s data?",
+        "options":  [
+                        "Heinrich Berann",
+                        "Claude Monet",
+                        "Ansel Adams",
+                        "Gustav Klimt"
+                    ],
+        "answer":  0,
+        "explanation":  "He was known for his panoramas of the Alps.",
+        "source":  "https://www.sciencenews.org/article/marie-tharp-maps-plate-tectonics-seafloor-cartography",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In which valley was Tutankhamun\u0027s tomb found?",
+        "options":  [
+                        "The Valley of the Kings",
+                        "The Nile Delta",
+                        "The Valley of the Queens",
+                        "The Fayum"
+                    ],
+        "answer":  0,
+        "explanation":  "Howard Carter\u0027s team found it in 1922.",
+        "source":  "https://www.nationalgeographic.com/history/article/howard-carter-tomb-tutankhamun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-004",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Who financed Howard Carter\u0027s search for Tutankhamun\u0027s tomb?",
+        "options":  [
+                        "Lord Carnarvon",
+                        "Lord Byron",
+                        "Cecil Rhodes",
+                        "Winston Churchill"
+                    ],
+        "answer":  0,
+        "explanation":  "Carnarvon died in 1923, which fed the curse legend.",
+        "source":  "https://www.nationalgeographic.com/history/article/howard-carter-tomb-tutankhamun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-005",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "What kind of writing system did Sequoyah create?",
+        "options":  [
+                        "A syllabary",
+                        "An alphabet of 26 letters",
+                        "Picture writing",
+                        "Knot records"
+                    ],
+        "answer":  0,
+        "explanation":  "Each symbol stands for a syllable of Cherokee.",
+        "source":  "https://education.nationalgeographic.org/resource/sequoyah-and-creation-cherokee-syllabary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-006",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What was the name of the newspaper first printed in 1828 in both English and Cherokee?",
+        "options":  [
+                        "The Cherokee Phoenix",
+                        "The Cherokee Times",
+                        "The Talking Leaf",
+                        "The Seneca Gazette"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often described as the first Native American newspaper.",
+        "source":  "https://www.history.com/news/cherokee-sequoyah-written-language",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-007",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "In which book of 1748 did Hume give a short version of the problem of induction?",
+        "options":  [
+                        "An Enquiry Concerning Human Understanding",
+                        "Leviathan",
+                        "Critique of Pure Reason",
+                        "Meditations"
+                    ],
+        "answer":  0,
+        "explanation":  "The argument is in section four of the Enquiry.",
+        "source":  "https://plato.stanford.edu/archives/spr2024/entries/induction-problem/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-008",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "According to Hume, what produces our expectation that the future will be like the past?",
+        "options":  [
+                        "Custom or habit",
+                        "Pure logic",
+                        "Divine revelation",
+                        "Mathematical proof"
+                    ],
+        "answer":  0,
+        "explanation":  "He located the source in psychology, not in reason.",
+        "source":  "https://plato.stanford.edu/archives/spr2024/entries/induction-problem/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-009",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "In which German city was Clara Schumann born?",
+        "options":  [
+                        "Leipzig",
+                        "Berlin",
+                        "Vienna",
+                        "Hamburg"
+                    ],
+        "answer":  0,
+        "explanation":  "She was born on 13 September 1819.",
+        "source":  "https://en.wikipedia.org/wiki/Clara_Schumann",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-010",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which composer was a close friend of Clara Schumann, and had works she premiered?",
+        "options":  [
+                        "Johannes Brahms",
+                        "Richard Wagner",
+                        "Franz Liszt",
+                        "Giuseppe Verdi"
+                    ],
+        "answer":  0,
+        "explanation":  "She also gave first performances of her husband Robert\u0027s works.",
+        "source":  "https://en.wikipedia.org/wiki/Clara_Schumann",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-011",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "To which goddess is the Inner Shrine at Ise dedicated?",
+        "options":  [
+                        "Amaterasu",
+                        "Izanami",
+                        "Benzaiten",
+                        "Kannon"
+                    ],
+        "answer":  0,
+        "explanation":  "Amaterasu is the Shinto sun goddess.",
+        "source":  "https://www.worldhistory.org/Ise_Grand_Shrine/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-012",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "How often are the main buildings of Ise Shrine rebuilt in the Shikinen Sengu ritual?",
+        "options":  [
+                        "Every 20 years",
+                        "Every 100 years",
+                        "Every year",
+                        "Every 500 years"
+                    ],
+        "answer":  0,
+        "explanation":  "The most recent completed rebuilding was in 2013, the 62nd.",
+        "source":  "https://www.worldhistory.org/Ise_Grand_Shrine/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-013",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In what year did the Swedish warship Vasa sink on its maiden voyage?",
+        "options":  [
+                        "1628",
+                        "1492",
+                        "1714",
+                        "1588"
+                    ],
+        "answer":  0,
+        "explanation":  "It sailed about 1,300 metres on 10 August 1628.",
+        "source":  "https://www.vasamuseet.se/en/visit/exhibitions/brickwrecks/brickwrecks-english-text/vasa/first-the-worst",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-014",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Why did the wood of the Vasa survive so well in the Baltic?",
+        "options":  [
+                        "Cold, low-oxygen, low-salt water",
+                        "Warm tropical water",
+                        "A coating of tar",
+                        "Constant tides"
+                    ],
+        "answer":  0,
+        "explanation":  "Shipworms do not thrive in the brackish Baltic water.",
+        "source":  "https://archive.archaeology.org/1207/features/vasa_warship_sweden_stockholm_harbor.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-015",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which country is the Okavango Delta?",
+        "options":  [
+                        "Botswana",
+                        "Kenya",
+                        "Egypt",
+                        "South Africa"
+                    ],
+        "answer":  0,
+        "explanation":  "It is an inland delta in the Kalahari.",
+        "source":  "https://en.wikipedia.org/wiki/Okavango_Delta",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-016",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Where does most of the water in the Okavango Delta originate?",
+        "options":  [
+                        "Rain in the Angolan highlands",
+                        "Melting Himalayan snow",
+                        "The Indian Ocean",
+                        "Underground springs"
+                    ],
+        "answer":  0,
+        "explanation":  "The flood reaches Botswana during its dry winter.",
+        "source":  "https://earthobservatory.nasa.gov/images/78166/not-your-usual-flooding-in-botswana",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-017",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "On which coast did Mary Anning hunt for fossils?",
+        "options":  [
+                        "The Dorset coast near Lyme Regis",
+                        "The Cornish coast",
+                        "The Yorkshire coast",
+                        "The Norfolk coast"
+                    ],
+        "answer":  0,
+        "explanation":  "The cliffs there date to the Jurassic.",
+        "source":  "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-018",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What type of animal was the first skeleton Anning is credited with finding as a girl?",
+        "options":  [
+                        "An ichthyosaur",
+                        "A pterosaur",
+                        "A mammoth",
+                        "A stegosaur"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a marine reptile, shaped a little like a dolphin.",
+        "source":  "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-019",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What did the Jacquard loom use to control weaving patterns?",
+        "options":  [
+                        "Punched cards",
+                        "Magnets",
+                        "Steam valves",
+                        "Electric sensors"
+                    ],
+        "answer":  0,
+        "explanation":  "Each card set up one row of the design.",
+        "source":  "https://www.columbia.edu/cu/computinghistory/jacquard.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which inventor borrowed the punched-card idea for his Analytical Engine?",
+        "options":  [
+                        "Charles Babbage",
+                        "Thomas Edison",
+                        "Alan Turing",
+                        "Samuel Morse"
+                    ],
+        "answer":  0,
+        "explanation":  "Ada Lovelace compared the engine to the Jacquard loom.",
+        "source":  "https://cacm.acm.org/blogcacm/charles-babbage-and-the-loom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which Swedish doctor co-founded Gapminder and wrote Factfulness with his family?",
+        "options":  [
+                        "Hans Rosling",
+                        "Anders Celsius",
+                        "Dag Hammarskjold",
+                        "Carl Linnaeus"
+                    ],
+        "answer":  0,
+        "explanation":  "He gave a famous TED talk in 2006.",
+        "source":  "https://www.gapminder.org/ignorance/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "In Rosling\u0027s test, how did people on average do compared with random guessing?",
+        "options":  [
+                        "Worse than chance",
+                        "Slightly better",
+                        "Exactly the same",
+                        "Perfect"
+                    ],
+        "answer":  0,
+        "explanation":  "The average respondent got only about two of the first twelve questions right.",
+        "source":  "https://www.gapminder.org/ignorance/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-023",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which modern country is Catalhoyuk?",
+        "options":  [
+                        "Turkey",
+                        "Iraq",
+                        "Greece",
+                        "Egypt"
+                    ],
+        "answer":  0,
+        "explanation":  "It is on the Konya Plain.",
+        "source":  "https://www.nationalgeographic.com/history/history-magazine/article/early-agricultural-settlement-catalhoyuk-turkey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "k37-024",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "How did people enter the houses at Catalhoyuk?",
+        "options":  [
+                        "Through a hole in the roof",
+                        "Through underground tunnels",
+                        "By a street door",
+                        "By a drawbridge"
+                    ],
+        "answer":  0,
+        "explanation":  "The houses were packed together with no streets.",
+        "source":  "https://www.thecollector.com/why-did-catalhoyuk-have-no-streets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Arrival (2016)?",
+        "options":  [
+                        "Denis Villeneuve",
+                        "Christopher Nolan",
+                        "Ridley Scott",
+                        "Steven Spielberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It stars Amy Adams as a linguist.",
+        "source":  "https://en.wikipedia.org/wiki/Arrival_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Whose short story is Arrival based on?",
+        "options":  [
+                        "Ted Chiang",
+                        "Isaac Asimov",
+                        "Philip K. Dick",
+                        "Arthur C. Clarke"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is called Story of Your Life, from 1998.",
+        "source":  "https://en.wikipedia.org/wiki/Arrival_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-003",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which city is Derry Girls set?",
+        "options":  [
+                        "Derry",
+                        "Belfast",
+                        "Dublin",
+                        "Cork"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in the mid-1990s.",
+        "source":  "https://en.wikipedia.org/wiki/Derry_Girls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-004",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who created and wrote Derry Girls?",
+        "options":  [
+                        "Lisa McGee",
+                        "Phoebe Waller-Bridge",
+                        "Sharon Horgan",
+                        "Caitlin Moran"
+                    ],
+        "answer":  0,
+        "explanation":  "It first aired on Channel 4 on 4 January 2018.",
+        "source":  "https://en.wikipedia.org/wiki/Derry_Girls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-005",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What are the small green characters in Kerbal Space Program called?",
+        "options":  [
+                        "Kerbals",
+                        "Gnomes",
+                        "Martians",
+                        "Plumbers"
+                    ],
+        "answer":  0,
+        "explanation":  "You build rockets for their space agency.",
+        "source":  "https://en.wikipedia.org/wiki/Squad_(company)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-006",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "In which country is Squad, the developer of Kerbal Space Program, based?",
+        "options":  [
+                        "Mexico",
+                        "Sweden",
+                        "Japan",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "The company is in Mexico City.",
+        "source":  "https://en.wikipedia.org/wiki/Squad_(company)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Little Women?",
+        "options":  [
+                        "Louisa May Alcott",
+                        "Jane Austen",
+                        "Emily Bronte",
+                        "Mark Twain"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in two parts in 1868 and 1869.",
+        "source":  "https://www.history.com/this-day-in-history/first-volume-of-little-women-is-published",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which March sister wants to be a writer in Little Women?",
+        "options":  [
+                        "Jo",
+                        "Meg",
+                        "Beth",
+                        "Amy"
+                    ],
+        "answer":  0,
+        "explanation":  "Jo is loosely based on Alcott herself.",
+        "source":  "https://www.history.com/this-day-in-history/first-volume-of-little-women-is-published",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-009",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which Amy Winehouse song won Record of the Year at the 2008 Grammys?",
+        "options":  [
+                        "Rehab",
+                        "Valerie",
+                        "Tears Dry on Their Own",
+                        "Love Is a Losing Game"
+                    ],
+        "answer":  0,
+        "explanation":  "It also won Song of the Year.",
+        "source":  "https://www.grammy.com/news/amy-winehouse-wins-record-year-rehab-2008-grammy-rewind",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-010",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which producer worked with Salaam Remi on much of Back to Black?",
+        "options":  [
+                        "Mark Ronson",
+                        "Rick Rubin",
+                        "Quincy Jones",
+                        "Brian Eno"
+                    ],
+        "answer":  0,
+        "explanation":  "The Dap-Kings also played on several tracks.",
+        "source":  "https://en.wikipedia.org/wiki/Back_to_Black",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "On which island is Anne of Green Gables set?",
+        "options":  [
+                        "Prince Edward Island",
+                        "Vancouver Island",
+                        "Newfoundland",
+                        "Cape Breton Island"
+                    ],
+        "answer":  0,
+        "explanation":  "The fictional community is Avonlea.",
+        "source":  "https://thecanadianencyclopedia.ca/en/article/lucy-maud-montgomery",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who adopts Anne Shirley in Anne of Green Gables?",
+        "options":  [
+                        "Matthew and Marilla Cuthbert",
+                        "The Pye family",
+                        "Miss Stacy",
+                        "The Barry family"
+                    ],
+        "answer":  0,
+        "explanation":  "They had meant to adopt a boy.",
+        "source":  "https://thecanadianencyclopedia.ca/en/article/lucy-maud-montgomery",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which Irish studio made Song of the Sea (2014)?",
+        "options":  [
+                        "Cartoon Saloon",
+                        "Pixar",
+                        "Aardman",
+                        "Studio Ghibli"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Tomm Moore.",
+        "source":  "https://en.wikipedia.org/wiki/Song_of_the_Sea_(2014_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-014",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What mythical creature features in Song of the Sea?",
+        "options":  [
+                        "A selkie",
+                        "A dragon",
+                        "A kraken",
+                        "A banshee"
+                    ],
+        "answer":  0,
+        "explanation":  "A selkie is a seal that can become a human.",
+        "source":  "https://en.wikipedia.org/wiki/Song_of_the_Sea_(2014_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed and starred in Kung Fu Hustle?",
+        "options":  [
+                        "Stephen Chow",
+                        "Jackie Chan",
+                        "Jet Li",
+                        "Ang Lee"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2004 and 2005.",
+        "source":  "https://en.wikipedia.org/wiki/Kung_Fu_Hustle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What is the name of the tenement block in Kung Fu Hustle?",
+        "options":  [
+                        "Pig Sty Alley",
+                        "Dragon Court",
+                        "Jade Gate",
+                        "Iron Fist Hall"
+                    ],
+        "answer":  0,
+        "explanation":  "The residents are secretly kung fu masters.",
+        "source":  "https://en.wikipedia.org/wiki/Kung_Fu_Hustle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-017",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Which actor won the CÃ©sar for Best Actor for The Intouchables?",
+        "options":  [
+                        "Omar Sy",
+                        "Jean Dujardin",
+                        "Gerard Depardieu",
+                        "Vincent Cassel"
+                    ],
+        "answer":  0,
+        "explanation":  "FranÃ§ois Cluzet was nominated for the same award.",
+        "source":  "https://en.wikipedia.org/wiki/The_Intouchables",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-018",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "The Intouchables is based on the true friendship between Philippe Pozzo di Borgo and whom?",
+        "options":  [
+                        "Abdel Sellou",
+                        "Omar Sy",
+                        "Claude Lelouch",
+                        "Michel Gondry"
+                    ],
+        "answer":  0,
+        "explanation":  "Sellou was his carer.",
+        "source":  "https://en.wikipedia.org/wiki/The_Intouchables",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-019",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who wrote The House of the Spirits?",
+        "options":  [
+                        "Isabel Allende",
+                        "Gabriel Garcia Marquez",
+                        "Laura Esquivel",
+                        "Mario Vargas Llosa"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in Spanish in 1982.",
+        "source":  "https://www.wikipedia.org/wiki/The_House_of_Spirits",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-020",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "In which city did Isabel Allende live in exile while writing The House of the Spirits?",
+        "options":  [
+                        "Caracas",
+                        "Madrid",
+                        "Paris",
+                        "Mexico City"
+                    ],
+        "answer":  0,
+        "explanation":  "She lived there for thirteen years.",
+        "source":  "https://www.historytoday.com/archive/portrait-author-historian/isabel-allendes-chilean-exorcism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-021",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who hosted the British version of Whose Line Is It Anyway?",
+        "options":  [
+                        "Clive Anderson",
+                        "Graham Norton",
+                        "Jonathan Ross",
+                        "Paul Merton"
+                    ],
+        "answer":  0,
+        "explanation":  "It began on BBC Radio 4 in 1988.",
+        "source":  "https://comedy.co.uk/tv/whose_line_is_it_anyway/about",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-022",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Who hosted the American version of Whose Line Is It Anyway?",
+        "options":  [
+                        "Drew Carey",
+                        "Jay Leno",
+                        "Conan O\u0027Brien",
+                        "Steve Harvey"
+                    ],
+        "answer":  0,
+        "explanation":  "Ryan Stiles and Colin Mochrie were regulars.",
+        "source":  "https://en.wikipedia.org/wiki/Whose_Line_Is_It_Anyway%3F_(UK_TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which musician is the subject of Searching for Sugar Man?",
+        "options":  [
+                        "Rodriguez",
+                        "Bob Dylan",
+                        "Neil Young",
+                        "Leonard Cohen"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a folk singer from Detroit.",
+        "source":  "https://en.wikipedia.org/wiki/Searching_for_Sugar_Man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
+    },
+    {
+        "id":  "e37-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "In which country did Rodriguez become hugely popular without knowing it?",
+        "options":  [
+                        "South Africa",
+                        "Australia",
+                        "Brazil",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "The film won the Oscar for Best Documentary in 2013.",
+        "source":  "https://en.wikipedia.org/wiki/Searching_for_Sugar_Man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  37
     }
 ]
