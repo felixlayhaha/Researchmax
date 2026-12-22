@@ -52,6 +52,12 @@
       <h2 data-i18n="tile.e.title">Today's pick</h2>
       <p id="eSub" data-i18n="tile.e.sub">A film, book, game or song to share, from anywhere in the world.</p>
     </a>
+    <a class="tile archive" href="archive.html">
+      <div class="big">🗂️</div>
+      <div class="kicker" data-i18n="r.arch.kicker">Look back</div>
+      <h2 data-i18n="r.arch.title">Archive</h2>
+      <p id="aSub" data-i18n="r.arch.sub">Every past day, searchable, and anything you haven't finished.</p>
+    </a>
     <a class="tile quiz" href="quiz.html">
       <div class="big">❓</div>
       <div class="kicker" data-i18n="tile.q.kicker">Play</div>
@@ -64,6 +70,10 @@
       <h2 data-i18n="gm.title">Games</h2>
       <p data-i18n="g.tile.sub">Word search, guess the character and a weekly crossword.</p>
     </a>
+    <section class="notes" id="notes">
+      <div class="nhead"><span class="big">🔔</span><div><div class="kicker" data-i18n="n.kicker">For you</div><h2 data-i18n="n.title">Notifications</h2></div><span id="nbadge" class="nbadge" hidden></span></div>
+      <div id="nlist" class="nlist"><div class="nempty" data-i18n="n.loading">Checking…</div></div>
+    </section>
     <a class="tile board" href="groups.html">
       <div class="big">🏆</div>
       <div class="kicker" data-i18n="tile.l.kicker">Together</div>
@@ -90,7 +100,36 @@
 <script src="reads.js"></script>
 <script>
 const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);
-window.addEventListener('load', () => window.TogetherReads.badges()); window.addEventListener('langchange', () => window.TogetherReads.badges());
+async function loadNotes() {
+  const C = window.TogetherCloud, R = window.TogetherReads, box = $('nlist'), badge = $('nbadge');
+  const say = k => { box.innerHTML = '<div class="nempty">' + T.esc(I.t(k)) + '</div>'; badge.hidden = true; };
+  if (!C || !C.configured) { say('n.nogroup'); return; }
+  try {
+    const gs = await C.myGroups();
+    if (!gs || !gs.length) { say('n.nogroup'); return; }
+    const items = [];
+    let rem = [];
+    try { rem = await C.myReminders(); } catch (e) {}
+    const stale = [];
+    rem.forEach(r => {
+      if (R.done(r.kind, Number(r.day))) { stale.push(r.id); return; }
+      items.push({ ic: '🔔', href: R.pageOf(r.kind) + '?d=' + r.day + '&r=' + r.id,
+        t: I.t('n.remind', { name: r.nickname }), s: I.t(r.kind === 'k' ? 'r.tab.k' : 'r.tab.e') + ' · ' + R.short(Number(r.day)) });
+    });
+    if (stale.length) C.markRemindersRead(stale).catch(() => {});
+    const codes = gs.map(g => g.code), seen = codes.map(c => { try { return Number(localStorage.getItem('together.seen.' + c) || 0); } catch (e) { return 0; } });
+    let un = [];
+    try { un = await C.chatUnread(codes, seen); } catch (e) {}
+    un.forEach(u => { if (Number(u.unread) > 0) items.push({ ic: '💬', href: 'group.html?g=' + encodeURIComponent(u.code),
+      t: I.t('n.chat', { n: u.unread, group: u.name }), s: (u.last_nick ? u.last_nick + ': ' : '') + String(u.last_body || '').slice(0, 80) }); });
+    if (!items.length) { say('n.none'); return; }
+    box.innerHTML = items.map(x => '<a class="nitem" href="' + T.esc(x.href) + '"><span class="ni">' + x.ic + '</span><span class="nt">' + T.esc(x.t) + '<small>' + T.esc(x.s) + '</small></span></a>').join('');
+    badge.textContent = items.length; badge.hidden = false;
+  } catch (e) { say('n.none'); }
+}
+window.addEventListener('load', () => { window.TogetherReads.badges(); loadNotes(); });
+window.addEventListener('langchange', () => { window.TogetherReads.badges(); loadNotes(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) loadNotes(); });
 
 $('pick').onclick = () => $('file').click();
 $('file').onchange = e => {

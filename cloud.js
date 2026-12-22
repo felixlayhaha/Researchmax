@@ -101,6 +101,10 @@
     gameBoard: code => rpc('game_board', { p_code: code }),
     submitReads: (kinds, days) => rpc('submit_reads', { p_kinds: kinds, p_days: days }),
     groupReads: code => rpc('group_reads', { p_code: code }),
+    sendReminder: (code, nick, kind, day) => rpc('send_reminder', { p_code: code, p_nick: nick, p_kind: kind, p_day: day }),
+    myReminders: () => rpc('my_reminders'),
+    markRemindersRead: ids => rpc('mark_reminders_read', { p_ids: ids }),
+    chatUnread: (codes, seen) => rpc('chat_unread', { p_codes: codes, p_seen: seen }),
     streakOf
   };
 })();

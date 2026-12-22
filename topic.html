@@ -26,6 +26,8 @@
 <script>
 const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);
 let list = [], offset = 0;
+const qd = new URLSearchParams(location.search).get('d');
+if (qd && /^\d+$/.test(qd)) offset = Math.min(0, Number(qd) - T.dayNumber(0));
 
 function render(keepScroll) {
   if (!list.length) return;

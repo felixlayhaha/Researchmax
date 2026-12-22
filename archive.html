@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-title="title.archive">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Archive</title>
+<link rel="stylesheet" href="site.css">
+<style>
+.atabs{display:flex;gap:8px;margin:6px 0 12px}
+.atabs button{flex:1;border:0;border-radius:999px;padding:10px 14px;font:inherit;cursor:pointer;background:rgba(255,255,255,.15);color:inherit}
+.atabs button.sel{background:#fff;color:#2b1a55;font-weight:700}
+#q{width:100%;box-sizing:border-box;border:0;border-radius:12px;padding:12px 14px;font:inherit;margin:0 0 14px}
+.asec{margin:18px 0 8px;font-size:1.05rem}
+.arows{display:grid;gap:6px}
+a.arow{display:grid;grid-template-columns:96px 1fr auto;gap:8px;align-items:center;text-decoration:none;color:inherit;background:rgba(255,255,255,.1);border-radius:10px;padding:9px 11px}
+a.arow:hover{background:rgba(255,255,255,.2)}
+.arow .ad{font-size:.8rem;opacity:.8}.arow .at{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.arow b{font-size:.78rem}.arow b.ok{color:#9fe3b9}.arow b.mi{color:#ffd27a}
+.arow small{grid-column:2/4;opacity:.85}
+.todo{background:rgba(255,190,90,.14);border:1px solid rgba(255,210,120,.5);border-radius:14px;padding:6px 12px 12px;margin-top:22px}
+.aempty{opacity:.8;padding:8px 2px}
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="index.html" data-i18n="home">← Home</a>
+  <h1 data-i18n="r.arch.title">Archive</h1>
+  <div class="atabs"><button type="button" data-k="k" data-i18n="r.tab.k">📚 Knowledge</button><button type="button" data-k="e" data-i18n="r.tab.e">🎬 Entertainment</button></div>
+  <input id="q" type="search" data-i18n-ph="r.search" placeholder="Search a day or a topic, e.g. Dec 21 or volcano">
+  <div id="all" class="arows"></div>
+  <section class="todo"><h2 class="asec" data-i18n="r.todo">⚑ Not done yet</h2><div id="todo" class="arows"></div></section>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script src="reads.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, R = window.TogetherReads, $ = id => document.getElementById(id);
+let kind = new URLSearchParams(location.search).get('k') === 'e' ? 'e' : 'k';
+const lists = {}; let gp = null;
+
+function load(k) {
+  if (lists[k]) return Promise.resolve(lists[k]);
+  return fetch(k === 'k' ? 'topics.json' : 'entertainment.json').then(r => r.json()).then(d => (lists[k] = d));
+}
+const en = day => new Date(day * 86400000).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', weekday: 'long', timeZone: 'UTC' });
+const iso = day => new Date(day * 86400000).toISOString().slice(0, 10);
+
+function row(d, it) {
+  const dn = R.done(kind, d), t = R.today(), missed = !dn && d < t && d >= Math.max(R.startDay(), R.first());
+  const th = T.THEMES[it.theme] || {};
+  const st = dn ? '<b class="ok">✓ ' + T.esc(I.t('r.st.read')) + '</b>' : missed ? '<b class="mi">⚑ ' + T.esc(I.t('r.st.missed')) + '</b>' : d === t ? '<b>' + T.esc(I.t('today')) + '</b>' : '<b></b>';
+  let g = '';
+  if (gp && d <= t) {
+    const f = R.finishedBy(gp, kind, d);
+    if (f.length) g = '<small>👥 ' + T.esc(I.t('r.g.some', { names: f.join(', ') })) + '</small>';
+    else if (gp.members.length > 1 && d < t) g = '<small>👥 ' + T.esc(I.t('r.g.none')) + '</small>';
+  }
+  return '<a class="arow" href="' + R.pageOf(kind) + '?d=' + d + '"><span class="ad">' + T.esc(R.short(d)) + '</span><span class="at">' + T.esc(it.title.replace(/\*/g, '')) + '</span>' + st + g + '</a>';
+}
+
+async function draw() {
+  document.querySelectorAll('.atabs button').forEach(b => b.classList.toggle('sel', b.dataset.k === kind));
+  const list = await load(kind), t = R.today(), first = R.first();
+  const qs = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  let h = '', n = 0;
+  for (let d = t; d >= first; d--) {
+    const it = T.itemFor(list, d, kind), th = T.THEMES[it.theme] || {};
+    if (qs.length) {
+      const hay = (T.dateLabel(d - t) + ' ' + en(d) + ' ' + iso(d) + ' ' + it.title + ' ' + (it.hook || '') + ' ' + (th.genre || '') + ' ' + I.genre(th.genre || '')).toLowerCase();
+      if (!qs.every(w => hay.indexOf(w) >= 0)) continue;
+    }
+    h += row(d, it); n++;
+  }
+  $('all').innerHTML = h || '<div class="aempty">' + T.esc(I.t('r.none')) + '</div>';
+  const m = R.missed(kind);
+  $('todo').innerHTML = m.length ? m.map(d => row(d, T.itemFor(list, d, kind))).join('') : '<div class="aempty">🎉 ' + T.esc(I.t('r.alldone')) + '</div>';
+}
+
+document.querySelectorAll('.atabs button').forEach(b => b.onclick = () => { kind = b.dataset.k; draw(); });
+$('q').oninput = draw;
+window.addEventListener('langchange', draw);
+R.loadGroup().then(g => { gp = g; draw(); });
+draw();
+</script>
+</body>
+</html>

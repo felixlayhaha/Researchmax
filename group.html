@@ -160,6 +160,7 @@ async function poll(force) {
   if (tab !== 'chat' || document.hidden) return;
   try {
     const r = await C.messages(code);
+    if (r.length) { try { localStorage.setItem('together.seen.' + code, String(Math.max.apply(null, r.map(m => Number(m.id))))); } catch (e) {} }
     const s = r.map(m => m.id + ':' + (m.edited_at || '')).join(',');
     if (force || s !== sig) { const first = sig === ''; msgs = r; drawMsgs(); sig = s || '-'; if (first) $('msgs').scrollTop = $('msgs').scrollHeight; }
   } catch (e) { fail(e); }
