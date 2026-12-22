@@ -7663,5 +7663,185 @@
         "start":  "Listen to Take Five, and tap along, counting to five.",
         "together":  "Try to count the beats on another track from the album, and see if you can find where the pattern changes.",
         "ask":  "Why can an unusual rhythm feel natural once you have heard it a few times?"
+    },
+    {
+        "id":  "ent-pick-508",
+        "theme":  "e1",
+        "title":  "Dr. Strangelove",
+        "hook":  "A Cold War comedy in which a few men in a room manage to start the end of the world, made with a straight face.",
+        "medium":  "Film · UK/USA · 1964",
+        "body":  [
+                     "Dr. Strangelove, or How I Learned to Stop Worrying and Love the Bomb, is a black comedy directed by Stanley Kubrick. It begins when a deranged American general sends bombers to attack the Soviet Union, and the president, his advisers and a British officer try to stop them in time. The story moves between a bomber, an air force base and the War Room in Washington.",
+                     "Peter Sellers plays three roles: the British officer, the American president and the title character, a former Nazi scientist who is now a weapons adviser. George C. Scott plays a general in the War Room, and Sterling Hayden the general who starts the crisis. Much of the humour comes from people speaking calmly about terrible things.",
+                     "The film was made at the height of fear of nuclear war, only two years after the Cuban Missile Crisis, and it was nominated for several Academy Awards. It is often listed among the greatest comedies, and its War Room, with its huge circular table, is one of the best known sets in cinema."
+                 ],
+        "start":  "Watch the opening on the bomber and the first scene in the War Room, and notice what the film does not explain.",
+        "together":  "Afterwards, talk about why a joke can sometimes say more about fear than a serious film can.",
+        "ask":  "Why do we laugh at what frightens us most?"
+    },
+    {
+        "id":  "ent-pick-509",
+        "theme":  "e2",
+        "title":  "The Wages of Fear",
+        "hook":  "Four desperate men agree to drive two trucks loaded with nitroglycerin over a mountain road, for money that could change their lives.",
+        "medium":  "Film · France · 1953",
+        "body":  [
+                     "The Wages of Fear is a French thriller directed by Henri-Georges Clouzot, based on a novel by Georges Arnaud. It is set in a squalid town in Latin America, where foreigners are stuck without money or a way to leave. When an oil well far away catches fire, a company needs men to carry nitroglycerin, a very unstable explosive, over rough roads to put out the blaze. The pay is high, and so is the risk.",
+                     "Four men take the job, two to a truck, with Yves Montand and Charles Vanel among them. The first part of the film is slow, showing the town and its despair. The second part, the journey, is some of the most tense cinema ever made, with every bump in the road a threat.",
+                     "The film won the Palme d\u0027Or at the Cannes Film Festival in 1953 and the Golden Bear in Berlin in 1954. It was remade in 1977 as Sorcerer, by William Friedkin. Many viewers find that the slow first half makes the second even more gripping."
+                 ],
+        "start":  "Watch the first half hour in the town, and notice how the film makes you want to leave.",
+        "together":  "Grip a cushion together during the trucks, and then talk about what you would have done.",
+        "ask":  "How much would it take for you to accept a risk like this?"
+    },
+    {
+        "id":  "ent-pick-510",
+        "theme":  "e3",
+        "title":  "Nobody Knows",
+        "hook":  "Four children are left alone in a Tokyo apartment by their mother, and they try to carry on as if nothing is wrong.",
+        "medium":  "Film · Japan · 2004",
+        "body":  [
+                     "Nobody Knows is a Japanese film directed by Hirokazu Kore-eda. It tells the story of a mother who moves with her four children into a small apartment, where the youngest are hidden, because the landlord has rules against too many children. Then one day she leaves a note and some money, and goes away. The eldest, a twelve year old boy named Akira, has to look after his brothers and sisters.",
+                     "The film is based on a real case from the 1980s, but Kore-eda does not make it into a sensational story. He follows the children over a year, as the money runs out, the seasons change, and they find ways to keep up their play. The camera stays at their level, and the pace is slow and gentle.",
+                     "Yuya Yagira, who played Akira, was fourteen when the film was made, and he won the prize for Best Actor at the Cannes Film Festival in 2004, the youngest man to do so. It is an affecting film that is not manipulative, and it is a good introduction to Kore-eda\u0027s work."
+                 ],
+        "start":  "Watch the first twenty minutes, when the family moves in, and notice how carefully the film shows the rules they have to follow.",
+        "together":  "After watching, talk about the people in a neighbourhood who might have noticed, and what they could have done.",
+        "ask":  "What do we owe to the people who live near us, but whom we barely know?"
+    },
+    {
+        "id":  "ent-pick-511",
+        "theme":  "e9",
+        "title":  "Sesame Street",
+        "hook":  "A street where a bird, a monster and a grouch teach children their letters, and which has been on television for more than fifty years.",
+        "medium":  "TV series · USA · 1969",
+        "body":  [
+                     "Sesame Street is an American children\u0027s television programme that began in November 1969 on public television. It was created by Joan Ganz Cooney and Lloyd Morrisett, and produced by the Children\u0027s Television Workshop. The aim was to use the techniques of television, such as short sketches, songs and catchy repetition, to help young children, especially those from poor families, to prepare for school.",
+                     "The show is set on a city street, where people of different backgrounds live. The puppets, or Muppets, created by Jim Henson, include Big Bird, Bert and Ernie, Cookie Monster, Oscar the Grouch and Elmo, who joined later. The programme mixes puppets and human actors with animation and films, and it has had many famous guests.",
+                     "It has won more Emmy Awards than any other television show, and versions of it have been made in dozens of countries, with local characters and languages. The show has also dealt with serious subjects, such as death and diversity, in a way that children can follow. Many adults remember songs that they learned from it."
+                 ],
+        "start":  "Look for a classic clip on the internet, such as Bert and Ernie, or Kermit\u0027s news reports.",
+        "together":  "Sing or recite a song that each of you remembers from childhood, and see how much you know.",
+        "ask":  "What is the best thing you learned as a child from a screen?"
+    },
+    {
+        "id":  "ent-pick-512",
+        "theme":  "e11",
+        "title":  "Fantastic Planet",
+        "hook":  "On a distant planet, giant blue aliens keep small humans as pets, and a young man learns to fight back.",
+        "medium":  "Film · France/Czechoslovakia · 1973",
+        "body":  [
+                     "Fantastic Planet, in French La Planete sauvage, is an animated science fiction film directed by Rene Laloux. The artwork is by the French illustrator Roland Topor, and the story is based on a novel by Stefan Wul. It is set on the planet Ygam, where blue giants called Draags rule, and where small human beings, called Oms, are kept as pets or hunted as pests.",
+                     "The hero is Terr, an Om boy who is taken as a pet by a young Draag girl. He secretly learns from the educational device she uses, and with this knowledge he escapes to join a group of wild Oms. The film becomes a story about oppression and the struggle for survival.",
+                     "The animation was done in Czechoslovakia, using cut out figures, and has a unique, dreamlike look, with strange plants and creatures that seem to come from surrealist paintings. The music is by Alain Goraguer. The film won the Special Jury Prize at the Cannes Film Festival in 1973, and has become a cult classic."
+                 ],
+        "start":  "Watch the opening sequence, in which a small woman is chased by giant hands, and see how the film sets its tone.",
+        "together":  "Describe the Draags and the Oms as if they were an allegory, and decide who they represent.",
+        "ask":  "Why can strange imagery sometimes tell a more honest story than realistic imagery?"
+    },
+    {
+        "id":  "ent-pick-513",
+        "theme":  "e12",
+        "title":  "Grim Fandango",
+        "hook":  "A travel agent in the land of the dead tries to help a soul reach the afterlife, in a game that mixes film noir and Mexican folklore.",
+        "medium":  "Video game · USA · 1998",
+        "body":  [
+                     "Grim Fandango is an adventure game made by LucasArts, with Tim Schafer as the lead designer. You play Manny Calavera, a salesman at the Department of Death, who sells travel packages to the dead for their journey to the next world. Manny discovers that the best customers are being given poor deals, and he sets out to find out why, which leads him into a conspiracy.",
+                     "The look and feel of the game draw on two sources. One is the style of 1940s film noir, with its smoky bars, trench coats and double crossing. The other is the Mexican festival of the Day of the Dead, with its skeleton figures, bright colours and sense of humour about mortality. The characters are all skeletons, and they are built from simple shapes.",
+                     "The game is a comedy as much as a mystery, with sharp writing and a jazz influenced score. It did not sell well when it came out, but it was admired by critics, and has since come to be seen as a classic. A remastered version was released in 2015."
+                 ],
+        "start":  "Play the first hour, which sets up Manny\u0027s job and the people he meets.",
+        "together":  "Share the controller, and see who is better at working out the puzzles through conversation.",
+        "ask":  "What would you want to find waiting for you after death, if it was like a long trip?"
+    },
+    {
+        "id":  "ent-pick-514",
+        "theme":  "e13",
+        "title":  "Phoenix Wright: Ace Attorney",
+        "hook":  "A rookie defence lawyer has to prove his clients innocent in a series of trials, by finding the one contradiction that breaks open a case.",
+        "medium":  "Video game · Japan · 2001",
+        "body":  [
+                     "Phoenix Wright: Ace Attorney is a courtroom adventure game created by Shu Takumi and released by Capcom in Japan in 2001, with the title Gyakuten Saiban, which means reversal trial. The English version for the Nintendo DS appeared in 2005. You play a young defence lawyer who defends people accused of murder and other crimes.",
+                     "Each case has two parts. In the investigation, you visit crime scenes, collect evidence and talk to witnesses. In the trial, you listen to witnesses give their testimony, and you can press them on details or present evidence to show that something they have said is not true. When you find a contradiction, the case can turn on it, and a character may shout Objection.",
+                     "The game is known for its sharp humour, its memorable cast, from the cheerful hero to the fierce prosecutor, and its twists. It does not much resemble a real courtroom, but it makes clear thinking fun. It has led to many sequels, spin offs, a stage show and a film."
+                 ],
+        "start":  "Play the first case, which is a gentle tutorial, and see whether you can spot the lie before the game points it out.",
+        "together":  "Take turns in the witness stand, as one of you tells a story with a hidden mistake and the other tries to catch it.",
+        "ask":  "What makes us believe a story, and what makes us doubt it?"
+    },
+    {
+        "id":  "ent-pick-515",
+        "theme":  "e14",
+        "title":  "Codenames",
+        "hook":  "Two teams of spies try to find their agents on a grid of words, and the clues they give can be too clever for their own good.",
+        "medium":  "Board game · Czech Republic · 2015",
+        "body":  [
+                     "Codenames is a word game designed by Vlaada Chvatil and published in 2015. Twenty five word cards are laid out in a grid. Each team has a spymaster, who knows which words belong to which team, and who gives a one word clue that links several of the words on the grid, with a number. Their teammates try to guess which words are meant.",
+                     "The difficulty is that the clue must point to your team\u0027s words without leading to the other team\u0027s words, or to the assassin, a card that makes you lose at once. A good clue might link three or four words in a surprising way, but if it is too clever, the team will not see the connection.",
+                     "The game won the Spiel des Jahres award in 2016, and it is quick to learn. It can be played with a few people, and there are versions for two players, and for larger groups. It is a game about knowing how other minds work, and about the strange associations of language."
+                 ],
+        "start":  "Play a two player version, or a game with a few friends, and keep the first clues simple.",
+        "together":  "Try to give a clue that links two words in a way only the two of you would understand.",
+        "ask":  "How well can you predict what someone else thinks when they hear a word?"
+    },
+    {
+        "id":  "ent-pick-516",
+        "theme":  "e16",
+        "title":  "One Day in the Life of Ivan Denisovich",
+        "hook":  "A single day in a Soviet labour camp, told in plain language, was published in 1962 with the approval of the Soviet leader.",
+        "medium":  "Novel · USSR · 1962",
+        "body":  [
+                     "One Day in the Life of Ivan Denisovich is a short novel by Alexander Solzhenitsyn. It describes one day in the life of a prisoner in a Soviet labour camp, from reveille in the freezing dawn to lights out at night. Ivan Denisovich Shukhov is a carpenter who has been sentenced to ten years for being a spy, a charge that was made up, and he has learned to survive from day to day.",
+                     "Solzhenitsyn had himself spent eight years in the camps, after he criticised Stalin in a private letter. He wrote the book in a plain style, with no heavy comment, and it is made up of small details, such as an extra bowl of soup, a stolen piece of metal or a good day of bricklaying. These details make the picture more powerful.",
+                     "The book was published in the magazine Novy Mir in 1962, with the personal approval of the Soviet leader Nikita Khrushchev, at a time when the government was condemning Stalin\u0027s crimes. It was the first work to describe the camps openly in the Soviet Union. Solzhenitsyn received the Nobel Prize in Literature in 1970."
+                 ],
+        "start":  "Read the first chapter, which covers the morning, and notice how the small details carry the weight.",
+        "together":  "Talk about how a short book can speak for millions.",
+        "ask":  "How does a person hold on to dignity when everything else has been taken away?"
+    },
+    {
+        "id":  "ent-pick-517",
+        "theme":  "e17",
+        "title":  "Lone Wolf and Cub",
+        "hook":  "A disgraced executioner roams Japan with his young son in a baby cart, taking on assassination jobs, and a manga that influenced films around the world.",
+        "medium":  "Manga · Japan · 1970",
+        "body":  [
+                     "Lone Wolf and Cub is a historical manga written by Kazuo Koike and drawn by Goseki Kojima, serialised from 1970 to 1976. It is set in feudal Japan. Ogami Itto was the shogun\u0027s official executioner until he was framed and his family was murdered. He takes to the road with his baby son, Daigoro, in a wooden cart, and the two become assassins for hire, on a path of revenge.",
+                     "The series is made up of many separate episodes, and some are brutal while others are quiet and moving. Kojima\u0027s drawings are famous for the way they use ink and white space, and for the long, expressive panels. The relationship between father and son, who rarely speak, gives the story its heart.",
+                     "The manga ran to many volumes and was adapted into films, a television series and a play. It is often said to have influenced Western films and comics, including the work of Frank Miller, and the Star Wars series The Mandalorian, which has a similar pair of characters. It was first translated into English in the 1980s."
+                 ],
+        "start":  "Read the first volume, and look at how the artist uses the space of the page.",
+        "together":  "Choose a favourite panel each, and describe what it tells you without words.",
+        "ask":  "Why do stories of a solitary warrior and a child hold so much appeal?"
+    },
+    {
+        "id":  "ent-pick-518",
+        "theme":  "e19",
+        "title":  "Celia Cruz",
+        "hook":  "The Queen of Salsa, whose shout of Azucar became a catchphrase, and who sang for fifty years after leaving Cuba.",
+        "medium":  "Music · Cuba/USA · 1950s to 2003",
+        "body":  [
+                     "Celia Cruz was born in Havana, Cuba, in 1925. As a young woman she studied to be a teacher, but she began to win radio singing contests, and in 1950 she joined the famous band La Sonora Matancera, as lead singer. She toured through Latin America and became a star in Cuba, known for her powerful, deep voice and her sense of rhythm.",
+                     "In 1960, after the Cuban revolution, she left the island with the band, and she did not return. She settled in the United States and became one of the leading figures in the development of salsa in New York. In the 1970s, she recorded with the Fania All Stars and with the bandleader Tito Puente, and her partnership with the trumpeter Johnny Pacheco was especially successful.",
+                     "Her catchphrase, a shout of Azucar, which means sugar, became her trademark. She won several Grammy Awards and received the National Medal of Arts in the United States. She continued to perform into her seventies, and died in 2003. Her costumes, which were colourful and glamorous, and her wigs were as much a part of her fame as her voice."
+                 ],
+        "start":  "Listen to a classic track such as Quimbara or La Vida es un Carnaval.",
+        "together":  "Put on a song and try to dance, whatever your level.",
+        "ask":  "What does a musician carry with her when she cannot go home?"
+    },
+    {
+        "id":  "ent-pick-519",
+        "theme":  "e20",
+        "title":  "The Moth",
+        "hook":  "True stories told live, without notes, by people who say they are about to tell the most embarrassing or most important thing that happened to them.",
+        "medium":  "Live storytelling and podcast · USA · 1997",
+        "body":  [
+                     "The Moth is a storytelling organisation that began in New York in 1997. Its founder, the poet and novelist George Dawes Green, was inspired by the evenings he had spent as a boy in Georgia, where friends gathered on a porch to tell stories while moths flew around the light. He wanted to recreate it in New York, and the name stuck.",
+                     "The rules are simple. Each storyteller stands on a stage with a microphone, and tells a true story from their own life, in about five to ten minutes, with no notes. The themes vary, such as risk, first times or going home. The storytellers include famous writers and actors, but also people who have never spoken in public before.",
+                     "Over the years, the event has spread across many cities, with competitions called StorySLAMs, and it has produced a radio hour and a podcast, which is among the most popular in the world. The stories are funny, tragic and strange, and many people say that they remember the stories better than almost anything else."
+                 ],
+        "start":  "Listen to an episode of The Moth Radio Hour or its podcast, and pick one story to hear out.",
+        "together":  "Each tell a true story from your own life, in under five minutes, with no notes.",
+        "ask":  "Which story from your life would you choose to tell a room full of strangers?"
     }
 ]

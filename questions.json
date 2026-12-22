@@ -38948,5 +38948,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  43
+    },
+    {
+        "id":  "k44-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Who is often called the first author in history known by name?",
+        "options":  [
+                        "Enheduanna",
+                        "Homer",
+                        "Sappho",
+                        "Hammurabi"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a high priestess in Mesopotamia.",
+        "source":  "https://www.worldhistory.org/Enheduanna/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Whose daughter was Enheduanna?",
+        "options":  [
+                        "Sargon of Akkad",
+                        "Hammurabi",
+                        "Nebuchadnezzar",
+                        "Gilgamesh"
+                    ],
+        "answer":  0,
+        "explanation":  "He founded the Akkadian empire.",
+        "source":  "https://www.worldhistory.org/Enheduanna/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which year was the Battle of Agincourt?",
+        "options":  [
+                        "1415",
+                        "1066",
+                        "1346",
+                        "1453"
+                    ],
+        "answer":  0,
+        "explanation":  "Henry V led the English army.",
+        "source":  "https://www.britannica.com/event/Battle-of-Agincourt-1415",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which weapon helped the English win at Agincourt?",
+        "options":  [
+                        "The longbow",
+                        "The crossbow",
+                        "The cannon",
+                        "The lance"
+                    ],
+        "answer":  0,
+        "explanation":  "The archers fired from behind stakes.",
+        "source":  "https://www.britannica.com/event/Battle-of-Agincourt-1415",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year was Sputnik launched?",
+        "options":  [
+                        "1957",
+                        "1961",
+                        "1969",
+                        "1949"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first artificial satellite.",
+        "source":  "https://www.nasa.gov/history/sputnik/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which animal travelled on Sputnik 2?",
+        "options":  [
+                        "A dog named Laika",
+                        "A monkey",
+                        "A mouse",
+                        "A cat"
+                    ],
+        "answer":  0,
+        "explanation":  "It was launched in November 1957.",
+        "source":  "https://www.nasa.gov/history/sputnik/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which country are Angel Falls?",
+        "options":  [
+                        "Venezuela",
+                        "Brazil",
+                        "Peru",
+                        "Colombia"
+                    ],
+        "answer":  0,
+        "explanation":  "They are in Canaima National Park.",
+        "source":  "https://whc.unesco.org/en/list/701",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What kind of mountain is Auyan tepui?",
+        "options":  [
+                        "A flat topped table mountain",
+                        "A volcano",
+                        "A glacier peak",
+                        "A coral atoll"
+                    ],
+        "answer":  0,
+        "explanation":  "It has vertical sandstone cliffs.",
+        "source":  "https://whc.unesco.org/en/list/701",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What kind of star did Henrietta Leavitt study to find a pattern between period and brightness?",
+        "options":  [
+                        "Cepheid variables",
+                        "Red dwarfs",
+                        "Neutron stars",
+                        "Supernovae"
+                    ],
+        "answer":  0,
+        "explanation":  "They pulsate in a regular cycle.",
+        "source":  "https://www.aip.org/history/exhibits/cosmology/ideas/leavitt.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which astronomer used Cepheids to show that Andromeda is a separate galaxy?",
+        "options":  [
+                        "Edwin Hubble",
+                        "Galileo",
+                        "Carl Sagan",
+                        "Johannes Kepler"
+                    ],
+        "answer":  0,
+        "explanation":  "A space telescope is named after him.",
+        "source":  "https://www.britannica.com/biography/Henrietta-Swan-Leavitt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "From which tree bark was the first form of the active ingredient in aspirin taken?",
+        "options":  [
+                        "Willow",
+                        "Oak",
+                        "Pine",
+                        "Birch"
+                    ],
+        "answer":  0,
+        "explanation":  "The Latin name is Salix.",
+        "source":  "https://www.sciencehistory.org/education/scientific-biographies/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which company began selling Aspirin in 1899?",
+        "options":  [
+                        "Bayer",
+                        "Pfizer",
+                        "Roche",
+                        "Merck"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a German company.",
+        "source":  "https://www.britannica.com/science/aspirin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is the scientific name of the giant squid genus?",
+        "options":  [
+                        "Architeuthis",
+                        "Octopus",
+                        "Nautilus",
+                        "Loligo"
+                    ],
+        "answer":  0,
+        "explanation":  "The species is Architeuthis dux.",
+        "source":  "https://www.britannica.com/animal/giant-squid",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which animal is the main predator of the giant squid?",
+        "options":  [
+                        "The sperm whale",
+                        "The great white shark",
+                        "The orca",
+                        "The seal"
+                    ],
+        "answer":  0,
+        "explanation":  "The whales carry scars from the squid suckers.",
+        "source":  "https://www.britannica.com/animal/giant-squid",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "What does the P stand for in P versus NP?",
+        "options":  [
+                        "Polynomial time",
+                        "Prime",
+                        "Probability",
+                        "Proof"
+                    ],
+        "answer":  0,
+        "explanation":  "It describes problems solved quickly by a computer.",
+        "source":  "https://www.claymath.org/millennium/p-vs-np/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "How big is the prize for solving P versus NP?",
+        "options":  [
+                        "One million dollars",
+                        "One thousand dollars",
+                        "Ten million dollars",
+                        "One hundred thousand dollars"
+                    ],
+        "answer":  0,
+        "explanation":  "It is one of the Millennium Prize Problems.",
+        "source":  "https://www.claymath.org/millennium/p-vs-np/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What was found in a relay of the Harvard Mark II in 1947?",
+        "options":  [
+                        "A moth",
+                        "A beetle",
+                        "A spider",
+                        "A wire"
+                    ],
+        "answer":  0,
+        "explanation":  "It was taped into a logbook.",
+        "source":  "https://americanhistory.si.edu/collections/search/object/nmah_334663",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which computer scientist often told the story of the first bug?",
+        "options":  [
+                        "Grace Hopper",
+                        "Ada Lovelace",
+                        "Alan Turing",
+                        "Margaret Hamilton"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a US Navy rear admiral.",
+        "source":  "https://americanhistory.si.edu/collections/search/object/nmah_334663",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-019",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which country was the first self governing country to give women the vote in national elections?",
+        "options":  [
+                        "New Zealand",
+                        "The United States",
+                        "Britain",
+                        "France"
+                    ],
+        "answer":  0,
+        "explanation":  "It happened in 1893.",
+        "source":  "https://nzhistory.govt.nz/politics/womens-suffrage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-020",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Who led the New Zealand suffrage campaign?",
+        "options":  [
+                        "Kate Sheppard",
+                        "Emmeline Pankhurst",
+                        "Susan B. Anthony",
+                        "Millicent Fawcett"
+                    ],
+        "answer":  0,
+        "explanation":  "She appears on the ten dollar note.",
+        "source":  "https://nzhistory.govt.nz/politics/womens-suffrage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-021",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What did the participants in Asch\u0027s experiment have to judge?",
+        "options":  [
+                        "The length of lines",
+                        "The colour of cards",
+                        "The loudness of sounds",
+                        "The weight of objects"
+                    ],
+        "answer":  0,
+        "explanation":  "The correct answer was obvious.",
+        "source":  "https://www.simplypsychology.org/asch-conformity.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-022",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What reduced conformity sharply in Asch\u0027s variations?",
+        "options":  [
+                        "One other person giving the right answer",
+                        "A bigger room",
+                        "A longer test",
+                        "A prize"
+                    ],
+        "answer":  0,
+        "explanation":  "An ally made it easier to speak out.",
+        "source":  "https://www.simplypsychology.org/asch-conformity.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-023",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "In which year did OK first appear in print, according to Allen Walker Read?",
+        "options":  [
+                        "1839",
+                        "1939",
+                        "1739",
+                        "1889"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in a Boston newspaper.",
+        "source":  "https://www.merriam-webster.com/words-at-play/the-history-of-ok",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "k44-024",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which president\u0027s nickname Old Kinderhook helped popularise OK?",
+        "options":  [
+                        "Martin Van Buren",
+                        "Abraham Lincoln",
+                        "Andrew Jackson",
+                        "John Adams"
+                    ],
+        "answer":  0,
+        "explanation":  "He ran for re election in 1840.",
+        "source":  "https://www.merriam-webster.com/words-at-play/the-history-of-ok",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Dr. Strangelove?",
+        "options":  [
+                        "Stanley Kubrick",
+                        "Alfred Hitchcock",
+                        "Orson Welles",
+                        "Billy Wilder"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made 2001: A Space Odyssey.",
+        "source":  "https://en.wikipedia.org/wiki/Dr._Strangelove",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many roles does Peter Sellers play in Dr. Strangelove?",
+        "options":  [
+                        "Three",
+                        "One",
+                        "Two",
+                        "Five"
+                    ],
+        "answer":  0,
+        "explanation":  "They include the president and the title character.",
+        "source":  "https://en.wikipedia.org/wiki/Dr._Strangelove",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "What do the trucks carry in The Wages of Fear?",
+        "options":  [
+                        "Nitroglycerin",
+                        "Gold",
+                        "Oil",
+                        "Medicine"
+                    ],
+        "answer":  0,
+        "explanation":  "It explodes if shaken.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wages_of_Fear",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed The Wages of Fear?",
+        "options":  [
+                        "Henri-Georges Clouzot",
+                        "Jean Renoir",
+                        "Francois Truffaut",
+                        "Jean-Luc Godard"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Palme d\u0027Or in 1953.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wages_of_Fear",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Nobody Knows (2004)?",
+        "options":  [
+                        "Hirokazu Kore-eda",
+                        "Akira Kurosawa",
+                        "Takeshi Kitano",
+                        "Hayao Miyazaki"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a Japanese director of family dramas.",
+        "source":  "https://en.wikipedia.org/wiki/Nobody_Knows_(2004_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What did Yuya Yagira win at Cannes in 2004?",
+        "options":  [
+                        "Best Actor",
+                        "Best Director",
+                        "The Palme d\u0027Or",
+                        "Best Screenplay"
+                    ],
+        "answer":  0,
+        "explanation":  "He was the youngest to win it.",
+        "source":  "https://en.wikipedia.org/wiki/Nobody_Knows_(2004_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-007",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created the Muppets of Sesame Street?",
+        "options":  [
+                        "Jim Henson",
+                        "Walt Disney",
+                        "Mister Rogers",
+                        "Dr. Seuss"
+                    ],
+        "answer":  0,
+        "explanation":  "He also created Kermit the Frog.",
+        "source":  "https://en.wikipedia.org/wiki/Sesame_Street",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-008",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which year did Sesame Street begin?",
+        "options":  [
+                        "1969",
+                        "1959",
+                        "1979",
+                        "1985"
+                    ],
+        "answer":  0,
+        "explanation":  "It aired on public television.",
+        "source":  "https://en.wikipedia.org/wiki/Sesame_Street",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-009",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What are the human beings called in Fantastic Planet?",
+        "options":  [
+                        "Oms",
+                        "Draags",
+                        "Ygams",
+                        "Terrs"
+                    ],
+        "answer":  0,
+        "explanation":  "They are kept as pets.",
+        "source":  "https://en.wikipedia.org/wiki/Fantastic_Planet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which prize did Fantastic Planet win at Cannes in 1973?",
+        "options":  [
+                        "The Special Jury Prize",
+                        "The Palme d\u0027Or",
+                        "Best Actor",
+                        "The Golden Camera"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a French and Czechoslovak production.",
+        "source":  "https://en.wikipedia.org/wiki/Fantastic_Planet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-011",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What is Manny Calavera\u0027s job in Grim Fandango?",
+        "options":  [
+                        "A travel agent for the dead",
+                        "A detective",
+                        "A pilot",
+                        "A chef"
+                    ],
+        "answer":  0,
+        "explanation":  "He works at the Department of Death.",
+        "source":  "https://en.wikipedia.org/wiki/Grim_Fandango",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-012",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which festival inspired the look of Grim Fandango?",
+        "options":  [
+                        "The Day of the Dead",
+                        "Carnival",
+                        "Halloween",
+                        "Diwali"
+                    ],
+        "answer":  0,
+        "explanation":  "The characters are skeletons.",
+        "source":  "https://en.wikipedia.org/wiki/Grim_Fandango",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-013",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "What is the job of the hero in Phoenix Wright: Ace Attorney?",
+        "options":  [
+                        "Defence lawyer",
+                        "Prosecutor",
+                        "Judge",
+                        "Police detective"
+                    ],
+        "answer":  0,
+        "explanation":  "He defends people accused of crimes.",
+        "source":  "https://en.wikipedia.org/wiki/Ace_Attorney",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-014",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Which company released Phoenix Wright: Ace Attorney?",
+        "options":  [
+                        "Capcom",
+                        "Nintendo",
+                        "Sega",
+                        "Konami"
+                    ],
+        "answer":  0,
+        "explanation":  "It also made Resident Evil.",
+        "source":  "https://en.wikipedia.org/wiki/Ace_Attorney",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-015",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many word cards are laid out in Codenames?",
+        "options":  [
+                        "Twenty five",
+                        "Sixteen",
+                        "Thirty six",
+                        "Fifty"
+                    ],
+        "answer":  0,
+        "explanation":  "They form a five by five grid.",
+        "source":  "https://en.wikipedia.org/wiki/Codenames_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-016",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed Codenames?",
+        "options":  [
+                        "Vlaada Chvatil",
+                        "Reiner Knizia",
+                        "Klaus Teuber",
+                        "Uwe Rosenberg"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a Czech designer.",
+        "source":  "https://en.wikipedia.org/wiki/Codenames_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-017",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote One Day in the Life of Ivan Denisovich?",
+        "options":  [
+                        "Alexander Solzhenitsyn",
+                        "Leo Tolstoy",
+                        "Boris Pasternak",
+                        "Fyodor Dostoevsky"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the Nobel Prize in 1970.",
+        "source":  "https://en.wikipedia.org/wiki/One_Day_in_the_Life_of_Ivan_Denisovich",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-018",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In which magazine was the novel published in 1962?",
+        "options":  [
+                        "Novy Mir",
+                        "Pravda",
+                        "The New Yorker",
+                        "Izvestia"
+                    ],
+        "answer":  0,
+        "explanation":  "Khrushchev approved its publication.",
+        "source":  "https://en.wikipedia.org/wiki/One_Day_in_the_Life_of_Ivan_Denisovich",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-019",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "What does Ogami Itto push his son in, in Lone Wolf and Cub?",
+        "options":  [
+                        "A baby cart",
+                        "A wheelbarrow",
+                        "A boat",
+                        "A sled"
+                    ],
+        "answer":  0,
+        "explanation":  "The cart is made of wood.",
+        "source":  "https://en.wikipedia.org/wiki/Lone_Wolf_and_Cub",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-020",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Who drew Lone Wolf and Cub?",
+        "options":  [
+                        "Goseki Kojima",
+                        "Osamu Tezuka",
+                        "Katsuhiro Otomo",
+                        "Rumiko Takahashi"
+                    ],
+        "answer":  0,
+        "explanation":  "Kazuo Koike wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/Lone_Wolf_and_Cub",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-021",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which word was Celia Cruz\u0027s famous shout?",
+        "options":  [
+                        "Azucar",
+                        "Fiesta",
+                        "Amor",
+                        "Salsa"
+                    ],
+        "answer":  0,
+        "explanation":  "It means sugar.",
+        "source":  "https://en.wikipedia.org/wiki/Celia_Cruz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-022",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Which country was Celia Cruz born in?",
+        "options":  [
+                        "Cuba",
+                        "Mexico",
+                        "Puerto Rico",
+                        "Colombia"
+                    ],
+        "answer":  0,
+        "explanation":  "She was born in Havana.",
+        "source":  "https://en.wikipedia.org/wiki/Celia_Cruz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "What do storytellers use when they tell a story at The Moth?",
+        "options":  [
+                        "No notes",
+                        "A script",
+                        "A teleprompter",
+                        "A band"
+                    ],
+        "answer":  0,
+        "explanation":  "The stories must be true.",
+        "source":  "https://themoth.org/about",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
+    },
+    {
+        "id":  "e44-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In which city did The Moth begin in 1997?",
+        "options":  [
+                        "New York",
+                        "Los Angeles",
+                        "Chicago",
+                        "London"
+                    ],
+        "answer":  0,
+        "explanation":  "It was founded by George Dawes Green.",
+        "source":  "https://themoth.org/about",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  44
     }
 ]
