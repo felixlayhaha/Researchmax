@@ -9928,5 +9928,281 @@
                          "The US National Archives\u0027 Prologue blog has a post on Jesse Owens at the 1936 Games."
                      ],
         "ask":  "How do myths about famous moments grow, and why do we like them better than the facts?"
+    },
+    {
+        "id":  "top-448",
+        "title":  "Murasaki Shikibu and The Tale of Genji: a court lady writes the first great novel",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "Around the year 1000, a lady at the Japanese imperial court wrote a very long story about a prince and his loves, and it is still read today.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "In Japan around the year 1000, during what is called the Heian period, the imperial court at Kyoto was a small, refined world of poets, nobles and ladies-in-waiting. In that world lived a woman known today as Murasaki Shikibu. That is not her real name, which is not recorded. Murasaki was probably a nickname taken from a character in her book, and Shikibu refers to an office held by a relative. She served at court as a lady-in-waiting to an empress, and she wrote a very long story called Genji Monogatari, or The Tale of Genji.",
+                     "The book has 54 chapters, and it follows a prince named Hikaru Genji, sometimes called the Shining Genji. He is the son of an emperor, but because his mother is of low rank, he is kept out of the line of succession and made a commoner. The story follows his love affairs, his rise and fall at court, his friendships and rivalries, and the people who love him, and then continues into the next generation. It is not a story of battles. It is a story of feelings, manners, poems and the passing of time.",
+                     "Many scholars call it the oldest novel in Japan, and some call it the first novel in world literature. That second claim is debated, since other long prose stories exist from earlier periods, but the book is certainly remarkable for its length, its psychological depth, and the way it builds a large cast of characters. Sources differ on when she finished it. Some say about 1020, others that it was complete before 1021, and even her birth year is uncertain, with estimates around 975 to 978.",
+                     "The language of the book is part of its story. At that time, formal writing in Japan was often done in Chinese, which was the language of men and of government. Women at court mostly wrote in Japanese, using the kana syllabary. Murasaki wrote in Japanese prose, and she filled it with short poems, called waka, which the characters exchange. A reader has to understand these poems to follow the emotions, since a poem sent with the wrong flower or on the wrong paper could cause great offence.",
+                     "The last part of the tale, often called the Uji chapters, is set after Genji\u0027s death and follows other characters. A minority of scholars have argued that some of the last chapters were written by someone else, and the question of how much of the tale was written by Murasaki herself is still discussed. This uncertainty does not make the book less interesting. It shows how hard it is to be sure about the details of a work that is more than a thousand years old.",
+                     "The book has had a long afterlife. It was copied by hand for centuries, illustrated on scrolls, and used as a source for plays and paintings. In the twentieth century, it was translated into modern Japanese several times, since the original language is hard even for Japanese readers today, and it was translated into English, most famously by Arthur Waley in the 1920s and 1930s, and later by other translators. Each translator makes different choices, so readers often compare versions.",
+                     "For a modern reader, the surprise is how familiar the story feels. It is about love and regret, jealousy, ambition, grief and the sense that beautiful things do not last. A phrase often connected with the tale and with Heian culture is mono no aware, a gentle sadness about passing things. A woman writing at the edge of a palace invented a way of telling stories that still seems alive, and she is one of the best arguments that great literature can come from anywhere."
+                 ],
+        "pointers":  [
+                         "World History Encyclopedia has an article called \u0027Tale of Genji\u0027 that explains the story and its background.",
+                         "The EBSCO research starter \u0027Murasaki Shikibu writes The Tale of Genji\u0027 gives a summary of the work and its context.",
+                         "Arthur Waley\u0027s early English translation is one of several that you can compare with a recent translation."
+                     ],
+        "ask":  "Why might a story about feelings and manners last longer than a story about battles?"
+    },
+    {
+        "id":  "top-449",
+        "title":  "The Cavendish experiment: how a shy chemist weighed the Earth",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "In 1797 and 1798, in a shed in London, Henry Cavendish measured the tiny pull between lead balls, and so worked out the density of our planet.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "Isaac Newton\u0027s law of gravity says that every object pulls on every other object, and that the pull depends on the masses and on the distance between them. The law was published in the seventeenth century, but it had a gap. It told you how gravity changes with mass and distance, but you could not turn it into actual numbers unless you knew a constant, now called G, that sets the strength of gravity. Without G, nobody could work out the mass of the Earth, or the Sun.",
+                     "A British clergyman and natural philosopher named John Michell thought of a way to find it. He would measure the very small gravitational pull between two heavy balls in a laboratory. The force would be tiny, far too small to detect with an ordinary balance, so Michell designed a torsion balance, in which a light rod hangs from a thin wire, and even a small force can twist the wire slightly. Michell built the equipment but died in 1793, before he could do the experiment.",
+                     "The equipment passed to Henry Cavendish, a wealthy and extremely shy scientist who lived in London. Cavendish was known for careful measurements, and for avoiding people. He found Michell\u0027s apparatus inadequate, and rebuilt it. He placed it in a closed room so that air currents and changes in temperature could not disturb it, and he observed it from outside through a telescope. In the apparatus, two small lead balls hung from the ends of the rod, and two much larger lead balls were placed near them.",
+                     "The big balls pulled the small ones very slightly, and the rod rotated until the twist of the wire balanced the pull. Cavendish measured how far the rod moved. The movement was tiny, a fraction of an inch. He made 17 measurements between August 1797 and May 1798, and he reported the results in June 1798 in a 57-page paper in the Philosophical Transactions of the Royal Society, called Experiments to Determine the Density of the Earth.",
+                     "How does this give the density of the Earth? Cavendish knew the weight of a small ball, which is the Earth\u0027s pull on it. He had measured the pull of a large ball on the same small ball. Comparing the two forces, and knowing the size of the large ball and the radius of the Earth, he could calculate how the mass of the Earth compared with the mass of the lead. From that, he found the Earth\u0027s average density. The result, in the paper, was that the Earth is several times denser than water. The sources I searched did not give his exact figure, so I will not quote one.",
+                     "Cavendish never wrote about the experiment as a way of finding G. That idea came later. Historians point out that he thought of the project as a way of finding the density of the Earth, and that the phrase weighing the Earth was used later by others. Today, the experiment is usually described as the first measurement of the gravitational constant, and the torsion balance method is still used by physicists who try to measure G more precisely.",
+                     "It is a good example of how patient and careful work can find something very large through something very small. The Earth\u0027s mass cannot be put on a scale. But by watching a rod twist in a quiet room, Cavendish reached a number for the whole planet. He did so with equipment that he inherited, a lot of care, and the willingness to wait. Even now, G is one of the least precisely known of the fundamental constants, and measuring it remains difficult."
+                 ],
+        "pointers":  [
+                         "The American Physical Society\u0027s \u0027This Month in Physics History\u0027 has an article called \u0027June 1798: Cavendish weighs the world\u0027.",
+                         "The Wikipedia article on the Cavendish experiment explains the apparatus with a diagram.",
+                         "Nautilus has a feature called \u0027How to weigh the world\u0027 about the experiment and its legacy."
+                     ],
+        "ask":  "What other very large things do we only know because someone measured something very small?"
+    },
+    {
+        "id":  "top-450",
+        "title":  "Mauveine: the purple dye that a teenager found by accident",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "In 1856, an eighteen-year-old chemistry student set out to make a medicine and ended up with a colour that launched the synthetic dye industry.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Before the middle of the nineteenth century, almost all dyes came from nature. Reds came from insects or roots, blues from the indigo plant, and purples from a shellfish. The purple used by emperors and wealthy people, known as Tyrian purple, had been extracted from sea snails for centuries and was extremely expensive. Most people wore dull colours, because bright ones cost so much. Then a young chemist found a purple by accident, and made it cheap.",
+                     "His name was William Henry Perkin, and he was a student at the Royal College of Chemistry in London. His teacher, the German chemist August Wilhelm von Hofmann, had suggested that it might be possible to make quinine, the only effective treatment for malaria at the time, from chemicals found in coal tar. Quinine came from the bark of a tropical tree and was in short supply, and a way of making it in a laboratory would be valuable. In the Easter holiday of 1856, Perkin worked on the problem in a makeshift laboratory at his family home.",
+                     "The attempt failed, in the sense that he did not make quinine. His experiment gave a reddish sludge. Perkin tried the same reaction with a simpler chemical, aniline, and obtained a dark, nearly black residue. When he tried to clean the flask with alcohol, the liquid turned a brilliant purple. He realised that he had made something that could colour cloth. Sources give his age as 18, and one source says 19, so the usual wording is that he was a teenager.",
+                     "The substance became known as mauveine, or aniline purple, and it was named mauve after a French word for the mallow flower. It was the first synthetic organic dye to be made on a commercial scale. Perkin did something unusual for a person of his age. He left his studies, against the advice of his teacher, and with money from his father and brother he set up a factory at Greenford Green, near London, in 1857. He had to find ways to make the raw materials in large amounts and to teach dyers how to use the new product.",
+                     "The timing was lucky. In the late 1850s, mauve became a fashion. It was said that Empress Eugénie of France wore it, and Queen Victoria is said to have worn a mauve silk dress at an event in 1858, although historians treat some of these stories with care. Whatever the details, for a few years mauve was the colour of the moment, and the word is still used today. Ladies and cartoonists spoke of a mauve decade.",
+                     "The longer effect was much bigger. Perkin\u0027s success showed chemists that coal tar was a rich source of useful substances, and other dyes followed, in many colours. A German chemical industry grew up around dyes, and the same companies later made medicines, photographic chemicals and plastics. Some of the great firms of the twentieth century began as dye makers. One source I found notes that another chemist, Arthur Church, is sometimes credited as a co-discoverer of the dye, but most accounts name Perkin alone.",
+                     "Mauveine is a nice story about science and accident, but it also shows the importance of being prepared. Perkin was trained to notice, and he was willing to follow an unexpected result. The failed attempt to make a medicine led to a business and an industry. Later, the same field of research produced the first synthetic drugs. A teenager in a home laboratory turned the idea of colour from something that nature supplied into something that chemists could design."
+                 ],
+        "pointers":  [
+                         "The Science History Institute has an article called \u0027The story of mauve\u0027.",
+                         "JSTOR Daily has an article about the accidental invention of the colour mauve.",
+                         "The Wikipedia article on mauveine describes the chemistry of the dye."
+                     ],
+        "ask":  "What would you do if an experiment failed, but left an interesting mess behind?"
+    },
+    {
+        "id":  "top-451",
+        "title":  "Pando: the forest that is really one tree",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "In Utah, more than 47,000 aspen stems share one set of genes and one root system, and they may be the heaviest living thing on Earth.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "In Fishlake National Forest, in south-central Utah, there is a stand of quaking aspen trees that looks like an ordinary forest. Walk through it in autumn, and the leaves turn gold in unison. But the trees are not separate. According to Utah State University researchers, the stand covers about 106 acres, or 43 hectares, and it is made up of more than 47,000 genetically identical stems that grow from one root system. Botanists call the whole organism a clonal colony, and it has a name: Pando, which is Latin for I spread.",
+                     "How can a forest be one individual? The quaking aspen reproduces in an unusual way. Besides making seeds, it sends out lateral roots underground, and from those roots new shoots rise up as separate trunks. This is called suckering. Each trunk has its own leaves and bark and lives for a limited time, but the root system below can keep going for much longer. All the stems of Pando are said to be male, and genetically identical.",
+                     "Pando is often called the heaviest living organism. American Forests gives an estimated weight of about 6,600 tons, although you will see other figures in print. The figure depends on how the wood and roots are measured. Claims about size are always a matter of definition, since other organisms, such as certain fungi and some seagrasses, are described as being larger in area or perhaps in age, and redwoods and other trees can also reproduce by cloning.",
+                     "The age of Pando is more controversial. Some popular accounts say the colony is tens of thousands of years old, and one estimate mentioned in encyclopedias is around 14,000 years, but it is not clear how that figure was reached, and experts have not agreed on a number. What is clearly known is that individual stems do not live very long. A typical aspen trunk lasts about 100 to 130 years. The colony continues because new stems replace old ones.",
+                     "There is a worry about the future. Researchers have found that Pando is under pressure. Deer and elk eat the young shoots, so that fewer new stems survive to replace the old ones. Parts of the grove have not regenerated well, and the older trees are dying without enough young ones to take their place. Some of the damage may come from grazing by livestock as well. A scientific assessment by Utah State University described it as facing critical threats.",
+                     "One response has been to protect parts of the grove with fences, so that the young shoots can grow, and to manage the number of animals in the area. Early results suggest that fenced areas have more young trees. But the work is slow, and it needs decisions about land use, wildlife and recreation. The colony is in a national forest, and the people who care about it include scientists, forest managers and visitors.",
+                     "Pando makes us ask what we mean by an individual. A tree seems like a clear unit, but this one is a single living system, spread over a hillside in thousands of trunks. It is a reminder that nature does not always follow our categories. It is also a reminder that something very old and very large can be fragile, and that it may need help if it is to survive."
+                 ],
+        "pointers":  [
+                         "The US Forest Service has a page about Pando on the Fishlake National Forest website.",
+                         "Utah State University\u0027s Western Aspen Alliance has a section on Pando, including a page called \u0027Sizing up Pando\u0027.",
+                         "National Geographic has an article called \u0027The biggest living thing on Earth is being nibbled to death\u0027."
+                     ],
+        "ask":  "If a forest can be one living thing, what else might be more connected than it looks?"
+    },
+    {
+        "id":  "top-452",
+        "title":  "The Stroop effect: why you cannot help reading the word",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "Try saying the colour of the ink, not the word that is written, and you will find your own brain getting in the way.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "Imagine a list of colour words. The first word, written in red ink, says BLUE. The second, in green ink, says RED. The third, in blue ink, says GREEN. Your task is to say the colour of the ink, as fast as you can, and ignore what the word says. Most people find this surprisingly hard. They slow down, they make mistakes, and they find themselves reading the word when they meant to name the colour. This is the Stroop effect, one of the most famous findings in psychology.",
+                     "It is named after John Ridley Stroop, an American researcher who described it in 1935 in a paper called Studies of interference in serial verbal reactions, published in the Journal of Experimental Psychology. The work came from his doctoral dissertation. Stroop showed participants cards with colour words printed in black ink or in different colours. He found that naming the ink colour of a word that spells a different colour took longer and produced more errors than naming the colour of a plain patch of colour.",
+                     "The difference in time is called interference, or the congruency effect. If the word and the ink match, as with the word RED in red ink, the task is easy. If they conflict, as with RED in green ink, the task slows down. The size of the effect is large and very reliable, and it is seen in many languages, and in children and adults. It has been replicated thousands of times, which is rare in psychology.",
+                     "Why does it happen? The most common explanation is that reading is automatic. If you can read, you cannot easily choose not to read a word that you are looking at. Naming a colour is less automatic, since it takes more effort. When the two conflict, the automatic process produces a competing response, and you have to suppress it before you can give the right one. A second explanation says that it depends on the relative speed of the two processes. One review I found argues that both of the main theories have problems, so scientists still discuss the best explanation.",
+                     "Stroop was not the first to notice the effect. The psychologist James McKeen Cattell had studied differences between naming and reading in 1886, and some sources say that a similar effect was published in Germany in the late 1920s. I did not check those earlier papers against primary sources. What is clear is that Stroop\u0027s name stuck, since his paper made the effect clear and easy to use.",
+                     "The Stroop task is used a great deal in research. It is a way of measuring attention and self-control, because the person has to focus on one thing and block another. Researchers use versions of it in studies of ageing, of brain injury, and of mental health, and it is often used in brain imaging to see which areas of the brain work harder when there is a conflict. There are many variations, including tasks with emotional words and with different languages.",
+                     "You can try it at home with a pen and a few colours. Write the names of colours in other colours, and time how long it takes you to name the ink colours, and compare this with naming the colours of simple squares. You will see that your mind has habits that you cannot switch off. It is a simple demonstration that we are not always in complete control of what we pay attention to, and that some of what our minds do happens before we decide."
+                 ],
+        "pointers":  [
+                         "The American Psychological Association has a page on the Stroop effect, with a demonstration.",
+                         "Simply Psychology has an article on the Stroop effect and how it is explained.",
+                         "The PubMed Central article \u0027The Stroop effect, a review\u0027 summarises the research and theories."
+                     ],
+        "ask":  "What other habits does your mind have that you cannot easily switch off?"
+    },
+    {
+        "id":  "top-453",
+        "title":  "The Battle of Hastings: one day in 1066 that changed England",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "On 14 October 1066, a Norman duke defeated an English king on a hill near the Sussex coast, and England was never the same.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "In January 1066, the English king Edward, later called the Confessor, died without a child to succeed him. Three men believed they had a claim to the throne. Harold Godwinson, the most powerful nobleman in England, was named by Edward\u0027s council and was crowned as King Harold II. Harald Hardrada, the king of Norway, said that he had a claim through an earlier agreement. And William, Duke of Normandy, said that Edward had promised him the crown and that Harold had sworn an oath to support him.",
+                     "The year became a race. Harold gathered his forces on the south coast to wait for William, but the Normans were delayed by bad weather. In September, Hardrada invaded in the north of England, and Harold marched his army north and defeated the Norwegians at the Battle of Stamford Bridge. Then, only days later, William\u0027s fleet landed on the south coast. Harold had to turn around and march south again, a journey of about 200 miles.",
+                     "The two armies met on 14 October 1066 at a place about 6 or 7 miles north-west of the town of Hastings. The site is on a ridge, which is why the battle is also associated with the name Senlac Hill, and an abbey was built on the spot after the battle. Harold\u0027s army fought on foot, in a tight formation called a shield wall, on the high ground. William\u0027s army included cavalry, archers and infantry.",
+                     "The battle lasted most of the day, which was long for a medieval fight. Several accounts say that the Norman cavalry attacked the shield wall again and again without breaking it, and that at some point the English line was drawn out of position, perhaps because some of Harold\u0027s men chased retreating Normans. Whatever happened, by evening the English line had broken. Harold was killed, as were two of his brothers, and the English army was destroyed.",
+                     "How did Harold die? The popular story says he was hit in the eye by an arrow, and the Bayeux Tapestry is often said to show this. English Heritage points out that the arrow in the tapestry was probably added in the nineteenth century, during repairs, and that the accounts of his death differ. Some say that he was cut down by mounted knights. So the arrow in the eye is a traditional story, and not a settled fact.",
+                     "William was crowned king of England on Christmas Day, 1066, in Westminster Abbey. But the conquest took years to finish. There were revolts in the north and the west, and William responded with harsh campaigns. He gave land to his Norman followers, who built castles to control the countryside. Within a generation, most of the English ruling class had been replaced by a French-speaking one.",
+                     "The effects lasted for centuries. French became the language of the court and of law, and it left thousands of words in English, which is why we have cow from the English farmers and beef from the French table. England was brought closer to Europe, and the records of the Domesday Book, made about twenty years later, show how the land had been reorganised. The date 1066 is one of the best known in English history, and it remains a good example of how a single day can change a country."
+                 ],
+        "pointers":  [
+                         "English Heritage has a page called \u0027What happened at the Battle of Hastings?\u0027.",
+                         "World History Encyclopedia has an article on the Battle of Hastings.",
+                         "The Bayeux Tapestry is on display in Bayeux, in Normandy, and its museum website has images."
+                     ],
+        "ask":  "If Harold had not had to march north first, would Hastings have gone differently?"
+    },
+    {
+        "id":  "top-454",
+        "title":  "The Berlin Conference of 1884 to 1885: a meeting about Africa without Africans",
+        "genre":  "Modern \u0026 Contemporary History",
+        "hook":  "European powers met in Bismarck\u0027s capital to agree on rules for claiming African land, and no African ruler was invited.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "By the early 1880s, European powers were competing to claim territory in Africa. For most of the century they had held a few coastal trading posts, and the interior was largely left to African states and societies. Then things changed fast. Explorers, missionaries, traders and governments began to look at the African interior as a source of raw materials and markets, and as a field for national prestige. The race that followed is called the Scramble for Africa.",
+                     "Tensions rose, especially over the Congo River basin, where the Belgian king Leopold II had been building a private venture called the International Association of the Congo. Britain, France, Portugal and others all had interests in the region. At Leopold\u0027s request, and with the support of France, the German chancellor Otto von Bismarck hosted a conference in Berlin to discuss trade and navigation on the Congo and Niger rivers, and to set rules for future claims.",
+                     "The conference opened on 15 November 1884 and ended on 26 February 1885, after a break, with the signing of a General Act. Fourteen states took part, including the main European powers, the United States and the Ottoman Empire. No African states or leaders were represented. Decisions about the future of a continent were made by people who, in most cases, had never been there.",
+                     "The General Act dealt with free trade in the Congo basin, the free navigation of the Congo and Niger, and a pledge to end the slave trade. It also set out the principle of effective occupation. In its articles 34 and 35, it said that when a power took possession of a stretch of African coast, or declared a protectorate, it must notify the other signatories, and that such claims must be backed by enough authority to protect existing rights. In practice, powers had to show actual presence and not just claims on paper.",
+                     "There is a debate about how much the conference caused. A popular idea says that Africa was carved up at Berlin, as if the borders were drawn at the table. Historians generally say it is more complicated. The scramble had begun before the conference, and most of the actual borders were agreed afterwards in bilateral treaties between the colonial powers, based on the rules of the Act. One view is that the conference helped to speed up a process that was already under way, and gave it a set of rules.",
+                     "The most obvious winner was Leopold. The conference recognised his association\u0027s claim to the Congo, an area many times larger than Belgium, and it became the Congo Free State, in practice the private property of the king. The association had no legal status at the time, but Germany and other powers had recognised it just before the conference opened. In the years that followed, the Free State became notorious for forced labour and violence, and international protests finally led Belgium to take over the colony in 1908.",
+                     "The conference matters today because of what followed. By 1914, most of Africa had been claimed by European powers, and the boundaries that were drawn often cut across existing communities or joined unrelated peoples. Many of these lines became the borders of independent countries after the 1950s and 1960s. The story of Berlin shows how rules made by a few powers for their own convenience can shape the lives of millions of people for generations."
+                 ],
+        "pointers":  [
+                         "World History Encyclopedia has an article on the Berlin Conference of 1884 to 1885.",
+                         "The EBSCO research starter \u0027Berlin Conference and the partition of Africa\u0027 gives a short overview.",
+                         "The German Foreign Office\u0027s Political Archive has a page on the General Act of the Berlin Conference."
+                     ],
+        "ask":  "What does it mean for rules to be fair if the people most affected are not in the room?"
+    },
+    {
+        "id":  "top-455",
+        "title":  "Lake Titicaca and the Uros: islands made of reeds",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "On a lake high in the Andes, a people have built floating islands from totora reeds, and they keep adding new reeds on top.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Lake Titicaca lies high in the Andes, on the border between Peru and Bolivia. Its surface is at an elevation of about 3,800 metres, and one source gives 3,812 metres. It is often described as the largest lake in South America, and one of the highest large lakes in the world. Sources I found did not clearly settle the claim that it is the highest navigable lake, so it is safer to say that it is among the highest large lakes that ships can use.",
+                     "At the Peruvian end of the lake, near the town of Puno, there is a cluster of small islands where people live, and they are not made of earth or rock. They are made of reeds. The islands belong to the Uros, or Uru, people, who have lived on and around the lake for a very long time. The raw material is totora, a tall reed that grows in the shallow water of the lake. The Uros use it for the islands and also for their houses, their furniture and their boats.",
+                     "The way an island is built is simple and clever. The base is made of large blocks of totora roots, which float because they are full of air and tangled together. The blocks are tied together and anchored, and then layers of reeds are laid across the top, crosswise, like a thick mattress. The reeds on the bottom slowly rot in the water, so the people must keep adding new reeds on top, again and again, to keep the island afloat.",
+                     "Sources give different numbers for the islands. Some say there are about 94, with several families on each, and Wikipedia describes about 120 islands. The numbers change over time and depend on how one counts. The Uru people are also not one group. Wikipedia lists three, the Uru-Chipaya, the Uru-Murato and the Uru-Iruito, and the Uru-Iruito live on the Bolivian side of the lake and on the Desaguadero River.",
+                     "The reed is also food. The white, soft base of the totora stem can be eaten, and the people have traditionally fished and hunted birds. Today, visits by tourists have become an important part of the economy. Many of the islands receive visitors who come by boat from Puno, buy handicrafts, and ride in a reed boat. This has helped some families but has also changed the way of life, and visitors might ask how to be respectful of the people who live there.",
+                     "There are environmental worries. A Stanford professor, quoted in one article, notes that when totora rots in the water it can release gases, including carbon dioxide and methane. Falling water levels have also been a problem, since the natural floating reed roots that are needed to build the islands have become scarce in some areas. The lake is large, but it depends on rain and on the glaciers in the mountains around it.",
+                     "The Uros are a good example of how people adapt to a place. A lake at high altitude, with little firm land, became a home because of a plant. The islands show how an ordinary material can be used with skill, and how a culture can keep its traditions while the world around it changes. They also remind us that any home needs maintenance, and that on a floating island, the work never really ends."
+                 ],
+        "pointers":  [
+                         "Smithsonian Magazine has an article about the people of Peru who live on manmade islands built from plants.",
+                         "Atlas Obscura has an entry on the Uros people of Lake Titicaca.",
+                         "Google Arts \u0026 Culture has a story called \u0027Life on Uros Islands\u0027."
+                     ],
+        "ask":  "What would it be like to live on something that you have to rebuild every day?"
+    },
+    {
+        "id":  "top-456",
+        "title":  "Weimar hyperinflation: when a loaf of bread cost billions",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "In 1923, German prices rose so fast that workers were paid twice a day, and a new currency had to wipe twelve zeros off the old one.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Inflation is a rise in prices, and a little of it is normal. Hyperinflation is something else. It is a situation in which prices rise so fast that money loses its value from one week to the next, or even from one hour to the next. The most famous example in history is the German hyperinflation of 1921 to 1923, in the early years of the Weimar Republic. It shows what happens when a government prints money to meet its bills and people stop believing in it.",
+                     "The roots lay in the First World War and its aftermath. Germany had paid for the war largely by borrowing and not by raising taxes, and after the defeat it was required by the Allies to pay large reparations. By 1922, the German government struggled to make its payments, which included coal and timber as well as money. The mark was already losing value, and the government kept spending more than it collected.",
+                     "A crisis in January 1923 made things much worse. After Germany failed, once again, to deliver the full amount of coal, French and Belgian troops occupied the Ruhr, Germany\u0027s main industrial region. The German government called for passive resistance, and workers in the region stopped working. But they still had to be paid, and the government paid them by printing more money. The more it printed, the more prices rose, and the more it had to print.",
+                     "The figures are staggering, although they vary with the source and the city. In January 1923, one US dollar was worth about 17,000 marks. By December, it was worth about 4.2 trillion. A loaf of bread in Berlin that cost around 160 marks at the end of 1922 is said to have cost about 200 billion marks by late 1923. One monthly series shows bread rising from about 700 marks in January to tens of billions by November, and different sources use different loaves and cities, so the exact numbers should be treated as examples.",
+                     "The effects on daily life were severe. People who were paid weekly found that their wages lost value before they could spend them, so many were paid more often, and spent the money immediately. Savings and pensions were wiped out, which hit the middle class hard, and people who had borrowed money could pay off their debts with worthless notes. Bread riots broke out, and unemployment among organised workers rose from about 4 percent in July 1923 to 23 percent in October.",
+                     "The end came suddenly. In the autumn of 1923, a new government under Chancellor Gustav Stresemann stopped the passive resistance, and a new currency, the Rentenmark, was introduced on 15 November. It replaced the old marks on 16 November at a rate that cut twelve zeros from the old money, and the supply of it was strictly limited. At about the same time, the reparations arrangements were changed, which made it easier for the government to balance its budget. The hyperinflation ended surprisingly quickly.",
+                     "The memory of 1923 has shaped German attitudes to money ever since. It is often said to have left a deep fear of inflation, and it is cited in debates about central banks and public debt. Historians disagree about how much the episode helped the rise of extremist parties, since the worst years of the Nazi movement came a decade later, during the Great Depression. But the lesson that money works only as long as people trust it is clear, and it still shapes economic thinking today."
+                 ],
+        "pointers":  [
+                         "Econlib has an article called \u0027Hyperinflation in Germany, 1921 to 1923\u0027.",
+                         "Smithsonian Magazine has an article about how hyperinflation heralded the fall of German democracy.",
+                         "The Wikipedia article on the German hyperinflation includes tables of prices and exchange rates."
+                     ],
+        "ask":  "What makes people trust a piece of paper or a number on a screen as money?"
+    },
+    {
+        "id":  "top-457",
+        "title":  "Trial by jury and Bushell\u0027s Case: the day jurors were told they could not be punished for their verdict",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "In 1670, twelve Londoners refused to convict two Quakers, were locked up for it, and ended up changing the law.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "A jury is a group of ordinary people who decide a case in court. In many countries it is a basic part of justice. A person accused of a serious crime can be judged by neighbours and not only by an official. The idea has deep roots in England, where it developed over centuries from earlier practices in which local people were asked to give information under oath. By the Middle Ages, it was a key part of the legal system.",
+                     "But what if the jury does not give the verdict that the judge wants? In the seventeenth century, this was a real question. Judges had ways of pressuring juries, and sometimes fined or imprisoned jurors who gave a verdict that the court disliked. A famous case in 1670 tested the limits of that power.",
+                     "In 1670, two Quakers, William Penn and William Mead, were tried in London. They were accused of unlawful assembly, because they had preached in the street after the authorities had locked their meeting house. Quakers were a religious minority that was then being persecuted. The judges wanted a conviction. The jury, however, would not convict. The trial court told the jurors to reconsider and, according to accounts, held them for a long time without food, water or heat.",
+                     "Still the jury refused. It found the defendants not guilty of the main charge. The court was angry, and it fined the jurors and held them in prison until they paid. One of them, Edward Bushell, refused to pay and went to court to challenge his imprisonment. The case came before Chief Justice John Vaughan of the Court of Common Pleas.",
+                     "Vaughan ruled in Bushell\u0027s favour. The reasoning of his opinion, in broad terms, was that jurors cannot be punished for their verdict. A jury decides the facts, and a judge cannot know what is in the minds of twelve people or force them to reach a particular conclusion. If juries could be fined for disagreeing with the court, there would be no point in having them. Later scholars describe the case as establishing that jurors could no longer be judicially fined for reaching a verdict that the judge disagreed with.",
+                     "The case is often connected with jury nullification, the idea that a jury can refuse to convict even if the facts seem to show a breach of the law, because it believes that the law is unjust. This reading is debated. Some law articles point out that Vaughan did not expressly endorse such a right, and that later writers read more into his opinion than he said. Some historians have also argued that the case\u0027s importance has been exaggerated, since judges continued to find ways to influence juries.",
+                     "I could not confirm other details that are often given, such as when the figure of twelve jurors became standard, in the sources I searched. What can be said is that Bushell\u0027s Case is still cited by lawyers, and the principle it stands for is a protection for the independence of the jury. It is a reminder that fairness in a court depends on people who are willing to say no, even under pressure, and on a system that lets them do so without punishment. If you ever serve on a jury yourself, you will be taking part in a tradition that stretches back many centuries, and in a decision that belongs to ordinary citizens."
+                 ],
+        "pointers":  [
+                         "The Wikipedia article on Bushell\u0027s Case summarises the facts and the ruling.",
+                         "The Cato Institute has a blog post on the trial of William Penn and how the jury was freed.",
+                         "Encyclopedia.com has an entry on Bushell\u0027s Case, 6 State Trials 999 (1670)."
+                     ],
+        "ask":  "Why do we trust ordinary people, and not only experts, to decide serious cases?"
+    },
+    {
+        "id":  "top-458",
+        "title":  "Pascal\u0027s wager: is belief a good bet?",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "The French thinker Blaise Pascal argued that you should believe in God even if you are unsure, because the possible reward is infinite.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Blaise Pascal was a French mathematician, physicist and religious writer of the seventeenth century. He helped to create probability theory, built an early mechanical calculator, and after a religious experience in 1654 he devoted much of his life to Christianity. After his death, his notes were published as the Pensées, or Thoughts. Among them is a short passage that has become one of the most famous arguments in philosophy, known as Pascal\u0027s wager.",
+                     "The argument starts from the idea that reason cannot settle whether God exists. Pascal says that we must wager one way or the other, and we cannot avoid the choice. Then he treats the question as a decision problem. Suppose that you believe, and God exists: you receive an infinite reward, eternal happiness. Suppose that you believe, and God does not exist: you lose little, perhaps some pleasures and some time. Suppose you do not believe, and God exists: you lose the reward, and perhaps face a terrible punishment. Suppose that you do not believe, and God does not exist: you gain a little.",
+                     "On this picture, the logic seems clear. If there is any chance at all that God exists, however small, the expected value of believing is infinite, since a finite probability multiplied by an infinite reward is infinite. The expected value of not believing is at best finite. A rational person, then, should choose belief. As the Stanford Encyclopedia of Philosophy puts it, as long as the probability is not zero, the standard decision theory favours belief.",
+                     "Pascal was aware of an obvious problem: you cannot simply decide to believe, as you cannot decide to think that it is raining. His answer was practical. He said that one can act as if one believed, take part in religious practices, and that the habit may help the belief grow. This is part of why the wager is sometimes called a pragmatic argument. It is not meant to prove that God exists, but to show that it makes sense to want to believe.",
+                     "The most common objection is called the many gods objection. The wager assumes there are only two options, the Christian God or no god. But there are many religions, with different and incompatible claims. If a different god rewarded those who believed in him or who did not believe in any god, then betting on the wrong one could carry the same infinite stakes. Early forms of this objection are found in the eighteenth century, in the writings of Diderot and of Voltaire.",
+                     "Defenders of the argument have replied in several ways. Some say that the objection does not work, if some of the possible gods seem much more probable or more plausible than others. Others say that careful decision theory can handle the problem. Critics reply that the rival gods only need to offer infinite rewards in order to cancel the argument, and that a god who punished believers, which philosophers call a perverse master, is at least logically possible. There are also questions about how to handle infinite values and very small probabilities at all.",
+                     "Philosophers disagree about whether the many gods objection is decisive. One paper describes it as widely seen as decisive, while another argues that a modest version of the wager survives. In either case, the wager has been a great teaching tool. It makes people ask how to reason when the stakes are huge, whether it is rational to want to believe, and what sort of reasons count for belief. It is a reminder that a clever argument is not the same as a convincing one, and that it can still be worth studying."
+                 ],
+        "pointers":  [
+                         "The Stanford Encyclopedia of Philosophy has an entry on Pascal\u0027s wager, with notes on objections.",
+                         "Pascal\u0027s Pensées is available in several English translations.",
+                         "PhilArchive has a paper on the many gods objection for those who want a deeper look."
+                     ],
+        "ask":  "Can a reason for wanting to believe something ever be a reason to believe it?"
+    },
+    {
+        "id":  "top-459",
+        "title":  "Stradivari\u0027s violins: genius, cold winters and a lot of myth",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "A few hundred instruments from Cremona are valued at millions, yet in blind tests, listeners often prefer modern violins.",
+        "theme":  "k16",
+        "minutes":  4,
+        "body":  [
+                     "Antonio Stradivari was a violin maker who worked in Cremona, in northern Italy, in the late seventeenth and early eighteenth centuries. Cremona had been a centre of string-instrument making for generations, with famous families such as the Amati and later the Guarneri. Stradivari learned the craft there, and worked for decades, making violins, violas, cellos and other instruments, until his death in 1737.",
+                     "Today, an instrument that was made in his workshop is called a Stradivarius, and the best ones sell for millions of dollars. Musicians and collectors describe their sound as rich, warm and able to carry across a concert hall. Sources differ on how many of them were made and how many survive. Estimates of the total output run from about 1,100 to 1,200 instruments, and the number of survivors given in different sources ranges from about 500 to about 650.",
+                     "People have long wondered why the instruments are so special. One famous theory links them to the climate. A period of unusually cold weather, often called the Little Ice Age, affected Europe from roughly the fourteenth to the nineteenth century, and a researcher named Henri Grissino-Mayer and the scientist Lloyd Burckle suggested that the cold slowed the growth of trees, producing denser spruce and maple. Dense wood, they argued, gave the violins a particular sound. They linked it to a period of low solar activity, the Maunder Minimum, between about 1645 and 1715.",
+                     "The theory has critics. Violin makers in other places, such as France and Germany, lived through the same cold, yet their instruments are not seen in the same way. The conservator Stewart Pollens, quoted in one article, said he did not believe much in the Little Ice Age explanation. Research on old wood has found that the wood of the Cremona instruments shows less variation in density in its growth rings, which may be interesting, but it does not prove the climate story.",
+                     "Another popular idea is that Stradivari used a secret varnish. Researchers have looked at the varnish layers and found no sign of a secret recipe. One analysis suggests that he used a mixture of resin, oil and pigment that was common in Cremona at the time, and not something unique. A further idea is that chemicals used to treat the wood, perhaps to protect it from worms, left traces in it, but this is unproven.",
+                     "Then there is the matter of blind tests. In several experiments, professional violinists have been asked to play old Italian instruments and new ones behind a screen or while wearing dark glasses, and to say which they prefer. The results have repeatedly failed to show that the Stradivari violins sound better than good modern instruments. In one test, a majority of the listeners wrongly picked the Stradivarius as the winner when it was not. Such tests have been criticised too, since playing in a small room is not the same as playing in a concert hall.",
+                     "This does not mean that the instruments are ordinary. They are masterpieces of craftsmanship, they have survived three centuries, and they have been played by great musicians, which gives them a history that no new instrument has. Part of their value is also in the story. The case of the Stradivarius shows how hard it is to separate sound from reputation, and how much of our enjoyment comes from knowing what we are listening to."
+                 ],
+        "pointers":  [
+                         "Smith College\u0027s \u0027Climate and literature\u0027 project has a page on Stradivarius violins and the Little Ice Age idea.",
+                         "Smithsonian Magazine has an article about Stradivarius string instruments and whether they are still pitch perfect.",
+                         "Discover Magazine has an article called \u0027Did a little ice age create special wood for great violins?\u0027."
+                     ],
+        "ask":  "Does a thing sound better when you know it is famous?"
     }
 ]

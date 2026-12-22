@@ -34388,5 +34388,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  38
+    },
+    {
+        "id":  "k39-001",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "What is the name of the prince at the centre of The Tale of Genji?",
+        "options":  [
+                        "Hikaru Genji",
+                        "Prince Shotoku",
+                        "Taira no Kiyomori",
+                        "Minamoto no Yoritomo"
+                    ],
+        "answer":  0,
+        "explanation":  "He is often called the Shining Genji.",
+        "source":  "https://www.worldhistory.org/Tale_of_Genji/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-002",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "How many chapters does The Tale of Genji have?",
+        "options":  [
+                        "54",
+                        "24",
+                        "100",
+                        "12"
+                    ],
+        "answer":  0,
+        "explanation":  "The last ten are often called the Uji chapters.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-003",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which scientist inherited John Michell\u0027s torsion balance and used it to measure the density of the Earth?",
+        "options":  [
+                        "Henry Cavendish",
+                        "Isaac Newton",
+                        "Robert Hooke",
+                        "Michael Faraday"
+                    ],
+        "answer":  0,
+        "explanation":  "Michell died in 1793 before he could use it.",
+        "source":  "https://aps.org/apsnews/2008/06/1798-cavendish-weighs-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-004",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "In which year did Cavendish report his results to the Royal Society?",
+        "options":  [
+                        "1798",
+                        "1687",
+                        "1750",
+                        "1850"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a paper of 57 pages.",
+        "source":  "https://aps.org/apsnews/2008/06/1798-cavendish-weighs-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What was William Perkin trying to make when he discovered mauveine in 1856?",
+        "options":  [
+                        "Quinine",
+                        "Aspirin",
+                        "Soap",
+                        "Gunpowder"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the only treatment for malaria at the time.",
+        "source":  "https://www.sciencehistory.org/education/scientific-biographies/william-henry-perkin/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "From what raw material was mauveine made?",
+        "options":  [
+                        "Coal tar chemicals such as aniline",
+                        "Sea snails",
+                        "The indigo plant",
+                        "Tree bark"
+                    ],
+        "answer":  0,
+        "explanation":  "Earlier purples came from shellfish.",
+        "source":  "https://en.wikipedia.org/wiki/Mauveine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-007",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "In which US state is the Pando aspen colony?",
+        "options":  [
+                        "Utah",
+                        "Oregon",
+                        "Maine",
+                        "Texas"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Fishlake National Forest.",
+        "source":  "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-008",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "How do the many stems of Pando spread?",
+        "options":  [
+                        "Through suckers from a shared root system",
+                        "By seeds carried by birds",
+                        "By floating on water",
+                        "By grafting onto other trees"
+                    ],
+        "answer":  0,
+        "explanation":  "All of the stems are genetically identical.",
+        "source":  "https://qanr.usu.edu/western-aspen-alliance/pando/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-009",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "In the Stroop task, what are people asked to name?",
+        "options":  [
+                        "The colour of the ink",
+                        "The meaning of the word",
+                        "The shape of the letters",
+                        "The number of words"
+                    ],
+        "answer":  0,
+        "explanation":  "The word often names a different colour.",
+        "source":  "https://www.apa.org/research-practice/conduct-research/stroop-effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-010",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In which year did John Ridley Stroop publish his famous paper?",
+        "options":  [
+                        "1935",
+                        "1905",
+                        "1965",
+                        "1990"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from his doctoral dissertation.",
+        "source":  "https://www.apa.org/research-practice/conduct-research/stroop-effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-011",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "On what date was the Battle of Hastings fought?",
+        "options":  [
+                        "14 October 1066",
+                        "25 December 1066",
+                        "1 May 1066",
+                        "4 July 1066"
+                    ],
+        "answer":  0,
+        "explanation":  "The Normans won the battle.",
+        "source":  "https://www.english-heritage.org.uk/learn/1066-and-the-norman-conquest/what-happened-battle-hastings/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-012",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which English king was killed at Hastings?",
+        "options":  [
+                        "Harold Godwinson",
+                        "Edward the Confessor",
+                        "Harald Hardrada",
+                        "Alfred the Great"
+                    ],
+        "answer":  0,
+        "explanation":  "Harold had just marched south from Stamford Bridge.",
+        "source":  "https://www.worldhistory.org/Battle_of_Hastings",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-013",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which German chancellor hosted the Berlin Conference of 1884 and 1885?",
+        "options":  [
+                        "Otto von Bismarck",
+                        "Konrad Adenauer",
+                        "Kaiser Wilhelm II",
+                        "Helmut Kohl"
+                    ],
+        "answer":  0,
+        "explanation":  "He hosted it at the request of Leopold II of Belgium.",
+        "source":  "https://www.worldhistory.org/Berlin_Conference_1884-5/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-014",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which ruler was the main beneficiary of the conference, gaining the Congo?",
+        "options":  [
+                        "Leopold II of Belgium",
+                        "Queen Victoria",
+                        "Kaiser Wilhelm I",
+                        "Napoleon III"
+                    ],
+        "answer":  0,
+        "explanation":  "It became the Congo Free State.",
+        "source":  "https://ebsco.com/research-starters/history/berlin-conference-and-partition-africa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-015",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Lake Titicaca lies on the border between which two countries?",
+        "options":  [
+                        "Peru and Bolivia",
+                        "Chile and Argentina",
+                        "Ecuador and Colombia",
+                        "Brazil and Paraguay"
+                    ],
+        "answer":  0,
+        "explanation":  "It is high in the Andes.",
+        "source":  "https://www.smithsonianmag.com/travel/people-peru-live-manmade-islands-constructed-plants-180956218/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-016",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What plant do the Uros use to build their floating islands?",
+        "options":  [
+                        "Totora reed",
+                        "Bamboo",
+                        "Palm",
+                        "Kelp"
+                    ],
+        "answer":  0,
+        "explanation":  "It also provides material for houses and boats.",
+        "source":  "https://www.atlasobscura.com/places/uros-people-lake-titicaca",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which French and Belgian action in January 1923 helped trigger the worst of the German hyperinflation?",
+        "options":  [
+                        "The occupation of the Ruhr",
+                        "The closing of the Rhine",
+                        "A blockade of Hamburg",
+                        "A tariff on coal"
+                    ],
+        "answer":  0,
+        "explanation":  "Germany had failed to deliver reparations in coal.",
+        "source":  "https://www.econlib.org/hyperinflation-in-germany-1921-1923",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What new currency replaced the old mark in November 1923?",
+        "options":  [
+                        "The Rentenmark",
+                        "The Deutsche Mark",
+                        "The Thaler",
+                        "The Reichsthaler"
+                    ],
+        "answer":  0,
+        "explanation":  "It cut twelve zeros from the old money.",
+        "source":  "https://www.wikipedia.org/wiki/German_hyperinflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-019",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which juror challenged his imprisonment in the 1670 case that protected juries?",
+        "options":  [
+                        "Edward Bushell",
+                        "William Penn",
+                        "John Vaughan",
+                        "William Mead"
+                    ],
+        "answer":  0,
+        "explanation":  "The case is named after him.",
+        "source":  "https://en.wikipedia.org/wiki/Bushel%27s_Case",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-020",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What did the ruling in Bushell\u0027s Case say about jurors?",
+        "options":  [
+                        "They cannot be punished for their verdict",
+                        "They must follow the judge\u0027s instruction",
+                        "They must be paid",
+                        "They must number twelve"
+                    ],
+        "answer":  0,
+        "explanation":  "Chief Justice Vaughan gave the opinion.",
+        "source":  "https://en.wikipedia.org/wiki/Bushel%27s_Case",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-021",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Which French thinker proposed the wager about belief in God?",
+        "options":  [
+                        "Blaise Pascal",
+                        "RenÃ© Descartes",
+                        "Voltaire",
+                        "Jean-Paul Sartre"
+                    ],
+        "answer":  0,
+        "explanation":  "It appears in his PensÃ©es.",
+        "source":  "https://plato.stanford.edu/entries/pascal-wager/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-022",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What is the most common objection to Pascal\u0027s wager called?",
+        "options":  [
+                        "The many gods objection",
+                        "The trolley problem",
+                        "The Gettier problem",
+                        "The veil of ignorance"
+                    ],
+        "answer":  0,
+        "explanation":  "Diderot and Voltaire raised early versions.",
+        "source":  "https://plato.stanford.edu/entries/pascal-wager/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-023",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "In which Italian city did Antonio Stradivari work?",
+        "options":  [
+                        "Cremona",
+                        "Florence",
+                        "Venice",
+                        "Naples"
+                    ],
+        "answer":  0,
+        "explanation":  "The city had a long tradition of violin making.",
+        "source":  "https://en.wikipedia.org/wiki/Stradivarius",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "k39-024",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What did blind tests with professional violinists generally fail to show?",
+        "options":  [
+                        "That Stradivari violins sound better than good modern ones",
+                        "That old violins are rare",
+                        "That violins can be copied",
+                        "That wood affects sound"
+                    ],
+        "answer":  0,
+        "explanation":  "Many listeners even picked a modern instrument.",
+        "source":  "https://www.smithsonianmag.com/smithsonian-institution/string-instruments-stradivariuses-still-pitch-perfect-180981015/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-001",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who wrote and directed Daughters of the Dust?",
+        "options":  [
+                        "Julie Dash",
+                        "Ava DuVernay",
+                        "Spike Lee",
+                        "Barry Jenkins"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered at Sundance in 1991.",
+        "source":  "https://en.wikipedia.org/wiki/Daughters_of_the_Dust",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-002",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What language do the characters in Daughters of the Dust speak?",
+        "options":  [
+                        "Gullah Creole",
+                        "Haitian Creole",
+                        "Yoruba",
+                        "Swahili"
+                    ],
+        "answer":  0,
+        "explanation":  "The Gullah live on the Sea Islands off the US coast.",
+        "source":  "https://en.wikipedia.org/wiki/Daughters_of_the_Dust",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-003",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "In which country was Ten Canoes made?",
+        "options":  [
+                        "Australia",
+                        "New Zealand",
+                        "Canada",
+                        "Indonesia"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made with the Yolngu people of Arnhem Land.",
+        "source":  "https://en.wikipedia.org/wiki/Ten_Canoes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-004",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Which prize did Ten Canoes win at Cannes in 2006?",
+        "options":  [
+                        "The Special Jury Prize in Un Certain Regard",
+                        "The Palme d\u0027Or",
+                        "The Camera d\u0027Or",
+                        "Best Director"
+                    ],
+        "answer":  0,
+        "explanation":  "The Cannes official list of winners confirms it.",
+        "source":  "https://www.festival-cannes.com/en/retrospective/2006/awards/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-005",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which country did the TropicÃ¡lia movement come from?",
+        "options":  [
+                        "Brazil",
+                        "Argentina",
+                        "Mexico",
+                        "Portugal"
+                    ],
+        "answer":  0,
+        "explanation":  "The album came out in 1968.",
+        "source":  "https://en.wikipedia.org/wiki/Tropic%C3%A1lia_ou_Panis_et_Circencis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-006",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "What does the Latin phrase in the album title mean?",
+        "options":  [
+                        "Bread and circuses",
+                        "War and peace",
+                        "Sun and moon",
+                        "Faith and reason"
+                    ],
+        "answer":  0,
+        "explanation":  "It comes from a poem by Juvenal.",
+        "source":  "https://en.wikipedia.org/wiki/Tropic%C3%A1lia_ou_Panis_et_Circencis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-007",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Which prize did Winter Sleep win at Cannes in 2014?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Grand Prix",
+                        "Best Actor",
+                        "The Jury Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "The jury was led by Jane Campion.",
+        "source":  "https://www.rogerebert.com/festivals/nuri-bilge-ceylans-winter-sleep-takes-palme-dor",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-008",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "In which region of Turkey is Winter Sleep set?",
+        "options":  [
+                        "Cappadocia",
+                        "The Aegean coast",
+                        "Istanbul",
+                        "The Black Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "The hotel is in central Anatolia.",
+        "source":  "https://en.wikipedia.org/wiki/Winter_Sleep_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-009",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which studio made the mobile game Florence?",
+        "options":  [
+                        "Mountains",
+                        "Ustwo",
+                        "Nintendo",
+                        "Supercell"
+                    ],
+        "answer":  0,
+        "explanation":  "Ken Wong was the director.",
+        "source":  "https://en.wikipedia.org/wiki/Florence_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-010",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which earlier game had Ken Wong worked on?",
+        "options":  [
+                        "Monument Valley",
+                        "Candy Crush",
+                        "Angry Birds",
+                        "Minecraft"
+                    ],
+        "answer":  0,
+        "explanation":  "He had worked at Ustwo.",
+        "source":  "https://techcrunch.com/2018/06/06/apple-design-award-winner-florence-breaks-new-ground-in-mobile-gaming/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-011",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote the novel The Tin Drum?",
+        "options":  [
+                        "GÃ¼nter Grass",
+                        "Thomas Mann",
+                        "Heinrich BÃ¶ll",
+                        "Hermann Hesse"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1959.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tin_Drum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-012",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which prize did the 1979 film of The Tin Drum share at Cannes?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Golden Lion",
+                        "The Golden Bear",
+                        "The Grand Prix"
+                    ],
+        "answer":  0,
+        "explanation":  "It shared it with Apocalypse Now.",
+        "source":  "https://www.criterion.com/current/posts/4588-seventy-years-of-cannes-the-tin-drum-in-1979",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-013",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created the comic strip Peanuts?",
+        "options":  [
+                        "Charles M. Schulz",
+                        "Walt Disney",
+                        "Bill Watterson",
+                        "Jim Davis"
+                    ],
+        "answer":  0,
+        "explanation":  "He drew every strip himself.",
+        "source":  "https://en.wikipedia.org/wiki/Peanuts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-014",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Roughly how many Peanuts strips were published in total?",
+        "options":  [
+                        "About 17,900",
+                        "About 1,700",
+                        "About 170,000",
+                        "About 5,000"
+                    ],
+        "answer":  0,
+        "explanation":  "The run lasted from 1950 to 2000.",
+        "source":  "https://www.ebsco.com/research-starters/history/peanuts-comic-strip-retires",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-015",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "What animal does the player control in ÅŒkami?",
+        "options":  [
+                        "A wolf",
+                        "A fox",
+                        "A cat",
+                        "A dragon"
+                    ],
+        "answer":  0,
+        "explanation":  "She is the sun goddess Amaterasu.",
+        "source":  "https://en.wikipedia.org/wiki/%C5%8Ckami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-016",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Which Capcom-published studio made ÅŒkami?",
+        "options":  [
+                        "Clover Studio",
+                        "Square",
+                        "Konami",
+                        "Atlus"
+                    ],
+        "answer":  0,
+        "explanation":  "The studio closed after the game sold poorly.",
+        "source":  "https://en.wikipedia.org/wiki/%C5%8Ckami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-017",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Sunset Boulevard?",
+        "options":  [
+                        "Billy Wilder",
+                        "Alfred Hitchcock",
+                        "Orson Welles",
+                        "John Ford"
+                    ],
+        "answer":  0,
+        "explanation":  "He co-wrote it with Charles Brackett.",
+        "source":  "https://www.bfi.org.uk/film/f43ad3dd-1b5b-5f19-aa10-5f29d8f33da2/sunset-blvd",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-018",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actress played the former silent star Norma Desmond?",
+        "options":  [
+                        "Gloria Swanson",
+                        "Bette Davis",
+                        "Joan Crawford",
+                        "Judy Holliday"
+                    ],
+        "answer":  0,
+        "explanation":  "Holliday won the Oscar that year for another film.",
+        "source":  "https://filmsite.org/suns.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-019",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which city is the bar in Cheers?",
+        "options":  [
+                        "Boston",
+                        "New York",
+                        "Chicago",
+                        "Philadelphia"
+                    ],
+        "answer":  0,
+        "explanation":  "The main character is a former Red Sox pitcher.",
+        "source":  "https://en.wikipedia.org/wiki/Cheers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-020",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What was the name of the Cheers finale?",
+        "options":  [
+                        "One for the Road",
+                        "Last Call",
+                        "The Final Round",
+                        "Closing Time"
+                    ],
+        "answer":  0,
+        "explanation":  "It aired on 20 May 1993.",
+        "source":  "https://www.tvinsider.com/1342587/cheers-series-finale-end-final-episode-ted-danson-shelley-long/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-021",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed the documentary Hoop Dreams?",
+        "options":  [
+                        "Steve James",
+                        "Michael Moore",
+                        "Errol Morris",
+                        "Ken Burns"
+                    ],
+        "answer":  0,
+        "explanation":  "It was produced by Kartemquin Films.",
+        "source":  "https://www.rogerebert.com/reviews/great-movie-hoop-dreams-1994",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-022",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which Academy decision after Hoop Dreams led to a change in its rules?",
+        "options":  [
+                        "Leaving it out of the best documentary nominations",
+                        "Giving it best picture",
+                        "Banning documentaries",
+                        "Moving the ceremony"
+                    ],
+        "answer":  0,
+        "explanation":  "The omission caused wide anger.",
+        "source":  "https://www.documentary.org/magazine/steve-james-peter-gilbert-and-frederick-marxs-hoop-dreams-1994",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who devised Desert Island Discs?",
+        "options":  [
+                        "Roy Plomley",
+                        "Kirsty Young",
+                        "Lauren Laverne",
+                        "David Attenborough"
+                    ],
+        "answer":  0,
+        "explanation":  "He presented it until 1985.",
+        "source":  "https://en.wikipedia.org/wiki/Roy_Plomley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
+    },
+    {
+        "id":  "e39-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "How many records does each guest choose on Desert Island Discs?",
+        "options":  [
+                        "Eight",
+                        "Five",
+                        "Ten",
+                        "Three"
+                    ],
+        "answer":  0,
+        "explanation":  "They also pick a book and a luxury item.",
+        "source":  "https://en.wikipedia.org/wiki/Desert_Island_Discs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  39
     }
 ]

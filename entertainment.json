@@ -6763,5 +6763,185 @@
         "start":  "Begin with The Sorcerer\u0027s Apprentice, then watch whichever segment looks most unusual.",
         "together":  "Put on one of the pieces of music and draw what you imagine, then compare.",
         "ask":  "What picture does a piece of music put in your head?"
+    },
+    {
+        "id":  "ent-pick-448",
+        "theme":  "e7",
+        "title":  "Daughters of the Dust",
+        "hook":  "On an island off the American coast in 1902, a Gullah family gathers for one last day before some of them leave for the mainland.",
+        "medium":  "Film · USA · 1991",
+        "body":  [
+                     "Daughters of the Dust is an independent drama written, directed and produced by Julie Dash. It is set in 1902 and follows the Peazant family, Gullah islanders who live on the Sea Islands and are preparing to move north. The Gullah are descendants of enslaved Africans, and the characters speak Gullah Creole in the film.",
+                     "It premiered at the Sundance Film Festival in 1991, where Arthur Jafa won the award for best cinematography. Several sources describe it as the first feature film directed by an African American woman to get a general theatrical release in the United States. The film is slow and dreamlike, with a lot of attention to light, water, clothing and memory, and less to plot.",
+                     "It was added to the US National Film Registry in 2004 and was restored and re-released in 2016. Many viewers connect it with later work by other artists who have been inspired by its images."
+                 ],
+        "start":  "Do not expect a fast story. Let the images and the voices set the pace.",
+        "together":  "Talk about what each family member wants to keep and what each wants to leave behind.",
+        "ask":  "What would you carry with you if you had to leave your home, and what would you leave?"
+    },
+    {
+        "id":  "ent-pick-449",
+        "theme":  "e8",
+        "title":  "Ten Canoes",
+        "hook":  "A story is told inside a story, in the swamps of northern Australia, in a language that had never been used for a feature film.",
+        "medium":  "Film · Australia · 2006",
+        "body":  [
+                     "Ten Canoes was directed by Rolf de Heer and Peter Djigirr, and it was made with the people of the Yolngu community of Ramingining in Arnhem Land. It is described as the first Australian feature-length film made in an Aboriginal language. Much of it is spoken in Ganalbingu and other local languages, with English narration and subtitles.",
+                     "The film follows a group of men who go out to hunt goose eggs in the swamp, and as they work, an elder tells a younger man a story about a long-ago dispute over a wife. The frame story is in black and white, and the older tale is in colour, which is the reverse of what many viewers expect.",
+                     "At the 2006 Cannes Film Festival it won the Special Jury Prize in the Un Certain Regard section, and it won several Australian film awards later that year, including best film."
+                 ],
+        "start":  "Notice the narrator\u0027s gentle humour. He is teasing you as well as telling the story.",
+        "together":  "Talk about why the storyteller tells one story to answer another.",
+        "ask":  "Have you ever been told a story that was really meant to teach you something?"
+    },
+    {
+        "id":  "ent-pick-450",
+        "theme":  "e19",
+        "title":  "Tropicália: ou Panis et Circencis",
+        "hook":  "In 1968, a group of young Brazilian musicians mixed rock, folk and experiment into an album that became the manifesto of a movement.",
+        "medium":  "Album · Brazil · 1968",
+        "body":  [
+                     "Tropicália: ou Panis et Circencis was released in July 1968 on the Philips label. It is a collective album, credited to various artists, with songs by Caetano Veloso, Gilberto Gil, Gal Costa, Tom Zé, Nara Leão and the band Os Mutantes. The poets Capinam and Torquato Neto also contributed, and the arranger and conductor Rogério Duprat worked on it.",
+                     "The title is a Latin phrase, bread and circuses, taken from a poem by Juvenal about how the Roman public was kept calm with food and entertainment. The album mixes Brazilian traditions with electric guitars, orchestral arrangements and playful sound effects, and it is widely seen as the musical manifesto of the Tropicália movement.",
+                     "The opening song, Panis et Circenses, was written by Gil and Veloso and also opens the first album of Os Mutantes, which came out in June 1968. The movement was controversial at home, and its leading figures came under pressure from the government of the time."
+                 ],
+        "start":  "Listen to the first track and then the last, and see how far the album travels.",
+        "together":  "Pick one song each and say what mix of old and new you hear in it.",
+        "ask":  "Can music be both funny and serious at the same time?"
+    },
+    {
+        "id":  "ent-pick-451",
+        "theme":  "e5",
+        "title":  "Winter Sleep",
+        "hook":  "A former actor runs a hotel in the snowy hills of Cappadocia, and long conversations slowly show who he really is.",
+        "medium":  "Film · Turkey · 2014",
+        "body":  [
+                     "Winter Sleep, or Kış Uykusu in Turkish, was directed by Nuri Bilge Ceylan. It is set in Cappadocia, in central Anatolia, where Aydin, a former actor played by Haluk Bilginer, runs a small hotel with his young wife Nihal. As winter arrives, the hotel becomes a shelter and also a place from which the characters cannot easily escape.",
+                     "The film is inspired by the writing of Anton Chekhov. Some sources say it is based on his story The Wife, and the director has said that it was inspired by several of Chekhov\u0027s short stories. It has a running time of about 196 minutes, and much of it is made up of long, tense conversations.",
+                     "It won the Palme d\u0027Or at the 2014 Cannes Film Festival, with a jury led by Jane Campion, and also the FIPRESCI prize. It was only the second Turkish film to win the top prize, after Yol in 1982."
+                 ],
+        "start":  "Give it time. The long talks are the story, and the landscape is part of it.",
+        "together":  "Take a break halfway, and say whose side you are on in the arguments so far.",
+        "ask":  "Can a person be kind and still be hard to live with?"
+    },
+    {
+        "id":  "ent-pick-452",
+        "theme":  "e14",
+        "title":  "Florence",
+        "hook":  "A short mobile game about a young woman and a love story, told through small puzzles and a few words.",
+        "medium":  "Game · Australia · 2018",
+        "body":  [
+                     "Florence is a narrative mobile game made by the Melbourne studio Mountains, directed by Ken Wong, who had earlier worked on Monument Valley. It was published by Annapurna Interactive and released on iOS on 14 February 2018, with an Android version a month later and versions for other platforms afterwards.",
+                     "It is told in short chapters. The puzzles are small actions, such as putting speech bubbles together to make a conversation, and the point is the feeling of the story and not a high score. It is easy to finish in a single sitting.",
+                     "It won an Apple Design Award in 2018 and the Best Mobile Game award at The Game Awards 2018, and it also won the BAFTA for best mobile game at the 2019 ceremony. Ken Wong has said that sales were fine but did not pay for the studio\u0027s next project."
+                 ],
+        "start":  "Play it in one go, with the sound on and without distractions.",
+        "together":  "Take turns playing the chapters, and talk about which moment felt most true.",
+        "ask":  "Can a game be a love story without any fighting or winning?"
+    },
+    {
+        "id":  "ent-pick-453",
+        "theme":  "e16",
+        "title":  "The Tin Drum",
+        "hook":  "A boy decides at the age of three to stop growing, and watches the adult world of wartime Danzig from below.",
+        "medium":  "Novel · West Germany · 1959",
+        "body":  [
+                     "The Tin Drum is a novel by the German writer Günter Grass, published in 1959. It is the first book of what is known as the Danzig Trilogy, and it was published in English in 1961. It is narrated by Oskar Matzerath, who refuses to grow up and keeps a toy drum with him.",
+                     "The story is funny and strange, and it looks at the years of the Nazi period and the war through the eyes of a narrator who is not always reliable. It was a daring book in West Germany, because it dealt with a past that many people preferred not to discuss.",
+                     "In 1979, Volker Schlöndorff made a film of it, with David Bennent as Oskar. The film covers only the first two of the novel\u0027s three books, and it shared the Palme d\u0027Or at Cannes with Apocalypse Now. It also won the Academy Award for Best Foreign Language Film in 1980."
+                 ],
+        "start":  "Start with the opening chapter and decide whether you can trust the narrator.",
+        "together":  "If you read the book and then watch the film, compare what each leaves out.",
+        "ask":  "Why might a story be easier to tell through the eyes of someone who refuses to grow up?"
+    },
+    {
+        "id":  "ent-pick-454",
+        "theme":  "e17",
+        "title":  "Peanuts",
+        "hook":  "For fifty years, one cartoonist drew every strip himself, and a boy who always misses the football became a worldwide figure.",
+        "medium":  "Comic strip · USA · 1950 to 2000",
+        "body":  [
+                     "Peanuts is a comic strip by Charles M. Schulz, which began in October 1950 and ended in February 2000. It follows Charlie Brown and his friends, including Lucy, Linus, Snoopy and Schroeder. Sources give the total as 17,897 strips, and every one of them was written and drawn by Schulz himself.",
+                     "The strip is gentle but not simple. Its children have worries about failure, loneliness and being liked, and Charlie Brown rarely wins, which is part of what makes people fond of him. Snoopy, who imagines himself as a pilot or a writer, gives it a lighter side.",
+                     "Schulz died on 12 February 2000, and the last original Sunday strip ran the next day. The final daily strip had appeared in January. Newspapers still run reruns, and the characters are still used in books, specials and merchandise."
+                 ],
+        "start":  "Read a few strips from different decades and see how the drawing and tone change.",
+        "together":  "Choose a favourite strip each and explain what it says about the character.",
+        "ask":  "Why do we like characters who often lose?"
+    },
+    {
+        "id":  "ent-pick-455",
+        "theme":  "e13",
+        "title":  "Ōkami",
+        "hook":  "You play a white wolf who is also a goddess, and you bring colour back to a world by painting in the air.",
+        "medium":  "Game · Japan · 2006",
+        "body":  [
+                     "Ōkami is an action-adventure game made by Clover Studio and published by Capcom, with Hideki Kamiya as director. It was released for the PlayStation 2 in 2006, in Japan in April and in North America in September. You play Amaterasu, a wolf who is the sun goddess, who must defeat the evil being Orochi. The title is a pun, since the word ōkami can mean both wolf and great god.",
+                     "The game has a hand-painted look, which came about when the team found that realistic graphics were too heavy for the PlayStation 2. It led to the idea of the Celestial Brush, which lets the player pause the game and draw on the screen to cut, grow or restore things.",
+                     "It sold poorly at first but was praised by critics, and IGN named it its game of the year for 2006. Its weak sales were one of the reasons Clover Studio closed. Later versions came out on the Wii, with pointer controls, and in high definition on other consoles."
+                 ],
+        "start":  "Stay a little in the first village and see how the world changes as you restore it.",
+        "together":  "One person can hold the controller, and the other can suggest where to paint.",
+        "ask":  "What does it mean to bring something back to life with art?"
+    },
+    {
+        "id":  "ent-pick-456",
+        "theme":  "e1",
+        "title":  "Sunset Boulevard",
+        "hook":  "A struggling writer drives into a mansion in Hollywood and meets a forgotten silent-film star who wants to return.",
+        "medium":  "Film · USA · 1950",
+        "body":  [
+                     "Sunset Boulevard was directed by Billy Wilder, who wrote it with Charles Brackett and distributed by Paramount. William Holden plays Joe Gillis, a screenwriter who is short of money, and Gloria Swanson plays Norma Desmond, a former star of silent films who lives in a huge house and dreams of a comeback.",
+                     "The film is a dark story about fame and being forgotten, and it begins with a narrator who is already dead. It was nominated for many Academy Awards, including best picture, best actor, best actress and best supporting actor and actress. Sources agree that it won three, including best screenplay and best score.",
+                     "Swanson lost the best actress award to Judy Holliday for Born Yesterday. The film is regularly included in lists of the best American films, and it is a classic example of Hollywood looking at itself."
+                 ],
+        "start":  "Listen to the opening narration, and ask who is telling the story and why.",
+        "together":  "Talk about whether Norma is a villain, a victim, or both.",
+        "ask":  "What happens to people when the world stops paying attention to them?"
+    },
+    {
+        "id":  "ent-pick-457",
+        "theme":  "e9",
+        "title":  "Cheers",
+        "hook":  "A bar in Boston where everybody knows your name, run by a former baseball pitcher.",
+        "medium":  "TV series · USA · 1982 to 1993",
+        "body":  [
+                     "Cheers is a sitcom that aired on NBC from September 1982 to May 1993, over eleven seasons. It is set in a bar in Boston, run by Sam Malone, a former Red Sox pitcher. Most of the story takes place in the bar, and the regulars include Norm, Cliff, Carla and, for many seasons, Diane Chambers, a waitress with higher ambitions.",
+                     "Episode counts differ a little in different sources, but the usual figure is 275. The show was nominated for the Emmy for best comedy series in each of its eleven seasons, and it had 117 nominations in total, although sources disagree on the number of wins.",
+                     "Its finale, called One for the Road, aired on 20 May 1993 and was watched by a huge audience, said by one source to be more than 93 million viewers. The show led to a long-running spin-off, Frasier."
+                 ],
+        "start":  "Begin with the first season to see how the central relationship starts.",
+        "together":  "Pick an episode with the whole group at the bar and see who you would sit next to.",
+        "ask":  "What makes a place feel like a second home?"
+    },
+    {
+        "id":  "ent-pick-458",
+        "theme":  "e11",
+        "title":  "Hoop Dreams",
+        "hook":  "Two boys from inner-city Chicago hope that basketball will change their lives, and a film crew follows them for years.",
+        "medium":  "Documentary · USA · 1994",
+        "body":  [
+                     "Hoop Dreams was directed by Steve James and produced by Kartemquin Films with Frederick Marx and Peter Gilbert. It follows two African American teenagers from Chicago, William Gates and Arthur Agee, who are talented basketball players hoping to reach the professional game. The crew shot about 250 hours of film.",
+                     "It premiered at the 1994 Sundance Film Festival and won the Audience Award for best documentary. Critics loved it, and Roger Ebert called it one of the great films of its time. But it was not nominated for the Academy Award for best documentary, and that omission caused so much anger that the Academy changed the way it selected documentaries.",
+                     "The film is about sport, but also about school, money, family and luck. It is long, at about three hours, but it is often described as gripping, and it shows how a story can change when you follow people over time."
+                 ],
+        "start":  "Do not skip the long middle. It is where the film becomes about much more than basketball.",
+        "together":  "After watching, talk about what success meant for each of the two boys.",
+        "ask":  "Who decides when a dream is worth chasing?"
+    },
+    {
+        "id":  "ent-pick-459",
+        "theme":  "e20",
+        "title":  "Desert Island Discs",
+        "hook":  "Since 1942, a guest on this radio show has been asked which eight records they would take if they were stranded on a desert island.",
+        "medium":  "Radio programme · UK · 1942 to present",
+        "body":  [
+                     "Desert Island Discs was first broadcast on the BBC Forces Programme on 29 January 1942. It was devised by Roy Plomley, who presented it until his death in 1985. Each guest chooses eight records, a book and a luxury item to take to an imaginary island, and talks about their life through the music they choose.",
+                     "Over the years the programme has had other presenters, including Kirsty Young from 2006 to 2018 and Lauren Laverne from 2018. Check the BBC\u0027s own page for the current presenter, since changes have been announced.",
+                     "It is a simple idea, but it works, since a person\u0027s choices often reveal what they care about. The BBC has published a very large archive, so you can listen to guests from many decades."
+                 ],
+        "start":  "Pick a guest whose work you know, and then one whose work you do not.",
+        "together":  "Make your own list of eight records, and compare them.",
+        "ask":  "Which one record would you keep if you could only keep one?"
     }
 ]
