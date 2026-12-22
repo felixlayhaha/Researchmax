@@ -103,7 +103,7 @@
     <button class="btn ghost" id="copy" data-i18n="g.copy">Copy code</button>
     <button class="btn ghost" id="newc" data-i18n="g.newCode" hidden>New code</button>
     <button class="btn danger" id="leave" data-i18n="g.leave">Leave</button>
-    <div id="renGroupBox" hidden>
+    <div id="renGroupBox">
       <div class="small" data-i18n="ren.group">Group name</div>
       <p style="display:flex;gap:8px;margin:6px 0 0"><input type="text" id="renGroup" maxlength="40" style="flex:1;padding:10px 12px;border-radius:10px;border:0;font:inherit"><button class="btn" style="margin:0" id="renGroupGo" data-i18n="ren.save">Save</button></p>
     </div>
@@ -130,7 +130,6 @@ function head() {
   $('gmeta').textContent = I.t('g.members', { n: info.members }) + ' · ' + info.my_nick;
   $('gcode').textContent = info.code;
   $('newc').hidden = !info.is_owner;
-  $('renGroupBox').hidden = !info.is_owner;
   if (document.activeElement !== $('renGroup')) $('renGroup').value = info.name;
   if (document.activeElement !== $('renNick')) $('renNick').value = info.my_nick;
 }
