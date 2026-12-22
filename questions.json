@@ -35300,5 +35300,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  39
+    },
+    {
+        "id":  "k40-001",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "On which Greek island did Sappho live?",
+        "options":  [
+                        "Lesbos",
+                        "Crete",
+                        "Rhodes",
+                        "Delos"
+                    ],
+        "answer":  0,
+        "explanation":  "The word lesbian comes from the island\u0027s name.",
+        "source":  "https://en.wikipedia.org/wiki/Brothers_Poem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-002",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "In which Egyptian town were many Sappho papyrus fragments found?",
+        "options":  [
+                        "Oxyrhynchus",
+                        "Alexandria",
+                        "Luxor",
+                        "Thebes"
+                    ],
+        "answer":  0,
+        "explanation":  "Its rubbish heaps held thousands of ancient fragments.",
+        "source":  "https://archaeology.org/news/2014/01/28/140128-sappho-poem-papyrus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-003",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What was the name of the school that Epicurus founded in Athens?",
+        "options":  [
+                        "The Garden",
+                        "The Academy",
+                        "The Lyceum",
+                        "The Stoa"
+                    ],
+        "answer":  0,
+        "explanation":  "His followers were called Epicureans.",
+        "source":  "https://plato.stanford.edu/archives/spr2008/entries/epicurus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-004",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What state of mind did Epicurus call ataraxia?",
+        "options":  [
+                        "Freedom from disturbance",
+                        "Great excitement",
+                        "Deep sleep",
+                        "Strong ambition"
+                    ],
+        "answer":  0,
+        "explanation":  "It is peace and freedom from fear.",
+        "source":  "https://iep.utm.edu/t/epicur/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-005",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which two people shaped Noh into its present form in the fourteenth century?",
+        "options":  [
+                        "Kan\u0027ami and Zeami",
+                        "Murasaki and Sei Shonagon",
+                        "Hokusai and Hiroshige",
+                        "Chikamatsu and Basho"
+                    ],
+        "answer":  0,
+        "explanation":  "They were father and son.",
+        "source":  "https://www.ebsco.com/research-starters/drama-and-theater-arts/kanami-and-zeami-perfect-no-drama",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-006",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What are the carved masks of Noh called?",
+        "options":  [
+                        "Noh-men",
+                        "Kabuki-men",
+                        "Oni-men",
+                        "Kyogen-men"
+                    ],
+        "answer":  0,
+        "explanation":  "There are about 250 types.",
+        "source":  "https://en.wikipedia.org/wiki/Noh",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-007",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is Baba Yaga\u0027s hut said to stand on?",
+        "options":  [
+                        "Chicken legs",
+                        "Giant roots",
+                        "A turtle shell",
+                        "Stone pillars"
+                    ],
+        "answer":  0,
+        "explanation":  "The hut can turn around.",
+        "source":  "https://www.worldhistory.org/Baba_Yaga/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-008",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which collector published many of the best known Baba Yaga tales in the 1850s and 1860s?",
+        "options":  [
+                        "Alexander Afanasyev",
+                        "The Brothers Grimm",
+                        "Hans Christian Andersen",
+                        "Charles Perrault"
+                    ],
+        "answer":  0,
+        "explanation":  "He collected around 600 Russian folktales.",
+        "source":  "https://www.worldhistory.org/Baba_Yaga/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What name did Alfred Wegener give to the single ancient supercontinent?",
+        "options":  [
+                        "Pangaea",
+                        "Gondwana",
+                        "Atlantis",
+                        "Rodinia"
+                    ],
+        "answer":  0,
+        "explanation":  "He proposed it in 1912.",
+        "source":  "https://ucmp.berkeley.edu/history/wegener.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What was the main objection to Wegener\u0027s theory in his lifetime?",
+        "options":  [
+                        "He could not explain what moved the continents",
+                        "The fossils did not match",
+                        "He had no maps",
+                        "The continents did not fit together"
+                    ],
+        "answer":  0,
+        "explanation":  "The mechanism was missing.",
+        "source":  "https://pubs.usgs.gov/gip/dynamic/wegener.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-011",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which Native American language was used by US Marine code talkers in the Pacific?",
+        "options":  [
+                        "Navajo",
+                        "Cherokee",
+                        "Lakota",
+                        "Hopi"
+                    ],
+        "answer":  0,
+        "explanation":  "The idea came from Philip Johnston in 1942.",
+        "source":  "https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-012",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which year did the original 29 Navajo code talkers receive the Congressional Gold Medal?",
+        "options":  [
+                        "2001",
+                        "1945",
+                        "1968",
+                        "1982"
+                    ],
+        "answer":  0,
+        "explanation":  "The ceremony was on 26 July.",
+        "source":  "https://news.va.gov/127629/navajo-code-talkers-congressional-gold-medal/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-013",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What does the Sun send toward Earth that produces the aurora?",
+        "options":  [
+                        "The solar wind",
+                        "Cosmic dust",
+                        "Radio waves",
+                        "Heat rays"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a stream of charged particles.",
+        "source":  "https://science.nasa.gov/sun/auroras",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-014",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which gas is mostly responsible for the green colour of the aurora?",
+        "options":  [
+                        "Oxygen",
+                        "Helium",
+                        "Hydrogen",
+                        "Carbon dioxide"
+                    ],
+        "answer":  0,
+        "explanation":  "Red comes from oxygen too, but higher up.",
+        "source":  "https://science.nasa.gov/sun/auroras",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-015",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which country is the Danakil Depression?",
+        "options":  [
+                        "Ethiopia",
+                        "Kenya",
+                        "Egypt",
+                        "Morocco"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies in the Afar region.",
+        "source":  "https://en.wikipedia.org/wiki/Denakil_Depression",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-016",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which volcano in the Danakil has a lava lake?",
+        "options":  [
+                        "Erta Ale",
+                        "Kilimanjaro",
+                        "Mount Nyiragongo",
+                        "Mount Cameroon"
+                    ],
+        "answer":  0,
+        "explanation":  "Its crater lies below sea level.",
+        "source":  "https://www.wikipedia.com/wiki/Afar_Desert",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-017",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What did Ebbinghaus use to test his own memory?",
+        "options":  [
+                        "Lists of nonsense syllables",
+                        "Photographs",
+                        "Poems",
+                        "Telephone numbers"
+                    ],
+        "answer":  0,
+        "explanation":  "They had no meaning to him.",
+        "source":  "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-018",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What is the name of the method Ebbinghaus introduced to measure retention?",
+        "options":  [
+                        "Savings",
+                        "Recall",
+                        "Recognition",
+                        "Priming"
+                    ],
+        "answer":  0,
+        "explanation":  "It compared the effort of relearning with the first time.",
+        "source":  "https://en.wikipedia.org/wiki/Forgetting_curve",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-019",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What part of the saffron crocus is used as the spice?",
+        "options":  [
+                        "The stigmas",
+                        "The petals",
+                        "The roots",
+                        "The leaves"
+                    ],
+        "answer":  0,
+        "explanation":  "Each flower has only three.",
+        "source":  "https://daily.jstor.org/saffron-the-story-of-the-worlds-most-expensive-spice/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-020",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "About how many crocus flowers are needed for a kilogram of saffron?",
+        "options":  [
+                        "About 150,000",
+                        "About 1,500",
+                        "About 15",
+                        "About 1,500,000"
+                    ],
+        "answer":  0,
+        "explanation":  "Estimates vary, but they are all in the tens or hundreds of thousands.",
+        "source":  "https://en.wikipedia.com/wiki/Zafran",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-021",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Who invented the Rubik\u0027s Cube?",
+        "options":  [
+                        "Erno Rubik",
+                        "Martin Gardner",
+                        "John Conway",
+                        "Alan Turing"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an architecture professor in Budapest.",
+        "source":  "https://www.smithsonianmag.com/innovation/brief-history-rubiks-cube-180975911/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-022",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What is God\u0027s number for the Rubik\u0027s Cube?",
+        "options":  [
+                        "20",
+                        "12",
+                        "43",
+                        "100"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the maximum number of moves needed to solve any position.",
+        "source":  "https://www.math.ru.nl/OpenGraphProblems/Kris/page2.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-023",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "In which 1976 book did Richard Dawkins coin the word meme?",
+        "options":  [
+                        "The Selfish Gene",
+                        "The Blind Watchmaker",
+                        "The God Delusion",
+                        "Unweaving the Rainbow"
+                    ],
+        "answer":  0,
+        "explanation":  "The book is mostly about genes.",
+        "source":  "https://www.wikipedia.com/wiki/Selfish_Gene",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "k40-024",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What did Dawkins say a meme is a unit of?",
+        "options":  [
+                        "Cultural transmission or imitation",
+                        "Genetic code",
+                        "Digital data",
+                        "Advertising"
+                    ],
+        "answer":  0,
+        "explanation":  "He wanted a word that sounded like gene.",
+        "source":  "https://time.com/archive/6735152/the-selfish-meme/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-001",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which actor plays Devdas in the 2002 film?",
+        "options":  [
+                        "Shah Rukh Khan",
+                        "Amitabh Bachchan",
+                        "Aamir Khan",
+                        "Salman Khan"
+                    ],
+        "answer":  0,
+        "explanation":  "He also narrates the film.",
+        "source":  "https://en.wikipedia.com/wiki/Devdas_(2002_Hindi_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-002",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who wrote the Bengali novel that Devdas is based on?",
+        "options":  [
+                        "Sarat Chandra Chattopadhyay",
+                        "Rabindranath Tagore",
+                        "Bankim Chandra Chattopadhyay",
+                        "Premchand"
+                    ],
+        "answer":  0,
+        "explanation":  "The 2002 film was the third Hindi version.",
+        "source":  "https://en.wikipedia.com/wiki/Devdas_(2002_Hindi_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-003",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "In which country was Souleymane Cisse born, and where is Yeelen set?",
+        "options":  [
+                        "Mali",
+                        "Senegal",
+                        "Nigeria",
+                        "Ghana"
+                    ],
+        "answer":  0,
+        "explanation":  "The film draws on Bambara legends.",
+        "source":  "https://en.wikipedia.org/wiki/Yeelen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-004",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What does the word Yeelen mean in Bambara?",
+        "options":  [
+                        "Brightness or light",
+                        "Night",
+                        "River",
+                        "Fire"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the title of the film.",
+        "source":  "https://en.wikipedia.org/wiki/Yeelen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-005",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who composed the score of The Lion King (1994)?",
+        "options":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Alan Menken",
+                        "Randy Newman"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Oscar for it.",
+        "source":  "https://www.mentalfloss.com/entertainment/disney/30-facts-about-lion-king",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-006",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which Shakespeare play is The Lion King often compared to?",
+        "options":  [
+                        "Hamlet",
+                        "Macbeth",
+                        "Othello",
+                        "The Tempest"
+                    ],
+        "answer":  0,
+        "explanation":  "The makers have acknowledged borrowing from it.",
+        "source":  "https://www.folger.edu/blogs/shakespeare-and-beyond/lion-king-shakespeare-hamlet-hal-falstaff-henry-iv/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the desert planet in Dune?",
+        "options":  [
+                        "Arrakis",
+                        "Caladan",
+                        "Giedi Prime",
+                        "Tatooine"
+                    ],
+        "answer":  0,
+        "explanation":  "It is also called Dune.",
+        "source":  "https://en.wikipedia.com/wiki/Frank Herbert",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which award did Dune win in its first year, an award that was new at the time?",
+        "options":  [
+                        "The Nebula Award for best novel",
+                        "The Pulitzer Prize",
+                        "The Booker Prize",
+                        "The Newbery Medal"
+                    ],
+        "answer":  0,
+        "explanation":  "It also tied for the Hugo.",
+        "source":  "https://nebulas.sfwa.org/nominated-work/dune/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-009",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Kafka on the Shore?",
+        "options":  [
+                        "Haruki Murakami",
+                        "Yukio Mishima",
+                        "Kenzaburo Oe",
+                        "Banana Yoshimoto"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in Japan in 2002.",
+        "source":  "https://en.Wikipedia.com/wiki/Kafka_on_the_Shore",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-010",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who translated Kafka on the Shore into English?",
+        "options":  [
+                        "Philip Gabriel",
+                        "Jay Rubin",
+                        "Alfred Birnbaum",
+                        "Ted Goossen"
+                    ],
+        "answer":  0,
+        "explanation":  "His translation won the World Fantasy Award.",
+        "source":  "https://www.kirkusreviews.com/book-reviews/haruki-murakami/kafka-on-the-shore/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-011",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created the Moomins?",
+        "options":  [
+                        "Tove Jansson",
+                        "Astrid Lindgren",
+                        "Hergé",
+                        "René Goscinny"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a Finnish artist and writer.",
+        "source":  "https://en.wikipedia.org/wiki/Moomin_comic_strips",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-012",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which London newspaper commissioned the Moomin comic strip in 1954?",
+        "options":  [
+                        "The Evening News",
+                        "The Times",
+                        "The Guardian",
+                        "The Daily Mirror"
+                    ],
+        "answer":  0,
+        "explanation":  "She drew it with her brother Lars.",
+        "source":  "https://en.wikipedia.org/wiki/Moomin_comic_strips",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-013",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who designed the board game Gloomhaven?",
+        "options":  [
+                        "Isaac Childres",
+                        "Reiner Knizia",
+                        "Klaus Teuber",
+                        "Uwe Rosenberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published by Cephalofair Games.",
+        "source":  "https://wikiwand.com/en/Gloomhaven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-014",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "How many scenarios are in the Gloomhaven campaign?",
+        "options":  [
+                        "95",
+                        "12",
+                        "30",
+                        "200"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a legacy game with stickers and sealed envelopes.",
+        "source":  "https://wikiwand.com/en/Gloomhaven",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-015",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who hosts Fresh Air?",
+        "options":  [
+                        "Terry Gross",
+                        "Ira Glass",
+                        "Krista Tippett",
+                        "Roman Mars"
+                    ],
+        "answer":  0,
+        "explanation":  "She took over in 1975.",
+        "source":  "https://whyy.org/articles/fresh-air-50th-anniversary/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-016",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Which station produces Fresh Air?",
+        "options":  [
+                        "WHYY in Philadelphia",
+                        "WNYC in New York",
+                        "KQED in San Francisco",
+                        "WBUR in Boston"
+                    ],
+        "answer":  0,
+        "explanation":  "NPR distributes it nationally.",
+        "source":  "https://www.npr.org/sections/npr-extra/2012/05/10/152362329/npr-celebrates-25-years-of-fresh-air-with-terry-gross",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-017",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which network first aired Friends?",
+        "options":  [
+                        "NBC",
+                        "CBS",
+                        "ABC",
+                        "HBO"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran from 1994 to 2004.",
+        "source":  "https://www.wikipedia.org/wiki/Friends:_The_Reunion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What was the title of the two-part Friends finale?",
+        "options":  [
+                        "The Last One",
+                        "The One with the End",
+                        "Goodbye Central Perk",
+                        "Final Cup"
+                    ],
+        "answer":  0,
+        "explanation":  "About 52.5 million Americans watched it.",
+        "source":  "https://www.fox13news.com/news/how-many-people-watched-friends-finale-20-years",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-019",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What kind of character is Doraemon?",
+        "options":  [
+                        "A robot cat from the future",
+                        "A talking dog",
+                        "A ghost",
+                        "A space prince"
+                    ],
+        "answer":  0,
+        "explanation":  "He helps a schoolboy called Nobita.",
+        "source":  "https://en.wikipedia.org/wiki/Doraemon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-020",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "In which year was Doraemon named Japan\u0027s first anime ambassador?",
+        "options":  [
+                        "2008",
+                        "1979",
+                        "1994",
+                        "2020"
+                    ],
+        "answer":  0,
+        "explanation":  "The title came from Japan\u0027s Foreign Ministry.",
+        "source":  "https://en.wikipedia.org/wiki/Doraemon_(character)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-021",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "On which Queen album did Bohemian Rhapsody first appear?",
+        "options":  [
+                        "A Night at the Opera",
+                        "News of the World",
+                        "Sheer Heart Attack",
+                        "The Game"
+                    ],
+        "answer":  0,
+        "explanation":  "The album came out in 1975.",
+        "source":  "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-022",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "What was unusual about the structure of Bohemian Rhapsody?",
+        "options":  [
+                        "It has no chorus",
+                        "It has no drums",
+                        "It has no lyrics",
+                        "It has only one note"
+                    ],
+        "answer":  0,
+        "explanation":  "Mercury called it a mock opera.",
+        "source":  "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-023",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Yojimbo?",
+        "options":  [
+                        "Akira Kurosawa",
+                        "Yasujiro Ozu",
+                        "Kenji Mizoguchi",
+                        "Hayao Miyazaki"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out in 1961.",
+        "source":  "https://en.wikipedia.com/wiki/Yojimbo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
+    },
+    {
+        "id":  "e40-024",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which Sergio Leone film reworked the plot of Yojimbo?",
+        "options":  [
+                        "A Fistful of Dollars",
+                        "The Good, the Bad and the Ugly",
+                        "Once Upon a Time in the West",
+                        "For a Few Dollars More"
+                    ],
+        "answer":  0,
+        "explanation":  "Toho sued over it.",
+        "source":  "https://en.wikipedia.com/wiki/Yojimbo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  40
     }
 ]

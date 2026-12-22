@@ -6943,5 +6943,185 @@
         "start":  "Pick a guest whose work you know, and then one whose work you do not.",
         "together":  "Make your own list of eight records, and compare them.",
         "ask":  "Which one record would you keep if you could only keep one?"
+    },
+    {
+        "id":  "ent-pick-460",
+        "theme":  "e4",
+        "title":  "Devdas",
+        "hook":  "A man who cannot choose between love and family drifts toward tragedy in one of the most lavish films Bollywood has made.",
+        "medium":  "Film · India · 2002",
+        "body":  [
+                     "Devdas is a Hindi film directed by Sanjay Leela Bhansali, based on a Bengali novel by Sarat Chandra Chattopadhyay. It was the third Hindi film version of the story, after versions made in 1936 and 1955. Shah Rukh Khan plays Devdas, Aishwarya Rai plays Paro, the woman he loves, and Madhuri Dixit plays Chandramukhi, a courtesan.",
+                     "The film is known for its huge sets, bright costumes and big song and dance scenes. At its heart, though, is an old story about pride, family expectations and love that comes too late. Khan also narrates the film.",
+                     "It was shown out of competition at the 2002 Cannes Film Festival and was released worldwide in July of that year. At the 48th Filmfare Awards it won eleven awards, including best film, best director, best actor, best actress and best supporting actress."
+                 ],
+        "start":  "Let yourself enjoy the spectacle first. The sadness of the story grows from it.",
+        "together":  "Talk about whether Devdas is a tragic hero or just stubborn.",
+        "ask":  "Why do stories about love that is lost keep being retold?"
+    },
+    {
+        "id":  "ent-pick-461",
+        "theme":  "e7",
+        "title":  "Yeelen",
+        "hook":  "A young man with magic powers flees from his father in a tale drawn from the legends of the Bambara people of Mali.",
+        "medium":  "Film · Mali · 1987",
+        "body":  [
+                     "Yeelen, which means brightness or light in Bambara, was written and directed by Souleymane Cissé of Mali. The film draws on legends of the Bambara people. It is in Bambara and Fula, runs for about 105 minutes, and tells of a young man who has to leave home because his father wants to harm him.",
+                     "Cissé is often called a father of African cinema. He made four feature films between 1975 and 1987, and Yeelen is usually seen as the high point of that period. The film is slow and looks beautiful, with strong images of the landscape and of ritual.",
+                     "At the 1987 Cannes Film Festival, it won a Jury Prize, shared with another film. According to Wikipedia, it was the first African film to win a prize at the festival. Cissé died in 2025 at the age of 84."
+                 ],
+        "start":  "Do not worry about knowing the legends. Watch for the light and the landscape.",
+        "together":  "Talk about what the film says about fathers and sons, and about knowledge and power.",
+        "ask":  "What can a story that comes from legend say that a realistic story cannot?"
+    },
+    {
+        "id":  "ent-pick-462",
+        "theme":  "e11",
+        "title":  "The Lion King",
+        "hook":  "A lion cub runs away after his father\u0027s death and has to decide whether to return and claim his place.",
+        "medium":  "Film · USA · 1994",
+        "body":  [
+                     "The Lion King is an animated Disney film about Simba, a young lion who is the heir to a kingdom. After a tragedy, he leaves his home and lives a carefree life with new friends, until he is called back. The score was composed by Hans Zimmer, and the songs were written by Elton John and Tim Rice.",
+                     "The film won the Academy Award for best original song for Can You Feel the Love Tonight, and Zimmer\u0027s score also won an Oscar. Circle of Life and Hakuna Matata were also nominated. It later became a Broadway musical.",
+                     "People often say that the plot is based on Hamlet, and the makers have acknowledged borrowing from it, with an uncle who sends the hero away and a hero who returns to avenge his father. Other sources point to different influences, such as the stories of Moses and Joseph, or an earlier Japanese animation, Kimba the White Lion."
+                 ],
+        "start":  "Listen to the opening song and notice how music sets the whole tone of the story.",
+        "together":  "Compare the story with Hamlet, if you know it, and decide how close it really is.",
+        "ask":  "Why do old stories keep being told again with new characters?"
+    },
+    {
+        "id":  "ent-pick-463",
+        "theme":  "e15",
+        "title":  "Dune",
+        "hook":  "On a desert planet where water is more precious than gold, a young heir is drawn into a war over the most valuable substance in the universe.",
+        "medium":  "Novel · USA · 1965",
+        "body":  [
+                     "Dune is a science fiction novel by Frank Herbert, published by Chilton Books in August 1965 after first appearing as two serials in the magazine Analog. It is set on the desert planet Arrakis, and follows Paul Atreides, whose family takes control of the planet. The book mixes politics, religion, ecology and prophecy.",
+                     "It was hard to publish. Sources say that it was turned down by around twenty publishers, with counts varying from nearly twenty to twenty-three. Chilton was best known for car repair manuals. The editor who backed it, Sterling Lanier, was dismissed from the firm after the first year, when sales were poor.",
+                     "Despite this start, the book tied with Roger Zelazny\u0027s This Immortal for the Hugo Award for best novel and won the first Nebula Award for best novel. It has stayed in print and has been adapted several times for the screen."
+                 ],
+        "start":  "Do not be put off by the many names. They become clear as the story moves along.",
+        "together":  "Talk about which of the book\u0027s ideas feels most relevant to our own world.",
+        "ask":  "Why do stories about scarce resources feel so familiar?"
+    },
+    {
+        "id":  "ent-pick-464",
+        "theme":  "e16",
+        "title":  "Kafka on the Shore",
+        "hook":  "A fifteen-year-old runs away from home to escape a terrible prophecy, while an old man who can talk to cats sets out on a journey of his own.",
+        "medium":  "Novel · Japan · 2002",
+        "body":  [
+                     "Kafka on the Shore is a novel by Haruki Murakami, published in Japan in 2002, and in English in 2005 in a translation by Philip Gabriel. It alternates between two stories. In one, a boy who calls himself Kafka Tamura leaves home at fifteen to escape his father\u0027s dark prophecy. In the other, an elderly man called Nakata follows a different path, and the two slowly come closer together.",
+                     "The book is realistic in many ways, but strange things happen in it. Cats talk to people, and fish fall from the sky, as the publisher\u0027s description puts it. Readers often say that it is better to accept the strangeness as part of the story than to try to explain it all.",
+                     "The English translation received the World Fantasy Award in 2006. Murakami is one of the best-known living Japanese authors, and this book is often recommended as an introduction to his style."
+                 ],
+        "start":  "Read the first two chapters and see whether the voices of the two narrators hook you.",
+        "together":  "Pick one strange event from the book and each give an explanation of what it might mean.",
+        "ask":  "Does a story need to be explained to be understood?"
+    },
+    {
+        "id":  "ent-pick-465",
+        "theme":  "e17",
+        "title":  "Moomin",
+        "hook":  "A family of gentle, round creatures lives in a valley in Finland, and a comic strip made them famous around the world.",
+        "medium":  "Comic strip · Finland and UK · 1954 to 1975",
+        "body":  [
+                     "The Moomins were created by the Finnish artist and writer Tove Jansson. The comic strip began in 1954, when the Evening News in London asked her to draw one. She did it with her brother Lars, who carried on the strip until 1975. One source gives the starting date as 20 September 1954, and different sources disagree about when Tove stopped drawing it.",
+                     "At its peak, the strip appeared in over forty countries and about 120 newspapers, with around 20 million readers every day, according to one source, making it the most successful Finnish comic strip ever published. Jansson\u0027s very first Moomin comic had appeared earlier, in 1947, in a Swedish-language newspaper in Finland.",
+                     "The strip is gentle, funny and sometimes melancholy, with a cast of odd characters who come to visit the Moomin family. The stories are suitable for children, but adults often enjoy the dry humour. Collected editions are available in English."
+                 ],
+        "start":  "Start with the first collected volume, and notice how the humour works in only a few panels.",
+        "together":  "Choose your favourite character of the cast and say why you like them.",
+        "ask":  "What makes a gentle story feel comforting and not boring?"
+    },
+    {
+        "id":  "ent-pick-466",
+        "theme":  "e14",
+        "title":  "Gloomhaven",
+        "hook":  "A huge cooperative board game has players working through a campaign of ninety-five scenarios, with stickers and sealed envelopes.",
+        "medium":  "Board game · USA · 2017",
+        "body":  [
+                     "Gloomhaven is a cooperative board game for one to four players, designed by Isaac Childres and published by Cephalofair Games in 2017. The players take the roles of mercenaries who work through a branching story that contains 95 scenarios. The game is based on tactical battles with cards, and not on dice.",
+                     "It is a legacy game, which means that the campaign changes the game. Stickers are put on the board and cards, and sealed envelopes are opened when certain conditions are met. A first Kickstarter campaign in 2015 raised about 386,000 dollars, and a second one in 2017 raised about four million dollars from some 40,000 backers, according to one report.",
+                     "It reached the top spot on the BoardGameGeek ranking, with reports giving different dates for how long it stayed there. It has been described as one of the most ambitious board games ever made, and as a time commitment as much as a game."
+                 ],
+        "start":  "Play the first scenario with a friend, and keep your expectations modest. The learning curve is part of it.",
+        "together":  "A game like this is best shared by a regular group who meet once a week.",
+        "ask":  "Does a game become more meaningful when it keeps a record of what you did?"
+    },
+    {
+        "id":  "ent-pick-467",
+        "theme":  "e20",
+        "title":  "Fresh Air",
+        "hook":  "One host, thousands of interviews, and a rule that the guest\u0027s work comes first.",
+        "medium":  "Radio programme · USA · 1975 to present",
+        "body":  [
+                     "Fresh Air is an interview programme produced by WHYY in Philadelphia, hosted by Terry Gross. She took over the show in 1975, when it was a local afternoon programme. Some accounts say that the show started earlier, in 1973. A weekly half-hour edition was distributed by NPR from 1985, and since 11 May 1987 there has been a daily one-hour edition produced for national broadcast.",
+                     "The guests include writers, actors, musicians, scientists and politicians. Gross is known for being well prepared and for asking questions that lead to long answers. The programme has won awards, including a Peabody award in the 1990s, and sources disagree on the year, with 1993 and 1994 both mentioned. In 2022, it received a Peabody Institutional Award.",
+                     "WHYY has described an archive of over 15,000 interviews. Many of them can be heard online, which makes the programme a good source of conversations on a wide variety of topics."
+                 ],
+        "start":  "Pick a guest whose work you love and listen to the whole interview, not only the clips.",
+        "together":  "Choose two episodes and listen to them together, then discuss which question you found best.",
+        "ask":  "What makes a good question, and what makes a good answer?"
+    },
+    {
+        "id":  "ent-pick-468",
+        "theme":  "e9",
+        "title":  "Friends",
+        "hook":  "Six friends in New York share apartments, coffee and ten years of ups and downs.",
+        "medium":  "TV series · USA · 1994 to 2004",
+        "body":  [
+                     "Friends is a sitcom that aired on NBC from 1994 to 2004. It follows six friends in New York City, who spend much of their time in each other\u0027s apartments and in a coffee shop. The show was a huge hit and made its young cast into stars. Jennifer Aniston is one of the cast.",
+                     "The two-part finale, The Last One, was watched by about 52.5 million viewers in the United States. In 2021, the cast came together for a special called Friends: The Reunion on HBO Max. A research company reported that it was watched in about two million households over its first weekend.",
+                     "Though it is a comedy about friendship, the show is also known for how often its characters talk about money, jobs and relationships. It remains popular in reruns and streaming, and many viewers say they watch it for comfort."
+                 ],
+        "start":  "Start with the pilot and see how many of the running jokes you can spot.",
+        "together":  "Choose your favourite episode each, and see whether they make you laugh for the same reasons.",
+        "ask":  "What makes a group of friends feel like family?"
+    },
+    {
+        "id":  "ent-pick-469",
+        "theme":  "e10",
+        "title":  "Doraemon",
+        "hook":  "A robot cat from the twenty-second century comes back in time to help a clumsy schoolboy, using gadgets from his magic pocket.",
+        "medium":  "Manga and anime · Japan · 1969 to present",
+        "body":  [
+                     "Doraemon is a Japanese manga that first appeared in 1969, created by Fujiko F. Fujio, which was the pen name of two artists, Hiroshi Fujimoto and Motoo Abiko. The story is about a robot cat from the 22nd century who travels back in time to help a schoolboy, Nobita Nobi. From a pocket on his stomach, Doraemon produces gadgets and tools from the future.",
+                     "Anime television series were made in 1973, 1979 and 2005, and the popularity of the character really took off after the 1979 series. Doraemon is a cultural icon in Japan, and in 2008, Japan\u0027s Foreign Ministry named him the first anime ambassador. The manga also won awards, including the Tezuka Osamu Cultural Prize in 1997.",
+                     "The stories are usually simple. Nobita wants an easy way out of a problem, Doraemon gives him a gadget, and it goes wrong. Many viewers enjoy the humour, and many parents find that the stories have a gentle message about effort."
+                 ],
+        "start":  "Watch a short episode and see how a single gadget can fill a whole story.",
+        "together":  "Invent your own gadget from Doraemon\u0027s pocket, and explain what could go wrong.",
+        "ask":  "If you could take one gadget from the future, what would it be?"
+    },
+    {
+        "id":  "ent-pick-470",
+        "theme":  "e18",
+        "title":  "Bohemian Rhapsody",
+        "hook":  "A six-minute song with no chorus, an opera section and a hard rock ending became one of the most famous records in the world.",
+        "medium":  "Song · UK · 1975",
+        "body":  [
+                     "Bohemian Rhapsody was written by Freddie Mercury for Queen\u0027s 1975 album A Night at the Opera. It was released as a single on 31 October 1975, with I\u0027m in Love with My Car on the other side. Mercury called it a mock opera. It combines three songs he had written, and it has no chorus, moving from a ballad with a guitar solo to an operatic passage and then to a hard rock section.",
+                     "The record company was reluctant to release it as a single, since it was far longer than the usual three minutes, and the song runs for about six minutes (sources give 5:55). The band insisted. It became their first number one in the UK and their most successful single there, and it was at the time the most expensive single ever made.",
+                     "It was inducted into the Grammy Hall of Fame in 2004. One source says that it was knocked off the top of the UK chart by ABBA\u0027s Mamma Mia. I could not confirm the claims about the Christmas chart or about later revivals from the sources I looked at."
+                 ],
+        "start":  "Listen with headphones, and count how many different sections you can hear.",
+        "together":  "Each choose the section you like best, and play them in turn.",
+        "ask":  "What happens to a rule like three minutes for a pop song when someone breaks it well?"
+    },
+    {
+        "id":  "ent-pick-471",
+        "theme":  "e3",
+        "title":  "Yojimbo",
+        "hook":  "A wandering samurai arrives in a town divided between two gangs, and decides to play them against each other.",
+        "medium":  "Film · Japan · 1961",
+        "body":  [
+                     "Yojimbo is a Japanese film directed by Akira Kurosawa and released by Toho in April 1961. Toshiro Mifune plays a masterless samurai who comes to a town where two criminal gangs are fighting. Instead of taking sides, he offers his services to both, and he plays them against each other.",
+                     "The film is known for its sharp humour and for the way it mixes samurai films with the structure of a western. It also influenced other films. Sergio Leone\u0027s A Fistful of Dollars, from 1964, reworked its plot, and Toho sued. Sources disagree on how the case ended, and one reports that the studio settled and received a share of the worldwide takings, with different figures given.",
+                     "Critics have also linked the plot to Dashiell Hammett\u0027s novel Red Harvest. Kurosawa himself cited a different Hammett novel, The Glass Key, as an influence. The film had a sequel, Sanjuro, in 1962."
+                 ],
+        "start":  "Watch the first ten minutes and see how little is said, and how much is shown.",
+        "together":  "If you have seen A Fistful of Dollars, compare the two and say what each does better.",
+        "ask":  "What makes a story able to cross from one genre and one country to another?"
     }
 ]
