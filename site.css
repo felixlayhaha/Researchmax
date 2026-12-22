@@ -7,6 +7,12 @@ body::before { content:''; position:fixed; inset:0; z-index:-2; background:var(-
 body::after  { content:''; position:fixed; inset:0; z-index:-1; background:rgba(15,12,22,0); pointer-events:none; }
 .has-wall body::after { background:linear-gradient(rgba(15,12,22,.25), rgba(15,12,22,.45)); }
 
+.langbar { display:flex; justify-content:flex-end; align-items:center; gap:8px; flex-wrap:wrap; margin:0 0 8px; }
+.langbar select, .langbar button { border:0; border-radius:999px; padding:7px 12px; font:inherit; font-size:.82rem; color:#fff; background:rgba(255,255,255,.16); backdrop-filter:blur(6px); cursor:pointer; }
+.langbar select option { color:#2a2622; }
+.langbar button:hover, .langbar select:hover { background:rgba(255,255,255,.28); }
+.langbar [hidden] { display:none; }
+
 main { max-width:720px; margin:0 auto; padding:16px 16px 64px; }
 .home { display:inline-flex; align-items:center; gap:6px; margin:4px 0 16px; padding:8px 14px; border-radius:999px;
   background:rgba(255,255,255,.14); backdrop-filter:blur(6px); color:#fff; text-decoration:none; font-size:.9rem; }

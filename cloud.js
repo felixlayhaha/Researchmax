@@ -1,0 +1,81 @@
+/* Together: groups, shared scores and shared wallpaper (Supabase). Keys live in config.js. */
+(function () {
+  const cfg = window.TOGETHER_CONFIG || {};
+  const configured = !!(cfg.url && cfg.anonKey);
+  let client = null, ready = null;
+
+  function load() {
+    if (ready) return ready;
+    ready = new Promise((resolve, reject) => {
+      if (!configured) { reject(new Error('notconfigured')); return; }
+      const s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js';
+      s.onload = async () => {
+        try {
+          client = window.supabase.createClient(cfg.url, cfg.anonKey, { auth: { persistSession: true, autoRefreshToken: true, storageKey: 'together.auth' } });
+          const { data } = await client.auth.getSession();
+          if (!data.session) {
+            const r = await client.auth.signInAnonymously();
+            if (r.error) throw r.error;
+          }
+          resolve(client);
+        } catch (e) { reject(e); }
+      };
+      s.onerror = () => reject(new Error('offline'));
+      document.head.appendChild(s);
+    });
+    return ready;
+  }
+
+  async function rpc(name, args) {
+    const c = await load();
+    const r = await c.rpc(name, args || {});
+    if (r.error) { const e = new Error(r.error.message || 'error'); throw e; }
+    return r.data;
+  }
+
+  // map a server error to a translation key
+  function errKey(e) {
+    const m = (e && e.message) || '';
+    if (m.indexOf('notconfigured') >= 0) return 'g.notSetup';
+    if (m.indexOf('badnick') >= 0) return 'g.err.nick';
+    if (m.indexOf('badname') >= 0) return 'g.err.name';
+    if (m.indexOf('taken') >= 0) return 'g.err.taken';
+    if (m.indexOf('nogroup') >= 0 || m.indexOf('notmember') >= 0) return 'g.err.nogroup';
+    if (m.indexOf('toobig') >= 0) return 'g.err.big';
+    return 'g.err.generic';
+  }
+
+  // push this device's finished quiz days to the server (the first score of a day is kept)
+  async function syncScores() {
+    let days = {};
+    try { days = JSON.parse(localStorage.getItem('together.days') || '{}'); } catch (e) {}
+    const ks = Object.keys(days).filter(k => days[k] && days[k].done);
+    if (!ks.length) return;
+    await rpc('submit_scores', {
+      p_days: ks.map(Number), p_right: ks.map(k => days[k].right), p_total: ks.map(k => days[k].total)
+    });
+  }
+
+  function streakOf(days, today) {
+    const set = new Set(days || []);
+    let d = set.has(today) ? today : today - 1, n = 0;
+    while (set.has(d)) { n++; d--; }
+    return n;
+  }
+
+  window.TogetherCloud = {
+    configured,
+    errKey,
+    myGroups: () => rpc('my_groups'),
+    createGroup: (name, nick) => rpc('create_group', { p_name: name, p_nick: nick }),
+    joinGroup: (code, nick) => rpc('join_group', { p_code: code, p_nick: nick }),
+    leaveGroup: code => rpc('leave_group', { p_code: code }),
+    newCode: code => rpc('new_code', { p_code: code }),
+    board: code => rpc('group_board', { p_code: code }),
+    setWallpaper: (code, data) => rpc('set_wallpaper', { p_code: code, p_data: data }),
+    getWallpaper: code => rpc('get_wallpaper', { p_code: code }),
+    syncScores,
+    streakOf
+  };
+})();

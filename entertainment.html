@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title="title.pick">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,41 +8,45 @@
 </head>
 <body>
 <main>
-  <a class="home" href="index.html">← Home</a>
-  <div id="view">Loading…</div>
+  <a class="home" href="index.html" data-i18n="home">← Home</a>
+  <div id="view" data-i18n="loading">Loading…</div>
   <div class="pager">
-    <button id="prev">← Earlier</button>
+    <button id="prev" data-i18n="prev">← Earlier</button>
     <span id="when"></span>
-    <button id="next">Later →</button>
+    <button id="next" data-i18n="next">Later →</button>
   </div>
 </main>
+<script src="i18n.js"></script>
 <script src="site.js"></script>
 <script>
-const T = window.Together, $ = id => document.getElementById(id);
+const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);
 let list = [], offset = 0;
 
-function render() {
+function render(keepScroll) {
+  if (!list.length) return;
   const t = T.pickFor(list, T.dayNumber(offset));
   const th = T.THEMES[t.theme] || T.THEMES.e1;
+  $('view').removeAttribute('data-i18n');
   $('view').innerHTML =
     '<div class="hero" id="hero"><div class="glyph">' + th.glyph + '</div>' +
-    '<div class="tag" style="color:' + th.acc + '">' + T.esc(th.genre) + ' · ' + T.esc(t.medium) + '</div>' +
+    '<div class="tag" style="color:' + th.acc + '">' + T.esc(I.genre(th.genre)) + ' · ' + T.esc(t.medium) + '</div>' +
     '<h1 style="font-family:\'' + th.font + '\',serif">' + T.inline(t.title) + '</h1>' +
     '<p class="hook">' + T.inline(t.hook) + '</p></div>' +
     '<div class="paper">' + t.body.map(p => '<p>' + T.inline(p) + '</p>').join('') + '</div>' +
-    '<div class="box"><h2>Where to start</h2><p>' + T.inline(t.start) + '</p></div>' +
-    '<div class="box"><h2>Enjoy it together</h2><p>' + T.inline(t.together) + '</p></div>' +
-    '<div class="box ask" style="--accent:' + th.acc + '"><h2>Ask each other</h2><p>' + T.inline(t.ask) + '</p></div>';
+    '<div class="box"><h2>' + I.t('start') + '</h2><p>' + T.inline(t.start) + '</p></div>' +
+    '<div class="box"><h2>' + I.t('together') + '</h2><p>' + T.inline(t.together) + '</p></div>' +
+    '<div class="box ask" style="--accent:' + th.acc + '"><h2>' + I.t('ask') + '</h2><p>' + T.inline(t.ask) + '</p></div>';
   T.applyTheme($('hero'), th);
-  $('when').textContent = offset === 0 ? 'Today · ' + T.dateLabel(0) : T.dateLabel(offset);
+  $('when').textContent = offset === 0 ? I.t('today') + ' · ' + T.dateLabel(0) : T.dateLabel(offset);
   $('next').disabled = offset >= 0;
-  window.scrollTo(0, 0);
+  if (!keepScroll) window.scrollTo(0, 0);
 }
 $('prev').onclick = () => { offset--; render(); };
 $('next').onclick = () => { if (offset < 0) { offset++; render(); } };
+window.addEventListener('langchange', () => render(true));
 
 fetch('entertainment.json').then(r => r.json()).then(d => { list = d; render(); })
-  .catch(() => { $('view').textContent = 'Could not load entertainment.json. Open this page through GitHub Pages or a local server.'; });
+  .catch(() => { $('view').removeAttribute('data-i18n'); $('view').textContent = I.t('fail'); });
 </script>
 </body>
 </html>

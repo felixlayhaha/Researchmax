@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title="title.quiz">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -36,18 +36,22 @@
 </head>
 <body>
 <main>
-  <a class="home" href="index.html">← Home</a>
+  <a class="home" href="index.html" data-i18n="home">← Home</a>
   <div class="bar">
     <span class="pill" id="title">Daily quiz</span>
     <span class="dots" id="dots"></span>
   </div>
-  <div id="quiz">Loading questions…</div>
+  <div id="quiz" data-i18n="quiz.loading">Loading questions…</div>
   <h2 class="arch" id="archHead">Earlier quizzes</h2>
   <div class="archive" id="archive"></div>
 </main>
+<script src="i18n.js"></script>
 <script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
 <script>
-const T = window.Together, $ = id => document.getElementById(id);
+const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);
+let view = '', lastCorrect = false, lastReplay = false;
 const PER_DAY = 5;
 const START = Math.floor(Date.UTC(2026, 11, 21) / 86400000); // first quiz day
 const KEY = 'together.days';
@@ -68,18 +72,28 @@ function questionsFor(d) {
   for (let k = 0; k < PER_DAY && k < n; k++) out.push(order[(((base + k) % n) + n) % n]);
   return out;
 }
-function dayName(d) { return new Date(d * 86400000).toLocaleDateString(undefined, { weekday:'short', day:'numeric', month:'short', timeZone:'UTC' }); }
+function dayName(d) { return new Date(d * 86400000).toLocaleDateString(I.locale(), { weekday:'short', day:'numeric', month:'short', timeZone:'UTC' }); }
 
 function startDay(d) {
   day = d; i = 0; right = 0; marks = [];
   const rec = loadDays()[d];
   practice = !!(rec && rec.done);
   qs = questionsFor(d);
-  $('title').textContent = (d === T.dayNumber(0) ? 'Today' : dayName(d)) + ' · 5 questions' + (practice ? ' · practice' : '');
+  setTitle();
   renderArchive();
   if (practice) { showDone(true); } else { showQ(); }
 }
 
+function setTitle() {
+  $('title').textContent = (day === T.dayNumber(0) ? I.t('today') : dayName(day)) + ' · ' + I.t('quiz.n') + (practice ? ' · ' + I.t('quiz.practice') : '');
+}
+function tagText() { const q = qs[i]; return I.t('quiz.qof', { i: i + 1, n: qs.length }) + ' · ' + I.genre(q.genre); }
+function afterHtml() {
+  const q = qs[i], last = i === qs.length - 1;
+  return '<div class="box"><h2>' + I.t(lastCorrect ? 'quiz.correct' : 'quiz.wrong') + '</h2><p>' + T.esc(q.explanation) +
+    ' <a href="' + T.esc(q.source) + '" target="_blank" rel="noopener">' + I.t('quiz.more') + '</a></p></div>' +
+    '<button class="primary" id="nextBtn">' + I.t(last ? 'quiz.score' : 'quiz.next') + '</button>';
+}
 function drawDots() {
   $('dots').innerHTML = qs.map((_, k) => '<i class="' + (marks[k] === 1 ? 'ok' : marks[k] === 0 ? 'bad' : k === i ? 'now' : '') + '"></i>').join('');
 }
@@ -87,10 +101,10 @@ function drawDots() {
 function showQ() {
   const q = qs[i], th = T.themeForQuestion(q);
   const opts = shuffle(q.options.map((text, k) => ({ text, correct: k === q.answer })));
-  drawDots();
+  view = 'q'; drawDots();
   $('quiz').innerHTML =
     '<div class="hero" id="hero"><div class="glyph">' + th.glyph + '</div>' +
-    '<div class="tag" style="color:' + th.acc + '">Question ' + (i + 1) + ' of ' + qs.length + ' · ' + T.esc(q.genre) + '</div>' +
+    '<div class="tag" id="qtag" style="color:' + th.acc + '">' + T.esc(tagText()) + '</div>' +
     '<h1 class="q" style="font-family:\'' + th.font + '\',serif">' + T.esc(q.question) + '</h1></div>' +
     '<div class="opts" id="opts"></div><div id="after"></div>';
   T.applyTheme($('hero'), th);
@@ -109,30 +123,29 @@ function answer(btn, correct, opts) {
   if (!correct) btn.classList.add('bad');
   drawDots();
   const last = i === qs.length - 1;
-  $('after').innerHTML =
-    '<div class="box"><h2>' + (correct ? 'Correct' : 'Not quite') + '</h2><p>' + T.esc(q.explanation) +
-    ' <a href="' + T.esc(q.source) + '" target="_blank" rel="noopener">Read more</a></p></div>' +
-    '<button class="primary" id="nextBtn">' + (last ? 'See my score →' : 'Next question →') + '</button>';
+  view = 'after'; lastCorrect = correct;
+  $('after').innerHTML = afterHtml();
   $('nextBtn').onclick = () => { if (last) finish(); else { i++; showQ(); } };
 }
 
 function finish() {
-  if (!practice) saveDay(day, { right, total: qs.length, done: true });
+  if (!practice) { saveDay(day, { right, total: qs.length, done: true }); if (window.TogetherCloud && TogetherCloud.configured) TogetherCloud.syncScores().catch(() => {}); }
   showDone(false);
   renderArchive();
 }
 
 function showDone(isReplay) {
+  view = 'done'; lastReplay = isReplay;
   const rec = loadDays()[day];
   const r = isReplay && rec ? rec.right : right, t = qs.length;
   $('dots').innerHTML = '';
   $('quiz').innerHTML =
     '<div class="result"><div style="font-size:2.4rem">' + (r === t ? '🏆' : r >= 3 ? '🎉' : '👏') + '</div>' +
     '<div class="big">' + r + ' / ' + t + '</div>' +
-    '<p>' + (isReplay ? 'You already played this day. This was your score.' : (practice ? 'Practice round: your first score still counts.' : 'Saved to your score on this device.')) + '</p>' +
-    '<p><button class="primary" id="again">Play again for practice</button></p>' +
-    '<p><a href="leaderboard.html" style="color:#fff">See the leaderboard →</a></p></div>';
-  $('again').onclick = () => { practice = true; i = 0; right = 0; marks = []; $('title').textContent = dayName(day) + ' · practice'; showQ(); };
+    '<p>' + I.t(isReplay ? 'quiz.replay' : (practice ? 'quiz.practiceNote' : 'quiz.saved')) + '</p>' +
+    '<p><button class="primary" id="again">' + I.t('quiz.again') + '</button></p>' +
+    '<p><a href="leaderboard.html" style="color:#fff">' + I.t('quiz.seeBoard') + '</a></p></div>';
+  $('again').onclick = () => { practice = true; i = 0; right = 0; marks = []; setTitle(); showQ(); };
 }
 
 function renderArchive() {
@@ -140,11 +153,11 @@ function renderArchive() {
   let h = '';
   for (let d = today; d >= START; d--) {
     const rec = saved[d];
-    h += '<button data-d="' + d + '" class="' + (d === day ? 'sel' : '') + '">' + (d === today ? 'Today' : dayName(d)) +
-      '<small>' + (rec && rec.done ? rec.right + ' / ' + rec.total + ' ✓' : 'Not played') + '</small></button>';
+    h += '<button data-d="' + d + '" class="' + (d === day ? 'sel' : '') + '">' + (d === today ? I.t('today') : dayName(d)) +
+      '<small>' + (rec && rec.done ? rec.right + ' / ' + rec.total + ' ✓' : I.t('quiz.notPlayed')) + '</small></button>';
   }
   $('archive').innerHTML = h;
-  $('archHead').textContent = today > START ? 'Earlier quizzes' : 'Earlier quizzes (they will appear here as days pass)';
+  $('archHead').textContent = I.t(today > START ? 'quiz.earlier' : 'quiz.earlierSoon');
   document.querySelectorAll('.archive button').forEach(b => b.onclick = () => { startDay(+b.dataset.d); window.scrollTo(0, 0); });
 }
 
@@ -159,7 +172,15 @@ fetch('questions.json').then(r => r.json()).then(d => {
     for (let k = 0; k < Math.max(kn.length, en.length); k++) { if (kn[k]) order.push(kn[k]); if (en[k]) order.push(en[k]); }
   });
   startDay(Math.max(T.dayNumber(0), START));
-}).catch(() => { $('quiz').textContent = 'Could not load questions.json. Open this page through GitHub Pages or a local server.'; });
+}).catch(() => { $('quiz').removeAttribute('data-i18n'); $('quiz').textContent = I.t('fail'); });
+
+window.addEventListener('langchange', () => {
+  if (!qs.length) return;
+  setTitle(); renderArchive();
+  if (view === 'q') { const tg = $('qtag'); if (tg) tg.textContent = tagText(); }
+  else if (view === 'after' && $('after')) { $('after').innerHTML = afterHtml(); $('nextBtn').onclick = () => { if (i === qs.length - 1) finish(); else { i++; showQ(); } }; }
+  else if (view === 'done') showDone(lastReplay);
+});
 </script>
 </body>
 </html>

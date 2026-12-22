@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-title="title.groups">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Groups</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  h1.pg { margin:6px 0 8px; font-size:1.8rem; }
+  .lead { color:#e9e2f2; line-height:1.5; margin:0 0 10px; }
+  .priv { font-size:.82rem; color:#d9cdf0; background:rgba(0,0,0,.28); border-radius:12px; padding:10px 14px; margin:0 0 16px; line-height:1.45; }
+  .card { background:rgba(255,255,255,.12); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,.22); border-radius:16px; padding:16px 18px; margin-top:14px; }
+  .card h2 { margin:0 0 10px; font-size:1.05rem; }
+  label { display:block; font-size:.8rem; color:#d9d0e8; margin:8px 0 4px; }
+  input[type=text] { width:100%; padding:11px 13px; border-radius:10px; border:1px solid rgba(255,255,255,.35); background:rgba(255,255,255,.95); color:#2a2622; font:inherit; }
+  input.code { text-transform:uppercase; letter-spacing:.25em; font-weight:700; }
+  .btn { border:0; border-radius:999px; padding:10px 18px; font:inherit; font-weight:600; background:#fff; color:#2a2622; cursor:pointer; margin-top:12px; margin-right:8px; }
+  .btn.ghost { background:rgba(255,255,255,.16); color:#fff; font-weight:400; }
+  .btn.danger { background:rgba(255,120,110,.25); color:#fff; font-weight:400; }
+  .btn:hover { filter:brightness(1.08); }
+  .btn:disabled { opacity:.5; cursor:default; }
+  .g { display:grid; gap:6px; }
+  .g .top { display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .g .nm { font-size:1.15rem; font-weight:700; }
+  .g .meta { font-size:.85rem; color:#d9d0e8; }
+  .g .cd { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:1.25rem; letter-spacing:.3em; font-weight:700; background:rgba(0,0,0,.28); border-radius:10px; padding:4px 12px; display:inline-block; }
+  #msg { margin-top:14px; min-height:1.3em; text-align:center; font-size:.9rem; color:#fff; }
+  #msg.err { color:#ffb4ab; }
+  .off { text-align:center; padding:26px 12px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="index.html" data-i18n="home">← Home</a>
+  <h1 class="pg" data-i18n="g.title">Groups</h1>
+  <div id="app">
+    <p class="lead" data-i18n="g.intro">A group is a private circle for a couple, a family or friends. Anyone with the 6-letter code can join, and you can be in as many groups as you like.</p>
+    <p class="priv" data-i18n="g.privacy">Anyone who has a group's code can see its member nicknames, scores and wallpaper. Share codes only with people you trust.</p>
+
+    <div class="card">
+      <h2 data-i18n="g.mine">My groups</h2>
+      <div id="mine" data-i18n="loading">Loading…</div>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="g.createH">Create a group</h2>
+      <label for="cName" data-i18n="g.groupName">Group name</label>
+      <input type="text" id="cName" maxlength="40" autocomplete="off">
+      <label for="cNick" data-i18n="g.nickname">Nickname</label>
+      <input type="text" id="cNick" maxlength="20" autocomplete="off">
+      <button class="btn" id="cGo" data-i18n="g.create">Create</button>
+    </div>
+
+    <div class="card">
+      <h2 data-i18n="g.joinH">Join a group</h2>
+      <label for="jCode" data-i18n="g.code">Code</label>
+      <input type="text" class="code" id="jCode" maxlength="6" autocomplete="off" data-i18n-ph="g.codePh">
+      <label for="jNick" data-i18n="g.nickname">Nickname</label>
+      <input type="text" id="jNick" maxlength="20" autocomplete="off">
+      <button class="btn" id="jGo" data-i18n="g.join">Join</button>
+    </div>
+    <div id="msg"></div>
+  </div>
+  <input type="file" id="wfile" accept="image/*" hidden>
+</main>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, C = window.TogetherCloud, $ = id => document.getElementById(id);
+const NICK = 'together.nick';
+let groups = [], wallTarget = null;
+
+function say(text, isErr) { const m = $('msg'); m.textContent = text || ''; m.className = isErr ? 'err' : ''; }
+function fail(e) { say(I.t(C.errKey(e)), true); }
+const savedNick = () => { try { return localStorage.getItem(NICK) || ''; } catch (e) { return ''; } };
+const keepNick = n => { try { localStorage.setItem(NICK, n); } catch (e) {} };
+
+function draw() {
+  const box = $('mine');
+  box.removeAttribute('data-i18n');
+  if (!groups.length) { box.textContent = I.t('g.none'); return; }
+  const usingGroup = T.wallpaperGroup();
+  box.innerHTML = groups.map(g =>
+    '<div class="g" style="margin-bottom:16px"><div class="top"><span class="nm">' + T.esc(g.name) + '</span>' +
+    '<span class="meta">' + T.esc(I.t('g.members', { n: g.members })) + ' · ' + T.esc(g.my_nick) + (g.is_owner ? ' · ' + T.esc(I.t('g.owner')) : '') + '</span></div>' +
+    '<div><span class="cd">' + T.esc(g.code) + '</span></div><div>' +
+    '<button class="btn ghost" data-a="copy" data-c="' + g.code + '">' + I.t('g.copy') + '</button>' +
+    '<button class="btn ghost" data-a="board" data-c="' + g.code + '">' + I.t('tile.l.title') + '</button>' +
+    '<button class="btn ghost" data-a="wset" data-c="' + g.code + '">' + I.t('g.setWall') + '</button>' +
+    (g.has_wallpaper ? '<button class="btn ghost" data-a="wuse" data-c="' + g.code + '">' + (usingGroup === g.code ? '✓ ' : '') + I.t('g.useWall') + '</button>' : '') +
+    (g.is_owner ? '<button class="btn ghost" data-a="newc" data-c="' + g.code + '">' + I.t('g.newCode') + '</button>' : '') +
+    '<button class="btn danger" data-a="leave" data-c="' + g.code + '">' + I.t('g.leave') + '</button></div></div>').join('');
+  box.querySelectorAll('button[data-a]').forEach(b => b.onclick = () => act(b.dataset.a, b.dataset.c));
+}
+
+async function refresh() {
+  try { groups = await C.myGroups(); draw(); C.syncScores().catch(() => {}); }
+  catch (e) { $('mine').removeAttribute('data-i18n'); $('mine').textContent = I.t(C.errKey(e)); }
+}
+
+async function act(a, code) {
+  say('');
+  try {
+    if (a === 'copy') { try { await navigator.clipboard.writeText(code); } catch (e) {} say(I.t('g.copied')); }
+    else if (a === 'board') { location.href = 'leaderboard.html?g=' + encodeURIComponent(code); }
+    else if (a === 'wset') { wallTarget = code; $('wfile').click(); }
+    else if (a === 'wuse') {
+      const d = await C.getWallpaper(code);
+      if (!d) { say(I.t('g.wallEmpty'), true); return; }
+      if (T.setWallpaperData(d, code)) { say(I.t('g.wallUsing')); draw(); } else say(I.t('g.err.big'), true);
+    }
+    else if (a === 'newc') { if (confirm(I.t('g.newCodeConfirm'))) { await C.newCode(code); await refresh(); } }
+    else if (a === 'leave') { if (confirm(I.t('g.leaveConfirm'))) { await C.leaveGroup(code); if (T.wallpaperGroup() === code) T.clearWallpaper(); await refresh(); } }
+  } catch (e) { fail(e); }
+}
+
+$('wfile').onchange = e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f || !wallTarget) return;
+  const code = wallTarget;
+  say(I.t('wall.saving'));
+  T.fileToDataUrl(f, 330000, async data => {
+    if (!data) { say(I.t('g.err.big'), true); return; }
+    try { await C.setWallpaper(code, data); T.setWallpaperData(data, code); say(I.t('g.wallOk')); await refresh(); } catch (er) { fail(er); }
+  });
+};
+
+$('cGo').onclick = async () => {
+  const name = $('cName').value.trim(), nick = $('cNick').value.trim();
+  if (!name) { say(I.t('g.err.name'), true); return; }
+  if (nick.length < 2) { say(I.t('g.err.nick'), true); return; }
+  $('cGo').disabled = true;
+  try { await C.createGroup(name, nick); keepNick(nick); say(I.t('g.created', { name })); $('cName').value = ''; await refresh(); }
+  catch (e) { fail(e); }
+  $('cGo').disabled = false;
+};
+$('jGo').onclick = async () => {
+  const code = $('jCode').value.trim().toUpperCase(), nick = $('jNick').value.trim();
+  if (!/^[A-Z]{6}$/.test(code)) { say(I.t('g.err.code'), true); return; }
+  if (nick.length < 2) { say(I.t('g.err.nick'), true); return; }
+  $('jGo').disabled = true;
+  try { const name = await C.joinGroup(code, nick); keepNick(nick); say(I.t('g.joined', { name })); $('jCode').value = ''; await refresh(); }
+  catch (e) { fail(e); }
+  $('jGo').disabled = false;
+};
+
+$('cNick').value = $('jNick').value = savedNick();
+window.addEventListener('langchange', () => { if (groups.length) draw(); });
+
+if (!C || !C.configured) {
+  $('app').innerHTML = '<div class="card off">' + T.esc(I.t('g.notSetup')) + '</div>';
+} else {
+  refresh();
+}
+</script>
+</body>
+</html>

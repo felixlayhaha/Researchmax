@@ -106,7 +106,7 @@
   }
 
   // ---- wallpaper (saved on this device for now) ----
-  const WALL_KEY = 'together.wallpaper';
+  const WALL_KEY = 'together.wallpaper', WALL_GROUP = 'together.wallgroup';
   function applyWallpaper() {
     let w = null;
     try { w = localStorage.getItem(WALL_KEY); } catch (e) {}
@@ -124,7 +124,7 @@
         c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
         c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
         data = c.toDataURL('image/jpeg', q);
-        try { localStorage.setItem(WALL_KEY, data); URL.revokeObjectURL(url); applyWallpaper(); done && done(true); return; }
+        try { localStorage.setItem(WALL_KEY, data); localStorage.removeItem(WALL_GROUP); URL.revokeObjectURL(url); applyWallpaper(); done && done(true); return; }
         catch (e) { max = Math.round(max * 0.7); q -= 0.12; }
       }
       URL.revokeObjectURL(url); done && done(false);
@@ -132,7 +132,35 @@
     img.onerror = () => done && done(false);
     img.src = url;
   }
-  function clearWallpaper() { try { localStorage.removeItem(WALL_KEY); } catch (e) {} applyWallpaper(); }
+  function clearWallpaper() { try { localStorage.removeItem(WALL_KEY); localStorage.removeItem(WALL_GROUP); } catch (e) {} applyWallpaper(); }
+  // shrink a photo to a small JPEG data URL (for sharing with a group)
+  function fileToDataUrl(file, maxChars, done) {
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => {
+      let max = 1280, q = 0.78, data = '';
+      for (let i = 0; i < 6; i++) {
+        const s = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
+        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        data = c.toDataURL('image/jpeg', q);
+        if (data.length <= maxChars) { URL.revokeObjectURL(url); done(data); return; }
+        max = Math.round(max * 0.78); q = Math.max(0.5, q - 0.06);
+      }
+      URL.revokeObjectURL(url); done(null);
+    };
+    img.onerror = () => done(null);
+    img.src = url;
+  }
+  // use an already-prepared image as this device's wallpaper, optionally bound to a group's wallpaper
+  function setWallpaperData(data, groupCode) {
+    try {
+      localStorage.setItem(WALL_KEY, data);
+      if (groupCode) localStorage.setItem(WALL_GROUP, groupCode); else localStorage.removeItem(WALL_GROUP);
+    } catch (e) { return false; }
+    applyWallpaper(); return true;
+  }
+  function wallpaperGroup() { try { return localStorage.getItem(WALL_GROUP); } catch (e) { return null; } }
 
   // ---- daily pick (same date -> same item for everyone) ----
   function dayNumber(offset) {
@@ -141,12 +169,12 @@
   }
   function pickFor(list, day) { return list[((day % list.length) + list.length) % list.length]; }
   function dateLabel(offset) {
-    return new Date(dayNumber(offset) * 86400000).toLocaleDateString(undefined, { weekday:'long', year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
+    return new Date(dayNumber(offset) * 86400000).toLocaleDateString(window.TogetherI18n ? window.TogetherI18n.locale() : undefined, { weekday:'long', year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
   }
 
   function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
   function inline(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>'); }
 
   applyWallpaper();
-  window.Together = { THEMES, themeForQuestion, applyTheme, applyWallpaper, setWallpaperFromFile, clearWallpaper, dayNumber, pickFor, dateLabel, esc, inline };
+  window.Together = { THEMES, themeForQuestion, applyTheme, applyWallpaper, setWallpaperFromFile, clearWallpaper, fileToDataUrl, setWallpaperData, wallpaperGroup, dayNumber, pickFor, dateLabel, esc, inline };
 })();

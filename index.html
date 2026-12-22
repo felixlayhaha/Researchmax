@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title="title.home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,8 +24,8 @@
   a.tile.board { background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(226,220,240,.95)); color:#2b2140; border-color:rgba(255,255,255,.8); }
   .board .kicker, .board p { color:#4b3f66; }
   .wall { display:flex; justify-content:center; gap:10px; margin-top:26px; flex-wrap:wrap; }
-  .wall button { border:0; border-radius:999px; padding:10px 18px; font:inherit; color:#fff; background:rgba(255,255,255,.16); backdrop-filter:blur(6px); cursor:pointer; }
-  .wall button:hover { background:rgba(255,255,255,.28); }
+  .wall button, .wall a { border:0; border-radius:999px; padding:10px 18px; font:inherit; color:#fff; background:rgba(255,255,255,.16); backdrop-filter:blur(6px); cursor:pointer; text-decoration:none; }
+  .wall button:hover, .wall a:hover { background:rgba(255,255,255,.28); }
   #msg { text-align:center; margin-top:10px; font-size:.85rem; color:#e9e2f2; min-height:1.2em; }
   .note { text-align:center; margin-top:4px; font-size:.78rem; color:#c9c0d8; }
 </style>
@@ -34,64 +34,72 @@
 <main>
   <header>
     <h1>Together</h1>
-    <p>Learn something new. Find something to enjoy. Play.</p>
+    <p data-i18n="index.tagline">Learn something new. Find something to enjoy. Play.</p>
   </header>
 
   <div class="tiles">
     <a class="tile knowledge" href="topic.html">
       <div class="big">📚</div>
-      <div class="kicker">Knowledge · daily</div>
-      <h2>Today's topic</h2>
-      <p id="kSub">A new thing to learn every day, in about four minutes.</p>
+      <div class="kicker" data-i18n="tile.k.kicker">Knowledge · daily</div>
+      <h2 data-i18n="tile.k.title">Today's topic</h2>
+      <p id="kSub" data-i18n="tile.k.sub">A new thing to learn every day, in about four minutes.</p>
     </a>
     <a class="tile entertain" href="entertainment.html">
       <div class="big">🎬</div>
-      <div class="kicker">Entertainment · daily</div>
-      <h2>Today's pick</h2>
-      <p id="eSub">A film, book, game or song to share, from anywhere in the world.</p>
+      <div class="kicker" data-i18n="tile.e.kicker">Entertainment · daily</div>
+      <h2 data-i18n="tile.e.title">Today's pick</h2>
+      <p id="eSub" data-i18n="tile.e.sub">A film, book, game or song to share, from anywhere in the world.</p>
     </a>
     <a class="tile quiz" href="quiz.html">
       <div class="big">❓</div>
-      <div class="kicker">Play</div>
-      <h2>Quiz</h2>
-      <p>Questions drawn from both lists. Beat each other's score.</p>
+      <div class="kicker" data-i18n="tile.q.kicker">Play</div>
+      <h2 data-i18n="tile.q.title">Quiz</h2>
+      <p data-i18n="tile.q.sub">Questions drawn from both lists. Beat each other's score.</p>
     </a>
     <a class="tile board" href="leaderboard.html">
       <div class="big">🏆</div>
-      <div class="kicker">Compete</div>
-      <h2>Leaderboard</h2>
-      <p>See who's ahead.</p>
+      <div class="kicker" data-i18n="tile.l.kicker">Compete</div>
+      <h2 data-i18n="tile.l.title">Leaderboard</h2>
+      <p data-i18n="tile.l.sub">See who's ahead.</p>
     </a>
   </div>
 
   <div class="wall">
-    <button id="pick">🖼️ Change wallpaper</button>
-    <button id="reset">Reset</button>
+    <button id="pick" data-i18n="wall.change">🖼️ Change wallpaper</button>
+    <button id="reset" data-i18n="wall.reset">Reset</button>
+    <a href="groups.html" data-i18n="wall.groups">👥 Groups</a>
     <input type="file" id="file" accept="image/*" hidden>
   </div>
   <div id="msg"></div>
-  <div class="note">Your wallpaper is saved on this device for now. Sharing it between the two of you comes with pairing.</div>
+  <div class="note" data-i18n="wall.note">Your wallpaper is saved on this device. A group can share one wallpaper with all its members.</div>
 </main>
 
+<script src="i18n.js"></script>
 <script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
 <script>
-const T = window.Together;
-const $ = id => document.getElementById(id);
+const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);
 
 $('pick').onclick = () => $('file').click();
 $('file').onchange = e => {
   const f = e.target.files[0]; if (!f) return;
-  $('msg').textContent = 'Saving…';
-  T.setWallpaperFromFile(f, ok => { $('msg').textContent = ok ? 'Wallpaper saved.' : 'Sorry, that image could not be saved. Try a smaller one.'; });
+  $('msg').textContent = I.t('wall.saving');
+  T.setWallpaperFromFile(f, ok => { $('msg').textContent = I.t(ok ? 'wall.saved' : 'wall.fail'); });
 };
-$('reset').onclick = () => { T.clearWallpaper(); $('msg').textContent = 'Wallpaper cleared.'; };
+$('reset').onclick = () => { T.clearWallpaper(); $('msg').textContent = I.t('wall.cleared'); };
 
-fetch('topics.json').then(r => r.json()).then(list => {
-  $('kSub').textContent = T.pickFor(list, T.dayNumber(0)).title;
-}).catch(() => {});
+// if this device uses a group's wallpaper, refresh it from the group
+const wg = T.wallpaperGroup();
+if (wg && window.TogetherCloud && TogetherCloud.configured) {
+  TogetherCloud.getWallpaper(wg).then(d => { if (d) T.setWallpaperData(d, wg); }).catch(() => {});
+}
+
+function setSub(id, text) { const el = $(id); el.removeAttribute('data-i18n'); el.textContent = text; }
+fetch('topics.json').then(r => r.json()).then(list => { setSub('kSub', T.pickFor(list, T.dayNumber(0)).title); }).catch(() => {});
 fetch('entertainment.json').then(r => r.json()).then(list => {
   const t = T.pickFor(list, T.dayNumber(0));
-  $('eSub').textContent = t.title + ' · ' + t.medium.split(' · ')[0];
+  setSub('eSub', t.title + ' · ' + t.medium.split(' · ')[0]);
 }).catch(() => {});
 </script>
 </body>
