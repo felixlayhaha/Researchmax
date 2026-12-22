@@ -36,8 +36,9 @@
   @keyframes fall { to { transform:translateY(420px) rotate(540deg); opacity:0; } }
   .row .sub { display:block; font-weight:400; font-size:.78rem; color:#d9cdf0; }
 
-  .gsel { margin:14px 0 4px; }
-  .gsel select { padding:10px 12px; border-radius:10px; border:0; font:inherit; max-width:100%; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0 14px; }
+  .tabs button { border:0; border-radius:999px; padding:8px 14px; font:inherit; font-size:.9rem; color:#fff; background:rgba(255,255,255,.16); cursor:pointer; }
+  .tabs button.sel { background:#fff; color:#2b1a55; font-weight:700; }
   .row { margin-top:8px; }
   #status.err { color:#ffb3a7; }
 </style>
@@ -45,7 +46,7 @@
 <body>
 <main>
   <a class="home" href="games.html" data-i18n="gm.back">← Games</a>
-  <div class="gsel" id="gsel" hidden><select id="gpick" aria-label="Group"></select></div>
+  <div class="tabs notranslate" translate="no" id="gsel" hidden></div>
   <div id="status"></div>
   <section id="p-board">
     <div class="stage">
@@ -111,9 +112,11 @@ window.addEventListener('langchange', () => { if (rows.length) drawBoard(); });
   const want = (new URLSearchParams(location.search).get('g') || localStorage.getItem('together.lbgroup') || '').toUpperCase();
   code = (groups.find(g => g.code === want) || groups[0]).code;
   if (groups.length > 1) {
-    $('gpick').innerHTML = groups.map(g => '<option value="' + T.esc(g.code) + '"' + (g.code === code ? ' selected' : '') + '>' + T.esc(g.name) + '</option>').join('');
-    $('gsel').hidden = false;
-    $('gpick').onchange = () => { code = $('gpick').value; try { localStorage.setItem('together.lbgroup', code); } catch (e) {} loadBoard(); };
+    const box = $('gsel');
+    const paint = () => { box.querySelectorAll('button').forEach(b => b.classList.toggle('sel', b.dataset.c === code)); };
+    box.innerHTML = groups.map(g => '<button type="button" data-c="' + T.esc(g.code) + '">' + T.esc(g.name) + '</button>').join('');
+    box.querySelectorAll('button').forEach(b => b.onclick = () => { if (b.dataset.c === code) return; code = b.dataset.c; try { localStorage.setItem('together.lbgroup', code); } catch (e) {} rows = []; paint(); loadBoard(); });
+    box.hidden = false; paint();
   }
   loadBoard();
 })();
