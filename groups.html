@@ -73,7 +73,7 @@ const NICK = 'together.nick';
 let groups = [], wallTarget = null;
 
 function say(text, isErr) { const m = $('msg'); m.textContent = text || ''; m.className = isErr ? 'err' : ''; }
-function fail(e) { say(I.t(C.errKey(e)), true); }
+function fail(e) { const k = C.errKey(e); say(I.t(k) + (k === 'g.err.generic' ? ' (' + ((e && e.message) || e) + ')' : ''), true); }
 const savedNick = () => { try { return localStorage.getItem(NICK) || ''; } catch (e) { return ''; } };
 const keepNick = n => { try { localStorage.setItem(NICK, n); } catch (e) {} };
 
@@ -97,7 +97,7 @@ function draw() {
 
 async function refresh() {
   try { groups = await C.myGroups(); draw(); C.syncScores().catch(() => {}); }
-  catch (e) { $('mine').removeAttribute('data-i18n'); $('mine').textContent = I.t(C.errKey(e)); }
+  catch (e) { const k = C.errKey(e); $('mine').removeAttribute('data-i18n'); $('mine').textContent = I.t(k) + (k === 'g.err.generic' ? ' (' + ((e && e.message) || e) + ')' : ''); }
 }
 
 async function act(a, code) {
