@@ -42596,5 +42596,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  47
+    },
+    {
+        "id":  "k48-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In honour of which goddess was the Parthenon built?",
+        "options":  [
+                        "Athena",
+                        "Hera",
+                        "Artemis",
+                        "Demeter"
+                    ],
+        "answer":  0,
+        "explanation":  "She was the patron of Athens.",
+        "source":  "https://www.britannica.com/topic/Parthenon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which sculptor oversaw the artistic work of the Parthenon?",
+        "options":  [
+                        "Phidias",
+                        "Praxiteles",
+                        "Myron",
+                        "Polykleitos"
+                    ],
+        "answer":  0,
+        "explanation":  "He made the gold and ivory statue of Athena.",
+        "source":  "https://www.britannica.com/topic/Parthenon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which battle of 1187 opened the way for Saladin to take Jerusalem?",
+        "options":  [
+                        "Hattin",
+                        "Agincourt",
+                        "Hastings",
+                        "Lepanto"
+                    ],
+        "answer":  0,
+        "explanation":  "It was fought near the Sea of Galilee.",
+        "source":  "https://www.britannica.com/biography/Saladin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which English king led the Third Crusade against Saladin?",
+        "options":  [
+                        "Richard I",
+                        "Henry II",
+                        "Edward I",
+                        "John"
+                    ],
+        "answer":  0,
+        "explanation":  "He was nicknamed the Lionheart.",
+        "source":  "https://www.britannica.com/biography/Saladin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "How long after launch did Challenger break apart?",
+        "options":  [
+                        "73 seconds",
+                        "7 seconds",
+                        "7 minutes",
+                        "73 minutes"
+                    ],
+        "answer":  0,
+        "explanation":  "It was January 1986.",
+        "source":  "https://www.nasa.gov/history/rogersrep/genindex.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which part failed in the Challenger accident?",
+        "options":  [
+                        "A rubber O-ring seal",
+                        "The main engine",
+                        "A wing",
+                        "The heat shield tiles"
+                    ],
+        "answer":  0,
+        "explanation":  "Cold weather made it stiff.",
+        "source":  "https://www.nasa.gov/history/rogersrep/genindex.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What covers about four fifths of Greenland?",
+        "options":  [
+                        "An ice sheet",
+                        "A forest",
+                        "A desert",
+                        "A lake"
+                    ],
+        "answer":  0,
+        "explanation":  "It is up to three kilometres thick.",
+        "source":  "https://www.britannica.com/place/Greenland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which country does Greenland belong to as a self governing territory?",
+        "options":  [
+                        "Denmark",
+                        "Norway",
+                        "Canada",
+                        "Iceland"
+                    ],
+        "answer":  0,
+        "explanation":  "It has had home rule since 1979.",
+        "source":  "https://www.britannica.com/place/Greenland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which body is mainly responsible for the tides?",
+        "options":  [
+                        "The Moon",
+                        "The Sun",
+                        "Jupiter",
+                        "The wind"
+                    ],
+        "answer":  0,
+        "explanation":  "Its gravity pulls on the oceans.",
+        "source":  "https://oceanservice.noaa.gov/education/tutorial_tides/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Where are the world\u0027s highest tides found?",
+        "options":  [
+                        "The Bay of Fundy",
+                        "The Mediterranean",
+                        "The Baltic Sea",
+                        "The Red Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in eastern Canada.",
+        "source":  "https://oceanservice.noaa.gov/education/tutorial_tides/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which element are diamonds made of?",
+        "options":  [
+                        "Carbon",
+                        "Silicon",
+                        "Calcium",
+                        "Aluminium"
+                    ],
+        "answer":  0,
+        "explanation":  "Graphite is made of the same element.",
+        "source":  "https://www.britannica.com/science/diamond-mineral",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What kind of rock pipe brings diamonds to the surface?",
+        "options":  [
+                        "Kimberlite",
+                        "Granite",
+                        "Limestone",
+                        "Basalt flow"
+                    ],
+        "answer":  0,
+        "explanation":  "It is named after a South African town.",
+        "source":  "https://www.britannica.com/science/diamond-mineral",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What does a giant panda mostly eat?",
+        "options":  [
+                        "Bamboo",
+                        "Fish",
+                        "Fruit",
+                        "Insects"
+                    ],
+        "answer":  0,
+        "explanation":  "About 99 percent of its diet.",
+        "source":  "https://www.worldwildlife.org/species/giant-panda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "In which country do wild giant pandas live?",
+        "options":  [
+                        "China",
+                        "Nepal",
+                        "Vietnam",
+                        "India"
+                    ],
+        "answer":  0,
+        "explanation":  "They live in Sichuan and nearby provinces.",
+        "source":  "https://www.worldwildlife.org/species/giant-panda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Who invented the Game of Life?",
+        "options":  [
+                        "John Horton Conway",
+                        "Alan Turing",
+                        "John von Neumann",
+                        "Martin Gardner"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a British mathematician.",
+        "source":  "https://www.britannica.com/topic/Game-of-Life-cellular-automaton",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What is the small moving pattern of five cells in the Game of Life called?",
+        "options":  [
+                        "A glider",
+                        "A blinker",
+                        "A block",
+                        "A beacon"
+                    ],
+        "answer":  0,
+        "explanation":  "It travels diagonally.",
+        "source":  "https://www.britannica.com/topic/Game-of-Life-cellular-automaton",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which computer scientist gave the 1968 Mother of All Demos?",
+        "options":  [
+                        "Douglas Engelbart",
+                        "Steve Jobs",
+                        "Bill Gates",
+                        "Alan Kay"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked at the Stanford Research Institute.",
+        "source":  "https://www.dougengelbart.org/content/view/209/448/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which pointing device was first shown in that demo?",
+        "options":  [
+                        "The mouse",
+                        "The touchscreen",
+                        "The trackball",
+                        "The light pen"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made of wood.",
+        "source":  "https://www.dougengelbart.org/content/view/209/448/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Who led the US Federal Reserve when it fought inflation from 1979?",
+        "options":  [
+                        "Paul Volcker",
+                        "Alan Greenspan",
+                        "Ben Bernanke",
+                        "Janet Yellen"
+                    ],
+        "answer":  0,
+        "explanation":  "He was very tall.",
+        "source":  "https://www.federalreservehistory.org/essays/volcker-disinflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Roughly how high did the US federal funds rate reach in 1981?",
+        "options":  [
+                        "About 20 percent",
+                        "About 5 percent",
+                        "About 10 percent",
+                        "About 2 percent"
+                    ],
+        "answer":  0,
+        "explanation":  "It caused a deep recession.",
+        "source":  "https://www.federalreservehistory.org/essays/volcker-disinflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year did Robert Schuman present his declaration?",
+        "options":  [
+                        "1950",
+                        "1919",
+                        "1957",
+                        "1992"
+                    ],
+        "answer":  0,
+        "explanation":  "It was 9 May.",
+        "source":  "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which two products were pooled in the first European community?",
+        "options":  [
+                        "Coal and steel",
+                        "Wheat and oil",
+                        "Gold and silver",
+                        "Cars and ships"
+                    ],
+        "answer":  0,
+        "explanation":  "They were the basic materials of industry and arms.",
+        "source":  "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Who carried out the Bobo doll experiment?",
+        "options":  [
+                        "Albert Bandura",
+                        "B. F. Skinner",
+                        "Ivan Pavlov",
+                        "Sigmund Freud"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked at Stanford.",
+        "source":  "https://www.simplypsychology.org/bandura.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "k48-024",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "In Wittgenstein\u0027s thought experiment, what does everyone have in a box?",
+        "options":  [
+                        "A beetle",
+                        "A coin",
+                        "A key",
+                        "A letter"
+                    ],
+        "answer":  0,
+        "explanation":  "No one can look in the others\u0027 boxes.",
+        "source":  "https://plato.stanford.edu/entries/private-language/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed North by Northwest?",
+        "options":  [
+                        "Alfred Hitchcock",
+                        "Billy Wilder",
+                        "Orson Welles",
+                        "Howard Hawks"
+                    ],
+        "answer":  0,
+        "explanation":  "He is known as the master of suspense.",
+        "source":  "https://en.wikipedia.org/wiki/North_by_Northwest",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which monument appears in the climax of North by Northwest?",
+        "options":  [
+                        "Mount Rushmore",
+                        "The Statue of Liberty",
+                        "The Washington Monument",
+                        "The Golden Gate Bridge"
+                    ],
+        "answer":  0,
+        "explanation":  "Faces are carved in stone.",
+        "source":  "https://en.wikipedia.org/wiki/North_by_Northwest",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "What colour is the balloon in The Red Balloon?",
+        "options":  [
+                        "Red",
+                        "Blue",
+                        "Yellow",
+                        "Green"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in the title.",
+        "source":  "https://en.wikipedia.org/wiki/The_Red_Balloon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "In which city is The Red Balloon set?",
+        "options":  [
+                        "Paris",
+                        "Lyon",
+                        "Marseille",
+                        "Brussels"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Menilmontant.",
+        "source":  "https://en.wikipedia.org/wiki/The_Red_Balloon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-005",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Court (2014)?",
+        "options":  [
+                        "Chaitanya Tamhane",
+                        "Anurag Kashyap",
+                        "Zoya Akhtar",
+                        "Vishal Bhardwaj"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first feature.",
+        "source":  "https://en.wikipedia.org/wiki/Court_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-006",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "In which language is Court mainly spoken?",
+        "options":  [
+                        "Marathi",
+                        "Tamil",
+                        "Bengali",
+                        "Punjabi"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the main language of Maharashtra.",
+        "source":  "https://en.wikipedia.org/wiki/Court_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-007",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "What does Wajib mean in Arabic?",
+        "options":  [
+                        "Duty",
+                        "Wedding",
+                        "Journey",
+                        "Family"
+                    ],
+        "answer":  0,
+        "explanation":  "The title refers to a custom.",
+        "source":  "https://en.wikipedia.org/wiki/Wajib_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-008",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What do the father and son deliver in Wajib?",
+        "options":  [
+                        "Wedding invitations",
+                        "Furniture",
+                        "Gifts",
+                        "Bread"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a tradition for the bride\u0027s father.",
+        "source":  "https://en.wikipedia.org/wiki/Wajib_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-009",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which city is The Second Mother set?",
+        "options":  [
+                        "Sao Paulo",
+                        "Lisbon",
+                        "Buenos Aires",
+                        "Bogota"
+                    ],
+        "answer":  0,
+        "explanation":  "It is Brazil\u0027s largest city.",
+        "source":  "https://en.wikipedia.org/wiki/The_Second_Mother",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-010",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What is Val\u0027s job in The Second Mother?",
+        "options":  [
+                        "Live in housekeeper",
+                        "Teacher",
+                        "Nurse",
+                        "Cook in a restaurant"
+                    ],
+        "answer":  0,
+        "explanation":  "She has raised the family\u0027s son.",
+        "source":  "https://en.wikipedia.org/wiki/The_Second_Mother",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "In which city is Rafiki set?",
+        "options":  [
+                        "Nairobi",
+                        "Lagos",
+                        "Accra",
+                        "Cape Town"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the capital of Kenya.",
+        "source":  "https://en.wikipedia.org/wiki/Rafiki_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What does Rafiki mean in Swahili?",
+        "options":  [
+                        "Friend",
+                        "Home",
+                        "Love",
+                        "Freedom"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the film\u0027s title.",
+        "source":  "https://en.wikipedia.org/wiki/Rafiki_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-013",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Which prize did Cyclo win at Venice in 1995?",
+        "options":  [
+                        "The Golden Lion",
+                        "The Silver Lion",
+                        "The Volpi Cup",
+                        "The Special Jury Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the top prize.",
+        "source":  "https://en.wikipedia.org/wiki/Cyclo_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-014",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Who directed Cyclo?",
+        "options":  [
+                        "Tran Anh Hung",
+                        "Apichatpong Weerasethakul",
+                        "Lav Diaz",
+                        "Garin Nugroho"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made The Scent of Green Papaya.",
+        "source":  "https://en.wikipedia.org/wiki/Cyclo_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the brothers in Only Fools and Horses?",
+        "options":  [
+                        "Del Boy and Rodney",
+                        "Fred and George",
+                        "Tom and Jerry",
+                        "Mike and Frank"
+                    ],
+        "answer":  0,
+        "explanation":  "They are the Trotters.",
+        "source":  "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which part of London is Only Fools and Horses set?",
+        "options":  [
+                        "Peckham",
+                        "Camden",
+                        "Notting Hill",
+                        "Greenwich"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in south east London.",
+        "source":  "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What special power does Anya have in Spy x Family?",
+        "options":  [
+                        "She can read minds",
+                        "She can fly",
+                        "She is super strong",
+                        "She can turn invisible"
+                    ],
+        "answer":  0,
+        "explanation":  "She hides it from her family.",
+        "source":  "https://en.wikipedia.org/wiki/Spy_%C3%97_Family",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "What is Yor\u0027s secret job in Spy x Family?",
+        "options":  [
+                        "Assassin",
+                        "Doctor",
+                        "Pilot",
+                        "Teacher"
+                    ],
+        "answer":  0,
+        "explanation":  "She works at night.",
+        "source":  "https://en.wikipedia.org/wiki/Spy_%C3%97_Family",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "How much dialogue does The Red Turtle have?",
+        "options":  [
+                        "None",
+                        "Very little",
+                        "A lot",
+                        "Only a narrator"
+                    ],
+        "answer":  0,
+        "explanation":  "It is told through images and music.",
+        "source":  "https://en.wikipedia.org/wiki/The_Red_Turtle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which Japanese studio co produced The Red Turtle?",
+        "options":  [
+                        "Studio Ghibli",
+                        "Toei",
+                        "Madhouse",
+                        "Sunrise"
+                    ],
+        "answer":  0,
+        "explanation":  "It was founded by Miyazaki and Takahata.",
+        "source":  "https://en.wikipedia.org/wiki/The_Red_Turtle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-021",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "In which US state is Firewatch set?",
+        "options":  [
+                        "Wyoming",
+                        "Alaska",
+                        "Maine",
+                        "Texas"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in 1989.",
+        "source":  "https://en.wikipedia.org/wiki/Firewatch",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-022",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "How do you talk to Delilah in Firewatch?",
+        "options":  [
+                        "By walkie talkie",
+                        "By telephone",
+                        "By email",
+                        "By carrier pigeon"
+                    ],
+        "answer":  0,
+        "explanation":  "She is in another tower.",
+        "source":  "https://en.wikipedia.org/wiki/Firewatch",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-023",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Who is the main character of Pikmin?",
+        "options":  [
+                        "Captain Olimar",
+                        "Mario",
+                        "Link",
+                        "Samus"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a stranded space traveller.",
+        "source":  "https://en.wikipedia.org/wiki/Pikmin_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
+    },
+    {
+        "id":  "e48-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which novel does Wide Sargasso Sea serve as a prequel to?",
+        "options":  [
+                        "Jane Eyre",
+                        "Wuthering Heights",
+                        "Pride and Prejudice",
+                        "Rebecca"
+                    ],
+        "answer":  0,
+        "explanation":  "It tells the story of Bertha Mason.",
+        "source":  "https://en.wikipedia.org/wiki/Wide_Sargasso_Sea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  48
     }
 ]

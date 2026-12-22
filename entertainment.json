@@ -8428,5 +8428,200 @@
         "start":  "Listen to the whole album in one sitting, since it is short, and try not to do anything else.",
         "together":  "Afterward, say which song felt the most personal, and why.",
         "ask":  "Why do some artists find their audience only after they have gone?"
+    },
+    {
+        "id":  "ent-pick-559",
+        "theme":  "e1",
+        "title":  "North by Northwest",
+        "hook":  "An advertising man is mistaken for a spy, chased across America by foreign agents, and ends up on the faces of Mount Rushmore.",
+        "medium":  "Film · USA · 1959",
+        "body":  [
+                     "North by Northwest is a thriller directed by Alfred Hitchcock, with a script by Ernest Lehman. Cary Grant plays Roger Thornhill, a smooth Manhattan advertising executive who is kidnapped by agents who mistake him for a spy named George Kaplan. He escapes, is accused of a murder at the United Nations, and flees across the country by train, taxi and plane, trying to clear his name, and meets a cool blonde, Eve Kendall, played by Eva Marie Saint.",
+                     "The film has several famous scenes. In one, Thornhill stands in the open fields of Indiana, waiting for a contact, and is attacked by a crop dusting plane. In another, he escapes through the carved stone faces of Mount Rushmore, on the run. The mood is light and playful, and the plot is a series of chases and double crosses, made with great style.",
+                     "It was a big success, and it is considered one of the best of Hitchcock\u0027s films. The music is by Bernard Herrmann, with a pounding opening, and the titles are by Saul Bass. It helped to set the pattern for the spy thriller, and has influenced films such as the James Bond series, which began a few years later."
+                 ],
+        "start":  "Watch the crop duster scene, which is about nine minutes long, and notice how little music is used.",
+        "together":  "Talk about how Hitchcock builds suspense in an empty field in broad daylight.",
+        "ask":  "What would you do if everyone around you was sure you were someone else?"
+    },
+    {
+        "id":  "ent-pick-560",
+        "theme":  "e2",
+        "title":  "The Red Balloon",
+        "hook":  "A small boy in Paris befriends a red balloon that follows him everywhere, in a short film with almost no words.",
+        "medium":  "Short film · France · 1956",
+        "body":  [
+                     "The Red Balloon, in French Le Ballon rouge, is a short film of about thirty four minutes, written and directed by Albert Lamorisse. It is set in the hilly streets of the Menilmontant district of Paris, in the 1950s. A boy named Pascal, played by Lamorisse\u0027s own son, finds a large red balloon tied to a lamp post, and takes it with him. The balloon follows him like a pet, through the streets, to school and on the bus.",
+                     "Almost no dialogue is spoken, and the story is told through images. Other children try to take the balloon, and the adults do not understand it. The streets are grey and rainy, and the balloon is a spot of brilliant colour. The film ends with a moment of fantasy, which is best seen without being told.",
+                     "The film won the Palme d\u0027Or for short films at the Cannes Film Festival in 1956, and the Academy Award for Best Original Screenplay in 1957, the only short film to have done so. It has been shown to children and adults across the world, and its charm has not faded. Pascal\u0027s balloon has also become a symbol of the old district, which has changed greatly since."
+                 ],
+        "start":  "Watch the whole film, which takes about half an hour, with no distractions.",
+        "together":  "After watching, each say what the balloon meant to you, and compare.",
+        "ask":  "Why does a story without words sometimes say more than one with many?"
+    },
+    {
+        "id":  "ent-pick-561",
+        "theme":  "e4",
+        "title":  "Court",
+        "hook":  "A folk singer in Mumbai is arrested on a charge of inciting a sewer worker to suicide, and the trial reveals how the system works.",
+        "medium":  "Film · India · 2014",
+        "body":  [
+                     "Court is a Marathi language film, directed by Chaitanya Tamhane, in his first feature. It tells of Narayan Kamble, an elderly folk singer and activist, who is arrested on a charge that one of his songs inspired a sewer worker to kill himself. The case is heard in a Mumbai lower court, and the film follows the people involved: the defence lawyer, the prosecutor, the judge and the singer himself, in the course and outside the courtroom.",
+                     "The film is a slow, quiet portrait of a legal system, with long, still takes and little music. It moves between the courtroom, where the language of the law is often old fashioned, and the homes of the lawyers and the judge, where the personal lives reveal their own biases. It is often funny, and it is also a gentle critique of how justice is done.",
+                     "Court won the Best Film award in the Orizzonti section of the Venice Film Festival in 2014, and the National Film Award in India for Best Feature Film. It was India\u0027s entry for the Academy Award for Best Foreign Language Film in 2016. It is a good film to see for those who like watching how institutions work, and how ordinary people live within them."
+                 ],
+        "start":  "Watch the first courtroom scenes, and notice how the camera stays still.",
+        "together":  "Talk about which characters you felt you understood best, and what you think of the verdict.",
+        "ask":  "How much of a trial is about the facts, and how much about the people running it?"
+    },
+    {
+        "id":  "ent-pick-562",
+        "theme":  "e5",
+        "title":  "Wajib",
+        "hook":  "A father and his son drive around Nazareth for a day, delivering wedding invitations by hand, and talk about everything they usually avoid.",
+        "medium":  "Film · Palestine · 2017",
+        "body":  [
+                     "Wajib, which means duty in Arabic, is a film directed by Annemarie Jacir. It is set in Nazareth, in northern Israel, where in local tradition the father of a bride must invite each guest to a wedding in person, by hand. Abu Shadi, a retired teacher played by Mohammad Bakri, is preparing for the wedding of his daughter. His son, Shadi, played by Saleh Bakri, has come home from Italy, where he works as an architect, to help.",
+                     "The two spend a day in a small car, going from house to house, from one cup of coffee to the next. They meet relatives, friends and neighbours, and in the car, they argue. Shadi is critical of the choices made by his father and of the situation of Palestinians in the country, while Abu Shadi has made his peace with a life of compromise, and has secrets of his own.",
+                     "Mohammad and Saleh Bakri are father and son in real life, which gives the scenes in the car a special tension. The film has humour, warmth and some sadness, and shows everyday life in a place that is usually seen on the news. It won several prizes, including at the Dubai International Film Festival, and was Palestine\u0027s entry for the Academy Awards."
+                 ],
+        "start":  "Watch the first twenty minutes, in which the father and son start their round of visits.",
+        "together":  "Talk about a time when a family duty took more time and patience than you expected.",
+        "ask":  "How do two generations in the same family end up seeing the same place so differently?"
+    },
+    {
+        "id":  "ent-pick-563",
+        "theme":  "e6",
+        "title":  "The Second Mother",
+        "hook":  "A live in housekeeper in Sao Paulo, who has raised the family\u0027s son, finds the rules of the house disturbed when her daughter arrives.",
+        "medium":  "Film · Brazil · 2015",
+        "body":  [
+                     "The Second Mother, in Portuguese Que Horas Ela Volta, which means What Time Will She Be Back, is a Brazilian film written and directed by Anna Muylaert. It centres on Val, played by Regina Case, who has worked for years as a live in housekeeper and nanny for a wealthy family in Sao Paulo, and who has raised their son, Fabinho, more or less as her own. Meanwhile, her own daughter, Jessica, grew up far away in the northeast.",
+                     "When Jessica, who is a clever, confident young woman, comes to Sao Paulo to take a university entrance exam, she stays at the house. She does not accept the unwritten rules that Val has followed for years, such as not sitting at the family table, not swimming in the pool, and not using the same ice cream. Her behaviour exposes the divisions that the family had taken for granted.",
+                     "The film is a comedy and a drama, and its gentle humour does not hide its social critique. It premiered at the Sundance Film Festival in 2015, where the two lead actresses received a special jury award, and it was Brazil\u0027s submission for the Academy Awards. It has been widely praised for its warmth and for the performance of Case."
+                 ],
+        "start":  "Watch the scene in which Jessica first sits at the table, and notice the reactions.",
+        "together":  "Talk about the unspoken rules that exist in a household, and who they serve.",
+        "ask":  "Which rules do we follow only because no one has ever said they should be broken?"
+    },
+    {
+        "id":  "ent-pick-564",
+        "theme":  "e7",
+        "title":  "Rafiki",
+        "hook":  "Two young women in Nairobi, whose fathers are political rivals, fall in love in a country where it is a crime, and in a film that was banned there.",
+        "medium":  "Film · Kenya · 2018",
+        "body":  [
+                     "Rafiki, which means friend in Swahili, is a Kenyan film directed by Wanuri Kahiu, based on a short story by the Ugandan writer Monica Arac de Nyeko. It is set in a lively neighbourhood of Nairobi. Kena, who works at her father\u0027s shop and wants to be a nurse, and Ziki, a free spirited young woman who dyes her hair, meet and become friends and then something more, while their fathers compete against each other in a local election.",
+                     "The film is colourful and warm, with a bright palette and music, and it shows a side of Nairobi that is rarely on screen. But the relationship of the young women is not safe. Homosexual acts are illegal in Kenya, and the community is hostile. The characters must decide whether to hide or to be honest about who they are.",
+                     "Rafiki was the first Kenyan film to be shown at the Cannes Film Festival, in the Un Certain Regard section in 2018. The Kenya Film Classification Board banned it, saying that it promoted homosexuality. The director challenged the ban in court, and a judge allowed it to be shown for seven days, to qualify for an Oscar consideration, and the screenings were sold out. It is a story about love and courage, and about the freedom to tell it."
+                 ],
+        "start":  "Watch the opening scenes in the neighbourhood, and notice the colours and the music.",
+        "together":  "Talk about how a film can matter more because it was banned.",
+        "ask":  "What does a country lose when it decides which stories may be told?"
+    },
+    {
+        "id":  "ent-pick-565",
+        "theme":  "e8",
+        "title":  "Cyclo",
+        "hook":  "A young cyclo driver in Ho Chi Minh City is drawn into a gang, in a beautiful and violent film that won the top prize at Venice.",
+        "medium":  "Film · Vietnam/France · 1995",
+        "body":  [
+                     "Cyclo, in Vietnamese Xich Lo, is a film directed by Tran Anh Hung, who was born in Vietnam and raised in France. It was shot in Ho Chi Minh City, which was then known in the West as Saigon, and it follows a young man, referred to as the Cyclo, who makes his living by pedalling a three wheeled taxi. When his cyclo is stolen, he is forced to work for a crime boss, who is a woman called the Madam, and he is drawn into a world of petty crime.",
+                     "His sister works as a prostitute, and the Poet, a gang member played by Tony Leung, is both a killer and a lover of a woman who is part of the gang\u0027s world. The film is bold in its style, with strong colours, long takes and scenes of violence and tenderness. It paints the city as a place of both beauty and corruption.",
+                     "Cyclo won the Golden Lion at the Venice Film Festival in 1995. It was reportedly not shown in Vietnam, where the authorities were uneasy about its portrait of the country. It is a film for viewers who like a rich visual style, and it is a good example of how a filmmaker from the diaspora can look at a homeland. Tran has since made other well known films, such as The Scent of Green Papaya and Norwegian Wood."
+                 ],
+        "start":  "Watch the opening scenes of the street and the stolen cyclo, and notice how the city looks.",
+        "together":  "Talk about what it is like to see a city that you know only from the news.",
+        "ask":  "How does a person remain decent when the system around them rewards cruelty?"
+    },
+    {
+        "id":  "ent-pick-566",
+        "theme":  "e9",
+        "title":  "Only Fools and Horses",
+        "hook":  "Two brothers from a council flat in London try to get rich with dodgy market stalls, and for more than twenty years, they nearly succeeded.",
+        "medium":  "TV series · UK · 1981",
+        "body":  [
+                     "Only Fools and Horses is a British sitcom created by John Sullivan, and broadcast by the BBC from 1981 to 2003. It follows the Trotter family of Peckham, in south east London. Derek, or Del Boy, played by David Jason, is a market trader in his early thirties who is always on the lookout for a deal, and dresses like a successful businessman. He lives in a high rise flat with his younger brother Rodney, played by Nicholas Lyndhurst, and their old Grandad, later replaced by Uncle Albert.",
+                     "Their business is a three wheeled van, with a sign that says that they are New York, Paris, Peckham. Del dreams of becoming a millionaire, and has a slogan that this time next year, we\u0027ll be millionaires. His schemes usually collapse in disaster, and Rodney, who is more cautious, despairs. The humour comes from the characters and from slapstick, such as the famous scene in which Del falls through a bar.",
+                     "The show started slowly, but it grew into one of Britain\u0027s best loved comedies. The Christmas special of 1996, in which the brothers do become millionaires, was seen by about twenty four million viewers, which is among the highest audiences in British television history. Sullivan said that the heart of the show was the love between the brothers. It is a reminder that a comedy about money can also be a story about family."
+                 ],
+        "start":  "Watch an early episode, such as Big Brother, and then the Christmas special, Time on Our Hands.",
+        "together":  "Come up with your own get rich quick scheme, and then explain why it would fail.",
+        "ask":  "What makes us cheer for people whose plans never work?"
+    },
+    {
+        "id":  "ent-pick-567",
+        "theme":  "e10",
+        "title":  "Spy x Family",
+        "hook":  "A spy, an assassin and a girl who can read minds pretend to be a family, and each hides their secret from the others.",
+        "medium":  "Anime · Japan · 2022",
+        "body":  [
+                     "Spy x Family is an anime series based on the manga by Tatsuya Endo, which began in 2019. It is set in a fictional country that resembles Cold War Europe. Twilight, a master spy, is given a mission to approach an important politician. To do so, he needs a family, because the politician\u0027s children attend an elite school. He takes the name Loid Forger, adopts a young girl called Anya, and arranges to marry a woman called Yor.",
+                     "What he does not know is that Anya is a telepath, who can read minds, and that Yor is a professional assassin, who is looking for a cover for herself. Each member of the household has a secret, and each thinks that the others are what they say they are. Anya, the only one who knows everything, is delighted by it, and tries to keep the show going.",
+                     "The series is a comedy and an action story, with a warm centre about people who are learning what it means to be a family. It was a worldwide success, with Anya\u0027s expression and her love for peanuts becoming popular on the internet. The animation is by Wit Studio and CloverWorks, and it has been praised for its style. It is an easy series to watch together."
+                 ],
+        "start":  "Watch the first two episodes, which set up the family.",
+        "together":  "Choose a secret skill that you each would hide, and see if the other can guess it.",
+        "ask":  "Can a family built by chance and for the wrong reasons become real?"
+    },
+    {
+        "id":  "ent-pick-568",
+        "theme":  "e11",
+        "title":  "The Red Turtle",
+        "hook":  "A man washed up on a desert island tries to build a raft to escape, and a huge red turtle keeps breaking it, in a film without a single word of dialogue.",
+        "medium":  "Animated film · France/Japan · 2016",
+        "body":  [
+                     "The Red Turtle is an animated film directed by the Dutch British animator Michael Dudok de Wit, in his first feature, and produced with Studio Ghibli of Japan. It has no dialogue. It begins with a storm, in which a man is thrown ashore on a deserted island with bamboo forest, crabs and a beach. He builds a raft three times, and each time something beneath the water pushes it apart, until he discovers a giant red turtle.",
+                     "What follows is a story of loneliness, love and the passing of time, which spans a whole life. It is a fable, told with delicate drawings and soft colours, and with a haunting score by Laurent Perez del Mar. The island is a world of its own, and its crabs, birds and sea give it a feeling of life. The film is quiet and does not explain itself.",
+                     "It won the Special Prize in the Un Certain Regard section of the Cannes Film Festival in 2016, and was nominated for the Academy Award for Best Animated Feature. Dudok de Wit had won an Oscar earlier for a short film, Father and Daughter. The Red Turtle is a good choice for an evening when you wish to give your full attention to something calm and beautiful."
+                 ],
+        "start":  "Watch the first twenty minutes, and notice how the story is told through action and sound.",
+        "together":  "Afterwards, tell each other what you think the turtle stood for.",
+        "ask":  "What does it mean to share a life with someone from a very different world?"
+    },
+    {
+        "id":  "ent-pick-569",
+        "theme":  "e12",
+        "title":  "Firewatch",
+        "hook":  "A fire lookout in a Wyoming forest in 1989 talks over a walkie talkie with his supervisor, and the two of them find themselves in a mystery.",
+        "medium":  "Video game · USA · 2016",
+        "body":  [
+                     "Firewatch is a first person adventure game made by the studio Campo Santo, and released in 2016. It is set in the summer of 1989, in the Shoshone National Forest in Wyoming. You play Henry, a man in his forties who takes a job as a fire lookout, watching for smoke from a tower in the mountains, in order to get away from a painful situation at home. His only contact is Delilah, his supervisor, who speaks to him through a handheld radio from another tower.",
+                     "The game is mostly about walking and talking. You explore the forest and choose how to answer Delilah, and your choices shape the way that the relationship between the two develops. Over the weeks, strange things happen, such as a break in, a fire and signs that someone is watching them. But the real centre of the story is the connection of the two voices, and what they reveal about themselves.",
+                     "The graphics have a painted, sunset look, by the artist Olly Moss, and the voice acting, by Rich Sommer and Cissy Jones, is much admired. It does not take long to complete, about five hours, and it is a good game to play together, with one of you at the controls and the other making the decisions. The ending divided players, but few forgot the setting."
+                 ],
+        "start":  "Play the opening section, which is a text based introduction, and then the first day at the tower.",
+        "together":  "Take turns choosing what Henry says to Delilah, and see how the conversation changes.",
+        "ask":  "How much can a voice on a radio tell you about a person?"
+    },
+    {
+        "id":  "ent-pick-570",
+        "theme":  "e13",
+        "title":  "Pikmin",
+        "hook":  "A stranded astronaut leads a crowd of tiny, plant like creatures to rebuild his ship before his air supply runs out.",
+        "medium":  "Video game · Japan · 2001",
+        "body":  [
+                     "Pikmin is a strategy game by Shigeru Miyamoto and Nintendo, released in 2001 for the GameCube. It is said that Miyamoto had the idea when he was looking at the ants in his garden. You play Captain Olimar, a tiny space traveller whose ship crashes on an unknown planet, and has scattered thirty pieces across the landscape. He has thirty days of life support to find them. Fortunately, he meets small creatures, called Pikmin, who follow him and can carry objects, fight enemies and build bridges.",
+                     "There are red, yellow and blue Pikmin, each with different skills. You throw them at tasks and enemies, and you must decide how to use them, as they multiply by feeding on pellets and flowers. If you lose them to danger, or leave them out at night, they are eaten by predators. The game has a charming, small scale look, since the world, which is our own Earth seen at a very small size, is full of familiar objects, such as bottle caps and coins.",
+                     "The game was a hit for Nintendo, and spawned several sequels. It combines planning, action and a gentle humour, and the Pikmin themselves have become popular for their cheerful look. It is a good game to play in short sessions, and it teaches how to manage a team of small helpers."
+                 ],
+        "start":  "Play the first few days, and see how many parts of the ship you can recover.",
+        "together":  "Name your first Pikmin, and discuss your plan for each day.",
+        "ask":  "What would you notice about the world if you were as small as an ant?"
+    },
+    {
+        "id":  "ent-pick-571",
+        "theme":  "e15",
+        "title":  "Wide Sargasso Sea",
+        "hook":  "The story of the first Mrs Rochester in Jane Eyre, the woman locked in the attic, told from her own side, and set in the Caribbean.",
+        "medium":  "Novel · UK/Dominica · 1966",
+        "body":  [
+                     "Wide Sargasso Sea is a novel by Jean Rhys, who was born in Dominica in the Caribbean in 1890, and who lived much of her life in Britain and France. It was published in 1966, when she was in her seventies, after many years in which she had been forgotten. The book is a prequel to Charlotte Bronte\u0027s Jane Eyre, and imagines the life of the woman who appears in that book as Bertha Mason, the mad wife in the attic.",
+                     "In Rhys\u0027s version, her name is Antoinette Cosway, and she is a young woman born into a family of white Creoles in Jamaica, in the 1830s, a time just after the abolition of slavery, when the family is in decline. She is married to an unnamed English gentleman, who is not named, but who we know will become Mr Rochester. The marriage turns to disaster, as he is troubled by the land and by doubts, and she is gradually undone.",
+                     "The book is short, poetic and told in several voices. It is a response to the way that colonial and women\u0027s lives were treated in English fiction, and it gives a voice to a person who had none. It won the WH Smith Literary Award in 1967, and it has become a classic of postcolonial writing. It is best read after Jane Eyre, but also stands on its own."
+                 ],
+        "start":  "Read the first part, which describes the girl\u0027s childhood, and notice the atmosphere of the island.",
+        "together":  "Talk about how a different narrator changes your view of a story you thought you knew.",
+        "ask":  "Whose story is missing from the books that you love?"
     }
 ]
