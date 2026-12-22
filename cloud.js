@@ -44,6 +44,8 @@
     if (m.indexOf('nogroup') >= 0 || m.indexOf('notmember') >= 0) return 'g.err.nogroup';
     if (m.indexOf('toobig') >= 0) return 'g.err.big';
     if (m.indexOf('slow') >= 0) return 'chat.err.slow';
+    if (m.indexOf('nocode') >= 0) return 'rec.err.no';
+    if (m.indexOf('samedevice') >= 0) return 'rec.err.same';
     return 'g.err.generic';
   }
 
@@ -79,6 +81,8 @@
     sendMessage: (code, body) => rpc('send_message', { p_code: code, p_body: body }),
     messages: code => rpc('get_messages', { p_code: code }),
     deleteMessage: (code, id) => rpc('delete_message', { p_code: code, p_id: id }),
+    makeRecovery: () => rpc('make_recovery'),
+    recover: code => rpc('recover', { p_code: code }),
     syncScores,
     streakOf
   };

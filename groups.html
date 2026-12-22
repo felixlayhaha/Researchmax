@@ -59,6 +59,13 @@
       <input type="text" id="jNick" maxlength="20" autocomplete="off">
       <button class="btn" id="jGo" data-i18n="g.join">Join</button>
     </div>
+    <div class="card">
+      <h2 data-i18n="rec.h">New phone or cleared browser?</h2>
+      <button class="btn ghost" id="rMake" data-i18n="rec.make">Make a recovery code</button>
+      <p id="rShow" style="line-height:1.5"></p>
+      <input type="text" class="code" id="rCode" maxlength="10" autocomplete="off" data-i18n-ph="rec.ph">
+      <button class="btn" id="rGo" data-i18n="rec.use">Recover my groups</button>
+    </div>
     <div id="msg"></div>
   </div>
   <input type="file" id="wfile" accept="image/*" hidden>
@@ -139,6 +146,14 @@ $('jGo').onclick = async () => {
   try { await C.joinGroup(code, nick); keepNick(nick); location.href = 'group.html?g=' + encodeURIComponent(code); return; }
   catch (e) { fail(e); }
   $('jGo').disabled = false;
+};
+
+$('rMake').onclick = async () => {
+  try { const c = await C.makeRecovery(); $('rShow').textContent = I.t('rec.show', { c }); say(''); } catch (e) { fail(e); }
+};
+$('rGo').onclick = async () => {
+  const c = $('rCode').value.trim().toUpperCase(); if (!c) return;
+  try { await C.recover(c); say(I.t('rec.ok')); $('rCode').value = ''; await refresh(); } catch (e) { fail(e); }
 };
 
 $('cNick').value = $('jNick').value = savedNick();
