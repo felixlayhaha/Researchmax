@@ -43951,16 +43951,16 @@
         "section":  "knowledge",
         "genre":  "Society, Food, Health \u0026 Sport",
         "difficulty":  1,
-        "question":  "In which year was the first Tour de France held?",
+        "question":  "In which year did the Great Smog fall on London?",
         "options":  [
-                        "1903",
-                        "1919",
-                        "1936",
-                        "1950"
+                        "1952",
+                        "1912",
+                        "1972",
+                        "1932"
                     ],
         "answer":  0,
-        "explanation":  "It was created to sell a newspaper.",
-        "source":  "https://www.britannica.com/sports/Tour-de-France",
+        "explanation":  "It lasted five days in December.",
+        "source":  "https://www.metoffice.gov.uk/weather/learn-about/past-uk-weather-events/great-smog",
         "type":  "evergreen",
         "checked":  true,
         "batch":  49
