@@ -38036,5 +38036,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  42
+    },
+    {
+        "id":  "k43-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "From which region did Spartacus come, according to ancient writers?",
+        "options":  [
+                        "Thrace",
+                        "Gaul",
+                        "Egypt",
+                        "Sicily"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies to the north of Greece.",
+        "source":  "https://www.worldhistory.org/Spartacus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Roman general finally defeated the army of Spartacus?",
+        "options":  [
+                        "Marcus Licinius Crassus",
+                        "Julius Caesar",
+                        "Marcus Antonius",
+                        "Scipio Africanus"
+                    ],
+        "answer":  0,
+        "explanation":  "He was one of the richest men in Rome.",
+        "source":  "https://www.worldhistory.org/Spartacus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which city did the Defenestration of 1618 take place?",
+        "options":  [
+                        "Prague",
+                        "Vienna",
+                        "Berlin",
+                        "Warsaw"
+                    ],
+        "answer":  0,
+        "explanation":  "Officials were thrown from a window of Prague Castle.",
+        "source":  "https://www.britannica.com/event/Defenestration-of-Prague",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which war began after the Defenestration of Prague?",
+        "options":  [
+                        "The Thirty Years\u0027 War",
+                        "The Hundred Years\u0027 War",
+                        "The War of the Roses",
+                        "The Seven Years\u0027 War"
+                    ],
+        "answer":  0,
+        "explanation":  "It ended in 1648 with the Peace of Westphalia.",
+        "source":  "https://www.britannica.com/event/Defenestration-of-Prague",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which country did the Zimmermann Telegram suggest as an ally for Germany?",
+        "options":  [
+                        "Mexico",
+                        "Brazil",
+                        "Spain",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "The telegram was sent in January 1917.",
+        "source":  "https://www.archives.gov/education/lessons/zimmermann",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which British department decoded the Zimmermann Telegram?",
+        "options":  [
+                        "Room 40",
+                        "MI6",
+                        "Bletchley Park",
+                        "Scotland Yard"
+                    ],
+        "answer":  0,
+        "explanation":  "It was part of the Admiralty.",
+        "source":  "https://www.archives.gov/education/lessons/zimmermann",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which tree is the best known plant of Socotra?",
+        "options":  [
+                        "The dragon\u0027s blood tree",
+                        "The baobab",
+                        "The olive",
+                        "The cedar"
+                    ],
+        "answer":  0,
+        "explanation":  "It has an umbrella shaped crown.",
+        "source":  "https://whc.unesco.org/en/list/1263",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In which ocean is Socotra?",
+        "options":  [
+                        "The Indian Ocean",
+                        "The Atlantic",
+                        "The Pacific",
+                        "The Arctic"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies off the Horn of Africa.",
+        "source":  "https://whc.unesco.org/en/list/1263",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "About how far does the Moon move away from Earth each year?",
+        "options":  [
+                        "About 3.8 centimetres",
+                        "About 3.8 metres",
+                        "About 3.8 kilometres",
+                        "About 3.8 millimetres"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about as fast as fingernails grow.",
+        "source":  "https://science.nasa.gov/moon/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What did Apollo astronauts leave on the Moon to measure its distance with lasers?",
+        "options":  [
+                        "Retroreflector mirrors",
+                        "Radio towers",
+                        "Flags with sensors",
+                        "Seismometers"
+                    ],
+        "answer":  0,
+        "explanation":  "They reflect laser light straight back.",
+        "source":  "https://science.nasa.gov/moon/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What kind of chemical compounds in onions are behind the sting?",
+        "options":  [
+                        "Sulfur compounds",
+                        "Chlorine compounds",
+                        "Sugars",
+                        "Vitamins"
+                    ],
+        "answer":  0,
+        "explanation":  "They are released when cells are cut.",
+        "source":  "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "In which journal was the 2002 discovery of the onion enzyme published?",
+        "options":  [
+                        "Nature",
+                        "The Lancet",
+                        "Cell",
+                        "Science Fiction Quarterly"
+                    ],
+        "answer":  0,
+        "explanation":  "The enzyme is called lachrymatory factor synthase.",
+        "source":  "https://pubmed.ncbi.nlm.nih.gov/12384686/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What do zebra stripes seem to protect against, according to recent research?",
+        "options":  [
+                        "Biting flies",
+                        "Lions",
+                        "Heat",
+                        "Rain"
+                    ],
+        "answer":  0,
+        "explanation":  "Flies land less often on striped animals.",
+        "source":  "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which biologist led the 2019 experiment with striped coats on horses?",
+        "options":  [
+                        "Tim Caro",
+                        "Jane Goodall",
+                        "David Attenborough",
+                        "Richard Dawkins"
+                    ],
+        "answer":  0,
+        "explanation":  "He works at the University of California, Davis.",
+        "source":  "https://www.ucdavis.edu/news/how-zebra-stripes-disrupt-flies-flight-patterns",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Who wrote the 1967 paper How Long Is the Coast of Britain?",
+        "options":  [
+                        "Benoit Mandelbrot",
+                        "Leonhard Euler",
+                        "Alan Turing",
+                        "Carl Gauss"
+                    ],
+        "answer":  0,
+        "explanation":  "He later coined the word fractal.",
+        "source":  "https://en.wikipedia.org/wiki/Coastline_paradox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What happens to the measured length of a coastline as the ruler gets smaller?",
+        "options":  [
+                        "It gets longer",
+                        "It stays the same",
+                        "It gets shorter",
+                        "It becomes zero"
+                    ],
+        "answer":  0,
+        "explanation":  "You follow more of the small wiggles.",
+        "source":  "https://en.wikipedia.org/wiki/Coastline_paradox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which company produced the first commercial lithium-ion battery in 1991?",
+        "options":  [
+                        "Sony",
+                        "Apple",
+                        "Samsung",
+                        "Tesla"
+                    ],
+        "answer":  0,
+        "explanation":  "The prototype was made by Akira Yoshino.",
+        "source":  "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "In which year was the Nobel Prize in Chemistry awarded for the lithium-ion battery?",
+        "options":  [
+                        "2019",
+                        "1991",
+                        "2005",
+                        "2023"
+                    ],
+        "answer":  0,
+        "explanation":  "John Goodenough was 97 years old.",
+        "source":  "https://www.nobelprize.org/prizes/chemistry/2019/press-release/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which magazine created the Big Mac Index?",
+        "options":  [
+                        "The Economist",
+                        "Time",
+                        "Forbes",
+                        "Vogue"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in 1986.",
+        "source":  "https://www.economist.com/big-mac-index",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which economic idea does the Big Mac Index illustrate?",
+        "options":  [
+                        "Purchasing power parity",
+                        "Supply and demand",
+                        "Comparative advantage",
+                        "Inflation targeting"
+                    ],
+        "answer":  0,
+        "explanation":  "The theory says identical goods should cost the same everywhere.",
+        "source":  "https://www.economist.com/big-mac-index",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-021",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "In which city was Handel\u0027s Messiah first performed in 1742?",
+        "options":  [
+                        "Dublin",
+                        "London",
+                        "Berlin",
+                        "Vienna"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a benefit concert for charities.",
+        "source":  "https://www.britannica.com/topic/Messiah-oratorio-by-Handel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Who wrote the text of Messiah?",
+        "options":  [
+                        "Charles Jennens",
+                        "John Milton",
+                        "Henry Purcell",
+                        "William Shakespeare"
+                    ],
+        "answer":  0,
+        "explanation":  "He arranged it from passages of the Bible.",
+        "source":  "https://www.britannica.com/topic/Messiah-oratorio-by-Handel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-023",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Who is traditionally said to have written the Ramayana?",
+        "options":  [
+                        "Valmiki",
+                        "Vyasa",
+                        "Kalidasa",
+                        "Tulsidas"
+                    ],
+        "answer":  0,
+        "explanation":  "He is called the first poet.",
+        "source":  "https://www.britannica.com/topic/Ramayana",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "k43-024",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Who kidnaps Sita in the Ramayana?",
+        "options":  [
+                        "Ravana",
+                        "Hanuman",
+                        "Bharata",
+                        "Lakshmana"
+                    ],
+        "answer":  0,
+        "explanation":  "He is the ten headed king of Lanka.",
+        "source":  "https://www.britannica.com/topic/Ramayana",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays the news anchor Howard Beale in Network?",
+        "options":  [
+                        "Peter Finch",
+                        "William Holden",
+                        "Robert Duvall",
+                        "Jack Lemmon"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Oscar after his death.",
+        "source":  "https://en.wikipedia.org/wiki/Network_(1976_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Network?",
+        "options":  [
+                        "Sidney Lumet",
+                        "Martin Scorsese",
+                        "Francis Ford Coppola",
+                        "Stanley Kubrick"
+                    ],
+        "answer":  0,
+        "explanation":  "Paddy Chayefsky wrote the screenplay.",
+        "source":  "https://en.wikipedia.org/wiki/Network_(1976_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Amarcord?",
+        "options":  [
+                        "Federico Fellini",
+                        "Luchino Visconti",
+                        "Roberto Rossellini",
+                        "Vittorio De Sica"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on his childhood memories of Rimini.",
+        "source":  "https://en.wikipedia.org/wiki/Amarcord",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "What does the title Amarcord mean in the local dialect?",
+        "options":  [
+                        "I remember",
+                        "I love",
+                        "I dream",
+                        "I return"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a phrase from the Romagna region.",
+        "source":  "https://en.wikipedia.org/wiki/Amarcord",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed A City of Sadness?",
+        "options":  [
+                        "Hou Hsiao-hsien",
+                        "Wong Kar-wai",
+                        "Ang Lee",
+                        "Edward Yang"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a leading Taiwanese director.",
+        "source":  "https://en.wikipedia.org/wiki/A_City_of_Sadness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which prize did A City of Sadness win at Venice in 1989?",
+        "options":  [
+                        "The Golden Lion",
+                        "The Silver Bear",
+                        "The Palme d\u0027Or",
+                        "The Golden Bear"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first Taiwanese film to win it.",
+        "source":  "https://en.wikipedia.org/wiki/A_City_of_Sadness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-007",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "In which country is the film The Cow (1969) made?",
+        "options":  [
+                        "Iran",
+                        "Egypt",
+                        "Turkey",
+                        "Lebanon"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often called the start of the Iranian New Wave.",
+        "source":  "https://en.wikipedia.org/wiki/The_Cow_(1969_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-008",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed The Cow?",
+        "options":  [
+                        "Dariush Mehrjui",
+                        "Abbas Kiarostami",
+                        "Asghar Farhadi",
+                        "Jafar Panahi"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on stories by Gholam-Hossein Saedi.",
+        "source":  "https://en.wikipedia.org/wiki/The_Cow_(1969_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-009",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which city is Strawberry and Chocolate set?",
+        "options":  [
+                        "Havana",
+                        "Buenos Aires",
+                        "Mexico City",
+                        "Madrid"
+                    ],
+        "answer":  0,
+        "explanation":  "The film is Cuban.",
+        "source":  "https://en.wikipedia.org/wiki/Strawberry_and_Chocolate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-010",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What was Strawberry and Chocolate nominated for in the Academy Awards?",
+        "options":  [
+                        "Best Foreign Language Film",
+                        "Best Picture",
+                        "Best Director",
+                        "Best Original Score"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a rare Cuban film seen widely abroad.",
+        "source":  "https://en.wikipedia.org/wiki/Strawberry_and_Chocolate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-011",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "Who directed Manila in the Claws of Light?",
+        "options":  [
+                        "Lino Brocka",
+                        "Kidlat Tahimik",
+                        "Brillante Mendoza",
+                        "Yasmin Ahmad"
+                    ],
+        "answer":  0,
+        "explanation":  "He was one of the Philippines\u0027 most important directors.",
+        "source":  "https://en.wikipedia.org/wiki/Manila_in_the_Claws_of_Light",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-012",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "Who is the hero Julio searching for in the film?",
+        "options":  [
+                        "Ligaya",
+                        "Maria",
+                        "Corazon",
+                        "Imelda"
+                    ],
+        "answer":  0,
+        "explanation":  "She left their village for the city.",
+        "source":  "https://en.wikipedia.org/wiki/Manila_in_the_Claws_of_Light",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-013",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Who created The Sims?",
+        "options":  [
+                        "Will Wright",
+                        "Sid Meier",
+                        "Peter Molyneux",
+                        "Hideo Kojima"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made SimCity.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sims",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-014",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "What is the made up language of the Sims called?",
+        "options":  [
+                        "Simlish",
+                        "Sim-speak",
+                        "Gibberish",
+                        "Maxis"
+                    ],
+        "answer":  0,
+        "explanation":  "It is not meant to be understood.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sims",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-015",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Who voices the narrator in The Stanley Parable?",
+        "options":  [
+                        "Kevan Brighting",
+                        "Stephen Fry",
+                        "Jim Dale",
+                        "Morgan Freeman"
+                    ],
+        "answer":  0,
+        "explanation":  "He tells you what Stanley is going to do.",
+        "source":  "https://en.wikipedia.org/wiki/The_Stanley_Parable",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-016",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is Stanley\u0027s job in the game?",
+        "options":  [
+                        "An office worker who presses buttons",
+                        "A security guard",
+                        "A pilot",
+                        "A teacher"
+                    ],
+        "answer":  0,
+        "explanation":  "One day the instructions stop.",
+        "source":  "https://en.wikipedia.org/wiki/The_Stanley_Parable",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Mrs Dalloway?",
+        "options":  [
+                        "Virginia Woolf",
+                        "Jane Austen",
+                        "George Eliot",
+                        "Charlotte Bronte"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1925.",
+        "source":  "https://en.wikipedia.org/wiki/Mrs_Dalloway",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does Clarissa Dalloway set out to buy at the start?",
+        "options":  [
+                        "Flowers",
+                        "A dress",
+                        "A book",
+                        "Bread"
+                    ],
+        "answer":  0,
+        "explanation":  "She is preparing for a party that evening.",
+        "source":  "https://en.wikipedia.org/wiki/Mrs_Dalloway",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-019",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "What is the name of the Monkey King in Journey to the West?",
+        "options":  [
+                        "Sun Wukong",
+                        "Zhu Bajie",
+                        "Sha Wujing",
+                        "Tripitaka"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born from a stone.",
+        "source":  "https://www.britannica.com/topic/Xiyou-ji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-020",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which real monk inspired the journey in the novel?",
+        "options":  [
+                        "Xuanzang",
+                        "Bodhidharma",
+                        "Kukai",
+                        "Confucius"
+                    ],
+        "answer":  0,
+        "explanation":  "He travelled to India in the seventh century.",
+        "source":  "https://www.britannica.com/topic/Xiyou-ji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-021",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Which city is bombed in Barefoot Gen?",
+        "options":  [
+                        "Hiroshima",
+                        "Tokyo",
+                        "Kyoto",
+                        "Osaka"
+                    ],
+        "answer":  0,
+        "explanation":  "The author survived the bombing as a child.",
+        "source":  "https://en.wikipedia.org/wiki/Barefoot_Gen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-022",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Who created Barefoot Gen?",
+        "options":  [
+                        "Keiji Nakazawa",
+                        "Osamu Tezuka",
+                        "Shigeru Mizuki",
+                        "Fujiko Fujio"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is based on his own life.",
+        "source":  "https://en.wikipedia.org/wiki/Barefoot_Gen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-023",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which track on Time Out is in 5/4 time?",
+        "options":  [
+                        "Take Five",
+                        "Blue Rondo a la Turk",
+                        "Strange Meadowlark",
+                        "Kathy\u0027s Waltz"
+                    ],
+        "answer":  0,
+        "explanation":  "It became the first million selling jazz single.",
+        "source":  "https://en.wikipedia.org/wiki/Time_Out_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
+    },
+    {
+        "id":  "e43-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Who wrote Take Five?",
+        "options":  [
+                        "Paul Desmond",
+                        "Dave Brubeck",
+                        "Miles Davis",
+                        "John Coltrane"
+                    ],
+        "answer":  0,
+        "explanation":  "He played alto saxophone in the quartet.",
+        "source":  "https://en.wikipedia.org/wiki/Time_Out_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  43
     }
 ]

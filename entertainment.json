@@ -7483,5 +7483,185 @@
         "start":  "Read the plot summary, without the ending, or look for a performance in a theatre or a recording.",
         "together":  "Each of you make a guess about who the murderer is from the list of characters, and write it down before you watch.",
         "ask":  "Why do we enjoy a story where we know someone is guilty, but not who?"
+    },
+    {
+        "id":  "ent-pick-496",
+        "theme":  "e1",
+        "title":  "Network",
+        "hook":  "A television news anchor announces on air that he will kill himself, and the network realises that his rage is good for ratings.",
+        "medium":  "Film · USA · 1976",
+        "body":  [
+                     "Network is a satirical drama directed by Sidney Lumet, from a screenplay by Paddy Chayefsky. Peter Finch plays Howard Beale, a veteran news anchor who is about to be fired and who, on live television, says that he will shoot himself. Instead of being taken off the air, he becomes a sensation, as he starts to rail against the world, and encourages viewers to shout out of their windows that they are mad as hell.",
+                     "The film follows the executives who turn his anger into a hit show, played by Faye Dunaway and Robert Duvall, with William Holden as an old colleague who tries to hold on to his principles. It was made almost fifty years ago, and many viewers find that its picture of television news as entertainment looks sharper now than it did then.",
+                     "It won four Academy Awards, for Finch, Dunaway, Chayefsky and Beatrice Straight, who won Best Supporting Actress for a scene of only a few minutes. Finch died before the ceremony, and he was the first person to win an acting Oscar after his death."
+                 ],
+        "start":  "Watch the first scene, in which Beale gets the news that he is being let go, and the scene of his first outburst.",
+        "together":  "Afterwards, talk about which parts of the film seem like exaggeration and which seem like description.",
+        "ask":  "What happens to news when it has to compete for attention like any other show?"
+    },
+    {
+        "id":  "ent-pick-497",
+        "theme":  "e2",
+        "title":  "Amarcord",
+        "hook":  "A year in the life of a small Italian seaside town in the 1930s, remembered by a director with a taste for the absurd.",
+        "medium":  "Film · Italy · 1973",
+        "body":  [
+                     "Amarcord is a film by Federico Fellini, set in a town on the Adriatic coast, based on the director\u0027s memories of growing up in Rimini. The title comes from a phrase in the local dialect of Romagna, which means I remember. The story is a series of episodes through one year, seen largely through a teenage boy, Titta, and his lively family and neighbours.",
+                     "The film is full of scenes that are comic, strange and tender. A town gathers on the beach to watch a huge ocean liner pass in the night. An uncle climbs a tree and shouts that he wants a woman. A local beauty walks through the streets and every head turns. At the same time, the shadow of fascism lies over the town, with parades and speeches that are shown as both foolish and frightening.",
+                     "The music, by Nino Rota, is one of his most loved scores. The film was a success around the world, and it won the Academy Award for Best Foreign Language Film. Fellini himself said that he did not want the film to be a precise memory, but a way of showing how memory transforms the past."
+                 ],
+        "start":  "Watch the opening scene, with the burning of the winter bonfire, and notice how the film mixes humour and ritual.",
+        "together":  "Each tell a memory from childhood that may have grown a little in the telling.",
+        "ask":  "How much of a memory is true, and does it matter?"
+    },
+    {
+        "id":  "ent-pick-498",
+        "theme":  "e3",
+        "title":  "A City of Sadness",
+        "hook":  "A family in Taiwan lives through the end of Japanese rule and the beginning of a long period of fear, told in calm, still shots.",
+        "medium":  "Film · Taiwan · 1989",
+        "body":  [
+                     "A City of Sadness is a film by the Taiwanese director Hou Hsiao-hsien. It follows the Lin family, four brothers and their relatives, from 1945, when Japan\u0027s rule over Taiwan ended, to 1949, when the government of the Republic of China retreated to the island after losing the civil war on the mainland. The family runs a bar in a small town, and their lives are drawn into politics and crime.",
+                     "The film is one of the first to deal openly with the events of 1947, when a protest against the new government was met with violence, and thousands of people were killed. It was followed by decades of repression known as the White Terror, when talking about it was dangerous. The film came out in 1989, soon after martial law was lifted.",
+                     "Hou\u0027s style is distinctive. He uses long takes, with the camera mostly still and at a distance, so that scenes seem to unfold at their own pace. One of the main characters, the photographer Wen-ching, cannot speak and communicates by writing, which allows the film to show the language divisions of the time. It won the Golden Lion at the Venice Film Festival in 1989, and it was the first Taiwanese film to do so."
+                 ],
+        "start":  "Watch the family meal scenes early on, and notice how much the film shows without explaining.",
+        "together":  "Talk about how a film can tackle a painful subject that a country has kept silent about.",
+        "ask":  "Why is it often easier to see history through one family than through a summary?"
+    },
+    {
+        "id":  "ent-pick-499",
+        "theme":  "e5",
+        "title":  "The Cow",
+        "hook":  "A poor villager in Iran loves his cow more than anything, and when it dies, his friends decide to hide the truth from him.",
+        "medium":  "Film · Iran · 1969",
+        "body":  [
+                     "The Cow, in Persian Gav, is an Iranian film directed by Dariush Mehrjui and based on stories by Gholam-Hossein Saedi. It is set in a remote village, where a man named Mash Hassan owns the only cow in the settlement. He cares for it with great tenderness, and it is the pride of his life, so much so that the other villagers sometimes tease him about it.",
+                     "One day, when he is away, the cow dies. The villagers decide that he will not be able to bear the news, so they bury it in a well and tell him that it has run away. When he returns and learns what has happened, he begins to behave in a strange way, and the story moves toward tragedy.",
+                     "The film is often considered the beginning of the Iranian New Wave, a movement that brought realistic and poetic stories about ordinary people to the screen. It was made in black and white, with non professional faces and a strong sense of place. Mehrjui went on to have a long career, and the film remains a classic."
+                 ],
+        "start":  "Watch the first twenty minutes, in which the villager\u0027s love for the cow is established.",
+        "together":  "Discuss what the cow means to the man, and what the villagers are trying to do when they lie.",
+        "ask":  "When is it kind to hide the truth, and when is it cruel?"
+    },
+    {
+        "id":  "ent-pick-500",
+        "theme":  "e6",
+        "title":  "Strawberry and Chocolate",
+        "hook":  "A young communist and a gay artist meet in an ice cream parlour in Havana, and become friends in spite of everything that divides them.",
+        "medium":  "Film · Cuba · 1993",
+        "body":  [
+                     "Strawberry and Chocolate is a Cuban film directed by Tomas Gutierrez Alea and Juan Carlos Tabio, based on a short story by Senel Paz. In Havana in the 1970s, David, a young and idealistic student, meets Diego, an older artist and writer who is openly gay and critical of the government. David is told to keep an eye on him, but the two become friends, sharing books, food and conversation.",
+                     "The title comes from a scene in an ice cream shop, where Diego orders strawberry, and David chooses chocolate. It is a comedy with warmth, and also with a point to make. It looks at intolerance, at the pressure to conform, and at the question of whether a person can be loyal to a country and still disagree with it.",
+                     "It was a rare example of a Cuban film that was widely shown inside Cuba and critical of the situation there, and it was a success abroad. It was nominated for the Academy Award for Best Foreign Language Film. Gutierrez Alea, who was one of the best known directors in Latin America, was ill during the shooting, and Tabio helped to complete it."
+                 ],
+        "start":  "Watch the ice cream scene near the beginning, where the two men first meet.",
+        "together":  "Talk about a friend who is very different from you, and how you came to understand each other.",
+        "ask":  "Can you stay loyal to a place and still criticise it?"
+    },
+    {
+        "id":  "ent-pick-501",
+        "theme":  "e8",
+        "title":  "Manila in the Claws of Light",
+        "hook":  "A young fisherman comes to the capital to find the woman he loves, and finds a city that eats the poor.",
+        "medium":  "Film · Philippines · 1975",
+        "body":  [
+                     "Manila in the Claws of Light is a Filipino film directed by Lino Brocka, based on a novel by Edgardo Reyes. Julio, a young man from a fishing village, arrives in Manila to look for his girlfriend, Ligaya, who left the village after being promised a job and never returned. He takes work on a building site, where conditions are harsh, and he searches the city for her.",
+                     "As he looks, he gets to know the underside of the city, with its poor neighbourhoods, its labourers, and the people who prey on them. The film is a drama and a thriller, with a story of love at its centre. It is also a harsh look at inequality and exploitation in the years before the end of the Marcos regime.",
+                     "Brocka was one of the most important directors in Philippine cinema, and he often made films about the poor. This one is widely considered to be among the best Philippine films ever made. It was restored in recent years, with support from Martin Scorsese\u0027s film preservation project, and it has been shown to new audiences around the world."
+                 ],
+        "start":  "Watch the first half hour, in which Julio comes to the city, and see how the film shows the building site.",
+        "together":  "Compare it with another story about a person who leaves home for a big city, and see what they have in common.",
+        "ask":  "What does a city promise to people who come to it, and what does it often deliver?"
+    },
+    {
+        "id":  "ent-pick-502",
+        "theme":  "e12",
+        "title":  "The Sims",
+        "hook":  "A game without a goal in which you manage the lives of small people, and which became one of the best selling PC games of all time.",
+        "medium":  "Video game · USA · 2000",
+        "body":  [
+                     "The Sims is a life simulation game created by Will Wright, the designer of SimCity, and published by Electronic Arts in 2000. You control a household of characters, called Sims, who need to eat, sleep, wash and socialise. You build their house, choose their furniture, and help them to find jobs and friends. There is no way to win. The point is the stories that arise.",
+                     "Wright is said to have been inspired by the experience of losing his home in a fire in Oakland, California, in 1991, which led him to think about the objects that make up a life. He first thought of the game as a kind of architectural tool, but testers liked the people best, so the game focused on them. Many players treated it as a dollhouse, and many enjoyed creating disasters.",
+                     "The characters speak in a made up language, called Simlish, and the humour is gentle and sharp. The game was a huge hit, and eventually overtook Myst as the best selling PC game of its time. It has had many sequels and expansions, and it has been one of the most successful series in the history of games."
+                 ],
+        "start":  "Create a pair of characters that look like the two of you, and put them in a small house.",
+        "together":  "Play for an hour, and see what kind of life your Sims have, and whether they are anything like yours.",
+        "ask":  "Why do we enjoy watching tiny people go about everyday life?"
+    },
+    {
+        "id":  "ent-pick-503",
+        "theme":  "e14",
+        "title":  "The Stanley Parable",
+        "hook":  "A narrator tells you what you are going to do, and the fun starts when you decide to do something else.",
+        "medium":  "Video game · USA · 2013",
+        "body":  [
+                     "The Stanley Parable is a short, comic video game by Davey Wreden, first made as a modification of another game and released as a full game in 2013. You play Stanley, an office worker whose job is to press buttons at his computer. One day the instructions stop, and he finds that the building is empty. A calm narrator, voiced by Kevan Brighting, describes what Stanley does, and you are free to follow his story or to ignore it.",
+                     "The game is built around choices. At each fork in the corridors, the narrator says which way Stanley goes, and the player may obey or not. The narrator reacts, sometimes with patience and sometimes with irritation, and the story changes. There are many different endings, and some are very odd.",
+                     "The game is a comedy about control, free will, and how video games guide players. It was praised for its writing, and it has been called one of the most inventive games of its decade. A rebuilt version, with new material, was published in 2022. A typical play through takes a short time, but players often return to try new paths."
+                 ],
+        "start":  "Play the first few minutes, and then try to do the opposite of what the narrator says.",
+        "together":  "Take turns at the controls, and see who can make the narrator angriest.",
+        "ask":  "How much of what we do is a free choice, and how much follows a script?"
+    },
+    {
+        "id":  "ent-pick-504",
+        "theme":  "e15",
+        "title":  "Mrs Dalloway",
+        "hook":  "One June day in London, in 1923, a woman prepares for a party while a shell shocked veteran walks the same streets.",
+        "medium":  "Novel · UK · 1925",
+        "body":  [
+                     "Mrs Dalloway is a novel by Virginia Woolf, published in 1925. It takes place on a single day in June 1923. Clarissa Dalloway, a woman in her fifties and the wife of a politician, goes out to buy flowers for a party that she will give that evening. As she moves through London, she thinks of her past, of her choices and of the people she loved when she was young.",
+                     "At the same time, the novel follows another person, Septimus Warren Smith, a young veteran of the First World War who is haunted by what he has seen and is mentally ill. The two never meet, but their stories come together at the end of the day. The chime of Big Ben, heard throughout the book, marks the passing of time.",
+                     "Woolf was one of the leading writers of modernism. She wrote in a style that follows the flow of a character\u0027s thoughts, moving smoothly from one mind to another and from the present to the past. The book is not long, and many readers find it easier to enjoy if they read it slowly, a section at a time."
+                 ],
+        "start":  "Read the opening page, which begins with Clarissa deciding to buy the flowers herself, and see how Woolf moves into her thoughts.",
+        "together":  "Read a page out loud each, and talk about which sentence you liked best.",
+        "ask":  "What does an ordinary day hold that a big event may not?"
+    },
+    {
+        "id":  "ent-pick-505",
+        "theme":  "e16",
+        "title":  "Journey to the West",
+        "hook":  "A monk travels to India to bring back sacred scriptures, with a monkey king, a pig and a river spirit to protect him, and the monkey is the real star.",
+        "medium":  "Novel · China · 16th century",
+        "body":  [
+                     "Journey to the West is a long Chinese novel, attributed to Wu Cheng\u0027en and published in the sixteenth century, in the time of the Ming dynasty. It is one of the four great classical novels of Chinese literature. It is based on the real journey of a Buddhist monk, Xuanzang, who travelled from China to India in the seventh century to get Buddhist texts and bring them home. In the novel, that journey becomes a fantasy.",
+                     "The monk, called Tripitaka, is accompanied by four helpers. The most famous is Sun Wukong, the Monkey King, who was born from a stone and who gained magic powers, including seventy two transformations and the ability to somersault across enormous distances. He has caused chaos in heaven before the story begins, and he is made to serve the monk as a penance. With him are the greedy but good natured Zhu Bajie, the quiet Sha Wujing, and a dragon who has become a white horse.",
+                     "On the way, the group face eighty one trials, with demons, spirits and monsters who want to eat the monk, since his flesh is said to give eternal life. The book is funny, with a lot of mischief, and it is also a religious allegory about the spiritual path. It has been adapted countless times, in opera, television, film, comics and games, including the Japanese series Dragon Ball, which borrows its hero from Sun Wukong."
+                 ],
+        "start":  "Read a short modern translation or retelling, such as the abridged version by Arthur Waley, called Monkey.",
+        "together":  "Each choose a favourite companion and say what they teach the monk.",
+        "ask":  "Why is the trickster so often the most loved character in a story?"
+    },
+    {
+        "id":  "ent-pick-506",
+        "theme":  "e17",
+        "title":  "Barefoot Gen",
+        "hook":  "A comic about a boy who survives the bombing of Hiroshima, drawn by a man who lived through it as a child.",
+        "medium":  "Manga · Japan · 1973",
+        "body":  [
+                     "Barefoot Gen is a manga by Keiji Nakazawa, first published in a weekly magazine in 1973. It is based on his own life. Nakazawa was six years old when the atomic bomb was dropped on Hiroshima on 6 August 1945, and he survived, though his father and siblings died in the fire. The hero, Gen Nakaoka, is a boy who loses his family and must struggle to survive in the ruins.",
+                     "The story begins before the bomb, showing the family\u0027s life in wartime Japan, when the father speaks out against the war and the family is treated as outcasts. After the bombing, Gen helps his mother, who is about to give birth, and they face hunger, illness and the cruelty of strangers. The pictures of the bombing are harrowing, and the book does not look away.",
+                     "Nakazawa said that he wanted to show what the war and the bomb did to ordinary people, and to make readers want to prevent it from happening again. The manga has been translated into many languages and is read in schools in several countries. It has also been adapted into animated films and a live action series. It is a difficult book, and it is best read slowly, and perhaps with someone."
+                 ],
+        "start":  "Read the first volume, which sets up the family and the war, before the bomb falls.",
+        "together":  "Talk about how a comic can say things that a textbook cannot.",
+        "ask":  "Why is it important to hear the story of a war from someone who lived through it?"
+    },
+    {
+        "id":  "ent-pick-507",
+        "theme":  "e18",
+        "title":  "Time Out",
+        "hook":  "A jazz album built on unusual rhythms became the first in its genre to sell a million copies, and its biggest hit is in five beats to the bar.",
+        "medium":  "Album · USA · 1959",
+        "body":  [
+                     "Time Out is an album by the Dave Brubeck Quartet, recorded in 1959 for Columbia Records. Brubeck, a pianist, led the group, with Paul Desmond on alto saxophone, Eugene Wright on bass and Joe Morello on drums. The idea was to explore time signatures that were uncommon in jazz, such as five beats or nine beats to a bar, instead of the usual four.",
+                     "The most famous track is Take Five, written by Desmond. It is in 5/4 time, with a catchy saxophone melody over a steady piano vamp, and a drum solo by Morello. The record company was not sure about it at first, but it became a surprise hit. Take Five was the first jazz single to sell a million copies, and the album was the first jazz album to do so.",
+                     "Many people who do not usually listen to jazz know the tune. The album shows that experimental ideas can also be easy to enjoy. It was later certified double platinum, and it is on many lists of the greatest jazz albums. The cover, a painting by an artist called Neil Fujita, is also a classic of modern design."
+                 ],
+        "start":  "Listen to Take Five, and tap along, counting to five.",
+        "together":  "Try to count the beats on another track from the album, and see if you can find where the pattern changes.",
+        "ask":  "Why can an unusual rhythm feel natural once you have heard it a few times?"
     }
 ]
