@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-title="title.groups">
 <head>
+<script src="redirect.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Together – Groups</title>
@@ -220,7 +221,7 @@ $('sendForm').onsubmit = async e => {
 };
 
 $('invite').onclick = async () => {
-  const link = new URL('groups.html?join=' + encodeURIComponent(code), location.href).href;
+  const link = new URL('groups.html?join=' + encodeURIComponent(code), window.TOGETHER_SITE || location.href).href;
   const text = I.t('inv.text', { name: info.name, link, code });
   try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); }
   catch (e) { prompt('', text); }

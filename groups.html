@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-title="title.groups">
 <head>
+<script src="redirect.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Together – Groups</title>
@@ -63,6 +64,7 @@
       <h2 data-i18n="rec.h">New phone or cleared browser?</h2>
       <button class="btn ghost" id="rMake" data-i18n="rec.make">Make a recovery code</button>
       <p id="rShow" style="line-height:1.5"></p>
+      <button class="btn" id="rShare" data-i18n="rec.share" hidden>Share recovery</button>
       <input type="text" class="code" id="rCode" maxlength="10" autocomplete="off" data-i18n-ph="rec.ph">
       <button class="btn" id="rGo" data-i18n="rec.use">Recover my groups</button>
     </div>
@@ -108,7 +110,7 @@ async function act(a, code) {
   try {
     if (a === 'invite') {
       const g = groups.find(x => x.code === code);
-      const link = new URL('groups.html?join=' + encodeURIComponent(code), location.href).href;
+      const link = new URL('groups.html?join=' + encodeURIComponent(code), window.TOGETHER_SITE || location.href).href;
       const text = I.t('inv.text', { name: g ? g.name : '', link, code });
       try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); } catch (e) { prompt('', text); }
     }
@@ -154,7 +156,14 @@ $('jGo').onclick = async () => {
 };
 
 $('rMake').onclick = async () => {
-  try { const c = await C.makeRecovery(); $('rShow').textContent = I.t('rec.show', { c }); say(''); } catch (e) { fail(e); }
+  try { const c = await C.makeRecovery(); lastRec = c; $('rShow').textContent = I.t('rec.show', { c }); $('rShare').hidden = false; say(''); } catch (e) { fail(e); }
+};
+let lastRec = '';
+$('rShare').onclick = async () => {
+  if (!lastRec) return;
+  const link = new URL('groups.html?recover=' + encodeURIComponent(lastRec), window.TOGETHER_SITE || location.href).href;
+  const text = I.t('rec.text', { link, code: lastRec });
+  try { await navigator.clipboard.writeText(text); say(I.t('rec.copied')); } catch (e) { prompt('', text); }
 };
 $('rGo').onclick = async () => {
   const c = $('rCode').value.trim().toUpperCase(); if (!c) return;
@@ -164,6 +173,8 @@ $('rGo').onclick = async () => {
 $('cNick').value = $('jNick').value = savedNick();
 { const pre = (new URLSearchParams(location.search).get('join') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 6);
   if (pre) { $('jCode').value = pre; setTimeout(() => $('jCode').scrollIntoView({ block: 'center' }), 300); } }
+{ const rp = (new URLSearchParams(location.search).get('recover') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 10);
+  if (rp) { $('rCode').value = rp; setTimeout(() => $('rCode').scrollIntoView({ block: 'center' }), 300); } }
 window.addEventListener('langchange', () => { if (groups.length) draw(); });
 
 if (!C || !C.configured) {
