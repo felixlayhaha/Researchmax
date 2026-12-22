@@ -6043,5 +6043,185 @@
         "start":  "Read the first page aloud and see whether his voice hooks you.",
         "together":  "Talk about who you think the phonies are, and what Holden gets wrong.",
         "ask":  "What do we protect when we try to protect someone from growing up?"
+    },
+    {
+        "id":  "ent-pick-400",
+        "theme":  "e9",
+        "title":  "Dark",
+        "hook":  "A child goes missing in a small German town, and the answer lies in a cave under the nuclear plant and in several different decades.",
+        "medium":  "TV series · Germany · 2017-2020",
+        "body":  [
+                     "Dark is a German science fiction thriller created by Baran bo Odar and Jantje Friese. It ran for three seasons, from 2017 to 2020, and it was Netflix\u0027s first German-language original series. It is set in the fictional town of Winden, where four families who have long known each other become entangled in a conspiracy that stretches across several generations.",
+                     "Time travel is at the centre. The first season looks back to 1986 and 1953, and a cave system beneath the town\u0027s nuclear plant is the key to how the story works. In the third season, a parallel world is introduced. The creators have said that they drew on their own childhoods in the years of the Chernobyl disaster, and the shadow of the nuclear plant is a theme throughout.",
+                     "It is complicated, and it rewards attention. In a 2021 poll, BBC Culture ranked it 58th among the greatest television series of the 21st century."
+                 ],
+        "start":  "Watch it in the original German with subtitles if you can, and give it three or four episodes to settle.",
+        "together":  "Keep a simple family tree on paper as you go. You will need it.",
+        "ask":  "If you could change one thing in the past, would you risk it, knowing what that might do?"
+    },
+    {
+        "id":  "ent-pick-401",
+        "theme":  "e11",
+        "title":  "Inside Out",
+        "hook":  "A film that takes you inside an eleven-year-old\u0027s head, where five emotions are running the controls.",
+        "medium":  "Animated film · USA · 2015",
+        "body":  [
+                     "Inside Out is a Pixar film directed by Pete Docter, with Ronnie del Carmen as co-director. The screenplay was by Docter, Meg LeFauve and Josh Cooley. It follows Riley, an eleven-year-old girl whose family moves to San Francisco. In her mind live five emotions: Joy, Fear, Anger, Disgust and Sadness, voiced by Amy Poehler, Phyllis Smith, Lewis Black, Mindy Kaling and others.",
+                     "Joy believes that her job is to keep Riley happy, and she tries to keep Sadness out of the way. The film\u0027s central idea is that Joy is mistaken, and that sadness has a purpose. According to Docter, each emotion was based on a simple shape, with Joy a star and Sadness a teardrop.",
+                     "The film won the Academy Award for Best Animated Feature at the 88th Academy Awards, and it also won a BAFTA and a Golden Globe. Many viewers find that it gets more affecting with age."
+                 ],
+        "start":  "Watch it together on a quiet evening, because it can be unexpectedly emotional.",
+        "together":  "Each say which emotion has been in control of you this week, and why.",
+        "ask":  "Why might it be healthy to let ourselves be sad?"
+    },
+    {
+        "id":  "ent-pick-402",
+        "theme":  "e12",
+        "title":  "Untitled Goose Game",
+        "hook":  "You play a goose with one goal: to make a quiet English village as irritating as possible.",
+        "medium":  "Video game · Australia · 2019",
+        "body":  [
+                     "Untitled Goose Game is a puzzle stealth game made by House House, a small indie studio of four people based in Melbourne, Australia, and published by Panic. You control a goose that works through a to-do list of small acts of mischief in a village, such as stealing items, scaring people and causing minor chaos, without being caught.",
+                     "According to the studio, the idea began when a team member posted a stock photograph of a goose in the company\u0027s internal chat. The music, by composer Dan Golding, responds to your actions, and was nominated for an ARIA award.",
+                     "It was a surprise success. It won Game of the Year at the 23rd D.I.C.E. Awards, only the second independent game to do so, and also Game of the Year at the Game Developers Choice Awards. It is short and works well for two players, with one on each goose."
+                 ],
+        "start":  "Play the first area without a guide. The fun is in working out what each person will react to.",
+        "together":  "Take turns, or play in co-op mode, and see what the village does when there are two geese.",
+        "ask":  "Why is it so satisfying to play a character who is only being a nuisance?"
+    },
+    {
+        "id":  "ent-pick-403",
+        "theme":  "e15",
+        "title":  "The Left Hand of Darkness",
+        "hook":  "An envoy from a galactic union arrives on a frozen planet where people have no fixed gender, and learns what that means for politics and friendship.",
+        "medium":  "Novel · USA · 1969",
+        "body":  [
+                     "The Left Hand of Darkness is a novel by Ursula K. Le Guin, part of her Hainish series of stories. The narrator, Genly Ai, is an envoy of a union of worlds called the Ekumen. He is sent to a planet called Gethen, also known as Winter, to persuade its people to join. The planet is cold, and its people have a society very unlike ours.",
+                     "The people of Gethen are not male or female for most of the time. They enter a short period called kemmer, in which they take on either role. Le Guin used this idea to explore gender, loyalty and trust, and her society has no war in the sense that we know it. It is one of the best-known works of feminist science fiction, and it won both the Hugo and Nebula awards for Best Novel; sources differ on the exact years.",
+                     "The novel is not only about ideas. A large part of it is a story of survival, in which Genly and a Gethenian politician cross a glacier, and learn to understand each other."
+                 ],
+        "start":  "Take your time with the first chapters, which introduce the world slowly. The journey across the ice is the heart of the book.",
+        "together":  "After each section, discuss which character\u0027s view of the world you find most convincing.",
+        "ask":  "How much of who we are is shaped by the roles that society expects of us?"
+    },
+    {
+        "id":  "ent-pick-404",
+        "theme":  "e15",
+        "title":  "The Remains of the Day",
+        "hook":  "A butler gives his life to a great house and slowly realises what that devotion cost him.",
+        "medium":  "Novel · UK · 1989",
+        "body":  [
+                     "The Remains of the Day is a novel by Kazuo Ishiguro, who later won the Nobel Prize in Literature. It won the Booker Prize in 1989. The narrator is Stevens, a butler at Darlington Hall in England, who sets off on a short motoring trip and looks back over his years of service. His employer, Lord Darlington, was a man who sympathised with the Nazis, and Stevens also remembers the housekeeper, Miss Kenton, and his feelings for her.",
+                     "The book is quiet and precise, and its drama lies in what Stevens does not say. The Booker Prize website reports that Ishiguro wrote the novel in a very short period, around a month, in a burst of concentrated work.",
+                     "In 1993, a film adaptation was directed by James Ivory with a screenplay by Ruth Prawer Jhabvala. Anthony Hopkins played Stevens and Emma Thompson played Miss Kenton, and Hopkins won the BAFTA for Best Actor."
+                 ],
+        "start":  "Read the novel first, then watch the film, and compare how each handles what is left unsaid.",
+        "together":  "Talk about a moment when you wish you had said something and did not.",
+        "ask":  "What is the difference between loyalty and avoiding responsibility?"
+    },
+    {
+        "id":  "ent-pick-405",
+        "theme":  "e18",
+        "title":  "Autobahn, by Kraftwerk",
+        "hook":  "A twenty-two-minute electronic piece about driving on a German motorway became a hit in several countries.",
+        "medium":  "Album · Germany · Kraftwerk · 1974",
+        "body":  [
+                     "Autobahn is the fourth studio album by Kraftwerk, a group from Düsseldorf led by Ralf Hütter and Florian Schneider. It was released in November 1974 by Philips. It was recorded at the group\u0027s own Kling Klang studio in Düsseldorf and at Conny\u0027s Studio in Cologne, and it was the last Kraftwerk album on which the producer Conny Plank worked.",
+                     "The title track runs for about twenty-two minutes and takes the listener on a journey along the motorway, with synthesiser sounds that suggest the hum of an engine and the changing landscape. A version shortened to about three minutes was released as a single, and it reached number 25 on the Billboard Hot 100, which was the group\u0027s biggest hit in the United States. In the United Kingdom it reached number 11.",
+                     "The album reached number 5 on the US album chart in 1975. Many later artists in pop, hip hop and dance music have cited Kraftwerk as an influence."
+                 ],
+        "start":  "Listen to the title track once through, with your eyes closed, as if you were a passenger on a long drive.",
+        "together":  "Describe what you imagined along the way, and compare notes.",
+        "ask":  "Can a machine sound warm?"
+    },
+    {
+        "id":  "ent-pick-406",
+        "theme":  "e18",
+        "title":  "Tapestry, by Carole King",
+        "hook":  "A songwriter who had written hits for others stepped forward as a singer, and the result stayed on the charts for years.",
+        "medium":  "Album · USA · Carole King · 1971",
+        "body":  [
+                     "Tapestry is the second solo album by Carole King, released on Ode Records in 1971. King was already well known as a songwriter, and had written many hits for other artists in the 1960s. On this record, she sang her own songs, accompanying herself on the piano, in a warm and direct style.",
+                     "The album reached number one on the Billboard 200 and stayed there for fifteen consecutive weeks. It stayed on the chart for more than 300 weeks in all, though sources give slightly different totals. At the 1972 Grammy Awards, it won Album of the Year, and its songs won Record of the Year for It\u0027s Too Late and Song of the Year for You\u0027ve Got a Friend.",
+                     "In the United Kingdom, it entered the chart at number 32 and eventually rose to number four, spending 136 weeks in the Top 100."
+                 ],
+        "start":  "Put it on while you cook together. It was made for sharing a room.",
+        "together":  "Pick the song that you each think of as the most personal, and say why.",
+        "ask":  "What is the difference between writing a song for someone else and singing it yourself?"
+    },
+    {
+        "id":  "ent-pick-407",
+        "theme":  "e11",
+        "title":  "Howl\u0027s Moving Castle",
+        "hook":  "A hat maker is cursed into old age, and she finds a new life in a wizard\u0027s walking castle.",
+        "medium":  "Animated film · Japan · 2004",
+        "body":  [
+                     "Howl\u0027s Moving Castle is a Studio Ghibli film written and directed by Hayao Miyazaki, based on a novel by the British writer Diana Wynne Jones. Sophie, a young hat maker, is cursed by a witch and finds herself transformed into an old woman. She leaves home and takes refuge in the moving castle of the wizard Howl, where she becomes the housekeeper.",
+                     "The score is by Joe Hisaishi, and it won an award for best music at the Venice Film Festival, where the film premiered in September 2004 and was nominated for the Golden Lion. The film was nominated for the Academy Award for Best Animated Feature, only the second Studio Ghibli film to be nominated.",
+                     "It is a gentle and strange film, with a lot of wandering, and it does not explain everything. It is often enjoyed most by people who are willing to simply go along."
+                 ],
+        "start":  "Watch it with the English dub or the Japanese original. Both are well regarded, and the choice is a matter of taste.",
+        "together":  "Decide which room in the castle you would most like to live in.",
+        "ask":  "If your appearance suddenly changed, what would stay the same about you?"
+    },
+    {
+        "id":  "ent-pick-408",
+        "theme":  "e9",
+        "title":  "Schitt\u0027s Creek",
+        "hook":  "A wealthy family loses everything and has to start again in a small town they once bought as a joke.",
+        "medium":  "TV series · Canada · 2015-2020",
+        "body":  [
+                     "Schitt\u0027s Creek is a comedy series about the Rose family. They were rich, and they lose their money. The only asset left to them is a small town called Schitt\u0027s Creek, which the father had bought years earlier as a joke. They move to a motel there. The cast includes Eugene Levy, Catherine O\u0027Hara, Dan Levy and Annie Murphy.",
+                     "The show began quietly and grew through word of mouth. In 2020, in its final season, it made history at the Emmy Awards. It became the first show to sweep all four of the acting categories in comedy or drama in Emmy history, with wins for Eugene Levy, Catherine O\u0027Hara, Dan Levy and Annie Murphy. Dan Levy won three awards, including writing and directing. Reports differ over the total number of trophies, with CBC counting seven.",
+                     "What many viewers say they love is its kindness. It is a comedy where the characters grow, and where the humour rarely depends on cruelty."
+                 ],
+        "start":  "Start from the first episode. It takes a few episodes to find its tone, and it gets much warmer.",
+        "together":  "Choose your favourite character and imitate their way of speaking for the rest of the night.",
+        "ask":  "What would you miss most if you lost everything except the people you love?"
+    },
+    {
+        "id":  "ent-pick-409",
+        "theme":  "e11",
+        "title":  "Planet Earth",
+        "hook":  "A nature series that set a new standard for how wildlife could be filmed, narrated by David Attenborough.",
+        "medium":  "Documentary series · UK · 2006",
+        "body":  [
+                     "Planet Earth is a documentary series made by the BBC and narrated by David Attenborough, with Alastair Fothergill as series producer. It took about five years to make, and at the time it was the most expensive nature documentary series that the BBC had commissioned. Reports of the cost vary, with figures from about one to two million dollars per episode, or about twenty-five million in total.",
+                     "It was also the first BBC wildlife series shot in high definition, and it was used by the broadcaster to trial HD transmission. The filmmakers used a new type of gyro-stabilised camera system, which allowed smooth aerial shots over mountains, deserts and oceans that had not been possible before.",
+                     "The series aired in 2006 and followed the planet\u0027s habitats, from caves to deserts to the deep ocean, in eleven episodes. Many people remember individual scenes, such as the snow leopard hunt and the great white shark leaping from the water."
+                 ],
+        "start":  "Watch on the largest screen you have and with the lights off.",
+        "together":  "Say which habitat you would most like to visit, and which you would not.",
+        "ask":  "Why do pictures of nature move us even when we are not there?"
+    },
+    {
+        "id":  "ent-pick-410",
+        "theme":  "e15",
+        "title":  "Americanah",
+        "hook":  "Two young Nigerians are separated by migration and meet again years later in a changed country.",
+        "medium":  "Novel · Nigeria and USA · 2013",
+        "body":  [
+                     "Americanah is a 2013 novel by the Nigerian writer Chimamanda Ngozi Adichie. It tells the story of Ifemelu, a young woman who leaves Nigeria to study in the United States, and of her boyfriend Obinze, whose own path takes a different route. Much of the book follows Ifemelu, but there are important sections from Obinze\u0027s point of view.",
+                     "It begins as Ifemelu is having her hair braided at a salon, before she returns to Nigeria, and the first part of her story is told in flashback. Hair, in the book, is a way of talking about race and belonging. Ifemelu discovers that in America she has become black, in a way that she had not been in Nigeria, where people were identified by other markers such as tribe.",
+                     "The novel won the National Book Critics Circle Award for Fiction, announced in March 2014 for books published in 2013. It is witty and direct, and many readers have enjoyed its observations about everyday life."
+                 ],
+        "start":  "Read the first chapter and see whether the voice grabs you. It usually does.",
+        "together":  "Share a time when a place made you see yourself differently.",
+        "ask":  "How does moving to a new country change what people notice about you?"
+    },
+    {
+        "id":  "ent-pick-411",
+        "theme":  "e1",
+        "title":  "The Grand Budapest Hotel",
+        "hook":  "A concierge, a lobby boy and a stolen painting in a made-up European country between two wars.",
+        "medium":  "Film · USA and Germany · 2014",
+        "body":  [
+                     "The Grand Budapest Hotel is a comedy-drama written and directed by Wes Anderson. It premiered in competition at the Berlin International Film Festival in February 2014. The story is set in the fictional Republic of Zubrowka, at a grand hotel, and follows Gustave, the devoted concierge, played by Ralph Fiennes, and his young protégé.",
+                     "Anderson has said that the film was inspired by the writings of the Austrian author Stefan Zweig, and it is partly a tribute to Zweig\u0027s lost pre-war world of old Europe. The look of the film is unmistakable, with symmetrical shots, pastel colours and detailed sets.",
+                     "It received nine Academy Award nominations and won four: Best Costume Design, Best Makeup and Hairstyling, Best Production Design and Best Original Score. It lost the top awards to Birdman. It also received eleven BAFTA nominations."
+                 ],
+        "start":  "Notice the changing shape of the screen as the story moves through different years.",
+        "together":  "Guess which of you would make a better concierge.",
+        "ask":  "Can good manners be a form of courage?"
     }
 ]

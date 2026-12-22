@@ -30740,5 +30740,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  34
+    },
+    {
+        "id":  "k35-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In which mountain range was Otzi the Iceman found in 1991?",
+        "options":  [
+                        "The Otztal Alps",
+                        "The Pyrenees",
+                        "The Carpathians",
+                        "The Apennines"
+                    ],
+        "answer":  0,
+        "explanation":  "Two hikers found him near the Similaun glacier on the Austria-Italy border.",
+        "source":  "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Roughly how old is Otzi the Iceman?",
+        "options":  [
+                        "About 5,300 years",
+                        "About 2,000 years",
+                        "About 800 years",
+                        "About 10,000 years"
+                    ],
+        "answer":  0,
+        "explanation":  "Dating places him in the Copper Age, around 3350 to 3120 BCE.",
+        "source":  "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which city did the dancing plague of 1518 take place?",
+        "options":  [
+                        "Strasbourg",
+                        "Paris",
+                        "Vienna",
+                        "Florence"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in July 1518, when the city was part of the Holy Roman Empire.",
+        "source":  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  3,
+        "question":  "Which fungus was once proposed as the cause of the dancing plague, though many scholars now doubt it?",
+        "options":  [
+                        "Ergot",
+                        "Truffle",
+                        "Yeast",
+                        "Penicillium"
+                    ],
+        "answer":  0,
+        "explanation":  "Ergot poisoning would normally also cause gangrene, which the records do not describe.",
+        "source":  "https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-005",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which Cambridge mathematician did Ramanujan write to in 1913?",
+        "options":  [
+                        "G. H. Hardy",
+                        "Isaac Newton",
+                        "Bertrand Russell",
+                        "Alan Turing"
+                    ],
+        "answer":  0,
+        "explanation":  "Hardy replied on 8 February and arranged for him to come to Cambridge.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-006",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "The number 1729 is famous as the smallest number that is the sum of two cubes in how many different ways?",
+        "options":  [
+                        "Two",
+                        "Three",
+                        "Four",
+                        "One"
+                    ],
+        "answer":  0,
+        "explanation":  "According to Hardy, Ramanujan pointed this out about the number of Hardy\u0027s taxi.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What do the letters in the name HeLa cells come from?",
+        "options":  [
+                        "The first two letters of Henrietta Lacks\u0027s first and last names",
+                        "A hospital in Helsinki",
+                        "The Latin word for cell",
+                        "The scientist who grew them"
+                    ],
+        "answer":  0,
+        "explanation":  "The cells were taken from her tumour at Johns Hopkins in 1951.",
+        "source":  "https://www.npr.org/2023/08/01/1191283359/henrietta-lacks-descendants-settlement-stolen-cell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "In 2023, the family of Henrietta Lacks settled a lawsuit with which company?",
+        "options":  [
+                        "Thermo Fisher Scientific",
+                        "Pfizer",
+                        "Johnson and Johnson",
+                        "Bayer"
+                    ],
+        "answer":  0,
+        "explanation":  "The terms of the settlement were confidential.",
+        "source":  "https://www.npr.org/2023/08/01/1191283359/henrietta-lacks-descendants-settlement-stolen-cell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Who shared the Nobel Prize in Chemistry in 1944 for the discovery of nuclear fission, though not Lise Meitner?",
+        "options":  [
+                        "Otto Hahn, who received it alone",
+                        "Niels Bohr",
+                        "Albert Einstein",
+                        "Marie Curie"
+                    ],
+        "answer":  0,
+        "explanation":  "The 1944 prize went to Hahn alone, and many have called Meitner\u0027s exclusion unjust.",
+        "source":  "https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which chemical element was named in honour of Lise Meitner?",
+        "options":  [
+                        "Meitnerium",
+                        "Curium",
+                        "Einsteinium",
+                        "Bohrium"
+                    ],
+        "answer":  0,
+        "explanation":  "Element 109 was named in 1997, after her death.",
+        "source":  "https://www.scientificamerican.com/blog/voices/honoring-a-pioneering-woman-in-physics/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-011",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which of these did Ibn Khaldun use to describe group solidarity and cohesion?",
+        "options":  [
+                        "Asabiyyah",
+                        "Jihad",
+                        "Hajj",
+                        "Zakat"
+                    ],
+        "answer":  0,
+        "explanation":  "He argued that groups with strong asabiyyah could found dynasties, which weakened over time.",
+        "source":  "https://en.wikipedia.org/wiki/Asabiyyah",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-012",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which year did Ibn Khaldun complete the Muqaddimah?",
+        "options":  [
+                        "1377",
+                        "1066",
+                        "1492",
+                        "1215"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the introduction to a larger universal history, the Kitab al-Ibar.",
+        "source":  "https://en.wikipedia.org/wiki/Muqaddima",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-013",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which street did the Great Fire of London start in 1666?",
+        "options":  [
+                        "Pudding Lane",
+                        "Baker Street",
+                        "Fleet Street",
+                        "Oxford Street"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in the bakery of Thomas Farriner on 2 September 1666.",
+        "source":  "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-014",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Who designed the new St Paul\u0027s Cathedral after the Great Fire?",
+        "options":  [
+                        "Christopher Wren",
+                        "Inigo Jones",
+                        "Robert Hooke alone",
+                        "Nicholas Hawksmoor"
+                    ],
+        "answer":  0,
+        "explanation":  "Wren was commissioned to design the new cathedral, and the Monument stands 202 feet tall.",
+        "source":  "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "In which book did Fermat write his famous margin note around 1637?",
+        "options":  [
+                        "Diophantus\u0027s Arithmetica",
+                        "Euclid\u0027s Elements",
+                        "Newton\u0027s Principia",
+                        "Ptolemy\u0027s Almagest"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote that the margin was too small to contain his proof.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat%27s_last_theorem/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Who completed the proof of Fermat\u0027s Last Theorem, published in 1995?",
+        "options":  [
+                        "Andrew Wiles, with help from Richard Taylor",
+                        "Paul Erdos",
+                        "Kurt Godel",
+                        "John Nash"
+                    ],
+        "answer":  0,
+        "explanation":  "A flaw found in 1993 was fixed in September 1994.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/HistTopics/Fermat%27s_last_theorem/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-017",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Wangari Maathai won the Nobel Peace Prize in which year?",
+        "options":  [
+                        "2004",
+                        "1990",
+                        "2011",
+                        "1977"
+                    ],
+        "answer":  0,
+        "explanation":  "She was the first African woman to receive the prize.",
+        "source":  "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-018",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What was the name of the movement founded by Wangari Maathai?",
+        "options":  [
+                        "The Green Belt Movement",
+                        "The Blue Planet Alliance",
+                        "The Forest Voice Network",
+                        "The Sahel Trust"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in 1977 when women planted seven trees in Nairobi.",
+        "source":  "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-019",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Gamelan music comes mainly from which country?",
+        "options":  [
+                        "Indonesia",
+                        "Japan",
+                        "India",
+                        "Thailand"
+                    ],
+        "answer":  0,
+        "explanation":  "It is especially associated with Java and Bali.",
+        "source":  "https://ich.unesco.org/en/RL/gamelan-01607",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-020",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which year did UNESCO add Indonesian gamelan to its list of intangible cultural heritage?",
+        "options":  [
+                        "2021",
+                        "1999",
+                        "2010",
+                        "2017"
+                    ],
+        "answer":  0,
+        "explanation":  "The decision was taken on 15 December 2021.",
+        "source":  "https://ich.unesco.org/en/RL/gamelan-01607",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which historian coined the term Columbian Exchange in 1972?",
+        "options":  [
+                        "Alfred Crosby",
+                        "Howard Zinn",
+                        "Jared Diamond",
+                        "Yuval Harari"
+                    ],
+        "answer":  0,
+        "explanation":  "His book The Columbian Exchange is considered a founding text of environmental history.",
+        "source":  "https://www.worldhistory.org/columbian_exchange/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which of these crops came to the Old World from the Americas?",
+        "options":  [
+                        "Potatoes",
+                        "Wheat",
+                        "Coffee",
+                        "Rice"
+                    ],
+        "answer":  0,
+        "explanation":  "Maize, tomatoes and beans also crossed the Atlantic from west to east.",
+        "source":  "https://www.worldhistory.org/columbian_exchange/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-023",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which spacecraft took the Pale Blue Dot photograph in 1990?",
+        "options":  [
+                        "Voyager 1",
+                        "Apollo 11",
+                        "Cassini",
+                        "Hubble"
+                    ],
+        "answer":  0,
+        "explanation":  "It was taken on 14 February 1990 from about 6 billion kilometres away.",
+        "source":  "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "k35-024",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which scientist suggested pointing Voyager 1 back to photograph Earth?",
+        "options":  [
+                        "Carl Sagan",
+                        "Stephen Hawking",
+                        "Neil deGrasse Tyson",
+                        "Edwin Hubble"
+                    ],
+        "answer":  0,
+        "explanation":  "It was not part of the original mission plan.",
+        "source":  "https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-001",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which language was the Netflix series Dark made?",
+        "options":  [
+                        "German",
+                        "French",
+                        "Swedish",
+                        "Spanish"
+                    ],
+        "answer":  0,
+        "explanation":  "It was Netflix\u0027s first German-language original series.",
+        "source":  "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-002",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What is the name of the fictional town in which Dark is set?",
+        "options":  [
+                        "Winden",
+                        "Hallstatt",
+                        "Ravensburg",
+                        "Oberau"
+                    ],
+        "answer":  0,
+        "explanation":  "A cave beneath the town\u0027s nuclear plant is central to the story.",
+        "source":  "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-003",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which studio made Inside Out (2015)?",
+        "options":  [
+                        "Pixar",
+                        "DreamWorks",
+                        "Studio Ghibli",
+                        "Illumination"
+                    ],
+        "answer":  0,
+        "explanation":  "It was directed by Pete Docter.",
+        "source":  "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-004",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which emotion is voiced by Amy Poehler in Inside Out?",
+        "options":  [
+                        "Joy",
+                        "Sadness",
+                        "Anger",
+                        "Fear"
+                    ],
+        "answer":  0,
+        "explanation":  "Phyllis Smith voices Sadness.",
+        "source":  "https://en.wikipedia.org/wiki/Inside_Out_(2015_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-005",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What animal do you play in Untitled Goose Game?",
+        "options":  [
+                        "A goose",
+                        "A duck",
+                        "A swan",
+                        "A chicken"
+                    ],
+        "answer":  0,
+        "explanation":  "You complete a to-do list of small acts of mischief in a village.",
+        "source":  "https://en.wikipedia.org/wiki/Untitled_Goose_Game",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-006",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In which city is the studio House House, which made Untitled Goose Game, based?",
+        "options":  [
+                        "Melbourne",
+                        "Toronto",
+                        "Stockholm",
+                        "Seoul"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a four-person indie studio.",
+        "source":  "https://en.wikipedia.org/wiki/Untitled_Goose_Game",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Left Hand of Darkness?",
+        "options":  [
+                        "Ursula K. Le Guin",
+                        "Octavia Butler",
+                        "Margaret Atwood",
+                        "Mary Shelley"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1969.",
+        "source":  "https://en.wikipedia.org/wiki/The_Left_Hand_of_Darkness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the planet in The Left Hand of Darkness, also called Winter?",
+        "options":  [
+                        "Gethen",
+                        "Arrakis",
+                        "Trantor",
+                        "Solaris"
+                    ],
+        "answer":  0,
+        "explanation":  "Its people have no fixed gender for most of their lives.",
+        "source":  "https://en.wikipedia.org/wiki/The_Left_Hand_of_Darkness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Remains of the Day, which won the 1989 Booker Prize?",
+        "options":  [
+                        "Kazuo Ishiguro",
+                        "Ian McEwan",
+                        "Julian Barnes",
+                        "Salman Rushdie"
+                    ],
+        "answer":  0,
+        "explanation":  "He later won the Nobel Prize in Literature.",
+        "source":  "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the job of the narrator of The Remains of the Day?",
+        "options":  [
+                        "Butler",
+                        "Doctor",
+                        "Chauffeur",
+                        "Gardener"
+                    ],
+        "answer":  0,
+        "explanation":  "Stevens serves at Darlington Hall.",
+        "source":  "https://thebookerprizes.com/the-booker-library/books/the-remains-of-the-day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-011",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "In which German city was Kraftwerk formed?",
+        "options":  [
+                        "Dusseldorf",
+                        "Munich",
+                        "Hamburg",
+                        "Berlin"
+                    ],
+        "answer":  0,
+        "explanation":  "Their studio was called Kling Klang.",
+        "source":  "https://en.wikipedia.org/wiki/Autobahn_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-012",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Roughly how long is the title track of Kraftwerk\u0027s Autobahn album?",
+        "options":  [
+                        "About 22 minutes",
+                        "About 3 minutes",
+                        "About 8 minutes",
+                        "About 45 minutes"
+                    ],
+        "answer":  0,
+        "explanation":  "A version of about three minutes was released as a single.",
+        "source":  "https://en.wikipedia.org/wiki/Autobahn_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-013",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who recorded the 1971 album Tapestry?",
+        "options":  [
+                        "Carole King",
+                        "Joni Mitchell",
+                        "Carly Simon",
+                        "Aretha Franklin"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released on Ode Records.",
+        "source":  "https://en.wikipedia.org/wiki/Tapestry_(Carole_King_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-014",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which song from Tapestry won Song of the Year at the 1972 Grammys?",
+        "options":  [
+                        "You\u0027ve Got a Friend",
+                        "So Far Away",
+                        "Will You Love Me Tomorrow",
+                        "Beautiful"
+                    ],
+        "answer":  0,
+        "explanation":  "It\u0027s Too Late won Record of the Year at the same ceremony.",
+        "source":  "https://en.wikipedia.org/wiki/Tapestry_(Carole_King_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Howl\u0027s Moving Castle (2004)?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Satoshi Kon",
+                        "Makoto Shinkai",
+                        "Isao Takahata"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made by Studio Ghibli.",
+        "source":  "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which British author wrote the novel that Howl\u0027s Moving Castle is based on?",
+        "options":  [
+                        "Diana Wynne Jones",
+                        "J. K. Rowling",
+                        "Roald Dahl",
+                        "Philip Pullman"
+                    ],
+        "answer":  0,
+        "explanation":  "The film\u0027s score was composed by Joe Hisaishi.",
+        "source":  "https://en.wikipedia.org/wiki/Howl%27s_Moving_Castle_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-017",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which two family members are played by Eugene Levy and Dan Levy in Schitt\u0027s Creek?",
+        "options":  [
+                        "Father and son",
+                        "Brothers",
+                        "Uncle and nephew",
+                        "Husband and wife"
+                    ],
+        "answer":  0,
+        "explanation":  "They play Johnny and David Rose.",
+        "source":  "https://variety.com/2020/tv/news/schitts-creek-wins-emmy-comedy-series-1234765334",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In 2020, Schitt\u0027s Creek became the first show to sweep which Emmy categories?",
+        "options":  [
+                        "All four comedy acting awards",
+                        "Every drama award",
+                        "All writing awards",
+                        "Best director and best picture"
+                    ],
+        "answer":  0,
+        "explanation":  "Eugene Levy, Catherine O\u0027Hara, Dan Levy and Annie Murphy all won.",
+        "source":  "https://variety.com/2020/tv/news/schitts-creek-wins-emmy-comedy-series-1234765334",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who narrated the BBC series Planet Earth (2006)?",
+        "options":  [
+                        "David Attenborough",
+                        "Stephen Fry",
+                        "Morgan Freeman",
+                        "Brian Cox"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first BBC wildlife series shot in high definition.",
+        "source":  "https://en.wikipedia.org/wiki/Planet_Earth_(2006_TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "What type of camera system made the aerial shots in Planet Earth possible?",
+        "options":  [
+                        "Gyro-stabilised cameras",
+                        "Satellite cameras",
+                        "Underwater drones",
+                        "Pinhole cameras"
+                    ],
+        "answer":  0,
+        "explanation":  "Cineflex systems allowed smooth high-definition aerial footage.",
+        "source":  "https://en.wikipedia.org/wiki/Planet_Earth_(2006_TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-021",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Americanah?",
+        "options":  [
+                        "Chimamanda Ngozi Adichie",
+                        "Chinua Achebe",
+                        "Wole Soyinka",
+                        "Zadie Smith"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 2013.",
+        "source":  "https://en.wikipedia.org/wiki/Americanah",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-022",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What is the name of the main character of Americanah?",
+        "options":  [
+                        "Ifemelu",
+                        "Obinze",
+                        "Kambili",
+                        "Adaeze"
+                    ],
+        "answer":  0,
+        "explanation":  "Her boyfriend is Obinze.",
+        "source":  "https://en.wikipedia.org/wiki/Americanah",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed The Grand Budapest Hotel?",
+        "options":  [
+                        "Wes Anderson",
+                        "Quentin Tarantino",
+                        "Christopher Nolan",
+                        "Sofia Coppola"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered at the Berlin Film Festival in 2014.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_accolades_received_by_The_Grand_Budapest_Hotel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
+    },
+    {
+        "id":  "e35-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which Austrian author inspired The Grand Budapest Hotel?",
+        "options":  [
+                        "Stefan Zweig",
+                        "Franz Kafka",
+                        "Thomas Mann",
+                        "Robert Musil"
+                    ],
+        "answer":  0,
+        "explanation":  "The film won four Oscars, including Best Production Design.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_accolades_received_by_The_Grand_Budapest_Hotel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  35
     }
 ]
