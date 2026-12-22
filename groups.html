@@ -94,7 +94,7 @@ function draw() {
     '<span class="meta">' + T.esc(I.t('g.members', { n: g.members })) + ' · ' + T.esc(g.my_nick) + (g.is_owner ? ' · ' + T.esc(I.t('g.owner')) : '') + '</span></div>' +
     '<div><span class="cd">' + T.esc(g.code) + '</span></div><div>' +
     '<button class="btn" data-a="open" data-c="' + g.code + '">' + I.t('g.open') + '</button>' +
-    '<button class="btn ghost" data-a="copy" data-c="' + g.code + '">' + I.t('g.copy') + '</button></div></div>').join('');
+    '<button class="btn ghost" data-a="invite" data-c="' + g.code + '">' + I.t('inv.btn') + '</button></div></div>').join('');
   box.querySelectorAll('button[data-a]').forEach(b => b.onclick = () => act(b.dataset.a, b.dataset.c));
 }
 
@@ -106,7 +106,12 @@ async function refresh() {
 async function act(a, code) {
   say('');
   try {
-    if (a === 'copy') { try { await navigator.clipboard.writeText(code); } catch (e) {} say(I.t('g.copied')); }
+    if (a === 'invite') {
+      const g = groups.find(x => x.code === code);
+      const link = new URL('groups.html?join=' + encodeURIComponent(code), location.href).href;
+      const text = I.t('inv.text', { name: g ? g.name : '', link, code });
+      try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); } catch (e) { prompt('', text); }
+    }
     else if (a === 'open') { location.href = 'group.html?g=' + encodeURIComponent(code); }
     else if (a === 'wset') { wallTarget = code; $('wfile').click(); }
     else if (a === 'wuse') {

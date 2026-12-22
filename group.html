@@ -101,7 +101,6 @@
   <section class="panel" id="p-group" hidden>
     <p><span class="cd" id="gcode"></span></p>
     <button class="btn" id="invite" data-i18n="inv.btn">Share invite</button>
-    <button class="btn ghost" id="copy" data-i18n="g.copy">Copy code</button>
     <button class="btn ghost" id="newc" data-i18n="g.newCode" hidden>New code</button>
     <button class="btn danger" id="leave" data-i18n="g.leave">Leave</button>
     <div id="renGroupBox">
@@ -226,7 +225,6 @@ $('invite').onclick = async () => {
   try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); }
   catch (e) { prompt('', text); }
 };
-$('copy').onclick = async () => { try { await navigator.clipboard.writeText(code); } catch (e) {} say(I.t('g.copied')); };
 $('newc').onclick = async () => {
   if (!confirm(I.t('g.newCodeConfirm'))) return;
   try { const nc = await C.newCode(code); location.href = 'group.html?g=' + encodeURIComponent(nc); } catch (e) { fail(e); }
