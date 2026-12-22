@@ -69,29 +69,18 @@
   <div class="gmeta" id="gmeta"></div>
   <div class="tabs" id="tabs">
     <button data-t="chat" data-i18n="tab.chat">Chat</button>
-    <button data-t="board" data-i18n="tab.board">Leaderboard</button>
     <button data-t="wall" data-i18n="tab.wall">Wallpaper</button>
     <button data-t="group" data-i18n="tab.group">Group</button>
   </div>
   <div id="status"></div>
 
   <section class="panel" id="p-chat">
-    <div id="msgs"></div>
+    <div id="msgs" class="notranslate" translate="no"></div>
     <form class="send" id="sendForm"><input type="text" id="body" maxlength="500" autocomplete="off" data-i18n-ph="chat.ph"><button class="btn" style="margin:0" data-i18n="chat.send">Send</button></form>
     <div class="small" data-i18n="chat.notice">Messages are not encrypted and only the latest 200 are kept. Don't share anything private.</div>
   </section>
 
-  <section class="panel" id="p-board" hidden>
-    <div class="stage">
-      <div class="confetti" id="confetti"></div>
-      <div class="trophy">🏆</div>
-      <h1 data-i18n="lb.hall">Hall of Fame</h1>
-      <p class="sub" data-i18n="lb.sub">Who knows the most?</p>
-      <div class="podium" id="podium"></div>
-    </div>
-    <div class="list" id="list"></div>
-    <div class="banner" id="banner"></div>
-  </section>
+
 
   <section class="panel" id="p-wall" hidden>
     <button class="btn" id="wset" data-i18n="g.setWall">Set group wallpaper</button>
@@ -111,7 +100,7 @@
     <div class="small" style="margin-top:14px" data-i18n="ren.nick">Your nickname in this group</div>
     <p style="display:flex;gap:8px;margin:6px 0 0"><input type="text" id="renNick" maxlength="20" style="flex:1;padding:10px 12px;border-radius:10px;border:0;font:inherit"><button class="btn" style="margin:0" id="renNickGo" data-i18n="ren.save">Save</button></p>
     <h2 style="margin-top:22px" data-i18n="members.h">Members</h2>
-    <ul class="mem" id="mem"></ul>
+    <ul class="mem notranslate" translate="no" id="mem"></ul>
   </section>
 </main>
 <script src="i18n.js"></script>
@@ -177,20 +166,7 @@ async function poll(force) {
 }
 
 function drawBoard() {
-  const today = T.dayNumber(0);
-  const all = rows.map(r => ({ name: r.nickname, you: r.is_me, pts: Number(r.pts), days: (r.days || []).length, streak: C.streakOf(r.days, today) }))
-    .sort((a, b) => b.pts - a.pts || b.days - a.days || a.name.localeCompare(b.name));
-  const medals = ['🥇', '🥈', '🥉'], order = [1, 0, 2];
-  $('podium').innerHTML = order.filter(k => all[k]).map(k => {
-    const p = all[k];
-    return '<div class="spot s' + (k + 1) + '"><div class="medal">' + medals[k] + '</div><div class="name">' + T.esc(p.name) + (p.you ? ' (' + T.esc(I.t('lb.you')) + ')' : '') +
-      '</div><div class="pts">' + T.esc(I.t('lb.correct', { n: p.pts })) + '</div><div class="rank">' + (k + 1) + '</div></div>';
-  }).join('');
-  $('list').innerHTML = all.slice(3).map((p, k) =>
-    '<div class="row' + (p.you ? ' you' : '') + '"><div class="n">' + (k + 4) + '</div><div class="who">' + T.esc(p.name) +
-    '<span class="sub">' + T.esc(I.t('lb.days', { n: p.days })) + (p.streak > 1 ? ' · ' + T.esc(I.t('lb.streak', { n: p.streak })) : '') + '</span></div>' +
-    '<div class="score">' + p.pts + '</div></div>').join('');
-  $('banner').textContent = I.t(all.some(p => p.days) ? 'lb.note' : 'lb.empty');
+  const all = rows.map(r => ({ name: r.nickname, you: r.is_me, pts: Number(r.pts) })).sort((a, b) => a.name.localeCompare(b.name));
   $('mem').innerHTML = all.map(p => '<li>' + T.esc(p.name) + (p.you ? ' (' + T.esc(I.t('lb.you')) + ')' : '') + '</li>').join('');
 }
 
@@ -201,15 +177,10 @@ async function loadBoard() {
 function show(t) {
   tab = t; say('');
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('sel', b.dataset.t === t));
-  ['chat', 'board', 'wall', 'group'].forEach(x => { $('p-' + x).hidden = x !== t; });
+  ['chat', 'wall', 'group'].forEach(x => { $('p-' + x).hidden = x !== t; });
   if (t === 'chat') { sig = ''; poll(true); }
-  if (t === 'board' || t === 'group') loadBoard();
-  if (t === 'board' && !confettiDone) {
-    confettiDone = true;
-    const cols = ['#ffd166', '#ff7eb6', '#7de3ff', '#b6ff5c', '#ff9a5c']; let c = '';
-    for (let i = 0; i < 26; i++) c += '<span style="left:' + Math.round(Math.random() * 100) + '%;background:' + cols[i % cols.length] + ';animation-duration:' + (4 + Math.random() * 5).toFixed(1) + 's;animation-delay:-' + (Math.random() * 6).toFixed(1) + 's"></span>';
-    $('confetti').innerHTML = c;
-  }
+  if (t === 'group') loadBoard();
+
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.t));
 

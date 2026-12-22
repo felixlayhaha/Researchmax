@@ -39,3 +39,9 @@ main { max-width:720px; margin:0 auto; padding:16px 16px 64px; }
 .pager button { border:0; background:rgba(255,255,255,.16); color:#fff; border-radius:999px; padding:9px 16px; font:inherit; cursor:pointer; backdrop-filter:blur(6px); }
 .pager button:disabled { opacity:.35; cursor:default; }
 .pager button:hover:not(:disabled) { background:rgba(255,255,255,.28); }
+
+/* hide Google Translate banner and keep layout still */
+body { top:0 !important; }
+.skiptranslate iframe, iframe.skiptranslate, .goog-te-banner-frame { display:none !important; }
+#goog-gt-tt, .goog-tooltip { display:none !important; }
+.goog-text-highlight { background:none !important; box-shadow:none !important; }

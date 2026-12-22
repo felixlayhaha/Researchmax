@@ -265,7 +265,7 @@
     const tk = document.documentElement.getAttribute('data-title');
     if (tk) document.title = t(tk);
     const tb = document.getElementById('langTranslate');
-    if (tb) { tb.hidden = lang === 'en'; tb.textContent = t('lang.translate'); }
+    if (tb) { tb.hidden = true; tb.textContent = t('lang.translate'); }
     const sel = document.getElementById('langSel');
     if (sel) sel.value = lang;
   }
@@ -276,30 +276,61 @@
     try { localStorage.setItem(KEY, l); } catch (e) {}
     apply();
     window.dispatchEvent(new Event('langchange'));
+    translatePage();
   }
 
-  // Optional machine translation of the daily text, using Google's free page translator (loaded only when asked).
-  let gtReady = false;
+  // Automatic machine translation of everything on the page (topics, picks, questions, clues),
+  // using Google's free page translator. It starts by itself whenever a non-English language is chosen.
+  // Group chat, names, the word-search grid and the crossword are marked translate="no" so they stay as written.
+  let gtReady = false, gtLoading = false, gtBusy = false, gtLast = 0, gtObs = null;
+  function gtCombo() { return document.querySelector('select.goog-te-combo'); }
+  function gtPick() {
+    const c = gtCombo(); if (!c) return;
+    const target = GOOGLE[lang] || '';
+    gtBusy = true;
+    if (c.value !== target) c.value = target;
+    c.dispatchEvent(new Event('change'));
+    gtLast = Date.now();
+    setTimeout(() => { gtBusy = false; }, 2500);
+  }
+  function gtWatch() {
+    if (gtObs) return;
+    const root = document.querySelector('main') || document.body;
+    let timer = null;
+    const fromPage = recs => recs.some(r => {
+      if (r.type === 'characterData') return !(r.target.parentElement && r.target.parentElement.closest('font'));
+      return Array.prototype.some.call(r.addedNodes, n => n.nodeType === 1 && n.tagName !== 'FONT' && !n.closest('font'));
+    });
+    gtObs = new MutationObserver(recs => {
+      if (gtBusy || lang === 'en' || !gtReady || !fromPage(recs)) return;
+      clearTimeout(timer);
+      timer = setTimeout(() => { if (!gtBusy && Date.now() - gtLast > 3000) gtPick(); }, 900);
+    });
+    gtObs.observe(root, { childList: true, subtree: true, characterData: true });
+  }
   function translatePage() {
-    const target = GOOGLE[lang];
-    if (!target) return;
-    function pick() {
-      const c = document.querySelector('select.goog-te-combo');
-      if (c) { c.value = target; c.dispatchEvent(new Event('change')); }
+    if (lang === 'en') {
+      if (gtReady) gtPick();   // back to the original English
+      return;
     }
-    if (gtReady) { pick(); return; }
+    if (!GOOGLE[lang]) return;
+    if (gtReady) { gtPick(); setTimeout(gtPick, 2500); return; }
+    if (gtLoading) return;
+    gtLoading = true;
     let box = document.getElementById('goog_el');
     if (!box) { box = document.createElement('div'); box.id = 'goog_el'; box.style.cssText = 'position:absolute;left:-9999px;top:0'; document.body.appendChild(box); }
     window.__togetherGT = function () {
       new window.google.translate.TranslateElement({ pageLanguage:'en', includedLanguages:'it,zh-CN,es,ms,fr', autoDisplay:false }, 'goog_el');
-      gtReady = true;
-      setTimeout(pick, 700);
+      gtReady = true; gtLoading = false;
+      gtWatch();
+      let tries = 0;
+      (function wait() { if (gtCombo()) { gtPick(); setTimeout(gtPick, 2500); setTimeout(gtPick, 6000); } else if (tries++ < 30) setTimeout(wait, 300); })();
     };
     const s = document.createElement('script');
     s.src = 'https://translate.google.com/translate_a/element.js?cb=__togetherGT';
+    s.onerror = () => { gtLoading = false; };
     document.head.appendChild(s);
   }
-
   function mountBar() {
     const main = document.querySelector('main');
     if (!main || document.getElementById('langSel')) return;
@@ -315,6 +346,7 @@
     bar.appendChild(sel); bar.appendChild(tb);
     main.insertBefore(bar, main.firstChild);
     apply();
+    if (lang !== 'en') translatePage();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountBar); else mountBar();
 

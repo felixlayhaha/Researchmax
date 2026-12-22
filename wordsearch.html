@@ -97,9 +97,9 @@ function load() {
 function draw(k, e) {
   $('title').textContent = (offset === 0 ? I.t('today') : G.shortDay(day)) + ' · ' + I.t('g.ws');
   $('tip').textContent = I.t('g.ws.tip');
-  let h = '<div class="gridwrap"><div id="grid">';
+  let h = '<div class="gridwrap"><div id="grid" class="notranslate" translate="no">';
   for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) h += '<div class="cell" data-r="' + i + '" data-c="' + j + '">' + grid[i][j] + '</div>';
-  h += '</div></div><div class="list"><h2>' + T.esc(I.t('g.ws.words')) + '</h2><ul id="wl">' + words.map(w => '<li data-w="' + w + '">' + w + '</li>').join('') + '</ul>' +
+  h += '</div></div><div class="list"><h2>' + T.esc(I.t('g.ws.words')) + '</h2><ul id="wl" class="notranslate" translate="no">' + words.map(w => '<li data-w="' + w + '">' + w + '</li>').join('') + '</ul>' +
     '<div class="src">' + T.esc(k.title) + '<br>' + T.esc(e.title) + '</div></div>';
   $('play').innerHTML = h;
   // paint saved words
