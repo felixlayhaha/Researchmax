@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-title="gm.title">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Games</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  h1.gh { text-align:center; margin:18px 0 4px; font-size:2rem; text-shadow:0 2px 12px rgba(0,0,0,.5); }
+  .total { text-align:center; color:#e9e2f2; margin-bottom:16px; }
+  h2.sec { margin:22px 0 10px; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#d9d0e8; }
+  .tiles { display:grid; gap:14px; }
+  a.tile { position:relative; display:block; overflow:hidden; text-decoration:none; color:#fff; border-radius:18px; padding:20px 22px; min-height:110px;
+    box-shadow:0 8px 26px rgba(0,0,0,.4); border:2px solid rgba(255,255,255,.35); }
+  a.tile:hover { transform:translateY(-2px); }
+  a.tile .big { position:absolute; right:10px; bottom:-14px; font-size:5rem; opacity:.22; line-height:1; }
+  a.tile h3 { margin:0 0 4px; font-size:1.4rem; } a.tile p { margin:0; max-width:78%; opacity:.95; }
+  a.tile .st { display:inline-block; margin-top:8px; font-size:.82rem; background:rgba(0,0,0,.28); border-radius:999px; padding:3px 10px; }
+  .ws { background:linear-gradient(135deg,rgba(18,160,104,.92),rgba(10,98,72,.92)); }
+  .ch { background:linear-gradient(135deg,rgba(247,140,40,.94),rgba(201,84,24,.94)); }
+  .cw { background:linear-gradient(135deg,rgba(120,80,220,.93),rgba(70,40,150,.93)); }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="index.html" data-i18n="home">← Home</a>
+  <h1 class="gh" data-i18n="gm.title">Games</h1>
+  <div class="total" id="total"></div>
+  <h2 class="sec" data-i18n="g.daily">Daily games</h2>
+  <div class="tiles">
+    <a class="tile ws" href="wordsearch.html"><div class="big">🔎</div><h3 data-i18n="g.ws">Word search</h3><p data-i18n="g.ws.sub"></p><span class="st" id="sWs"></span></a>
+    <a class="tile ch" href="character.html"><div class="big">🎭</div><h3 data-i18n="g.ch">Guess the character</h3><p data-i18n="g.ch.sub"></p><span class="st" id="sCh"></span></a>
+  </div>
+  <h2 class="sec" data-i18n="g.weekly">Weekly game</h2>
+  <div class="tiles">
+    <a class="tile cw" href="crossword.html"><div class="big">🧩</div><h3 data-i18n="g.cw">Weekly crossword</h3><p data-i18n="g.cw.sub"></p><span class="st" id="sCw"></span></a>
+  </div>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script src="games.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, G = window.TogetherGames, $ = id => document.getElementById(id);
+function paint() {
+  const d = G.today(), wk = G.monday(d);
+  const w = G.done('ws', d), c = G.done('ch', d);
+  // latest crossword that is open: this week's if it is Sunday, otherwise last week's
+  let open = d >= wk + 6 ? wk : wk - 7; const cw = open >= G.monday(G.FIRST) ? G.done('cw', open) : null;
+  $('total').textContent = I.t('g.pts', { n: G.total() });
+  $('sWs').textContent = w !== null ? I.t('g.done', { n: w }) : I.t('g.todo');
+  $('sCh').textContent = c !== null ? I.t('g.done', { n: c }) : I.t('g.todo');
+  $('sCw').textContent = open < G.monday(G.FIRST) ? I.t('g.cw.opens') : (cw !== null ? I.t('g.done', { n: cw }) : I.t('g.todo'));
+}
+paint(); window.addEventListener('langchange', paint);
+if (window.TogetherCloud && TogetherCloud.configured && TogetherCloud.syncGames) TogetherCloud.syncGames().catch(() => {});
+</script>
+</body>
+</html>

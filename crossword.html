@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-title="g.cw">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Weekly crossword</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+  .pill { background:rgba(255,255,255,.16); backdrop-filter:blur(6px); border-radius:999px; padding:8px 14px; font-size:.9rem; }
+  .wrap { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+  #xw { overflow-x:auto; display:grid; gap:2px; padding:6px; border-radius:14px; background:rgba(255,255,255,.12); flex:0 1 auto; max-width:100%; }
+  .c { position:relative; aspect-ratio:1; background:transparent; }
+  .c.on { background:rgba(255,255,255,.96); border-radius:3px; }
+  .c.hi { background:#ffe9a8; } .c.cur { background:#ffd54a; } .c.bad { background:#fbdcd8; } .c.ok { background:#d8f3e3; }
+  .c input { width:100%; height:100%; border:0; background:transparent; text-align:center; font:700 clamp(.8rem,3.4vw,1.15rem) system-ui; text-transform:uppercase; color:#2a2622;
+    padding:0; border-radius:3px; caret-color:transparent; }
+  .c input:focus { outline:none; }
+  .c i { position:absolute; top:1px; left:2px; font:600 .55rem system-ui; color:#6b6359; font-style:normal; pointer-events:none; }
+  .clues { flex:1 1 220px; min-width:200px; }
+  .clues h2 { margin:10px 0 6px; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#d9d0e8; }
+  .clues ol { list-style:none; margin:0; padding:0; }
+  .clues li { padding:5px 8px; border-radius:8px; cursor:pointer; font-size:.95rem; }
+  .clues li b { display:inline-block; min-width:1.6em; }
+  .clues li.act { background:rgba(255,255,255,.22); } .clues li.fin { opacity:.55; text-decoration:line-through; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; margin:12px 0; }
+  button.primary, button.ghost { border:0; border-radius:999px; padding:10px 18px; font:inherit; font-weight:600; cursor:pointer; }
+  button.primary { background:#fff; color:#2a2622; } button.ghost { background:rgba(255,255,255,.16); color:#fff; }
+  .result { text-align:center; padding:18px; border-radius:16px; background:rgba(255,255,255,.14); margin-top:14px; }
+  .pager { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:16px; }
+  .pager button { border:0; border-radius:999px; padding:8px 14px; font:inherit; background:rgba(255,255,255,.16); color:#fff; cursor:pointer; }
+  .pager button:disabled { opacity:.4; cursor:default; }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="games.html" data-i18n="gm.back">← Games</a>
+  <div class="bar"><span class="pill" id="title">Weekly crossword</span><span class="pill" id="pts"></span></div>
+  <div id="view"></div>
+  <div class="pager"><button id="prev" data-i18n="prev">← Earlier</button><span id="when"></span><button id="next" data-i18n="next">Later →</button></div>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script src="games.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, G = window.TogetherGames, $ = id => document.getElementById(id);
+let data = {}, wk = 0, cur = null, dir = 'a', puz = null, typed = {}, solved = false;
+
+// Place the words on a grid (deterministic): longest first, then the spot that crosses the most letters.
+function layout(entries) {
+  const sorted = entries.slice().sort((a, b) => b.a.length - a.a.length || (a.a < b.a.a ? -1 : 1));
+  let best = null;
+  for (let s = 0; s < Math.min(6, sorted.length); s++) {
+    const r = layoutOnce([sorted[s]].concat(sorted.filter((_, i) => i !== s)));
+    if (!best || r.missing < best.missing || (r.missing === best.missing && r.rows * r.cols < best.rows * best.cols)) best = r;
+  }
+  return best;
+}
+function layoutOnce(words) {
+  const cells = {}, used = { a: {}, d: {} }; // "r,c" -> letter; used: cells already in a word of that direction
+  const placed = [];
+  const get = (r, c) => cells[r + ',' + c];
+  function fits(w, r, c, d) { // d: 'a' across, 'd' down
+    const dr = d === 'd' ? 1 : 0, dc = d === 'a' ? 1 : 0;
+    if (get(r - dr, c - dc)) return -1; if (get(r + dr * w.length, c + dc * w.length)) return -1;
+    let cross = 0;
+    for (let k = 0; k < w.length; k++) {
+      const rr = r + dr * k, cc = c + dc * k, v = get(rr, cc);
+      if (v) { if (v !== w[k] || used[d][rr + ',' + cc]) return -1; cross++; }
+      else { // a new letter must not touch other letters sideways
+        if (get(rr + dc, cc + dr) || get(rr - dc, cc - dr)) return -1;
+      }
+    }
+    return cross;
+  }
+  function put(e, r, c, d) { const dr = d === 'd' ? 1 : 0, dc = d === 'a' ? 1 : 0; for (let k = 0; k < e.a.length; k++) { cells[(r + dr * k) + ',' + (c + dc * k)] = e.a[k]; used[d][(r + dr * k) + ',' + (c + dc * k)] = 1; } placed.push({ e, r, c, d }); }
+  let R0 = 0, R1 = 0, C0 = 0, C1 = words[0].a.length - 1;
+  function box(w, r, c, d) { const r2 = d === 'd' ? r + w.length - 1 : r, c2 = d === 'a' ? c + w.length - 1 : c; return (Math.max(R1, r2) - Math.min(R0, r) + 1) * (Math.max(C1, c2) - Math.min(C0, c) + 1); }
+  put(words[0], 0, 0, 'a');
+  const rest = words.slice(1).slice();
+  let guard = 0;
+  while (rest.length && guard++ < 50) {
+    let progress = false;
+    for (let i = 0; i < rest.length; i++) {
+      const e = rest[i], w = e.a; let best = null;
+      placed.forEach(p => {
+        for (let k = 0; k < w.length; k++) for (let m = 0; m < p.e.a.length; m++) {
+          if (w[k] !== p.e.a[m]) continue;
+          const d = p.d === 'a' ? 'd' : 'a';
+          const r = p.d === 'a' ? p.r - k : p.r + m, c = p.d === 'a' ? p.c + m : p.c - k;
+          const x = fits(w, r, c, d);
+          if (x >= 1) { const bb = box(w, r, c, d), area = bb; if (!best || x > best.x || (x === best.x && area < best.area)) best = { r, c, d, x, area }; }
+        }
+      });
+      if (best) { put(e, best.r, best.c, best.d); R0 = Math.min(R0, best.r); C0 = Math.min(C0, best.c); R1 = Math.max(R1, best.d === 'd' ? best.r + w.length - 1 : best.r); C1 = Math.max(C1, best.d === 'a' ? best.c + w.length - 1 : best.c); rest.splice(i, 1); i--; progress = true; }
+    }
+    if (!progress) break;
+  }
+  let r0 = 1e9, c0 = 1e9, r1 = -1e9, c1 = -1e9;
+  Object.keys(cells).forEach(k => { const [r, c] = k.split(',').map(Number); r0 = Math.min(r0, r); c0 = Math.min(c0, c); r1 = Math.max(r1, r); c1 = Math.max(c1, c); });
+  placed.forEach(p => { p.r -= r0; p.c -= c0; });
+  // number the starts (reading order)
+  const starts = {}; placed.forEach(p => { starts[p.r + ',' + p.c] = 1; });
+  let n = 0; const num = {};
+  for (let r = 0; r <= r1 - r0; r++) for (let c = 0; c <= c1 - c0; c++) if (starts[r + ',' + c]) num[r + ',' + c] = ++n;
+  placed.forEach(p => { p.n = num[p.r + ',' + p.c]; });
+  const L = {}; Object.keys(cells).forEach(k => { const [r, c] = k.split(',').map(Number); L[(r - r0) + ',' + (c - c0)] = cells[k]; });
+  return { rows: r1 - r0 + 1, cols: c1 - c0 + 1, L, placed, num, missing: rest.length };
+}
+
+function weeks() { const t = G.monday(G.today()), out = []; for (let m = G.monday(G.FIRST); m <= t; m += 7) out.push(m); return out; }
+function unlocked(m) { return G.today() >= m + 6; }
+
+function load() {
+  const key = G.done('cw', wk), c = data[wk];
+  $('title').textContent = I.t('g.cw') + ' · ' + G.shortDay(wk) + ' – ' + G.shortDay(wk + 6);
+  $('pts').textContent = I.t('g.pts', { n: G.total() });
+  const ws = weeks(), i = ws.indexOf(wk);
+  $('when').textContent = G.shortDay(wk) + ' – ' + G.shortDay(wk + 6);
+  $('prev').disabled = i <= 0; $('next').disabled = i >= ws.length - 1;
+  if (!unlocked(wk)) { $('view').innerHTML = '<div class="box"><p>' + T.esc(I.t('g.cw.locked', { d: G.dayName(wk + 6) })) + '</p></div>'; puz = null; return; }
+  if (!c) { $('view').innerHTML = '<div class="box"><p>' + T.esc(I.t('g.cw.none')) + '</p></div>'; puz = null; return; }
+  puz = layout(c.entries); solved = key !== null;
+  const p = G.prog('cw', wk); typed = p && p.t ? p.t : {};
+  if (solved) Object.keys(puz.L).forEach(k => { typed[k] = puz.L[k]; });
+  draw();
+}
+
+function wordCells(p) { const out = []; for (let k = 0; k < p.e.a.length; k++) out.push((p.r + (p.d === 'd' ? k : 0)) + ',' + (p.c + (p.d === 'a' ? k : 0))); return out; }
+function wordAt(k, d) { return puz.placed.find(p => p.d === d && wordCells(p).indexOf(k) >= 0); }
+
+function draw() {
+  let h = '<div class="wrap"><div id="xw" style="grid-template-columns:repeat(' + puz.cols + ',minmax(22px,34px))">';
+  for (let r = 0; r < puz.rows; r++) for (let c = 0; c < puz.cols; c++) {
+    const k = r + ',' + c;
+    if (!puz.L[k]) h += '<div class="c"></div>';
+    else h += '<div class="c on" data-k="' + k + '">' + (puz.num[k] ? '<i>' + puz.num[k] + '</i>' : '') + '<input maxlength="1" autocomplete="off" autocapitalize="characters" inputmode="text" value="' + (typed[k] || '') + '"' + (solved ? ' disabled' : '') + '></div>';
+  }
+  h += '</div><div class="clues"><h2>' + T.esc(I.t('g.cw.across')) + '</h2><ol>' + clueList('a') + '</ol><h2>' + T.esc(I.t('g.cw.down')) + '</h2><ol>' + clueList('d') + '</ol>' +
+    (solved ? '' : '<div class="row"><button class="primary" id="chk">' + T.esc(I.t('g.cw.check')) + '</button></div>') + '</div></div><div id="msg"></div>';
+  $('view').innerHTML = h;
+  document.querySelectorAll('.c.on').forEach(el => {
+    const inp = el.querySelector('input'), k = el.dataset.k;
+    el.onclick = () => { if (cur === k) dir = dir === 'a' ? 'd' : 'a'; select(k); };
+    inp.onfocus = () => { if (cur !== k) select(k, true); };
+    inp.oninput = () => { const v = inp.value.toUpperCase().replace(/[^A-Z]/g, ''); inp.value = v.slice(-1); typed[k] = inp.value; save(); if (inp.value) step(1); mark(); check(); };
+    inp.onkeydown = e => {
+      if (e.key === 'Backspace' && !inp.value) { e.preventDefault(); step(-1); const t = cur && document.querySelector('.c[data-k="' + cur + '"] input'); if (t) { t.value = ''; typed[cur] = ''; save(); } }
+      else if (e.key.indexOf('Arrow') === 0) { e.preventDefault(); const [r, c] = k.split(',').map(Number), d = { ArrowLeft: [0, -1], ArrowRight: [0, 1], ArrowUp: [-1, 0], ArrowDown: [1, 0] }[e.key]; const nk = (r + d[0]) + ',' + (c + d[1]); if (puz.L[nk]) { dir = d[0] ? 'd' : 'a'; select(nk); } }
+    };
+  });
+  document.querySelectorAll('.clues li').forEach(li => { li.onclick = () => { const p = puz.placed.find(x => x.n === +li.dataset.n && x.d === li.dataset.d); dir = p.d; select(p.r + ',' + p.c); }; });
+  if ($('chk')) $('chk').onclick = () => check(true);
+  mark();
+  if (solved) done(true);
+}
+function clueList(d) {
+  return puz.placed.filter(p => p.d === d).sort((a, b) => a.n - b.n).map(p => '<li data-n="' + p.n + '" data-d="' + d + '"><b>' + p.n + '.</b> ' + T.esc(p.e.c) + ' <small>(' + p.e.a.length + ')</small></li>').join('');
+}
+function select(k, noFocus) {
+  cur = k;
+  if (!wordAt(k, dir)) dir = dir === 'a' ? 'd' : 'a';
+  mark();
+  const inp = document.querySelector('.c[data-k="' + k + '"] input'); if (inp && !noFocus) { inp.focus(); inp.select(); }
+}
+function step(n) {
+  if (!cur) return; const p = wordAt(cur, dir); if (!p) return;
+  const cs = wordCells(p), i = cs.indexOf(cur) + n; if (i < 0 || i >= cs.length) return;
+  cur = cs[i]; const inp = document.querySelector('.c[data-k="' + cur + '"] input'); if (inp) { inp.focus(); inp.select(); } mark();
+}
+function mark() {
+  document.querySelectorAll('.c.on').forEach(el => el.classList.remove('hi', 'cur'));
+  document.querySelectorAll('.clues li').forEach(li => li.classList.remove('act', 'fin'));
+  puz.placed.forEach(p => { const cs = wordCells(p); if (cs.every(k => typed[k] === puz.L[k])) { const li = document.querySelector('.clues li[data-n="' + p.n + '"][data-d="' + p.d + '"]'); if (li) li.classList.add('fin'); } });
+  if (!cur) return;
+  const p = wordAt(cur, dir); if (p) { wordCells(p).forEach(k => document.querySelector('.c[data-k="' + k + '"]').classList.add('hi')); const li = document.querySelector('.clues li[data-n="' + p.n + '"][data-d="' + p.d + '"]'); if (li) li.classList.add('act'); }
+  const el = document.querySelector('.c[data-k="' + cur + '"]'); if (el) el.classList.add('cur');
+}
+function save() { G.setProg('cw', wk, { t: typed }); }
+function check(show) {
+  const ks = Object.keys(puz.L), full = ks.every(k => typed[k]);
+  if (show) ks.forEach(k => { const el = document.querySelector('.c[data-k="' + k + '"]'); el.classList.remove('bad'); if (typed[k] && typed[k] !== puz.L[k]) el.classList.add('bad'); });
+  if (full && ks.every(k => typed[k] === puz.L[k]) && !solved) { solved = true; document.querySelectorAll('.c input').forEach(i => { i.disabled = true; }); done(false); }
+  else if (show && full) $('msg').innerHTML = '<div class="tip">' + T.esc(I.t('g.cw.wrong')) + '</div>';
+}
+function done(replay) {
+  const had = G.done('cw', wk);
+  if (had === null) G.finish('cw', wk, G.POINTS.cw);
+  const pts = had === null ? G.POINTS.cw : had;
+  $('msg').innerHTML = '<div class="result"><div style="font-size:2.2rem">🎉</div><h2>' + T.esc(I.t('g.cw.won')) + '</h2><p>' + T.esc(I.t(had === null ? 'g.earned' : 'g.alreadyEarned', { n: pts })) + '</p></div>';
+  $('pts').textContent = I.t('g.pts', { n: G.total() });
+}
+
+$('prev').onclick = () => { const ws = weeks(), i = ws.indexOf(wk); if (i > 0) { wk = ws[i - 1]; cur = null; load(); } };
+$('next').onclick = () => { const ws = weeks(), i = ws.indexOf(wk); if (i < ws.length - 1) { wk = ws[i + 1]; cur = null; load(); } };
+window.addEventListener('langchange', () => { if (puz) draw(); else load(); });
+fetch('crosswords.json').then(r => r.json()).then(d => {
+  data = d; const ws = weeks(); wk = ws[ws.length - 1];
+  for (let i = ws.length - 1; i >= 0; i--) if (unlocked(ws[i])) { wk = ws[i]; break; }
+  load();
+}).catch(() => { $('view').textContent = I.t('fail'); });
+</script>
+</body>
+</html>

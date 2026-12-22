@@ -21,6 +21,7 @@
   a.tile p { margin:0; max-width:80%; font-size:.98rem; line-height:1.45; opacity:.95; }
   .knowledge { background:linear-gradient(135deg,rgba(18,160,104,.92),rgba(10,98,72,.92)); }
   .entertain { background:linear-gradient(135deg,rgba(247,140,40,.94),rgba(201,84,24,.94)); }
+  .games { background:linear-gradient(135deg,rgba(120,80,220,.93),rgba(70,40,150,.93)); }
   .quiz { background:linear-gradient(135deg,rgba(54,120,246,.93),rgba(34,66,170,.93)); }
   a.tile.board { background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(226,220,240,.95)); color:#2b2140; border-color:rgba(255,255,255,.8); }
   .board .kicker, .board p { color:#4b3f66; }
@@ -57,6 +58,12 @@
       <h2 data-i18n="tile.q.title">Quiz</h2>
       <p data-i18n="tile.q.sub">Questions drawn from both lists. Beat each other's score.</p>
     </a>
+    <a class="tile games" href="games.html">
+      <div class="big">🧩</div>
+      <div class="kicker" data-i18n="g.tile.kicker">Daily & weekly</div>
+      <h2 data-i18n="gm.title">Games</h2>
+      <p data-i18n="g.tile.sub">Word search, guess the character and a weekly crossword.</p>
+    </a>
     <a class="tile board" href="groups.html">
       <div class="big">🏆</div>
       <div class="kicker" data-i18n="tile.l.kicker">Compete</div>
@@ -76,6 +83,7 @@
 </main>
 
 <script src="i18n.js"></script>
+<script src="schedule.js"></script>
 <script src="site.js"></script>
 <script src="config.js"></script>
 <script src="cloud.js"></script>
@@ -97,9 +105,9 @@ if (wg && window.TogetherCloud && TogetherCloud.configured) {
 }
 
 function setSub(id, text) { const el = $(id); el.removeAttribute('data-i18n'); el.textContent = text; }
-fetch('topics.json').then(r => r.json()).then(list => { setSub('kSub', T.pickFor(list, T.dayNumber(0)).title); }).catch(() => {});
+fetch('topics.json').then(r => r.json()).then(list => { setSub('kSub', T.itemFor(list, T.dayNumber(0), 'k').title); }).catch(() => {});
 fetch('entertainment.json').then(r => r.json()).then(list => {
-  const t = T.pickFor(list, T.dayNumber(0));
+  const t = T.itemFor(list, T.dayNumber(0), 'e');
   setSub('eSub', t.title + ' · ' + t.medium.split(' · ')[0]);
 }).catch(() => {});
 </script>

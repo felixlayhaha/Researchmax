@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-title="g.ws">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Word search</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+  .pill { background:rgba(255,255,255,.16); backdrop-filter:blur(6px); border-radius:999px; padding:8px 14px; font-size:.9rem; }
+  .play { display:flex; gap:16px; flex-wrap:wrap; align-items:flex-start; }
+  .gridwrap { flex:1 1 320px; max-width:520px; }
+  #grid { display:grid; grid-template-columns:repeat(15,1fr); gap:2px; background:rgba(255,255,255,.12); padding:6px; border-radius:14px;
+    touch-action:none; user-select:none; -webkit-user-select:none; position:relative; }
+  .cell { aspect-ratio:1; display:flex; align-items:center; justify-content:center; background:rgba(255,255,255,.92); color:#2a2622; font-weight:700;
+    font-size:clamp(.7rem,3.4vw,1.1rem); border-radius:4px; }
+  .cell.sel { background:#ffd54a; }
+  .cell.f0 { background:#9fe3b9; } .cell.f1 { background:#9cc8ff; } .cell.f2 { background:#ffb3a7; } .cell.f3 { background:#d9b8ff; } .cell.f4 { background:#ffe08a; }
+  .list { flex:1 1 150px; min-width:140px; }
+  .list h2 { margin:0 0 8px; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#d9d0e8; }
+  .list ul { list-style:none; margin:0; padding:0; columns:2; column-gap:12px; }
+  .list li { padding:4px 0; font-weight:600; letter-spacing:.04em; break-inside:avoid; }
+  .list li.got { text-decoration:line-through; opacity:.55; }
+  .tip { font-size:.85rem; color:#e9e2f2; margin:8px 0; }
+  .result { text-align:center; padding:18px; border-radius:16px; background:rgba(255,255,255,.14); margin-top:14px; }
+  .pager { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:16px; }
+  .pager button { border:0; border-radius:999px; padding:8px 14px; font:inherit; background:rgba(255,255,255,.16); color:#fff; cursor:pointer; }
+  .pager button:disabled { opacity:.4; cursor:default; }
+  .src { font-size:.85rem; color:#d9d0e8; margin-top:6px; }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="games.html" data-i18n="gm.back">← Games</a>
+  <div class="bar"><span class="pill" id="title">Word search</span><span class="pill" id="count"></span></div>
+  <div class="tip" id="tip"></div>
+  <div id="play" class="play"></div>
+  <div id="after"></div>
+  <div class="pager"><button id="prev" data-i18n="prev">← Earlier</button><span id="when"></span><button id="next" data-i18n="next">Later →</button></div>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script src="games.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, G = window.TogetherGames, $ = id => document.getElementById(id);
+const N = 15, DIRS = [[0,1],[1,0],[1,1],[-1,1],[0,-1],[-1,0],[-1,-1],[1,-1]];
+const STOP = new Set('WHICH ABOUT THEIR THERE WOULD COULD SHOULD BECAUSE AFTER BEFORE OTHER THOUGH THESE THOSE WHERE WHILE AMONG ALWAYS OFTEN FIRST UNDER BEING SINCE AROUND ANOTHER BETWEEN DURING WITHOUT THROUGH ALREADY PEOPLE STORY WATCH TOGETHER'.split(' '));
+let day = 0, offset = 0, words = [], grid = [], found = {}, topics = [], picks = [], data = {}, sel = [], dragging = false, start = null, solved = false;
+
+function auto(k, e) {
+  const txt = (k.title + ' ' + k.body.join(' ') + ' ' + e.title + ' ' + e.body.join(' ')).toUpperCase().replace(/[ÀÁÂÃÄÅ]/g,'A').replace(/[ÈÉÊË]/g,'E').replace(/[ÍÎÏÌ]/g,'I').replace(/[ÓÒÔÖ]/g,'O').replace(/[ÙÚÛÜ]/g,'U').replace(/Ç/g,'C').replace(/Ñ/g,'N');
+  const cnt = {}; (txt.match(/[A-Z]{6,12}/g) || []).forEach(w => { if (!STOP.has(w)) cnt[w] = (cnt[w] || 0) + 1; });
+  return Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || b.length - a.length || (a < b ? -1 : 1)).slice(0, 10);
+}
+
+function build(list, seed) {
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const r = G.rng(seed + attempt * 7919), g = Array.from({ length: N }, () => Array(N).fill('')), placed = [];
+    const ws = list.slice().sort((a, b) => b.length - a.length);
+    for (const w of ws) {
+      let ok = false;
+      for (let t = 0; t < 300 && !ok; t++) {
+        const d = DIRS[Math.floor(r() * 8)], r0 = Math.floor(r() * N), c0 = Math.floor(r() * N);
+        const r1 = r0 + d[0] * (w.length - 1), c1 = c0 + d[1] * (w.length - 1);
+        if (r1 < 0 || r1 >= N || c1 < 0 || c1 >= N) continue;
+        let fit = true;
+        for (let k = 0; k < w.length; k++) { const v = g[r0 + d[0] * k][c0 + d[1] * k]; if (v && v !== w[k]) { fit = false; break; } }
+        if (!fit) continue;
+        for (let k = 0; k < w.length; k++) g[r0 + d[0] * k][c0 + d[1] * k] = w[k];
+        ok = true; placed.push(w);
+      }
+    }
+    if (placed.length === ws.length || attempt === 29) {
+      const fill = 'ABCDEFGHIJKLMNOPRSTUVWY';
+      for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) if (!g[i][j]) g[i][j] = fill[Math.floor(r() * fill.length)];
+      return { g, placed: list.filter(w => placed.indexOf(w) >= 0) };
+    }
+  }
+}
+
+function load() {
+  day = G.today() + offset;
+  const k = T.itemFor(topics, day, 'k'), e = T.itemFor(picks, day, 'e');
+  const hand = data[day];
+  const list = (hand && hand.length ? hand : auto(k, e)).map(w => w.toUpperCase().replace(/[^A-Z]/g, '')).filter(w => w.length >= 3 && w.length <= N);
+  const b = build(list, day * 31 + 17);
+  grid = b.g; words = b.placed; found = {}; solved = false;
+  const p = G.prog('ws', day); if (p && p.found) p.found.forEach(w => { if (words.indexOf(w) >= 0) found[w] = p.col && p.col[w] != null ? p.col[w] : 0; });
+  solved = G.done('ws', day) !== null || Object.keys(found).length === words.length;
+  draw(k, e);
+}
+
+function draw(k, e) {
+  $('title').textContent = (offset === 0 ? I.t('today') : G.shortDay(day)) + ' · ' + I.t('g.ws');
+  $('tip').textContent = I.t('g.ws.tip');
+  let h = '<div class="gridwrap"><div id="grid">';
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) h += '<div class="cell" data-r="' + i + '" data-c="' + j + '">' + grid[i][j] + '</div>';
+  h += '</div></div><div class="list"><h2>' + T.esc(I.t('g.ws.words')) + '</h2><ul id="wl">' + words.map(w => '<li data-w="' + w + '">' + w + '</li>').join('') + '</ul>' +
+    '<div class="src">' + T.esc(k.title) + '<br>' + T.esc(e.title) + '</div></div>';
+  $('play').innerHTML = h;
+  // paint saved words
+  Object.keys(found).forEach(w => paintWord(w, found[w]));
+  updateCount();
+  $('when').textContent = offset === 0 ? I.t('today') : G.dayName(day);
+  $('next').disabled = offset >= 0; $('prev').disabled = day <= G.FIRST;
+  $('after').innerHTML = '';
+  if (solved) win(true);
+  bind();
+}
+
+function locate(w) { // find the word in the grid (needed to repaint saved words)
+  for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) for (const d of DIRS) {
+    let k = 0; for (; k < w.length; k++) { const r = i + d[0] * k, c = j + d[1] * k; if (r < 0 || r >= N || c < 0 || c >= N || grid[r][c] !== w[k]) break; }
+    if (k === w.length) return Array.from({ length: w.length }, (_, q) => [i + d[0] * q, j + d[1] * q]);
+  }
+  return [];
+}
+function cellEl(r, c) { return $('grid').children[r * N + c]; }
+function paintWord(w, col) {
+  locate(w).forEach(([r, c]) => { const el = cellEl(r, c); el.classList.remove('sel'); el.classList.add('f' + (col % 5)); });
+  const li = document.querySelector('#wl li[data-w="' + w + '"]'); if (li) li.classList.add('got');
+}
+function updateCount() { $('count').textContent = I.t('g.ws.left', { n: words.length - Object.keys(found).length }); }
+
+function cellAt(e) {
+  const rc = $('grid').getBoundingClientRect(), pad = 6;
+  const x = (e.clientX - rc.left - pad) / (rc.width - pad * 2), y = (e.clientY - rc.top - pad) / (rc.height - pad * 2);
+  return [Math.max(0, Math.min(N - 1, Math.floor(y * N))), Math.max(0, Math.min(N - 1, Math.floor(x * N)))];
+}
+function pathTo(a, b) { // straight line from a towards b, snapped to one of 8 directions
+  const dr = b[0] - a[0], dc = b[1] - a[1];
+  if (!dr && !dc) return [a];
+  const ang = Math.atan2(dr, dc), k = Math.round(ang / (Math.PI / 4)), d = [Math.round(Math.sin(k * Math.PI / 4)), Math.round(Math.cos(k * Math.PI / 4))];
+  const len = Math.max(1, Math.round((dr * d[0] + dc * d[1]) / (d[0] && d[1] ? 2 : 1)));
+  const out = []; for (let q = 0; q <= len; q++) { const r = a[0] + d[0] * q, c = a[1] + d[1] * q; if (r < 0 || r >= N || c < 0 || c >= N) break; out.push([r, c]); }
+  return out;
+}
+function showSel() { document.querySelectorAll('.cell.sel').forEach(el => el.classList.remove('sel')); sel.forEach(([r, c]) => cellEl(r, c).classList.add('sel')); }
+
+function bind() {
+  const g = $('grid');
+  g.onpointerdown = e => { if (solved) return; e.preventDefault(); dragging = true; start = cellAt(e); sel = [start]; showSel(); try { g.setPointerCapture(e.pointerId); } catch (x) {} };
+  g.onpointermove = e => { if (!dragging) return; sel = pathTo(start, cellAt(e)); showSel(); };
+  const end = () => {
+    if (!dragging) return; dragging = false;
+    const s = sel.map(([r, c]) => grid[r][c]).join(''), rev = s.split('').reverse().join('');
+    const w = words.find(x => !(x in found) && (x === s || x === rev));
+    if (w) {
+      found[w] = Object.keys(found).length; paintWord(w, found[w]);
+      G.setProg('ws', day, { found: Object.keys(found), col: found });
+      updateCount();
+      if (Object.keys(found).length === words.length) { solved = true; win(false); }
+    }
+    sel = []; showSel();
+  };
+  g.onpointerup = end; g.onpointercancel = end;
+}
+
+function win(replay) {
+  const had = G.done('ws', day);
+  if (had === null) G.finish('ws', day, G.POINTS.ws);
+  const pts = had === null ? G.POINTS.ws : had;
+  $('after').innerHTML = '<div class="result"><div style="font-size:2.2rem">🎉</div><h2>' + T.esc(I.t('g.ws.won')) + '</h2><p>' +
+    T.esc(I.t(had === null ? 'g.earned' : 'g.alreadyEarned', { n: pts })) + '</p><p><a href="games.html" style="color:#fff">' + T.esc(I.t('gm.back')) + '</a></p></div>';
+}
+
+$('prev').onclick = () => { if (day > G.FIRST) { offset--; load(); } };
+$('next').onclick = () => { if (offset < 0) { offset++; load(); } };
+window.addEventListener('langchange', () => { if (words.length) draw(T.itemFor(topics, day, 'k'), T.itemFor(picks, day, 'e')); });
+
+Promise.all([fetch('topics.json').then(r => r.json()), fetch('entertainment.json').then(r => r.json()), fetch('wordsearch.json').then(r => r.json()).catch(() => ({}))])
+  .then(([a, b, c]) => { topics = a; picks = b; data = c; load(); })
+  .catch(() => { $('play').textContent = I.t('fail'); });
+</script>
+</body>
+</html>

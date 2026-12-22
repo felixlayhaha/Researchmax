@@ -60,6 +60,16 @@
     });
   }
 
+  // push this device's finished game results (word search, character, crossword); the first result of each counts
+  async function syncGames() {
+    let a = {};
+    try { a = JSON.parse(localStorage.getItem('together.games') || '{}') || {}; } catch (e) {}
+    const g = [], k = [], p = [];
+    Object.keys(a).forEach(game => Object.keys(a[game]).forEach(key => { g.push(game); k.push(Number(key)); p.push(a[game][key]); }));
+    if (!g.length) return;
+    await rpc('submit_game_points', { p_games: g, p_keys: k, p_pts: p });
+  }
+
   function streakOf(days, today) {
     const set = new Set(days || []);
     let d = set.has(today) ? today : today - 1, n = 0;
@@ -87,6 +97,8 @@
     makeRecovery: () => rpc('make_recovery'),
     recover: code => rpc('recover', { p_code: code }),
     syncScores,
+    syncGames,
+    gameBoard: code => rpc('game_board', { p_code: code }),
     streakOf
   };
 })();

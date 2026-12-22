@@ -195,7 +195,7 @@ function drawBoard() {
 }
 
 async function loadBoard() {
-  try { await C.syncScores().catch(() => {}); rows = await C.board(code); drawBoard(); } catch (e) { fail(e); }
+  try { await C.syncScores().catch(() => {}); if (C.syncGames) await C.syncGames().catch(() => {}); rows = await C.board(code); try { const gb = await C.gameBoard(code); const gm = {}; gb.forEach(x => { gm[x.nickname] = Number(x.pts); }); rows.forEach(r => { r.pts = Number(r.pts) + (gm[r.nickname] || 0); }); } catch (e) {} drawBoard(); } catch (e) { fail(e); }
 }
 
 function show(t) {

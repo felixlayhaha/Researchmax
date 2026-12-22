@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-title="g.ch">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Guess the character</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+  .pill { background:rgba(255,255,255,.16); backdrop-filter:blur(6px); border-radius:999px; padding:8px 14px; font-size:.9rem; }
+  .hint { padding:14px 16px; margin:10px 0; border-radius:14px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.25); }
+  .hint b { display:block; font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:#d9d0e8; margin-bottom:4px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; margin:12px 0; }
+  button.primary, button.ghost { border:0; border-radius:999px; padding:12px 20px; font:inherit; font-weight:600; cursor:pointer; }
+  button.primary { background:#fff; color:#2a2622; } button.ghost { background:rgba(255,255,255,.16); color:#fff; }
+  button.opt { display:block; width:100%; text-align:left; padding:14px 16px; margin:10px 0; border:2px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.93); color:#2a2622; border-radius:12px; font:inherit; font-size:1.02rem; cursor:pointer; }
+  button.opt:hover:not(:disabled) { border-color:#fff; }
+  button.opt.ok { background:#d8f3e3; border-color:#1f9d55; } button.opt.bad { background:#fbdcd8; border-color:#c0392b; }
+  .box a { color:#a14429; }
+  .pager { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-top:16px; }
+  .pager button { border:0; border-radius:999px; padding:8px 14px; font:inherit; background:rgba(255,255,255,.16); color:#fff; cursor:pointer; }
+  .pager button:disabled { opacity:.4; cursor:default; }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="games.html" data-i18n="gm.back">← Games</a>
+  <div class="bar"><span class="pill" id="title">Guess the character</span><span class="pill" id="pts"></span></div>
+  <div id="view"></div>
+  <div class="pager"><button id="prev" data-i18n="prev">← Earlier</button><span id="when"></span><button id="next" data-i18n="next">Later →</button></div>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script src="games.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, G = window.TogetherGames, $ = id => document.getElementById(id);
+let data = {}, day = 0, offset = 0, shown = 1, choosing = false, opts = [], result = null;
+
+function shuffle(a) { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; }
+
+function load() {
+  day = G.today() + offset;
+  const c = data[day], p = G.prog('ch', day);
+  shown = p && p.shown ? p.shown : 1; choosing = !!(p && p.choosing);
+  const fin = G.done('ch', day);
+  result = fin !== null ? (p && p.result) || { pts: fin, picked: null } : null;
+  opts = c ? shuffle([c.name].concat(c.wrong)) : [];
+  draw();
+}
+
+function draw() {
+  const c = data[day];
+  $('title').textContent = (offset === 0 ? I.t('today') : G.shortDay(day)) + ' · ' + I.t('g.ch');
+  $('when').textContent = offset === 0 ? I.t('today') : G.dayName(day);
+  $('next').disabled = offset >= 0; $('prev').disabled = day <= G.FIRST;
+  $('pts').textContent = I.t('g.pts', { n: G.total() });
+  if (!c) { $('view').innerHTML = '<div class="box"><p>' + T.esc(I.t('g.ch.none')) + '</p></div>'; return; }
+  let h = '<div class="tip" style="margin-bottom:8px">' + T.esc(I.t('g.ch.intro')) + '</div>';
+  const n = result ? 3 : shown;
+  for (let i = 0; i < n; i++) h += '<div class="hint"><b>' + T.esc(I.t('g.ch.hintn', { n: i + 1 })) + '</b>' + T.esc(c.hints[i]) + '</div>';
+  if (!result && !choosing) {
+    h += '<div class="row">' + (shown < 3 ? '<button class="ghost" id="more">' + T.esc(I.t('g.ch.more')) + '</button>' : '') +
+      '<button class="primary" id="know">' + T.esc(I.t('g.ch.know')) + '</button></div>';
+  } else {
+    h += '<div id="opts">' + opts.map((o, i) => '<button class="opt" data-i="' + i + '"' + (result ? ' disabled' : '') + '>' + T.esc(o) + '</button>').join('') + '</div>';
+  }
+  if (result) {
+    const ok = result.pts > 0;
+    h += '<div class="box"><h2>' + T.esc(I.t(ok ? 'g.ch.correct' : 'g.ch.wrong')) + '</h2><p>' + T.esc(c.explain) + '</p><p><b>' + T.esc(I.t(ok ? 'g.earned' : 'g.ch.noPts', { n: result.pts })) + '</b></p></div>';
+  }
+  $('view').innerHTML = h;
+  if ($('more')) $('more').onclick = () => { shown++; G.setProg('ch', day, { shown, choosing }); draw(); };
+  if ($('know')) $('know').onclick = () => { choosing = true; G.setProg('ch', day, { shown, choosing }); draw(); };
+  document.querySelectorAll('button.opt').forEach(b => { b.onclick = () => pick(+b.dataset.i); });
+  if (result) document.querySelectorAll('button.opt').forEach((b, i) => { if (opts[i] === c.name) b.classList.add('ok'); else if (result.picked === opts[i]) b.classList.add('bad'); });
+}
+
+function pick(i) {
+  const c = data[day], right = opts[i] === c.name;
+  const pts = right ? Math.max(1, G.POINTS.ch + 1 - shown) : 0;
+  result = { pts, picked: opts[i] };
+  G.setProg('ch', day, { shown, choosing: true, result });
+  G.finish('ch', day, pts);
+  draw();
+}
+
+$('prev').onclick = () => { if (day > G.FIRST) { offset--; load(); } };
+$('next').onclick = () => { if (offset < 0) { offset++; load(); } };
+window.addEventListener('langchange', draw);
+fetch('characters.json').then(r => r.json()).then(d => { data = d; load(); }).catch(() => { $('view').textContent = I.t('fail'); });
+</script>
+</body>
+</html>

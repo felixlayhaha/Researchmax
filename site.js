@@ -168,6 +168,12 @@
     return Math.floor(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 86400000) + (offset || 0);
   }
   function pickFor(list, day) { return list[((day % list.length) + list.length) % list.length]; }
+  // key is 'k' (topics) or 'e' (picks). Days in the frozen schedule always give the same item.
+  function itemFor(list, day, key) {
+    const s = window.TOGETHER_SCHEDULE;
+    if (s && s[key] && day >= s.start && day < s.start + s[key].length) { const id = s[key][day - s.start]; const f = list.find(x => x.id === id); if (f) return f; }
+    return pickFor(list, day);
+  }
   function dateLabel(offset) {
     return new Date(dayNumber(offset) * 86400000).toLocaleDateString(window.TogetherI18n ? window.TogetherI18n.locale() : undefined, { weekday:'long', year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
   }
@@ -176,5 +182,5 @@
   function inline(s) { return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>'); }
 
   applyWallpaper();
-  window.Together = { THEMES, themeForQuestion, applyTheme, applyWallpaper, setWallpaperFromFile, clearWallpaper, fileToDataUrl, setWallpaperData, wallpaperGroup, dayNumber, pickFor, dateLabel, esc, inline };
+  window.Together = { THEMES, themeForQuestion, applyTheme, applyWallpaper, setWallpaperFromFile, clearWallpaper, fileToDataUrl, setWallpaperData, wallpaperGroup, dayNumber, pickFor, itemFor, dateLabel, esc, inline };
 })();
