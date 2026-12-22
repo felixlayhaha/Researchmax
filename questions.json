@@ -4184,16 +4184,16 @@
         "section":  "entertainment",
         "genre":  "Asian, Latin, African \u0026 MENA Music",
         "difficulty":  1,
-        "question":  "Umm Kulthum, the \u0027Star of the East\u0027, was a singer from which country?",
+        "question":  "Which Algerian singer, born in Oran in 1960, is widely known as the \"King of Rai\"?",
         "options":  [
-                        "Egypt",
-                        "Lebanon",
-                        "Iraq",
-                        "Morocco"
+                        "Khaled",
+                        "Fairuz",
+                        "Amr Diab",
+                        "Youssou N\u0027Dour"
                     ],
         "answer":  0,
-        "explanation":  "Her concerts were broadcast on the radio, and about four million people are said to have attended her funeral in 1975.",
-        "source":  "https://en.wikipedia.org/wiki/Umm_Kulthum",
+        "explanation":  "Khaled (Cheb Khaled) helped bring raï, a style of Algerian folk music, to a worldwide audience by mixing in Western instruments and studio techniques. How he got the title is told differently in different accounts.",
+        "source":  "https://en.wikipedia.org/wiki/Khaled_(musician)",
         "type":  "evergreen",
         "checked":  true,
         "batch":  6
@@ -5742,16 +5742,16 @@
         "section":  "entertainment",
         "genre":  "East Asian Film",
         "difficulty":  1,
-        "question":  "Who directed Seven Samurai (1954)?",
+        "question":  "Which 1957 film by Akira Kurosawa reworks Shakespeare\u0027s Macbeth in feudal Japan?",
         "options":  [
-                        "Yasujiro Ozu",
-                        "Kenji Mizoguchi",
-                        "Akira Kurosawa",
-                        "Takeshi Kitano"
+                        "Ran",
+                        "Throne of Blood",
+                        "Rashomon",
+                        "Ikiru"
                     ],
-        "answer":  2,
-        "explanation":  "Akira Kurosawa directed it, with Toshiro Mifune and Takashi Shimura among the leads.",
-        "source":  "https://en.wikipedia.org/wiki/Seven_Samurai",
+        "answer":  1,
+        "explanation":  "Throne of Blood (Kumonosu-jo) moves Macbeth to feudal Japan, with Toshiro Mifune as the warlord Washizu. Ran (1985) is Kurosawa\u0027s other Shakespeare reworking, based on King Lear.",
+        "source":  "https://en.wikipedia.org/wiki/Throne_of_Blood",
         "type":  "evergreen",
         "checked":  true,
         "batch":  8
