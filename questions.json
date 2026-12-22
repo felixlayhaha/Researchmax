@@ -39294,18 +39294,18 @@
     {
         "id":  "k44-019",
         "section":  "knowledge",
-        "genre":  "Politics, Law \u0026 Governance",
+        "genre":  "Society, Food, Health \u0026 Sport",
         "difficulty":  1,
-        "question":  "Which country was the first self governing country to give women the vote in national elections?",
+        "question":  "In which year did the Stoke Mandeville Games, the forerunner of the Paralympics, begin?",
         "options":  [
-                        "New Zealand",
-                        "The United States",
-                        "Britain",
-                        "France"
+                        "1948",
+                        "1936",
+                        "1960",
+                        "1972"
                     ],
         "answer":  0,
-        "explanation":  "It happened in 1893.",
-        "source":  "https://nzhistory.govt.nz/politics/womens-suffrage",
+        "explanation":  "They began on 29 July 1948, the opening day of the London Olympics.",
+        "source":  "https://www.britannica.com/biography/Ludwig-Guttmann",
         "type":  "evergreen",
         "checked":  true,
         "batch":  44
@@ -39313,18 +39313,18 @@
     {
         "id":  "k44-020",
         "section":  "knowledge",
-        "genre":  "Politics, Law \u0026 Governance",
+        "genre":  "Society, Food, Health \u0026 Sport",
         "difficulty":  2,
-        "question":  "Who led the New Zealand suffrage campaign?",
+        "question":  "In which English hospital were the first Games held?",
         "options":  [
-                        "Kate Sheppard",
-                        "Emmeline Pankhurst",
-                        "Susan B. Anthony",
-                        "Millicent Fawcett"
+                        "Stoke Mandeville Hospital",
+                        "Guy\u0027s Hospital",
+                        "St Thomas\u0027 Hospital",
+                        "Addenbrooke\u0027s Hospital"
                     ],
         "answer":  0,
-        "explanation":  "She appears on the ten dollar note.",
-        "source":  "https://nzhistory.govt.nz/politics/womens-suffrage",
+        "explanation":  "It is in Buckinghamshire, and is known as the home of the Paralympic movement.",
+        "source":  "https://www.britannica.com/biography/Ludwig-Guttmann",
         "type":  "evergreen",
         "checked":  true,
         "batch":  44
@@ -39860,5 +39860,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  44
+    },
+    {
+        "id":  "k45-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which Persian king led the invasion of Greece in 480 BCE?",
+        "options":  [
+                        "Xerxes",
+                        "Darius",
+                        "Cyrus",
+                        "Artaxerxes"
+                    ],
+        "answer":  0,
+        "explanation":  "He was the son of Darius.",
+        "source":  "https://www.worldhistory.org/Battle_of_Salamis/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Athenian leader urged the Greeks to fight at Salamis?",
+        "options":  [
+                        "Themistocles",
+                        "Pericles",
+                        "Solon",
+                        "Cleisthenes"
+                    ],
+        "answer":  0,
+        "explanation":  "He had also pushed Athens to build a fleet.",
+        "source":  "https://www.worldhistory.org/Battle_of_Salamis/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which city was Marco Polo born?",
+        "options":  [
+                        "Venice",
+                        "Genoa",
+                        "Florence",
+                        "Rome"
+                    ],
+        "answer":  0,
+        "explanation":  "His book is called Il Milione in Italian.",
+        "source":  "https://www.britannica.com/biography/Marco-Polo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Who ruled the Mongol empire in China when Marco Polo visited?",
+        "options":  [
+                        "Kublai Khan",
+                        "Genghis Khan",
+                        "Timur",
+                        "Ogedei Khan"
+                    ],
+        "answer":  0,
+        "explanation":  "He was the grandson of Genghis Khan.",
+        "source":  "https://www.britannica.com/biography/Marco-Polo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which two countries fought the Cod Wars?",
+        "options":  [
+                        "Iceland and Britain",
+                        "Norway and Denmark",
+                        "Canada and Spain",
+                        "Ireland and France"
+                    ],
+        "answer":  0,
+        "explanation":  "One of them is a small North Atlantic island.",
+        "source":  "https://www.britannica.com/event/Cod-Wars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What fishing limit did Iceland declare in 1975?",
+        "options":  [
+                        "200 nautical miles",
+                        "12 nautical miles",
+                        "50 nautical miles",
+                        "4 nautical miles"
+                    ],
+        "answer":  0,
+        "explanation":  "It became a model for international law.",
+        "source":  "https://www.britannica.com/event/Cod-Wars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which two countries share the Sundarbans mangrove forest?",
+        "options":  [
+                        "Bangladesh and India",
+                        "Pakistan and India",
+                        "Myanmar and Thailand",
+                        "Sri Lanka and India"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies on the Ganges delta.",
+        "source":  "https://whc.unesco.org/en/list/798",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which large cat is famous in the Sundarbans for swimming between islands?",
+        "options":  [
+                        "The Bengal tiger",
+                        "The lion",
+                        "The leopard",
+                        "The jaguar"
+                    ],
+        "answer":  0,
+        "explanation":  "It hunts in mud and water.",
+        "source":  "https://whc.unesco.org/en/list/798",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Who first described the jittery motion of pollen grains in water in 1827?",
+        "options":  [
+                        "Robert Brown",
+                        "Albert Einstein",
+                        "Isaac Newton",
+                        "Jean Perrin"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a Scottish botanist.",
+        "source":  "https://www.britannica.com/science/Brownian-motion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which physicist\u0027s 1905 paper explained Brownian motion with molecular collisions?",
+        "options":  [
+                        "Albert Einstein",
+                        "Niels Bohr",
+                        "Max Planck",
+                        "Marie Curie"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked at the Bern patent office.",
+        "source":  "https://www.britannica.com/science/Brownian-motion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which gases did the Miller-Urey experiment use besides water vapour?",
+        "options":  [
+                        "Methane, ammonia and hydrogen",
+                        "Oxygen and nitrogen",
+                        "Helium and neon",
+                        "Carbon monoxide and chlorine"
+                    ],
+        "answer":  0,
+        "explanation":  "They stood for the early atmosphere.",
+        "source":  "https://www.britannica.com/science/Miller-Urey-experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What did Stanley Miller find in the water after a week?",
+        "options":  [
+                        "Amino acids",
+                        "Bacteria",
+                        "Sugar crystals",
+                        "Oil"
+                    ],
+        "answer":  0,
+        "explanation":  "They are the building blocks of proteins.",
+        "source":  "https://www.britannica.com/science/Miller-Urey-experiment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What are the animals that build coral reefs called?",
+        "options":  [
+                        "Polyps",
+                        "Larvae",
+                        "Sponges",
+                        "Mussels"
+                    ],
+        "answer":  0,
+        "explanation":  "They are related to jellyfish.",
+        "source":  "https://www.gbrmpa.gov.au/the-reef/reef-facts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the loss of colour in stressed coral called?",
+        "options":  [
+                        "Bleaching",
+                        "Blooming",
+                        "Fading",
+                        "Shedding"
+                    ],
+        "answer":  0,
+        "explanation":  "The corals expel their algae.",
+        "source":  "https://www.gbrmpa.gov.au/the-reef/reef-facts",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Who proposed the Riemann hypothesis in 1859?",
+        "options":  [
+                        "Bernhard Riemann",
+                        "Leonhard Euler",
+                        "Carl Gauss",
+                        "David Hilbert"
+                    ],
+        "answer":  0,
+        "explanation":  "It concerns a function related to the primes.",
+        "source":  "https://www.claymath.org/millennium/riemann-hypothesis/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What is the prize for solving the Riemann hypothesis?",
+        "options":  [
+                        "One million dollars",
+                        "One thousand dollars",
+                        "Ten million dollars",
+                        "A gold medal only"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Millennium Prize Problem.",
+        "source":  "https://www.claymath.org/millennium/riemann-hypothesis/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which company did Martin Cooper work for when he made the first handheld mobile call?",
+        "options":  [
+                        "Motorola",
+                        "Nokia",
+                        "Apple",
+                        "AT\u0026T"
+                    ],
+        "answer":  0,
+        "explanation":  "The call was made in 1973.",
+        "source":  "https://www.britannica.com/biography/Martin-Cooper",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What was the first handheld phone prototype called?",
+        "options":  [
+                        "The DynaTAC",
+                        "The Brick 3000",
+                        "The Razr",
+                        "The Startac"
+                    ],
+        "answer":  0,
+        "explanation":  "Its nickname was the brick.",
+        "source":  "https://www.britannica.com/biography/Martin-Cooper",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "In which country was the gas field behind Dutch disease discovered?",
+        "options":  [
+                        "The Netherlands",
+                        "Norway",
+                        "Germany",
+                        "Belgium"
+                    ],
+        "answer":  0,
+        "explanation":  "The field was at Slochteren in Groningen.",
+        "source":  "https://www.imf.org/external/pubs/ft/fandd/2003/09/ebrahim.htm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which country set up a large state fund to manage its oil wealth in 1990?",
+        "options":  [
+                        "Norway",
+                        "Nigeria",
+                        "Venezuela",
+                        "Argentina"
+                    ],
+        "answer":  0,
+        "explanation":  "It is one of the largest sovereign wealth funds.",
+        "source":  "https://www.nbim.no/en/the-fund/about-the-fund/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "How many electoral votes does a US presidential candidate need to win?",
+        "options":  [
+                        "270",
+                        "218",
+                        "300",
+                        "435"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a majority of 538.",
+        "source":  "https://www.archives.gov/electoral-college",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which amendment gave Washington DC three electoral votes?",
+        "options":  [
+                        "The Twenty-Third",
+                        "The First",
+                        "The Fifth",
+                        "The Twelfth"
+                    ],
+        "answer":  0,
+        "explanation":  "It was ratified in 1961.",
+        "source":  "https://www.archives.gov/electoral-college",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "Who carried out the learned helplessness experiments in the 1960s?",
+        "options":  [
+                        "Martin Seligman and Steven Maier",
+                        "Stanley Milgram",
+                        "Philip Zimbardo",
+                        "Solomon Asch"
+                    ],
+        "answer":  0,
+        "explanation":  "They worked at the University of Pennsylvania.",
+        "source":  "https://www.apa.org/topics/learned-helplessness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "k45-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which doctor started the Stoke Mandeville Games in 1948?",
+        "options":  [
+                        "Ludwig Guttmann",
+                        "Jonas Salk",
+                        "Joseph Lister",
+                        "Albert Schweitzer"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a German born neurologist.",
+        "source":  "https://www.britannica.com/biography/Ludwig-Guttmann",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed To Be or Not to Be (1942)?",
+        "options":  [
+                        "Ernst Lubitsch",
+                        "Billy Wilder",
+                        "Alfred Hitchcock",
+                        "Frank Capra"
+                    ],
+        "answer":  0,
+        "explanation":  "His style was called the Lubitsch touch.",
+        "source":  "https://en.wikipedia.org/wiki/To_Be_or_Not_to_Be_(1942_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which city is To Be or Not to Be set?",
+        "options":  [
+                        "Warsaw",
+                        "Berlin",
+                        "Paris",
+                        "London"
+                    ],
+        "answer":  0,
+        "explanation":  "The German army invades in 1939.",
+        "source":  "https://en.wikipedia.org/wiki/To_Be_or_Not_to_Be_(1942_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed Jules and Jim?",
+        "options":  [
+                        "Francois Truffaut",
+                        "Jean-Luc Godard",
+                        "Jean Renoir",
+                        "Louis Malle"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made The 400 Blows.",
+        "source":  "https://en.wikipedia.org/wiki/Jules_and_Jim",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who plays Catherine in Jules and Jim?",
+        "options":  [
+                        "Jeanne Moreau",
+                        "Brigitte Bardot",
+                        "Catherine Deneuve",
+                        "Simone Signoret"
+                    ],
+        "answer":  0,
+        "explanation":  "The film made her an international star.",
+        "source":  "https://en.wikipedia.org/wiki/Jules_and_Jim",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Which Shakespeare play is Throne of Blood based on?",
+        "options":  [
+                        "Macbeth",
+                        "Hamlet",
+                        "King Lear",
+                        "Othello"
+                    ],
+        "answer":  0,
+        "explanation":  "A prophecy is made in a misty forest.",
+        "source":  "https://en.wikipedia.org/wiki/Throne_of_Blood",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who plays Washizu in Throne of Blood?",
+        "options":  [
+                        "Toshiro Mifune",
+                        "Takashi Shimura",
+                        "Tatsuya Nakadai",
+                        "Ken Watanabe"
+                    ],
+        "answer":  0,
+        "explanation":  "He often worked with Kurosawa.",
+        "source":  "https://en.wikipedia.org/wiki/Throne_of_Blood",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Salaam Bombay!?",
+        "options":  [
+                        "Mira Nair",
+                        "Deepa Mehta",
+                        "Satyajit Ray",
+                        "Shekhar Kapur"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her first feature film.",
+        "source":  "https://en.wikipedia.org/wiki/Salaam_Bombay!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which Cannes prize for a first feature did Salaam Bombay! win?",
+        "options":  [
+                        "The Camera d\u0027Or",
+                        "The Palme d\u0027Or",
+                        "The Grand Prix",
+                        "The Jury Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "It was awarded in 1988.",
+        "source":  "https://en.wikipedia.org/wiki/Salaam_Bombay!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed Where Is the Friend\u0027s House?",
+        "options":  [
+                        "Abbas Kiarostami",
+                        "Asghar Farhadi",
+                        "Jafar Panahi",
+                        "Mohsen Makhmalbaf"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the first of the Koker trilogy.",
+        "source":  "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "What does the boy Ahmed try to return to his friend?",
+        "options":  [
+                        "A notebook",
+                        "A pencil",
+                        "A coat",
+                        "A book bag"
+                    ],
+        "answer":  0,
+        "explanation":  "It means his friend might avoid expulsion.",
+        "source":  "https://en.wikipedia.org/wiki/Where_Is_the_Friend%27s_House%3F",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-011",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Which film is generally seen as the start of Nollywood?",
+        "options":  [
+                        "Living in Bondage",
+                        "Black Girl",
+                        "Touki Bouki",
+                        "Tsotsi"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out in 1992 on videotape.",
+        "source":  "https://en.wikipedia.org/wiki/Living_in_Bondage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-012",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "In which country is Nollywood based?",
+        "options":  [
+                        "Nigeria",
+                        "Ghana",
+                        "Kenya",
+                        "South Africa"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the most populous country in Africa.",
+        "source":  "https://en.wikipedia.org/wiki/Nollywood",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which army company does Band of Brothers follow?",
+        "options":  [
+                        "Easy Company",
+                        "Alpha Company",
+                        "Bravo Company",
+                        "Charlie Company"
+                    ],
+        "answer":  0,
+        "explanation":  "It belonged to the 101st Airborne.",
+        "source":  "https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who wrote the book on which Band of Brothers is based?",
+        "options":  [
+                        "Stephen Ambrose",
+                        "Tom Clancy",
+                        "Cornelius Ryan",
+                        "John Keegan"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an American historian.",
+        "source":  "https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-015",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "In which country does The Cove take place?",
+        "options":  [
+                        "Japan",
+                        "China",
+                        "Australia",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "The town is called Taiji.",
+        "source":  "https://en.wikipedia.org/wiki/The_Cove_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-016",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which animals are the subject of The Cove?",
+        "options":  [
+                        "Dolphins",
+                        "Whales",
+                        "Sharks",
+                        "Seals"
+                    ],
+        "answer":  0,
+        "explanation":  "Ric O\u0027Barry once trained the animals for a TV show.",
+        "source":  "https://en.wikipedia.org/wiki/The_Cove_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-017",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What famous message appears in The Oregon Trail when someone falls ill?",
+        "options":  [
+                        "You have died of dysentery",
+                        "Game over",
+                        "Try again",
+                        "You are lost"
+                    ],
+        "answer":  0,
+        "explanation":  "It became a joke in popular culture.",
+        "source":  "https://en.wikipedia.org/wiki/The_Oregon_Trail_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-018",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "In which US state was the first Oregon Trail game made at a college?",
+        "options":  [
+                        "Minnesota",
+                        "Oregon",
+                        "Texas",
+                        "Maine"
+                    ],
+        "answer":  0,
+        "explanation":  "The college is Carleton.",
+        "source":  "https://en.wikipedia.org/wiki/The_Oregon_Trail_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "In Baba Is You, what changes when you push word blocks?",
+        "options":  [
+                        "The rules of the level",
+                        "The music",
+                        "The colour of the screen",
+                        "The number of lives"
+                    ],
+        "answer":  0,
+        "explanation":  "The rules are written as sentences.",
+        "source":  "https://en.wikipedia.org/wiki/Baba_Is_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In which country is the designer of Baba Is You from?",
+        "options":  [
+                        "Finland",
+                        "Japan",
+                        "Canada",
+                        "Brazil"
+                    ],
+        "answer":  0,
+        "explanation":  "He goes by the name Hempuli.",
+        "source":  "https://en.wikipedia.org/wiki/Baba_Is_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Count of Monte Cristo?",
+        "options":  [
+                        "Alexandre Dumas",
+                        "Victor Hugo",
+                        "Honore de Balzac",
+                        "Gustave Flaubert"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote The Three Musketeers.",
+        "source":  "https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which prison is Edmond Dantes held?",
+        "options":  [
+                        "The Chateau d\u0027If",
+                        "The Bastille",
+                        "The Tower of London",
+                        "Alcatraz"
+                    ],
+        "answer":  0,
+        "explanation":  "It is on an island off Marseille.",
+        "source":  "https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-023",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote My Name Is Red?",
+        "options":  [
+                        "Orhan Pamuk",
+                        "Elif Shafak",
+                        "Yasar Kemal",
+                        "Nazim Hikmet"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the Nobel Prize in 2006.",
+        "source":  "https://en.wikipedia.org/wiki/My_Name_Is_Red",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
+    },
+    {
+        "id":  "e45-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "In which prison was Johnny Cash\u0027s 1968 live album recorded?",
+        "options":  [
+                        "Folsom State Prison",
+                        "San Quentin",
+                        "Sing Sing",
+                        "Alcatraz"
+                    ],
+        "answer":  0,
+        "explanation":  "The album is named after it.",
+        "source":  "https://en.wikipedia.org/wiki/At_Folsom_Prison",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  45
     }
 ]
