@@ -43508,5 +43508,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  48
+    },
+    {
+        "id":  "k49-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "From which sea creature was Tyrian purple dye made?",
+        "options":  [
+                        "Sea snails",
+                        "Squid",
+                        "Crabs",
+                        "Oysters"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from murex snails.",
+        "source":  "https://www.britannica.com/technology/Tyrian-purple",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which ancient Phoenician city gave Tyrian purple its name?",
+        "options":  [
+                        "Tyre",
+                        "Carthage",
+                        "Byblos",
+                        "Sidon"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies in modern Lebanon.",
+        "source":  "https://www.britannica.com/technology/Tyrian-purple",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which country did Vasco da Gama sail for?",
+        "options":  [
+                        "Portugal",
+                        "Spain",
+                        "England",
+                        "Italy"
+                    ],
+        "answer":  0,
+        "explanation":  "He left Lisbon in 1497.",
+        "source":  "https://www.britannica.com/biography/Vasco-da-Gama",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "On which Indian coast city did da Gama land in 1498?",
+        "options":  [
+                        "Calicut",
+                        "Bombay",
+                        "Madras",
+                        "Goa"
+                    ],
+        "answer":  0,
+        "explanation":  "It is now called Kozhikode.",
+        "source":  "https://www.britannica.com/biography/Vasco-da-Gama",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did the Live Aid concerts take place?",
+        "options":  [
+                        "1985",
+                        "1975",
+                        "1995",
+                        "1969"
+                    ],
+        "answer":  0,
+        "explanation":  "They were held on 13 July.",
+        "source":  "https://www.britannica.com/event/Live-Aid",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which famine did Live Aid raise money for?",
+        "options":  [
+                        "Ethiopia",
+                        "Bangladesh",
+                        "Ireland",
+                        "China"
+                    ],
+        "answer":  0,
+        "explanation":  "It followed a BBC news report in 1984.",
+        "source":  "https://www.britannica.com/event/Live-Aid",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which sea does the Mekong flow into?",
+        "options":  [
+                        "South China Sea",
+                        "Bay of Bengal",
+                        "Arabian Sea",
+                        "Yellow Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "The delta is in Vietnam.",
+        "source":  "https://www.britannica.com/place/Mekong-River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What happens to the Tonle Sap river in the rainy season?",
+        "options":  [
+                        "It flows backwards into the lake",
+                        "It dries up",
+                        "It freezes",
+                        "It splits into two"
+                    ],
+        "answer":  0,
+        "explanation":  "The Mekong rises and pushes the water back.",
+        "source":  "https://www.britannica.com/place/Mekong-River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What are Saturn\u0027s rings mostly made of?",
+        "options":  [
+                        "Water ice",
+                        "Iron",
+                        "Gas",
+                        "Solid rock"
+                    ],
+        "answer":  0,
+        "explanation":  "Particles range from dust to house sized chunks.",
+        "source":  "https://science.nasa.gov/saturn/rings/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which scientist first realised that Saturn has a ring?",
+        "options":  [
+                        "Christiaan Huygens",
+                        "Isaac Newton",
+                        "Johannes Kepler",
+                        "Edmond Halley"
+                    ],
+        "answer":  0,
+        "explanation":  "He used a better telescope than Galileo.",
+        "source":  "https://www.britannica.com/place/Saturn-planet/Rings",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "About how hot is the air around a lightning bolt?",
+        "options":  [
+                        "About 30,000 degrees Celsius",
+                        "About 300 degrees Celsius",
+                        "About 3,000 degrees Celsius",
+                        "About 300,000 degrees Celsius"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about five times hotter than the Sun\u0027s surface.",
+        "source":  "https://www.weather.gov/safety/lightning-science",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What causes the sound of thunder?",
+        "options":  [
+                        "Rapid expansion of heated air",
+                        "Clouds colliding",
+                        "Falling rain",
+                        "Wind in the clouds"
+                    ],
+        "answer":  0,
+        "explanation":  "The air is heated suddenly by the flash.",
+        "source":  "https://www.weather.gov/safety/lightning-science",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What do leafcutter ants use leaves for?",
+        "options":  [
+                        "To grow a fungus",
+                        "To build their nest walls",
+                        "To eat directly",
+                        "To make silk"
+                    ],
+        "answer":  0,
+        "explanation":  "The fungus is their food.",
+        "source":  "https://www.britannica.com/animal/leafcutter-ant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Where do leafcutter ants live?",
+        "options":  [
+                        "Central and South America",
+                        "Europe",
+                        "Australia",
+                        "Northern Asia"
+                    ],
+        "answer":  0,
+        "explanation":  "They live in tropical forests.",
+        "source":  "https://www.britannica.com/animal/leafcutter-ant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which Spanish city is the Alhambra?",
+        "options":  [
+                        "Granada",
+                        "Seville",
+                        "Madrid",
+                        "Toledo"
+                    ],
+        "answer":  0,
+        "explanation":  "It overlooks the city.",
+        "source":  "https://whc.unesco.org/en/list/314/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which dynasty built most of the Alhambra palaces?",
+        "options":  [
+                        "The Nasrids",
+                        "The Umayyads",
+                        "The Almohads",
+                        "The Abbasids"
+                    ],
+        "answer":  0,
+        "explanation":  "They were the last Muslim dynasty in Spain.",
+        "source":  "https://whc.unesco.org/en/list/314/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-017",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "On which river does the Piraha people live?",
+        "options":  [
+                        "The Maici",
+                        "The Nile",
+                        "The Orinoco",
+                        "The Mississippi"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in the Brazilian Amazon.",
+        "source":  "https://en.wikipedia.org/wiki/Pirah%C3%A3_language",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-018",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which linguist studied the Piraha for decades?",
+        "options":  [
+                        "Daniel Everett",
+                        "Noam Chomsky",
+                        "Steven Pinker",
+                        "Edward Sapir"
+                    ],
+        "answer":  0,
+        "explanation":  "He first came as a missionary.",
+        "source":  "https://en.wikipedia.org/wiki/Pirah%C3%A3_language",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-019",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "Who invented the game that became Monopoly?",
+        "options":  [
+                        "Elizabeth Magie",
+                        "Charles Darrow",
+                        "Milton Bradley",
+                        "Henry George"
+                    ],
+        "answer":  0,
+        "explanation":  "She patented it in 1904.",
+        "source":  "https://www.smithsonianmag.com/arts-culture/monopoly-was-designed-to-teach-the-evils-of-capitalism-180970120/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-020",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What was the original name of her game?",
+        "options":  [
+                        "The Landlord\u0027s Game",
+                        "The Property Game",
+                        "Boardwalk",
+                        "Rent Day"
+                    ],
+        "answer":  0,
+        "explanation":  "It was meant to show the problems of renting land.",
+        "source":  "https://www.smithsonianmag.com/arts-culture/monopoly-was-designed-to-teach-the-evils-of-capitalism-180970120/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-021",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Who finished Mozart\u0027s Requiem after his death?",
+        "options":  [
+                        "Franz Xaver Sussmayr",
+                        "Joseph Haydn",
+                        "Antonio Salieri",
+                        "Ludwig van Beethoven"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a student and colleague of Mozart.",
+        "source":  "https://www.britannica.com/topic/Requiem-by-Mozart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which city did Mozart die?",
+        "options":  [
+                        "Vienna",
+                        "Salzburg",
+                        "Prague",
+                        "Paris"
+                    ],
+        "answer":  0,
+        "explanation":  "He died in 1791 aged 35.",
+        "source":  "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-023",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "In a Nash equilibrium, what is true of each player?",
+        "options":  [
+                        "They cannot do better by changing their choice alone",
+                        "They always win",
+                        "They share all information",
+                        "They cooperate fully"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a point of stability.",
+        "source":  "https://www.britannica.com/science/Nash-equilibrium",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "k49-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which year was the first Tour de France held?",
+        "options":  [
+                        "1903",
+                        "1919",
+                        "1936",
+                        "1950"
+                    ],
+        "answer":  0,
+        "explanation":  "It was created to sell a newspaper.",
+        "source":  "https://www.britannica.com/sports/Tour-de-France",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which actor plays the father in Aftersun?",
+        "options":  [
+                        "Paul Mescal",
+                        "Cillian Murphy",
+                        "Barry Keoghan",
+                        "Andrew Scott"
+                    ],
+        "answer":  0,
+        "explanation":  "He was nominated for an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Aftersun_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which country do the father and daughter holiday in Aftersun?",
+        "options":  [
+                        "Turkey",
+                        "Spain",
+                        "Greece",
+                        "Italy"
+                    ],
+        "answer":  0,
+        "explanation":  "They stay at a cheap resort.",
+        "source":  "https://en.wikipedia.org/wiki/Aftersun_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-003",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Mother (2009)?",
+        "options":  [
+                        "Bong Joon-ho",
+                        "Park Chan-wook",
+                        "Lee Chang-dong",
+                        "Hirokazu Kore-eda"
+                    ],
+        "answer":  0,
+        "explanation":  "He later made Parasite.",
+        "source":  "https://en.wikipedia.org/wiki/Mother_(2009_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-004",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What does the mother do to try to save her son in Mother?",
+        "options":  [
+                        "Searches for the real killer",
+                        "Flees the country",
+                        "Hires a lawyer from Seoul",
+                        "Confesses to the crime"
+                    ],
+        "answer":  0,
+        "explanation":  "She investigates by herself.",
+        "source":  "https://en.wikipedia.org/wiki/Mother_(2009_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-005",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Doctor Zhivago?",
+        "options":  [
+                        "Boris Pasternak",
+                        "Leo Tolstoy",
+                        "Fyodor Dostoevsky",
+                        "Anton Chekhov"
+                    ],
+        "answer":  0,
+        "explanation":  "He was also a poet.",
+        "source":  "https://www.britannica.com/topic/Doctor-Zhivago-novel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-006",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which prize was Pasternak made to decline in 1958?",
+        "options":  [
+                        "The Nobel Prize in Literature",
+                        "The Booker Prize",
+                        "The Pulitzer Prize",
+                        "The Goncourt Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "The Soviet authorities forced him.",
+        "source":  "https://www.britannica.com/biography/Boris-Pasternak",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-007",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is the name of the demigod in Moana?",
+        "options":  [
+                        "Maui",
+                        "Tangaroa",
+                        "Kai",
+                        "Pua"
+                    ],
+        "answer":  0,
+        "explanation":  "He is voiced by Dwayne Johnson.",
+        "source":  "https://en.wikipedia.org/wiki/Moana_(2016_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-008",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which song from Moana was written with Lin-Manuel Miranda?",
+        "options":  [
+                        "How Far I\u0027ll Go",
+                        "Let It Go",
+                        "Circle of Life",
+                        "Colors of the Wind"
+                    ],
+        "answer":  0,
+        "explanation":  "Moana sings it about the sea.",
+        "source":  "https://en.wikipedia.org/wiki/Moana_(2016_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-009",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "In which Spanish city is the studio that made Gris based?",
+        "options":  [
+                        "Barcelona",
+                        "Madrid",
+                        "Valencia",
+                        "Seville"
+                    ],
+        "answer":  0,
+        "explanation":  "It is called Nomada Studio.",
+        "source":  "https://en.wikipedia.org/wiki/Gris_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-010",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What returns to the world in Gris as you progress?",
+        "options":  [
+                        "Colour",
+                        "Sound",
+                        "Text",
+                        "Weather"
+                    ],
+        "answer":  0,
+        "explanation":  "The heroine has lost her voice.",
+        "source":  "https://en.wikipedia.org/wiki/Gris_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-011",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who wrote and drew Blankets?",
+        "options":  [
+                        "Craig Thompson",
+                        "Art Spiegelman",
+                        "Alison Bechdel",
+                        "Daniel Clowes"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a graphic memoir from 2003.",
+        "source":  "https://en.wikipedia.org/wiki/Blankets_(comics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-012",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "In which US state did the author grow up?",
+        "options":  [
+                        "Wisconsin",
+                        "Texas",
+                        "Florida",
+                        "Oregon"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a rural, strictly religious family.",
+        "source":  "https://en.wikipedia.org/wiki/Blankets_(comics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-013",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which country is fado from?",
+        "options":  [
+                        "Portugal",
+                        "Spain",
+                        "Brazil",
+                        "Argentina"
+                    ],
+        "answer":  0,
+        "explanation":  "It developed in Lisbon.",
+        "source":  "https://www.britannica.com/art/fado",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-014",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "What does the Portuguese word saudade mean?",
+        "options":  [
+                        "Longing",
+                        "Celebration",
+                        "Anger",
+                        "Freedom"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a theme of fado.",
+        "source":  "https://www.britannica.com/art/fado",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-015",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "In which country is the drama Mr. Sunshine made?",
+        "options":  [
+                        "South Korea",
+                        "Japan",
+                        "China",
+                        "Thailand"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in the early 1900s.",
+        "source":  "https://en.wikipedia.org/wiki/Mr._Sunshine_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-016",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  2,
+        "question":  "What did Eugene Choi become before returning to Korea?",
+        "options":  [
+                        "A US Marine officer",
+                        "A doctor",
+                        "A merchant",
+                        "A teacher"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born a slave in Korea.",
+        "source":  "https://en.wikipedia.org/wiki/Mr._Sunshine_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-017",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "What device is used to send messages to the past in Steins;Gate?",
+        "options":  [
+                        "A microwave oven",
+                        "A telephone",
+                        "A computer",
+                        "A clock"
+                    ],
+        "answer":  0,
+        "explanation":  "The messages are called D-mails.",
+        "source":  "https://en.wikipedia.org/wiki/Steins;Gate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-018",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which singer released the album Lemonade in 2016?",
+        "options":  [
+                        "Beyonce",
+                        "Rihanna",
+                        "Taylor Swift",
+                        "Adele"
+                    ],
+        "answer":  0,
+        "explanation":  "It came with a film on HBO.",
+        "source":  "https://en.wikipedia.org/wiki/Lemonade_(Beyonc%C3%A9_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-019",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Which poet\u0027s words appear between the songs on Lemonade?",
+        "options":  [
+                        "Warsan Shire",
+                        "Maya Angelou",
+                        "Langston Hughes",
+                        "Amanda Gorman"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a Somali British writer.",
+        "source":  "https://en.wikipedia.org/wiki/Lemonade_(Beyonc%C3%A9_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-020",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "Which musical style did Fela Kuti create?",
+        "options":  [
+                        "Afrobeat",
+                        "Highlife",
+                        "Reggae",
+                        "Salsa"
+                    ],
+        "answer":  0,
+        "explanation":  "It mixes West African rhythms with jazz and funk.",
+        "source":  "https://www.britannica.com/biography/Fela-Kuti",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-021",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "What did Fela call his commune in Lagos?",
+        "options":  [
+                        "The Kalakuta Republic",
+                        "The Afrika Shrine",
+                        "Freedom Town",
+                        "Black House"
+                    ],
+        "answer":  0,
+        "explanation":  "It was attacked in 1977.",
+        "source":  "https://www.britannica.com/biography/Fela-Kuti",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-022",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who hosts the podcast Hardcore History?",
+        "options":  [
+                        "Dan Carlin",
+                        "Joe Rogan",
+                        "Ira Glass",
+                        "Malcolm Gladwell"
+                    ],
+        "answer":  0,
+        "explanation":  "He tells history in long episodes.",
+        "source":  "https://en.wikipedia.org/wiki/Hardcore_History",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Reservoir Dogs?",
+        "options":  [
+                        "Quentin Tarantino",
+                        "Martin Scorsese",
+                        "David Fincher",
+                        "Spike Lee"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first feature.",
+        "source":  "https://en.wikipedia.org/wiki/Reservoir_Dogs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
+    },
+    {
+        "id":  "e49-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How do the criminals identify each other in Reservoir Dogs?",
+        "options":  [
+                        "By colour names",
+                        "By numbers",
+                        "By animal names",
+                        "By first names"
+                    ],
+        "answer":  0,
+        "explanation":  "For example Mr. White and Mr. Pink.",
+        "source":  "https://en.wikipedia.org/wiki/Reservoir_Dogs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  49
     }
 ]
