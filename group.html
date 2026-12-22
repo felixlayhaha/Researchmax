@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-title="title.groups">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Groups</title>
+<link rel="stylesheet" href="site.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  html:not(.has-wall) body::before { background:radial-gradient(circle at 50% -10%,#6a3fa8 0%,#2b1a55 45%,#150d2e 100%); }
+  .stage { position:relative; overflow:hidden; border-radius:24px; padding:30px 16px 0; text-align:center;
+    background:radial-gradient(circle at 50% 0%,rgba(255,215,120,.35),transparent 60%),linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03));
+    border:2px solid rgba(255,215,120,.5); box-shadow:0 10px 40px rgba(0,0,0,.45); }
+  .stage::before { content:'✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦ ✧ ✦'; position:absolute; top:8px; left:0; right:0; font-size:.85rem; letter-spacing:.4em; color:rgba(255,230,160,.55); white-space:nowrap; overflow:hidden; }
+  .stage h1 { margin:14px 0 4px; font:900 2.2rem/1.1 'Cinzel',Georgia,serif; color:#ffe9a8; text-shadow:0 2px 14px rgba(255,200,80,.5); }
+  .stage .sub { margin:0 0 6px; color:#e8dcff; font-family:'Source Serif 4',Georgia,serif; }
+  .trophy { font-size:3.4rem; filter:drop-shadow(0 4px 10px rgba(0,0,0,.5)); }
+  .podium { display:grid; grid-template-columns:1fr 1.15fr 1fr; align-items:end; gap:8px; margin-top:18px; }
+  .spot { border-radius:14px 14px 0 0; padding:14px 6px 46px; color:#2b1a55; position:relative; }
+  .spot .medal { font-size:2.2rem; line-height:1; margin-bottom:4px; }
+  .spot .name { font-weight:700; font-size:1rem; word-break:break-word; }
+  .spot .pts { font-size:.85rem; opacity:.85; }
+  .spot.s1 { background:linear-gradient(#ffe27a,#e2a92b); min-height:150px; box-shadow:0 0 26px rgba(255,210,90,.6); }
+  .spot.s2 { background:linear-gradient(#f1f3f8,#b9c0cf); min-height:115px; }
+  .spot.s3 { background:linear-gradient(#f0c7a0,#c27c43); min-height:95px; }
+  .spot .rank { position:absolute; bottom:6px; left:0; right:0; font:900 1.8rem 'Cinzel',serif; opacity:.35; }
+  .list { margin-top:18px; display:grid; gap:10px; }
+  .row { display:flex; align-items:center; gap:12px; padding:12px 16px; border-radius:14px; background:rgba(255,255,255,.1); backdrop-filter:blur(6px); border:1px solid rgba(255,255,255,.18); }
+  .row .n { width:30px; height:30px; border-radius:50%; display:grid; place-items:center; background:rgba(255,215,120,.25); font-weight:700; color:#ffe9a8; }
+  .row .who { flex:1; font-weight:600; }
+  .row .score { font-variant-numeric:tabular-nums; color:#ffe9a8; }
+  .row.you { background:linear-gradient(90deg,rgba(255,215,120,.3),rgba(255,255,255,.12)); border-color:rgba(255,215,120,.7); }
+  .banner { margin-top:18px; text-align:center; font-size:.85rem; color:#d9cdf0; padding:10px 14px; border-radius:12px; background:rgba(0,0,0,.25); }
+  .confetti span { position:absolute; top:-12px; width:8px; height:14px; opacity:.85; animation:fall linear infinite; }
+  @keyframes fall { to { transform:translateY(420px) rotate(540deg); opacity:0; } }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0 0; }
+  .tabs button { border:0; border-radius:999px; padding:8px 14px; font:inherit; font-size:.9rem; color:#fff; background:rgba(255,255,255,.16); cursor:pointer; }
+  .tabs button.sel { background:#fff; color:#2b1a55; font-weight:700; }
+  .row .sub { display:block; font-weight:400; font-size:.78rem; color:#d9cdf0; }
+  .manage { display:inline-block; margin-top:14px; color:#fff; }
+  h1.pg { margin:10px 0 4px; font-size:1.7rem; }
+  .gmeta { color:#d9d0e8; font-size:.85rem; margin-bottom:6px; }
+  .panel[hidden] { display:none; }
+  #msgs { max-height:52vh; overflow-y:auto; display:flex; flex-direction:column; gap:8px; padding:12px; border-radius:14px; background:rgba(0,0,0,.25); margin-top:14px; }
+  .m { max-width:82%; padding:8px 12px; border-radius:14px; background:rgba(255,255,255,.14); align-self:flex-start; word-wrap:break-word; overflow-wrap:anywhere; }
+  .m.me { align-self:flex-end; background:rgba(120,170,255,.35); }
+  .m .by { font-size:.72rem; color:#d9d0e8; margin-bottom:2px; }
+  .m .tx { white-space:pre-wrap; line-height:1.4; }
+  .m .del { border:0; background:none; color:#ffb4ab; font-size:.7rem; cursor:pointer; padding:0 0 0 8px; }
+  .none { text-align:center; color:#d9d0e8; padding:20px 0; }
+  form.send { display:flex; gap:8px; margin-top:10px; }
+  form.send input { flex:1; padding:11px 14px; border-radius:999px; border:0; font:inherit; background:rgba(255,255,255,.95); color:#2a2622; }
+  .btn { border:0; border-radius:999px; padding:10px 18px; font:inherit; font-weight:600; background:#fff; color:#2a2622; cursor:pointer; margin:10px 8px 0 0; }
+  .btn.ghost { background:rgba(255,255,255,.16); color:#fff; font-weight:400; }
+  .btn.danger { background:rgba(255,120,110,.25); color:#fff; font-weight:400; }
+  .cd { font-family:ui-monospace,Menlo,Consolas,monospace; font-size:1.25rem; letter-spacing:.3em; font-weight:700; background:rgba(0,0,0,.28); border-radius:10px; padding:4px 12px; display:inline-block; }
+  .small { font-size:.78rem; color:#d9cdf0; margin-top:8px; }
+  #status { min-height:1.3em; margin-top:10px; font-size:.9rem; }
+  #status.err { color:#ffb4ab; }
+  ul.mem { list-style:none; padding:0; margin:12px 0 0; }
+  ul.mem li { padding:8px 0; border-bottom:1px solid rgba(255,255,255,.12); }
+</style>
+</head>
+<body>
+<main>
+  <a class="home" href="groups.html" data-i18n="g.back">← Groups</a>
+  <h1 class="pg" id="gname"></h1>
+  <div class="gmeta" id="gmeta"></div>
+  <div class="tabs" id="tabs">
+    <button data-t="chat" data-i18n="tab.chat">Chat</button>
+    <button data-t="board" data-i18n="tab.board">Leaderboard</button>
+    <button data-t="wall" data-i18n="tab.wall">Wallpaper</button>
+    <button data-t="group" data-i18n="tab.group">Group</button>
+  </div>
+  <div id="status"></div>
+
+  <section class="panel" id="p-chat">
+    <div id="msgs"></div>
+    <form class="send" id="sendForm"><input type="text" id="body" maxlength="500" autocomplete="off" data-i18n-ph="chat.ph"><button class="btn" style="margin:0" data-i18n="chat.send">Send</button></form>
+    <div class="small" data-i18n="chat.notice">Messages are not encrypted and only the latest 200 are kept. Don't share anything private.</div>
+  </section>
+
+  <section class="panel" id="p-board" hidden>
+    <div class="stage">
+      <div class="confetti" id="confetti"></div>
+      <div class="trophy">🏆</div>
+      <h1 data-i18n="lb.hall">Hall of Fame</h1>
+      <p class="sub" data-i18n="lb.sub">Who knows the most?</p>
+      <div class="podium" id="podium"></div>
+    </div>
+    <div class="list" id="list"></div>
+    <div class="banner" id="banner"></div>
+  </section>
+
+  <section class="panel" id="p-wall" hidden>
+    <button class="btn" id="wset" data-i18n="g.setWall">Set group wallpaper</button>
+    <button class="btn ghost" id="wuse" data-i18n="g.useWall">Use group wallpaper</button>
+    <input type="file" id="wfile" accept="image/*" hidden>
+  </section>
+
+  <section class="panel" id="p-group" hidden>
+    <p><span class="cd" id="gcode"></span></p>
+    <button class="btn ghost" id="copy" data-i18n="g.copy">Copy code</button>
+    <button class="btn ghost" id="newc" data-i18n="g.newCode" hidden>New code</button>
+    <button class="btn danger" id="leave" data-i18n="g.leave">Leave</button>
+    <h2 style="margin-top:22px" data-i18n="members.h">Members</h2>
+    <ul class="mem" id="mem"></ul>
+  </section>
+</main>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script>
+const T = window.Together, I = window.TogetherI18n, C = window.TogetherCloud, $ = id => document.getElementById(id);
+const code = (new URLSearchParams(location.search).get('g') || '').toUpperCase();
+let info = null, tab = 'chat', sig = '', rows = [], msgs = [], timer = null, confettiDone = false;
+
+function say(text, err) { $('status').textContent = text || ''; $('status').className = err ? 'err' : ''; }
+function fail(e) { const k = C.errKey(e); say(I.t(k) + (k === 'g.err.generic' ? ' (' + ((e && e.message) || e) + ')' : ''), true); }
+
+function head() {
+  $('gname').textContent = info.name;
+  $('gmeta').textContent = I.t('g.members', { n: info.members }) + ' · ' + info.my_nick;
+  $('gcode').textContent = info.code;
+  $('newc').hidden = !info.is_owner;
+}
+
+function drawMsgs() {
+  const box = $('msgs'), near = box.scrollHeight - box.scrollTop - box.clientHeight < 60;
+  if (!msgs.length) { box.innerHTML = '<div class="none">' + T.esc(I.t('chat.empty')) + '</div>'; return; }
+  box.innerHTML = msgs.map(m => {
+    const tm = new Date(m.created_at).toLocaleTimeString(I.locale(), { hour: '2-digit', minute: '2-digit' });
+    return '<div class="m' + (m.is_me ? ' me' : '') + '"><div class="by">' + (m.is_me ? '' : T.esc(m.nickname) + ' · ') + T.esc(tm) +
+      (m.can_delete ? '<button class="del" data-id="' + m.id + '">' + T.esc(I.t('chat.del')) + '</button>' : '') + '</div><div class="tx">' + T.esc(m.body) + '</div></div>';
+  }).join('');
+  box.querySelectorAll('.del').forEach(b => b.onclick = async () => {
+    if (!confirm(I.t('chat.delConfirm'))) return;
+    try { await C.deleteMessage(code, Number(b.dataset.id)); await poll(true); } catch (e) { fail(e); }
+  });
+  if (near || sig === '') box.scrollTop = box.scrollHeight;
+}
+
+async function poll(force) {
+  if (tab !== 'chat' || document.hidden) return;
+  try {
+    const r = await C.messages(code);
+    const s = r.map(m => m.id).join(',');
+    if (force || s !== sig) { const first = sig === ''; msgs = r; drawMsgs(); sig = s || '-'; if (first) $('msgs').scrollTop = $('msgs').scrollHeight; }
+  } catch (e) { fail(e); }
+}
+
+function drawBoard() {
+  const today = T.dayNumber(0);
+  const all = rows.map(r => ({ name: r.nickname, you: r.is_me, pts: Number(r.pts), days: (r.days || []).length, streak: C.streakOf(r.days, today) }))
+    .sort((a, b) => b.pts - a.pts || b.days - a.days || a.name.localeCompare(b.name));
+  const medals = ['🥇', '🥈', '🥉'], order = [1, 0, 2];
+  $('podium').innerHTML = order.filter(k => all[k]).map(k => {
+    const p = all[k];
+    return '<div class="spot s' + (k + 1) + '"><div class="medal">' + medals[k] + '</div><div class="name">' + T.esc(p.name) + (p.you ? ' (' + T.esc(I.t('lb.you')) + ')' : '') +
+      '</div><div class="pts">' + T.esc(I.t('lb.correct', { n: p.pts })) + '</div><div class="rank">' + (k + 1) + '</div></div>';
+  }).join('');
+  $('list').innerHTML = all.slice(3).map((p, k) =>
+    '<div class="row' + (p.you ? ' you' : '') + '"><div class="n">' + (k + 4) + '</div><div class="who">' + T.esc(p.name) +
+    '<span class="sub">' + T.esc(I.t('lb.days', { n: p.days })) + (p.streak > 1 ? ' · ' + T.esc(I.t('lb.streak', { n: p.streak })) : '') + '</span></div>' +
+    '<div class="score">' + p.pts + '</div></div>').join('');
+  $('banner').textContent = I.t(all.some(p => p.days) ? 'lb.note' : 'lb.empty');
+  $('mem').innerHTML = all.map(p => '<li>' + T.esc(p.name) + (p.you ? ' (' + T.esc(I.t('lb.you')) + ')' : '') + '</li>').join('');
+}
+
+async function loadBoard() {
+  try { await C.syncScores().catch(() => {}); rows = await C.board(code); drawBoard(); } catch (e) { fail(e); }
+}
+
+function show(t) {
+  tab = t; say('');
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('sel', b.dataset.t === t));
+  ['chat', 'board', 'wall', 'group'].forEach(x => { $('p-' + x).hidden = x !== t; });
+  if (t === 'chat') { sig = ''; poll(true); }
+  if (t === 'board' || t === 'group') loadBoard();
+  if (t === 'board' && !confettiDone) {
+    confettiDone = true;
+    const cols = ['#ffd166', '#ff7eb6', '#7de3ff', '#b6ff5c', '#ff9a5c']; let c = '';
+    for (let i = 0; i < 26; i++) c += '<span style="left:' + Math.round(Math.random() * 100) + '%;background:' + cols[i % cols.length] + ';animation-duration:' + (4 + Math.random() * 5).toFixed(1) + 's;animation-delay:-' + (Math.random() * 6).toFixed(1) + 's"></span>';
+    $('confetti').innerHTML = c;
+  }
+}
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.t));
+
+$('sendForm').onsubmit = async e => {
+  e.preventDefault();
+  const v = $('body').value.trim(); if (!v) return;
+  $('body').value = '';
+  try { await C.sendMessage(code, v); say(''); await poll(true); } catch (er) { $('body').value = v; fail(er); }
+};
+
+$('copy').onclick = async () => { try { await navigator.clipboard.writeText(code); } catch (e) {} say(I.t('g.copied')); };
+$('newc').onclick = async () => {
+  if (!confirm(I.t('g.newCodeConfirm'))) return;
+  try { const nc = await C.newCode(code); location.href = 'group.html?g=' + encodeURIComponent(nc); } catch (e) { fail(e); }
+};
+$('leave').onclick = async () => {
+  if (!confirm(I.t('g.leaveConfirm'))) return;
+  try { await C.leaveGroup(code); if (T.wallpaperGroup() === code) T.clearWallpaper(); location.href = 'groups.html'; } catch (e) { fail(e); }
+};
+$('wset').onclick = () => $('wfile').click();
+$('wfile').onchange = e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  say(I.t('wall.saving'));
+  T.fileToDataUrl(f, 330000, async data => {
+    if (!data) { say(I.t('g.err.big'), true); return; }
+    try { await C.setWallpaper(code, data); T.setWallpaperData(data, code); say(I.t('g.wallOk')); } catch (er) { fail(er); }
+  });
+};
+$('wuse').onclick = async () => {
+  try {
+    const d = await C.getWallpaper(code);
+    if (!d) { say(I.t('g.wallEmpty'), true); return; }
+    say(I.t(T.setWallpaperData(d, code) ? 'g.wallUsing' : 'g.err.big'));
+  } catch (e) { fail(e); }
+};
+
+window.addEventListener('langchange', () => { if (info) { head(); drawMsgs(); if (rows.length) drawBoard(); } });
+document.addEventListener('visibilitychange', () => poll());
+
+(async function () {
+  if (!C || !C.configured) { say(I.t('g.notSetup'), true); return; }
+  if (!/^[A-Z]{6}$/.test(code)) { location.href = 'groups.html'; return; }
+  try {
+    const gs = await C.myGroups();
+    info = gs.find(g => g.code === code);
+    if (!info) { location.href = 'groups.html'; return; }
+  } catch (e) { fail(e); return; }
+  head(); show('chat');
+  timer = setInterval(() => poll(), 4000);
+})();
+</script>
+</body>
+</html>

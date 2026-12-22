@@ -43,6 +43,7 @@
     if (m.indexOf('taken') >= 0) return 'g.err.taken';
     if (m.indexOf('nogroup') >= 0 || m.indexOf('notmember') >= 0) return 'g.err.nogroup';
     if (m.indexOf('toobig') >= 0) return 'g.err.big';
+    if (m.indexOf('slow') >= 0) return 'chat.err.slow';
     return 'g.err.generic';
   }
 
@@ -75,6 +76,9 @@
     board: code => rpc('group_board', { p_code: code }),
     setWallpaper: (code, data) => rpc('set_wallpaper', { p_code: code, p_data: data }),
     getWallpaper: code => rpc('get_wallpaper', { p_code: code }),
+    sendMessage: (code, body) => rpc('send_message', { p_code: code, p_body: body }),
+    messages: code => rpc('get_messages', { p_code: code }),
+    deleteMessage: (code, id) => rpc('delete_message', { p_code: code, p_id: id }),
     syncScores,
     streakOf
   };

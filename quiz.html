@@ -144,7 +144,7 @@ function showDone(isReplay) {
     '<div class="big">' + r + ' / ' + t + '</div>' +
     '<p>' + I.t(isReplay ? 'quiz.replay' : (practice ? 'quiz.practiceNote' : 'quiz.saved')) + '</p>' +
     '<p><button class="primary" id="again">' + I.t('quiz.again') + '</button></p>' +
-    '<p><a href="leaderboard.html" style="color:#fff">' + I.t('quiz.seeBoard') + '</a></p></div>';
+    '<p><a href="groups.html" style="color:#fff">' + I.t('quiz.seeBoard') + '</a></p></div>';
   $('again').onclick = () => { practice = true; i = 0; right = 0; marks = []; setTitle(); showQ(); };
 }
 

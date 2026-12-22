@@ -86,12 +86,8 @@ function draw() {
     '<div class="g" style="margin-bottom:16px"><div class="top"><span class="nm">' + T.esc(g.name) + '</span>' +
     '<span class="meta">' + T.esc(I.t('g.members', { n: g.members })) + ' · ' + T.esc(g.my_nick) + (g.is_owner ? ' · ' + T.esc(I.t('g.owner')) : '') + '</span></div>' +
     '<div><span class="cd">' + T.esc(g.code) + '</span></div><div>' +
-    '<button class="btn ghost" data-a="copy" data-c="' + g.code + '">' + I.t('g.copy') + '</button>' +
-    '<button class="btn ghost" data-a="board" data-c="' + g.code + '">' + I.t('tile.l.title') + '</button>' +
-    '<button class="btn ghost" data-a="wset" data-c="' + g.code + '">' + I.t('g.setWall') + '</button>' +
-    (g.has_wallpaper ? '<button class="btn ghost" data-a="wuse" data-c="' + g.code + '">' + (usingGroup === g.code ? '✓ ' : '') + I.t('g.useWall') + '</button>' : '') +
-    (g.is_owner ? '<button class="btn ghost" data-a="newc" data-c="' + g.code + '">' + I.t('g.newCode') + '</button>' : '') +
-    '<button class="btn danger" data-a="leave" data-c="' + g.code + '">' + I.t('g.leave') + '</button></div></div>').join('');
+    '<button class="btn" data-a="open" data-c="' + g.code + '">' + I.t('g.open') + '</button>' +
+    '<button class="btn ghost" data-a="copy" data-c="' + g.code + '">' + I.t('g.copy') + '</button></div></div>').join('');
   box.querySelectorAll('button[data-a]').forEach(b => b.onclick = () => act(b.dataset.a, b.dataset.c));
 }
 
@@ -104,7 +100,7 @@ async function act(a, code) {
   say('');
   try {
     if (a === 'copy') { try { await navigator.clipboard.writeText(code); } catch (e) {} say(I.t('g.copied')); }
-    else if (a === 'board') { location.href = 'leaderboard.html?g=' + encodeURIComponent(code); }
+    else if (a === 'open') { location.href = 'group.html?g=' + encodeURIComponent(code); }
     else if (a === 'wset') { wallTarget = code; $('wfile').click(); }
     else if (a === 'wuse') {
       const d = await C.getWallpaper(code);
@@ -131,7 +127,7 @@ $('cGo').onclick = async () => {
   if (!name) { say(I.t('g.err.name'), true); return; }
   if (nick.length < 2) { say(I.t('g.err.nick'), true); return; }
   $('cGo').disabled = true;
-  try { await C.createGroup(name, nick); keepNick(nick); say(I.t('g.created', { name })); $('cName').value = ''; await refresh(); }
+  try { const nc = await C.createGroup(name, nick); keepNick(nick); location.href = 'group.html?g=' + encodeURIComponent(nc); return; }
   catch (e) { fail(e); }
   $('cGo').disabled = false;
 };
@@ -140,7 +136,7 @@ $('jGo').onclick = async () => {
   if (!/^[A-Z]{6}$/.test(code)) { say(I.t('g.err.code'), true); return; }
   if (nick.length < 2) { say(I.t('g.err.nick'), true); return; }
   $('jGo').disabled = true;
-  try { const name = await C.joinGroup(code, nick); keepNick(nick); say(I.t('g.joined', { name })); $('jCode').value = ''; await refresh(); }
+  try { await C.joinGroup(code, nick); keepNick(nick); location.href = 'group.html?g=' + encodeURIComponent(code); return; }
   catch (e) { fail(e); }
   $('jGo').disabled = false;
 };
