@@ -80,6 +80,8 @@
     getWallpaper: code => rpc('get_wallpaper', { p_code: code }),
     sendMessage: (code, body) => rpc('send_message', { p_code: code, p_body: body }),
     messages: code => rpc('get_messages', { p_code: code }),
+    renameGroup: (code, name) => rpc('rename_group', { p_code: code, p_name: name }),
+    renameNick: (code, nick) => rpc('rename_nick', { p_code: code, p_nick: nick }),
     editMessage: (code, id, body) => rpc('edit_message', { p_code: code, p_id: id, p_body: body }),
     deleteMessage: (code, id) => rpc('delete_message', { p_code: code, p_id: id }),
     makeRecovery: () => rpc('make_recovery'),

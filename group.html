@@ -103,6 +103,12 @@
     <button class="btn ghost" id="copy" data-i18n="g.copy">Copy code</button>
     <button class="btn ghost" id="newc" data-i18n="g.newCode" hidden>New code</button>
     <button class="btn danger" id="leave" data-i18n="g.leave">Leave</button>
+    <div id="renGroupBox" hidden>
+      <div class="small" data-i18n="ren.group">Group name</div>
+      <p style="display:flex;gap:8px;margin:6px 0 0"><input type="text" id="renGroup" maxlength="40" style="flex:1;padding:10px 12px;border-radius:10px;border:0;font:inherit"><button class="btn" style="margin:0" id="renGroupGo" data-i18n="ren.save">Save</button></p>
+    </div>
+    <div class="small" style="margin-top:14px" data-i18n="ren.nick">Your nickname in this group</div>
+    <p style="display:flex;gap:8px;margin:6px 0 0"><input type="text" id="renNick" maxlength="20" style="flex:1;padding:10px 12px;border-radius:10px;border:0;font:inherit"><button class="btn" style="margin:0" id="renNickGo" data-i18n="ren.save">Save</button></p>
     <h2 style="margin-top:22px" data-i18n="members.h">Members</h2>
     <ul class="mem" id="mem"></ul>
   </section>
@@ -124,7 +130,19 @@ function head() {
   $('gmeta').textContent = I.t('g.members', { n: info.members }) + ' · ' + info.my_nick;
   $('gcode').textContent = info.code;
   $('newc').hidden = !info.is_owner;
+  $('renGroupBox').hidden = !info.is_owner;
+  if (document.activeElement !== $('renGroup')) $('renGroup').value = info.name;
+  if (document.activeElement !== $('renNick')) $('renNick').value = info.my_nick;
 }
+async function reloadInfo() { const gs = await C.myGroups(); info = gs.find(g => g.code === code) || info; head(); }
+$('renGroupGo').onclick = async () => {
+  const v = $('renGroup').value.trim(); if (!v) { say(I.t('g.err.name'), true); return; }
+  try { await C.renameGroup(code, v); await reloadInfo(); say(I.t('ren.saved')); } catch (e) { fail(e); }
+};
+$('renNickGo').onclick = async () => {
+  const v = $('renNick').value.trim(); if (v.length < 2) { say(I.t('g.err.nick'), true); return; }
+  try { await C.renameNick(code, v); try { localStorage.setItem('together.nick', v); } catch (e) {} await reloadInfo(); sig = ''; say(I.t('ren.saved')); } catch (e) { fail(e); }
+};
 
 function drawMsgs() {
   const box = $('msgs'), near = box.scrollHeight - box.scrollTop - box.clientHeight < 60;
