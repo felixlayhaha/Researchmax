@@ -8233,5 +8233,200 @@
         "start":  "Look at the programme from a recent year, and choose three shows that you would like to see, one safe and two surprising.",
         "together":  "Each pick a show for the other that they would not normally choose, and watch a clip of it.",
         "ask":  "What is the value of an event where anyone can take part?"
+    },
+    {
+        "id":  "ent-pick-546",
+        "theme":  "e1",
+        "title":  "The Graduate",
+        "hook":  "A young man comes home from college, has no idea what to do with his life, and ends up in an affair with an older woman, and then in love with her daughter.",
+        "medium":  "Film · USA · 1967",
+        "body":  [
+                     "The Graduate is a comedy drama directed by Mike Nichols, based on a novel by Charles Webb. Dustin Hoffman, in his first major role, plays Benjamin Braddock, a twenty one year old who has just graduated and returned to his well off family in California. At a party, he is told by a family friend that the future is in plastics. Aimless and anxious, he is seduced by Mrs Robinson, played by Anne Bancroft, the wife of his father\u0027s business partner.",
+                     "Things become complicated when Ben falls for Elaine, the daughter of Mrs Robinson, played by Katharine Ross. The story follows his efforts to win her, in a series of awkward, funny and sometimes touching scenes. The film is a portrait of a generation that was uneasy with the plans that their parents had made for them.",
+                     "The music is by Simon and Garfunkel, with songs such as The Sound of Silence and Mrs Robinson. Nichols won the Academy Award for Best Director, and the film was a huge success. The final scene, on a bus, is often cited as one of the most famous in film for its mixture of triumph and doubt."
+                 ],
+        "start":  "Watch the opening scene at the airport, and the party scene with the line about plastics.",
+        "together":  "Talk about a time when you felt that you were expected to follow a path, but did not know if it was yours.",
+        "ask":  "How do you decide what to do with your life when everyone else has an opinion?"
+    },
+    {
+        "id":  "ent-pick-547",
+        "theme":  "e2",
+        "title":  "Jean de Florette",
+        "hook":  "A city man inherits a farm in Provence, and his neighbours conspire to stop the spring on his land from being found.",
+        "medium":  "Film · France · 1986",
+        "body":  [
+                     "Jean de Florette is a French film directed by Claude Berri, based on the novel by Marcel Pagnol. It is set in a village in Provence in the 1920s. Jean Cadoret, played by Gerard Depardieu, is a tax collector with a hunchback who inherits a farm, and moves there with his wife and daughter, determined to raise rabbits and live from the land. His neighbours, an older farmer called Le Papet, played by Yves Montand, and his nephew Ugolin, played by Daniel Auteuil, want the land for themselves, because it has a hidden spring.",
+                     "They block the spring, and watch as Jean struggles to grow his crops in a drought, carrying water from far away in buckets. They offer no help and try to buy him out. Jean is optimistic and stubborn, and he works until he is worn out. The film builds slowly into a tragedy, with the beauty of the landscape as a background.",
+                     "The story continues in a second film, Manon of the Spring, and the two are usually watched together. The pair were a great success in France and abroad, and they helped to make Provence a symbol of rural life. The music, based on a theme from Verdi\u0027s opera La forza del destino, is memorable."
+                 ],
+        "start":  "Watch the scenes of Jean arriving at the farm, and see how the sun and the hills are filmed.",
+        "together":  "Talk about what you would do if you suspected a neighbour of working against you.",
+        "ask":  "How far does greed go when no one is watching?"
+    },
+    {
+        "id":  "ent-pick-548",
+        "theme":  "e3",
+        "title":  "Sansho the Bailiff",
+        "hook":  "A governor\u0027s children are separated from their family and sold into slavery, in one of the most moving films of Japanese cinema.",
+        "medium":  "Film · Japan · 1954",
+        "body":  [
+                     "Sansho the Bailiff, in Japanese Sansho Dayu, is a film by Kenji Mizoguchi, based on an old story retold by the writer Mori Ogai. It is set in Japan in the eleventh century. A kind provincial governor is exiled after he stands up for the peasants against the interests of his superiors. Before he leaves, he tells his young son, Zushio, that without mercy, a man is not human.",
+                     "The mother and the two children, Zushio and his sister Anju, set out to join the father, but they are tricked by a traveller and sold. The mother is taken to a brothel on an island, and the children to the estate of Sansho, a cruel bailiff, where they work as slaves. As they grow up, Zushio hardens and turns into a harsh overseer, while Anju remains gentle, and she makes a sacrifice to help her brother remember who he is.",
+                     "Mizoguchi is known for long takes and a calm, flowing camera. The film won the Silver Lion at the Venice Film Festival in 1954. It is a sad story, but it is told with compassion, and it has been admired by many directors. It is a good choice for viewers who like films of beauty and weight."
+                 ],
+        "start":  "Watch the scene at the beginning in which the father gives the boy his lesson, and keep it in mind.",
+        "together":  "Talk about how people can lose their principles, and how they can find them again.",
+        "ask":  "What keeps a person kind when the world is cruel?"
+    },
+    {
+        "id":  "ent-pick-549",
+        "theme":  "e4",
+        "title":  "Jaane Bhi Do Yaaro",
+        "hook":  "Two struggling photographers stumble upon a scandal involving corrupt builders, and end up in a madcap chase that has become a classic of Indian comedy.",
+        "medium":  "Film · India · 1983",
+        "body":  [
+                     "Jaane Bhi Do Yaaro, which means Let It Go, Friends, is a Hindi comedy directed by Kundan Shah, who made it with a very small budget. Two friends, Vinod and Sudhir, played by Naseeruddin Shah and Ravi Baswani, start a photography studio in Bombay, and they struggle to find clients. They are hired by a crusading magazine editor, and soon find that a photo of a building has revealed a plot by corrupt builders and a politician.",
+                     "The film is a satire on corruption in business, politics and the press. It builds to a wild ending at a stage play of the Mahabharata, in which a body is carried around, characters are mistaken for actors, and chaos takes over. This scene is one of the best remembered in Indian cinema, and viewers have often quoted it.",
+                     "The film did not make much money at first, but it gradually became a cult favourite, helped by television and word of mouth. It also featured Om Puri, Pankaj Kapur and Satish Shah, who became well known. Many of its jokes are still relevant, and it is often named as one of the best comedies made in India."
+                 ],
+        "start":  "Watch the film from the start, and notice how the early scenes set up the characters.",
+        "together":  "Talk about which of the film\u0027s targets, such as builders, the press or politicians, seem most true to life today.",
+        "ask":  "Why is satire often the best way to talk about corruption?"
+    },
+    {
+        "id":  "ent-pick-550",
+        "theme":  "e5",
+        "title":  "Mustang",
+        "hook":  "Five sisters in a village in northern Turkey are confined to their home after a harmless game with boys, and they plan an escape.",
+        "medium":  "Film · Turkey/France · 2015",
+        "body":  [
+                     "Mustang is a film directed by Deniz Gamze Erguven, her first feature. It is set in a village near the Black Sea, in northern Turkey. Five orphaned sisters, aged from about twelve to seventeen, live with their grandmother and uncle. After playing in the sea with some boys from their school, they are accused of immoral behaviour, and their family decides to keep them at home, remove them from school and arrange marriages.",
+                     "The house becomes a prison, with bars on the windows and a high wall. But the sisters are lively and clever, and they try to get out, with football matches, secret trips and defiance. The youngest, Lale, who narrates the story, is determined to avoid the fate of her sisters, and she plans a way out.",
+                     "The film was a French and Turkish production and was shot in Turkish. It was nominated for the Academy Award for Best Foreign Language Film in 2016, and won several prizes in France. It is a story of tradition and control, told with humour and warmth. It has been widely praised for its young actors, and for the bond between the sisters."
+                 ],
+        "start":  "Watch the opening scene by the sea, and notice how a simple game turns into a scandal.",
+        "together":  "Talk about the difference between protecting someone and controlling them.",
+        "ask":  "Where is the line between family care and family control?"
+    },
+    {
+        "id":  "ent-pick-551",
+        "theme":  "e6",
+        "title":  "El Norte",
+        "hook":  "Two young Guatemalans, a brother and sister, flee their country and make a dangerous journey to the United States in search of safety.",
+        "medium":  "Film · USA/UK · 1983",
+        "body":  [
+                     "El Norte is a film directed by Gregory Nava, with a script by Nava and Anna Thomas. It tells the story of Enrique and Rosa, a brother and sister from a Mayan family in the highlands of Guatemala. After their father is killed for taking part in a union meeting, and their mother disappears, the two decide to flee and go to the north, to the United States, where they believe they can find work and safety.",
+                     "Their journey takes them through Mexico, where they have to deal with traffickers, border guards and the danger of the crossing, which they make through a rat infested tunnel under the border near Tijuana. In Los Angeles, they find work, but they also find that life as undocumented migrants is full of fear and loneliness. The film mixes realism with moments of magic and dream.",
+                     "It was made on a small budget and was shown at festivals before reaching a wider audience. It was nominated for the Academy Award for Best Original Screenplay, and it was one of the first films of its kind to be added to the National Film Registry. Many viewers found that it put a human face on migration, and it has remained relevant."
+                 ],
+        "start":  "Watch the first half hour in Guatemala, and see how the film shows the village before the journey.",
+        "together":  "Talk about what would make you leave your home, and how you would choose where to go.",
+        "ask":  "What does it take to start again in a country where you have no rights?"
+    },
+    {
+        "id":  "ent-pick-552",
+        "theme":  "e7",
+        "title":  "I Am Not Your Negro",
+        "hook":  "A documentary built from the unfinished notes of James Baldwin, which links the civil rights era to the present day.",
+        "medium":  "Documentary · USA/France · 2016",
+        "body":  [
+                     "I Am Not Your Negro is a documentary directed by the Haitian filmmaker Raoul Peck. It is based on thirty pages of notes by the American writer James Baldwin, for a book that he planned to write about three friends who were killed in the civil rights movement, Medgar Evers, Malcolm X and Martin Luther King Jr. Baldwin died in 1987, and the book was never finished. The film imagines what it might have been.",
+                     "The narration is read by the actor Samuel L. Jackson, using Baldwin\u0027s words. Over them, Peck shows scenes from old interviews and television appearances of Baldwin, film clips from Hollywood, news footage of the civil rights marches, and images from recent protests. The film explores how race is portrayed in American culture, and how the past is present today.",
+                     "The film was nominated for the Academy Award for Best Documentary Feature in 2017, and it was widely praised and discussed. Baldwin\u0027s language is rich and sharp, and many viewers find that his observations seem as fresh now as when they were written. It is a good introduction for people who have not read him, and a good prompt to do so."
+                 ],
+        "start":  "Watch the first fifteen minutes, which include Baldwin\u0027s appearance on a television talk show.",
+        "together":  "Choose a line from the film that stood out, and say why.",
+        "ask":  "How do the stories a country tells about itself shape how its people see one another?"
+    },
+    {
+        "id":  "ent-pick-553",
+        "theme":  "e9",
+        "title":  "Lost",
+        "hook":  "A plane crashes on a mysterious island, and the survivors discover that they are not alone, and that they have more in common than they think.",
+        "medium":  "TV series · USA · 2004",
+        "body":  [
+                     "Lost is an American television series that ran from 2004 to 2010, created by J. J. Abrams, Damon Lindelof and Jeffrey Lieber. It begins with the crash of a passenger plane, Oceanic Flight 815, on a tropical island in the Pacific. The survivors, who include a doctor, a convicted criminal, a rock star, a lottery winner and many others, must learn to cooperate to survive, and they begin to learn that the island is not ordinary.",
+                     "The series was known for its use of flashbacks, which showed the lives of the characters before the crash, and for its mysteries, such as a smoke monster, a hatch in the ground and a group known as the Others. Each episode raised new questions, and the show created a large community of fans who debated theories online.",
+                     "It was one of the most talked about series of its time, and it won the Emmy for Outstanding Drama Series in 2005. Its conclusion divided viewers, but there is no doubt about its influence on the way that television tells long stories. It is a good series to watch with a partner, since it invites discussion after each episode."
+                 ],
+        "start":  "Watch the pilot, which is a feature length episode, and decide whether you want to keep going.",
+        "together":  "After each episode, write down one theory each, and check them at the end.",
+        "ask":  "How much does it matter that a story answers every question it raises?"
+    },
+    {
+        "id":  "ent-pick-554",
+        "theme":  "e11",
+        "title":  "March of the Penguins",
+        "hook":  "Emperor penguins walk for days across the Antarctic ice to breed in the coldest place on Earth, in a documentary that became a surprise worldwide hit.",
+        "medium":  "Documentary · France · 2005",
+        "body":  [
+                     "March of the Penguins is a French documentary directed by Luc Jacquet, shot over a long period in Antarctica by a small team of filmmakers. It follows the annual cycle of the emperor penguins, who leave the sea each autumn and walk up to a hundred kilometres over the ice to their breeding grounds. There the female lays a single egg, and passes it to the male, who keeps it warm on his feet through the winter, while she walks back to the sea to feed.",
+                     "The conditions are extreme. Temperatures drop far below freezing, and blizzards roar for weeks. The males huddle together in crowds to keep warm, taking turns at the outside of the group. When the female returns with food, the chick has just hatched, and the parents take turns to care for it. The film shows both the beauty and the cruelty of the process, since many eggs and chicks do not survive.",
+                     "In the United States, the film was narrated by Morgan Freeman. It won the Academy Award for Best Documentary Feature in 2006 and became one of the highest earning documentaries of all time. Scientists have noted that its picture of the penguins\u0027 loyalty is simplified, but it has made many people think about wildlife and about the effects of a warming climate on the polar regions."
+                 ],
+        "start":  "Watch the film in one go, and look at how the camera gets close to the animals.",
+        "together":  "Talk about which part of the penguins\u0027 cycle seems most remarkable, and why.",
+        "ask":  "What can animals teach us about devotion, and what do we imagine for them?"
+    },
+    {
+        "id":  "ent-pick-555",
+        "theme":  "e12",
+        "title":  "Zork",
+        "hook":  "A game with no pictures in which you type commands to explore an underground empire, and where you may be eaten by a grue.",
+        "medium":  "Video game · USA · 1980",
+        "body":  [
+                     "Zork is a text adventure game developed at the Massachusetts Institute of Technology in the late 1970s by a group of students and staff, including Tim Anderson, Marc Blank, Bruce Daniels and Dave Lebling. It was later released commercially by Infocom, in 1980. The game has no graphics. The computer describes your surroundings in words, and you type commands such as go north or take lamp.",
+                     "The famous opening reads that you are standing in an open field west of a white house, with a boarded front door. From there, you enter the Great Underground Empire, where you explore dark caves, solve puzzles, collect treasures and fight monsters, such as a troll with a bloody axe. In the dark, you are told that it is pitch black, and that you are likely to be eaten by a grue, a monster that is never seen.",
+                     "The game was a huge success, and sold hundreds of thousands of copies. It showed that games could tell stories with wit and invention, and it helped to launch a whole genre, called interactive fiction. Players can still try it today, with free versions online, and for many it is a window into the early days of computer games, when imagination did the work of graphics."
+                 ],
+        "start":  "Play the first few minutes, from the open field, and see how far you can go in one sitting.",
+        "together":  "Take turns typing commands, and draw a map of the places you find.",
+        "ask":  "Is imagining a place from a few words more powerful than being shown a picture?"
+    },
+    {
+        "id":  "ent-pick-556",
+        "theme":  "e14",
+        "title":  "Azul",
+        "hook":  "Players compete to decorate a palace wall with coloured tiles, in a game inspired by the glazed tiles of Portugal.",
+        "medium":  "Board game · Germany · 2017",
+        "body":  [
+                     "Azul is a board game designed by Michael Kiesling and published in 2017. It is inspired by azulejos, the painted ceramic tiles that decorate many buildings in Portugal, and which the Portuguese king Manuel I admired on a visit to the Alhambra in Spain. Players are artists who are asked to decorate the royal palace of Evora, taking turns to choose tiles from a set of factory displays, and laying them out in patterns on their own boards.",
+                     "The game is simple to learn, and the tiles have a pleasing weight. The challenge is that when you take tiles of one colour, the others go to the middle of the table, where they might help your opponent, and if you take too many, the extra tiles cost you points. The aim is to build a complete wall with a good score.",
+                     "It won the Spiel des Jahres, the leading award for family games, in 2018. It is a good game for two people, as it is calm and clever, and each game takes about thirty to forty five minutes. Several versions and sequels have followed, but the original is still a good place to start."
+                 ],
+        "start":  "Play a two player game, and try to keep an eye on what your opponent needs.",
+        "together":  "After the game, talk about which tile pattern you would like to see on a real wall.",
+        "ask":  "What is the pleasure of making a pattern, and why does a simple game of colours hold our attention?"
+    },
+    {
+        "id":  "ent-pick-557",
+        "theme":  "e15",
+        "title":  "The Picture of Dorian Gray",
+        "hook":  "A young man stays beautiful forever while a portrait of him grows old and ugly, and takes on the marks of everything he does.",
+        "medium":  "Novel · UK · 1890",
+        "body":  [
+                     "The Picture of Dorian Gray is a novel by Oscar Wilde, first published in a magazine in 1890, and as a longer book in 1891. It tells of Dorian Gray, a handsome young man in London, whose portrait is painted by the artist Basil Hallward. Lord Henry Wotton, a witty and cynical friend, persuades Dorian that youth and beauty are the only things that matter. Dorian wishes that the picture might grow old instead of him, and his wish comes true.",
+                     "As the years pass, Dorian remains young and beautiful, while he sinks into a life of selfishness and cruelty. The portrait, which he hides in a locked room, shows the signs of his corruption. The story becomes a dark tale of vanity and guilt, with a sharp ending.",
+                     "The book shocked some readers, who thought that it was immoral, and it was used against Wilde in his trial in 1895. Wilde himself said that it contained a moral, that all excess brings its own punishment. The book is also full of Wilde\u0027s witty remarks, many of them given to Lord Henry. It is short and quick to read, and it has been adapted many times, in film, theatre and television."
+                 ],
+        "start":  "Read the first chapter, in which Basil talks about his painting, and notice the language.",
+        "together":  "Each write down a line of wit that you think sums up a person you both know, and share them.",
+        "ask":  "What would your portrait look like if it kept a record of your choices?"
+    },
+    {
+        "id":  "ent-pick-558",
+        "theme":  "e18",
+        "title":  "Pink Moon",
+        "hook":  "An album recorded in two late night sessions, with only a voice and a guitar, that sold little in its time and found a huge audience long after the singer\u0027s death.",
+        "medium":  "Album · UK · 1972",
+        "body":  [
+                     "Pink Moon is the third and last studio album by the English singer songwriter Nick Drake, released in 1972. Drake, who was twenty four at the time, recorded it in two late night sessions with the engineer John Wood, in London. There are only eleven songs, with a voice, a guitar and, on one track, a few notes of piano. The whole album lasts less than half an hour.",
+                     "The songs are simple, spare and intimate, with poetic and sometimes dark lyrics, and the guitar playing is delicate and complex. Drake was a shy man who did not like to perform live, and he had struggled with depression. The album was released with almost no promotion, and it sold very few copies. Drake died in 1974, at the age of twenty six, from an overdose of an antidepressant.",
+                     "In the decades after his death, interest in his music grew. In 2000, the title song was used in a television advertisement for a car, which introduced it to millions. Many musicians have said that they were inspired by Drake. The record is a good one to put on for a quiet evening, when you want music that asks nothing but attention."
+                 ],
+        "start":  "Listen to the whole album in one sitting, since it is short, and try not to do anything else.",
+        "together":  "Afterward, say which song felt the most personal, and why.",
+        "ask":  "Why do some artists find their audience only after they have gone?"
     }
 ]

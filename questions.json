@@ -41684,5 +41684,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  46
+    },
+    {
+        "id":  "k47-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which two powers fought the Punic Wars?",
+        "options":  [
+                        "Rome and Carthage",
+                        "Athens and Sparta",
+                        "Egypt and Persia",
+                        "Rome and Greece"
+                    ],
+        "answer":  0,
+        "explanation":  "The name comes from the Latin word for Phoenician.",
+        "source":  "https://www.britannica.com/place/Carthage-ancient-city-Tunisia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which year was Carthage destroyed by Rome?",
+        "options":  [
+                        "146 BCE",
+                        "264 BCE",
+                        "202 BCE",
+                        "44 BCE"
+                    ],
+        "answer":  0,
+        "explanation":  "The Third Punic War ended then.",
+        "source":  "https://www.britannica.com/place/Carthage-ancient-city-Tunisia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which Italian city has the oldest continuously operating university, by tradition?",
+        "options":  [
+                        "Bologna",
+                        "Florence",
+                        "Venice",
+                        "Naples"
+                    ],
+        "answer":  0,
+        "explanation":  "It counts 1088 as its founding date.",
+        "source":  "https://www.unibo.it/en/university/who-we-are/our-history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What does the Latin word universitas originally mean in this context?",
+        "options":  [
+                        "A group or guild",
+                        "A library",
+                        "A school building",
+                        "A king\u0027s court"
+                    ],
+        "answer":  0,
+        "explanation":  "Students formed these to protect themselves.",
+        "source":  "https://www.britannica.com/topic/university",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which Indian city did the 1984 gas leak happen?",
+        "options":  [
+                        "Bhopal",
+                        "Mumbai",
+                        "Delhi",
+                        "Kolkata"
+                    ],
+        "answer":  0,
+        "explanation":  "A pesticide plant was the source.",
+        "source":  "https://www.britannica.com/event/Bhopal-disaster",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which gas leaked in the Bhopal disaster?",
+        "options":  [
+                        "Methyl isocyanate",
+                        "Chlorine",
+                        "Carbon monoxide",
+                        "Ammonia"
+                    ],
+        "answer":  0,
+        "explanation":  "It was stored in large tanks.",
+        "source":  "https://www.britannica.com/event/Bhopal-disaster",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which city does the Bosphorus run through?",
+        "options":  [
+                        "Istanbul",
+                        "Athens",
+                        "Cairo",
+                        "Baghdad"
+                    ],
+        "answer":  0,
+        "explanation":  "It separates Europe from Asia.",
+        "source":  "https://www.britannica.com/place/Bosporus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which 1936 treaty governs ship passage through the Turkish straits?",
+        "options":  [
+                        "The Montreux Convention",
+                        "The Treaty of Versailles",
+                        "The Geneva Convention",
+                        "The Treaty of Lausanne"
+                    ],
+        "answer":  0,
+        "explanation":  "It limits warships.",
+        "source":  "https://www.britannica.com/place/Bosporus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Who led the British expedition to Principe to photograph the 1919 eclipse?",
+        "options":  [
+                        "Arthur Eddington",
+                        "Isaac Newton",
+                        "Edmond Halley",
+                        "Stephen Hawking"
+                    ],
+        "answer":  0,
+        "explanation":  "He supported Einstein\u0027s theory.",
+        "source":  "https://www.britannica.com/biography/Arthur-Eddington",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What did the 1919 eclipse results support?",
+        "options":  [
+                        "General relativity",
+                        "The Big Bang",
+                        "Quantum mechanics",
+                        "Newton\u0027s laws only"
+                    ],
+        "answer":  0,
+        "explanation":  "Starlight bent near the Sun.",
+        "source":  "https://www.britannica.com/biography/Arthur-Eddington",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "In which year did Krakatoa erupt catastrophically?",
+        "options":  [
+                        "1883",
+                        "1815",
+                        "1980",
+                        "1943"
+                    ],
+        "answer":  0,
+        "explanation":  "The sound was heard thousands of kilometres away.",
+        "source":  "https://volcano.si.edu/volcano.cfm?vn=262000",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What is the new volcano that grew in Krakatoa\u0027s place called?",
+        "options":  [
+                        "Anak Krakatau",
+                        "Mount Tambora",
+                        "Mount Merapi",
+                        "Mount Agung"
+                    ],
+        "answer":  0,
+        "explanation":  "It means child of Krakatoa.",
+        "source":  "https://volcano.si.edu/volcano.cfm?vn=262000",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is the largest living lizard?",
+        "options":  [
+                        "The Komodo dragon",
+                        "The Nile monitor",
+                        "The green iguana",
+                        "The Gila monster"
+                    ],
+        "answer":  0,
+        "explanation":  "It lives in Indonesia.",
+        "source":  "https://www.britannica.com/animal/Komodo-dragon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is reproduction without a mate, as seen at Chester Zoo in 2006, called?",
+        "options":  [
+                        "Parthenogenesis",
+                        "Metamorphosis",
+                        "Hibernation",
+                        "Mimicry"
+                    ],
+        "answer":  0,
+        "explanation":  "The eggs had no father.",
+        "source":  "https://www.britannica.com/animal/Komodo-dragon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "What is the sum of each row, column and diagonal in the Lo Shu square?",
+        "options":  [
+                        "15",
+                        "10",
+                        "12",
+                        "18"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses the numbers one to nine.",
+        "source":  "https://www.britannica.com/science/magic-square",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which artist included a magic square in his 1514 engraving Melencolia I?",
+        "options":  [
+                        "Albrecht Durer",
+                        "Rembrandt",
+                        "Leonardo da Vinci",
+                        "Hans Holbein"
+                    ],
+        "answer":  0,
+        "explanation":  "He was German.",
+        "source":  "https://www.britannica.com/science/magic-square",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What does QR stand for in QR code?",
+        "options":  [
+                        "Quick Response",
+                        "Quality Reader",
+                        "Quantum Reference",
+                        "Quadrant Row"
+                    ],
+        "answer":  0,
+        "explanation":  "It was designed to be read fast.",
+        "source":  "https://www.denso-wave.com/en/technology/vol1.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which board game inspired the inventor of the QR code?",
+        "options":  [
+                        "Go",
+                        "Chess",
+                        "Backgammon",
+                        "Checkers"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses black and white stones.",
+        "source":  "https://www.denso-wave.com/en/technology/vol1.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which carmaker introduced the five day, forty hour week in 1926?",
+        "options":  [
+                        "Ford",
+                        "General Motors",
+                        "Toyota",
+                        "Chrysler"
+                    ],
+        "answer":  0,
+        "explanation":  "It also introduced the five dollar day in 1914.",
+        "source":  "https://www.britannica.com/biography/Henry-Ford",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which 1938 US law set the 40 hour week with overtime pay?",
+        "options":  [
+                        "The Fair Labor Standards Act",
+                        "The Wagner Act",
+                        "The Social Security Act",
+                        "The Sherman Act"
+                    ],
+        "answer":  0,
+        "explanation":  "It also set a minimum wage.",
+        "source":  "https://www.dol.gov/agencies/whd/flsa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year could Swiss women first vote in national elections?",
+        "options":  [
+                        "1971",
+                        "1945",
+                        "1920",
+                        "1990"
+                    ],
+        "answer":  0,
+        "explanation":  "It followed a referendum of men.",
+        "source":  "https://www.swissinfo.ch/eng/women-s-suffrage/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-022",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which canton was forced by a court in 1990 to give women the vote locally?",
+        "options":  [
+                        "Appenzell Innerrhoden",
+                        "Geneva",
+                        "Zurich",
+                        "Vaud"
+                    ],
+        "answer":  0,
+        "explanation":  "It held open air assemblies.",
+        "source":  "https://www.swissinfo.ch/eng/women-s-suffrage/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What name is given to people changing behaviour when they know they are observed?",
+        "options":  [
+                        "The Hawthorne effect",
+                        "The Barnum effect",
+                        "The halo effect",
+                        "The placebo effect"
+                    ],
+        "answer":  0,
+        "explanation":  "It is named after a factory near Chicago.",
+        "source":  "https://www.britannica.com/science/Hawthorne-effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "k47-024",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which poem by Anna Akhmatova is about the arrests of the Stalinist Terror?",
+        "options":  [
+                        "Requiem",
+                        "Poem Without a Hero",
+                        "Evening",
+                        "The Rosary"
+                    ],
+        "answer":  0,
+        "explanation":  "Friends memorised it because it could not be written down.",
+        "source":  "https://www.poetryfoundation.org/poets/anna-akhmatova",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Benjamin Braddock in The Graduate?",
+        "options":  [
+                        "Dustin Hoffman",
+                        "Robert Redford",
+                        "Jack Nicholson",
+                        "Al Pacino"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first major role.",
+        "source":  "https://en.wikipedia.org/wiki/The_Graduate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which duo wrote the songs most associated with The Graduate?",
+        "options":  [
+                        "Simon and Garfunkel",
+                        "The Everly Brothers",
+                        "The Carpenters",
+                        "Sonny and Cher"
+                    ],
+        "answer":  0,
+        "explanation":  "They sang The Sound of Silence.",
+        "source":  "https://en.wikipedia.org/wiki/The_Graduate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who plays Jean in Jean de Florette?",
+        "options":  [
+                        "Gerard Depardieu",
+                        "Alain Delon",
+                        "Jean Reno",
+                        "Jean-Paul Belmondo"
+                    ],
+        "answer":  0,
+        "explanation":  "He plays a tax collector turned farmer.",
+        "source":  "https://en.wikipedia.org/wiki/Jean_de_Florette_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who wrote the novel behind Jean de Florette?",
+        "options":  [
+                        "Marcel Pagnol",
+                        "Emile Zola",
+                        "Victor Hugo",
+                        "Albert Camus"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a Provencal writer and filmmaker.",
+        "source":  "https://en.wikipedia.org/wiki/Jean_de_Florette_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Sansho the Bailiff?",
+        "options":  [
+                        "Kenji Mizoguchi",
+                        "Akira Kurosawa",
+                        "Yasujiro Ozu",
+                        "Masaki Kobayashi"
+                    ],
+        "answer":  0,
+        "explanation":  "He was known for long flowing takes.",
+        "source":  "https://en.wikipedia.org/wiki/Sansho_the_Bailiff",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which prize did Sansho the Bailiff win at Venice in 1954?",
+        "options":  [
+                        "The Silver Lion",
+                        "The Golden Lion",
+                        "The Golden Bear",
+                        "The Palme d\u0027Or"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the festival\u0027s second highest prize.",
+        "source":  "https://en.wikipedia.org/wiki/Sansho_the_Bailiff",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Which wild chaos scene ends Jaane Bhi Do Yaaro?",
+        "options":  [
+                        "A staging of the Mahabharata",
+                        "A cricket match",
+                        "A wedding",
+                        "A train chase"
+                    ],
+        "answer":  0,
+        "explanation":  "The characters are mistaken for actors.",
+        "source":  "https://en.wikipedia.org/wiki/Jaane_Bhi_Do_Yaaro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Jaane Bhi Do Yaaro?",
+        "options":  [
+                        "Kundan Shah",
+                        "Satyajit Ray",
+                        "Raj Kapoor",
+                        "Mani Ratnam"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a low budget cult hit.",
+        "source":  "https://en.wikipedia.org/wiki/Jaane_Bhi_Do_Yaaro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-009",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "How many sisters are at the centre of Mustang?",
+        "options":  [
+                        "Five",
+                        "Three",
+                        "Four",
+                        "Seven"
+                    ],
+        "answer":  0,
+        "explanation":  "They live with their grandmother and uncle.",
+        "source":  "https://en.wikipedia.org/wiki/Mustang_(2015_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-010",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "Who directed Mustang?",
+        "options":  [
+                        "Deniz Gamze Erguven",
+                        "Nuri Bilge Ceylan",
+                        "Fatih Akin",
+                        "Asli Ozge"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her first feature.",
+        "source":  "https://en.wikipedia.org/wiki/Mustang_(2015_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-011",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "From which country do the two main characters of El Norte flee?",
+        "options":  [
+                        "Guatemala",
+                        "Mexico",
+                        "Colombia",
+                        "Peru"
+                    ],
+        "answer":  0,
+        "explanation":  "They are of Mayan descent.",
+        "source":  "https://en.wikipedia.org/wiki/El_Norte_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-012",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What does El Norte mean in English?",
+        "options":  [
+                        "The North",
+                        "The Border",
+                        "The Road",
+                        "The Dream"
+                    ],
+        "answer":  0,
+        "explanation":  "It refers to the United States.",
+        "source":  "https://en.wikipedia.org/wiki/El_Norte_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-013",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Whose writings form the basis of I Am Not Your Negro?",
+        "options":  [
+                        "James Baldwin",
+                        "Langston Hughes",
+                        "Richard Wright",
+                        "Ralph Ellison"
+                    ],
+        "answer":  0,
+        "explanation":  "He left an unfinished manuscript.",
+        "source":  "https://en.wikipedia.org/wiki/I_Am_Not_Your_Negro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-014",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "Who directed I Am Not Your Negro?",
+        "options":  [
+                        "Raoul Peck",
+                        "Ava DuVernay",
+                        "Spike Lee",
+                        "Steve McQueen"
+                    ],
+        "answer":  0,
+        "explanation":  "He is from Haiti.",
+        "source":  "https://en.wikipedia.org/wiki/I_Am_Not_Your_Negro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the plane that crashes in Lost?",
+        "options":  [
+                        "Oceanic Flight 815",
+                        "Pacific Flight 101",
+                        "Atlantic Flight 77",
+                        "Island Air 12"
+                    ],
+        "answer":  0,
+        "explanation":  "It crashes on a tropical island.",
+        "source":  "https://en.wikipedia.org/wiki/Lost_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which technique shows the characters\u0027 pasts in Lost?",
+        "options":  [
+                        "Flashbacks",
+                        "Voiceovers",
+                        "Cutaways to news",
+                        "Silent films"
+                    ],
+        "answer":  0,
+        "explanation":  "They run alongside the island story.",
+        "source":  "https://en.wikipedia.org/wiki/Lost_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which animal is the subject of March of the Penguins?",
+        "options":  [
+                        "The emperor penguin",
+                        "The king penguin",
+                        "The Adelie penguin",
+                        "The puffin"
+                    ],
+        "answer":  0,
+        "explanation":  "It breeds in the Antarctic winter.",
+        "source":  "https://en.wikipedia.org/wiki/March_of_the_Penguins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which award did March of the Penguins win in 2006?",
+        "options":  [
+                        "Best Documentary Feature Oscar",
+                        "Best Picture Oscar",
+                        "Palme d\u0027Or",
+                        "Golden Globe for Best Drama"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a French film.",
+        "source":  "https://en.wikipedia.org/wiki/March_of_the_Penguins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What creature might eat you in the dark in Zork?",
+        "options":  [
+                        "A grue",
+                        "A troll",
+                        "A dragon",
+                        "A goblin"
+                    ],
+        "answer":  0,
+        "explanation":  "It is never seen.",
+        "source":  "https://en.wikipedia.org/wiki/Zork",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which company commercially released Zork?",
+        "options":  [
+                        "Infocom",
+                        "Atari",
+                        "Activision",
+                        "Sierra"
+                    ],
+        "answer":  0,
+        "explanation":  "It was known for text adventures.",
+        "source":  "https://en.wikipedia.org/wiki/Zork",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which Portuguese art form inspired Azul?",
+        "options":  [
+                        "Azulejos",
+                        "Fado",
+                        "Mosaics of Rome",
+                        "Stained glass"
+                    ],
+        "answer":  0,
+        "explanation":  "They are painted ceramic tiles.",
+        "source":  "https://en.wikipedia.org/wiki/Azul_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which award did Azul win in 2018?",
+        "options":  [
+                        "Spiel des Jahres",
+                        "Game of the Year",
+                        "Golden Dice",
+                        "Hugo Award"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a leading prize for family games.",
+        "source":  "https://en.wikipedia.org/wiki/Azul_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Picture of Dorian Gray?",
+        "options":  [
+                        "Oscar Wilde",
+                        "Charles Dickens",
+                        "Thomas Hardy",
+                        "Bram Stoker"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an Irish writer and wit.",
+        "source":  "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
+    },
+    {
+        "id":  "e47-024",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who recorded the album Pink Moon?",
+        "options":  [
+                        "Nick Drake",
+                        "Cat Stevens",
+                        "Leonard Cohen",
+                        "Bob Dylan"
+                    ],
+        "answer":  0,
+        "explanation":  "He died in 1974.",
+        "source":  "https://en.wikipedia.org/wiki/Pink_Moon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  47
     }
 ]
