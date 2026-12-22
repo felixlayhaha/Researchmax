@@ -100,6 +100,7 @@
 
   <section class="panel" id="p-group" hidden>
     <p><span class="cd" id="gcode"></span></p>
+    <button class="btn" id="invite" data-i18n="inv.btn">Share invite</button>
     <button class="btn ghost" id="copy" data-i18n="g.copy">Copy code</button>
     <button class="btn ghost" id="newc" data-i18n="g.newCode" hidden>New code</button>
     <button class="btn danger" id="leave" data-i18n="g.leave">Leave</button>
@@ -219,6 +220,12 @@ $('sendForm').onsubmit = async e => {
   try { await C.sendMessage(code, v); say(''); await poll(true); } catch (er) { $('body').value = v; fail(er); }
 };
 
+$('invite').onclick = async () => {
+  const link = new URL('groups.html?join=' + encodeURIComponent(code), location.href).href;
+  const text = I.t('inv.text', { name: info.name, link, code });
+  try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); }
+  catch (e) { prompt('', text); }
+};
 $('copy').onclick = async () => { try { await navigator.clipboard.writeText(code); } catch (e) {} say(I.t('g.copied')); };
 $('newc').onclick = async () => {
   if (!confirm(I.t('g.newCodeConfirm'))) return;

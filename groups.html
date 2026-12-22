@@ -157,6 +157,8 @@ $('rGo').onclick = async () => {
 };
 
 $('cNick').value = $('jNick').value = savedNick();
+{ const pre = (new URLSearchParams(location.search).get('join') || '').toUpperCase().replace(/[^A-Z]/g, '').slice(0, 6);
+  if (pre) { $('jCode').value = pre; setTimeout(() => $('jCode').scrollIntoView({ block: 'center' }), 300); } }
 window.addEventListener('langchange', () => { if (groups.length) draw(); });
 
 if (!C || !C.configured) {
