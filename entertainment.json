@@ -6223,5 +6223,185 @@
         "start":  "Notice the changing shape of the screen as the story moves through different years.",
         "together":  "Guess which of you would make a better concierge.",
         "ask":  "Can good manners be a form of courage?"
+    },
+    {
+        "id":  "ent-pick-412",
+        "theme":  "e1",
+        "title":  "Fargo",
+        "hook":  "A car salesman hires two criminals to kidnap his wife, and a pregnant small-town police chief is on the case.",
+        "medium":  "Film · USA · 1996",
+        "body":  [
+                     "Fargo is a crime film written and directed by Joel and Ethan Coen, released in the United States in March 1996. It is set in the snowy plains of Minnesota and North Dakota. A struggling car salesman arranges to have his wife kidnapped so that he can get ransom money from his rich father-in-law, and the plan goes horribly wrong.",
+                     "At the centre is Marge Gunderson, the local police chief, played by Frances McDormand. She is pregnant, cheerful and very good at her job. The film won two Academy Awards from seven nominations: Best Actress for McDormand and Best Original Screenplay for the Coens.",
+                     "The film opens with a caption saying that it is a true story from 1987. Most sources say that this is not so, and that the Coens invented the plot. It is part of the film\u0027s dry sense of humour. The story is dark, but the tone is warm."
+                 ],
+        "start":  "Pay attention to the accents and the long silences. The comedy is in the way ordinary people respond to terrible events.",
+        "together":  "Decide whether the opening caption is a lie, a joke, or both.",
+        "ask":  "Why does a true-story label change how we feel about a film?"
+    },
+    {
+        "id":  "ent-pick-413",
+        "theme":  "e9",
+        "title":  "The Queen\u0027s Gambit",
+        "hook":  "An orphan girl in the 1960s discovers that she is a chess prodigy, and has to face her own demons as well as her opponents.",
+        "medium":  "TV miniseries · USA · 2020",
+        "body":  [
+                     "The Queen\u0027s Gambit is a seven-episode miniseries on Netflix, released in October 2020. It is based on a 1983 novel by Walter Tevis, and it stars Anya Taylor-Joy as Beth Harmon, a girl from an orphanage in Kentucky who learns chess from the caretaker and rises to compete against the best players in the world, including Soviet grandmasters.",
+                     "It became a phenomenon. Netflix reported that 62 million households watched it in its first 28 days, making it the platform\u0027s most-watched scripted limited series at that time. The book returned to the New York Times bestseller list, 37 years after it was published.",
+                     "Interest in the game itself rose sharply. The NPD Group reported that in the three weeks after the premiere, chess set sales in the United States rose by 87 percent, and chess book sales by 603 percent."
+                 ],
+        "start":  "Watch the first two episodes and see if the way the games are filmed holds your attention even if you do not play.",
+        "together":  "Play a quick game of chess afterwards, even if both of you are beginners.",
+        "ask":  "What does it take to be extremely good at something, and what might it cost?"
+    },
+    {
+        "id":  "ent-pick-414",
+        "theme":  "e12",
+        "title":  "Overcooked",
+        "hook":  "You and your friends run a kitchen in which everything goes wrong, and the only way to cope is to shout at each other.",
+        "medium":  "Video game · UK · 2016",
+        "body":  [
+                     "Overcooked is a cooperative cooking game developed by Ghost Town Games, a small studio based in Cambridge, England, and published by Team17. It was released in August 2016 for PlayStation 4, Windows and Xbox One, and for the Nintendo Switch in July 2017. It was the first game from the studio, which was founded by Phil Duncan and Oli De-Vine.",
+                     "Up to four players share a tiny kitchen and work together to prepare and serve orders against the clock. One person chops, another washes dishes, and another carries plates. The levels get harder, with moving floors, fires and kitchens that are split in two. Success depends on talking to each other.",
+                     "The game won two BAFTA Game Awards in 2017, for British Game and for Family Game. A sequel, Overcooked 2, followed in 2018."
+                 ],
+        "start":  "Play the first few levels in the tutorial kitchen, then switch to two players with a shared controller setup.",
+        "together":  "Divide the roles before you start, and see how long the plan lasts.",
+        "ask":  "Why does working as a team feel so different when the pressure is high?"
+    },
+    {
+        "id":  "ent-pick-415",
+        "theme":  "e15",
+        "title":  "The Handmaid\u0027s Tale",
+        "hook":  "A novel about a near-future America taken over by a religious regime that controls women\u0027s lives.",
+        "medium":  "Novel · Canada · 1985",
+        "body":  [
+                     "The Handmaid\u0027s Tale is a novel by the Canadian writer Margaret Atwood, published in 1985. It is set in the Republic of Gilead, a totalitarian state that has replaced the United States. Fertility has fallen sharply, and a small group of women, the handmaids, are assigned to the homes of powerful men to bear children for them. The narrator is a handmaid called Offred.",
+                     "The book is told in the first person, in a quiet and precise voice, and it is built from small details of daily life. Atwood has said that nothing in it was invented without a historical precedent. The novel was shortlisted for the Booker Prize in 1986 and is reported to have won the first Arthur C. Clarke Award.",
+                     "In 2019, Atwood published a sequel, The Testaments, set fifteen years later. It shared the Booker Prize that year with Girl, Woman, Other by Bernardine Evaristo. A television adaptation of the original novel has run on Hulu."
+                 ],
+        "start":  "Read the first chapter slowly. The way that the narrator describes her room and her routine tells you how the world works.",
+        "together":  "Talk about which details in the book feel invented and which feel familiar.",
+        "ask":  "What does a society need in order to protect people from losing their freedoms gradually?"
+    },
+    {
+        "id":  "ent-pick-416",
+        "theme":  "e18",
+        "title":  "The Miseducation of Lauryn Hill",
+        "hook":  "A debut solo album that blended hip hop, soul and reggae, and swept the Grammy Awards.",
+        "medium":  "Album · USA · Lauryn Hill · 1998",
+        "body":  [
+                     "The Miseducation of Lauryn Hill was released in 1998. It was the first solo album by Lauryn Hill, who had been a member of the group the Fugees. It mixes rapping and singing, and the songs deal with love, motherhood, faith and the pressures of fame. The best-known single is Doo Wop (That Thing).",
+                     "At the 41st Grammy Awards, in February 1999, the album won five awards, including Album of the Year, Best R\u0026B Album and Best New Artist. Grammy.com credits it as the first hip-hop album to win Album of the Year. With five wins in a single night, Hill became the first woman to win that many at one ceremony.",
+                     "The album also drew from older soul and reggae records, and its production is warm and live-sounding. It has been named as an influence by many later artists."
+                 ],
+        "start":  "Listen to the whole album in order, since the short spoken interludes are part of the design.",
+        "together":  "Choose the song that you would put on a playlist for the other person.",
+        "ask":  "Why do so many great albums come from artists who were also trying to leave something behind?"
+    },
+    {
+        "id":  "ent-pick-417",
+        "theme":  "e11",
+        "title":  "Bluey",
+        "hook":  "A family of Australian blue heeler dogs plays games, and parents as well as children find themselves watching.",
+        "medium":  "Animated series · Australia · 2018-",
+        "body":  [
+                     "Bluey is an animated series created by Joe Brumm and made by Ludo Studio in Brisbane, Queensland. It first aired on ABC Kids in Australia on 1 October 2018. The main characters are Bluey and her younger sister Bingo, who are six and four, and their parents Bandit and Chilli, a family of Australian heeler dogs.",
+                     "Each episode is only about seven minutes long. Most are built around a make-believe game that the children play with their parents, and they often carry a gentle lesson about family life. Many adult viewers say that they enjoy it as much as their children do.",
+                     "It has been very successful. It won the International Emmy Kids Award for best preschool programme, and Nielsen reported that it was the most-streamed show of 2024 in the United States, with about 55.6 billion minutes viewed on Disney+. A feature film has been announced for release in 2027."
+                 ],
+        "start":  "Try an episode with a whole family, even if there are no children in the room.",
+        "together":  "Take a game from the show and play it for five minutes.",
+        "ask":  "What makes a children\u0027s story good enough for adults too?"
+    },
+    {
+        "id":  "ent-pick-418",
+        "theme":  "e9",
+        "title":  "The Great British Bake Off",
+        "hook":  "Amateur bakers in a tent in the English countryside, trying to make perfect cakes, bread and pastries against the clock.",
+        "medium":  "TV competition · UK · 2010-",
+        "body":  [
+                     "The Great British Bake Off is a baking competition that first aired in 2010 on BBC Two. A group of amateur bakers compete in a tent over several weeks, with a set of challenges in each episode, and one is eliminated every week until a winner is chosen. The format is gentle, and the contestants usually support each other.",
+                     "The show grew in popularity and moved to BBC One. In 2016, the production company Love Productions agreed a deal to move the programme to Channel 4. Two of the presenters, Mel Giedroyc and Sue Perkins, announced that they would leave, and the judge Mary Berry also left, so the cast of the show changed a great deal.",
+                     "Its appeal comes from the combination of skill and kindness. Many viewers say that it is one of the few competition shows that makes them feel calmer."
+                 ],
+        "start":  "Start with any episode, and watch the bakers\u0027 faces when the cakes come out of the oven.",
+        "together":  "Bake something simple together afterwards, even if it is just biscuits.",
+        "ask":  "Why do we enjoy watching people be kind to each other while they compete?"
+    },
+    {
+        "id":  "ent-pick-419",
+        "theme":  "e1",
+        "title":  "Paddington 2",
+        "hook":  "A very polite bear is wrongly sent to prison, and wins over the other prisoners with marmalade sandwiches.",
+        "medium":  "Film · UK · 2017",
+        "body":  [
+                     "Paddington 2 is a family comedy directed by Paul King, who wrote it with Simon Farnaby. Ben Whishaw voices Paddington, and the cast includes Hugh Bonneville, Sally Hawkins, Julie Walters, Brendan Gleeson and Hugh Grant. It was released in the UK on 10 November 2017.",
+                     "Paddington is wrongly convicted of stealing a rare pop-up book, which was in fact taken by a vain actor, Phoenix Buchanan, played by Hugh Grant. In prison, Paddington befriends the cook, Knuckles McGinty, played by Brendan Gleeson, and turns the place around with kindness.",
+                     "The reviews were remarkable. The film held a score of 100 percent on Rotten Tomatoes for a time, though sources differ on whether it still does. It received three BAFTA nominations: Outstanding British Film, Best Adapted Screenplay and Best Supporting Actor for Hugh Grant."
+                 ],
+        "start":  "You do not need to see the first film, though it is fun.",
+        "together":  "Make marmalade sandwiches for the film, and keep one in your hat for emergencies.",
+        "ask":  "Can being kind be a kind of strength?"
+    },
+    {
+        "id":  "ent-pick-420",
+        "theme":  "e3",
+        "title":  "Late Spring",
+        "hook":  "A father and a grown daughter who are very happy together are told that she should marry, and the film watches what that costs.",
+        "medium":  "Film · Japan · 1949",
+        "body":  [
+                     "Late Spring is a film directed by Yasujiro Ozu and released in Japan in 1949. It was written by Ozu and Kogo Noda, based on a short novel by Kazuo Hirotsu. Chishu Ryu plays Professor Somiya, a widower, and Setsuko Hara plays his daughter Noriko, who is twenty-seven and unmarried.",
+                     "They live quietly in the town of Kamakura. When an aunt insists that Noriko should marry, the father agrees, and the daughter reluctantly accepts. The film has very little action, and its power comes from small gestures and silences. It was the first of three films that are sometimes called the Noriko trilogy, and the first of six films in which Hara worked with Ozu.",
+                     "In the Sight and Sound critics\u0027 poll of 2012, sources place it around fifteenth among the greatest films of all time, and it was joint twentieth in 2022, though the figures vary between sources."
+                 ],
+        "start":  "Give it ten minutes to settle into its calm rhythm, and notice that the camera is usually at a low height.",
+        "together":  "Talk about what each of you thinks the father is feeling in the final scene.",
+        "ask":  "When is it kind to let someone go, and when is it a sacrifice that goes unspoken?"
+    },
+    {
+        "id":  "ent-pick-421",
+        "theme":  "e6",
+        "title":  "Like Water for Chocolate",
+        "hook":  "A young woman who is forbidden to marry cooks her feelings into every dish, and everyone who eats feels them too.",
+        "medium":  "Novel and film · Mexico · 1989 and 1992",
+        "body":  [
+                     "Like Water for Chocolate, in Spanish Como agua para chocolate, is a novel by the Mexican writer Laura Esquivel, published in 1989. The English translation appeared in 1992. It is divided into twelve chapters, one for each month, and each begins with a recipe. The subtitle describes it as a novel in monthly instalments, with recipes, romances and home remedies.",
+                     "The heroine is Tita, the youngest daughter of a strict family, who by tradition must stay at home to look after her mother and cannot marry. She expresses herself through cooking, and her emotions pass into the food. The book is an example of magical realism, in which supernatural events are treated as ordinary.",
+                     "The 1992 film was directed by Alfonso Arau from Esquivel\u0027s own screenplay. It won ten Ariel Awards, the Mexican film prizes, and it became the highest-grossing Spanish-language film in the United States at the time."
+                 ],
+        "start":  "Read the novel first if you enjoy recipes and slow stories, or watch the film if you prefer something shorter.",
+        "together":  "Cook one of the dishes from the story and see whether it changes the mood.",
+        "ask":  "Can food carry feelings from one person to another?"
+    },
+    {
+        "id":  "ent-pick-422",
+        "theme":  "e20",
+        "title":  "99% Invisible",
+        "hook":  "A podcast about the hidden thinking behind the things you never notice, from manhole covers to flags.",
+        "medium":  "Podcast · USA · 2010-",
+        "body":  [
+                     "99% Invisible is a podcast about design and architecture, made by Roman Mars. It began on 3 September 2010 as a collaboration between the San Francisco public radio station KALW and the San Francisco chapter of the American Institute of Architects. Mars first produced it from his bedroom, after leaving a PhD programme in genetics to work in radio.",
+                     "Each episode is a short story about the unseen parts of the made world, from the history of a type of building to the design of a sign or a tool. The title refers to the idea that most of design is invisible, because when it works we do not notice it.",
+                     "The show became one of the best-known podcasts in the world. For more than ten years it was part of Radiotopia, a podcast network that Mars created with PRX and the Knight Foundation, and in 2021 its production company was sold to Stitcher, which is part of Sirius XM."
+                 ],
+        "start":  "Pick any episode that has a title about an object you use every day.",
+        "together":  "After you listen, go for a walk and see what you each notice in the design of the street.",
+        "ask":  "What is something around you that works so well that you have never thought about it?"
+    },
+    {
+        "id":  "ent-pick-423",
+        "theme":  "e11",
+        "title":  "My Octopus Teacher",
+        "hook":  "A man dives into the same cold kelp forest every day for a year, and develops an unlikely friendship with an octopus.",
+        "medium":  "Documentary · South Africa · 2020",
+        "body":  [
+                     "My Octopus Teacher is a documentary directed by Pippa Ehrlich and James Reed, released on Netflix in 2020. It follows the filmmaker Craig Foster, who was exhausted and low in spirits and began swimming in the cold waters of a kelp forest off the coast of South Africa. There he met a young common octopus, and over a year he visited her almost daily.",
+                     "The film shows how the octopus hunts, hides and learns to trust him. It is as much about Foster\u0027s own change as about the animal. The kelp forest is known as the Great African Sea Forest, a name given by the Sea Change Project, the group behind the film.",
+                     "It won the Academy Award for Best Documentary Feature at the 93rd Academy Awards, in April 2021, beating Time, Collective, Crip Camp and The Mole Agent. It also won a BAFTA for Best Documentary."
+                 ],
+        "start":  "Watch it in one sitting, and notice how little the film explains.",
+        "together":  "Each say which animal you would like to spend a year getting to know.",
+        "ask":  "What can we learn from paying close attention to something that is not like us?"
     }
 ]

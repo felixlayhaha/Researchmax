@@ -31652,5 +31652,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  35
+    },
+    {
+        "id":  "k36-001",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which year was Hildegard of Bingen declared a Doctor of the Church?",
+        "options":  [
+                        "2012",
+                        "1179",
+                        "1998",
+                        "1850"
+                    ],
+        "answer":  0,
+        "explanation":  "Pope Benedict XVI declared it on 7 October 2012; she was the fourth woman to receive the title.",
+        "source":  "https://www.vatican.va/content/benedict-xvi/en/apost_letters/documents/hf_ben-xvi_apl_20121007_ildegarda-bingen.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-002",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What is the name of Hildegard of Bingen\u0027s first major theological work, which records 26 visions?",
+        "options":  [
+                        "Scivias",
+                        "Symphonia",
+                        "Physica",
+                        "Ordo Virtutum"
+                    ],
+        "answer":  0,
+        "explanation":  "Scivias is a short form of a Latin phrase meaning Know the Ways.",
+        "source":  "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-003",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In which country is the Lascaux cave?",
+        "options":  [
+                        "France",
+                        "Spain",
+                        "Italy",
+                        "Germany"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies near Montignac in the Dordogne region.",
+        "source":  "https://www.worldhistory.org/Lascaux_Cave/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-004",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In what year was the original Lascaux cave closed to the public to protect the paintings?",
+        "options":  [
+                        "1963",
+                        "1940",
+                        "1983",
+                        "2016"
+                    ],
+        "answer":  0,
+        "explanation":  "Lascaux II opened in 1983 and Lascaux IV in December 2016.",
+        "source":  "https://www.history.com/this-day-in-history/september-12/lascaux-cave-paintings-discovered",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-005",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What does Noether\u0027s theorem link to each continuous symmetry of a physical system?",
+        "options":  [
+                        "A conserved quantity",
+                        "A prime number",
+                        "A new particle",
+                        "A constant speed"
+                    ],
+        "answer":  0,
+        "explanation":  "For example, symmetry in time corresponds to conservation of energy.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-006",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "At which German university did Emmy Noether work alongside Hilbert and Klein?",
+        "options":  [
+                        "Gottingen",
+                        "Heidelberg",
+                        "Munich",
+                        "Leipzig"
+                    ],
+        "answer":  0,
+        "explanation":  "They invited her there in 1915.",
+        "source":  "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-007",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did the Great Emu War take place in Western Australia?",
+        "options":  [
+                        "1932",
+                        "1914",
+                        "1950",
+                        "1899"
+                    ],
+        "answer":  0,
+        "explanation":  "Major Meredith led the operation in November and December 1932.",
+        "source":  "https://en.wikipedia.org/wiki/Emu_War",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-008",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "What weapons did the soldiers use against the emus?",
+        "options":  [
+                        "Lewis machine guns",
+                        "Cannons",
+                        "Bows and arrows",
+                        "Flame throwers"
+                    ],
+        "answer":  0,
+        "explanation":  "Two Lewis guns were used, with a large supply of ammunition.",
+        "source":  "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-009",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Who is traditionally said to have led the settlement of Greenland around 985?",
+        "options":  [
+                        "Erik the Red",
+                        "Leif Erikson",
+                        "Harald Hardrada",
+                        "Ragnar Lothbrok"
+                    ],
+        "answer":  0,
+        "explanation":  "He had been outlawed from Iceland.",
+        "source":  "https://www.nsf.gov/news/rewriting-history-books-why-vikings-left-greenland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-010",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  3,
+        "question":  "What did a 2022 study of a Greenland lake suggest may have contributed to the Norse decline?",
+        "options":  [
+                        "Drought",
+                        "A volcanic eruption",
+                        "A great flood",
+                        "A plague of locusts"
+                    ],
+        "answer":  0,
+        "explanation":  "The study found temperatures changed little while conditions became drier; it rests on one lake.",
+        "source":  "https://www.nsf.gov/news/rewriting-history-books-why-vikings-left-greenland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-011",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Near which US river was the city of Cahokia built?",
+        "options":  [
+                        "The Mississippi",
+                        "The Colorado",
+                        "The Hudson",
+                        "The Rio Grande"
+                    ],
+        "answer":  0,
+        "explanation":  "The site is in Illinois, near modern St Louis.",
+        "source":  "https://en.wikipedia.org/wiki/Cahokia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-012",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the name of the largest mound at Cahokia?",
+        "options":  [
+                        "Monks Mound",
+                        "Serpent Mound",
+                        "Pyramid Mound",
+                        "Mound Builder Hill"
+                    ],
+        "answer":  0,
+        "explanation":  "It covers over 14 acres and is almost 100 feet tall.",
+        "source":  "https://en.wikipedia.org/wiki/Cahokia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-013",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Whose calculations did John Glenn ask to be checked by hand before the Friendship 7 flight?",
+        "options":  [
+                        "Katherine Johnson",
+                        "Margaret Hamilton",
+                        "Valentina Tereshkova",
+                        "Sally Ride"
+                    ],
+        "answer":  0,
+        "explanation":  "He reportedly said that if she said the numbers were good, he was ready to go.",
+        "source":  "https://www.nasa.gov/history/katherine-johnson-biography/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-014",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "In which year did Katherine Johnson receive the Presidential Medal of Freedom?",
+        "options":  [
+                        "2015",
+                        "1962",
+                        "1986",
+                        "2020"
+                    ],
+        "answer":  0,
+        "explanation":  "President Obama awarded it in November 2015.",
+        "source":  "https://www.nasa.gov/history/katherine-johnson-biography/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-015",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What was the name of the canoe that sailed from Hawaii to Tahiti in 1976 using traditional navigation?",
+        "options":  [
+                        "Hokulea",
+                        "Kon-Tiki",
+                        "Endeavour",
+                        "Ra II"
+                    ],
+        "answer":  0,
+        "explanation":  "It was navigated by Mau Piailug, a master navigator from Micronesia.",
+        "source":  "https://www.pbs.org/wayfinders/polynesian8.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-016",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which of these did Polynesian wayfinders use to find land without instruments?",
+        "options":  [
+                        "Stars, swells and birds",
+                        "GPS",
+                        "A magnetic compass",
+                        "A sextant"
+                    ],
+        "answer":  0,
+        "explanation":  "They also used winds, clouds and the colour of the water.",
+        "source":  "https://hokulea.com/polynesian-wayfin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-017",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What type of object passed through Phineas Gage\u0027s skull in 1848?",
+        "options":  [
+                        "A tamping iron",
+                        "A bullet",
+                        "An arrow",
+                        "A pickaxe"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a long iron rod used to pack blasting powder.",
+        "source":  "https://www.sciencehistory.org/stories/disappearing-pod/everything-you-know-about-phineas-gage-is-wrong",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-018",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "Which part of the brain is the Phineas Gage case traditionally used to illustrate?",
+        "options":  [
+                        "The frontal lobe",
+                        "The cerebellum",
+                        "The brain stem",
+                        "The occipital lobe"
+                    ],
+        "answer":  0,
+        "explanation":  "Modern researchers say the claims about his personality change are exaggerated.",
+        "source":  "https://bps.org.uk/psychologist/phineas-gage-unravelling-myth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-019",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "In which language did Panini write his Ashtadhyayi?",
+        "options":  [
+                        "Sanskrit",
+                        "Latin",
+                        "Greek",
+                        "Persian"
+                    ],
+        "answer":  0,
+        "explanation":  "It consists of roughly 4,000 short rules, or sutras.",
+        "source":  "https://web.stanford.edu/~kiparsky/Papers/panini_hist_of_phon_handbook.pdf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-020",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "What does the name Ashtadhyayi mean?",
+        "options":  [
+                        "Eight chapters",
+                        "Four rules",
+                        "Ten books",
+                        "Seven songs"
+                    ],
+        "answer":  0,
+        "explanation":  "The grammar is divided into eight chapters.",
+        "source":  "https://www.ebsco.com/research-starters/history/panini-composes-sanskrit-work-grammar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-021",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which method of recording business transactions did Luca Pacioli describe in his 1494 book?",
+        "options":  [
+                        "Double-entry bookkeeping",
+                        "Barter accounting",
+                        "Tax assessment",
+                        "Cash-only ledgers"
+                    ],
+        "answer":  0,
+        "explanation":  "He said he was describing the method of Venice, not inventing it.",
+        "source":  "https://www.npr.org/sections/money/2012/10/04/162296423/the-accountant-who-changed-the-world",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-022",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "In which city was Pacioli\u0027s Summa de arithmetica published in 1494?",
+        "options":  [
+                        "Venice",
+                        "Florence",
+                        "Rome",
+                        "Milan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was one of the earliest printed mathematics books.",
+        "source":  "https://en.wikipedia.org/wiki/Summa_de_arithmetica",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-023",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "In which sea do European eels spawn?",
+        "options":  [
+                        "The Sargasso Sea",
+                        "The Baltic Sea",
+                        "The Mediterranean Sea",
+                        "The North Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "Johannes Schmidt found the smallest larvae there in the early 1920s.",
+        "source":  "https://www.ocean.si.edu/node/110944",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "k36-024",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the name of the transparent larval stage of the eel?",
+        "options":  [
+                        "Leptocephalus",
+                        "Tadpole",
+                        "Nymph",
+                        "Fry"
+                    ],
+        "answer":  0,
+        "explanation":  "It was once thought to be a separate species of fish.",
+        "source":  "https://en.wikipedia.org/wiki/Eel_life_history",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which actress won an Oscar for playing police chief Marge Gunderson in Fargo?",
+        "options":  [
+                        "Frances McDormand",
+                        "Meryl Streep",
+                        "Jodie Foster",
+                        "Susan Sarandon"
+                    ],
+        "answer":  0,
+        "explanation":  "The film also won Best Original Screenplay for the Coen brothers.",
+        "source":  "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which two brothers made Fargo?",
+        "options":  [
+                        "Joel and Ethan Coen",
+                        "The Wachowskis",
+                        "The Farrelly brothers",
+                        "The Safdie brothers"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1996.",
+        "source":  "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-003",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What game does Beth Harmon play in The Queen\u0027s Gambit?",
+        "options":  [
+                        "Chess",
+                        "Poker",
+                        "Go",
+                        "Checkers"
+                    ],
+        "answer":  0,
+        "explanation":  "The series is based on a 1983 novel by Walter Tevis.",
+        "source":  "https://about.netflix.com/news/the-queens-gambit-netflix-most-watched-scripted-limited-series",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-004",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Roughly how many households did Netflix say watched The Queen\u0027s Gambit in its first 28 days?",
+        "options":  [
+                        "62 million",
+                        "6 million",
+                        "620 million",
+                        "12 million"
+                    ],
+        "answer":  0,
+        "explanation":  "It was then Netflix\u0027s most-watched scripted limited series.",
+        "source":  "https://about.netflix.com/news/the-queens-gambit-netflix-most-watched-scripted-limited-series",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-005",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "How many players can play the original Overcooked together locally?",
+        "options":  [
+                        "Up to four",
+                        "Up to eight",
+                        "Only one",
+                        "Up to two"
+                    ],
+        "answer":  0,
+        "explanation":  "Players share a kitchen and work together against the clock.",
+        "source":  "https://en.wikipedia.org/wiki/Overcooked",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-006",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which studio developed Overcooked?",
+        "options":  [
+                        "Ghost Town Games",
+                        "Nintendo",
+                        "Valve",
+                        "Supercell"
+                    ],
+        "answer":  0,
+        "explanation":  "The studio was founded by Phil Duncan and Oli De-Vine.",
+        "source":  "https://en.wikipedia.org/wiki/Overcooked",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Handmaid\u0027s Tale?",
+        "options":  [
+                        "Margaret Atwood",
+                        "Toni Morrison",
+                        "Ursula K. Le Guin",
+                        "Sylvia Plath"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1985.",
+        "source":  "https://thebookerprizes.com/the-booker-library/books/the-testaments",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the sequel to The Handmaid\u0027s Tale, which shared the 2019 Booker Prize?",
+        "options":  [
+                        "The Testaments",
+                        "The Blind Assassin",
+                        "Oryx and Crake",
+                        "Alias Grace"
+                    ],
+        "answer":  0,
+        "explanation":  "It shared the prize with Girl, Woman, Other by Bernardine Evaristo.",
+        "source":  "https://thebookerprizes.com/the-booker-library/books/the-testaments",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-009",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Which album did Lauryn Hill release in 1998?",
+        "options":  [
+                        "The Miseducation of Lauryn Hill",
+                        "Lemonade",
+                        "The Score",
+                        "Control"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her first solo album after the Fugees.",
+        "source":  "https://grammy.com/news/miseducation-lauryn-hill-record",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-010",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "How many Grammy Awards did The Miseducation of Lauryn Hill win at the 1999 ceremony?",
+        "options":  [
+                        "Five",
+                        "Two",
+                        "Eight",
+                        "One"
+                    ],
+        "answer":  0,
+        "explanation":  "They included Album of the Year, and Hill became the first woman to win five in a night.",
+        "source":  "https://grammy.com/news/miseducation-lauryn-hill-record",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What kind of animal is Bluey?",
+        "options":  [
+                        "A blue heeler dog",
+                        "A cat",
+                        "A rabbit",
+                        "A koala"
+                    ],
+        "answer":  0,
+        "explanation":  "Bluey is an Australian cattle dog puppy.",
+        "source":  "https://press.disneyplus.com/media-kits/bluey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "In which Australian city is Ludo Studio, the maker of Bluey, based?",
+        "options":  [
+                        "Brisbane",
+                        "Sydney",
+                        "Perth",
+                        "Adelaide"
+                    ],
+        "answer":  0,
+        "explanation":  "The show first aired on ABC Kids on 1 October 2018.",
+        "source":  "https://www.ludostudio.com.au/about",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In what kind of setting do the bakers compete in The Great British Bake Off?",
+        "options":  [
+                        "A tent",
+                        "A restaurant",
+                        "A castle kitchen",
+                        "A school hall"
+                    ],
+        "answer":  0,
+        "explanation":  "The show began on BBC Two in 2010.",
+        "source":  "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which channel did The Great British Bake Off move to in 2017 after leaving the BBC?",
+        "options":  [
+                        "Channel 4",
+                        "ITV",
+                        "Sky One",
+                        "Channel 5"
+                    ],
+        "answer":  0,
+        "explanation":  "The move was agreed in September 2016.",
+        "source":  "https://en.wikipedia.org/wiki/The_Great_British_Bake_Off",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "What does Paddington love to eat in the films?",
+        "options":  [
+                        "Marmalade sandwiches",
+                        "Honey",
+                        "Fish and chips",
+                        "Pancakes"
+                    ],
+        "answer":  0,
+        "explanation":  "In Paddington 2 he makes friends in prison with them.",
+        "source":  "https://en.wikipedia.org/wiki/Paddington_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actor plays the vain actor Phoenix Buchanan in Paddington 2?",
+        "options":  [
+                        "Hugh Grant",
+                        "Colin Firth",
+                        "Ralph Fiennes",
+                        "Rowan Atkinson"
+                    ],
+        "answer":  0,
+        "explanation":  "He was nominated for a BAFTA for Best Supporting Actor.",
+        "source":  "https://en.wikipedia.org/wiki/Paddington_2",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Late Spring (1949)?",
+        "options":  [
+                        "Yasujiro Ozu",
+                        "Akira Kurosawa",
+                        "Kenji Mizoguchi",
+                        "Hirokazu Kore-eda"
+                    ],
+        "answer":  0,
+        "explanation":  "The film stars Setsuko Hara and Chishu Ryu.",
+        "source":  "https://www.bfi.org.uk/film/797ab4f5-e457-5b07-9ca6-63d347f7da5a/late-spring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What is the name of the daughter in Late Spring?",
+        "options":  [
+                        "Noriko",
+                        "Sachiko",
+                        "Hanako",
+                        "Yuki"
+                    ],
+        "answer":  0,
+        "explanation":  "She is played by Setsuko Hara.",
+        "source":  "https://www.bfi.org.uk/film/797ab4f5-e457-5b07-9ca6-63d347f7da5a/late-spring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-019",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Like Water for Chocolate?",
+        "options":  [
+                        "Laura Esquivel",
+                        "Isabel Allende",
+                        "Gabriel Garcia Marquez",
+                        "Julio Cortazar"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first published in Mexico in 1989.",
+        "source":  "https://en.wikipedia.org/wiki/Like_Water_for_Chocolate_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-020",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What does each chapter of Like Water for Chocolate begin with?",
+        "options":  [
+                        "A recipe",
+                        "A letter",
+                        "A song",
+                        "A prayer"
+                    ],
+        "answer":  0,
+        "explanation":  "The twelve chapters are monthly instalments.",
+        "source":  "https://en.wikipedia.org/wiki/Like_Water_for_Chocolate_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-021",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who created the podcast 99% Invisible?",
+        "options":  [
+                        "Roman Mars",
+                        "Ira Glass",
+                        "Alex Blumberg",
+                        "Sarah Koenig"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in 2010 with the station KALW in San Francisco.",
+        "source":  "https://99percentinvisible.org/about/the-show/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-022",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "What subject does 99% Invisible mainly cover?",
+        "options":  [
+                        "Design and architecture",
+                        "Politics",
+                        "Sports",
+                        "Cooking"
+                    ],
+        "answer":  0,
+        "explanation":  "The title refers to the idea that most design goes unnoticed.",
+        "source":  "https://99percentinvisible.org/about/the-show/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What animal does Craig Foster befriend in My Octopus Teacher?",
+        "options":  [
+                        "An octopus",
+                        "A seal",
+                        "A shark",
+                        "A penguin"
+                    ],
+        "answer":  0,
+        "explanation":  "The film is set in a kelp forest off the coast of South Africa.",
+        "source":  "https://en.wikipedia.org/wiki/My_Octopus_Teacher",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
+    },
+    {
+        "id":  "e36-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "My Octopus Teacher won which Academy Award?",
+        "options":  [
+                        "Best Documentary Feature",
+                        "Best Animated Feature",
+                        "Best Picture",
+                        "Best Original Score"
+                    ],
+        "answer":  0,
+        "explanation":  "It won at the 93rd Academy Awards in April 2021.",
+        "source":  "https://en.wikipedia.org/wiki/My_Octopus_Teacher",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  36
     }
 ]
