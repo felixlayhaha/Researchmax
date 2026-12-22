@@ -37124,5 +37124,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  41
+    },
+    {
+        "id":  "k42-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "On which island off Alexandria did the great lighthouse stand?",
+        "options":  [
+                        "Pharos",
+                        "Cyprus",
+                        "Crete",
+                        "Rhodes"
+                    ],
+        "answer":  0,
+        "explanation":  "The name of the island became the word for lighthouse in several languages.",
+        "source":  "https://www.worldhistory.org/Lighthouse_of_Alexandria/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Who is usually named as the architect of the Pharos?",
+        "options":  [
+                        "Sostratus of Cnidus",
+                        "Archimedes",
+                        "Imhotep",
+                        "Hippodamus"
+                    ],
+        "answer":  0,
+        "explanation":  "A story says he hid his name under plaster.",
+        "source":  "https://www.worldhistory.org/Lighthouse_of_Alexandria/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "To which two kings was Eleanor of Aquitaine married?",
+        "options":  [
+                        "Louis VII of France and Henry II of England",
+                        "Philip II of France and Richard I",
+                        "Henry III and Edward I",
+                        "Louis IX and Edward III"
+                    ],
+        "answer":  0,
+        "explanation":  "She was queen of France and then queen of England.",
+        "source":  "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which of Eleanor\u0027s sons became known as the Lionheart?",
+        "options":  [
+                        "Richard",
+                        "John",
+                        "Henry",
+                        "Geoffrey"
+                    ],
+        "answer":  0,
+        "explanation":  "He became king of England in 1189.",
+        "source":  "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What was the title of Emile Zola\u0027s open letter on the Dreyfus Affair?",
+        "options":  [
+                        "J\u0027Accuse",
+                        "Les Miserables",
+                        "Germinal",
+                        "La Marseillaise"
+                    ],
+        "answer":  0,
+        "explanation":  "It was printed on the front page of L\u0027Aurore in 1898.",
+        "source":  "https://www.britannica.com/event/Dreyfus-Affair",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "To which island prison was Alfred Dreyfus sent?",
+        "options":  [
+                        "Devil\u0027s Island",
+                        "Alcatraz",
+                        "Robben Island",
+                        "Elba"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies off the coast of French Guiana.",
+        "source":  "https://www.britannica.com/event/Dreyfus-Affair",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which ocean is Tristan da Cunha?",
+        "options":  [
+                        "The South Atlantic",
+                        "The Indian Ocean",
+                        "The North Pacific",
+                        "The Arctic Ocean"
+                    ],
+        "answer":  0,
+        "explanation":  "It is usually called the most remote inhabited island.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/66683-most-remote-inhabited-island",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What happened on Tristan da Cunha in 1961?",
+        "options":  [
+                        "The volcano erupted and all the islanders were evacuated",
+                        "A hurricane destroyed the harbour",
+                        "The island was sold",
+                        "An airport was opened"
+                    ],
+        "answer":  0,
+        "explanation":  "Most of them returned in 1962 and 1963.",
+        "source":  "https://www.historytoday.com/archive/evacuation-tristan-da-cunha",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What puzzle is named Olbers\u0027 paradox?",
+        "options":  [
+                        "Why the night sky is dark",
+                        "Why the Sun is hot",
+                        "Why planets are round",
+                        "Why the Moon has phases"
+                    ],
+        "answer":  0,
+        "explanation":  "In an infinite, eternal universe the sky should be bright.",
+        "source":  "https://www.britannica.com/science/Olbers-paradox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "About how old is the universe, according to current estimates?",
+        "options":  [
+                        "13.8 billion years",
+                        "4.5 billion years",
+                        "100 million years",
+                        "1 trillion years"
+                    ],
+        "answer":  0,
+        "explanation":  "Its finite age is the main part of the answer.",
+        "source":  "https://science.nasa.gov/universe/overview/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Why does ice float on liquid water?",
+        "options":  [
+                        "It is less dense than liquid water",
+                        "It is lighter than air",
+                        "It is full of air bubbles",
+                        "It is colder"
+                    ],
+        "answer":  0,
+        "explanation":  "Its open, six sided structure takes up more space.",
+        "source":  "https://www.usgs.gov/special-topics/water-science-school/science/water-density",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "At about what temperature is liquid water at its densest?",
+        "options":  [
+                        "4 degrees Celsius",
+                        "0 degrees Celsius",
+                        "10 degrees Celsius",
+                        "100 degrees Celsius"
+                    ],
+        "answer":  0,
+        "explanation":  "This is why lakes freeze from the top down.",
+        "source":  "https://www.usgs.gov/special-topics/water-science-school/science/water-density",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What group of mammals does the platypus belong to?",
+        "options":  [
+                        "Monotremes, which lay eggs",
+                        "Marsupials",
+                        "Rodents",
+                        "Primates"
+                    ],
+        "answer":  0,
+        "explanation":  "The only others are the echidnas.",
+        "source":  "https://australian.museum/learn/animals/mammals/platypus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What do male platypuses have on their hind legs?",
+        "options":  [
+                        "Venomous spurs",
+                        "Webbed claws",
+                        "Electric organs",
+                        "Stinging hairs"
+                    ],
+        "answer":  0,
+        "explanation":  "The venom can cause severe pain in humans.",
+        "source":  "https://australian.museum/learn/animals/mammals/platypus/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Who invented the first practical typewriter in the 1860s and 1870s?",
+        "options":  [
+                        "Christopher Latham Sholes",
+                        "Thomas Edison",
+                        "Alexander Graham Bell",
+                        "Samuel Morse"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked in Milwaukee.",
+        "source":  "https://www.smithsonianmag.com/arts-culture/the-qwerty-keyboard-was-originally-intended-to-be-easier-to-type-on-181983400/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which company began selling Sholes\u0027s typewriter in 1873?",
+        "options":  [
+                        "E. Remington and Sons",
+                        "IBM",
+                        "Underwood",
+                        "Olivetti"
+                    ],
+        "answer":  0,
+        "explanation":  "It had been a maker of guns.",
+        "source":  "https://en.wikipedia.org/wiki/Remington_Typewriter_Company",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-017",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "What is the secret ballot also known as, after the country where it began?",
+        "options":  [
+                        "The Australian ballot",
+                        "The French ballot",
+                        "The British ballot",
+                        "The Swiss ballot"
+                    ],
+        "answer":  0,
+        "explanation":  "Tasmania, Victoria and South Australia adopted it in 1856.",
+        "source":  "https://www.nma.gov.au/defining-moments/resources/secret-ballot-introduced",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-018",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In which year did Britain pass its Ballot Act?",
+        "options":  [
+                        "1872",
+                        "1832",
+                        "1918",
+                        "1950"
+                    ],
+        "answer":  0,
+        "explanation":  "It introduced the secret ballot after a long campaign.",
+        "source":  "https://www.nma.gov.au/defining-moments/resources/secret-ballot-introduced",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-019",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "What was the title of the Brothers Grimm collection first published in 1812?",
+        "options":  [
+                        "Children\u0027s and Household Tales",
+                        "Tales of Mother Goose",
+                        "Fairy Tales Told for Children",
+                        "The Blue Fairy Book"
+                    ],
+        "answer":  0,
+        "explanation":  "The seventh edition of 1857 had around 200 stories.",
+        "source":  "https://www.britannica.com/biography/Brothers-Grimm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-020",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "What huge project did the Grimm brothers begin in 1838?",
+        "options":  [
+                        "A German dictionary",
+                        "A world atlas",
+                        "A history of Rome",
+                        "An encyclopaedia of animals"
+                    ],
+        "answer":  0,
+        "explanation":  "It was not finished until 1961.",
+        "source":  "https://www.britannica.com/biography/Brothers-Grimm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-021",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "How do you play the theremin?",
+        "options":  [
+                        "By moving your hands near it without touching",
+                        "By blowing into it",
+                        "By striking its keys",
+                        "By bowing its strings"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses the electrical field of the body.",
+        "source":  "https://www.britannica.com/art/theremin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which year did Leon Theremin invent the instrument?",
+        "options":  [
+                        "1920",
+                        "1890",
+                        "1950",
+                        "1975"
+                    ],
+        "answer":  0,
+        "explanation":  "He was working in Petrograd.",
+        "source":  "https://www.britannica.com/art/theremin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-023",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "In which newspaper did the first crossword appear in 1913?",
+        "options":  [
+                        "The New York World",
+                        "The Times of London",
+                        "The Chicago Tribune",
+                        "Le Monde"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran in the Sunday Fun section.",
+        "source":  "https://www.guinnessworldrecords.com/world-records/first-crossword-puzzle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "k42-024",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Who created the first crossword?",
+        "options":  [
+                        "Arthur Wynne",
+                        "Will Shortz",
+                        "Richard Simon",
+                        "Margaret Farrar"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born in Liverpool.",
+        "source":  "https://en.wikipedia.org/wiki/Arthur_Wynne",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Princess Ann in Roman Holiday?",
+        "options":  [
+                        "Audrey Hepburn",
+                        "Grace Kelly",
+                        "Elizabeth Taylor",
+                        "Marilyn Monroe"
+                    ],
+        "answer":  0,
+        "explanation":  "She won the Oscar for Best Actress for the role.",
+        "source":  "https://en.wikipedia.org/wiki/Roman_Holiday",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which blacklisted writer wrote the screenplay of Roman Holiday?",
+        "options":  [
+                        "Dalton Trumbo",
+                        "Billy Wilder",
+                        "Ben Hecht",
+                        "Robert Towne"
+                    ],
+        "answer":  0,
+        "explanation":  "His credit was restored in 2011.",
+        "source":  "https://en.wikipedia.org/wiki/Roman_Holiday",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Which prize did The Cranes Are Flying win at Cannes in 1958?",
+        "options":  [
+                        "The Palme d\u0027Or",
+                        "The Grand Jury Prize",
+                        "Best Director",
+                        "Best Actress"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the only Soviet film to win it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Cranes_Are_Flying",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who directed The Cranes Are Flying?",
+        "options":  [
+                        "Mikhail Kalatozov",
+                        "Andrei Tarkovsky",
+                        "Sergei Eisenstein",
+                        "Elem Klimov"
+                    ],
+        "answer":  0,
+        "explanation":  "Its cinematographer was Sergei Urusevsky.",
+        "source":  "https://en.wikipedia.org/wiki/The_Cranes_Are_Flying",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  1,
+        "question":  "Who directed Harakiri (1962)?",
+        "options":  [
+                        "Masaki Kobayashi",
+                        "Akira Kurosawa",
+                        "Yasujiro Ozu",
+                        "Kenji Mizoguchi"
+                    ],
+        "answer":  0,
+        "explanation":  "It shared a Special Jury Prize at Cannes in 1963.",
+        "source":  "https://www.festival-cannes.com/en/f/seppuku/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-006",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What is a masterless samurai called?",
+        "options":  [
+                        "A ronin",
+                        "A shogun",
+                        "A daimyo",
+                        "A ninja"
+                    ],
+        "answer":  0,
+        "explanation":  "The hero of Harakiri is one.",
+        "source":  "https://en.wikipedia.org/wiki/Harakiri_(1962_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-007",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  1,
+        "question":  "Who plays the title role in Anand (1971)?",
+        "options":  [
+                        "Rajesh Khanna",
+                        "Dilip Kumar",
+                        "Shah Rukh Khan",
+                        "Raj Kapoor"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a huge star at the time.",
+        "source":  "https://en.wikipedia.org/wiki/Anand_(1971_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-008",
+        "section":  "entertainment",
+        "genre":  "South Asian Film",
+        "difficulty":  2,
+        "question":  "Which future superstar plays Dr Bhaskar in Anand?",
+        "options":  [
+                        "Amitabh Bachchan",
+                        "Dev Anand",
+                        "Aamir Khan",
+                        "Dharmendra"
+                    ],
+        "answer":  0,
+        "explanation":  "It was one of his early roles.",
+        "source":  "https://en.wikipedia.org/wiki/Anand_(1971_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-009",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  1,
+        "question":  "Who directed Xala?",
+        "options":  [
+                        "Ousmane Sembene",
+                        "Djibril Diop Mambety",
+                        "Abderrahmane Sissako",
+                        "Souleymane Cisse"
+                    ],
+        "answer":  0,
+        "explanation":  "He is often called the father of African cinema.",
+        "source":  "https://en.wikipedia.org/wiki/Xala",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-010",
+        "section":  "entertainment",
+        "genre":  "African \u0026 Diaspora",
+        "difficulty":  2,
+        "question":  "What does xala mean in the Wolof language?",
+        "options":  [
+                        "A curse of impotence",
+                        "A wedding feast",
+                        "A river",
+                        "A dance"
+                    ],
+        "answer":  0,
+        "explanation":  "The curse strikes the hero on his wedding day.",
+        "source":  "https://en.wikipedia.org/wiki/Xala",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created The Good Place?",
+        "options":  [
+                        "Michael Schur",
+                        "Larry David",
+                        "Tina Fey",
+                        "Greg Daniels"
+                    ],
+        "answer":  0,
+        "explanation":  "He also worked on Parks and Recreation.",
+        "source":  "https://en.wikipedia.org/wiki/The_Good_Place",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What is Chidi\u0027s job in The Good Place?",
+        "options":  [
+                        "Professor of moral philosophy",
+                        "Architect",
+                        "Lawyer",
+                        "Doctor"
+                    ],
+        "answer":  0,
+        "explanation":  "The show draws on real ethics, including the trolley problem.",
+        "source":  "https://en.wikipedia.org/wiki/The_Good_Place",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which Irish studio made Wolfwalkers?",
+        "options":  [
+                        "Cartoon Saloon",
+                        "Aardman",
+                        "Studio Ghibli",
+                        "Pixar"
+                    ],
+        "answer":  0,
+        "explanation":  "It also made The Secret of Kells and Song of the Sea.",
+        "source":  "https://en.wikipedia.org/wiki/Wolfwalkers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-014",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "In which Irish town is Wolfwalkers set?",
+        "options":  [
+                        "Kilkenny",
+                        "Dublin",
+                        "Galway",
+                        "Cork"
+                    ],
+        "answer":  0,
+        "explanation":  "The year is in the 1650s.",
+        "source":  "https://en.wikipedia.org/wiki/Wolfwalkers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-015",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Who designed the monsters of Dragon Quest?",
+        "options":  [
+                        "Akira Toriyama",
+                        "Hayao Miyazaki",
+                        "Shigeru Miyamoto",
+                        "Osamu Tezuka"
+                    ],
+        "answer":  0,
+        "explanation":  "He also created Dragon Ball.",
+        "source":  "https://en.wikipedia.org/wiki/Dragon_Quest",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-016",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Which cheerful monster became the icon of Dragon Quest?",
+        "options":  [
+                        "The slime",
+                        "The dragon",
+                        "The goblin",
+                        "The mimic"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a round, smiling shape.",
+        "source":  "https://en.wikipedia.org/wiki/Dragon_Quest",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Old Man and the Sea?",
+        "options":  [
+                        "Ernest Hemingway",
+                        "John Steinbeck",
+                        "F. Scott Fitzgerald",
+                        "William Faulkner"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Pulitzer Prize in 1953.",
+        "source":  "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "How many days has Santiago gone without a catch at the start?",
+        "options":  [
+                        "84",
+                        "40",
+                        "7",
+                        "365"
+                    ],
+        "answer":  0,
+        "explanation":  "On the next day he hooks the marlin.",
+        "source":  "https://en.wikipedia.org/wiki/The_Old_Man_and_the_Sea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-019",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  1,
+        "question":  "Who recorded the 1975 debut album Horses?",
+        "options":  [
+                        "Patti Smith",
+                        "Joni Mitchell",
+                        "Debbie Harry",
+                        "Joan Baez"
+                    ],
+        "answer":  0,
+        "explanation":  "John Cale produced it.",
+        "source":  "https://en.wikipedia.org/wiki/Horses_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-020",
+        "section":  "entertainment",
+        "genre":  "Western Popular Music",
+        "difficulty":  2,
+        "question":  "Who took the photograph on the cover of Horses?",
+        "options":  [
+                        "Robert Mapplethorpe",
+                        "Andy Warhol",
+                        "Annie Leibovitz",
+                        "Richard Avedon"
+                    ],
+        "answer":  0,
+        "explanation":  "It shows Smith in a white shirt and black jacket.",
+        "source":  "https://en.wikipedia.org/wiki/Horses_(album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-021",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  1,
+        "question":  "By what nickname was Miriam Makeba known?",
+        "options":  [
+                        "Mama Africa",
+                        "Queen of Soul",
+                        "The Lady of Song",
+                        "The Voice of Joburg"
+                    ],
+        "answer":  0,
+        "explanation":  "She spent more than thirty years in exile.",
+        "source":  "https://www.britannica.com/biography/Miriam-Makeba",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-022",
+        "section":  "entertainment",
+        "genre":  "Asian, Latin, African \u0026 MENA Music",
+        "difficulty":  2,
+        "question":  "Which of her songs was a hit in 1967?",
+        "options":  [
+                        "Pata Pata",
+                        "Malaika",
+                        "Click Song",
+                        "Mbube"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a lively song about a dance.",
+        "source":  "https://www.britannica.com/biography/Miriam-Makeba",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-023",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who wrote The Mousetrap?",
+        "options":  [
+                        "Agatha Christie",
+                        "Arthur Conan Doyle",
+                        "Dorothy L. Sayers",
+                        "Ngaio Marsh"
+                    ],
+        "answer":  0,
+        "explanation":  "It began as a radio play.",
+        "source":  "https://en.wikipedia.org/wiki/The_Mousetrap",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
+    },
+    {
+        "id":  "e42-024",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "In which year did The Mousetrap open in London?",
+        "options":  [
+                        "1952",
+                        "1925",
+                        "1977",
+                        "1999"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the longest running play in the world.",
+        "source":  "https://en.wikipedia.org/wiki/The_Mousetrap",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  42
     }
 ]

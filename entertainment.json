@@ -7303,5 +7303,185 @@
         "start":  "Read a handful of strips in your language, and see which jokes still work today.",
         "together":  "Choose a strip that you both find funny, and one that you disagree about.",
         "ask":  "Why do the questions of a child sometimes seem wiser than the answers of adults?"
+    },
+    {
+        "id":  "ent-pick-484",
+        "theme":  "e1",
+        "title":  "Roman Holiday",
+        "hook":  "A princess slips away from her duties for one day in Rome, and a newspaper reporter has to decide what to do with the story of his career.",
+        "medium":  "Film · USA · 1953",
+        "body":  [
+                     "Roman Holiday is a romantic comedy directed by William Wyler, filmed on location in Rome. Audrey Hepburn plays Princess Ann, a young royal on a European tour who runs away from her palace for a day, and Gregory Peck plays Joe Bradley, an American journalist who recognises her and sees a chance for a scoop. It was Hepburn\u0027s first major film role, and she won the Academy Award for Best Actress.",
+                     "The film is full of lovely scenes of the city, from a ride on a scooter to a visit to the Mouth of Truth. Its heart is the way the two main characters fall in love, and the choices that each has to make when their day is over.",
+                     "There is also a story behind the scenes. The screenplay was written by Dalton Trumbo, who was on the Hollywood blacklist and could not work openly, so it was credited to another writer. Trumbo\u0027s name was put back on the film in 2011, long after his death."
+                 ],
+        "start":  "Watch the first twenty minutes, when the princess escapes, and see how quickly Hepburn wins you over.",
+        "together":  "Plan a perfect one day escape from your own lives, and see how it compares with the princess\u0027s.",
+        "ask":  "If you could be anyone else for a day, what would you do with it?"
+    },
+    {
+        "id":  "ent-pick-485",
+        "theme":  "e2",
+        "title":  "The Cranes Are Flying",
+        "hook":  "A young woman in Moscow waits for her fiancé to return from the war, in a Soviet film whose camera seems to fly.",
+        "medium":  "Film · USSR · 1957",
+        "body":  [
+                     "The Cranes Are Flying is a Soviet film directed by Mikhail Kalatozov. It follows Veronika, played by Tatyana Samoylova, who is in love with Boris when the Second World War begins. He volunteers for the front, and she is left in Moscow, where she faces grief, pressure and a decision that she will regret.",
+                     "The film is famous for its camerawork by Sergei Urusevsky, who used moving shots that follow the characters through crowds and up staircases, in ways that were rare at the time. Its long tracking shots follow characters through crowds and up staircases, and a dizzying spiral shot in a birch forest is often cited as a masterpiece.",
+                     "In 1958, it won the Palme d\u0027Or at the Cannes Film Festival, and it remains the only Soviet film to have done so. It was part of a thaw in Soviet cinema after Stalin\u0027s death, which allowed a more personal look at the war, centred on the suffering of ordinary people instead of on heroes."
+                 ],
+        "start":  "Watch the opening scene by the river and the departure sequence, and notice how the camera moves.",
+        "together":  "Talk about the way the film shows war from the point of view of the people who wait.",
+        "ask":  "What does it mean to be loyal to someone who may never come back?"
+    },
+    {
+        "id":  "ent-pick-486",
+        "theme":  "e3",
+        "title":  "Harakiri",
+        "hook":  "A ronin asks to commit ritual suicide in the courtyard of a powerful clan, and then tells a story that puts their honour on trial.",
+        "medium":  "Film · Japan · 1962",
+        "body":  [
+                     "Harakiri, also known as Seppuku, is a Japanese film directed by Masaki Kobayashi. The setting is the early seventeenth century, when many samurai have lost their masters and live in poverty. A masterless samurai, Hanshiro Tsugumo, played by Tatsuya Nakadai, arrives at the house of a great clan and asks for permission to kill himself in their courtyard.",
+                     "The clan\u0027s officials suspect that he is only after money, as others have been before him, and to warn him they tell him a story about what happened to a young man who came earlier. He listens, and then tells his own story, in a series of flashbacks that reveal how he knew the young man.",
+                     "The film is slow and severe, with strong black and white photography, and it questions the idea that the samurai code was noble. It shared a Special Jury Prize at the Cannes Film Festival in 1963. A remake by Takashi Miike was released in 2011."
+                 ],
+        "start":  "Watch the opening ten minutes, with the silent courtyard, and see how patient the film is.",
+        "together":  "Afterwards, discuss which of the characters you thought was most honourable, and why.",
+        "ask":  "What happens when the rules of honour are used as a weapon?"
+    },
+    {
+        "id":  "ent-pick-487",
+        "theme":  "e4",
+        "title":  "Anand",
+        "hook":  "A man who knows he has only months to live decides to fill each day with friendship, and wins over everyone he meets.",
+        "medium":  "Film · India · 1971",
+        "body":  [
+                     "Anand is a Hindi film directed by Hrishikesh Mukherjee. Rajesh Khanna plays Anand, a cheerful man who has been diagnosed with a serious illness. He moves to Bombay and befriends a serious doctor, Bhaskar, played by Amitabh Bachchan in one of his early roles, who is struck by his enthusiasm and by the way he talks to everyone as if they were old friends.",
+                     "The film is told from the doctor\u0027s point of view, and what could have been a depressing story is full of humour, songs and small human moments. A line that many people remember is that life should be big, not long.",
+                     "Anand won the Filmfare Award for Best Film, and it is often described as one of the best Hindi films of its time. It was an important moment in the careers of both Khanna, who was a huge star, and Bachchan, who would soon become one."
+                 ],
+        "start":  "Watch the first half hour, in which Anand arrives and sets about befriending the doctor.",
+        "together":  "Share one person you have known who made everyone around them feel important.",
+        "ask":  "What would you change about how you live if you knew how long you had?"
+    },
+    {
+        "id":  "ent-pick-488",
+        "theme":  "e7",
+        "title":  "Xala",
+        "hook":  "On the day he marries his third wife, a rich businessman in Dakar is struck by a curse, and his problem becomes a mirror for a whole country.",
+        "medium":  "Film · Senegal · 1975",
+        "body":  [
+                     "Xala is a film by the Senegalese director Ousmane Sembene, based on his own novel. El Hadji Abdou Kader Beye is a successful businessman in Dakar, who belongs to the new African elite that took over after independence from France. On the day of his wedding to a third wife, he finds that he is unable to consummate the marriage. The word xala, in the Wolof language, means a curse of impotence.",
+                     "The curse is a way for Sembene to talk about power and money. El Hadji and his colleagues speak French, drink imported water and wear suits, but they still depend on the former rulers, and they have lost touch with their own people. His search for a cure leads him to healers, and gets him into debt.",
+                     "The film is a satire, and it can be very funny, though it also has a sharp edge, and it ends with a famous and disturbing scene. Sembene, who is often called the father of African cinema, made it for African audiences, in an effort to speak to them in their own language."
+                 ],
+        "start":  "Watch the wedding scene near the beginning, and notice what the guests are wearing and drinking.",
+        "together":  "Discuss what the film suggests about the difference between political independence and real independence.",
+        "ask":  "How can a country change its government but keep its old habits?"
+    },
+    {
+        "id":  "ent-pick-489",
+        "theme":  "e9",
+        "title":  "The Good Place",
+        "hook":  "A woman wakes up in the afterlife and is told she has made it to paradise, but she knows there has been a mistake.",
+        "medium":  "TV series · USA · 2016 to 2020",
+        "body":  [
+                     "The Good Place is an American comedy created by Michael Schur, who also worked on shows such as Parks and Recreation. Kristen Bell plays Eleanor Shellstrop, a selfish woman who dies and finds herself in a neighbourhood that is meant to be the best afterlife, run by Ted Danson as the friendly architect, Michael. Eleanor knows she doesn\u0027t belong there, and tries to hide it.",
+                     "To learn how to be a better person, she asks for help from a fellow resident, Chidi, a professor of moral philosophy, played by William Jackson Harper. The show uses this to bring in real ideas from ethics, including the trolley problem and the work of philosophers such as T. M. Scanlon, in a way that is light and funny.",
+                     "The series ran for four seasons and 53 episodes, and its story takes surprising turns that are best not described in advance. It has a large cast of memorable characters, such as the all knowing assistant Janet, played by D\u0027Arcy Carden. Many viewers find it warm as well as clever."
+                 ],
+        "start":  "Watch the first episode, and stop talking about it until you have seen the ending.",
+        "together":  "After a few episodes, each of you pick one ethical question from the show and say what you would do.",
+        "ask":  "Can a person really become better, and what would it take?"
+    },
+    {
+        "id":  "ent-pick-490",
+        "theme":  "e11",
+        "title":  "Wolfwalkers",
+        "hook":  "In seventeenth century Ireland, a girl who has been told to stay inside the walls of a town meets a wild girl in the forest, and both their worlds change.",
+        "medium":  "Film · Ireland · 2020",
+        "body":  [
+                     "Wolfwalkers is an animated film from the Irish studio Cartoon Saloon, directed by Tomm Moore and Ross Stewart. It is set in the Irish town of Kilkenny in the 1650s, when the English army is in control. Robyn, a young apprentice hunter, is sent to help her father clear the wolves from the forest. There she meets Mebh, a girl who is a wolfwalker, someone who turns into a wolf when she sleeps.",
+                     "The film is hand drawn, and it contrasts the straight lines of the walled town with the loose, sketchy lines of the forest. It is the third film in what is called the Irish Folklore Trilogy, after The Secret of Kells and Song of the Sea.",
+                     "It was nominated for an Academy Award for Best Animated Feature, and it was praised for its visual beauty and its story about nature, power and belonging. It is released on Apple TV Plus, and a good way to watch it is on the biggest screen you have."
+                 ],
+        "start":  "Watch the first twenty minutes, and notice how the style of the drawings changes when the story moves from the town to the forest.",
+        "together":  "Choose a scene and talk about what the colours and the lines made you feel.",
+        "ask":  "What do we lose when we try to tame the wild?"
+    },
+    {
+        "id":  "ent-pick-491",
+        "theme":  "e13",
+        "title":  "Dragon Quest",
+        "hook":  "The game that taught Japan to love role playing games, with a hero, a dragon, and a soundtrack that many people still hum.",
+        "medium":  "Video game · Japan · 1986",
+        "body":  [
+                     "Dragon Quest is a role playing game for the Nintendo Famicom, released in 1986 by the company Enix. It was created by the designer Yuji Horii, with art by Akira Toriyama, who also created Dragon Ball, and music by Koichi Sugiyama. The player controls a hero who sets out to defeat a dragon lord and rescue a princess.",
+                     "Horii had been inspired by Western computer role playing games, but he wanted something that would be easy for a wider audience, so he simplified the controls and made the story and the characters friendly. Toriyama\u0027s round, cheerful monsters, such as the slime, became icons.",
+                     "The series has continued for decades, with many sequels, and it is enormously popular in Japan, where a new release is a national event. In North America, the first game was published in 1989 under the name Dragon Warrior. Its approach shaped many later games, and it helped to establish what is called the Japanese role playing game."
+                 ],
+        "start":  "Try a remake of the first game on a phone or console, which is short and gentle.",
+        "together":  "Take turns playing, and name your hero after each other.",
+        "ask":  "Why do old, simple stories of heroes and dragons keep their power?"
+    },
+    {
+        "id":  "ent-pick-492",
+        "theme":  "e15",
+        "title":  "The Old Man and the Sea",
+        "hook":  "An aging Cuban fisherman has gone eighty four days without a catch, and then he hooks the biggest fish of his life.",
+        "medium":  "Novella · USA · 1952",
+        "body":  [
+                     "The Old Man and the Sea is a short novel by Ernest Hemingway, first published in Life magazine in September 1952 and then as a book. It tells the story of Santiago, an old fisherman in Cuba, who has had a long streak of bad luck. A boy named Manolin, who used to fish with him, wants to help, but his parents have told him to work on a luckier boat.",
+                     "On the eighty fifth day, Santiago rows far out into the Gulf Stream, alone, and hooks an enormous marlin. For days, he fights it, and they become something like companions. The struggle tests his body and spirit, and it does not end where he expects.",
+                     "The book is brief and written in plain language, and it can be read in an afternoon. It won the Pulitzer Prize for Fiction in 1953, and was cited when Hemingway received the Nobel Prize in Literature in 1954. Readers have seen in it a story about endurance, pride and dignity in defeat."
+                 ],
+        "start":  "Read the first few pages, where Santiago and Manolin talk on the shore, and notice what is not said.",
+        "together":  "Read a page each out loud, and talk about what you think the fish stands for.",
+        "ask":  "Is it a victory if you have lost what you won?"
+    },
+    {
+        "id":  "ent-pick-493",
+        "theme":  "e18",
+        "title":  "Horses by Patti Smith",
+        "hook":  "A poet from New Jersey walks into a New York recording studio in 1975 and makes a debut album that opens by taking on a famous line about sin.",
+        "medium":  "Album · USA · 1975",
+        "body":  [
+                     "Horses is the first album by Patti Smith, released in 1975 on the label Arista. Smith was a poet and a writer who had been performing her poems with a guitarist, Lenny Kaye, in clubs in New York City. Her band, with Kaye, Ivan Kral, Jay Dee Daugherty and Richard Sohl, grew from this, and the album was produced by John Cale, formerly of the Velvet Underground.",
+                     "The album opens with a version of the song Gloria, with a spoken verse that begins with a line about Jesus dying for somebody\u0027s sins, but not hers. It mixes rock and roll with poetry, and its songs range from the tender to the wild, with lengthy pieces such as Land, which has a story within it.",
+                     "The cover photograph, by Robert Mapplethorpe, shows Smith in a white shirt and a black jacket, looking straight at the camera. It is one of the most famous album covers, and the record is often listed as a founding work of punk rock, though it is richer and stranger than that label suggests."
+                 ],
+        "start":  "Listen to the first track, Gloria, with headphones, from beginning to end.",
+        "together":  "Each choose a line that stands out, and say what you think it means.",
+        "ask":  "What makes a debut album feel like the start of something new?"
+    },
+    {
+        "id":  "ent-pick-494",
+        "theme":  "e19",
+        "title":  "Miriam Makeba",
+        "hook":  "A South African singer who was exiled for speaking out against apartheid, and who became known around the world as Mama Africa.",
+        "medium":  "Music · South Africa · 1950s to 2000s",
+        "body":  [
+                     "Miriam Makeba was born in 1932 in Johannesburg, and started to sing professionally in the 1950s with groups such as the Manhattan Brothers and the Skylarks. Her voice, clear and warm, brought together the township jazz and traditional music of South Africa. She became well known beyond the country after she appeared in the anti apartheid documentary Come Back, Africa, in 1959.",
+                     "When she tried to return home in 1960, her passport was cancelled, and she began an exile that lasted more than thirty years. She moved to the United States, where she worked with Harry Belafonte, and their album An Evening with Belafonte and Makeba won a Grammy Award in 1966. In 1963, she spoke at the United Nations against apartheid.",
+                     "Her best known song in the West is Pata Pata, a lively tune about a dance, which became a hit in 1967. She also sang in Xhosa, using the clicks of the language, which many listeners had never heard. She returned to South Africa in 1990, after Nelson Mandela was freed, and she kept singing until her death in 2008, after a concert in Italy."
+                 ],
+        "start":  "Listen to Pata Pata, and then to a quieter song such as Malaika, and hear the range of her voice.",
+        "together":  "Talk about how music can be a form of protest, and which songs you know that do this.",
+        "ask":  "What does a singer give up when she speaks for her people?"
+    },
+    {
+        "id":  "ent-pick-495",
+        "theme":  "e20",
+        "title":  "The Mousetrap",
+        "hook":  "A murder in a snowbound guest house, a play that has run in London since 1952, and a request to the audience not to give away the ending.",
+        "medium":  "Play · UK · 1952",
+        "body":  [
+                     "The Mousetrap is a murder mystery play by Agatha Christie. It began as a radio play called Three Blind Mice, which was written in 1947 for the eightieth birthday of Queen Mary, the wife of King George V. Christie later turned it into a stage play, which opened in London in 1952.",
+                     "The setting is a country guest house, Monkswell Manor, where a group of strangers are stranded by heavy snow. News arrives that a murderer is nearby, and soon a body is found. A detective arrives on skis to question the guests, and each of them has secrets.",
+                     "The play holds the record as the longest running show of any kind in the world. It moved to the St Martin\u0027s Theatre in 1974, and it continued for nearly seventy years, with a pause in 2020 because of the pandemic, before it opened again. At the end of every performance, the audience is asked not to reveal who did it."
+                 ],
+        "start":  "Read the plot summary, without the ending, or look for a performance in a theatre or a recording.",
+        "together":  "Each of you make a guess about who the murderer is from the list of characters, and write it down before you watch.",
+        "ask":  "Why do we enjoy a story where we know someone is guilty, but not who?"
     }
 ]
