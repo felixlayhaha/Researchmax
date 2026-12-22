@@ -36212,5 +36212,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  40
+    },
+    {
+        "id":  "k41-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which pharaoh made the Treaty of Kadesh with the Hittite king Hattusili III?",
+        "options":  [
+                        "Ramesses II",
+                        "Tutankhamun",
+                        "Akhenaten",
+                        "Thutmose III"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the oldest peace treaty whose text we can read.",
+        "source":  "https://www.un.org/ungifts/node/615",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which language was the Hittite copy of the treaty written on clay tablets?",
+        "options":  [
+                        "Akkadian",
+                        "Greek",
+                        "Latin",
+                        "Hebrew"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the diplomatic language of the time.",
+        "source":  "https://en.wikipedia.org/wiki/Treaty_of_Kadesh",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which tax helped to set off the English Peasants\u0027 Revolt of 1381?",
+        "options":  [
+                        "A poll tax",
+                        "A salt tax",
+                        "A window tax",
+                        "A tax on wool"
+                    ],
+        "answer":  0,
+        "explanation":  "It charged each adult the same amount.",
+        "source":  "https://www.londonmuseum.org.uk/collections/london-stories/how-peasants-revolt-rocked-medieval-london/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which mayor of London struck down the rebel leader Wat Tyler at Smithfield?",
+        "options":  [
+                        "William Walworth",
+                        "Dick Whittington",
+                        "John of Gaunt",
+                        "Simon Sudbury"
+                    ],
+        "answer":  0,
+        "explanation":  "Accounts of the scene differ in the details.",
+        "source":  "https://www.worldhistory.org/Peasants%27_Revolt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-005",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "In which country is Lake Natron?",
+        "options":  [
+                        "Tanzania",
+                        "Egypt",
+                        "Namibia",
+                        "Madagascar"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies near the border with Kenya.",
+        "source":  "https://earthobservatory.nasa.gov/IOTD/view.php?id=90191",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which bird breeds in huge numbers at Lake Natron?",
+        "options":  [
+                        "The lesser flamingo",
+                        "The pelican",
+                        "The ostrich",
+                        "The marabou stork"
+                    ],
+        "answer":  0,
+        "explanation":  "Few predators can cross the caustic water to reach the nests.",
+        "source":  "https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which physicist proposed the neutrino in 1930?",
+        "options":  [
+                        "Wolfgang Pauli",
+                        "Albert Einstein",
+                        "Niels Bohr",
+                        "Marie Curie"
+                    ],
+        "answer":  0,
+        "explanation":  "He described it as a desperate remedy.",
+        "source":  "https://home.cern/the-puzzle-of-neutrinos-seventy-years-on/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which two physicists first detected neutrinos, in 1956?",
+        "options":  [
+                        "Reines and Cowan",
+                        "Kajita and McDonald",
+                        "Fermi and Dirac",
+                        "Rutherford and Chadwick"
+                    ],
+        "answer":  0,
+        "explanation":  "They used a nuclear reactor as the source.",
+        "source":  "https://neutrinos.fnal.gov/faq/how-were-neutrinos-discovered/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which English minister heated mercuric oxide with a lens in 1774 and collected oxygen?",
+        "options":  [
+                        "Joseph Priestley",
+                        "Robert Boyle",
+                        "Humphry Davy",
+                        "Michael Faraday"
+                    ],
+        "answer":  0,
+        "explanation":  "He called the gas dephlogisticated air.",
+        "source":  "https://www.sciencehistory.org/education/scientific-biographies/joseph-priestley/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who gave oxygen its name?",
+        "options":  [
+                        "Antoine Lavoisier",
+                        "Carl Wilhelm Scheele",
+                        "Joseph Priestley",
+                        "Robert Hooke"
+                    ],
+        "answer":  0,
+        "explanation":  "The name comes from Greek words meaning acid-former.",
+        "source":  "https://www.britannica.com/science/oxygen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-011",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "What is the name of the project that George Woltman started in 1996 to search for Mersenne primes?",
+        "options":  [
+                        "GIMPS",
+                        "SETI at home",
+                        "Folding at home",
+                        "BOINC"
+                    ],
+        "answer":  0,
+        "explanation":  "Volunteers lend the spare time of their computers.",
+        "source":  "https://www.mersenne.org/primes/press/M136279841.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-012",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "About how many digits does the largest known prime, found in 2024, have?",
+        "options":  [
+                        "About 41 million",
+                        "About 4 million",
+                        "About 410 million",
+                        "About 4 billion"
+                    ],
+        "answer":  0,
+        "explanation":  "It was found by Luke Durant and confirmed on several machines.",
+        "source":  "https://www.mersenne.org/primes/press/M136279841.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-013",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Who put Goodhart\u0027s law into the words when a measure becomes a target, it ceases to be a good measure?",
+        "options":  [
+                        "Marilyn Strathern",
+                        "Adam Smith",
+                        "John Maynard Keynes",
+                        "Milton Friedman"
+                    ],
+        "answer":  0,
+        "explanation":  "She did so in a 1997 paper about audit in universities.",
+        "source":  "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-014",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "At which institution did Charles Goodhart work when he made his 1975 remark?",
+        "options":  [
+                        "The Bank of England",
+                        "The World Bank",
+                        "Harvard University",
+                        "The Federal Reserve"
+                    ],
+        "answer":  0,
+        "explanation":  "He was talking about controlling the money supply.",
+        "source":  "https://en.wikipedia.org/wiki/Goodhart%27s_law",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-015",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What is the Chinese idea of jian ai, taught by Mozi, usually translated as?",
+        "options":  [
+                        "Impartial care",
+                        "Filial piety",
+                        "Ritual propriety",
+                        "Harmony with nature"
+                    ],
+        "answer":  0,
+        "explanation":  "It means caring for everyone in the same way.",
+        "source":  "https://plato.stanford.edu/entries/mohism/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-016",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which school was the main rival of Mohism in ancient China?",
+        "options":  [
+                        "Confucianism",
+                        "Stoicism",
+                        "Shinto",
+                        "Jainism"
+                    ],
+        "answer":  0,
+        "explanation":  "It taught that love begins with the family.",
+        "source":  "https://iep.utm.edu/mozi/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "About how wide is the dome of the Pantheon in Rome?",
+        "options":  [
+                        "About 43 metres",
+                        "About 20 metres",
+                        "About 80 metres",
+                        "About 120 metres"
+                    ],
+        "answer":  0,
+        "explanation":  "Its height equals its width, so a sphere would fit inside.",
+        "source":  "https://smarthistory.org/the-pantheon/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-018",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What is the opening at the top of the Pantheon dome called?",
+        "options":  [
+                        "The oculus",
+                        "The apse",
+                        "The nave",
+                        "The lantern"
+                    ],
+        "answer":  0,
+        "explanation":  "The word means eye in Latin.",
+        "source":  "https://smarthistory.org/the-pantheon/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-019",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which language did the Linear B script turn out to record?",
+        "options":  [
+                        "Greek",
+                        "Egyptian",
+                        "Hittite",
+                        "Phoenician"
+                    ],
+        "answer":  0,
+        "explanation":  "It is an early form of Greek from the Bronze Age.",
+        "source":  "https://www.classics.cam.ac.uk/research/projects/mycep/decipherment",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-020",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Who announced the decipherment of Linear B in 1952?",
+        "options":  [
+                        "Michael Ventris",
+                        "Arthur Evans",
+                        "Carl Blegen",
+                        "Alice Kober"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an architect by training.",
+        "source":  "https://www.classics.cam.ac.uk/node/379",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which city did Dick Fosbury win Olympic gold in 1968?",
+        "options":  [
+                        "Mexico City",
+                        "Tokyo",
+                        "Rome",
+                        "Munich"
+                    ],
+        "answer":  0,
+        "explanation":  "He won with a backward style of jump.",
+        "source":  "https://olympics.com/en/news/when-high-jumper-dick-fosbury-changed-the-game-forever",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What height did Fosbury clear to win the 1968 gold medal?",
+        "options":  [
+                        "2.24 metres",
+                        "1.80 metres",
+                        "2.50 metres",
+                        "2.00 metres"
+                    ],
+        "answer":  0,
+        "explanation":  "It was an Olympic record at the time.",
+        "source":  "https://worldathletics.org/heritage/news/dick-fosbury-flop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "In the 1974 anchoring experiment by Tversky and Kahneman, what was rigged to stop at 10 or 65?",
+        "options":  [
+                        "A wheel of fortune",
+                        "A pair of dice",
+                        "A roulette ball",
+                        "A deck of cards"
+                    ],
+        "answer":  0,
+        "explanation":  "The people knew that the number was random.",
+        "source":  "https://en.wikipedia.org/wiki/Anchoring_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "k41-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What does the anchoring effect describe?",
+        "options":  [
+                        "Estimates stay close to a number we have just heard",
+                        "We forget the first thing we hear",
+                        "We prefer familiar faces",
+                        "We copy what others do"
+                    ],
+        "answer":  0,
+        "explanation":  "Even a random number can pull our guesses toward it.",
+        "source":  "https://en.wikipedia.org/wiki/Anchoring_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays George Bailey in It\u0027s a Wonderful Life?",
+        "options":  [
+                        "James Stewart",
+                        "Cary Grant",
+                        "Henry Fonda",
+                        "Humphrey Bogart"
+                    ],
+        "answer":  0,
+        "explanation":  "Donna Reed plays his wife, Mary.",
+        "source":  "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed It\u0027s a Wonderful Life?",
+        "options":  [
+                        "Frank Capra",
+                        "John Ford",
+                        "Orson Welles",
+                        "Billy Wilder"
+                    ],
+        "answer":  0,
+        "explanation":  "The film was not a hit when it was released in 1946.",
+        "source":  "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-003",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed The Passion of Joan of Arc (1928)?",
+        "options":  [
+                        "Carl Theodor Dreyer",
+                        "Sergei Eisenstein",
+                        "Fritz Lang",
+                        "Jean Renoir"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a Danish director working in France.",
+        "source":  "https://en.wikipedia.org/wiki/The_Passion_of_Joan_of_Arc_(1928_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-004",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Where was a copy of Dreyer\u0027s original cut found in 1981?",
+        "options":  [
+                        "A psychiatric hospital in Oslo",
+                        "A cinema in Paris",
+                        "A palace in Copenhagen",
+                        "A library in New York"
+                    ],
+        "answer":  0,
+        "explanation":  "The original negative had been destroyed in a fire.",
+        "source":  "https://en.wikipedia.org/wiki/The_Passion_of_Joan_of_Arc_(1928_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-005",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  1,
+        "question":  "Who directed the 1969 Egyptian film The Mummy (Al-Mummia)?",
+        "options":  [
+                        "Shadi Abdel Salam",
+                        "Youssef Chahine",
+                        "Asghar Farhadi",
+                        "Nuri Bilge Ceylan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the only feature he completed.",
+        "source":  "https://www.film-foundation.org/afhp-kj",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-006",
+        "section":  "entertainment",
+        "genre":  "Middle East, North Africa \u0026 Turkey",
+        "difficulty":  2,
+        "question":  "In which year is The Mummy set?",
+        "options":  [
+                        "1881",
+                        "1952",
+                        "1798",
+                        "1922"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on the real discovery of a hidden royal cache.",
+        "source":  "https://46.mostra.org/en/arquivo/filme/8424",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-007",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  1,
+        "question":  "In which city is Nine Queens set?",
+        "options":  [
+                        "Buenos Aires",
+                        "Mexico City",
+                        "Madrid",
+                        "Lima"
+                    ],
+        "answer":  0,
+        "explanation":  "It takes place over a single day.",
+        "source":  "https://en.wikipedia.org/wiki/Nine_Queens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-008",
+        "section":  "entertainment",
+        "genre":  "Latin American \u0026 Iberian",
+        "difficulty":  2,
+        "question":  "What do the two con men try to sell in Nine Queens?",
+        "options":  [
+                        "A forged sheet of rare stamps",
+                        "A fake painting",
+                        "A stolen car",
+                        "A counterfeit watch"
+                    ],
+        "answer":  0,
+        "explanation":  "The Hollywood remake was called Criminal.",
+        "source":  "https://en.wikipedia.org/wiki/Nine_Queens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-009",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  1,
+        "question":  "In which country was the film Bad Genius made?",
+        "options":  [
+                        "Thailand",
+                        "Vietnam",
+                        "Indonesia",
+                        "The Philippines"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a heist style thriller about an exam.",
+        "source":  "https://en.wikipedia.org/wiki/Bad_Genius",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-010",
+        "section":  "entertainment",
+        "genre":  "Southeast Asian \u0026 Oceanian",
+        "difficulty":  2,
+        "question":  "What does the student Lynn begin to sell in Bad Genius?",
+        "options":  [
+                        "Answers to exam questions",
+                        "Fake passports",
+                        "Homemade snacks",
+                        "Private lessons"
+                    ],
+        "answer":  0,
+        "explanation":  "The film was inspired by real cases of exam cheating.",
+        "source":  "https://en.wikipedia.org/wiki/Bad_Genius",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who played Ricky Ricardo in I Love Lucy?",
+        "options":  [
+                        "Desi Arnaz",
+                        "Dean Martin",
+                        "Bob Hope",
+                        "Jackie Gleason"
+                    ],
+        "answer":  0,
+        "explanation":  "He was also Lucille Ball\u0027s husband in real life.",
+        "source":  "https://en.wikipedia.org/wiki/I_Love_Lucy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "On which US network was I Love Lucy first shown?",
+        "options":  [
+                        "CBS",
+                        "NBC",
+                        "ABC",
+                        "Fox"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran from 1951 to 1957.",
+        "source":  "https://en.wikipedia.org/wiki/I_Love_Lucy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which composer wrote the score for Koyaanisqatsi?",
+        "options":  [
+                        "Philip Glass",
+                        "John Williams",
+                        "Hans Zimmer",
+                        "Ennio Morricone"
+                    ],
+        "answer":  0,
+        "explanation":  "His repeating, building music drives the film.",
+        "source":  "https://en.wikipedia.org/wiki/Koyaanisqatsi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-014",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "From which people\u0027s language does the title Koyaanisqatsi come?",
+        "options":  [
+                        "Hopi",
+                        "Navajo",
+                        "Cherokee",
+                        "Lakota"
+                    ],
+        "answer":  0,
+        "explanation":  "It is translated in the film as life out of balance.",
+        "source":  "https://en.wikipedia.org/wiki/Koyaanisqatsi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-015",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which two brothers created the game Myst?",
+        "options":  [
+                        "Rand and Robyn Miller",
+                        "Dan and Sam Houser",
+                        "Jonathan and Lisa Nolan",
+                        "Tim and Bob Schafer"
+                    ],
+        "answer":  0,
+        "explanation":  "They worked together at a company called Cyan.",
+        "source":  "https://en.wikipedia.org/wiki/Myst",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-016",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which game overtook Myst as the best selling PC game?",
+        "options":  [
+                        "The Sims",
+                        "Doom",
+                        "Minecraft",
+                        "Tetris"
+                    ],
+        "answer":  0,
+        "explanation":  "The change came in the early 2000s.",
+        "source":  "https://en.wikipedia.org/wiki/Myst",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-017",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Who directed NieR: Automata?",
+        "options":  [
+                        "Yoko Taro",
+                        "Hideo Kojima",
+                        "Shigeru Miyamoto",
+                        "Hidetaka Miyazaki"
+                    ],
+        "answer":  0,
+        "explanation":  "It was developed by PlatinumGames.",
+        "source":  "https://en.wikipedia.org/wiki/Nier:_Automata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-018",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Which company published NieR: Automata?",
+        "options":  [
+                        "Square Enix",
+                        "Nintendo",
+                        "Capcom",
+                        "Sega"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out in 2017.",
+        "source":  "https://en.wikipedia.org/wiki/Nier:_Automata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "From which country does the game Dixit come?",
+        "options":  [
+                        "France",
+                        "Germany",
+                        "Japan",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published by Libellud.",
+        "source":  "https://en.wikipedia.org/wiki/Dixit_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which German prize did Dixit win in 2010?",
+        "options":  [
+                        "The Spiel des Jahres",
+                        "The Golden Joystick",
+                        "The Kennerspiel",
+                        "The Origins Award"
+                    ],
+        "answer":  0,
+        "explanation":  "It is one of the main awards for family games.",
+        "source":  "https://icv2.com/articles/games/view/18336/dixit-wins-2010-spiel-des-jahres",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-021",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Dream of the Red Chamber?",
+        "options":  [
+                        "Cao Xueqin",
+                        "Lu Xun",
+                        "Wu Cheng\u0027en",
+                        "Luo Guanzhong"
+                    ],
+        "answer":  0,
+        "explanation":  "It is one of the four great classical novels of China.",
+        "source":  "https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-022",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "How many chapters are in the printed edition of Dream of the Red Chamber published in 1791?",
+        "options":  [
+                        "120",
+                        "80",
+                        "60",
+                        "200"
+                    ],
+        "answer":  0,
+        "explanation":  "The author left 80 chapters when he died.",
+        "source":  "https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-023",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Which cartoonist created the comic strip Mafalda?",
+        "options":  [
+                        "Quino",
+                        "HergÃ©",
+                        "Charles Schulz",
+                        "Osamu Tezuka"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Argentine.",
+        "source":  "https://en.wikipedia.org/wiki/Mafalda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
+    },
+    {
+        "id":  "e41-024",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Which food does Mafalda famously dislike?",
+        "options":  [
+                        "Soup",
+                        "Pizza",
+                        "Fish",
+                        "Bread"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a six-year-old girl in Buenos Aires.",
+        "source":  "https://en.wikipedia.org/wiki/Mafalda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  41
     }
 ]
