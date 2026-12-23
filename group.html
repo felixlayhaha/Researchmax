@@ -47,7 +47,11 @@
   .m.me { align-self:flex-end; background:rgba(120,170,255,.35); }
   .m .by { font-size:.72rem; color:#d9d0e8; margin-bottom:2px; }
   .m .tx { white-space:pre-wrap; line-height:1.4; }
-  .m.greet { outline:2px solid #f2c94c; outline-offset:-2px; background-image:linear-gradient(rgba(242,201,76,.14),rgba(242,201,76,.14)); }
+  .emojibar { display:flex; flex-wrap:wrap; gap:2px; margin-top:8px; padding:8px; border-radius:12px; background:rgba(255,255,255,.14); backdrop-filter:blur(6px); }
+  .emojibar[hidden] { display:none; }
+  .emojibar button { border:0; background:none; font-size:1.4rem; line-height:1; padding:5px; border-radius:8px; cursor:pointer; }
+  .emojibar button:hover { background:rgba(255,255,255,.25); }
+  .btn.emo { padding:8px 12px; font-size:1.1rem; }  .m.greet { outline:2px solid #f2c94c; outline-offset:-2px; background-image:linear-gradient(rgba(242,201,76,.14),rgba(242,201,76,.14)); }
   .m.greet .tx { font-weight:600; }
   .m .del { border:0; background:none; color:#ffb4ab; font-size:.7rem; cursor:pointer; padding:0 0 0 8px; }
   .none { text-align:center; color:#d9d0e8; padding:20px 0; }
@@ -78,7 +82,8 @@
 
   <section class="panel" id="p-chat">
     <div id="msgs" class="notranslate" translate="no"></div>
-    <form class="send" id="sendForm"><input type="text" id="body" maxlength="500" autocomplete="off" data-i18n-ph="chat.ph"><button class="btn" style="margin:0" data-i18n="chat.send">Send</button></form>
+    <div id="emojiBar" class="emojibar" hidden></div>
+    <form class="send" id="sendForm"><button type="button" class="btn emo" id="emoBtn" aria-label="Emoji" style="margin:0">&#128512;</button><input type="text" id="body" maxlength="500" autocomplete="off" data-i18n-ph="chat.ph"><button class="btn" style="margin:0" data-i18n="chat.send">Send</button></form>
     <div class="small" data-i18n="chat.notice">Messages are not encrypted and only the latest 200 are kept. Don't share anything private.</div>
   </section>
 
@@ -188,6 +193,19 @@ function show(t) {
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => show(b.dataset.t));
 
+(function () {
+  const E = ['😀','😂','🥰','😍','😘','😊','😉','😎','🤗','🥳','😢','😭','😮','🤔','🙄','😴','👍','👏','🙌','🙏','💪','❤️','💕','💖','🔥','✨','🎉','🎂','🎄','🧧','🏮','🎆','☕','🍕','🍜','🥟','🌹','🌙','⭐','📚','🎬','🎮','🎵','🧩','🏆','💯'];
+  const bar = document.getElementById('emojiBar'), inp = document.getElementById('body');
+  bar.innerHTML = E.map(x => '<button type="button">' + x + '</button>').join('');
+  document.getElementById('emoBtn').onclick = () => { bar.hidden = !bar.hidden; };
+  bar.onclick = ev => {
+    const b = ev.target.closest('button'); if (!b) return;
+    const s = inp.selectionStart == null ? inp.value.length : inp.selectionStart, e2 = inp.selectionEnd == null ? s : inp.selectionEnd;
+    if (inp.value.length + b.textContent.length > inp.maxLength) return;
+    inp.value = inp.value.slice(0, s) + b.textContent + inp.value.slice(e2);
+    const p = s + b.textContent.length; inp.focus(); try { inp.setSelectionRange(p, p); } catch (er) {}
+  };
+})();
 $('sendForm').onsubmit = async e => {
   e.preventDefault();
   const v = $('body').value.trim(); if (!v) return;
