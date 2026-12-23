@@ -48068,5 +48068,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  53
+    },
+    {
+        "id":  "k54-001",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did Gandhi lead the Salt March?",
+        "options":  [
+                        "1930",
+                        "1920",
+                        "1942",
+                        "1947"
+                    ],
+        "answer":  0,
+        "explanation":  "He walked to Dandi on the coast to make salt in defiance of British law.",
+        "source":  "https://en.wikipedia.org/wiki/Salt_March",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-002",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which title, meaning great soul, was given to Gandhi?",
+        "options":  [
+                        "Mahatma",
+                        "Pandit",
+                        "Sardar",
+                        "Swami"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often said to have been used first by Rabindranath Tagore.",
+        "source":  "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-003",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Who reached the summit of Everest with Edmund Hillary in 1953?",
+        "options":  [
+                        "Tenzing Norgay",
+                        "George Mallory",
+                        "Reinhold Messner",
+                        "Junko Tabei"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a Sherpa from Nepal.",
+        "source":  "https://en.wikipedia.org/wiki/Tenzing_Norgay",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-004",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the Nepali name for Mount Everest?",
+        "options":  [
+                        "Sagarmatha",
+                        "Chomolungma",
+                        "Kangchenjunga",
+                        "Annapurna"
+                    ],
+        "answer":  0,
+        "explanation":  "The Tibetan name is Chomolungma.",
+        "source":  "https://en.wikipedia.org/wiki/Mount_Everest",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-005",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "In which modern country is Samarkand?",
+        "options":  [
+                        "Uzbekistan",
+                        "Kazakhstan",
+                        "Iran",
+                        "Turkmenistan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a major city on the Silk Road.",
+        "source":  "https://en.wikipedia.org/wiki/Samarkand",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-006",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which ruler made Samarkand the capital of his empire from 1370?",
+        "options":  [
+                        "Timur",
+                        "Genghis Khan",
+                        "Alexander the Great",
+                        "Babur"
+                    ],
+        "answer":  0,
+        "explanation":  "He is also known as Tamerlane.",
+        "source":  "https://en.wikipedia.org/wiki/Timur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which country does Zanzibar belong to?",
+        "options":  [
+                        "Tanzania",
+                        "Kenya",
+                        "Mozambique",
+                        "Oman"
+                    ],
+        "answer":  0,
+        "explanation":  "It joined Tanganyika in 1964 to form the country.",
+        "source":  "https://en.wikipedia.org/wiki/Zanzibar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which spice made Zanzibar famous in the nineteenth century?",
+        "options":  [
+                        "Cloves",
+                        "Saffron",
+                        "Wasabi",
+                        "Paprika"
+                    ],
+        "answer":  0,
+        "explanation":  "Plantations on the island were among the world\u0027s largest producers.",
+        "source":  "https://en.wikipedia.org/wiki/Zanzibar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-009",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "How were the churches of Lalibela made?",
+        "options":  [
+                        "They were carved from solid rock",
+                        "They were built from bricks",
+                        "They were made of timber",
+                        "They were built from marble blocks"
+                    ],
+        "answer":  0,
+        "explanation":  "Workers dug downwards into the red volcanic stone.",
+        "source":  "https://whc.unesco.org/en/list/18/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-010",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "In which country is Lalibela?",
+        "options":  [
+                        "Ethiopia",
+                        "Egypt",
+                        "Sudan",
+                        "Eritrea"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in the northern highlands.",
+        "source":  "https://en.wikipedia.org/wiki/Lalibela",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-011",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which country first made porcelain?",
+        "options":  [
+                        "China",
+                        "Italy",
+                        "Germany",
+                        "Japan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was refined there over many centuries.",
+        "source":  "https://en.wikipedia.org/wiki/Porcelain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-012",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which fine white clay is a key ingredient of porcelain?",
+        "options":  [
+                        "Kaolin",
+                        "Basalt",
+                        "Slate",
+                        "Chalk"
+                    ],
+        "answer":  0,
+        "explanation":  "It is named after a hill near Jingdezhen.",
+        "source":  "https://en.wikipedia.org/wiki/Kaolinite",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-013",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What does the Latin phrase per fumum, the source of the word perfume, mean?",
+        "options":  [
+                        "Through smoke",
+                        "Through flowers",
+                        "Through water",
+                        "Through gold"
+                    ],
+        "answer":  0,
+        "explanation":  "The first perfumes were burned as incense.",
+        "source":  "https://en.wikipedia.org/wiki/Perfume",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-014",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which French town is the centre of the perfume industry?",
+        "options":  [
+                        "Grasse",
+                        "Lyon",
+                        "Nice",
+                        "Bordeaux"
+                    ],
+        "answer":  0,
+        "explanation":  "Fields of jasmine and roses grow around it.",
+        "source":  "https://en.wikipedia.org/wiki/Grasse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which gas did William Morton demonstrate in Boston in 1846?",
+        "options":  [
+                        "Ether",
+                        "Helium",
+                        "Oxygen",
+                        "Methane"
+                    ],
+        "answer":  0,
+        "explanation":  "It was used during an operation at Massachusetts General Hospital.",
+        "source":  "https://en.wikipedia.org/wiki/Ether_Dome",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which Scottish doctor introduced chloroform for use in childbirth in 1847?",
+        "options":  [
+                        "James Young Simpson",
+                        "Joseph Lister",
+                        "John Snow",
+                        "Alexander Fleming"
+                    ],
+        "answer":  0,
+        "explanation":  "He was based in Edinburgh.",
+        "source":  "https://en.wikipedia.org/wiki/James_Young_Simpson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-017",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Who published Micrographia in 1665?",
+        "options":  [
+                        "Robert Hooke",
+                        "Isaac Newton",
+                        "Antonie van Leeuwenhoek",
+                        "Robert Boyle"
+                    ],
+        "answer":  0,
+        "explanation":  "In it he used the word cell for the first time in biology.",
+        "source":  "https://en.wikipedia.org/wiki/Micrographia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-018",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What did Antonie van Leeuwenhoek call the tiny living things he saw?",
+        "options":  [
+                        "Animalcules",
+                        "Germs",
+                        "Vibrios",
+                        "Spores"
+                    ],
+        "answer":  0,
+        "explanation":  "He saw them in a drop of rainwater.",
+        "source":  "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-019",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who made the first parachute jump from a balloon over Paris in 1797?",
+        "options":  [
+                        "Andre-Jacques Garnerin",
+                        "Jean-Pierre Blanchard",
+                        "Joseph Montgolfier",
+                        "Louis-Sebastien Lenormand"
+                    ],
+        "answer":  0,
+        "explanation":  "He cut away from his balloon at about a thousand metres.",
+        "source":  "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which artist sketched a pyramid-shaped parachute around 1485?",
+        "options":  [
+                        "Leonardo da Vinci",
+                        "Michelangelo",
+                        "Raphael",
+                        "Albrecht Durer"
+                    ],
+        "answer":  0,
+        "explanation":  "A modern skydiver tested the design in 2000.",
+        "source":  "https://en.wikipedia.org/wiki/Parachute",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-021",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which engineer developed the helicopter with one main rotor and a tail rotor?",
+        "options":  [
+                        "Igor Sikorsky",
+                        "Orville Wright",
+                        "Paul Cornu",
+                        "William Boeing"
+                    ],
+        "answer":  0,
+        "explanation":  "His VS-300 flew in 1940.",
+        "source":  "https://en.wikipedia.org/wiki/Igor_Sikorsky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-022",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What does the tail rotor of a helicopter do?",
+        "options":  [
+                        "It counters the spin of the body",
+                        "It gives forward thrust only",
+                        "It cools the engine",
+                        "It stores fuel"
+                    ],
+        "answer":  0,
+        "explanation":  "Without it, the body would turn the opposite way to the main rotor.",
+        "source":  "https://en.wikipedia.org/wiki/Helicopter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Who founded judo in 1882?",
+        "options":  [
+                        "Jigoro Kano",
+                        "Gichin Funakoshi",
+                        "Morihei Ueshiba",
+                        "Mitsuyo Maeda"
+                    ],
+        "answer":  0,
+        "explanation":  "He opened the Kodokan in Tokyo.",
+        "source":  "https://en.wikipedia.org/wiki/Kano_Jigoro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "k54-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What does REM stand for in REM sleep?",
+        "options":  [
+                        "Rapid eye movement",
+                        "Restful energy mode",
+                        "Random eye motion",
+                        "Regular evening memory"
+                    ],
+        "answer":  0,
+        "explanation":  "It was identified in 1953 at the University of Chicago.",
+        "source":  "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Persuasion?",
+        "options":  [
+                        "Jane Austen",
+                        "Charlotte Bronte",
+                        "George Eliot",
+                        "Mary Shelley"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her last completed novel.",
+        "source":  "https://en.wikipedia.org/wiki/Persuasion_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the heroine of Persuasion?",
+        "options":  [
+                        "Anne Elliot",
+                        "Elizabeth Bennet",
+                        "Emma Woodhouse",
+                        "Fanny Price"
+                    ],
+        "answer":  0,
+        "explanation":  "She was persuaded to break off an engagement as a young woman.",
+        "source":  "https://en.wikipedia.org/wiki/Persuasion_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Lion, the Witch and the Wardrobe?",
+        "options":  [
+                        "C. S. Lewis",
+                        "J. R. R. Tolkien",
+                        "Roald Dahl",
+                        "Enid Blyton"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1950.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the great lion in Narnia?",
+        "options":  [
+                        "Aslan",
+                        "Mufasa",
+                        "Simba",
+                        "Baloo"
+                    ],
+        "answer":  0,
+        "explanation":  "He is the true ruler of Narnia.",
+        "source":  "https://en.wikipedia.org/wiki/Aslan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-005",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "In which city is the film Rocky set?",
+        "options":  [
+                        "Philadelphia",
+                        "New York",
+                        "Boston",
+                        "Chicago"
+                    ],
+        "answer":  0,
+        "explanation":  "Rocky runs up the steps of the art museum there.",
+        "source":  "https://en.wikipedia.org/wiki/Rocky_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-006",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who wrote the screenplay of Rocky and played the lead?",
+        "options":  [
+                        "Sylvester Stallone",
+                        "Arnold Schwarzenegger",
+                        "Bruce Willis",
+                        "Jean-Claude Van Damme"
+                    ],
+        "answer":  0,
+        "explanation":  "He insisted on playing the part himself.",
+        "source":  "https://en.wikipedia.org/wiki/Rocky_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-007",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Gladiator?",
+        "options":  [
+                        "Ridley Scott",
+                        "James Cameron",
+                        "Steven Spielberg",
+                        "Christopher Nolan"
+                    ],
+        "answer":  0,
+        "explanation":  "The film came out in 2000.",
+        "source":  "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actor plays the emperor Commodus in Gladiator?",
+        "options":  [
+                        "Joaquin Phoenix",
+                        "Russell Crowe",
+                        "Brad Pitt",
+                        "Christian Bale"
+                    ],
+        "answer":  0,
+        "explanation":  "Russell Crowe plays Maximus.",
+        "source":  "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Titanic?",
+        "options":  [
+                        "James Cameron",
+                        "Ridley Scott",
+                        "Steven Spielberg",
+                        "Peter Jackson"
+                    ],
+        "answer":  0,
+        "explanation":  "He also dived to the real wreck.",
+        "source":  "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-010",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "How many Academy Awards did Titanic win?",
+        "options":  [
+                        "11",
+                        "5",
+                        "8",
+                        "14"
+                    ],
+        "answer":  0,
+        "explanation":  "It equalled the record set by Ben-Hur.",
+        "source":  "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-011",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "Who directed and starred in Life Is Beautiful?",
+        "options":  [
+                        "Roberto Benigni",
+                        "Giuseppe Tornatore",
+                        "Federico Fellini",
+                        "Sergio Leone"
+                    ],
+        "answer":  0,
+        "explanation":  "The film won him an Oscar for Best Actor.",
+        "source":  "https://en.wikipedia.org/wiki/Life_Is_Beautiful",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-012",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "What does Guido tell his son the camp is?",
+        "options":  [
+                        "A game",
+                        "A holiday",
+                        "A school",
+                        "A secret mission"
+                    ],
+        "answer":  0,
+        "explanation":  "He says there are points and a prize.",
+        "source":  "https://en.wikipedia.org/wiki/Life_Is_Beautiful",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who created The Simpsons?",
+        "options":  [
+                        "Matt Groening",
+                        "Seth MacFarlane",
+                        "Mike Judge",
+                        "Trey Parker"
+                    ],
+        "answer":  0,
+        "explanation":  "He named the main characters after his own family.",
+        "source":  "https://en.wikipedia.org/wiki/The_Simpsons",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the town where the Simpsons live?",
+        "options":  [
+                        "Springfield",
+                        "Shelbyville",
+                        "Quahog",
+                        "Langley Falls"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a nuclear power plant.",
+        "source":  "https://en.wikipedia.org/wiki/Springfield_(The_Simpsons)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is Fry\u0027s job at the start of Futurama?",
+        "options":  [
+                        "Pizza delivery boy",
+                        "Astronaut",
+                        "Janitor",
+                        "Teacher"
+                    ],
+        "answer":  0,
+        "explanation":  "He is frozen on New Year\u0027s Eve 1999.",
+        "source":  "https://en.wikipedia.org/wiki/Philip_J._Fry",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the robot in Futurama?",
+        "options":  [
+                        "Bender",
+                        "Marvin",
+                        "Data",
+                        "R2-D2"
+                    ],
+        "answer":  0,
+        "explanation":  "He loves to drink and to bend things.",
+        "source":  "https://en.wikipedia.org/wiki/Bender_(Futurama)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-017",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What are the robots called in Battlestar Galactica?",
+        "options":  [
+                        "Cylons",
+                        "Daleks",
+                        "The Borg",
+                        "Replicants"
+                    ],
+        "answer":  0,
+        "explanation":  "Some of them look exactly like humans.",
+        "source":  "https://en.wikipedia.org/wiki/Cylon_(Battlestar_Galactica)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which actor plays Commander Adama in Battlestar Galactica?",
+        "options":  [
+                        "Edward James Olmos",
+                        "Gary Oldman",
+                        "Harrison Ford",
+                        "Bryan Cranston"
+                    ],
+        "answer":  0,
+        "explanation":  "Mary McDonnell plays President Roslin.",
+        "source":  "https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who voices Woody in Toy Story?",
+        "options":  [
+                        "Tom Hanks",
+                        "Tim Allen",
+                        "Robin Williams",
+                        "Billy Crystal"
+                    ],
+        "answer":  0,
+        "explanation":  "Tim Allen voices Buzz Lightyear.",
+        "source":  "https://en.wikipedia.org/wiki/Toy_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "In which year was Toy Story released?",
+        "options":  [
+                        "1995",
+                        "1989",
+                        "2001",
+                        "1999"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first feature-length computer-animated film.",
+        "source":  "https://en.wikipedia.org/wiki/Toy_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed Spelunky?",
+        "options":  [
+                        "Derek Yu",
+                        "Jonathan Blow",
+                        "Edmund McMillen",
+                        "Markus Persson"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first released as a free game in 2008.",
+        "source":  "https://en.wikipedia.org/wiki/Spelunky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What happens to the caves in Spelunky each time you play?",
+        "options":  [
+                        "They are generated at random",
+                        "They stay the same",
+                        "They get easier",
+                        "They are chosen by the other player"
+                    ],
+        "answer":  0,
+        "explanation":  "No two attempts are the same.",
+        "source":  "https://en.wikipedia.org/wiki/Spelunky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-023",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is the famous motto of the community around Dwarf Fortress?",
+        "options":  [
+                        "Losing is fun",
+                        "Win at all costs",
+                        "Dig deep",
+                        "Never surrender"
+                    ],
+        "answer":  0,
+        "explanation":  "Disasters in the game create the best stories.",
+        "source":  "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
+    },
+    {
+        "id":  "e54-024",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "What do players shoot in Splatoon?",
+        "options":  [
+                        "Ink",
+                        "Bullets",
+                        "Arrows",
+                        "Snowballs"
+                    ],
+        "answer":  0,
+        "explanation":  "The team that covers the most ground wins.",
+        "source":  "https://en.wikipedia.org/wiki/Splatoon_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  54
     }
 ]
