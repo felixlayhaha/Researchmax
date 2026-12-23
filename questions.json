@@ -46244,5 +46244,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  51
+    },
+    {
+        "id":  "k52-001",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "How tall is Mount Fuji?",
+        "options":  [
+                        "3,776 metres",
+                        "2,450 metres",
+                        "4,810 metres",
+                        "5,642 metres"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the highest mountain in Japan.",
+        "source":  "https://en.wikipedia.org/wiki/Mount_Fuji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-002",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In which year did UNESCO list Fuji as a World Heritage Site?",
+        "options":  [
+                        "2013",
+                        "1978",
+                        "1994",
+                        "2005"
+                    ],
+        "answer":  0,
+        "explanation":  "It was listed as a cultural landscape.",
+        "source":  "https://whc.unesco.org/en/list/1418/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What does the word samurai originally mean?",
+        "options":  [
+                        "To serve",
+                        "To fight",
+                        "To rule",
+                        "To ride"
+                    ],
+        "answer":  0,
+        "explanation":  "It comes from a verb meaning to serve.",
+        "source":  "https://www.britannica.com/topic/samurai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which year did Japan ban the wearing of swords in public?",
+        "options":  [
+                        "1876",
+                        "1603",
+                        "1750",
+                        "1945"
+                    ],
+        "answer":  0,
+        "explanation":  "It was part of the Meiji reforms.",
+        "source":  "https://www.britannica.com/topic/samurai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-005",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What does rennet do in cheese-making?",
+        "options":  [
+                        "It makes the milk set into curds",
+                        "It adds salt",
+                        "It colours the cheese",
+                        "It makes holes"
+                    ],
+        "answer":  0,
+        "explanation":  "Traditionally it comes from a calf stomach.",
+        "source":  "https://en.wikipedia.org/wiki/Cheese",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-006",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What gives Roquefort its blue veins?",
+        "options":  [
+                        "A mould called Penicillium roqueforti",
+                        "Copper in the cave",
+                        "Blueberries",
+                        "A dye"
+                    ],
+        "answer":  0,
+        "explanation":  "It grows in caves in southern France.",
+        "source":  "https://en.wikipedia.org/wiki/Roquefort",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which year did Frank Drake write his famous equation?",
+        "options":  [
+                        "1961",
+                        "1901",
+                        "1985",
+                        "2001"
+                    ],
+        "answer":  0,
+        "explanation":  "It was for a meeting at Green Bank.",
+        "source":  "https://en.wikipedia.org/wiki/Drake_equation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What is the Drake equation used to estimate?",
+        "options":  [
+                        "The number of detectable civilisations in the galaxy",
+                        "The age of the universe",
+                        "The number of stars in the galaxy",
+                        "The speed of light"
+                    ],
+        "answer":  0,
+        "explanation":  "It has seven factors.",
+        "source":  "https://en.wikipedia.org/wiki/Drake_equation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What shape did Kepler find the orbit of Mars to be?",
+        "options":  [
+                        "An ellipse",
+                        "A circle",
+                        "A square",
+                        "A spiral"
+                    ],
+        "answer":  0,
+        "explanation":  "This was his first law.",
+        "source":  "https://en.wikipedia.org/wiki/Johannes_Kepler",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Whose observations did Kepler use to find his laws?",
+        "options":  [
+                        "Tycho Brahe",
+                        "Galileo",
+                        "Copernicus",
+                        "Ptolemy"
+                    ],
+        "answer":  0,
+        "explanation":  "He inherited the data when Brahe died.",
+        "source":  "https://en.wikipedia.org/wiki/Johannes_Kepler",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which ship carried Darwin to the Galapagos in 1835?",
+        "options":  [
+                        "HMS Beagle",
+                        "HMS Victory",
+                        "Mayflower",
+                        "Endeavour"
+                    ],
+        "answer":  0,
+        "explanation":  "He spent about five weeks there.",
+        "source":  "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which animal is the only lizard that feeds in the sea?",
+        "options":  [
+                        "The marine iguana",
+                        "The Komodo dragon",
+                        "The gecko",
+                        "The chameleon"
+                    ],
+        "answer":  0,
+        "explanation":  "It grazes on algae and lives on the Galapagos.",
+        "source":  "https://en.wikipedia.org/wiki/Marine_iguana",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-013",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Into which sea does the Rhine flow?",
+        "options":  [
+                        "The North Sea",
+                        "The Mediterranean",
+                        "The Baltic Sea",
+                        "The Black Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "Its mouth is in the Netherlands.",
+        "source":  "https://en.wikipedia.org/wiki/Rhine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-014",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What happened to the Rhine after a chemical fire at Basel in 1986?",
+        "options":  [
+                        "It turned red and many fish died",
+                        "It froze",
+                        "It changed course",
+                        "It dried up"
+                    ],
+        "answer":  0,
+        "explanation":  "The accident led to a major clean-up.",
+        "source":  "https://en.wikipedia.org/wiki/Sandoz_chemical_spill",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-015",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "In which country does the Ganges begin?",
+        "options":  [
+                        "India",
+                        "Nepal",
+                        "Bangladesh",
+                        "China"
+                    ],
+        "answer":  0,
+        "explanation":  "The source is the Gangotri glacier.",
+        "source":  "https://en.wikipedia.org/wiki/Ganges",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-016",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "In Hindu tradition, who caught the falling river Ganga in his hair?",
+        "options":  [
+                        "Shiva",
+                        "Vishnu",
+                        "Brahma",
+                        "Ganesha"
+                    ],
+        "answer":  0,
+        "explanation":  "He softened her fall to Earth.",
+        "source":  "https://www.britannica.com/place/Ganges-River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-017",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which language is the word ketchup thought to come from?",
+        "options":  [
+                        "Hokkien Chinese",
+                        "Portuguese",
+                        "Italian",
+                        "Arabic"
+                    ],
+        "answer":  0,
+        "explanation":  "It first meant a fish sauce.",
+        "source":  "https://en.wikipedia.org/wiki/Ketchup",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-018",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which two cities does the Trans-Siberian Railway link?",
+        "options":  [
+                        "Moscow and Vladivostok",
+                        "Moscow and Beijing",
+                        "St Petersburg and Tokyo",
+                        "Kyiv and Irkutsk"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about 9,289 kilometres long.",
+        "source":  "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-019",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which deep lake did the railway originally cross by ferry?",
+        "options":  [
+                        "Lake Baikal",
+                        "Lake Ladoga",
+                        "Lake Onega",
+                        "The Aral Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "A line around the lake was finished in 1904.",
+        "source":  "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-020",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What is the deepest known point in the ocean called?",
+        "options":  [
+                        "The Challenger Deep",
+                        "The Marianas Peak",
+                        "The Atlantic Abyss",
+                        "The Pacific Trough"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies in the Mariana Trench.",
+        "source":  "https://en.wikipedia.org/wiki/Challenger_Deep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-021",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who made the first crewed descent to the Challenger Deep in 1960?",
+        "options":  [
+                        "Jacques Piccard and Don Walsh",
+                        "Jacques Cousteau and Robert Ballard",
+                        "James Cameron alone",
+                        "Victor Vescovo"
+                    ],
+        "answer":  0,
+        "explanation":  "They used the bathyscaphe Trieste.",
+        "source":  "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-022",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which type of plant does vanilla come from?",
+        "options":  [
+                        "An orchid",
+                        "A palm",
+                        "A grass",
+                        "A bean bush"
+                    ],
+        "answer":  0,
+        "explanation":  "The pods are cured to develop the flavour.",
+        "source":  "https://en.wikipedia.org/wiki/Vanilla",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-023",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Who discovered in 1841 how to pollinate vanilla by hand?",
+        "options":  [
+                        "Edmond Albius",
+                        "Charles Darwin",
+                        "Henry Heinz",
+                        "Carl Linnaeus"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a boy of about twelve on the island of Reunion.",
+        "source":  "https://en.wikipedia.org/wiki/Edmond_Albius",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "k52-024",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What was 1816 called after the eruption of Tambora?",
+        "options":  [
+                        "The Year Without a Summer",
+                        "The Great Frost",
+                        "The Dry Year",
+                        "The Dark Century"
+                    ],
+        "answer":  0,
+        "explanation":  "Crops failed across Europe and North America.",
+        "source":  "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who wrote and directed Withnail and I?",
+        "options":  [
+                        "Bruce Robinson",
+                        "Mike Leigh",
+                        "Ken Loach",
+                        "Richard Curtis"
+                    ],
+        "answer":  0,
+        "explanation":  "It draws on his own life as a young actor.",
+        "source":  "https://en.wikipedia.org/wiki/Withnail_and_I",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which year is Withnail and I set?",
+        "options":  [
+                        "1969",
+                        "1987",
+                        "1975",
+                        "1959"
+                    ],
+        "answer":  0,
+        "explanation":  "It was made in 1987 but is set at the end of the 1960s.",
+        "source":  "https://en.wikipedia.org/wiki/Withnail_and_I",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Foundation?",
+        "options":  [
+                        "Isaac Asimov",
+                        "Arthur C. Clarke",
+                        "Philip K. Dick",
+                        "Frank Herbert"
+                    ],
+        "answer":  0,
+        "explanation":  "The stories were first published in the 1940s.",
+        "source":  "https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the science that predicts the behaviour of large populations in Foundation?",
+        "options":  [
+                        "Psychohistory",
+                        "Sociometry",
+                        "Technocracy",
+                        "Chronology"
+                    ],
+        "answer":  0,
+        "explanation":  "Hari Seldon invents it.",
+        "source":  "https://en.wikipedia.org/wiki/Foundation_(Asimov_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "On which planet is Mark Watney stranded in The Martian?",
+        "options":  [
+                        "Mars",
+                        "Venus",
+                        "The Moon",
+                        "Europa"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a botanist and astronaut.",
+        "source":  "https://en.wikipedia.org/wiki/The_Martian_(Weir_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "How did Andy Weir first publish The Martian?",
+        "options":  [
+                        "As free chapters on his own website",
+                        "As a newspaper serial",
+                        "As a comic",
+                        "As a radio play"
+                    ],
+        "answer":  0,
+        "explanation":  "He later sold it on Kindle.",
+        "source":  "https://en.wikipedia.org/wiki/The_Martian_(Weir_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-007",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "How many outlaws gather at Mount Liang in Water Margin?",
+        "options":  [
+                        "108",
+                        "36",
+                        "72",
+                        "100"
+                    ],
+        "answer":  0,
+        "explanation":  "The number is important in the book.",
+        "source":  "https://en.wikipedia.org/wiki/Water_Margin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-008",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which of these is also one of the Four Great Classical Novels of China?",
+        "options":  [
+                        "Journey to the West",
+                        "The Tale of Genji",
+                        "Don Quixote",
+                        "The Arabian Nights"
+                    ],
+        "answer":  0,
+        "explanation":  "The others are Three Kingdoms and Dream of the Red Chamber.",
+        "source":  "https://en.wikipedia.org/wiki/Four_Great_Classical_Novels",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-009",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the minister in Yes Minister?",
+        "options":  [
+                        "Jim Hacker",
+                        "Humphrey Appleby",
+                        "Bernard Woolley",
+                        "Alan Clark"
+                    ],
+        "answer":  0,
+        "explanation":  "He is played by Paul Eddington.",
+        "source":  "https://en.wikipedia.org/wiki/Yes_Minister",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-010",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What is the job of Sir Humphrey Appleby?",
+        "options":  [
+                        "Permanent secretary",
+                        "Prime minister",
+                        "Journalist",
+                        "Ambassador"
+                    ],
+        "answer":  0,
+        "explanation":  "He is the senior civil servant.",
+        "source":  "https://en.wikipedia.org/wiki/Yes_Minister",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the ship in Firefly?",
+        "options":  [
+                        "Serenity",
+                        "Enterprise",
+                        "Nostromo",
+                        "Discovery"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a small cargo ship.",
+        "source":  "https://en.wikipedia.org/wiki/Firefly_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What was the feature film that followed Firefly called?",
+        "options":  [
+                        "Serenity",
+                        "Browncoats",
+                        "Reavers",
+                        "Firefly: The Movie"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out in 2005.",
+        "source":  "https://en.wikipedia.org/wiki/Serenity_(2005_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Jackson Lamb in Slow Horses?",
+        "options":  [
+                        "Gary Oldman",
+                        "Colin Firth",
+                        "Tom Hardy",
+                        "Benedict Cumberbatch"
+                    ],
+        "answer":  0,
+        "explanation":  "He is the rude and brilliant boss of Slough House.",
+        "source":  "https://en.wikipedia.org/wiki/Slow_Horses",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who wrote the novels that Slow Horses is based on?",
+        "options":  [
+                        "Mick Herron",
+                        "John le Carre",
+                        "Ian Fleming",
+                        "Len Deighton"
+                    ],
+        "answer":  0,
+        "explanation":  "The first novel came out in 2010.",
+        "source":  "https://en.wikipedia.org/wiki/Slow_Horses",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-015",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created the manga Berserk?",
+        "options":  [
+                        "Kentaro Miura",
+                        "Eiichiro Oda",
+                        "Naoki Urasawa",
+                        "Hirohiko Araki"
+                    ],
+        "answer":  0,
+        "explanation":  "He began it in 1989.",
+        "source":  "https://en.wikipedia.org/wiki/Berserk_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-016",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is the name of the mercenary band led by Griffith?",
+        "options":  [
+                        "The Band of the Hawk",
+                        "The Black Swordsmen",
+                        "The Iron Wolves",
+                        "The Crimson Guard"
+                    ],
+        "answer":  0,
+        "explanation":  "Guts joins it as a young man.",
+        "source":  "https://en.wikipedia.org/wiki/Berserk_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-017",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What colours is the game Limbo drawn in?",
+        "options":  [
+                        "Black, white and grey",
+                        "Bright primary colours",
+                        "Pastel shades",
+                        "Red and gold"
+                    ],
+        "answer":  0,
+        "explanation":  "It looks like an old silent film.",
+        "source":  "https://en.wikipedia.org/wiki/Limbo_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-018",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In which country is the studio Playdead based?",
+        "options":  [
+                        "Denmark",
+                        "Sweden",
+                        "Canada",
+                        "Japan"
+                    ],
+        "answer":  0,
+        "explanation":  "It later made the game Inside.",
+        "source":  "https://en.wikipedia.org/wiki/Playdead",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What does the main character of Cuphead have for a head?",
+        "options":  [
+                        "A cup",
+                        "A teapot",
+                        "A bucket",
+                        "A bowl"
+                    ],
+        "answer":  0,
+        "explanation":  "He makes a bad bargain with the devil.",
+        "source":  "https://en.wikipedia.org/wiki/Cuphead",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which decade of animation does Cuphead imitate?",
+        "options":  [
+                        "The 1930s",
+                        "The 1960s",
+                        "The 1980s",
+                        "The 2000s"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses a rubber-hose drawing style.",
+        "source":  "https://en.wikipedia.org/wiki/Cuphead",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What type of game is Slay the Spire?",
+        "options":  [
+                        "A card-based roguelike",
+                        "A racing game",
+                        "A farming simulator",
+                        "A platformer"
+                    ],
+        "answer":  0,
+        "explanation":  "You build a deck while climbing a tower.",
+        "source":  "https://en.wikipedia.org/wiki/Slay_the_Spire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-022",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "On which console did Kirby first appear in 1992?",
+        "options":  [
+                        "Game Boy",
+                        "Super Nintendo",
+                        "Nintendo 64",
+                        "GameCube"
+                    ],
+        "answer":  0,
+        "explanation":  "The first game was Kirby\u0027s Dream Land.",
+        "source":  "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the main character of The Hunger Games?",
+        "options":  [
+                        "Katniss Everdeen",
+                        "Bella Swan",
+                        "Hermione Granger",
+                        "Tris Prior"
+                    ],
+        "answer":  0,
+        "explanation":  "She volunteers to take her sister\u0027s place.",
+        "source":  "https://en.wikipedia.org/wiki/The_Hunger_Games",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
+    },
+    {
+        "id":  "e52-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the country where The Hunger Games is set?",
+        "options":  [
+                        "Panem",
+                        "Gilead",
+                        "Oceania",
+                        "Narnia"
+                    ],
+        "answer":  0,
+        "explanation":  "It has twelve districts and a Capitol.",
+        "source":  "https://en.wikipedia.org/wiki/The_Hunger_Games",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  52
     }
 ]

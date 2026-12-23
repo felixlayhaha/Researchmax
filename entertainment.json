@@ -9210,5 +9210,200 @@
         "start":  "Start the game, and search for the word murder.",
         "together":  "Compare which clips each of you found most surprising, and what you each think happened.",
         "ask":  "How much can you trust a story when you only hear it in fragments?"
+    },
+    {
+        "id":  "ent-pick-611",
+        "theme":  "e1",
+        "title":  "Withnail and I",
+        "hook":  "Two unemployed actors in 1969 Camden retreat to a freezing cottage in the country, and nothing goes to plan.",
+        "medium":  "Film · UK · 1987",
+        "body":  [
+                     "Withnail and I was written and directed by Bruce Robinson, and follows two out-of-work actors, one of them the sharp-tongued Withnail, played by Richard E. Grant, and the other the unnamed narrator, played by Paul McGann. They live in squalor in London at the end of the 1960s, and decide to escape to a cottage in the Lake District belonging to Withnail’s Uncle Monty, played with great flourish by Richard Griffiths.",
+                     "The film draws on Robinson’s own life as a struggling actor in Camden, and many of its characters and lines come from people he knew. It had a small budget and a modest release, but found its audience on video, and it has since become one of the most quoted British films, with lines that fans know by heart.",
+                     "What makes it work is the mix of comedy and sadness. It is very funny, but also about the moment at which youth, friendship and a particular era come to an end. Grant’s performance, in his first film role, is wonderfully ragged and theatrical."
+                 ],
+        "start":  "It runs about 1 hour 47 minutes, and is available to rent or stream in many countries. It has strong language and a lot of drinking, so it is for adults.",
+        "together":  "Choose the character you think is most like a friend of yours, and explain why.",
+        "ask":  "Which lines from a favourite film do you and your friends quote at each other?"
+    },
+    {
+        "id":  "ent-pick-612",
+        "theme":  "e15",
+        "title":  "Foundation",
+        "hook":  "A mathematician predicts the fall of a galactic empire and sets up a plan to shorten the dark age that follows.",
+        "medium":  "Novel · USA · 1951",
+        "body":  [
+                     "Foundation by Isaac Asimov is a collection of linked stories, first published in a science-fiction magazine in the 1940s and gathered into a book in 1951. It is set in the far future, when a vast empire rules the galaxy. A mathematician named Hari Seldon has developed psychohistory, a science that uses mathematics to predict the behaviour of very large populations, and it tells him the empire will fall.",
+                     "Seldon cannot stop the collapse, but he calculates that he can reduce the dark age that follows from thirty thousand years to one thousand, by gathering scholars on a remote planet to preserve knowledge. The stories follow the people of this Foundation over centuries as they face crises, sometimes solved by science, sometimes by trade, and sometimes by a mixture of cunning and religion.",
+                     "Asimov said that he was inspired by Edward Gibbon’s The Decline and Fall of the Roman Empire. The books are made mostly of conversation and ideas, not battle scenes, which makes them unusual in the genre. In 1966 the series won a special Hugo Award as the best all-time series in science fiction, and in 2021 it was adapted as a television series."
+                 ],
+        "start":  "The first book is about 250 pages, in five parts, and each part can be read as a separate story.",
+        "together":  "Choose one thing you would carry on a ship to preserve for a thousand years.",
+        "ask":  "If you could predict one thing about the future with mathematics, what would you pick?"
+    },
+    {
+        "id":  "ent-pick-613",
+        "theme":  "e15",
+        "title":  "The Martian",
+        "hook":  "An astronaut is left alone on Mars and has to grow his own food, with only his wits and a potato.",
+        "medium":  "Novel · USA · 2011",
+        "body":  [
+                     "The Martian by Andy Weir begins when a storm forces a crew to leave Mars in a hurry, and the botanist Mark Watney is left behind, believed dead. He is alive, with a damaged habitat, little food and no way to contact Earth. The book tells how he survives, using chemistry, botany, engineering and a great deal of humour.",
+                     "Weir was a software engineer, and the book began as a series of chapters posted for free on his own website. Readers helped him to correct the science. He then put it on Kindle for a small price in 2011, and it became a bestseller, which led to a publishing contract and a 2014 hardback.",
+                     "In 2015 it was adapted into a film directed by Ridley Scott, with Matt Damon as Watney. The novel’s particular pleasure is its voice, which is that of a cheerful problem-solver, and the way the problems are real: each solution is explained, step by step, and usually creates the next problem."
+                 ],
+        "start":  "The novel is about 380 pages. The film runs about 2 hours 20 minutes and is a good way in.",
+        "together":  "Make a list of five things you would need to stay alive for a month, and compare.",
+        "ask":  "What do you think is the most underrated skill for surviving a crisis?"
+    },
+    {
+        "id":  "ent-pick-614",
+        "theme":  "e16",
+        "title":  "Water Margin",
+        "hook":  "A hundred and eight outlaws gather in a marsh and fight against a corrupt government, in one of China’s four great classical novels.",
+        "medium":  "Novel · China · 14th century",
+        "body":  [
+                     "Water Margin, known in Chinese as Shuihu zhuan, is one of the Four Great Classical Novels of Chinese literature, together with Romance of the Three Kingdoms, Journey to the West and Dream of the Red Chamber. It is attributed to Shi Nai’an, and was written in the fourteenth century, though its stories had been told in plays and by storytellers for much longer. It is set in the Song dynasty, in the twelfth century.",
+                     "The book follows a hundred and eight outlaws, men and a few women, who have been driven to rebellion by corruption and injustice. They gather at Mount Liang, a stronghold in a marsh, and become a band of bandit heroes who rob the rich, defy corrupt officials and live by a code of brotherhood. Each has a colourful nickname, such as the Leopard Head or the Tattooed Monk.",
+                     "The novel has been read as an adventure and as a critique of power, and it has often been controversial. It has been banned by some governments and praised by others. It has been translated into English several times, under titles such as All Men Are Brothers, by Pearl Buck, and Outlaws of the Marsh, by Sidney Shapiro, and it inspired Japanese woodblock prints, television dramas and video games."
+                 ],
+        "start":  "The full novel is very long, around 100 chapters. A good way in is an abridged translation, or one of the television adaptations.",
+        "together":  "Choose a nickname for each other based on something you each do well.",
+        "ask":  "Is it ever right to break the law to fight an unjust system?"
+    },
+    {
+        "id":  "ent-pick-615",
+        "theme":  "e9",
+        "title":  "Yes Minister",
+        "hook":  "A new cabinet minister meets a civil servant who is far cleverer than he is, in the sharpest comedy about government ever made.",
+        "medium":  "TV comedy · UK · 1980–1984",
+        "body":  [
+                     "Yes Minister was written by Antony Jay and Jonathan Lynn for the BBC. It follows Jim Hacker, played by Paul Eddington, a cabinet minister who wants to change things, and his permanent secretary Sir Humphrey Appleby, played by Nigel Hawthorne, who has spent a lifetime making sure that nothing does change. Derek Fowlds plays Bernard Woolley, the private secretary caught between them.",
+                     "The humour comes from language. Sir Humphrey speaks in long, elegant sentences that appear to say yes while meaning no, and the programme is full of phrases that have entered everyday use. It was based on close observation, and many real politicians and officials said it was uncomfortably accurate.",
+                     "The series ran for three series from 1980 to 1984 and was followed by Yes, Prime Minister, from 1986 to 1988, in which Hacker reaches the top job. The prime minister of the time, Margaret Thatcher, was a well-known fan, and even took part in a sketch with the two leading actors in 1984."
+                 ],
+        "start":  "Each episode is about 30 minutes, and the episodes work well on their own. Start with the first series.",
+        "together":  "Try saying no in the most polite and confusing way you can, and see who can keep it up longest.",
+        "ask":  "What is the phrase that most reliably means the opposite of what it says?"
+    },
+    {
+        "id":  "ent-pick-616",
+        "theme":  "e9",
+        "title":  "Firefly",
+        "hook":  "A cheerful band of misfits flies a battered spaceship around the edges of a galaxy that has been taken over by a distant government.",
+        "medium":  "TV series · USA · 2002",
+        "body":  [
+                     "Firefly was created by Joss Whedon and is a space western. It follows the crew of Serenity, a small cargo ship, captained by Malcolm Reynolds, played by Nathan Fillion, who fought on the losing side of a civil war and now takes any job he can get. The galaxy is poor and dusty at the edges, and the people there have horses as well as spaceships.",
+                     "The network, Fox, showed the episodes out of order and in a poor time slot, and cancelled the series after eleven of the fourteen episodes that had been made were broadcast. Fans did not forget it. Strong sales of the DVD box set led to a feature film, Serenity, in 2005, which wrapped up some of the story. Its admirers became known as Browncoats.",
+                     "The strengths of the show are the characters and the dialogue, a mix of Old West slang and Chinese phrases, as well as the sense of a family made up of people who do not fit anywhere else."
+                 ],
+        "start":  "There are only 14 episodes, each about 45 minutes, so the whole series is easy to watch over a week. The film is a good ending.",
+        "together":  "Decide the role each of you would have on the crew of Serenity.",
+        "ask":  "What is a story that ended too early and that you still wish had continued?"
+    },
+    {
+        "id":  "ent-pick-617",
+        "theme":  "e9",
+        "title":  "Slow Horses",
+        "hook":  "The spies who have failed are sent to a shabby office where they are supposed to do nothing, until something happens.",
+        "medium":  "TV drama · UK · 2022",
+        "body":  [
+                     "Slow Horses is a British spy drama, based on the novels of Mick Herron. It is set at Slough House, a run-down building in London where the intelligence service MI5 sends agents who have made a serious mistake but cannot be fired. They are given dull tasks, such as reading rubbish, in the hope that they will resign. Their boss is Jackson Lamb, a rude, scruffy, brilliant man, played by Gary Oldman.",
+                     "The first novel, also called Slow Horses, was published in 2010 and has been followed by several more. The television series, made for Apple TV+, adapts them one by one. Kristin Scott Thomas plays Diana Taverner, a powerful senior official, who is an opponent of Lamb.",
+                     "The show combines sharp, cruel humour with proper thriller plots, and it avoids the glamour of most spy stories. The agents are tired, flawed, and often funny, which makes the moments of danger seem more real."
+                 ],
+        "start":  "Each series has about six episodes, each about 45 minutes. Start with the first episode of the first series.",
+        "together":  "Decide which of the failed agents you would most like to have as a colleague, and why.",
+        "ask":  "What would your department be called if it was where people were sent when they failed?"
+    },
+    {
+        "id":  "ent-pick-618",
+        "theme":  "e17",
+        "title":  "Berserk",
+        "hook":  "A mercenary with an enormous sword fights his way through a dark and violent fantasy world, in one of the most admired manga ever drawn.",
+        "medium":  "Manga · Japan · 1989–2021",
+        "body":  [
+                     "Berserk was written and drawn by Kentaro Miura, and began serialisation in Japan in 1989. It follows Guts, a mercenary who carries a huge sword and who, as a young man, joined a band of soldiers called the Band of the Hawk, led by a charismatic leader named Griffith. The story is set in a world like medieval Europe, with demons and magic added.",
+                     "The series is famous for its detailed, painstaking artwork, in which every page is filled with texture, and for the depth of its characters. It deals with friendship, ambition, trauma, and the question of whether people can choose their own fate in a world that seems to be ruled by something greater.",
+                     "Miura died in May 2021, at the age of 54, with the story unfinished. The series was later continued by his friend and fellow artist Kouji Mori, working with Miura’s studio and notes. Readers should know that the manga is very violent and contains scenes that many people find disturbing, so it is for adults."
+                 ],
+        "start":  "Begin with Volume 1 of the manga. It is intended for mature readers.",
+        "together":  "Choose a fantasy world you would like to visit once, and one you would not.",
+        "ask":  "Why do you think stories about difficult people often feel more honest than stories about perfect ones?"
+    },
+    {
+        "id":  "ent-pick-619",
+        "theme":  "e14",
+        "title":  "Limbo",
+        "hook":  "A boy wakes in a dark forest and goes looking for his sister, in a black-and-white game with no words.",
+        "medium":  "Video game · Denmark · 2010",
+        "body":  [
+                     "Limbo was made by the Danish studio Playdead, and released in 2010. You play a boy who wakes at the edge of a forest and moves from left to right across the screen. There is no dialogue and no text. The game is drawn in black, white and grey, with soft focus and film grain, in a style that looks like an old silent film.",
+                     "It is a puzzle-platformer, in which you need to jump, climb and solve traps, many of which can kill you in sudden and rather shocking ways. The game encourages you to learn by trying, but it is generous with restarts, so failure is rarely frustrating. The setting changes from forest to a ruined factory with the gradual feeling of a nightmare.",
+                     "Limbo was an early example of how a small independent team could make a game that felt like art, and it was widely praised. Its creators later made a second game, Inside, in 2016, with a similar feel."
+                 ],
+        "start":  "A single play takes about three to five hours. It is available on PC, consoles and phones, and shows a fair amount of mild horror.",
+        "together":  "Play it as a pair, one controlling and one watching for the next danger.",
+        "ask":  "Can a story be told without words, and which one has touched you most?"
+    },
+    {
+        "id":  "ent-pick-620",
+        "theme":  "e12",
+        "title":  "Cuphead",
+        "hook":  "A video game that looks like a cartoon from the 1930s, because every frame was drawn by hand.",
+        "medium":  "Video game · Canada · 2017",
+        "body":  [
+                     "Cuphead was made by Studio MDHR, a small Canadian team led by the brothers Chad and Jared Moldenhauer. You play a character with a cup for a head, who makes a bad bargain with the devil in a casino and must collect the souls of other debtors. The game is mostly made up of boss battles, each one a large and strange character.",
+                     "The visual style is the main attraction. It imitates the rubber-hose animation of the early 1930s, with characters that bounce and stretch, hand-drawn frame by frame on paper, with watercolour backgrounds. The soundtrack, by Kristofer Maddigan, is a big-band jazz score with a live orchestra.",
+                     "Cuphead is also very difficult. You will fail the boss fights many times, and learn by repeating, but there is a pleasing logic to the patterns. It sold millions of copies and has since had a downloadable expansion and a television series on Netflix."
+                 ],
+        "start":  "It is available on PC and consoles. A main play takes about five to eight hours, and is very good as a two-player game.",
+        "together":  "Play two-player mode, and decide in advance who is responsible for which part of the screen.",
+        "ask":  "Which old style of art or music do you think deserves to be brought back?"
+    },
+    {
+        "id":  "ent-pick-621",
+        "theme":  "e14",
+        "title":  "Slay the Spire",
+        "hook":  "You climb a tower, building a deck of cards as you go, and each run is different.",
+        "medium":  "Video game · USA · 2019",
+        "body":  [
+                     "Slay the Spire was made by the small American studio Mega Crit, founded by Anthony Giovannetti and Casey Yano. It was released in early access in 2017 and in full in 2019. It is a mixture of a card game and a roguelike, which means that each attempt is a new run through random levels, and when you lose, you start again.",
+                     "In each run, you choose a character and begin with a small deck of cards. You fight enemies in turns, and after each fight you may add a new card, or remove a weak one, and find relics that change your rules. The aim is to climb a tower of fifty or so levels and defeat the boss at the top. The mix of cards you build each time creates different strategies.",
+                     "The game was very influential, and started a wave of similar deck-building games. It is easy to learn, difficult to master, and suits playing in short sessions, which is why it has been popular on phones and handheld consoles."
+                 ],
+        "start":  "Available on PC, consoles, and phones. A single run takes 30 to 60 minutes.",
+        "together":  "Pass the screen between you, with each person choosing every other card, and see how the deck turns out.",
+        "ask":  "Do you prefer to build a plan in advance, or to adapt to what you are given?"
+    },
+    {
+        "id":  "ent-pick-622",
+        "theme":  "e13",
+        "title":  "Kirby’s Dream Land",
+        "hook":  "A small pink creature who can inhale his enemies made his first appearance on a Game Boy, in a game designed by a nineteen-year-old.",
+        "medium":  "Video game · Japan · 1992",
+        "body":  [
+                     "Kirby’s Dream Land was released for the Game Boy in 1992, and was made by the Japanese studio HAL Laboratory. Its director was Masahiro Sakurai, who was only nineteen years old when the project began, and who later created the Super Smash Bros. series. It introduced Kirby, a round pink creature who lives in Dream Land and who defends it from the greedy King Dedede.",
+                     "The game is simple and friendly. Kirby can walk, float into the air by puffing himself up, and inhale enemies and spit them out as projectiles. The first game was deliberately easy, so that beginners could finish it, with an extra hard mode for experienced players. The Game Boy screen had no colour, so in the game itself Kirby appears as a pale blob, although he is pink in the box art and in later games.",
+                     "The series that followed became one of Nintendo’s most popular. In later games Kirby learned to copy his enemies’ powers, which gave the series its trademark idea. The original is short and charming, and a pleasant way to see where it all began."
+                 ],
+        "start":  "The original can be played on the Nintendo Switch Online service. It takes about an hour to finish.",
+        "together":  "Take turns, and see which of you can finish a level without using the hardest route.",
+        "ask":  "Why do you think games that are gentle can be more memorable than those that are hard?"
+    },
+    {
+        "id":  "ent-pick-623",
+        "theme":  "e15",
+        "title":  "The Hunger Games",
+        "hook":  "A sixteen-year-old volunteers to take her sister’s place in a televised fight to the death.",
+        "medium":  "Novel · USA · 2008",
+        "body":  [
+                     "The Hunger Games by Suzanne Collins is set in Panem, a country in a future North America, divided into twelve districts that are ruled by a wealthy Capitol. Each year, as punishment for an old rebellion, the Capitol forces each district to send two young people, a girl and a boy, to take part in the Hunger Games, a fight to the death shown on television. When her younger sister is chosen, Katniss Everdeen volunteers to go in her place.",
+                     "Collins has said that the idea came to her while she was switching between reality television and news coverage of war, and the two images blurred together. She also drew on the Greek myth of Theseus and the Minotaur, in which young people were sent as tribute. The book is fast, and told in the present tense by Katniss.",
+                     "It was the first of a trilogy, followed by Catching Fire in 2009 and Mockingjay in 2010, and it was made into a series of films from 2012, with Jennifer Lawrence as Katniss. Its themes of inequality, propaganda and the way entertainment can be used to control people have made it popular with both young readers and adults."
+                 ],
+        "start":  "The book is around 370 pages and is a fast read. The first film is about 2 hours 22 minutes.",
+        "together":  "Talk about how a television show can make something terrible look normal.",
+        "ask":  "What would you want to bring if you were sent into the arena, and who would you want next to you?"
     }
 ]
