@@ -140,9 +140,12 @@ async function loadNotes() {
       (rows || []).forEach(r => { const n = H.nextOccurrence(r, t0); if (n === t0 || n === t0 + 1) items.unshift({ ic: r.kind === 'birthday' ? '🎂' : '💞',
         href: 'celebrate.html?o=' + (r.kind === 'birthday' ? 'Birthday' : 'Anniversary'), t: H.specialLabel(r, n) + (n === t0 ? ' is today' : ' is tomorrow'), s: r.group_name }); });
     } catch (e) {}
+    const real = items.length;
+    gs.forEach(g => { if (!items.some(x => x.href === 'group.html?g=' + encodeURIComponent(g.code))) items.push({ ic: '💬', href: 'group.html?g=' + encodeURIComponent(g.code),
+      t: 'Open chat', s: g.name || g.code }); });
     if (!items.length) { say('n.none'); return; }
     box.innerHTML = items.map(x => '<a class="nitem" href="' + T.esc(x.href) + '"><span class="ni">' + x.ic + '</span><span class="nt">' + T.esc(x.t) + '<small>' + T.esc(x.s) + '</small></span></a>').join('');
-    badge.textContent = items.length; badge.hidden = false;
+    badge.textContent = real; badge.hidden = !real;
   } catch (e) { say('n.none'); }
 }
 window.addEventListener('load', () => { window.TogetherReads.badges(); loadNotes(); });
