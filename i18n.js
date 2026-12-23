@@ -211,7 +211,7 @@
     'g.leave': ['Leave','Esci','退出','Salir','Keluar','Quitter'],
     'g.leaveConfirm': ['Leave this group?','Uscire da questo gruppo?','要退出这个小组吗？','¿Salir de este grupo?','Keluar dari kumpulan ini?','Quitter ce groupe ?'],
     'g.owner': ['creator','creatore','创建者','creador','pencipta','créateur'],
-    'g.err.nick': ['Please choose a nickname (2 to 20 characters).','Scegli un soprannome (da 2 a 20 caratteri).','请输入昵称（2 到 20 个字符）。','Elige un apodo (de 2 a 20 caracteres).','Sila pilih nama panggilan (2 hingga 20 aksara).','Choisissez un pseudo (2 à 20 caractères).'],
+    'g.err.nick': ['Please choose a nickname (1 to 20 characters).','Scegli un soprannome (da 1 a 20 caratteri).','请输入昵称（1 到 20 个字符）。','Elige un apodo (de 1 a 20 caracteres).','Sila pilih nama panggilan (1 hingga 20 aksara).','Choisissez un pseudo (1 à 20 caractères).'],
     'g.err.name': ['Please give the group a name.','Dai un nome al gruppo.','请为小组起个名字。','Ponle un nombre al grupo.','Sila beri nama kepada kumpulan.','Donnez un nom au groupe.'],
     'g.err.code': ['That code does not look right. It has 6 letters.','Quel codice non sembra corretto. Ha 6 lettere.','这个代码看起来不对，应为 6 个字母。','Ese código no parece correcto. Tiene 6 letras.','Kod itu nampaknya tidak betul. Ia mempunyai 6 huruf.','Ce code ne semble pas correct. Il comporte 6 lettres.'],
     'g.err.taken': ['That nickname is already used in this group. Pick another.','Quel soprannome è già usato in questo gruppo. Scegline un altro.','这个昵称在该小组里已被使用，请换一个。','Ese apodo ya se usa en este grupo. Elige otro.','Nama panggilan itu sudah digunakan dalam kumpulan ini. Pilih yang lain.','Ce pseudo est déjà utilisé dans ce groupe. Choisissez-en un autre.'],

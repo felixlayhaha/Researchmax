@@ -137,7 +137,7 @@ $('renGroupGo').onclick = async () => {
   try { await C.renameGroup(code, v); await reloadInfo(); say(I.t('ren.saved')); } catch (e) { fail(e); }
 };
 $('renNickGo').onclick = async () => {
-  const v = $('renNick').value.trim(); if (v.length < 2) { say(I.t('g.err.nick'), true); return; }
+  const v = $('renNick').value.trim(); if (v.length < 1) { say(I.t('g.err.nick'), true); return; }
   try { await C.renameNick(code, v); try { localStorage.setItem('together.nick', v); } catch (e) {} await reloadInfo(); sig = ''; say(I.t('ren.saved')); } catch (e) { fail(e); }
 };
 

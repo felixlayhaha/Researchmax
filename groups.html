@@ -140,7 +140,7 @@ $('wfile').onchange = e => {
 $('cGo').onclick = async () => {
   const name = $('cName').value.trim(), nick = $('cNick').value.trim();
   if (!name) { say(I.t('g.err.name'), true); return; }
-  if (nick.length < 2) { say(I.t('g.err.nick'), true); return; }
+  if (nick.length < 1) { say(I.t('g.err.nick'), true); return; }
   $('cGo').disabled = true;
   try { const nc = await C.createGroup(name, nick); keepNick(nick); location.href = 'group.html?g=' + encodeURIComponent(nc); return; }
   catch (e) { fail(e); }
@@ -149,7 +149,7 @@ $('cGo').onclick = async () => {
 $('jGo').onclick = async () => {
   const code = $('jCode').value.trim().toUpperCase(), nick = $('jNick').value.trim();
   if (!/^[A-Z]{6}$/.test(code)) { say(I.t('g.err.code'), true); return; }
-  if (nick.length < 2) { say(I.t('g.err.nick'), true); return; }
+  if (nick.length < 1) { say(I.t('g.err.nick'), true); return; }
   $('jGo').disabled = true;
   try { await C.joinGroup(code, nick); keepNick(nick); location.href = 'group.html?g=' + encodeURIComponent(code); return; }
   catch (e) { fail(e); }
