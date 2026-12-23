@@ -1,92 +1,394 @@
 {
-"20808":{"entries":[
-{"a":"PANAMA","c":"Country whose canal joins the Atlantic and the Pacific"},
-{"a":"CHLOROPHYLL","c":"Green pigment that breaks down in autumn"},
-{"a":"SERENGETI","c":"Plains crossed every year by the wildebeest migration"},
-{"a":"FERMAT","c":"Pierre de ___, who wrote to Pascal about the problem of the points"},
-{"a":"LLOYDS","c":"London coffee house that grew into an insurance market"},
-{"a":"EPICTETUS","c":"Stoic teacher who had been a slave"},
-{"a":"FOLIO","c":"Large book of 1623 that saved Shakespeare's plays"},
-{"a":"SALESMAN","c":"Death of a ___ is staged in Farhadi's film"},
-{"a":"GROMIT","c":"Wallace's silent dog"},
-{"a":"RAPTURE","c":"Underwater city of BioShock"},
-{"a":"TOKYO","c":"City of the Midnight Diner"},
-{"a":"ARGENTINA","c":"Setting of The Official Story"},
-{"a":"WILDEBEEST","c":"Grazing animal that migrates in huge herds"}
-]},
-"20815":{"entries":[
-{"a":"MEXICO","c":"Country where Día de Muertos is celebrated"},
-{"a":"ALTAR","c":"Home display of offerings for the returning dead"},
-{"a":"HUBBLE","c":"Space telescope whose flawed mirror was repaired"},
-{"a":"THUCYDIDES","c":"Historian who survived the plague of Athens"},
-{"a":"AKBAR","c":"Mughal emperor who listened to every faith"},
-{"a":"ALTHING","c":"Iceland's parliament, first held at Þingvellir"},
-{"a":"LIBBY","c":"Willard ___, who invented radiocarbon dating"},
-{"a":"HEATHCLIFF","c":"Brooding hero of Wuthering Heights"},
-{"a":"LAWRENCE","c":"David Lean's film is 'of Arabia'"},
-{"a":"GELSOMINA","c":"Fellini's heroine in La Strada"},
-{"a":"NAATU","c":"Dance song from RRR that won an Oscar"},
-{"a":"CHERRY","c":"Taste of ___, the Iranian film"},
-{"a":"PINCUS","c":"Gregory ___, a scientist behind the first birth control pill"}
-]},
-"20822":{"entries":[
-{"a":"EMPEROR","c":"Largest species of penguin"},
-{"a":"HUDDLE","c":"What penguins do to stay warm in the Antarctic winter"},
-{"a":"EULER","c":"Swiss mathematician whose identity links five numbers"},
-{"a":"HAMILTON","c":"Margaret ___, who led the Apollo software team"},
-{"a":"NIXON","c":"President who ended the dollar's link to gold in 1971"},
-{"a":"PAVLOV","c":"Russian scientist whose dogs salivated at a bell"},
-{"a":"DANTE","c":"Poet who wrote the Divine Comedy"},
-{"a":"INFERNO","c":"First part of the Divine Comedy"},
-{"a":"FLAMENCO","c":"Spanish art of song, dance and guitar from Andalusia"},
-{"a":"LASSO","c":"Ted ___, the American soccer coach in England"},
-{"a":"ORFEU","c":"Hero of Black Orpheus, in Portuguese"},
-{"a":"VEGAS","c":"New ___, a Fallout game"},
-{"a":"VIOLET","c":"___ Evergarden, the former soldier who writes letters"}
-]},
-"20829":{"entries":[
-{"a":"MACINTOSH","c":"Apple computer announced by a 1984 Super Bowl ad"},
-{"a":"PIDGIN","c":"Simplified mixed language, like Tok Pisin once was"},
-{"a":"SONGLINES","c":"Aboriginal routes across the land remembered in song"},
-{"a":"SUSHI","c":"Japanese dish that began as preserved fish"},
-{"a":"APPIAN","c":"___ Way, the most famous Roman road"},
-{"a":"MANDELA","c":"Man who walked out of prison on 11 February 1990"},
-{"a":"CASSINI","c":"Spacecraft that circled Saturn for thirteen years"},
-{"a":"TITAN","c":"Saturn's largest moon, where Huygens landed"},
-{"a":"GODARD","c":"Director of Breathless"},
-{"a":"BICKLE","c":"Travis ___, the Taxi Driver"},
-{"a":"MOLLY","c":"Girl who walks home along the rabbit-proof fence"},
-{"a":"OLVIDADOS","c":"Los ___, Buñuel's film about forgotten children"},
-{"a":"NEWTON","c":"Clerk who runs an election in a forest in India"}
-]},
-"20836":{"entries":[
-{"a":"XEROX","c":"Company whose PARC lab invented the graphical interface"},
-{"a":"ETHERNET","c":"Networking technology invented at Xerox PARC"},
-{"a":"FEDERALIST","c":"Papers written to persuade New York to adopt the Constitution"},
-{"a":"MADISON","c":"Fourth U.S. president and a Federalist author"},
-{"a":"CONFUCIUS","c":"Teacher whose sayings fill the Analects"},
-{"a":"MAHAL","c":"Taj ___"},
-{"a":"MARBLE","c":"White stone of the Taj Mahal"},
-{"a":"ORCHID","c":"Flower for which Darwin predicted a moth"},
-{"a":"MADAGASCAR","c":"Island home of that orchid"},
-{"a":"CARRINGTON","c":"Richard ___, astronomer who saw the 1859 solar flare"},
-{"a":"CLAUDIUS","c":"Roman emperor in a famous 1976 BBC series"},
-{"a":"SCHINDLER","c":"Oskar ___, whose list saved over a thousand people"},
-{"a":"LOLA","c":"Red-haired runner in a German thriller"}
-]},
-"20843":{"entries":[
-{"a":"DINERS","c":"___ Club, one of the first charge cards"},
-{"a":"MIRROR","c":"What an animal must recognise itself in to pass Gallup's test"},
-{"a":"CHIMPANZEE","c":"Ape that passes the mirror test"},
-{"a":"BACH","c":"Composer of The Well-Tempered Clavier"},
-{"a":"FUGUE","c":"Form paired with each prelude in Bach's forty-eight"},
-{"a":"BEATLES","c":"Band seen by millions on 9 February 1964"},
-{"a":"SULLIVAN","c":"Ed, the host of that TV show"},
-{"a":"GALLAUDET","c":"University for deaf students, named for Thomas"},
-{"a":"SULEIMAN","c":"Ottoman sultan called the Magnificent"},
-{"a":"AMAZON","c":"South American river with its own weather"},
-{"a":"KAFKA","c":"Author of The Metamorphosis"},
-{"a":"NARUTO","c":"Orange-clad ninja who dreams of being Hokage"},
-{"a":"CONCUBINE","c":"Farewell My ___"}
-]}
+    "20808":  {
+                  "entries":  [
+                                  {
+                                      "a":  "ADVENT",
+                                      "c":  "Season of four Sundays before Christmas"
+                                  },
+                                  {
+                                      "a":  "CAROL",
+                                      "c":  "Christmas song such as Silent Night"
+                                  },
+                                  {
+                                      "a":  "TINSEL",
+                                      "c":  "Shiny strands draped on a tree"
+                                  },
+                                  {
+                                      "a":  "REINDEER",
+                                      "c":  "They pull Santa\u0027s sleigh"
+                                  },
+                                  {
+                                      "a":  "SLEIGH",
+                                      "c":  "Snow vehicle pulled by reindeer"
+                                  },
+                                  {
+                                      "a":  "STOCKING",
+                                      "c":  "Hung by the fireplace to be filled"
+                                  },
+                                  {
+                                      "a":  "MISTLETOE",
+                                      "c":  "Plant people kiss under at Christmas"
+                                  },
+                                  {
+                                      "a":  "HOLLY",
+                                      "c":  "Prickly evergreen with red berries"
+                                  },
+                                  {
+                                      "a":  "SANTA",
+                                      "c":  "Gift-bringer in a red suit"
+                                  },
+                                  {
+                                      "a":  "ANGEL",
+                                      "c":  "Figure that often tops the tree"
+                                  },
+                                  {
+                                      "a":  "CANDLE",
+                                      "c":  "Lit on an Advent wreath"
+                                  },
+                                  {
+                                      "a":  "WREATH",
+                                      "c":  "Ring of evergreens hung on a door"
+                                  },
+                                  {
+                                      "a":  "TURKEY",
+                                      "c":  "Traditional Christmas main course in the UK and US"
+                                  }
+                              ]
+              },
+    "20815":  {
+                  "entries":  [
+                                  {
+                                      "a":  "MEXICO",
+                                      "c":  "Country where Día de Muertos is celebrated"
+                                  },
+                                  {
+                                      "a":  "ALTAR",
+                                      "c":  "Home display of offerings for the returning dead"
+                                  },
+                                  {
+                                      "a":  "HUBBLE",
+                                      "c":  "Space telescope whose flawed mirror was repaired"
+                                  },
+                                  {
+                                      "a":  "THUCYDIDES",
+                                      "c":  "Historian who survived the plague of Athens"
+                                  },
+                                  {
+                                      "a":  "AKBAR",
+                                      "c":  "Mughal emperor who listened to every faith"
+                                  },
+                                  {
+                                      "a":  "ALTHING",
+                                      "c":  "Iceland\u0027s parliament, first held at Þingvellir"
+                                  },
+                                  {
+                                      "a":  "LIBBY",
+                                      "c":  "Willard ___, who invented radiocarbon dating"
+                                  },
+                                  {
+                                      "a":  "HEATHCLIFF",
+                                      "c":  "Brooding hero of Wuthering Heights"
+                                  },
+                                  {
+                                      "a":  "LAWRENCE",
+                                      "c":  "David Lean\u0027s film is \u0027of Arabia\u0027"
+                                  },
+                                  {
+                                      "a":  "GELSOMINA",
+                                      "c":  "Fellini\u0027s heroine in La Strada"
+                                  },
+                                  {
+                                      "a":  "NAATU",
+                                      "c":  "Dance song from RRR that won an Oscar"
+                                  },
+                                  {
+                                      "a":  "CHERRY",
+                                      "c":  "Taste of ___, the Iranian film"
+                                  },
+                                  {
+                                      "a":  "PINCUS",
+                                      "c":  "Gregory ___, a scientist behind the first birth control pill"
+                                  }
+                              ]
+              },
+    "20822":  {
+                  "entries":  [
+                                  {
+                                      "a":  "JANUARY",
+                                      "c":  "First month of the year"
+                                  },
+                                  {
+                                      "a":  "MIDNIGHT",
+                                      "c":  "The moment the old year ends"
+                                  },
+                                  {
+                                      "a":  "RESOLUTION",
+                                      "c":  "A promise to yourself for the new year"
+                                  },
+                                  {
+                                      "a":  "FIREWORKS",
+                                      "c":  "Bright bursts in the night sky at New Year"
+                                  },
+                                  {
+                                      "a":  "CHAMPAGNE",
+                                      "c":  "Sparkling wine for a toast"
+                                  },
+                                  {
+                                      "a":  "COUNTDOWN",
+                                      "c":  "Ten, nine, eight..."
+                                  },
+                                  {
+                                      "a":  "HOGMANAY",
+                                      "c":  "Scottish New Year celebration"
+                                  },
+                                  {
+                                      "a":  "TOAST",
+                                      "c":  "Raise a glass and make one"
+                                  },
+                                  {
+                                      "a":  "PARTY",
+                                      "c":  "Where you might see in the new year"
+                                  },
+                                  {
+                                      "a":  "CONFETTI",
+                                      "c":  "Paper pieces thrown to celebrate"
+                                  },
+                                  {
+                                      "a":  "CLOCK",
+                                      "c":  "Everyone watches it at midnight"
+                                  },
+                                  {
+                                      "a":  "BELLS",
+                                      "c":  "They ring out the old year"
+                                  },
+                                  {
+                                      "a":  "JANUS",
+                                      "c":  "Roman god of doorways who gave January its name"
+                                  }
+                              ]
+              },
+    "20829":  {
+                  "entries":  [
+                                  {
+                                      "a":  "MACINTOSH",
+                                      "c":  "Apple computer announced by a 1984 Super Bowl ad"
+                                  },
+                                  {
+                                      "a":  "PIDGIN",
+                                      "c":  "Simplified mixed language, like Tok Pisin once was"
+                                  },
+                                  {
+                                      "a":  "SONGLINES",
+                                      "c":  "Aboriginal routes across the land remembered in song"
+                                  },
+                                  {
+                                      "a":  "SUSHI",
+                                      "c":  "Japanese dish that began as preserved fish"
+                                  },
+                                  {
+                                      "a":  "APPIAN",
+                                      "c":  "___ Way, the most famous Roman road"
+                                  },
+                                  {
+                                      "a":  "MANDELA",
+                                      "c":  "Man who walked out of prison on 11 February 1990"
+                                  },
+                                  {
+                                      "a":  "CASSINI",
+                                      "c":  "Spacecraft that circled Saturn for thirteen years"
+                                  },
+                                  {
+                                      "a":  "TITAN",
+                                      "c":  "Saturn\u0027s largest moon, where Huygens landed"
+                                  },
+                                  {
+                                      "a":  "GODARD",
+                                      "c":  "Director of Breathless"
+                                  },
+                                  {
+                                      "a":  "BICKLE",
+                                      "c":  "Travis ___, the Taxi Driver"
+                                  },
+                                  {
+                                      "a":  "MOLLY",
+                                      "c":  "Girl who walks home along the rabbit-proof fence"
+                                  },
+                                  {
+                                      "a":  "OLVIDADOS",
+                                      "c":  "Los ___, Buñuel\u0027s film about forgotten children"
+                                  },
+                                  {
+                                      "a":  "NEWTON",
+                                      "c":  "Clerk who runs an election in a forest in India"
+                                  }
+                              ]
+              },
+    "20836":  {
+                  "entries":  [
+                                  {
+                                      "a":  "XEROX",
+                                      "c":  "Company whose PARC lab invented the graphical interface"
+                                  },
+                                  {
+                                      "a":  "ETHERNET",
+                                      "c":  "Networking technology invented at Xerox PARC"
+                                  },
+                                  {
+                                      "a":  "FEDERALIST",
+                                      "c":  "Papers written to persuade New York to adopt the Constitution"
+                                  },
+                                  {
+                                      "a":  "MADISON",
+                                      "c":  "Fourth U.S. president and a Federalist author"
+                                  },
+                                  {
+                                      "a":  "CONFUCIUS",
+                                      "c":  "Teacher whose sayings fill the Analects"
+                                  },
+                                  {
+                                      "a":  "MAHAL",
+                                      "c":  "Taj ___"
+                                  },
+                                  {
+                                      "a":  "MARBLE",
+                                      "c":  "White stone of the Taj Mahal"
+                                  },
+                                  {
+                                      "a":  "ORCHID",
+                                      "c":  "Flower for which Darwin predicted a moth"
+                                  },
+                                  {
+                                      "a":  "MADAGASCAR",
+                                      "c":  "Island home of that orchid"
+                                  },
+                                  {
+                                      "a":  "CARRINGTON",
+                                      "c":  "Richard ___, astronomer who saw the 1859 solar flare"
+                                  },
+                                  {
+                                      "a":  "CLAUDIUS",
+                                      "c":  "Roman emperor in a famous 1976 BBC series"
+                                  },
+                                  {
+                                      "a":  "SCHINDLER",
+                                      "c":  "Oskar ___, whose list saved over a thousand people"
+                                  },
+                                  {
+                                      "a":  "LOLA",
+                                      "c":  "Red-haired runner in a German thriller"
+                                  }
+                              ]
+              },
+    "20843":  {
+                  "entries":  [
+                                  {
+                                      "a":  "DINERS",
+                                      "c":  "___ Club, one of the first charge cards"
+                                  },
+                                  {
+                                      "a":  "MIRROR",
+                                      "c":  "What an animal must recognise itself in to pass Gallup\u0027s test"
+                                  },
+                                  {
+                                      "a":  "CHIMPANZEE",
+                                      "c":  "Ape that passes the mirror test"
+                                  },
+                                  {
+                                      "a":  "BACH",
+                                      "c":  "Composer of The Well-Tempered Clavier"
+                                  },
+                                  {
+                                      "a":  "FUGUE",
+                                      "c":  "Form paired with each prelude in Bach\u0027s forty-eight"
+                                  },
+                                  {
+                                      "a":  "BEATLES",
+                                      "c":  "Band seen by millions on 9 February 1964"
+                                  },
+                                  {
+                                      "a":  "SULLIVAN",
+                                      "c":  "Ed, the host of that TV show"
+                                  },
+                                  {
+                                      "a":  "GALLAUDET",
+                                      "c":  "University for deaf students, named for Thomas"
+                                  },
+                                  {
+                                      "a":  "SULEIMAN",
+                                      "c":  "Ottoman sultan called the Magnificent"
+                                  },
+                                  {
+                                      "a":  "AMAZON",
+                                      "c":  "South American river with its own weather"
+                                  },
+                                  {
+                                      "a":  "KAFKA",
+                                      "c":  "Author of The Metamorphosis"
+                                  },
+                                  {
+                                      "a":  "NARUTO",
+                                      "c":  "Orange-clad ninja who dreams of being Hokage"
+                                  },
+                                  {
+                                      "a":  "CONCUBINE",
+                                      "c":  "Farewell My ___"
+                                  }
+                              ]
+              },
+    "20850":  {
+                  "entries":  [
+                                  {
+                                      "a":  "LANTERN",
+                                      "c":  "Paper light carried on the fifteenth day"
+                                  },
+                                  {
+                                      "a":  "DRAGON",
+                                      "c":  "Long creature danced through the streets"
+                                  },
+                                  {
+                                      "a":  "HONGBAO",
+                                      "c":  "Red envelope with money inside"
+                                  },
+                                  {
+                                      "a":  "FIRECRACKER",
+                                      "c":  "Loud noise that scares away the Nian"
+                                  },
+                                  {
+                                      "a":  "REUNION",
+                                      "c":  "The Eve dinner is a family one"
+                                  },
+                                  {
+                                      "a":  "DUMPLING",
+                                      "c":  "Folded dish shaped like an ancient ingot"
+                                  },
+                                  {
+                                      "a":  "COUPLET",
+                                      "c":  "Poetry pair hung on either side of a door"
+                                  },
+                                  {
+                                      "a":  "NIAN",
+                                      "c":  "Monster afraid of red, fire and noise"
+                                  },
+                                  {
+                                      "a":  "ZODIAC",
+                                      "c":  "Cycle of twelve animal years"
+                                  },
+                                  {
+                                      "a":  "FORTUNE",
+                                      "c":  "What the character fu stands for"
+                                  },
+                                  {
+                                      "a":  "TANGYUAN",
+                                      "c":  "Sweet rice balls in soup"
+                                  },
+                                  {
+                                      "a":  "JADE",
+                                      "c":  "___ Emperor, ruler of heaven in folk religion"
+                                  },
+                                  {
+                                      "a":  "GOAT",
+                                      "c":  "Animal of the year starting 6 February 2027"
+                                  }
+                              ]
+              }
 }

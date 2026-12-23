@@ -1,44 +1,618 @@
 {
-"20808":{"name":"Gabbar Singh","wrong":["Mogambo","Shakaal","Dr. Dang"],"hints":["I am the villain of a famous Hindi film from the 1970s.","I am a bandit who terrorises a village, and I wear an army-style jacket.","The film is Sholay (1975), and I was played by Amjad Khan."],"explain":"Gabbar Singh, the dacoit in Sholay (1975), is one of the most quoted villains in Indian cinema."},
-"20809":{"name":"Emad","wrong":["Babak","Reza","Hamid"],"hints":["I am a schoolteacher in Tehran, and I act in a stage play in my spare time.","My wife and I are forced to leave our flat and move to a new one, where something terrible happens.","I play Willy Loman in Death of a Salesman. The film is The Salesman (2016)."],"explain":"Emad, played by Shahab Hosseini, is the husband in Asghar Farhadi's The Salesman; the actor won Best Actor at Cannes in 2016."},
-"20810":{"name":"Alicia","wrong":["Marta","Elena","Sofia"],"hints":["I am a history teacher in Buenos Aires in the final years of a military dictatorship.","My little adopted daughter is my whole world, and I teach my students to trust the official version of events.","The film is The Official Story (1985), and I was played by Norma Aleandro."],"explain":"Alicia slowly begins to question where her adopted daughter really came from, in The Official Story, which won the Oscar for Best Foreign Language Film."},
-"20811":{"name":"Feathers McGraw","wrong":["Preston","Piella Bakewell","Shaun"],"hints":["I am a silent villain, and I never say a word.","I rent a room from a man who loves cheese, and I wear a red rubber glove on my head.","I appear in The Wrong Trousers, and I am a penguin."],"explain":"Feathers McGraw is the scheming penguin lodger of The Wrong Trousers, who disguises himself as a chicken."},
-"20812":{"name":"Eric Taylor","wrong":["Tim Riggins","Jason Street","Buddy Garrity"],"hints":["I coach a high school football team in a small Texas town.","My wife Tami is the school's guidance counsellor, and later its principal.","My team is the Dillon Panthers, in Friday Night Lights."],"explain":"Coach Eric Taylor, played by Kyle Chandler, is the heart of Friday Night Lights, with his motto of clear eyes, full hearts."},
-"20813":{"name":"The Master","wrong":["Gen","Ryu","Koichi"],"hints":["I run a tiny restaurant in Tokyo that is only open at night.","I have a scar across my face, and I will cook whatever you ask if I have the ingredients.","My diner opens when the offices close, in Midnight Diner: Tokyo Stories."],"explain":"The Master, played by Kaoru Kobayashi, serves a short menu of pork miso soup and drinks, and cooks anything off-menu on request."},
-"20814":{"name":"Andrew Ryan","wrong":["Sander Cohen","Booker DeWitt","Dr. Tenenbaum"],"hints":["I founded a city at the bottom of the sea where no rules would limit anyone.","I believe that a man chooses and a slave obeys.","My city is Rapture, in the video game BioShock."],"explain":"Andrew Ryan is the idealistic and ruthless founder of Rapture, the underwater city in BioShock (2007)."},
-"20815":{"name":"Ida","wrong":["Ro","Luna","Mira"],"hints":["I am a silent princess who wears a tall pointed white hat.","I walk through buildings where up can become down and stairs lead nowhere.","My game is Monument Valley, which you play on a phone."],"explain":"Princess Ida guides the player through the impossible architecture of Monument Valley."},
-"20816":{"name":"Heathcliff","wrong":["Edgar Linton","Hindley Earnshaw","Mr Rochester"],"hints":["I was found as a child on the streets of Liverpool and brought to a farmhouse on the Yorkshire moors.","My love for Catherine becomes obsession and revenge.","I am the dark hero of Emily Brontë's novel Wuthering Heights."],"explain":"Heathcliff is the brooding central figure of Wuthering Heights; Mr Rochester belongs to Charlotte Brontë's Jane Eyre."},
-"20817":{"name":"T. E. Lawrence","wrong":["Sherif Ali","Prince Faisal","General Allenby"],"hints":["I am a British officer sent to the Arabian desert during the First World War.","I lead an Arab army across a desert to take a port, and I wear white robes.","I was played by Peter O'Toole in a 1962 film named after my nickname."],"explain":"T. E. Lawrence is the title character of Lawrence of Arabia (1962), played by Peter O'Toole."},
-"20818":{"name":"Gelsomina","wrong":["Rosa","Il Matto","Marcella"],"hints":["My mother sold me to a travelling strongman, and I went with him.","I play a simple tune on a trumpet, and I put on clown makeup.","I am the heroine of Fellini's La Strada, played by Giulietta Masina."],"explain":"Gelsomina, played by Giulietta Masina, travels with the brutal strongman Zampanò in La Strada (1954)."},
-"20819":{"name":"Daigo Kobayashi","wrong":["Sasaki","Yamashita","Shoei"],"hints":["I am a cellist, and my orchestra suddenly closes down.","I move back to my hometown and answer a job advert about 'departures'.","My new job is preparing the dead for their coffins, in the film Departures."],"explain":"Daigo, played by Masahiro Motoki, becomes a nōkanshi, or encoffiner, in Departures, which won the Oscar for Best Foreign Language Film."},
-"20820":{"name":"Raju","wrong":["Bheem","Scott Buxton","Venkateswarulu"],"hints":["I am a police officer working for the British in colonial India.","I have a secret mission, and I become friends with a man I should arrest.","The film is RRR (2022), and my friend is called Bheem."],"explain":"Raju, played by Ram Charan, is the secretly rebellious officer in RRR; his friend Bheem is played by N. T. Rama Rao Jr."},
-"20821":{"name":"Mr. Badii","wrong":["Mr. Bagheri","Mr. Karimi","Mr. Hosseini"],"hints":["I drive slowly around the hills outside Tehran, looking at people.","I offer well-paid work to strangers, but nobody wants to say yes.","I am the main character in Abbas Kiarostami's Taste of Cherry."],"explain":"Mr. Badii drives around Tehran in Taste of Cherry, which shared the Palme d'Or at Cannes in 1997."},
-"20822":{"name":"Orfeu","wrong":["Mira","Pluto","Hades"],"hints":["I am a tram conductor and a guitarist in Rio de Janeiro.","They say that when I play, the sun rises.","I fall in love with Eurydice during Carnival in Black Orpheus."],"explain":"Orfeu is the Brazilian version of the Greek myth's musician, in Marcel Camus's 1959 film Black Orpheus."},
-"20823":{"name":"Ted Lasso","wrong":["Roy Kent","Coach Beard","Nate Shelley"],"hints":["I am a college football coach from Kansas who is hired in England.","I have a moustache, I bake shortbread for the boss, and I never stop smiling.","I put a sign saying 'Believe' in the locker room of AFC Richmond."],"explain":"Ted Lasso, played by Jason Sudeikis, is the optimistic American coach who manages an English soccer team."},
-"20824":{"name":"Violet Evergarden","wrong":["Gilbert Bougainvillea","Claudia Hodgins","Benedict Blue"],"hints":["I was raised to be a soldier, and I do not understand feelings.","I have two mechanical hands.","I write letters for other people as an Auto Memory Doll."],"explain":"Violet Evergarden, a former child soldier, learns about emotions by ghostwriting letters in the anime of the same name."},
-"20825":{"name":"The Courier","wrong":["The Vault Dweller","The Lone Wanderer","The Sole Survivor"],"hints":["I am a delivery person in the desert wastelands, and I carry a special package.","I was shot in the head and left for dead in a shallow grave.","I wake up in the town of Goodsprings, in Fallout: New Vegas."],"explain":"The Courier is the player character of Fallout: New Vegas. The other three are the heroes of other Fallout games."},
-"20826":{"name":"Joker","wrong":["Skull","Panther","Fox"],"hints":["I am a transfer student on probation in Tokyo.","I wear a mask and a long coat, and I have a talking cat as a companion.","I lead the Phantom Thieves of Hearts in Persona 5."],"explain":"Joker is the codename of the silent protagonist of Persona 5; the other three are his fellow Phantom Thieves."},
-"20827":{"name":"Shimamura","wrong":["Yukio","Kikuchi","Tsutomu"],"hints":["I am a man from Tokyo who travels to a snowy hot-spring town.","I study Western ballet without ever seeing it danced.","I keep returning to see a geisha named Komako, in Snow Country."],"explain":"Shimamura is the wealthy idler in Yasunari Kawabata's Snow Country, who visits the geisha Komako."},
-"20828":{"name":"Bruce Bechdel","wrong":["Harold Dunn","Walter Ames","Frank Lowell"],"hints":["I am an English teacher in rural Pennsylvania.","I run the family funeral home, and I am obsessed with restoring our Victorian house.","My daughter draws a memoir about me called Fun Home."],"explain":"Bruce Bechdel is the father in Alison Bechdel's graphic memoir Fun Home, later adapted into a musical."},
-"20829":{"name":"Travis Bickle","wrong":["Jake LaMotta","Johnny Boy","Rupert Pupkin"],"hints":["I am a veteran who cannot sleep, and I take a job driving at night.","I keep a diary, and I shave my head into a Mohawk.","Robert De Niro played me in Taxi Driver."],"explain":"Travis Bickle is the lonely, troubled narrator of Martin Scorsese's Taxi Driver (1976)."},
-"20830":{"name":"Michel Poiccard","wrong":["Antoine Doinel","Lemmy Caution","Ferdinand Griffon"],"hints":["I am a small-time criminal who steals a car.","I admire Humphrey Bogart and copy his gesture with my thumb.","I hang around Paris with an American girl, Patricia, in Godard's Breathless."],"explain":"Michel Poiccard, played by Jean-Paul Belmondo, is the charming outlaw of Breathless (À bout de souffle)."},
-"20831":{"name":"Chef Chu","wrong":["Chef Wong","Mr. Lee","Master Liang"],"hints":["I am a widower in Taipei with three grown-up daughters.","I am the best chef in the city, but I am losing my sense of taste.","Every Sunday I cook a feast for my family, in Eat Drink Man Woman."],"explain":"Old Chu, the master chef of Ang Lee's Eat Drink Man Woman (1994), cooks a huge Sunday dinner for his daughters."},
-"20832":{"name":"Newton Kumar","wrong":["Raju Guide","Rancho","Bunty"],"hints":["I am a young government clerk, and I follow every rule.","I am sent to a forest in Chhattisgarh to hold an election.","The film is called Newton, which is also my name."],"explain":"Newton Kumar, played by Rajkummar Rao, insists on holding a fair vote in a conflict zone in the Indian film Newton (2017)."},
-"20833":{"name":"Toni Hanna","wrong":["Yasser Salameh","Wajdi Wehbe","Nadine Wehbe"],"hints":["I am a car mechanic in Beirut.","A quarrel over a drainpipe leads to an insult that ends up in court.","The film is The Insult (2017), and I am a Lebanese Christian."],"explain":"Toni Hanna, played by Adel Karam, takes a small dispute with the foreman Yasser to court in The Insult."},
-"20834":{"name":"Pedro","wrong":["Jaibo","Ojitos","El Cieguito"],"hints":["I am a boy who lives in the slums of Mexico City.","My mother does not show me love, and I try to find honest work.","I have a nightmare involving raw meat in Buñuel's Los Olvidados."],"explain":"Pedro is the boy at the centre of Los Olvidados (1950), who falls under the influence of the gang leader Jaibo."},
-"20835":{"name":"Molly Craig","wrong":["Gracie Fields","Daisy Bates","Mavis Kadibil"],"hints":["I am a young girl from Western Australia who is taken from my family.","I escape from a settlement, with my sister and cousin, and walk home.","I follow a long fence, in Rabbit-Proof Fence."],"explain":"Molly Craig led her sister and cousin about 1,500 miles (over 2,400 km) home, a story told in Rabbit-Proof Fence (2002)."},
-"20836":{"name":"Claudius","wrong":["Caligula","Tiberius","Augustus"],"hints":["I have a limp and a stammer, and my family thinks I am a fool.","I survive by pretending to be harmless in a family of murderers.","I become emperor of Rome, in I, Claudius."],"explain":"Claudius, played by Derek Jacobi, narrates the BBC series I, Claudius (1976), about the first Roman emperors."},
-"20837":{"name":"Daniel Striped Tiger","wrong":["King Friday XIII","Lady Elaine Fairchilde","X the Owl"],"hints":["I am a shy puppet who lives in a clock.","I ask gentle questions about feelings, and my voice is the voice of the man who made me.","I live in the Neighborhood of Make-Believe, on Mister Rogers' Neighborhood."],"explain":"Daniel Striped Tiger was one of Fred Rogers's favourite puppets, and he spoke about fear and shyness."},
-"20838":{"name":"Commander Shepard","wrong":["Garrus Vakarian","The Illusive Man","Mordin Solus"],"hints":["I am a soldier, and I can be either male or female.","I die at the start of the game, and am rebuilt by a group called Cerberus.","I command the starship Normandy in Mass Effect 2."],"explain":"Commander Shepard is the player's customisable hero across the Mass Effect trilogy."},
-"20839":{"name":"Sherlock Holmes","wrong":["Hercule Poirot","Auguste Dupin","Father Brown"],"hints":["I am a detective who lives at 221B Baker Street.","I play the violin and I can deduce a person's job from their boots.","My friend is Dr Watson."],"explain":"Sherlock Holmes was created by Arthur Conan Doyle, and he first appeared in A Study in Scarlet (1887)."},
-"20840":{"name":"Atticus Finch","wrong":["Holden Caulfield","Jay Gatsby","Huckleberry Finn"],"hints":["I am a lawyer in a small town in Alabama.","I tell my daughter that you never really understand someone until you walk in their skin.","I defend Tom Robinson in To Kill a Mockingbird."],"explain":"Atticus Finch is the principled lawyer in Harper Lee's To Kill a Mockingbird (1960)."},
-"20841":{"name":"Oskar Schindler","wrong":["Amon Goeth","Itzhak Stern","Helen Hirsch"],"hints":["I am a German businessman and a member of the Nazi Party.","I employ Jewish workers in my factory in Kraków.","I save over a thousand people, in Spielberg's Schindler's List."],"explain":"Oskar Schindler, played by Liam Neeson, saved more than a thousand Jews by employing them in his factories."},
-"20842":{"name":"Lola","wrong":["Sally Bowles","Amélie","Nikita"],"hints":["I have red hair and I have twenty minutes.","I need to find 100,000 marks for my boyfriend, Manni.","I run through Berlin, in Run Lola Run."],"explain":"Lola, played by Franka Potente, runs the same twenty minutes three times in Tom Tykwer's film."},
-"20843":{"name":"Cheng Dieyi","wrong":["Duan Xiaolou","Yuan Shiqing","Xiao Si"],"hints":["I am a Beijing opera performer who plays female roles.","I was trained from childhood, and my closest friend is my stage brother.","My most famous role is the concubine, in Farewell My Concubine."],"explain":"Cheng Dieyi, played by Leslie Cheung, is devoted to his stage partner Duan Xiaolou in Farewell My Concubine (1993)."},
-"20844":{"name":"Mohan Bhargava","wrong":["Raj Malhotra","Kabir Khan","Rahul Raichand"],"hints":["I am an Indian scientist who works for NASA.","I return to India to find the woman who raised me.","I end up bringing electricity to a village, in Swades."],"explain":"Mohan Bhargava, played by Shah Rukh Khan, returns to find his nanny Kaveri Amma in Swades (2004)."},
-"20845":{"name":"Zaki Bey","wrong":["Hatem Rasheed","Taha el-Shazli","Haj Azzam"],"hints":["I am an elderly Cairo aristocrat who was educated in France.","I live in an office in an old apartment building, and I love women.","The building is The Yacoubian Building, and I am played by Adel Imam."],"explain":"Zaki Bey el-Dessouki, played by Adel Imam, is one of the central figures of The Yacoubian Building (2006)."},
-"20846":{"name":"Teresa","wrong":["Lunga","Domingas","Michael"],"hints":["I return to the town where I was born in the Brazilian interior.","I come back for my grandmother's funeral.","The town disappears from maps in Bacurau."],"explain":"Teresa, played by Bárbara Colen, returns to Bacurau, a village that is soon under attack."},
-"20847":{"name":"Naruto Uzumaki","wrong":["Sasuke Uchiha","Kakashi Hatake","Gaara"],"hints":["I am an orphan who is shunned by my village.","A fox spirit is sealed inside me.","I dream of becoming Hokage, the leader of the Hidden Leaf Village."],"explain":"Naruto Uzumaki is the hero of the manga and anime Naruto by Masashi Kishimoto."},
-"20848":{"name":"Solid Snake","wrong":["Liquid Snake","Revolver Ocelot","Big Boss"],"hints":["I am a soldier who sneaks in without being seen.","I am sent to a nuclear weapons disposal site in Alaska.","I fight the group FOXHOUND in Metal Gear Solid."],"explain":"Solid Snake is the hero of Metal Gear Solid (1998). Liquid Snake is his rival."},
-"20849":{"name":"Gregor Samsa","wrong":["Josef K.","Georg Bendemann","Karl Rossmann"],"hints":["I am a traveling salesman who supports my family.","One morning I wake up as something very different.","My sister is Grete, and I live in Kafka's The Metamorphosis."],"explain":"Gregor Samsa wakes up transformed into a giant insect in Franz Kafka's The Metamorphosis (1915)."}
+    "20808":  {
+                  "name":  "Gabbar Singh",
+                  "wrong":  [
+                                "Mogambo",
+                                "Shakaal",
+                                "Dr. Dang"
+                            ],
+                  "hints":  [
+                                "I am the villain of a famous Hindi film from the 1970s.",
+                                "I am a bandit who terrorises a village, and I wear an army-style jacket.",
+                                "The film is Sholay (1975), and I was played by Amjad Khan."
+                            ],
+                  "explain":  "Gabbar Singh, the dacoit in Sholay (1975), is one of the most quoted villains in Indian cinema."
+              },
+    "20809":  {
+                  "name":  "Emad",
+                  "wrong":  [
+                                "Babak",
+                                "Reza",
+                                "Hamid"
+                            ],
+                  "hints":  [
+                                "I am a schoolteacher in Tehran, and I act in a stage play in my spare time.",
+                                "My wife and I are forced to leave our flat and move to a new one, where something terrible happens.",
+                                "I play Willy Loman in Death of a Salesman. The film is The Salesman (2016)."
+                            ],
+                  "explain":  "Emad, played by Shahab Hosseini, is the husband in Asghar Farhadi\u0027s The Salesman; the actor won Best Actor at Cannes in 2016."
+              },
+    "20810":  {
+                  "name":  "Alicia",
+                  "wrong":  [
+                                "Marta",
+                                "Elena",
+                                "Sofia"
+                            ],
+                  "hints":  [
+                                "I am a history teacher in Buenos Aires in the final years of a military dictatorship.",
+                                "My little adopted daughter is my whole world, and I teach my students to trust the official version of events.",
+                                "The film is The Official Story (1985), and I was played by Norma Aleandro."
+                            ],
+                  "explain":  "Alicia slowly begins to question where her adopted daughter really came from, in The Official Story, which won the Oscar for Best Foreign Language Film."
+              },
+    "20811":  {
+                  "name":  "Kevin McCallister",
+                  "wrong":  [
+                                "Marv",
+                                "Peter Pan",
+                                "Dennis the Menace"
+                            ],
+                  "hints":  [
+                                "I am eight years old, and my family accidentally leaves me behind when they fly to Paris for Christmas.",
+                                "Two burglars try to break into my large house outside Chicago, and I set traps for them.",
+                                "The film is Home Alone (1990), and I was played by Macaulay Culkin."
+                            ],
+                  "explain":  "Kevin McCallister is the boy who defends his house in Home Alone (1990)."
+              },
+    "20812":  {
+                  "name":  "Ebenezer Scrooge",
+                  "wrong":  [
+                                "Jacob Marley",
+                                "Bob Cratchit",
+                                "Mr Fezziwig"
+                            ],
+                  "hints":  [
+                                "I am a wealthy London moneylender, and I think Christmas is a waste of time.",
+                                "On Christmas Eve, the ghost of my dead partner warns me to change.",
+                                "Three more spirits visit me. The book is A Christmas Carol (1843) by Charles Dickens."
+                            ],
+                  "explain":  "Scrooge, the miser who is reformed by three ghosts, is the hero of Dickens"
+              },
+    "20813":  {
+                  "name":  "The Master",
+                  "wrong":  [
+                                "Gen",
+                                "Ryu",
+                                "Koichi"
+                            ],
+                  "hints":  [
+                                "I run a tiny restaurant in Tokyo that is only open at night.",
+                                "I have a scar across my face, and I will cook whatever you ask if I have the ingredients.",
+                                "My diner opens when the offices close, in Midnight Diner: Tokyo Stories."
+                            ],
+                  "explain":  "The Master, played by Kaoru Kobayashi, serves a short menu of pork miso soup and drinks, and cooks anything off-menu on request."
+              },
+    "20814":  {
+                  "name":  "Andrew Ryan",
+                  "wrong":  [
+                                "Sander Cohen",
+                                "Booker DeWitt",
+                                "Dr. Tenenbaum"
+                            ],
+                  "hints":  [
+                                "I founded a city at the bottom of the sea where no rules would limit anyone.",
+                                "I believe that a man chooses and a slave obeys.",
+                                "My city is Rapture, in the video game BioShock."
+                            ],
+                  "explain":  "Andrew Ryan is the idealistic and ruthless founder of Rapture, the underwater city in BioShock (2007)."
+              },
+    "20815":  {
+                  "name":  "Ida",
+                  "wrong":  [
+                                "Ro",
+                                "Luna",
+                                "Mira"
+                            ],
+                  "hints":  [
+                                "I am a silent princess who wears a tall pointed white hat.",
+                                "I walk through buildings where up can become down and stairs lead nowhere.",
+                                "My game is Monument Valley, which you play on a phone."
+                            ],
+                  "explain":  "Princess Ida guides the player through the impossible architecture of Monument Valley."
+              },
+    "20816":  {
+                  "name":  "Heathcliff",
+                  "wrong":  [
+                                "Edgar Linton",
+                                "Hindley Earnshaw",
+                                "Mr Rochester"
+                            ],
+                  "hints":  [
+                                "I was found as a child on the streets of Liverpool and brought to a farmhouse on the Yorkshire moors.",
+                                "My love for Catherine becomes obsession and revenge.",
+                                "I am the dark hero of Emily Brontë\u0027s novel Wuthering Heights."
+                            ],
+                  "explain":  "Heathcliff is the brooding central figure of Wuthering Heights; Mr Rochester belongs to Charlotte Brontë\u0027s Jane Eyre."
+              },
+    "20817":  {
+                  "name":  "T. E. Lawrence",
+                  "wrong":  [
+                                "Sherif Ali",
+                                "Prince Faisal",
+                                "General Allenby"
+                            ],
+                  "hints":  [
+                                "I am a British officer sent to the Arabian desert during the First World War.",
+                                "I lead an Arab army across a desert to take a port, and I wear white robes.",
+                                "I was played by Peter O\u0027Toole in a 1962 film named after my nickname."
+                            ],
+                  "explain":  "T. E. Lawrence is the title character of Lawrence of Arabia (1962), played by Peter O\u0027Toole."
+              },
+    "20818":  {
+                  "name":  "Gelsomina",
+                  "wrong":  [
+                                "Rosa",
+                                "Il Matto",
+                                "Marcella"
+                            ],
+                  "hints":  [
+                                "My mother sold me to a travelling strongman, and I went with him.",
+                                "I play a simple tune on a trumpet, and I put on clown makeup.",
+                                "I am the heroine of Fellini\u0027s La Strada, played by Giulietta Masina."
+                            ],
+                  "explain":  "Gelsomina, played by Giulietta Masina, travels with the brutal strongman Zampanò in La Strada (1954)."
+              },
+    "20819":  {
+                  "name":  "Daigo Kobayashi",
+                  "wrong":  [
+                                "Sasaki",
+                                "Yamashita",
+                                "Shoei"
+                            ],
+                  "hints":  [
+                                "I am a cellist, and my orchestra suddenly closes down.",
+                                "I move back to my hometown and answer a job advert about \u0027departures\u0027.",
+                                "My new job is preparing the dead for their coffins, in the film Departures."
+                            ],
+                  "explain":  "Daigo, played by Masahiro Motoki, becomes a nōkanshi, or encoffiner, in Departures, which won the Oscar for Best Foreign Language Film."
+              },
+    "20820":  {
+                  "name":  "Raju",
+                  "wrong":  [
+                                "Bheem",
+                                "Scott Buxton",
+                                "Venkateswarulu"
+                            ],
+                  "hints":  [
+                                "I am a police officer working for the British in colonial India.",
+                                "I have a secret mission, and I become friends with a man I should arrest.",
+                                "The film is RRR (2022), and my friend is called Bheem."
+                            ],
+                  "explain":  "Raju, played by Ram Charan, is the secretly rebellious officer in RRR; his friend Bheem is played by N. T. Rama Rao Jr."
+              },
+    "20821":  {
+                  "name":  "Mr. Badii",
+                  "wrong":  [
+                                "Mr. Bagheri",
+                                "Mr. Karimi",
+                                "Mr. Hosseini"
+                            ],
+                  "hints":  [
+                                "I drive slowly around the hills outside Tehran, looking at people.",
+                                "I offer well-paid work to strangers, but nobody wants to say yes.",
+                                "I am the main character in Abbas Kiarostami\u0027s Taste of Cherry."
+                            ],
+                  "explain":  "Mr. Badii drives around Tehran in Taste of Cherry, which shared the Palme d\u0027Or at Cannes in 1997."
+              },
+    "20822":  {
+                  "name":  "Orfeu",
+                  "wrong":  [
+                                "Mira",
+                                "Pluto",
+                                "Hades"
+                            ],
+                  "hints":  [
+                                "I am a tram conductor and a guitarist in Rio de Janeiro.",
+                                "They say that when I play, the sun rises.",
+                                "I fall in love with Eurydice during Carnival in Black Orpheus."
+                            ],
+                  "explain":  "Orfeu is the Brazilian version of the Greek myth\u0027s musician, in Marcel Camus\u0027s 1959 film Black Orpheus."
+              },
+    "20823":  {
+                  "name":  "Ted Lasso",
+                  "wrong":  [
+                                "Roy Kent",
+                                "Coach Beard",
+                                "Nate Shelley"
+                            ],
+                  "hints":  [
+                                "I am a college football coach from Kansas who is hired in England.",
+                                "I have a moustache, I bake shortbread for the boss, and I never stop smiling.",
+                                "I put a sign saying \u0027Believe\u0027 in the locker room of AFC Richmond."
+                            ],
+                  "explain":  "Ted Lasso, played by Jason Sudeikis, is the optimistic American coach who manages an English soccer team."
+              },
+    "20824":  {
+                  "name":  "Violet Evergarden",
+                  "wrong":  [
+                                "Gilbert Bougainvillea",
+                                "Claudia Hodgins",
+                                "Benedict Blue"
+                            ],
+                  "hints":  [
+                                "I was raised to be a soldier, and I do not understand feelings.",
+                                "I have two mechanical hands.",
+                                "I write letters for other people as an Auto Memory Doll."
+                            ],
+                  "explain":  "Violet Evergarden, a former child soldier, learns about emotions by ghostwriting letters in the anime of the same name."
+              },
+    "20825":  {
+                  "name":  "The Courier",
+                  "wrong":  [
+                                "The Vault Dweller",
+                                "The Lone Wanderer",
+                                "The Sole Survivor"
+                            ],
+                  "hints":  [
+                                "I am a delivery person in the desert wastelands, and I carry a special package.",
+                                "I was shot in the head and left for dead in a shallow grave.",
+                                "I wake up in the town of Goodsprings, in Fallout: New Vegas."
+                            ],
+                  "explain":  "The Courier is the player character of Fallout: New Vegas. The other three are the heroes of other Fallout games."
+              },
+    "20826":  {
+                  "name":  "Joker",
+                  "wrong":  [
+                                "Skull",
+                                "Panther",
+                                "Fox"
+                            ],
+                  "hints":  [
+                                "I am a transfer student on probation in Tokyo.",
+                                "I wear a mask and a long coat, and I have a talking cat as a companion.",
+                                "I lead the Phantom Thieves of Hearts in Persona 5."
+                            ],
+                  "explain":  "Joker is the codename of the silent protagonist of Persona 5; the other three are his fellow Phantom Thieves."
+              },
+    "20827":  {
+                  "name":  "Shimamura",
+                  "wrong":  [
+                                "Yukio",
+                                "Kikuchi",
+                                "Tsutomu"
+                            ],
+                  "hints":  [
+                                "I am a man from Tokyo who travels to a snowy hot-spring town.",
+                                "I study Western ballet without ever seeing it danced.",
+                                "I keep returning to see a geisha named Komako, in Snow Country."
+                            ],
+                  "explain":  "Shimamura is the wealthy idler in Yasunari Kawabata\u0027s Snow Country, who visits the geisha Komako."
+              },
+    "20828":  {
+                  "name":  "Bruce Bechdel",
+                  "wrong":  [
+                                "Harold Dunn",
+                                "Walter Ames",
+                                "Frank Lowell"
+                            ],
+                  "hints":  [
+                                "I am an English teacher in rural Pennsylvania.",
+                                "I run the family funeral home, and I am obsessed with restoring our Victorian house.",
+                                "My daughter draws a memoir about me called Fun Home."
+                            ],
+                  "explain":  "Bruce Bechdel is the father in Alison Bechdel\u0027s graphic memoir Fun Home, later adapted into a musical."
+              },
+    "20829":  {
+                  "name":  "Travis Bickle",
+                  "wrong":  [
+                                "Jake LaMotta",
+                                "Johnny Boy",
+                                "Rupert Pupkin"
+                            ],
+                  "hints":  [
+                                "I am a veteran who cannot sleep, and I take a job driving at night.",
+                                "I keep a diary, and I shave my head into a Mohawk.",
+                                "Robert De Niro played me in Taxi Driver."
+                            ],
+                  "explain":  "Travis Bickle is the lonely, troubled narrator of Martin Scorsese\u0027s Taxi Driver (1976)."
+              },
+    "20830":  {
+                  "name":  "Michel Poiccard",
+                  "wrong":  [
+                                "Antoine Doinel",
+                                "Lemmy Caution",
+                                "Ferdinand Griffon"
+                            ],
+                  "hints":  [
+                                "I am a small-time criminal who steals a car.",
+                                "I admire Humphrey Bogart and copy his gesture with my thumb.",
+                                "I hang around Paris with an American girl, Patricia, in Godard\u0027s Breathless."
+                            ],
+                  "explain":  "Michel Poiccard, played by Jean-Paul Belmondo, is the charming outlaw of Breathless (À bout de souffle)."
+              },
+    "20831":  {
+                  "name":  "Chef Chu",
+                  "wrong":  [
+                                "Chef Wong",
+                                "Mr. Lee",
+                                "Master Liang"
+                            ],
+                  "hints":  [
+                                "I am a widower in Taipei with three grown-up daughters.",
+                                "I am the best chef in the city, but I am losing my sense of taste.",
+                                "Every Sunday I cook a feast for my family, in Eat Drink Man Woman."
+                            ],
+                  "explain":  "Old Chu, the master chef of Ang Lee\u0027s Eat Drink Man Woman (1994), cooks a huge Sunday dinner for his daughters."
+              },
+    "20832":  {
+                  "name":  "Newton Kumar",
+                  "wrong":  [
+                                "Raju Guide",
+                                "Rancho",
+                                "Bunty"
+                            ],
+                  "hints":  [
+                                "I am a young government clerk, and I follow every rule.",
+                                "I am sent to a forest in Chhattisgarh to hold an election.",
+                                "The film is called Newton, which is also my name."
+                            ],
+                  "explain":  "Newton Kumar, played by Rajkummar Rao, insists on holding a fair vote in a conflict zone in the Indian film Newton (2017)."
+              },
+    "20833":  {
+                  "name":  "Toni Hanna",
+                  "wrong":  [
+                                "Yasser Salameh",
+                                "Wajdi Wehbe",
+                                "Nadine Wehbe"
+                            ],
+                  "hints":  [
+                                "I am a car mechanic in Beirut.",
+                                "A quarrel over a drainpipe leads to an insult that ends up in court.",
+                                "The film is The Insult (2017), and I am a Lebanese Christian."
+                            ],
+                  "explain":  "Toni Hanna, played by Adel Karam, takes a small dispute with the foreman Yasser to court in The Insult."
+              },
+    "20834":  {
+                  "name":  "Pedro",
+                  "wrong":  [
+                                "Jaibo",
+                                "Ojitos",
+                                "El Cieguito"
+                            ],
+                  "hints":  [
+                                "I am a boy who lives in the slums of Mexico City.",
+                                "My mother does not show me love, and I try to find honest work.",
+                                "I have a nightmare involving raw meat in Buñuel\u0027s Los Olvidados."
+                            ],
+                  "explain":  "Pedro is the boy at the centre of Los Olvidados (1950), who falls under the influence of the gang leader Jaibo."
+              },
+    "20835":  {
+                  "name":  "Molly Craig",
+                  "wrong":  [
+                                "Gracie Fields",
+                                "Daisy Bates",
+                                "Mavis Kadibil"
+                            ],
+                  "hints":  [
+                                "I am a young girl from Western Australia who is taken from my family.",
+                                "I escape from a settlement, with my sister and cousin, and walk home.",
+                                "I follow a long fence, in Rabbit-Proof Fence."
+                            ],
+                  "explain":  "Molly Craig led her sister and cousin about 1,500 miles (over 2,400 km) home, a story told in Rabbit-Proof Fence (2002)."
+              },
+    "20836":  {
+                  "name":  "Claudius",
+                  "wrong":  [
+                                "Caligula",
+                                "Tiberius",
+                                "Augustus"
+                            ],
+                  "hints":  [
+                                "I have a limp and a stammer, and my family thinks I am a fool.",
+                                "I survive by pretending to be harmless in a family of murderers.",
+                                "I become emperor of Rome, in I, Claudius."
+                            ],
+                  "explain":  "Claudius, played by Derek Jacobi, narrates the BBC series I, Claudius (1976), about the first Roman emperors."
+              },
+    "20837":  {
+                  "name":  "Daniel Striped Tiger",
+                  "wrong":  [
+                                "King Friday XIII",
+                                "Lady Elaine Fairchilde",
+                                "X the Owl"
+                            ],
+                  "hints":  [
+                                "I am a shy puppet who lives in a clock.",
+                                "I ask gentle questions about feelings, and my voice is the voice of the man who made me.",
+                                "I live in the Neighborhood of Make-Believe, on Mister Rogers\u0027 Neighborhood."
+                            ],
+                  "explain":  "Daniel Striped Tiger was one of Fred Rogers\u0027s favourite puppets, and he spoke about fear and shyness."
+              },
+    "20838":  {
+                  "name":  "Commander Shepard",
+                  "wrong":  [
+                                "Garrus Vakarian",
+                                "The Illusive Man",
+                                "Mordin Solus"
+                            ],
+                  "hints":  [
+                                "I am a soldier, and I can be either male or female.",
+                                "I die at the start of the game, and am rebuilt by a group called Cerberus.",
+                                "I command the starship Normandy in Mass Effect 2."
+                            ],
+                  "explain":  "Commander Shepard is the player\u0027s customisable hero across the Mass Effect trilogy."
+              },
+    "20839":  {
+                  "name":  "Sherlock Holmes",
+                  "wrong":  [
+                                "Hercule Poirot",
+                                "Auguste Dupin",
+                                "Father Brown"
+                            ],
+                  "hints":  [
+                                "I am a detective who lives at 221B Baker Street.",
+                                "I play the violin and I can deduce a person\u0027s job from their boots.",
+                                "My friend is Dr Watson."
+                            ],
+                  "explain":  "Sherlock Holmes was created by Arthur Conan Doyle, and he first appeared in A Study in Scarlet (1887)."
+              },
+    "20840":  {
+                  "name":  "Atticus Finch",
+                  "wrong":  [
+                                "Holden Caulfield",
+                                "Jay Gatsby",
+                                "Huckleberry Finn"
+                            ],
+                  "hints":  [
+                                "I am a lawyer in a small town in Alabama.",
+                                "I tell my daughter that you never really understand someone until you walk in their skin.",
+                                "I defend Tom Robinson in To Kill a Mockingbird."
+                            ],
+                  "explain":  "Atticus Finch is the principled lawyer in Harper Lee\u0027s To Kill a Mockingbird (1960)."
+              },
+    "20841":  {
+                  "name":  "Oskar Schindler",
+                  "wrong":  [
+                                "Amon Goeth",
+                                "Itzhak Stern",
+                                "Helen Hirsch"
+                            ],
+                  "hints":  [
+                                "I am a German businessman and a member of the Nazi Party.",
+                                "I employ Jewish workers in my factory in Kraków.",
+                                "I save over a thousand people, in Spielberg\u0027s Schindler\u0027s List."
+                            ],
+                  "explain":  "Oskar Schindler, played by Liam Neeson, saved more than a thousand Jews by employing them in his factories."
+              },
+    "20842":  {
+                  "name":  "Lola",
+                  "wrong":  [
+                                "Sally Bowles",
+                                "Amélie",
+                                "Nikita"
+                            ],
+                  "hints":  [
+                                "I have red hair and I have twenty minutes.",
+                                "I need to find 100,000 marks for my boyfriend, Manni.",
+                                "I run through Berlin, in Run Lola Run."
+                            ],
+                  "explain":  "Lola, played by Franka Potente, runs the same twenty minutes three times in Tom Tykwer\u0027s film."
+              },
+    "20843":  {
+                  "name":  "Cheng Dieyi",
+                  "wrong":  [
+                                "Duan Xiaolou",
+                                "Yuan Shiqing",
+                                "Xiao Si"
+                            ],
+                  "hints":  [
+                                "I am a Beijing opera performer who plays female roles.",
+                                "I was trained from childhood, and my closest friend is my stage brother.",
+                                "My most famous role is the concubine, in Farewell My Concubine."
+                            ],
+                  "explain":  "Cheng Dieyi, played by Leslie Cheung, is devoted to his stage partner Duan Xiaolou in Farewell My Concubine (1993)."
+              },
+    "20844":  {
+                  "name":  "Mohan Bhargava",
+                  "wrong":  [
+                                "Raj Malhotra",
+                                "Kabir Khan",
+                                "Rahul Raichand"
+                            ],
+                  "hints":  [
+                                "I am an Indian scientist who works for NASA.",
+                                "I return to India to find the woman who raised me.",
+                                "I end up bringing electricity to a village, in Swades."
+                            ],
+                  "explain":  "Mohan Bhargava, played by Shah Rukh Khan, returns to find his nanny Kaveri Amma in Swades (2004)."
+              },
+    "20845":  {
+                  "name":  "Zaki Bey",
+                  "wrong":  [
+                                "Hatem Rasheed",
+                                "Taha el-Shazli",
+                                "Haj Azzam"
+                            ],
+                  "hints":  [
+                                "I am an elderly Cairo aristocrat who was educated in France.",
+                                "I live in an office in an old apartment building, and I love women.",
+                                "The building is The Yacoubian Building, and I am played by Adel Imam."
+                            ],
+                  "explain":  "Zaki Bey el-Dessouki, played by Adel Imam, is one of the central figures of The Yacoubian Building (2006)."
+              },
+    "20846":  {
+                  "name":  "Teresa",
+                  "wrong":  [
+                                "Lunga",
+                                "Domingas",
+                                "Michael"
+                            ],
+                  "hints":  [
+                                "I return to the town where I was born in the Brazilian interior.",
+                                "I come back for my grandmother\u0027s funeral.",
+                                "The town disappears from maps in Bacurau."
+                            ],
+                  "explain":  "Teresa, played by Bárbara Colen, returns to Bacurau, a village that is soon under attack."
+              },
+    "20847":  {
+                  "name":  "Naruto Uzumaki",
+                  "wrong":  [
+                                "Sasuke Uchiha",
+                                "Kakashi Hatake",
+                                "Gaara"
+                            ],
+                  "hints":  [
+                                "I am an orphan who is shunned by my village.",
+                                "A fox spirit is sealed inside me.",
+                                "I dream of becoming Hokage, the leader of the Hidden Leaf Village."
+                            ],
+                  "explain":  "Naruto Uzumaki is the hero of the manga and anime Naruto by Masashi Kishimoto."
+              },
+    "20848":  {
+                  "name":  "Solid Snake",
+                  "wrong":  [
+                                "Liquid Snake",
+                                "Revolver Ocelot",
+                                "Big Boss"
+                            ],
+                  "hints":  [
+                                "I am a soldier who sneaks in without being seen.",
+                                "I am sent to a nuclear weapons disposal site in Alaska.",
+                                "I fight the group FOXHOUND in Metal Gear Solid."
+                            ],
+                  "explain":  "Solid Snake is the hero of Metal Gear Solid (1998). Liquid Snake is his rival."
+              },
+    "20849":  {
+                  "name":  "Gregor Samsa",
+                  "wrong":  [
+                                "Josef K.",
+                                "Georg Bendemann",
+                                "Karl Rossmann"
+                            ],
+                  "hints":  [
+                                "I am a traveling salesman who supports my family.",
+                                "One morning I wake up as something very different.",
+                                "My sister is Grete, and I live in Kafka\u0027s The Metamorphosis."
+                            ],
+                  "explain":  "Gregor Samsa wakes up transformed into a giant insect in Franz Kafka\u0027s The Metamorphosis (1915)."
+              },
+    "20855":  {
+                  "name":  "Po",
+                  "wrong":  [
+                                "Shifu",
+                                "Tigress",
+                                "Master Oogway"
+                            ],
+                  "hints":  [
+                                "I work in a noodle restaurant run by my father, who is a goose.",
+                                "I love kung fu and dumplings, though I am not slim.",
+                                "I am chosen to be the Dragon Warrior in Kung Fu Panda (2008), voiced by Jack Black."
+                            ],
+                  "explain":  "Po, a giant panda who dreams of kung fu, is the hero of Kung Fu Panda (2008)."
+              },
+    "20863":  {
+                  "name":  "Sun Wukong",
+                  "wrong":  [
+                                "Zhu Bajie",
+                                "Sha Wujing",
+                                "Tang Sanzang"
+                            ],
+                  "hints":  [
+                                "I was born from a stone, and I learned seventy-two transformations.",
+                                "I carry a golden staff that can shrink to the size of a needle, and I rebelled against heaven.",
+                                "I am the Monkey King in the novel Journey to the West."
+                            ],
+                  "explain":  "Sun Wukong, the Monkey King, is the mischievous hero of Journey to the West."
+              }
 }

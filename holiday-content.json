@@ -1,185 +1,1108 @@
 {
-"xmas":[
-{"name":"Christmas Eve","emoji":"⭐","line":"The night before. Light a candle, put the kettle on, and learn one thing together.",
- "topic":{"title":"Christmas Eve around the world: the night that gets its own traditions","hook":"In much of the world Christmas Eve, not Christmas Day, is when the celebration really happens.","body":[
- "In Spain and Latin America the big meal is *Nochebuena*, the “good night”, eaten late and often followed by Midnight Mass. In Germany and much of central and northern Europe, gifts are opened on *Heiligabend*, Holy Evening, and in Sweden the family sits down together at three in the afternoon to watch the same Donald Duck cartoon special, a ritual broadcast every year since 1959.",
- "Iceland has its own bookish habit, the *Jólabókaflóð*, or “Christmas book flood”. Books are the traditional gift, exchanged on Christmas Eve, and the evening is for reading them, often with chocolate. Publishers release most of their new titles in the weeks before, which is why the season sets the country’s publishing calendar.",
- "Why the evening before? One reason is how the day used to be counted: in the old church reckoning a day began at sunset, so the evening of the 24th already belonged to Christmas. Another is simple practicality. A late night feast and a midnight service build the anticipation in a way that a morning routine does not.",
- "However you spend it, there is something worth noticing: nearly every culture treats the night as a threshold, a hush before something. Tonight, ask each other which Christmas Eve ritual you would keep if you could only keep one."],
- "ask":"Which Christmas Eve ritual, from any country, would you like to borrow for next year?"},
- "pick":{"title":"The Muppet Christmas Carol","medium":"Film · 1992 · Brian Henson","hook":"Dickens’s ghost story, told by Kermit, Miss Piggy and Michael Caine playing it completely straight.","body":[
- "Michael Caine plays Ebenezer Scrooge with total sincerity while the Muppets fill in around him: Kermit as Bob Cratchit, Miss Piggy as Emily Cratchit, and Gonzo as Dickens himself, narrating with Rizzo the Rat.",
- "Much of the dialogue comes straight from the book, which is one reason it is so often named among the best adaptations. The songs, by Paul Williams, give the story a warmth the grim source sometimes keeps hidden.",
- "It was the first Muppet film made after Jim Henson’s death in 1990, directed by his son Brian, and it is dedicated to Jim and to Richard Hunt."],
- "start":"It runs about 85 minutes and is on most streaming services at Christmas time. Good for all ages.","together":"Pause at the Ghost of Christmas Yet to Come and ask: what would you want a ghost to show you about your own year?"},
- "q":{"q":"In which European country is it a tradition to give books on Christmas Eve and read them that night, known as the “Christmas book flood”?","o":["Iceland","Italy","Portugal","Greece"],"e":"The Jólabókaflóð is Icelandic: books are exchanged on Christmas Eve and read that night."}},
-
-{"name":"A partridge in a pear tree","emoji":"🍐","line":"Day 1 of the Twelve Days. Christmas does not end tonight; it only starts.",
- "topic":{"title":"The Twelve Days of Christmas: a song that began as a game","hook":"The twelve days begin on Christmas Day, not end on it. The song is older than most people think.","body":[
- "In the church calendar Christmas lasts twelve days, from 25 December to 5 January, with Epiphany on the 6th. The song counts those days. The first known printing is from England in 1780, in a children’s book called *Mirth without Mischief*, where it appears as a memory game: players recited the growing list of gifts, and anyone who made a mistake paid a small forfeit, such as a kiss or a sweet.",
- "The tune most of us sing is not the original. It comes from an arrangement made in 1909 by the English composer Frederic Austin, who also gave it the slowed-down flourish on “five gold rings”. Earlier versions had different melodies, and the words varied from place to place. Some versions even had “four colly birds”, an old word for blackbirds, which later turned into “calling birds”.",
- "You may have heard that the song was a secret code for persecuted Catholics, with each gift standing for a point of doctrine. It is a nice story, but there is no evidence for it from before the twentieth century, and historians treat it as a modern legend.",
- "What the song really shows is how much a list can delight. Tonight, try to remember all the gifts without looking, and see how far you get."],
- "ask":"How many of the twelve gifts can you each recall without help?"},
- "pick":{"title":"A Christmas Carol","medium":"Book · 1843 · Charles Dickens","hook":"A short novel that arguably did more than any other to shape the modern idea of Christmas.","body":[
- "Dickens wrote it in a few weeks in late 1843, and it was on sale before Christmas that year. It follows Ebenezer Scrooge through a night of visits from the ghost of his dead partner and three spirits.",
- "The book is only about 30,000 words, which makes it one of the most readable classics, and it works well read aloud. Dickens himself gave public readings of it for years.",
- "It popularised phrases such as “Bah! Humbug!” and “Merry Christmas” as a heartfelt greeting, and its emphasis on generosity helped fix the season’s tone."],
- "start":"Free in the public domain; many audiobook versions run about three hours.","together":"Read one stave aloud each evening of the twelve days, taking turns."},
- "q":{"q":"The melody most people sing for “The Twelve Days of Christmas” comes from an arrangement made in 1909 by which English composer?","o":["Frederic Austin","Edward Elgar","Gustav Holst","Ralph Vaughan Williams"],"e":"Frederic Austin’s 1909 arrangement gave the song its familiar tune and the long “five gold rings”."}},
-
-{"name":"Two turtle doves","emoji":"🕊️","line":"Day 2: the day after. A good day to rest, to walk, and to wonder why it has so many names.",
- "topic":{"title":"Boxing Day and St Stephen’s Day: the day after Christmas has two lives","hook":"One name comes from alms boxes, the other from a saint, and a wren is involved.","body":[
- "In Britain and many Commonwealth countries 26 December is Boxing Day. The most common explanation is that servants and tradespeople, who worked on Christmas Day, were given a box of gifts or money the day after, and that churches opened their alms boxes to help the poor. The exact origin is debated, but the “box” part is not.",
- "In Ireland the same day is St Stephen’s Day, named for the first Christian martyr, and it comes with an unusual custom. On *Lá an Dreoilín*, Wren Day, groups called wrenboys dress in straw costumes and go from house to house with music. The tradition once involved hunting a wren; today a fake bird is used.",
- "St Stephen’s feast also gives us the carol “Good King Wenceslas”, whose story begins “on the Feast of Stephen”. The words were written by John Mason Neale in 1853 about a real tenth-century duke of Bohemia, Václav.",
- "One day, many ways to spend it: sport, leftovers, long walks, or a nap. Whichever you choose, the day after the feast is a quiet pleasure of its own."],
- "ask":"Do you prefer the day before a celebration, the day itself, or the day after?"},
- "pick":{"title":"The Snowman","medium":"Animated short · 1982 · Dianne Jackson, from Raymond Briggs","hook":"Twenty-six minutes with no spoken words, and one of Britain’s most loved Christmas films.","body":[
- "A boy builds a snowman that comes to life at midnight, and the two fly over the winter landscape. It is based on Raymond Briggs’s 1978 picture book, which tells its story with no text.",
- "The film adds music by Howard Blake. “Walking in the Air”, sung in the film by a choirboy, became a hit in the UK.",
- "It has been shown on British television almost every Christmas since 1982 and has a gentle, bittersweet ending."],
- "start":"About 26 minutes; easy to find on streaming services or DVD.","together":"Afterwards, talk about what you would do with one night of flying."},
- "q":{"q":"In Ireland, what is 26 December called?","o":["St Stephen’s Day","Twelfth Night","Epiphany","Candlemas"],"e":"Ireland calls 26 December St Stephen’s Day, the same date known as Boxing Day in Britain."}},
-
-{"name":"Three French hens","emoji":"🐔","line":"Day 3: something sweet. Today’s topic is a cake that looks like firewood.",
- "topic":{"title":"The bûche de Noël: the Yule log you can eat","hook":"A cake shaped like a log, rolled and iced to look like bark. Its story begins with a real log.","body":[
- "The *bûche de Noël* is a rolled sponge cake filled with cream and covered in chocolate icing, decorated to look like a piece of firewood, often with a sugar mushroom or a sprig of holly. It is the traditional dessert of a French Christmas.",
- "It descends from the Yule log, a large log burned in the hearth over the twelve days of Christmas in many parts of Europe. People saved a piece of the charred wood to bring luck or protect the house through the year. Where the custom began is uncertain, though it was well established in Europe by the early modern period.",
- "The cake itself is newer. The most common account is that pastry chefs in nineteenth-century France turned the hearth log into a dessert, and by the late 1800s it was a staple of bakery windows. Cooks today use many flavours, from chestnut to coffee.",
- "A dessert that imitates a fire is a pleasingly odd idea: it keeps a tradition alive in a house that may no longer have a hearth."],
- "ask":"Which tradition in your family has outlived the thing it was originally for?"},
- "pick":{"title":"Love Actually","medium":"Film · 2003 · Richard Curtis","hook":"A web of intersecting love stories set in the five weeks before Christmas in London.","body":[
- "Writer-director Richard Curtis gathers a very large British cast, including Hugh Grant, Emma Thompson, Colin Firth, Bill Nighy and Liam Neeson, for a set of stories that gradually touch each other.",
- "It was a box-office success and has become a seasonal ritual for many, though critics have always been divided about it.",
- "Its opening and closing scenes, filmed in the arrivals hall at Heathrow, give it the idea that real life is full of small, unnoticed affection."],
- "start":"About two hours; check the age rating, as it contains adult scenes.","together":"Pick the story you find most moving and the one you find least convincing, and compare."},
- "q":{"q":"The French Christmas cake called the bûche de Noël is shaped like what?","o":["A log","A star","A wreath","A bell"],"e":"The bûche de Noël, or “Christmas log”, imitates the Yule log once burned in the hearth."}},
-
-{"name":"Four calling birds","emoji":"🐦","line":"Day 4: a card in the post. Today’s story is about a robin and a postman.",
- "topic":{"title":"The first Christmas card, and why the robin got on it","hook":"A civil servant in London had a lot of letters to answer, and invented a shortcut.","body":[
- "In 1843 Sir Henry Cole, a busy London civil servant who later helped found the Victoria and Albert Museum, commissioned the artist John Callcott Horsley to design a card. About a thousand copies were printed and sold for a shilling each. The central panel showed a family raising a glass, flanked by scenes of feeding and clothing the poor.",
- "The card caught on slowly and then quickly. Cheaper printing and the arrival of the penny post made sending greetings easy, and by the 1870s Christmas cards were a mass industry.",
- "Robins began to appear on them for a charming reason. Victorian postmen in Britain wore red tunics and were nicknamed “robins”, so a robin bringing the news became a visual joke that stuck. Today the robin is still the most familiar British Christmas bird.",
- "A printed card is a small thing, but it carries a very old idea: that someone thought of you at the right moment."],
- "ask":"Who is one person you have been meaning to write to, and what would you say?"},
- "pick":{"title":"The Lion, the Witch and the Wardrobe","medium":"Book · 1950 · C. S. Lewis","hook":"A land where it is “always winter and never Christmas”, until Father Christmas arrives.","body":[
- "Four children find a wardrobe that leads to the land of Narnia, where a White Witch has frozen the country in permanent winter. The book is the first published of the seven Chronicles of Narnia.",
- "Its Christmas scene, in which Father Christmas gives the children gifts, is one of the best known in children’s literature.",
- "Lewis was a scholar of medieval literature and a Christian writer, and the story can be read as a straightforward adventure or as an allegory."],
- "start":"About 200 pages; it reads well aloud over a week of evenings.","together":"Talk about which gift you would want from Father Christmas in Narnia: a tool, not a toy."},
- "q":{"q":"Who commissioned the first commercially produced Christmas card in 1843?","o":["Sir Henry Cole","Charles Dickens","Prince Albert","Rowland Hill"],"e":"Henry Cole commissioned the card from John Callcott Horsley in 1843."}},
-
-{"name":"Five gold rings","emoji":"💍","line":"Day 5: something to share. A funny film, a warm drink, a lazy afternoon.",
- "topic":{"title":"The ring: why we exchange them, and why on the fourth finger","hook":"Rings are among the oldest and most widely understood symbols of a promise.","body":[
- "People have exchanged rings as tokens of commitment for thousands of years. Ancient Egyptians are often credited with early examples, and Romans used iron rings in betrothal customs. Over time the practice spread across Europe and became part of Christian marriage ceremonies.",
- "The circle has an obvious appeal as a symbol: it has no beginning and no end. The question of which finger is more debated. Romans spoke of a vein running from the fourth finger of the left hand directly to the heart, the *vena amoris*. Modern anatomy shows no such vein, but the idea was repeated for centuries and the custom stuck in many places.",
- "Not everywhere follows it: in several countries, including Germany, Austria, Russia, and Poland, wedding rings are traditionally worn on the right hand.",
- "A ring is a very small object carrying a very large meaning. It is a good day to think of the objects that carry meaning in your own home."],
- "ask":"What small object at home would you save first, and what does it stand for?"},
- "pick":{"title":"Elf","medium":"Film · 2003 · Jon Favreau","hook":"Will Ferrell as a human raised among Santa’s elves, wandering through New York with total sincerity.","body":[
- "Buddy, who grew up at the North Pole, travels to New York to find his real father. His enthusiasm for syrup, candy and carols bumps against a very cynical city.",
- "The comedy depends on Ferrell playing it entirely straight, and on a supporting cast that includes James Caan, Zooey Deschanel and Bob Newhart.",
- "Many scenes were shot with real passers-by who had no idea a film was being made."],
- "start":"About an hour and a half; suitable for most ages.","together":"Pick a food you would put on spaghetti if nobody could stop you."},
- "q":{"q":"In Germany, Austria and Poland, on which hand are wedding rings traditionally worn?","o":["The right hand","The left hand","Either, on the thumb","On a necklace"],"e":"Wedding rings are traditionally worn on the right hand in Germany, Austria and Poland, among other places."}},
-
-{"name":"Six geese a-laying","emoji":"🥚","line":"Day 6: a winter story. Today’s film is about a very unlikely Christmas hero.",
- "topic":{"title":"Why do we have a tree indoors? The story of the Christmas tree","hook":"Bringing an evergreen into the house in winter is older than Christmas, and Germany did the most to spread it.","body":[
- "Many winter customs involve evergreens, which stay green when everything else is bare. The decorated Christmas tree as we know it is generally traced to the Germanic lands in the sixteenth and early seventeenth centuries, with early records of trees decorated with apples, nuts and paper roses in towns such as Strasbourg.",
- "It reached Britain in the early nineteenth century, partly through German-born royals. A widely published 1848 picture of Queen Victoria, Prince Albert and their children around a tree made it a fashion across Britain and America.",
- "Candles were the original lights, which was as dangerous as it sounds. Electric tree lights arrived in the early twentieth century, and glass baubles, a speciality of Lauscha in Germany, spread through the nineteenth.",
- "A tree in the middle of a room is a lovely, slightly odd idea. It turns a plain wintry corner into a place to gather."],
- "ask":"What is the oldest ornament you own, and where did it come from?"},
- "pick":{"title":"Die Hard","medium":"Film · 1988 · John McTiernan","hook":"An action classic that has been a fixture of Christmas debates ever since.","body":[
- "New York police officer John McClane, played by Bruce Willis, arrives in Los Angeles on Christmas Eve to see his estranged wife, just as terrorists take over her office building’s Christmas party.",
- "The film made Willis a star and Alan Rickman, in his film debut as Hans Gruber, an instantly famous villain.",
- "Whether or not it is a “Christmas film” is a perennial argument. It is set at Christmas and the story concerns a family reunion, so there is at least a case."],
- "start":"About two hours and ten minutes. It is violent and rated 15 or R, so not for all ages.","together":"Settle the argument: Christmas film or not? Each give one reason."},
- "q":{"q":"Which northern European country is usually credited with the earliest decorated Christmas trees in the sixteenth century?","o":["Germany","Norway","Spain","Ireland"],"e":"The earliest records of decorated trees come from Germanic towns such as Strasbourg, around the 1500s and early 1600s."}},
-
-{"name":"Seven swans a-swimming","emoji":"🦢","line":"Day 7: New Year’s Eve. Tonight the whole world counts down together.",
- "topic":{"title":"“Auld Lang Syne”: the song everyone sings and almost nobody knows","hook":"At midnight, hundreds of millions of people sing a song in Scots that most can only half remember.","body":[
- "“Auld Lang Syne” means roughly “old long since”, or “for the sake of old times”. The words are credited to the Scottish poet Robert Burns, who in the late 1780s sent his own version of an older song he had heard sung to the Scots Musical Museum, a collection of folk songs. It was published in 1796, after his death.",
- "Burns himself noted he had taken it down from an old man’s singing, so the song is a piece of folk memory rather than something he invented. The tune we know today became attached to the words later, and is one of several that have been used.",
- "Its link with New Year’s Eve is first of all Scottish, where it is sung at Hogmanay, but it spread through the Scottish diaspora and then with broadcasting. The bandleader Guy Lombardo’s New Year’s Eve broadcasts, which began around 1929, helped make it a fixture in North America.",
- "At midnight, with crossed hands, you sing about old friendships and a cup of kindness. It is a toast to the people who got you here."],
- "ask":"Who is one old friend you would like to raise a cup to tonight?"},
- "pick":{"title":"When Harry Met Sally…","medium":"Film · 1989 · Rob Reiner","hook":"Can men and women be just friends? A comedy about a decade of arguing and an unforgettable New Year’s Eve.","body":[
- "Billy Crystal and Meg Ryan play two people who meet repeatedly over twelve years and argue about whether friendship between a man and a woman is possible. Nora Ephron wrote the screenplay.",
- "The film is built around witty conversation and short interviews with elderly couples telling how they met.",
- "Its ending is set on New Year’s Eve, and it is often chosen as one of the best romantic comedies."],
- "start":"About an hour and 35 minutes; some adult humour.","together":"Argue the central question for two minutes each, then swap sides."},
- "q":{"q":"Which Scottish poet is credited with the words of “Auld Lang Syne” as we know them?","o":["Robert Burns","Walter Scott","Robert Louis Stevenson","William McGonagall"],"e":"Robert Burns sent a version to the Scots Musical Museum in the late 1780s; it was published in 1796."}},
-
-{"name":"Eight maids a-milking","emoji":"🥛","line":"Day 8: a fresh start. Today’s topic is about why the year begins today.",
- "topic":{"title":"Why does the year start on 1 January?","hook":"There is nothing astronomical about it. The date is a political and religious choice that took centuries to settle.","body":[
- "In ancient Rome the year originally began in March, and the later months still carry the clue: September, October, November and December were once the seventh, eighth, ninth and tenth months. In 153 BC the Roman consuls began to take office on 1 January, and in 45 BC Julius Caesar’s new Julian calendar fixed the year’s start there. January is named for Janus, the god of doorways and beginnings, who looks both ways.",
- "After the Roman Empire fell, medieval Europe did not agree. Different regions began the year on 25 December, 25 March or Easter. England used 25 March for centuries. Scotland moved to 1 January in 1600, and England and its colonies followed in 1752, when the calendar was also corrected by eleven days.",
- "So the date we celebrate is a human agreement, built from old Roman habit. That makes it a good moment to start something new: nobody is stopping you.",
- "Pick one small thing to begin today, and one thing to quietly stop."],
- "ask":"What is one small habit you want to begin this year, and one you want to leave behind?"},
- "pick":{"title":"The Vienna New Year’s Concert","medium":"Music · Vienna Philharmonic · since 1939","hook":"A broadcast of waltzes and polkas from the Musikverein in Vienna that millions watch on 1 January.","body":[
- "The Vienna Philharmonic plays a programme dominated by the Strauss family, with waltzes, polkas and marches, in the Golden Hall of the Musikverein. It is broadcast to dozens of countries.",
- "The first concert was held on 31 December 1939, and from 1941 it has taken place on 1 January. A different conductor leads each year.",
- "Traditions include the encore of “The Blue Danube” and the Radetzky March, with the audience clapping along."],
- "start":"Highlights and past concerts are easy to find online; the full concert runs about two hours.","together":"Waltz in the living room. It does not need to be good."},
- "q":{"q":"Which Roman ruler’s calendar reform of 45 BC fixed 1 January as the start of the year?","o":["Julius Caesar","Augustus","Nero","Constantine"],"e":"The Julian calendar, introduced by Julius Caesar in 45 BC, began the year on 1 January."}},
-
-{"name":"Nine ladies dancing","emoji":"💃","line":"Day 9: the ballet of the season. A story about a nutcracker and a very large mouse.",
- "topic":{"title":"The Nutcracker: the flop that became Christmas","hook":"It opened in St Petersburg in 1892 to a lukewarm reception. Now many ballet companies rely on it every December.","body":[
- "*The Nutcracker* premiered at the Mariinsky Theatre in St Petersburg in December 1892, with music by Pyotr Ilyich Tchaikovsky and choreography credited to Marius Petipa and Lev Ivanov. It is based on a story by E. T. A. Hoffmann, “The Nutcracker and the Mouse King”, through a French adaptation by Alexandre Dumas.",
- "The first reception was mixed. Critics disliked parts of the staging, though the music was admired, and Tchaikovsky’s suite of orchestral pieces from it was popular even before the ballet itself. The ballet became more regular in the West after the 1950s, particularly in the United States, where it is now a major source of income for many companies.",
- "The famous “Dance of the Sugar Plum Fairy” uses the celesta, a keyboard instrument that sounds like bells, which Tchaikovsky had discovered in Paris and wanted to bring to Russia.",
- "Tonight, listen to a few minutes of the score and see if you recognise it. You almost certainly do."],
- "ask":"Which piece of music instantly takes you back to a particular holiday?"},
- "pick":{"title":"Billy Elliot","medium":"Film · 2000 · Stephen Daldry","hook":"A boy in a mining town in the north-east of England discovers he wants to be a ballet dancer.","body":[
- "Set during the 1984–85 miners’ strike in County Durham, the film follows eleven-year-old Billy, who swaps boxing lessons for ballet and then has to convince his family.",
- "The cast includes Jamie Bell in his first film role and Julie Walters as his dance teacher. Elton John later wrote the music for a stage musical version.",
- "It is both a funny family story and a portrait of a community under strain."],
- "start":"About an hour and 50 minutes; some strong language.","together":"Talk about a dream someone in your family was once told to give up, or almost was."},
- "q":{"q":"Which composer wrote the music for the ballet The Nutcracker, first performed in 1892?","o":["Pyotr Ilyich Tchaikovsky","Sergei Prokofiev","Igor Stravinsky","Modest Mussorgsky"],"e":"Tchaikovsky composed the score, and the ballet premiered in St Petersburg in December 1892."}},
-
-{"name":"Ten lords a-leaping","emoji":"🏔️","line":"Day 10: leap. Today’s story is about people who jump off a hill on purpose.",
- "topic":{"title":"The Four Hills Tournament: ski jumping’s New Year tradition","hook":"Every year around New Year, the best ski jumpers in the world compete over four Alpine hills.","body":[
- "The Four Hills Tournament, or *Vierschanzentournee*, takes place in Germany and Austria between late December and early January. The venues are Oberstdorf, Garmisch-Partenkirchen, Innsbruck and Bischofshofen. The first edition was held in the 1952–53 season.",
- "Competitors are scored on their jump length and their style, and a winner is decided on the total across all four events. Winning every one of the four is extremely rare and is called a “grand slam”, a feat achieved by only a handful of jumpers.",
- "The event is very popular in German-speaking countries, where New Year’s ski jumping is a family television tradition much as football is elsewhere.",
- "Leaping is the right spirit for the first days of a year. The trick, as every jumper says, is committing to it."],
- "ask":"What is something you have been hesitating to try that you would simply have to leap into?"},
- "pick":{"title":"Cool Runnings","medium":"Film · 1993 · Jon Turteltaub","hook":"A Jamaican bobsled team heads to the Winter Olympics, loosely based on a true story.","body":[
- "Four Jamaican athletes, some of them sprinters, try to qualify for the 1988 Calgary Winter Olympics in bobsled. John Candy plays their reluctant coach.",
- "The film is a comedy with real heart. It takes liberties with the facts, but the Jamaican team did compete in Calgary in 1988.",
- "It is warm, funny and suitable for families, and has the great line about being a winner."],
- "start":"About an hour and 40 minutes; family friendly.","together":"Each pick a sport you would be terrible at but would try anyway."},
- "q":{"q":"In which two countries is the Four Hills Tournament in ski jumping held?","o":["Germany and Austria","Norway and Sweden","Finland and Russia","Switzerland and Italy"],"e":"The four venues are Oberstdorf and Garmisch-Partenkirchen in Germany, and Innsbruck and Bischofshofen in Austria."}},
-
-{"name":"Eleven pipers piping","emoji":"🪈","line":"Day 11: a tune that led a town astray. Today’s story is half history, half legend.",
- "topic":{"title":"The Pied Piper of Hamelin: the legend with a date","hook":"A town in Lower Saxony still remembers the day, 26 June 1284, when its children were said to vanish.","body":[
- "The story is that the German town of Hamelin was overrun with rats, and a stranger in colourful clothes offered to remove them for a fee. He played his pipe and led the rats into the river. When the town refused to pay, he played again and led away the children, who were never seen again.",
- "Unusually for a legend, the earliest records give a date. Town documents refer to the event as occurring in 1284, and a lost stained-glass window from around 1300 is thought to have depicted it. The number of children, 130, is given in later sources.",
- "Historians have proposed many theories: a disease, a children’s crusade, or young people leaving the town to settle new lands in the east. None is certain, and no single explanation is accepted.",
- "The poem by Robert Browning, published in 1842, made the story famous in English. It leaves us with the moral that promises should be kept."],
- "ask":"Which old story do you think hides a real event?"},
- "pick":{"title":"Sing Street","medium":"Film · 2016 · John Carney","hook":"A teenager in 1980s Dublin starts a band to impress a girl, and ends up finding his voice.","body":[
- "Conor, played by Ferdia Walsh-Peelo, transfers to a rough Dublin school and forms a band with classmates. The songs borrow from the pop and new wave of the time, including Duran Duran and The Cure.",
- "It was written and directed by John Carney, who also made *Once*, and the original songs are good enough to listen to on their own.",
- "It is an upbeat film about making things with friends, with a sharp sense of the 1980s."],
- "start":"About an hour and 45 minutes; some strong language.","together":"Make up the first line of a band’s song about your week, and the band’s name."},
- "q":{"q":"In which year do the earliest records place the Pied Piper’s legendary event in Hamelin?","o":["1284","1066","1348","1492"],"e":"Town records date the children’s disappearance to 26 June 1284."}},
-
-{"name":"Twelve drummers drumming","emoji":"🥁","line":"Day 12: Twelfth Night. The last evening of the season, and the one with the most customs.",
- "topic":{"title":"Twelfth Night: the end of Christmas and a play with its name","hook":"The evening of 5 January was once the biggest party of the winter, with a cake, a bean and a mock king.","body":[
- "Twelfth Night, the eve of Epiphany on 6 January, was in medieval and Tudor England a night of revelry and role reversal, with a “Lord of Misrule” leading the fun. A cake containing a bean was baked, and whoever found it became king or queen of the party.",
- "A cousin of this custom survives across Europe in the *galette des rois* in France and the *rosca de reyes* in Mexico and Spain, eaten on 6 January with a small figure hidden inside. Whoever finds it wears the paper crown.",
- "Shakespeare’s comedy *Twelfth Night*, probably written around 1601, may have been first staged for the end of the Christmas season. It is full of mistaken identity, disguise and a world turned upside down, which suits the theme.",
- "Tradition says that the decorations should come down by Twelfth Night. Tonight, you could take them down together, one ornament at a time, and remember where each came from."],
- "ask":"What was the best moment of the last twelve days?"},
- "pick":{"title":"Whiplash","medium":"Film · 2014 · Damien Chazelle","hook":"A young jazz drummer and a ferocious teacher: the most intense film ever made about practice.","body":[
- "Miles Teller plays Andrew, a student drummer at a New York music conservatory, and J. K. Simmons plays Fletcher, the bandleader who drives him to the edge. Simmons won an Oscar for the role.",
- "Chazelle made the film from his own experience in a competitive high-school jazz band. It runs just over 100 minutes and ends with a drumming sequence of almost unbearable tension.",
- "The film asks a hard question, which is where the line sits between pushing someone and breaking them."],
- "start":"About an hour and 45 minutes; strong language and intense scenes.","together":"Debate the ending: was it triumph or tragedy, or both?"},
- "q":{"q":"On what date does Epiphany fall, the day after Twelfth Night?","o":["6 January","1 January","25 December","2 February"],"e":"Epiphany is on 6 January, and Twelfth Night is the evening before it."}}
-]
+    "xmas":  [
+                 {
+                     "name":  "Christmas Eve",
+                     "emoji":  "⭐",
+                     "line":  "The night before. Light a candle, put the kettle on, and learn one thing together.",
+                     "topic":  {
+                                   "title":  "Christmas Eve around the world: the night that gets its own traditions",
+                                   "hook":  "In much of the world Christmas Eve, not Christmas Day, is when the celebration really happens.",
+                                   "body":  [
+                                                "In Spain and Latin America the big meal is *Nochebuena*, the “good night”, eaten late and often followed by Midnight Mass. In Germany and much of central and northern Europe, gifts are opened on *Heiligabend*, Holy Evening, and in Sweden the family sits down together at three in the afternoon to watch the same Donald Duck cartoon special, a ritual broadcast every year since 1959.",
+                                                "Iceland has its own bookish habit, the *Jólabókaflóð*, or “Christmas book flood”. Books are the traditional gift, exchanged on Christmas Eve, and the evening is for reading them, often with chocolate. Publishers release most of their new titles in the weeks before, which is why the season sets the country’s publishing calendar.",
+                                                "Why the evening before? One reason is how the day used to be counted: in the old church reckoning a day began at sunset, so the evening of the 24th already belonged to Christmas. Another is simple practicality. A late night feast and a midnight service build the anticipation in a way that a morning routine does not.",
+                                                "However you spend it, there is something worth noticing: nearly every culture treats the night as a threshold, a hush before something. Tonight, ask each other which Christmas Eve ritual you would keep if you could only keep one."
+                                            ],
+                                   "ask":  "Which Christmas Eve ritual, from any country, would you like to borrow for next year?"
+                               },
+                     "pick":  {
+                                  "title":  "The Muppet Christmas Carol",
+                                  "medium":  "Film · 1992 · Brian Henson",
+                                  "hook":  "Dickens’s ghost story, told by Kermit, Miss Piggy and Michael Caine playing it completely straight.",
+                                  "body":  [
+                                               "Michael Caine plays Ebenezer Scrooge with total sincerity while the Muppets fill in around him: Kermit as Bob Cratchit, Miss Piggy as Emily Cratchit, and Gonzo as Dickens himself, narrating with Rizzo the Rat.",
+                                               "Much of the dialogue comes straight from the book, which is one reason it is so often named among the best adaptations. The songs, by Paul Williams, give the story a warmth the grim source sometimes keeps hidden.",
+                                               "It was the first Muppet film made after Jim Henson’s death in 1990, directed by his son Brian, and it is dedicated to Jim and to Richard Hunt."
+                                           ],
+                                  "start":  "It runs about 85 minutes and is on most streaming services at Christmas time. Good for all ages.",
+                                  "together":  "Pause at the Ghost of Christmas Yet to Come and ask: what would you want a ghost to show you about your own year?"
+                              },
+                     "q":  {
+                               "q":  "In which European country is it a tradition to give books on Christmas Eve and read them that night, known as the “Christmas book flood”?",
+                               "o":  [
+                                         "Iceland",
+                                         "Italy",
+                                         "Portugal",
+                                         "Greece"
+                                     ],
+                               "e":  "The Jólabókaflóð is Icelandic: books are exchanged on Christmas Eve and read that night."
+                           }
+                 },
+                 {
+                     "name":  "A partridge in a pear tree",
+                     "emoji":  "🍐",
+                     "line":  "Day 1 of the Twelve Days. Christmas does not end tonight; it only starts.",
+                     "topic":  {
+                                   "title":  "The Twelve Days of Christmas: a song that began as a game",
+                                   "hook":  "The twelve days begin on Christmas Day, not end on it. The song is older than most people think.",
+                                   "body":  [
+                                                "In the church calendar Christmas lasts twelve days, from 25 December to 5 January, with Epiphany on the 6th. The song counts those days. The first known printing is from England in 1780, in a children’s book called *Mirth without Mischief*, where it appears as a memory game: players recited the growing list of gifts, and anyone who made a mistake paid a small forfeit, such as a kiss or a sweet.",
+                                                "The tune most of us sing is not the original. It comes from an arrangement made in 1909 by the English composer Frederic Austin, who also gave it the slowed-down flourish on “five gold rings”. Earlier versions had different melodies, and the words varied from place to place. Some versions even had “four colly birds”, an old word for blackbirds, which later turned into “calling birds”.",
+                                                "You may have heard that the song was a secret code for persecuted Catholics, with each gift standing for a point of doctrine. It is a nice story, but there is no evidence for it from before the twentieth century, and historians treat it as a modern legend.",
+                                                "What the song really shows is how much a list can delight. Tonight, try to remember all the gifts without looking, and see how far you get."
+                                            ],
+                                   "ask":  "How many of the twelve gifts can you each recall without help?"
+                               },
+                     "pick":  {
+                                  "title":  "A Christmas Carol",
+                                  "medium":  "Book · 1843 · Charles Dickens",
+                                  "hook":  "A short novel that arguably did more than any other to shape the modern idea of Christmas.",
+                                  "body":  [
+                                               "Dickens wrote it in a few weeks in late 1843, and it was on sale before Christmas that year. It follows Ebenezer Scrooge through a night of visits from the ghost of his dead partner and three spirits.",
+                                               "The book is only about 30,000 words, which makes it one of the most readable classics, and it works well read aloud. Dickens himself gave public readings of it for years.",
+                                               "It popularised phrases such as “Bah! Humbug!” and “Merry Christmas” as a heartfelt greeting, and its emphasis on generosity helped fix the season’s tone."
+                                           ],
+                                  "start":  "Free in the public domain; many audiobook versions run about three hours.",
+                                  "together":  "Read one stave aloud each evening of the twelve days, taking turns."
+                              },
+                     "q":  {
+                               "q":  "The melody most people sing for “The Twelve Days of Christmas” comes from an arrangement made in 1909 by which English composer?",
+                               "o":  [
+                                         "Frederic Austin",
+                                         "Edward Elgar",
+                                         "Gustav Holst",
+                                         "Ralph Vaughan Williams"
+                                     ],
+                               "e":  "Frederic Austin’s 1909 arrangement gave the song its familiar tune and the long “five gold rings”."
+                           }
+                 },
+                 {
+                     "name":  "Two turtle doves",
+                     "emoji":  "🕊️",
+                     "line":  "Day 2: the day after. A good day to rest, to walk, and to wonder why it has so many names.",
+                     "topic":  {
+                                   "title":  "Boxing Day and St Stephen’s Day: the day after Christmas has two lives",
+                                   "hook":  "One name comes from alms boxes, the other from a saint, and a wren is involved.",
+                                   "body":  [
+                                                "In Britain and many Commonwealth countries 26 December is Boxing Day. The most common explanation is that servants and tradespeople, who worked on Christmas Day, were given a box of gifts or money the day after, and that churches opened their alms boxes to help the poor. The exact origin is debated, but the “box” part is not.",
+                                                "In Ireland the same day is St Stephen’s Day, named for the first Christian martyr, and it comes with an unusual custom. On *Lá an Dreoilín*, Wren Day, groups called wrenboys dress in straw costumes and go from house to house with music. The tradition once involved hunting a wren; today a fake bird is used.",
+                                                "St Stephen’s feast also gives us the carol “Good King Wenceslas”, whose story begins “on the Feast of Stephen”. The words were written by John Mason Neale in 1853 about a real tenth-century duke of Bohemia, Václav.",
+                                                "One day, many ways to spend it: sport, leftovers, long walks, or a nap. Whichever you choose, the day after the feast is a quiet pleasure of its own."
+                                            ],
+                                   "ask":  "Do you prefer the day before a celebration, the day itself, or the day after?"
+                               },
+                     "pick":  {
+                                  "title":  "The Snowman",
+                                  "medium":  "Animated short · 1982 · Dianne Jackson, from Raymond Briggs",
+                                  "hook":  "Twenty-six minutes with no spoken words, and one of Britain’s most loved Christmas films.",
+                                  "body":  [
+                                               "A boy builds a snowman that comes to life at midnight, and the two fly over the winter landscape. It is based on Raymond Briggs’s 1978 picture book, which tells its story with no text.",
+                                               "The film adds music by Howard Blake. “Walking in the Air”, sung in the film by a choirboy, became a hit in the UK.",
+                                               "It has been shown on British television almost every Christmas since 1982 and has a gentle, bittersweet ending."
+                                           ],
+                                  "start":  "About 26 minutes; easy to find on streaming services or DVD.",
+                                  "together":  "Afterwards, talk about what you would do with one night of flying."
+                              },
+                     "q":  {
+                               "q":  "In Ireland, what is 26 December called?",
+                               "o":  [
+                                         "St Stephen’s Day",
+                                         "Twelfth Night",
+                                         "Epiphany",
+                                         "Candlemas"
+                                     ],
+                               "e":  "Ireland calls 26 December St Stephen’s Day, the same date known as Boxing Day in Britain."
+                           }
+                 },
+                 {
+                     "name":  "Three French hens",
+                     "emoji":  "🐔",
+                     "line":  "Day 3: something sweet. Today’s topic is a cake that looks like firewood.",
+                     "topic":  {
+                                   "title":  "The bûche de Noël: the Yule log you can eat",
+                                   "hook":  "A cake shaped like a log, rolled and iced to look like bark. Its story begins with a real log.",
+                                   "body":  [
+                                                "The *bûche de Noël* is a rolled sponge cake filled with cream and covered in chocolate icing, decorated to look like a piece of firewood, often with a sugar mushroom or a sprig of holly. It is the traditional dessert of a French Christmas.",
+                                                "It descends from the Yule log, a large log burned in the hearth over the twelve days of Christmas in many parts of Europe. People saved a piece of the charred wood to bring luck or protect the house through the year. Where the custom began is uncertain, though it was well established in Europe by the early modern period.",
+                                                "The cake itself is newer. The most common account is that pastry chefs in nineteenth-century France turned the hearth log into a dessert, and by the late 1800s it was a staple of bakery windows. Cooks today use many flavours, from chestnut to coffee.",
+                                                "A dessert that imitates a fire is a pleasingly odd idea: it keeps a tradition alive in a house that may no longer have a hearth."
+                                            ],
+                                   "ask":  "Which tradition in your family has outlived the thing it was originally for?"
+                               },
+                     "pick":  {
+                                  "title":  "Love Actually",
+                                  "medium":  "Film · 2003 · Richard Curtis",
+                                  "hook":  "A web of intersecting love stories set in the five weeks before Christmas in London.",
+                                  "body":  [
+                                               "Writer-director Richard Curtis gathers a very large British cast, including Hugh Grant, Emma Thompson, Colin Firth, Bill Nighy and Liam Neeson, for a set of stories that gradually touch each other.",
+                                               "It was a box-office success and has become a seasonal ritual for many, though critics have always been divided about it.",
+                                               "Its opening and closing scenes, filmed in the arrivals hall at Heathrow, give it the idea that real life is full of small, unnoticed affection."
+                                           ],
+                                  "start":  "About two hours; check the age rating, as it contains adult scenes.",
+                                  "together":  "Pick the story you find most moving and the one you find least convincing, and compare."
+                              },
+                     "q":  {
+                               "q":  "The French Christmas cake called the bûche de Noël is shaped like what?",
+                               "o":  [
+                                         "A log",
+                                         "A star",
+                                         "A wreath",
+                                         "A bell"
+                                     ],
+                               "e":  "The bûche de Noël, or “Christmas log”, imitates the Yule log once burned in the hearth."
+                           }
+                 },
+                 {
+                     "name":  "Four calling birds",
+                     "emoji":  "🐦",
+                     "line":  "Day 4: a card in the post. Today’s story is about a robin and a postman.",
+                     "topic":  {
+                                   "title":  "The first Christmas card, and why the robin got on it",
+                                   "hook":  "A civil servant in London had a lot of letters to answer, and invented a shortcut.",
+                                   "body":  [
+                                                "In 1843 Sir Henry Cole, a busy London civil servant who later helped found the Victoria and Albert Museum, commissioned the artist John Callcott Horsley to design a card. About a thousand copies were printed and sold for a shilling each. The central panel showed a family raising a glass, flanked by scenes of feeding and clothing the poor.",
+                                                "The card caught on slowly and then quickly. Cheaper printing and the arrival of the penny post made sending greetings easy, and by the 1870s Christmas cards were a mass industry.",
+                                                "Robins began to appear on them for a charming reason. Victorian postmen in Britain wore red tunics and were nicknamed “robins”, so a robin bringing the news became a visual joke that stuck. Today the robin is still the most familiar British Christmas bird.",
+                                                "A printed card is a small thing, but it carries a very old idea: that someone thought of you at the right moment."
+                                            ],
+                                   "ask":  "Who is one person you have been meaning to write to, and what would you say?"
+                               },
+                     "pick":  {
+                                  "title":  "The Lion, the Witch and the Wardrobe",
+                                  "medium":  "Book · 1950 · C. S. Lewis",
+                                  "hook":  "A land where it is “always winter and never Christmas”, until Father Christmas arrives.",
+                                  "body":  [
+                                               "Four children find a wardrobe that leads to the land of Narnia, where a White Witch has frozen the country in permanent winter. The book is the first published of the seven Chronicles of Narnia.",
+                                               "Its Christmas scene, in which Father Christmas gives the children gifts, is one of the best known in children’s literature.",
+                                               "Lewis was a scholar of medieval literature and a Christian writer, and the story can be read as a straightforward adventure or as an allegory."
+                                           ],
+                                  "start":  "About 200 pages; it reads well aloud over a week of evenings.",
+                                  "together":  "Talk about which gift you would want from Father Christmas in Narnia: a tool, not a toy."
+                              },
+                     "q":  {
+                               "q":  "Who commissioned the first commercially produced Christmas card in 1843?",
+                               "o":  [
+                                         "Sir Henry Cole",
+                                         "Charles Dickens",
+                                         "Prince Albert",
+                                         "Rowland Hill"
+                                     ],
+                               "e":  "Henry Cole commissioned the card from John Callcott Horsley in 1843."
+                           }
+                 },
+                 {
+                     "name":  "Five gold rings",
+                     "emoji":  "💍",
+                     "line":  "Day 5: something to share. A funny film, a warm drink, a lazy afternoon.",
+                     "topic":  {
+                                   "title":  "The ring: why we exchange them, and why on the fourth finger",
+                                   "hook":  "Rings are among the oldest and most widely understood symbols of a promise.",
+                                   "body":  [
+                                                "People have exchanged rings as tokens of commitment for thousands of years. Ancient Egyptians are often credited with early examples, and Romans used iron rings in betrothal customs. Over time the practice spread across Europe and became part of Christian marriage ceremonies.",
+                                                "The circle has an obvious appeal as a symbol: it has no beginning and no end. The question of which finger is more debated. Romans spoke of a vein running from the fourth finger of the left hand directly to the heart, the *vena amoris*. Modern anatomy shows no such vein, but the idea was repeated for centuries and the custom stuck in many places.",
+                                                "Not everywhere follows it: in several countries, including Germany, Austria, Russia, and Poland, wedding rings are traditionally worn on the right hand.",
+                                                "A ring is a very small object carrying a very large meaning. It is a good day to think of the objects that carry meaning in your own home."
+                                            ],
+                                   "ask":  "What small object at home would you save first, and what does it stand for?"
+                               },
+                     "pick":  {
+                                  "title":  "Elf",
+                                  "medium":  "Film · 2003 · Jon Favreau",
+                                  "hook":  "Will Ferrell as a human raised among Santa’s elves, wandering through New York with total sincerity.",
+                                  "body":  [
+                                               "Buddy, who grew up at the North Pole, travels to New York to find his real father. His enthusiasm for syrup, candy and carols bumps against a very cynical city.",
+                                               "The comedy depends on Ferrell playing it entirely straight, and on a supporting cast that includes James Caan, Zooey Deschanel and Bob Newhart.",
+                                               "Many scenes were shot with real passers-by who had no idea a film was being made."
+                                           ],
+                                  "start":  "About an hour and a half; suitable for most ages.",
+                                  "together":  "Pick a food you would put on spaghetti if nobody could stop you."
+                              },
+                     "q":  {
+                               "q":  "In Germany, Austria and Poland, on which hand are wedding rings traditionally worn?",
+                               "o":  [
+                                         "The right hand",
+                                         "The left hand",
+                                         "Either, on the thumb",
+                                         "On a necklace"
+                                     ],
+                               "e":  "Wedding rings are traditionally worn on the right hand in Germany, Austria and Poland, among other places."
+                           }
+                 },
+                 {
+                     "name":  "Six geese a-laying",
+                     "emoji":  "🥚",
+                     "line":  "Day 6: a winter story. Today’s film is about a very unlikely Christmas hero.",
+                     "topic":  {
+                                   "title":  "Why do we have a tree indoors? The story of the Christmas tree",
+                                   "hook":  "Bringing an evergreen into the house in winter is older than Christmas, and Germany did the most to spread it.",
+                                   "body":  [
+                                                "Many winter customs involve evergreens, which stay green when everything else is bare. The decorated Christmas tree as we know it is generally traced to the Germanic lands in the sixteenth and early seventeenth centuries, with early records of trees decorated with apples, nuts and paper roses in towns such as Strasbourg.",
+                                                "It reached Britain in the early nineteenth century, partly through German-born royals. A widely published 1848 picture of Queen Victoria, Prince Albert and their children around a tree made it a fashion across Britain and America.",
+                                                "Candles were the original lights, which was as dangerous as it sounds. Electric tree lights arrived in the early twentieth century, and glass baubles, a speciality of Lauscha in Germany, spread through the nineteenth.",
+                                                "A tree in the middle of a room is a lovely, slightly odd idea. It turns a plain wintry corner into a place to gather."
+                                            ],
+                                   "ask":  "What is the oldest ornament you own, and where did it come from?"
+                               },
+                     "pick":  {
+                                  "title":  "Die Hard",
+                                  "medium":  "Film · 1988 · John McTiernan",
+                                  "hook":  "An action classic that has been a fixture of Christmas debates ever since.",
+                                  "body":  [
+                                               "New York police officer John McClane, played by Bruce Willis, arrives in Los Angeles on Christmas Eve to see his estranged wife, just as terrorists take over her office building’s Christmas party.",
+                                               "The film made Willis a star and Alan Rickman, in his film debut as Hans Gruber, an instantly famous villain.",
+                                               "Whether or not it is a “Christmas film” is a perennial argument. It is set at Christmas and the story concerns a family reunion, so there is at least a case."
+                                           ],
+                                  "start":  "About two hours and ten minutes. It is violent and rated 15 or R, so not for all ages.",
+                                  "together":  "Settle the argument: Christmas film or not? Each give one reason."
+                              },
+                     "q":  {
+                               "q":  "Which northern European country is usually credited with the earliest decorated Christmas trees in the sixteenth century?",
+                               "o":  [
+                                         "Germany",
+                                         "Norway",
+                                         "Spain",
+                                         "Ireland"
+                                     ],
+                               "e":  "The earliest records of decorated trees come from Germanic towns such as Strasbourg, around the 1500s and early 1600s."
+                           }
+                 },
+                 {
+                     "name":  "Seven swans a-swimming",
+                     "emoji":  "🦢",
+                     "line":  "Day 7: New Year’s Eve. Tonight the whole world counts down together.",
+                     "topic":  {
+                                   "title":  "“Auld Lang Syne”: the song everyone sings and almost nobody knows",
+                                   "hook":  "At midnight, hundreds of millions of people sing a song in Scots that most can only half remember.",
+                                   "body":  [
+                                                "“Auld Lang Syne” means roughly “old long since”, or “for the sake of old times”. The words are credited to the Scottish poet Robert Burns, who in the late 1780s sent his own version of an older song he had heard sung to the Scots Musical Museum, a collection of folk songs. It was published in 1796, after his death.",
+                                                "Burns himself noted he had taken it down from an old man’s singing, so the song is a piece of folk memory rather than something he invented. The tune we know today became attached to the words later, and is one of several that have been used.",
+                                                "Its link with New Year’s Eve is first of all Scottish, where it is sung at Hogmanay, but it spread through the Scottish diaspora and then with broadcasting. The bandleader Guy Lombardo’s New Year’s Eve broadcasts, which began around 1929, helped make it a fixture in North America.",
+                                                "At midnight, with crossed hands, you sing about old friendships and a cup of kindness. It is a toast to the people who got you here."
+                                            ],
+                                   "ask":  "Who is one old friend you would like to raise a cup to tonight?"
+                               },
+                     "pick":  {
+                                  "title":  "When Harry Met Sally…",
+                                  "medium":  "Film · 1989 · Rob Reiner",
+                                  "hook":  "Can men and women be just friends? A comedy about a decade of arguing and an unforgettable New Year’s Eve.",
+                                  "body":  [
+                                               "Billy Crystal and Meg Ryan play two people who meet repeatedly over twelve years and argue about whether friendship between a man and a woman is possible. Nora Ephron wrote the screenplay.",
+                                               "The film is built around witty conversation and short interviews with elderly couples telling how they met.",
+                                               "Its ending is set on New Year’s Eve, and it is often chosen as one of the best romantic comedies."
+                                           ],
+                                  "start":  "About an hour and 35 minutes; some adult humour.",
+                                  "together":  "Argue the central question for two minutes each, then swap sides."
+                              },
+                     "q":  {
+                               "q":  "Which Scottish poet is credited with the words of “Auld Lang Syne” as we know them?",
+                               "o":  [
+                                         "Robert Burns",
+                                         "Walter Scott",
+                                         "Robert Louis Stevenson",
+                                         "William McGonagall"
+                                     ],
+                               "e":  "Robert Burns sent a version to the Scots Musical Museum in the late 1780s; it was published in 1796."
+                           }
+                 },
+                 {
+                     "name":  "Eight maids a-milking",
+                     "emoji":  "🥛",
+                     "line":  "Day 8: a fresh start. Today’s topic is about why the year begins today.",
+                     "topic":  {
+                                   "title":  "Why does the year start on 1 January?",
+                                   "hook":  "There is nothing astronomical about it. The date is a political and religious choice that took centuries to settle.",
+                                   "body":  [
+                                                "In ancient Rome the year originally began in March, and the later months still carry the clue: September, October, November and December were once the seventh, eighth, ninth and tenth months. In 153 BC the Roman consuls began to take office on 1 January, and in 45 BC Julius Caesar’s new Julian calendar fixed the year’s start there. January is named for Janus, the god of doorways and beginnings, who looks both ways.",
+                                                "After the Roman Empire fell, medieval Europe did not agree. Different regions began the year on 25 December, 25 March or Easter. England used 25 March for centuries. Scotland moved to 1 January in 1600, and England and its colonies followed in 1752, when the calendar was also corrected by eleven days.",
+                                                "So the date we celebrate is a human agreement, built from old Roman habit. That makes it a good moment to start something new: nobody is stopping you.",
+                                                "Pick one small thing to begin today, and one thing to quietly stop."
+                                            ],
+                                   "ask":  "What is one small habit you want to begin this year, and one you want to leave behind?"
+                               },
+                     "pick":  {
+                                  "title":  "The Vienna New Year’s Concert",
+                                  "medium":  "Music · Vienna Philharmonic · since 1939",
+                                  "hook":  "A broadcast of waltzes and polkas from the Musikverein in Vienna that millions watch on 1 January.",
+                                  "body":  [
+                                               "The Vienna Philharmonic plays a programme dominated by the Strauss family, with waltzes, polkas and marches, in the Golden Hall of the Musikverein. It is broadcast to dozens of countries.",
+                                               "The first concert was held on 31 December 1939, and from 1941 it has taken place on 1 January. A different conductor leads each year.",
+                                               "Traditions include the encore of “The Blue Danube” and the Radetzky March, with the audience clapping along."
+                                           ],
+                                  "start":  "Highlights and past concerts are easy to find online; the full concert runs about two hours.",
+                                  "together":  "Waltz in the living room. It does not need to be good."
+                              },
+                     "q":  {
+                               "q":  "Which Roman ruler’s calendar reform of 45 BC fixed 1 January as the start of the year?",
+                               "o":  [
+                                         "Julius Caesar",
+                                         "Augustus",
+                                         "Nero",
+                                         "Constantine"
+                                     ],
+                               "e":  "The Julian calendar, introduced by Julius Caesar in 45 BC, began the year on 1 January."
+                           }
+                 },
+                 {
+                     "name":  "Nine ladies dancing",
+                     "emoji":  "💃",
+                     "line":  "Day 9: the ballet of the season. A story about a nutcracker and a very large mouse.",
+                     "topic":  {
+                                   "title":  "The Nutcracker: the flop that became Christmas",
+                                   "hook":  "It opened in St Petersburg in 1892 to a lukewarm reception. Now many ballet companies rely on it every December.",
+                                   "body":  [
+                                                "*The Nutcracker* premiered at the Mariinsky Theatre in St Petersburg in December 1892, with music by Pyotr Ilyich Tchaikovsky and choreography credited to Marius Petipa and Lev Ivanov. It is based on a story by E. T. A. Hoffmann, “The Nutcracker and the Mouse King”, through a French adaptation by Alexandre Dumas.",
+                                                "The first reception was mixed. Critics disliked parts of the staging, though the music was admired, and Tchaikovsky’s suite of orchestral pieces from it was popular even before the ballet itself. The ballet became more regular in the West after the 1950s, particularly in the United States, where it is now a major source of income for many companies.",
+                                                "The famous “Dance of the Sugar Plum Fairy” uses the celesta, a keyboard instrument that sounds like bells, which Tchaikovsky had discovered in Paris and wanted to bring to Russia.",
+                                                "Tonight, listen to a few minutes of the score and see if you recognise it. You almost certainly do."
+                                            ],
+                                   "ask":  "Which piece of music instantly takes you back to a particular holiday?"
+                               },
+                     "pick":  {
+                                  "title":  "Billy Elliot",
+                                  "medium":  "Film · 2000 · Stephen Daldry",
+                                  "hook":  "A boy in a mining town in the north-east of England discovers he wants to be a ballet dancer.",
+                                  "body":  [
+                                               "Set during the 1984–85 miners’ strike in County Durham, the film follows eleven-year-old Billy, who swaps boxing lessons for ballet and then has to convince his family.",
+                                               "The cast includes Jamie Bell in his first film role and Julie Walters as his dance teacher. Elton John later wrote the music for a stage musical version.",
+                                               "It is both a funny family story and a portrait of a community under strain."
+                                           ],
+                                  "start":  "About an hour and 50 minutes; some strong language.",
+                                  "together":  "Talk about a dream someone in your family was once told to give up, or almost was."
+                              },
+                     "q":  {
+                               "q":  "Which composer wrote the music for the ballet The Nutcracker, first performed in 1892?",
+                               "o":  [
+                                         "Pyotr Ilyich Tchaikovsky",
+                                         "Sergei Prokofiev",
+                                         "Igor Stravinsky",
+                                         "Modest Mussorgsky"
+                                     ],
+                               "e":  "Tchaikovsky composed the score, and the ballet premiered in St Petersburg in December 1892."
+                           }
+                 },
+                 {
+                     "name":  "Ten lords a-leaping",
+                     "emoji":  "🏔️",
+                     "line":  "Day 10: leap. Today’s story is about people who jump off a hill on purpose.",
+                     "topic":  {
+                                   "title":  "The Four Hills Tournament: ski jumping’s New Year tradition",
+                                   "hook":  "Every year around New Year, the best ski jumpers in the world compete over four Alpine hills.",
+                                   "body":  [
+                                                "The Four Hills Tournament, or *Vierschanzentournee*, takes place in Germany and Austria between late December and early January. The venues are Oberstdorf, Garmisch-Partenkirchen, Innsbruck and Bischofshofen. The first edition was held in the 1952–53 season.",
+                                                "Competitors are scored on their jump length and their style, and a winner is decided on the total across all four events. Winning every one of the four is extremely rare and is called a “grand slam”, a feat achieved by only a handful of jumpers.",
+                                                "The event is very popular in German-speaking countries, where New Year’s ski jumping is a family television tradition much as football is elsewhere.",
+                                                "Leaping is the right spirit for the first days of a year. The trick, as every jumper says, is committing to it."
+                                            ],
+                                   "ask":  "What is something you have been hesitating to try that you would simply have to leap into?"
+                               },
+                     "pick":  {
+                                  "title":  "Cool Runnings",
+                                  "medium":  "Film · 1993 · Jon Turteltaub",
+                                  "hook":  "A Jamaican bobsled team heads to the Winter Olympics, loosely based on a true story.",
+                                  "body":  [
+                                               "Four Jamaican athletes, some of them sprinters, try to qualify for the 1988 Calgary Winter Olympics in bobsled. John Candy plays their reluctant coach.",
+                                               "The film is a comedy with real heart. It takes liberties with the facts, but the Jamaican team did compete in Calgary in 1988.",
+                                               "It is warm, funny and suitable for families, and has the great line about being a winner."
+                                           ],
+                                  "start":  "About an hour and 40 minutes; family friendly.",
+                                  "together":  "Each pick a sport you would be terrible at but would try anyway."
+                              },
+                     "q":  {
+                               "q":  "In which two countries is the Four Hills Tournament in ski jumping held?",
+                               "o":  [
+                                         "Germany and Austria",
+                                         "Norway and Sweden",
+                                         "Finland and Russia",
+                                         "Switzerland and Italy"
+                                     ],
+                               "e":  "The four venues are Oberstdorf and Garmisch-Partenkirchen in Germany, and Innsbruck and Bischofshofen in Austria."
+                           }
+                 },
+                 {
+                     "name":  "Eleven pipers piping",
+                     "emoji":  "🪈",
+                     "line":  "Day 11: a tune that led a town astray. Today’s story is half history, half legend.",
+                     "topic":  {
+                                   "title":  "The Pied Piper of Hamelin: the legend with a date",
+                                   "hook":  "A town in Lower Saxony still remembers the day, 26 June 1284, when its children were said to vanish.",
+                                   "body":  [
+                                                "The story is that the German town of Hamelin was overrun with rats, and a stranger in colourful clothes offered to remove them for a fee. He played his pipe and led the rats into the river. When the town refused to pay, he played again and led away the children, who were never seen again.",
+                                                "Unusually for a legend, the earliest records give a date. Town documents refer to the event as occurring in 1284, and a lost stained-glass window from around 1300 is thought to have depicted it. The number of children, 130, is given in later sources.",
+                                                "Historians have proposed many theories: a disease, a children’s crusade, or young people leaving the town to settle new lands in the east. None is certain, and no single explanation is accepted.",
+                                                "The poem by Robert Browning, published in 1842, made the story famous in English. It leaves us with the moral that promises should be kept."
+                                            ],
+                                   "ask":  "Which old story do you think hides a real event?"
+                               },
+                     "pick":  {
+                                  "title":  "Sing Street",
+                                  "medium":  "Film · 2016 · John Carney",
+                                  "hook":  "A teenager in 1980s Dublin starts a band to impress a girl, and ends up finding his voice.",
+                                  "body":  [
+                                               "Conor, played by Ferdia Walsh-Peelo, transfers to a rough Dublin school and forms a band with classmates. The songs borrow from the pop and new wave of the time, including Duran Duran and The Cure.",
+                                               "It was written and directed by John Carney, who also made *Once*, and the original songs are good enough to listen to on their own.",
+                                               "It is an upbeat film about making things with friends, with a sharp sense of the 1980s."
+                                           ],
+                                  "start":  "About an hour and 45 minutes; some strong language.",
+                                  "together":  "Make up the first line of a band’s song about your week, and the band’s name."
+                              },
+                     "q":  {
+                               "q":  "In which year do the earliest records place the Pied Piper’s legendary event in Hamelin?",
+                               "o":  [
+                                         "1284",
+                                         "1066",
+                                         "1348",
+                                         "1492"
+                                     ],
+                               "e":  "Town records date the children’s disappearance to 26 June 1284."
+                           }
+                 },
+                 {
+                     "name":  "Twelve drummers drumming",
+                     "emoji":  "🥁",
+                     "line":  "Day 12: Twelfth Night. The last evening of the season, and the one with the most customs.",
+                     "topic":  {
+                                   "title":  "Twelfth Night: the end of Christmas and a play with its name",
+                                   "hook":  "The evening of 5 January was once the biggest party of the winter, with a cake, a bean and a mock king.",
+                                   "body":  [
+                                                "Twelfth Night, the eve of Epiphany on 6 January, was in medieval and Tudor England a night of revelry and role reversal, with a “Lord of Misrule” leading the fun. A cake containing a bean was baked, and whoever found it became king or queen of the party.",
+                                                "A cousin of this custom survives across Europe in the *galette des rois* in France and the *rosca de reyes* in Mexico and Spain, eaten on 6 January with a small figure hidden inside. Whoever finds it wears the paper crown.",
+                                                "Shakespeare’s comedy *Twelfth Night*, probably written around 1601, may have been first staged for the end of the Christmas season. It is full of mistaken identity, disguise and a world turned upside down, which suits the theme.",
+                                                "Tradition says that the decorations should come down by Twelfth Night. Tonight, you could take them down together, one ornament at a time, and remember where each came from."
+                                            ],
+                                   "ask":  "What was the best moment of the last twelve days?"
+                               },
+                     "pick":  {
+                                  "title":  "Whiplash",
+                                  "medium":  "Film · 2014 · Damien Chazelle",
+                                  "hook":  "A young jazz drummer and a ferocious teacher: the most intense film ever made about practice.",
+                                  "body":  [
+                                               "Miles Teller plays Andrew, a student drummer at a New York music conservatory, and J. K. Simmons plays Fletcher, the bandleader who drives him to the edge. Simmons won an Oscar for the role.",
+                                               "Chazelle made the film from his own experience in a competitive high-school jazz band. It runs just over 100 minutes and ends with a drumming sequence of almost unbearable tension.",
+                                               "The film asks a hard question, which is where the line sits between pushing someone and breaking them."
+                                           ],
+                                  "start":  "About an hour and 45 minutes; strong language and intense scenes.",
+                                  "together":  "Debate the ending: was it triumph or tragedy, or both?"
+                              },
+                     "q":  {
+                               "q":  "On what date does Epiphany fall, the day after Twelfth Night?",
+                               "o":  [
+                                         "6 January",
+                                         "1 January",
+                                         "25 December",
+                                         "2 February"
+                                     ],
+                               "e":  "Epiphany is on 6 January, and Twelfth Night is the evening before it."
+                           }
+                 }
+             ],
+    "cny":  [
+                {
+                    "name":  "Reunion dinner",
+                    "emoji":  "🥟",
+                    "line":  "New Year’s Eve. Tonight families gather, and the whole point is to be together.",
+                    "topic":  {
+                                  "title":  "The reunion dinner and the biggest trip on Earth",
+                                  "hook":  "On Lunar New Year’s Eve, hundreds of millions of people try to get home for one meal.",
+                                  "body":  [
+                                               "The *nianyefan*, the reunion dinner, is the most important meal of the Chinese year. Dishes carry meanings: fish, because the word for fish sounds like “surplus”; dumplings, shaped like old gold ingots; and long noodles for long life. Many families stay up late afterwards, a custom called *shousui*, “keeping the year”.",
+                                               "To get to that table, China experiences *chunyun*, the Spring Festival travel rush, usually counted as a period of about forty days. It involves billions of trips by train, road, air and boat, and it is often described as the largest regular movement of people in the world.",
+                                               "Since 1983 the state broadcaster CCTV has also aired a Spring Festival Gala on the eve, a long variety show that has become a ritual for many households, whatever they think of it.",
+                                               "Whatever the menu, the idea is the same: a year can only turn properly if the people you love are in the same room."
+                                           ],
+                                  "ask":  "Which meal do you most want to share with everyone you love, and what would be on the table?"
+                              },
+                    "pick":  {
+                                 "title":  "The Wedding Banquet",
+                                 "medium":  "Film · 1993 · Ang Lee",
+                                 "hook":  "A comedy about a fake marriage, two sets of worried parents and one enormous dinner.",
+                                 "body":  [
+                                              "A gay Taiwanese man living in New York stages a marriage of convenience to calm his parents, who then fly in from Taiwan to celebrate. Things escalate quickly.",
+                                              "Ang Lee directed it early in his career, and it shared the top prize at the 1993 Berlin film festival. It was also a big commercial success on a tiny budget.",
+                                              "It is funny, warm and honest about the gap between what families expect and what their children want."
+                                          ],
+                                 "start":  "About an hour and 45 minutes; in Mandarin and English with subtitles.",
+                                 "together":  "Talk about one thing you have said to family just to keep the peace."
+                             },
+                    "q":  {
+                              "q":  "What is the huge annual travel rush around Lunar New Year in China called?",
+                              "o":  [
+                                        "Chunyun",
+                                        "Xiaonian",
+                                        "Qingming",
+                                        "Zhongqiu"
+                                    ],
+                              "e":  "Chunyun, the Spring Festival travel rush, is often described as the largest regular human migration in the world."
+                          }
+                },
+                {
+                    "name":  "The year begins",
+                    "emoji":  "🧧",
+                    "line":  "Day 1. New clothes, red envelopes, and a monster that is afraid of red.",
+                    "topic":  {
+                                  "title":  "Nian, the monster that is afraid of red",
+                                  "hook":  "The word for “year” in Chinese is also the name of a legendary beast.",
+                                  "body":  [
+                                               "In Chinese folklore, Nian was a fierce creature that came out on the last night of winter to eat crops, livestock and people. In the most common telling, a wise old man (or an old woman, depending on the version) realised that Nian was afraid of three things: the colour red, fire, and loud noise.",
+                                               "So villagers hung red paper on their doors, lit fires and set off bamboo stalks, which crackled and burst, and the beast stayed away. These became the customs of red couplets, red lanterns and firecrackers. The word *guonian*, “to pass the year”, can also be read as “to survive Nian”.",
+                                               "It is a folk tale, with many versions, rather than a documented history. But it explains very well why New Year looks the way it does: bright, loud and unmistakably red.",
+                                               "Today, red envelopes, *hongbao*, carry money from elders to children, and the red is for luck and protection too."
+                                           ],
+                                  "ask":  "Which family New Year custom do you only do because it was always done? What is its story?"
+                              },
+                    "pick":  {
+                                 "title":  "Kung Fu Panda",
+                                 "medium":  "Film · 2008 · DreamWorks Animation",
+                                 "hook":  "A clumsy, dumpling-loving panda is chosen as the Dragon Warrior. Everyone is as surprised as he is.",
+                                 "body":  [
+                                              "Jack Black voices Po, who works in his father’s noodle shop and dreams of kung fu. When the elders choose a Dragon Warrior to face a vengeful snow leopard, the choice falls on him by accident, or perhaps not.",
+                                              "The film is a loving tribute to martial arts movies, with a look inspired by Chinese painting and a strong comic sense.",
+                                              "It was a big success and led to sequels and a TV series."
+                                          ],
+                                 "start":  "About an hour and a half; family friendly.",
+                                 "together":  "Tell each other what you secretly think you are good at but have never tried properly."
+                             },
+                    "q":  {
+                              "q":  "In the folk legend, which monster is afraid of the colour red, fire and loud noises?",
+                              "o":  [
+                                        "Nian",
+                                        "Pixiu",
+                                        "Qilin",
+                                        "Baku"
+                                    ],
+                              "e":  "Nian, whose name is also the Chinese word for “year”, flees from red, fire and noise in the legend."
+                          }
+                },
+                {
+                    "name":  "Visiting home",
+                    "emoji":  "🏡",
+                    "line":  "Day 2. The day to visit your parents, and, if you believe the old saying, to be kind to dogs.",
+                    "topic":  {
+                                  "title":  "The second day: married daughters go home",
+                                  "hook":  "In Chinese tradition the second day belongs to the family you grew up in.",
+                                  "body":  [
+                                               "Traditionally, on the second day of the new year, married daughters visit their parents’ home, often with their husbands and children, bringing gifts. The custom is called *huiniangjia*. In older times a married woman lived with her husband’s family and could rarely visit, so this day was an important reunion.",
+                                               "The second day is also, in folk tradition, treated as the birthday of dogs, and in some places people were encouraged to treat dogs kindly on it. This comes from a story that the heavens made animals on separate days of the first week.",
+                                               "Modern families adapt the custom in many ways: couples alternate sides each year, or families gather together. The principle holds: a new year starts with people returning to where they came from.",
+                                               "It is a good reminder that families have two directions, the one you grew up in and the one you are building."
+                                           ],
+                                  "ask":  "What do you most look forward to when you go back to where you grew up?"
+                              },
+                    "pick":  {
+                                 "title":  "Mulan",
+                                 "medium":  "Film · 1998 · Disney",
+                                 "hook":  "A young woman takes her father’s place in the army. The story is about 1,500 years old.",
+                                 "body":  [
+                                              "Disney’s film is based on the *Ballad of Mulan*, a Chinese poem from around the sixth century. Mulan disguises herself as a man to save her father from conscription.",
+                                              "Ming-Na Wen voices Mulan and Eddie Murphy her tiny dragon companion, Mushu. The songs are by Matthew Wilder and David Zippel.",
+                                              "The story is about loyalty to family, and about the idea that duty and honesty can pull in different directions."
+                                          ],
+                                 "start":  "About an hour and a half; family friendly.",
+                                 "together":  "Which family duty would you take on for someone else without being asked?"
+                             },
+                    "q":  {
+                              "q":  "On the second day of the new year, who traditionally visits their parents’ home?",
+                              "o":  [
+                                        "Married daughters",
+                                        "The youngest son",
+                                        "Neighbours",
+                                        "Teachers"
+                                    ],
+                              "e":  "The second day is traditionally for married daughters to visit their birth families, called huiniangjia."
+                          }
+                },
+                {
+                    "name":  "The rats’ wedding",
+                    "emoji":  "🐭",
+                    "line":  "Day 3. An old day for staying in, and a story about mice getting married.",
+                    "topic":  {
+                                  "title":  "The rats’ wedding: why some families go to bed early",
+                                  "hook":  "A folk custom says the third night is when mice hold a wedding, and humans should not disturb it.",
+                                  "body":  [
+                                               "In parts of China, the third day or its night is linked with the “rats’ wedding”, *laoshu jia nü*. According to the custom, mice marry on this night, and people should go to bed early, leave a little food out, and avoid making noise or lighting lamps so as not to interrupt the ceremony.",
+                                               "Folk paper-cuts and New Year pictures show mice in wedding clothes carrying a sedan chair. The scene is both funny and a gentle wish that the household will not be bothered by pests all year.",
+                                               "The third day is also traditionally called *chikou*, “red mouth”, a day on which quarrels are more likely, so many people did not visit others and stayed at home.",
+                                               "A folk story like this reminds us how closely rural households lived with mice and grain, and how they turned a problem into a festival."
+                                           ],
+                                  "ask":  "What small thing in your home would you invent a legend for, if you had to?"
+                              },
+                    "pick":  {
+                                 "title":  "Over the Moon",
+                                 "medium":  "Film · 2020 · Netflix · Glen Keane",
+                                 "hook":  "A girl builds a rocket to prove that the moon goddess Chang’e is real.",
+                                 "body":  [
+                                              "Fei Fei, grieving her mother, builds a rocket to reach the moon. She grew up hearing the legend of Chang’e, who lives there waiting for her lost love.",
+                                              "The film was directed by animator Glen Keane, and combines a Chinese setting with songs and a lot of visual invention.",
+                                              "It treats a folk legend as something that can comfort a person rather than as a museum piece."
+                                          ],
+                                 "start":  "About an hour and 40 minutes; available on Netflix. Family friendly.",
+                                 "together":  "Which story you were told as a child still comforts you?"
+                             },
+                    "q":  {
+                              "q":  "According to folk custom, whose wedding takes place on the third night so people should keep quiet?",
+                              "o":  [
+                                        "Mice",
+                                        "Tigers",
+                                        "Dragons",
+                                        "Sparrows"
+                                    ],
+                              "e":  "In the custom of the rats’ wedding, people stay quiet and go to bed early so as not to disturb the mice."
+                          }
+                },
+                {
+                    "name":  "The Kitchen God returns",
+                    "emoji":  "🔥",
+                    "line":  "Day 4. The household god is back from his report to heaven.",
+                    "topic":  {
+                                  "title":  "The Kitchen God: the household spy who is bribed with sweets",
+                                  "hook":  "Every year before the New Year, the god in the kitchen reports to heaven on how the family behaved.",
+                                  "body":  [
+                                               "In Chinese folk religion, Zao Jun, the Kitchen God, watches over each household. A paper image of him is kept near the stove. Around a week before the New Year, on the twenty-third or twenty-fourth of the twelfth lunar month, he is said to ascend to heaven to report on the family to the Jade Emperor.",
+                                               "Families therefore send him off with offerings, often sticky sweets, honey or malt sugar. The idea is either to sweeten his words or to glue his mouth shut so that he says nothing bad. The old paper image is burned to carry him up.",
+                                               "On about the fourth day of the new year, he is welcomed back, with a new image, firecrackers and more offerings. Households were thought to be under his watch for the following year.",
+                                               "It is a wonderfully human picture of the divine: a bureaucrat in the kitchen who can be won over with candy."
+                                           ],
+                                  "ask":  "If a god in your kitchen reported on you each year, what would you most hope he left out?"
+                              },
+                    "pick":  {
+                                 "title":  "The Kitchen God’s Wife",
+                                 "medium":  "Book · 1991 · Amy Tan",
+                                 "hook":  "A mother finally tells her daughter the secrets she has kept since leaving China.",
+                                 "body":  [
+                                              "Amy Tan’s second novel follows Winnie, a Chinese-American woman, and her daughter Pearl. Winnie recounts her life in China, including a painful first marriage, and her long silence about it.",
+                                              "The title refers to a folk tale about a wife who is forgotten when her husband becomes a god. Winnie becomes the one who tells the story.",
+                                              "It is by turns harrowing and deeply moving, and a good book to read with a parent."
+                                          ],
+                                 "start":  "About 500 pages; start with the first chapter and see.",
+                                 "together":  "Ask your parent or a relative to tell you one story they never told before."
+                             },
+                    "q":  {
+                              "q":  "Which household god returns to the home around the fourth day of the new year?",
+                              "o":  [
+                                        "The Kitchen God",
+                                        "The God of Wealth",
+                                        "The Moon Goddess",
+                                        "The Door God"
+                                    ],
+                              "e":  "Zao Jun, the Kitchen God, is said to return to the home after reporting to heaven."
+                          }
+                },
+                {
+                    "name":  "Breaking Five",
+                    "emoji":  "💰",
+                    "line":  "Day 5. Doors open, firecrackers sound, and the God of Wealth is welcomed in.",
+                    "topic":  {
+                                  "title":  "Po Wu: the fifth day, when business starts again",
+                                  "hook":  "After days of taboos, the fifth day is the one when the year is allowed to get going.",
+                                  "body":  [
+                                               "The fifth day is called *Powu*, “breaking the five”. For the first days of the year there were taboos on doing certain tasks, such as sweeping, using scissors or taking out rubbish, in case they swept away good fortune. On the fifth day the restrictions are lifted.",
+                                               "It is also widely associated with Cai Shen, the God of Wealth, whose birthday is often celebrated on this day, though the date varies by region. Shops reopen, firecrackers are set off to welcome him, and people often eat dumplings, which look like ingots of silver.",
+                                               "In many places this is considered the proper start of the working year, and businesses hold ceremonies for their first day of trading.",
+                                               "A fresh start with a bit of ceremony is a nice thing. Today you can start anything you have been postponing."
+                                           ],
+                                  "ask":  "What is something you have been postponing that you could start today, with a little ceremony?"
+                              },
+                    "pick":  {
+                                 "title":  "Crazy Rich Asians",
+                                 "medium":  "Film · 2018 · Jon M. Chu",
+                                 "hook":  "A New Yorker meets her boyfriend’s family in Singapore. His family is extremely wealthy.",
+                                 "body":  [
+                                              "Rachel, an economics professor played by Constance Wu, travels to Singapore for a wedding and meets her boyfriend’s formidable family, including his mother (Michelle Yeoh).",
+                                              "It was based on Kevin Kwan’s 2013 novel, and it was widely noted as the first major Hollywood studio film in about 25 years with a majority Asian cast since *The Joy Luck Club*.",
+                                              "It has a famous dumpling-making scene and a mahjong game that carries a great deal of unspoken drama."
+                                          ],
+                                 "start":  "About two hours; it is mostly a romantic comedy, with a very glamorous look.",
+                                 "together":  "Talk about a time you met a partner’s family, and what you wish you had known."
+                             },
+                    "q":  {
+                              "q":  "What is the fifth day of Lunar New Year commonly associated with welcoming?",
+                              "o":  [
+                                        "The God of Wealth",
+                                        "The Moon Goddess",
+                                        "The Jade Rabbit",
+                                        "The Dragon King"
+                                    ],
+                              "e":  "The fifth day, Powu, is associated with Cai Shen, the God of Wealth, and the reopening of business."
+                          }
+                },
+                {
+                    "name":  "Day of the horse",
+                    "emoji":  "🐴",
+                    "line":  "Day 6. In an old story the world was made over seven days, and today belongs to the horse.",
+                    "topic":  {
+                                  "title":  "Seven days of creation, Chinese style",
+                                  "hook":  "Each of the first seven days has its own creature, ending with people.",
+                                  "body":  [
+                                               "An old tradition holds that the goddess Nüwa created the world’s living things over several days at the start of time. On the first day she made chickens, on the second dogs, on the third pigs, on the fourth sheep, on the fifth cattle and on the sixth horses. On the seventh day she made human beings.",
+                                               "People linked the weather on each day to the fortunes of that creature for the year. A clear first day meant the chickens would do well; rain on the sixth meant trouble for horses. The custom is recorded for many centuries, and is attributed in older texts to the Han dynasty.",
+                                               "This is why the sixth day is called the horse’s day, and the seventh *renri*, people’s day. It gives the first week a lovely shape, and puts humans in the same creation story as the animals that worked alongside them.",
+                                               "Horses were central to the Chinese economy and military for thousands of years, so giving them a day of their own is only fair."
+                                           ],
+                                  "ask":  "If you got one day of the week named after an animal, which would you choose?"
+                              },
+                    "pick":  {
+                                 "title":  "War Horse",
+                                 "medium":  "Book · 1982 · Michael Morpurgo",
+                                 "hook":  "The First World War told through the eyes of a horse called Joey.",
+                                 "body":  [
+                                              "Joey is sold to the British cavalry and sent to France. The book follows him through the war and the people who care for him, from both sides.",
+                                              "Morpurgo’s novel became a hit stage play from the National Theatre, in which life-size puppet horses are operated by teams of puppeteers, and then a 2011 Steven Spielberg film.",
+                                              "It is a simple, powerful story that shows the war from an unexpected angle."
+                                          ],
+                                 "start":  "The book is short, about 170 pages, and suits all ages.",
+                                 "together":  "Talk about which animal has been the most important to your family’s story."
+                             },
+                    "q":  {
+                              "q":  "In the old “seven days” tradition, which animal belongs to the sixth day?",
+                              "o":  [
+                                        "The horse",
+                                        "The ox",
+                                        "The dog",
+                                        "The sheep"
+                                    ],
+                              "e":  "The sequence runs chicken, dog, pig, sheep, ox, horse, then humans on the seventh day."
+                          }
+                },
+                {
+                    "name":  "Everybody’s birthday",
+                    "emoji":  "🥗",
+                    "line":  "Day 7. Renri, “people’s day”: everyone gets one year older today.",
+                    "topic":  {
+                                  "title":  "Renri and yusheng: the seventh day, and the salad you toss",
+                                  "hook":  "Everyone is said to be a year older on the seventh day, and in Southeast Asia, they toss a salad to celebrate.",
+                                  "body":  [
+                                               "The seventh day is *Renri*, “human day”, the birthday of all humankind in the creation tradition. Many Chinese traditionally counted a person as a year older on this day rather than on their own birthday, and seven-vegetable dishes were eaten in some regions.",
+                                               "In Singapore and Malaysia the day has a more recent tradition: *yusheng*, or *lo hei*, a salad of raw fish, shredded vegetables, sauces and crackers. Everyone around the table tosses it high with chopsticks while calling out good wishes, and the higher the toss, the higher the luck.",
+                                               "The modern version is generally credited to chefs in Singapore in the 1960s, though Malaysia shares the claim to its invention. The two countries still happily argue about it.",
+                                               "A group of people shouting wishes while tossing food in the air is a perfect picture of a shared hope."
+                                           ],
+                                  "ask":  "What is your best wish for the person sitting next to you this year?"
+                              },
+                    "pick":  {
+                                 "title":  "The Joy Luck Club",
+                                 "medium":  "Film · 1993 · Wayne Wang, from Amy Tan’s novel",
+                                 "hook":  "Four Chinese immigrant mothers and their American-born daughters, and the stories they have never told each other.",
+                                 "body":  [
+                                              "The film follows four families, each a mother with a daughter, across San Francisco and China. The mothers meet to play mahjong and share their lives.",
+                                              "Amy Tan’s 1989 novel was a bestseller and she co-wrote the screenplay. It was a landmark film for its mainly Asian-American cast.",
+                                              "It is emotional and sometimes difficult, and about the way family stories pass down."
+                                          ],
+                                 "start":  "About two hours and 20 minutes; some distressing scenes.",
+                                 "together":  "Which of your parents’ stories do you wish you could hear again?"
+                             },
+                    "q":  {
+                              "q":  "What is the salad called that people in Singapore and Malaysia toss high with chopsticks on Renri?",
+                              "o":  [
+                                        "Yusheng",
+                                        "Bibimbap",
+                                        "Gado-gado",
+                                        "Tabbouleh"
+                                    ],
+                              "e":  "Yusheng, or lo hei, is tossed while calling out wishes; higher is luckier."
+                          }
+                },
+                {
+                    "name":  "Sugarcane night",
+                    "emoji":  "🎋",
+                    "line":  "Day 8. Tonight, in some southern communities, thanks are given for a narrow escape.",
+                    "topic":  {
+                                  "title":  "The sugarcane legend: why Hokkien families pray on the eighth night",
+                                  "hook":  "A story of people who hid in a sugarcane field and lived.",
+                                  "body":  [
+                                               "On the eve of the ninth day, Hokkien communities in southern China, Taiwan, Singapore and Malaysia hold prayers to the Jade Emperor, called *Tian Gong*. Offerings include sugarcane, with the leaves and roots still attached, tall stalks placed beside the altar.",
+                                               "A popular legend explains why. In the Ming dynasty, raiders attacked the coast of Fujian. A group of villagers hid in a sugarcane field and survived. They thanked the Jade Emperor on his birthday, the ninth day of the new year, with the plants that hid them.",
+                                               "Historians cannot confirm the details, and similar accounts have different dates. But the custom itself is clearly real and lively, with long queues at temples.",
+                                               "Sugarcane also stands for sweetness and for the segments of a good life, each joint a little step upward."
+                                           ],
+                                  "ask":  "What is something that once protected you in a hard moment, and did you ever thank it?"
+                              },
+                    "pick":  {
+                                 "title":  "Ip Man",
+                                 "medium":  "Film · 2008 · Wilson Yip",
+                                 "hook":  "The life of the Wing Chun master who later taught Bruce Lee, as a story of dignity under occupation.",
+                                 "body":  [
+                                              "Donnie Yen plays Ip Man, a quiet and respected martial arts teacher in Foshan in the 1930s, whose life is overturned when the Japanese army occupies the city.",
+                                              "The film was a huge hit across Asia and sparked a series of sequels. The action is choreographed by Sammo Hung.",
+                                              "It leans on a legend more than on the facts of Ip Man’s life, but it is a very watchable drama."
+                                          ],
+                                 "start":  "About an hour and 45 minutes; fighting violence. In Cantonese with subtitles.",
+                                 "together":  "Debate: is quiet dignity or open defiance the stronger response to unfairness?"
+                             },
+                    "q":  {
+                              "q":  "In the Hokkien legend, which plant hid the villagers from raiders?",
+                              "o":  [
+                                        "Sugarcane",
+                                        "Bamboo",
+                                        "Rice",
+                                        "Lotus"
+                                    ],
+                              "e":  "The villagers hid in a sugarcane field, which is why sugarcane is offered to the Jade Emperor."
+                          }
+                },
+                {
+                    "name":  "The Jade Emperor’s birthday",
+                    "emoji":  "👑",
+                    "line":  "Day 9. The ruler of heaven has a birthday, and the zodiac has a story.",
+                    "topic":  {
+                                  "title":  "The Great Race: how the zodiac animals got their order",
+                                  "hook":  "The Jade Emperor held a race. The winner was not the fastest animal.",
+                                  "body":  [
+                                               "According to the story, the Jade Emperor invited the animals to a race across a wide river, with the first twelve to arrive getting a place in the calendar. The cat and the rat, good friends, both wanted to go. The ox was the strongest swimmer, so they asked to ride on his back.",
+                                               "As the ox neared the finish, the rat jumped off his head and landed first. The ox was second. Then came the tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. The cat, who had been pushed into the water by the rat in some versions, arrived too late, and cats have hated rats ever since.",
+                                               "The Jade Emperor’s birthday is celebrated on the ninth day, which makes this a good day for the story, though the race tale itself has many versions across Asia.",
+                                               "It is a great tale about brains beating brawn, and a mildly unfair one, which makes it feel authentically like a folk story."
+                                           ],
+                                  "ask":  "What is your zodiac animal, and does the story of its place in the line fit you?"
+                              },
+                    "pick":  {
+                                 "title":  "Uproar in Heaven",
+                                 "medium":  "Animation · 1961 and 1964 · Wan Laiming",
+                                 "hook":  "The Monkey King storms heaven in a landmark of Chinese animation.",
+                                 "body":  [
+                                              "Sun Wukong, the Monkey King, receives powers and a magic staff, then rebels against the Jade Emperor and fights the army of heaven. It is an episode from the classic novel *Journey to the West*.",
+                                              "The film was made at Shanghai Animation Film Studio under director Wan Laiming, and released in two parts in 1961 and 1964. Its style draws on Peking opera and traditional painting.",
+                                              "It is widely regarded as one of the great works of early Chinese animation."
+                                          ],
+                                 "start":  "The two parts together run about 100 minutes; available in restored form online.",
+                                 "together":  "Imagine you were allowed to storm heaven for one thing. What would you demand?"
+                             },
+                    "q":  {
+                              "q":  "In the Great Race story, which animal arrives first by jumping off the ox’s head?",
+                              "o":  [
+                                        "The rat",
+                                        "The tiger",
+                                        "The dragon",
+                                        "The pig"
+                                    ],
+                              "e":  "The rat rode on the ox and jumped ahead at the finish line to take first place."
+                          }
+                },
+                {
+                    "name":  "The upside-down fu",
+                    "emoji":  "福",
+                    "line":  "Day 10. Look at the doors: one character is often hung the wrong way up, on purpose.",
+                    "topic":  {
+                                  "title":  "Why the character 福 is hung upside down",
+                                  "hook":  "A pun makes a calligraphy mistake into good luck.",
+                                  "body":  [
+                                               "On doors across Chinese communities at New Year, you will see the character 福, *fu*, meaning good fortune, written on red paper. Often it is hung upside down. This is deliberate.",
+                                               "In Mandarin, the word for “upside down”, *dao*, sounds the same as the word for “arrive”, *dao*. So an upside-down *fu* is also “fortune has arrived”. A popular legend tells of a servant who hung the character the wrong way up in a nobleman’s house, and a quick-witted explanation that turned the mistake into a custom.",
+                                               "Alongside it are spring couplets, *chunlian*, pairs of lines of poetry hung on either side of the door, each line the same length and matching in meaning. Calligraphers often write them by hand in markets before the festival.",
+                                               "It is a custom built entirely on wordplay, which shows how much the language itself is part of the celebration."
+                                           ],
+                                  "ask":  "What word or phrase in your own language is a pun that you would hang on a door?"
+                              },
+                    "pick":  {
+                                 "title":  "House of Flying Daggers",
+                                 "medium":  "Film · 2004 · Zhang Yimou",
+                                 "hook":  "A romance and a trap in the last days of the Tang dynasty, shot in dazzling colour.",
+                                 "body":  [
+                                              "A police captain (Andy Lau), his partner (Takeshi Kaneshiro) and a blind dancer (Zhang Ziyi) become entangled with a rebel group. Nothing is quite as it seems.",
+                                              "Zhang Yimou treats martial arts as choreography, with the famous echo game scene and a bamboo forest fight.",
+                                              "Visually it is among the most beautiful films of its genre."
+                                          ],
+                                 "start":  "About two hours; in Mandarin with subtitles; some violence.",
+                                 "together":  "Spot the plot twist you saw coming and the one you did not."
+                             },
+                    "q":  {
+                              "q":  "Why do people hang the character 福 upside down at New Year?",
+                              "o":  [
+                                        "“Upside down” sounds like “arrive”",
+                                        "It is a mistake no one fixes",
+                                        "It keeps evil spirits confused",
+                                        "It matches the lantern shape"
+                                    ],
+                              "e":  "The Mandarin word for “upside down” (dao) sounds like “arrive”, so it means fortune has arrived."
+                          }
+                },
+                {
+                    "name":  "Year of the goat",
+                    "emoji":  "🐐",
+                    "line":  "Day 11. The year’s animal is a goat, or a sheep, or a ram. The language does not insist.",
+                    "topic":  {
+                                  "title":  "Goat, sheep or ram? The animal of 2027",
+                                  "hook":  "The Chinese word covers all three, and that is half the fun.",
+                                  "body":  [
+                                               "The Lunar New Year that begins on 6 February 2027 starts the Year of the Goat. The Chinese character 羊, *yang*, covers goats, sheep and rams alike, so some countries and families call it the Year of the Sheep, and others the Goat or the Ram.",
+                                               "The zodiac runs on a cycle of twelve years, and combined with the five elements, a full cycle of sixty years. People born in goat years are traditionally described as gentle, creative and kind, though the usual caution applies: it is a pleasure of the calendar rather than a science.",
+                                               "Not every country uses the same twelve animals. In the Vietnamese zodiac, the cat takes the place of the rabbit, which may come from a similar-sounding word.",
+                                               "Each year, the animal appears on stamps, greeting cards and decorations. This year’s is a friendly one."
+                                           ],
+                                  "ask":  "Which zodiac animal would you swap into your own year if you could?"
+                              },
+                    "pick":  {
+                                 "title":  "Shaun the Sheep Movie",
+                                 "medium":  "Film · 2015 · Aardman",
+                                 "hook":  "A sheep, a farmer who has lost his memory, and the big city. There is not a single line of dialogue.",
+                                 "body":  [
+                                              "Shaun wants a day off and ends up chasing his amnesiac farmer to the city, where he has become a celebrity hairdresser. Shaun and the flock must bring him home.",
+                                              "It is made in Aardman’s stop-motion style, by the studio behind *Wallace \u0026 Gromit*, and uses no spoken language, only sounds and expression.",
+                                              "It is funny, inventive and easy to enjoy at any age."
+                                          ],
+                                 "start":  "About an hour and 25 minutes; family friendly, and no language barrier.",
+                                 "together":  "Act out a scene from your day with only sounds and gestures, and see if the other guesses."
+                             },
+                    "q":  {
+                              "q":  "In the Vietnamese zodiac, which animal replaces the rabbit?",
+                              "o":  [
+                                        "The cat",
+                                        "The fox",
+                                        "The hare",
+                                        "The deer"
+                                    ],
+                              "e":  "The Vietnamese zodiac has the cat where the Chinese zodiac has the rabbit."
+                          }
+                },
+                {
+                    "name":  "Riddles on lanterns",
+                    "emoji":  "🏮",
+                    "line":  "Day 12. Lanterns are up, and the real game is the riddles written on them.",
+                    "topic":  {
+                                  "title":  "Lantern riddles: a festival you can solve",
+                                  "hook":  "At the Lantern Festival, paper lanterns carry little puzzles that you answer to win a small prize.",
+                                  "body":  [
+                                               "*Dengmi*, lantern riddles, are a tradition tied to the Lantern Festival. Riddles are written on slips of paper pinned to lanterns, and passers-by try to solve them. The right answer wins a small gift. The custom is often traced to the Song dynasty.",
+                                               "Many riddles rely on the language: breaking a character into its parts, or a pun on how a word sounds. For example, a riddle might describe a character’s strokes, and the answer is the character itself.",
+                                               "That means they are partly literary games, and for generations scholars and officials competed in making them. A good riddle is short and elegant.",
+                                               "You can try this at home. Think of an object in the room and write three clues, with no clue being its name."
+                                           ],
+                                  "ask":  "Make a riddle for each other about something in the room. Who guesses faster?"
+                              },
+                    "pick":  {
+                                 "title":  "The Witness",
+                                 "medium":  "Game · 2016 · Jonathan Blow",
+                                 "hook":  "An island full of line puzzles that teach you their rules without a single word of instruction.",
+                                 "body":  [
+                                              "You wake up on a quiet island and find panels that need a line drawn through a maze. Each area introduces new rules, and you work them out by observation.",
+                                              "It is beautiful, slow and sometimes frustrating, and rewards patience. It was designed by Jonathan Blow, who also made *Braid*.",
+                                              "It is excellent for two people sharing one screen, one thinking aloud and one drawing."
+                                          ],
+                                 "start":  "PC and consoles; allow dozens of hours for the whole thing, but even half an hour is rewarding.",
+                                 "together":  "Take turns: one person describes what they notice, the other draws the line."
+                             },
+                    "q":  {
+                              "q":  "On what are the riddles written at the Lantern Festival?",
+                              "o":  [
+                                        "Lanterns",
+                                        "Banners",
+                                        "Cakes",
+                                        "Fans"
+                                    ],
+                              "e":  "Lantern riddles are written on slips pinned to the lanterns, and the right answer wins a prize."
+                          }
+                },
+                {
+                    "name":  "A lighter table",
+                    "emoji":  "🍵",
+                    "line":  "Day 13. After days of feasting, a plain meal and a long rest.",
+                    "topic":  {
+                                  "title":  "The day of plain food: congee and a clean stomach",
+                                  "hook":  "A day for a light, vegetarian meal after the feast, a custom that is easy to love.",
+                                  "body":  [
+                                               "In many families the thirteenth day is a day of simpler food. After almost two weeks of rich dishes, people eat plain rice porridge, *congee*, with pickled vegetables, or a vegetarian meal. It is said to give the stomach a rest.",
+                                               "Customs differ from place to place, and some regions treat this day differently, so it is not universal. But the logic is shared: celebration needs a counterweight.",
+                                               "Congee itself is one of the most widespread comfort foods in the world, eaten from China to Southeast Asia with endless variations: ginger, century egg, fish, peanuts, fried dough.",
+                                               "A bowl of congee is the quiet middle of a festival: warm, unhurried and made to be shared."
+                                           ],
+                                  "ask":  "What is the simplest meal that makes you feel truly looked after?"
+                              },
+                    "pick":  {
+                                 "title":  "Soul Kitchen",
+                                 "medium":  "Film · 2009 · Fatih Akin",
+                                 "hook":  "A young restaurant owner in Hamburg faces tax inspectors, a bad back, a brother on parole and a new chef.",
+                                 "body":  [
+                                              "Zinos runs a shabby restaurant in Hamburg. When he hires an irascible gourmet chef, the menu changes and, slowly, so does the neighbourhood.",
+                                              "Director Fatih Akin, who made several serious dramas, delivers a lively and good-hearted comedy with a great soundtrack.",
+                                              "It is about food, music and friends improvising a better life."
+                                          ],
+                                 "start":  "About an hour and 45 minutes; in German with subtitles.",
+                                 "together":  "Plan a menu for the restaurant you would open, and what you would call it."
+                             },
+                    "q":  {
+                              "q":  "What kind of meal is traditional on the thirteenth day in many families after the feasting?",
+                              "o":  [
+                                        "Plain or vegetarian food",
+                                        "A banquet with seafood",
+                                        "A fast with no food at all",
+                                        "Only sweets"
+                                    ],
+                              "e":  "Many families eat plain congee or vegetarian dishes on the thirteenth day to rest after the feasts."
+                          }
+                },
+                {
+                    "name":  "Scissors and red paper",
+                    "emoji":  "✂️",
+                    "line":  "Day 14. Tomorrow is the full moon. Tonight, make something with red paper.",
+                    "topic":  {
+                                  "title":  "Paper-cutting: art made with scissors",
+                                  "hook":  "A craft so important to China that UNESCO recognised it as living heritage.",
+                                  "body":  [
+                                               "Chinese paper-cutting, *jianzhi*, is the art of cutting patterns into paper, often red, with scissors or a knife. Windows and doors are decorated with cut-outs of flowers, animals, the zodiac animal of the year and characters such as 福, good fortune.",
+                                               "The craft is old, and people have cut patterns from thin materials since at least the time that paper became widespread in China. Regional styles vary: some are delicate and detailed, others bold and simple.",
+                                               "In 2009 UNESCO inscribed Chinese paper-cutting on its Representative List of the Intangible Cultural Heritage of Humanity.",
+                                               "You do not need much to try it: a square of paper, a fold, and scissors. Fold it twice, cut shapes into the edges, unfold and see a symmetrical pattern appear."
+                                           ],
+                                  "ask":  "Fold a sheet of paper, cut a pattern, and unfold it together. Whose is more surprising?"
+                              },
+                    "pick":  {
+                                 "title":  "Turning Red",
+                                 "medium":  "Film · 2022 · Pixar · Domee Shi",
+                                 "hook":  "A thirteen-year-old in Toronto turns into a giant red panda whenever she is overwhelmed.",
+                                 "body":  [
+                                              "Mei Lee is a diligent, funny Chinese-Canadian student in 2002. Her family runs a temple, and her very protective mother is devoted to her. Then puberty hits, in the form of a very large panda.",
+                                              "Director Domee Shi drew on her own childhood in Toronto, and the film mixes family tradition with 2000s boy-band culture.",
+                                              "It is about the tension between pleasing your parents and being yourself."
+                                          ],
+                                 "start":  "About an hour and 40 minutes; available on Disney+. Family friendly.",
+                                 "together":  "What was the most embarrassing thing about being thirteen? Compare."
+                             },
+                    "q":  {
+                              "q":  "In which year did UNESCO inscribe Chinese paper-cutting on its list of intangible cultural heritage?",
+                              "o":  [
+                                        "2009",
+                                        "1985",
+                                        "1999",
+                                        "2021"
+                                    ],
+                              "e":  "Chinese paper-cutting was inscribed on UNESCO’s Representative List in 2009."
+                          }
+                },
+                {
+                    "name":  "The Lantern Festival",
+                    "emoji":  "🏮",
+                    "line":  "Day 15. The first full moon of the year. Tonight the whole festival ends in light.",
+                    "topic":  {
+                                  "title":  "Lantern Festival: the full moon, the lanterns and the sweet rice balls",
+                                  "hook":  "The fifteenth day closes the new year with light, riddles and a bowl of something round.",
+                                  "body":  [
+                                               "The Lantern Festival, *Yuanxiao*, falls on the fifteenth day of the first lunar month, the first full moon of the year. People hang lanterns, walk the streets with them, watch lion and dragon dances, and solve riddles.",
+                                               "A traditional account links the festival to the Han dynasty, when an emperor is said to have ordered lanterns lit in palaces and temples on this night in honour of the Buddha. By later dynasties it had become a great public celebration.",
+                                               "The food is round: *tangyuan*, glutinous rice balls with sweet fillings such as black sesame, served in warm soup. Their roundness stands for completeness and reunion, so the festival closes the circle that began with the reunion dinner.",
+                                               "Tonight, light something together: a candle, a lantern or a lamp, and look at the moon."
+                                           ],
+                                  "ask":  "What is the one thing from the last fifteen days you most want to remember?"
+                              },
+                    "pick":  {
+                                 "title":  "Raise the Red Lantern",
+                                 "medium":  "Film · 1991 · Zhang Yimou",
+                                 "hook":  "In a great household in 1920s China, a red lantern is lit outside the room of whichever wife is favoured that night.",
+                                 "body":  [
+                                              "A young woman, played by Gong Li, becomes the fourth wife of a wealthy lord. The film follows the rivalries among the wives in a house governed by ritual.",
+                                              "It is adapted from a novella by Su Tong, and the symmetrical sets, strong colours and the nearly unseen master are unforgettable. It was nominated for the Oscar for Best Foreign Language Film.",
+                                              "It is not a cheerful film, but a masterpiece of visual storytelling."
+                                          ],
+                                 "start":  "About two hours; in Mandarin with subtitles; serious themes.",
+                                 "together":  "Notice how the film uses a single colour. What would you choose for your own house?"
+                             },
+                    "q":  {
+                              "q":  "Which sweet glutinous rice balls are traditionally eaten at the Lantern Festival?",
+                              "o":  [
+                                        "Tangyuan",
+                                        "Mochi cakes",
+                                        "Baozi",
+                                        "Mooncakes"
+                                    ],
+                              "e":  "Tangyuan, round and sweet, symbolise completeness and reunion and are eaten on the fifteenth day."
+                          }
+                }
+            ]
 }
