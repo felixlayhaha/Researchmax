@@ -9405,5 +9405,200 @@
         "start":  "The book is around 370 pages and is a fast read. The first film is about 2 hours 22 minutes.",
         "together":  "Talk about how a television show can make something terrible look normal.",
         "ask":  "What would you want to bring if you were sent into the arena, and who would you want next to you?"
+    },
+    {
+        "id":  "ent-pick-624",
+        "theme":  "e15",
+        "title":  "A Wizard of Earthsea",
+        "hook":  "A proud young wizard releases a shadow into the world, and has to spend the rest of the book finding out how to face it.",
+        "medium":  "Novel · USA · 1968",
+        "body":  [
+                     "A Wizard of Earthsea was written by Ursula K. Le Guin and is set in an archipelago of islands called Earthsea, where magic is real and depends on knowing the true names of things. It follows Ged, a gifted boy from the island of Gont who is sent to the school for wizards on the island of Roke. There, out of pride, he casts a forbidden spell to prove himself to a rival, and brings a shadow into the world that hunts him.",
+                     "Le Guin wrote the book first for young adults, but it has been loved by readers of all ages. It is short and calm in tone, and it is more interested in wisdom than in battles. The magic has rules and costs, and the central idea is balance: every act changes the world, and so a wizard must think before doing anything. The sea and the islands are drawn so carefully that the setting feels like a place that has really existed.",
+                     "It was the first of a series, followed by The Tombs of Atuan, The Farthest Shore and later books, which grew deeper and more varied as the author developed her ideas. Many writers of fantasy, including some who are now famous, have said that the book influenced them. Its school for young wizards came decades before other stories made the idea popular, and it did so with greater seriousness."
+                 ],
+        "start":  "The book is only about 180 pages long, so it can be read over a weekend. An audiobook version is also widely available.",
+        "together":  "Choose a true name for each other, one that describes the way you are at your best.",
+        "ask":  "If you could learn the true name of one thing in the world, what would you choose?"
+    },
+    {
+        "id":  "ent-pick-625",
+        "theme":  "e15",
+        "title":  "Peter Pan",
+        "hook":  "A boy who never grows up takes three children to a land where nobody ages, and where a pirate captain fears a crocodile.",
+        "medium":  "Novel · UK · 1911",
+        "body":  [
+                     "J. M. Barrie first brought Peter Pan to the stage in 1904, in a play called Peter Pan, or The Boy Who Wouldn’t Grow Up, and later turned it into a novel, published in 1911 as Peter and Wendy. The story is about the Darling children, Wendy, John and Michael, who fly out of their nursery window with Peter, and his fairy Tinker Bell, to Neverland. There they meet the Lost Boys, mermaids and a band of pirates led by Captain Hook.",
+                     "Barrie got the idea from his friendship with the sons of a London family, the Llewelyn Davies boys, whom he told stories about pirates and islands. The tale is bright and adventurous, but it is also strangely sad. It is about the pull of childhood, the fear of growing up and the price of staying the same. In the end, Wendy chooses to go home, and Peter does not, and the reader is left to decide who is happier.",
+                     "In 1929, Barrie gave the rights to Peter Pan to Great Ormond Street Hospital, a children’s hospital in London, and the hospital still receives money from it. The story has been retold in films, musicals, ballets and a Disney cartoon, and each generation seems to find something new in it. The original is worth reading because it is funnier, stranger and darker than most adaptations."
+                 ],
+        "start":  "The novel is around 200 pages, and the original play is available to read online. Many stage productions are also filmed.",
+        "together":  "Say which part of being a child you would choose to keep, and which you are glad to have left behind.",
+        "ask":  "Is there an age you would like to stay at forever, and what would you lose by doing so?"
+    },
+    {
+        "id":  "ent-pick-626",
+        "theme":  "e15",
+        "title":  "Matilda",
+        "hook":  "A little girl who reads everything in the library discovers that she has a power, and that the grown-ups around her could do with a lesson.",
+        "medium":  "Novel · UK · 1988",
+        "body":  [
+                     "Matilda was written by Roald Dahl and published in 1988, with illustrations by Quentin Blake. Matilda Wormwood is a very bright girl who has been reading books since she was three, but her parents are not interested in her and prefer to watch television. At school, she meets Miss Honey, a kind teacher, and Miss Trunchbull, the fearsome headmistress who hates children and who is famous for throwing pupils out of windows.",
+                     "The story is funny and quick, and it is on the side of children. Dahl was good at showing how a child sees the world, in which adults can seem huge, unfair and absurd. Matilda discovers that she can move objects with her mind, and she uses her ability, along with her cleverness and her courage, to stand up for herself and for others. It is also a book that celebrates reading, with real authors named in the library scenes.",
+                     "It was made into a film in 1996 directed by Danny DeVito, and into a stage musical by the Royal Shakespeare Company, with music and lyrics by Tim Minchin, which opened in 2010 and has been performed around the world. Both keep the book’s spirit of mischief, though many readers still prefer the original, which is short and sharp and can be finished in an afternoon."
+                 ],
+        "start":  "The book is around 240 pages with illustrations, and suits reading aloud, a chapter a night. The 1996 film runs about 1 hour 38 minutes.",
+        "together":  "Name a book that you read as a child and would like to read again, and explain why.",
+        "ask":  "What is something that adults tell children that you now think was wrong?"
+    },
+    {
+        "id":  "ent-pick-627",
+        "theme":  "e14",
+        "title":  "Terraria",
+        "hook":  "Dig down, build up, and find out why the night has become dangerous, in a world that is made of squares.",
+        "medium":  "Video game · USA · 2011",
+        "body":  [
+                     "Terraria is a two-dimensional sandbox game made by the studio Re-Logic and released in 2011. You begin with a few simple tools in a world that has been generated at random. During the day, you dig for materials, build a home and collect resources, and at night, zombies and other monsters appear. As you go deeper, you find caves, ores and dungeons, and you can craft better tools, armour and weapons.",
+                     "The game is often compared to Minecraft, but it plays in a flat, side-on view, which makes it feel like an adventure game as well. There are hundreds of items, many enemies and a series of large bosses, and the world changes as you defeat them. Non-player characters arrive to live in your town if you build suitable houses, which makes the settlement feel alive.",
+                     "Terraria has been updated for more than ten years, with the developers adding new content for free, and it has sold tens of millions of copies. It is especially good for playing with another person, as you can share a world, divide the jobs of building and fighting and tell each other the stories of how you survived."
+                 ],
+        "start":  "Available on PC, consoles and phones. A world can be played for dozens of hours, and multiplayer is supported online and locally.",
+        "together":  "Agree on one big project, such as a house or a bridge, and build it together before exploring.",
+        "ask":  "Do you prefer to plan carefully before you build something, or to start and see what happens?"
+    },
+    {
+        "id":  "ent-pick-628",
+        "theme":  "e12",
+        "title":  "Age of Empires II",
+        "hook":  "Lead a village from a few peasants to a castle, and decide whether to win by war, trade or wonders.",
+        "medium":  "Video game · USA · 1999",
+        "body":  [
+                     "Age of Empires II: The Age of Kings was made by Ensemble Studios and released in 1999 as a sequel to the earlier game about the ancient world. It is a real-time strategy game set in the Middle Ages. You begin with a handful of villagers and a town centre, collect food, wood, gold and stone, and build an army and a defence. You advance through four ages, from the Dark Age to the Imperial Age, and different civilisations have their own units and strengths.",
+                     "A large part of its appeal is its range of ways of playing. You can battle against computer players or against friends online, or you can play a series of campaigns that tell the stories of historical figures such as Joan of Arc, Saladin, Genghis Khan and Frederick Barbarossa. The campaigns have narration and are a good way of learning about the people and places, though they are an entertainment, not a textbook.",
+                     "The game has had an unusual second life. A Definitive Edition was published in 2019 with updated graphics and many new civilisations, and its community of players has grown again more than twenty years after the first release. It remains easy to understand and difficult to master."
+                 ],
+        "start":  "Available on PC, and the Definitive Edition is also on consoles. The campaigns are a good place to begin before you try online matches.",
+        "together":  "Play a game against the computer on the same side, and decide in advance who is in charge of the economy and who of the army.",
+        "ask":  "If you led a village in the Middle Ages, would you rather be known for your army, your wealth or your wisdom?"
+    },
+    {
+        "id":  "ent-pick-629",
+        "theme":  "e14",
+        "title":  "Factorio",
+        "hook":  "You crash-land on an alien planet and the only way off is to build a factory so large that it launches a rocket.",
+        "medium":  "Video game · Czech Republic · 2020",
+        "body":  [
+                     "Factorio is a game about automation, made by the Czech studio Wube Software. It was available in an early version from 2016 and was fully released in August 2020. You play an engineer who is stranded on a planet, and you begin by collecting resources by hand. Soon you build machines to do the mining, smelting and building for you, and you connect them with belts and pipes into a growing factory.",
+                     "What makes the game compelling is the way that a simple idea grows into something complicated. You find a bottleneck, fix it, and discover another one further down the line. The native creatures of the planet do not like your pollution and will attack your factory, so you also need to defend it. The satisfaction comes from watching a system that you designed run smoothly, with items flowing through it.",
+                     "Many players say that it changes the way they look at the world, as they begin to see logistics, queues and supply chains in everyday life. It has a loyal community that shares designs, and engineers and programmers have often praised it. It is also a very good game for two or more players to solve together, as one can design and the other can build."
+                 ],
+        "start":  "Available on PC. The first hour has a tutorial, and a full game can take dozens of hours. Co-operative multiplayer is supported.",
+        "together":  "Set a goal for the first session, such as automating one item, and see if you can reach it in an hour.",
+        "ask":  "What is a task in your own life that you would like to automate completely, and what would be lost if you did?"
+    },
+    {
+        "id":  "ent-pick-630",
+        "theme":  "e14",
+        "title":  "Balatro",
+        "hook":  "Poker hands, but with jokers that bend the rules, and a score that can climb into the millions.",
+        "medium":  "Video game · Canada · 2024",
+        "body":  [
+                     "Balatro was released in 2024 and was made almost entirely by a single developer who uses the name LocalThunk. It is a roguelike deck-builder based on poker. In each round, you must reach a target score by playing poker hands from the cards you are dealt. Between rounds, you visit a shop where you can buy joker cards, which change the rules in odd and powerful ways, as well as upgrades for your hands and changes to your deck.",
+                     "The game is easy to learn if you know what a flush or a pair is, but the combinations of jokers give it great depth. One joker might double your score for every heart you play, another might give you extra cards, and combining them can lead to scores far beyond what seems possible. When it works, it is thrilling, and when it fails, it is usually because you were greedy.",
+                     "Balatro was a surprise hit and sold millions of copies. It won several awards, including best independent game and best debut at The Game Awards at the end of 2024. Its success is a good example of how a clear idea and careful design can reach a large audience even when the game is made by one person."
+                 ],
+        "start":  "Available on PC, consoles and phones. A run takes about 30 to 60 minutes. Despite the poker theme, there is no gambling with money.",
+        "together":  "Take turns choosing which joker to buy, and explain your plan aloud before you do so.",
+        "ask":  "Are you more likely to take a safe, steady option or a risky one with a chance of a very large reward?"
+    },
+    {
+        "id":  "ent-pick-631",
+        "theme":  "e9",
+        "title":  "Star Trek: The Next Generation",
+        "hook":  "A new crew, a new Enterprise and a captain who prefers a cup of tea and a debate to a fight.",
+        "medium":  "TV series · USA · 1987",
+        "body":  [
+                     "Star Trek: The Next Generation was created by Gene Roddenberry and ran for seven seasons from 1987 to 1994, with 178 episodes. It is set about a century after the original series, in the twenty-fourth century, aboard the starship Enterprise-D. Its captain, Jean-Luc Picard, played by Patrick Stewart, leads a crew that includes the android Data, the Klingon Worf, the first officer Riker, the counsellor Troi and the doctor Crusher.",
+                     "The programme was more thoughtful than the usual science fiction of its time. Many of its best episodes ask questions about ethics, identity and communication. In The Measure of a Man, a court decides whether Data is a person or property. In Darmok, Picard has to understand an alien species that speaks only in references to stories. In The Inner Light, he lives a whole life in twenty minutes.",
+                     "It also gave the world the Borg, a cybernetic collective, in the two-part episode The Best of Both Worlds, which many fans consider one of the greatest television cliffhangers. The series led to four feature films, and its characters returned in more recent series. It remains a hopeful vision of people working together to explore."
+                 ],
+        "start":  "Each episode is about 45 minutes. The series is available on several streaming services, and the third season onwards is generally considered the strongest.",
+        "together":  "After an episode, each person should say what they would have done as captain in the final scene.",
+        "ask":  "Which of the show’s ideas about the future would you most like to be true?"
+    },
+    {
+        "id":  "ent-pick-632",
+        "theme":  "e9",
+        "title":  "The X-Files",
+        "hook":  "Two FBI agents, one who wants to believe and one who needs proof, investigate the cases that nobody else will touch.",
+        "medium":  "TV series · USA · 1993",
+        "body":  [
+                     "The X-Files was created by Chris Carter and first broadcast in 1993. It follows two FBI agents, Fox Mulder, played by David Duchovny, who believes in the paranormal, and Dana Scully, played by Gillian Anderson, a doctor and sceptic who was assigned to keep an eye on him. Their job is to investigate X-Files, the unsolved cases that involve strange phenomena. The tagline was that the truth is out there.",
+                     "The series mixed two kinds of episodes. Some were stand-alone stories about monsters, mutants and strange coincidences, often frightening and sometimes very funny. Others formed a long storyline about a government conspiracy and the possibility of alien life, which became so tangled that it was hard to follow. Fans often say that the stand-alone episodes are the best ones, especially those by Darin Morgan, such as Clyde Bruckman’s Final Repose.",
+                     "The original run lasted nine seasons, until 2002, and the show returned for new seasons in 2016 and 2018. It shaped the television of the 1990s, from its moody atmosphere to the way fans discussed it online. At its heart is the relationship between the two leads, built on trust and disagreement, and it is what keeps people watching."
+                 ],
+        "start":  "Each episode is about 45 minutes. A good way in is to watch a few stand-alone episodes from the first three seasons.",
+        "together":  "After each episode, vote on whether you are a believer or a sceptic about what you saw.",
+        "ask":  "What is something you would like to believe in, even though you cannot prove it?"
+    },
+    {
+        "id":  "ent-pick-633",
+        "theme":  "e9",
+        "title":  "Arrested Development",
+        "hook":  "A wealthy family loses everything, except its habit of making things worse, in a sitcom packed with jokes that pay off seasons later.",
+        "medium":  "TV comedy · USA · 2003",
+        "body":  [
+                     "Arrested Development was created by Mitchell Hurwitz and first aired on the Fox network in 2003. It follows the Bluth family, whose property business collapses when the father, George, is arrested. Michael, played by Jason Bateman, is the only reasonable one, and he tries to hold the family together while his mother, brother, sister and nephew make the situation worse. The show is told by a narrator, voiced by Ron Howard.",
+                     "It was filmed like a documentary, with handheld cameras, and it was unusually dense. Visual gags appear in the background, a phrase mentioned in one episode is the punchline of another one, and it rewards watching again. Several lines have become famous, such as the one about there always being money in the banana stand. It won the Emmy Award for Outstanding Comedy Series in 2004, but did not attract a large audience at the time.",
+                     "Fox cancelled it after three seasons in 2006, but its audience grew afterwards, and Netflix released two more seasons, in 2013 and 2018. The later seasons are more experimental and divide viewers. Many people think that the first three seasons are the best, and they are a masterclass in how to build a joke over a long time."
+                 ],
+        "start":  "Each episode is about 22 minutes. Start with the first season, and be prepared to rewatch scenes.",
+        "together":  "Keep a list of the running gags you spot, and compare notes after each episode.",
+        "ask":  "Which family in fiction would you least like to be part of, and which would you most like to join?"
+    },
+    {
+        "id":  "ent-pick-634",
+        "theme":  "e9",
+        "title":  "Community",
+        "hook":  "A group of misfits at a community college form a study group, and then the show turns into a paintball war, a western and a claymation special.",
+        "medium":  "TV comedy · USA · 2009",
+        "body":  [
+                     "Community was created by Dan Harmon and first broadcast in 2009 on NBC. It is set at Greendale Community College, a not very good school where a disgraced lawyer, Jeff Winger, played by Joel McHale, joins a study group with a mix of students, among them played by Donald Glover, Alison Brie, Danny Pudi, Gillian Jacobs and Yvette Nicole Brown. The older student Pierce was played by Chevy Chase, and the dean by Jim Rash.",
+                     "At first it looks like a regular workplace comedy, but it develops into something more daring. Over the series, the characters take part in elaborate paintball games, a clay-animated Christmas, a documentary about a pillow fort, and an episode that splits into seven different timelines depending on who goes to fetch a pizza. It is a show that likes to play with the conventions of television, but it keeps the emotions of its characters real.",
+                     "It ran for six seasons, from 2009 to 2015, the last on Yahoo Screen, and it built a devoted following. Its fans coined a phrase, six seasons and a movie, which became a joke and a rallying cry. The best of the show is its feeling that a group of unlikely friends can become a kind of family."
+                 ],
+        "start":  "Each episode is about 22 minutes. Begin with the first season, and then try the episode called Remedial Chaos Theory.",
+        "together":  "Decide which study group member is most like each of you, and defend your choice.",
+        "ask":  "What group of people made you feel at home when you did not expect it?"
+    },
+    {
+        "id":  "ent-pick-635",
+        "theme":  "e9",
+        "title":  "Agatha Christie’s Poirot",
+        "hook":  "A fussy Belgian detective, a perfect moustache and a drawing room full of suspects, one of whom did it.",
+        "medium":  "TV series · UK · 1989–2013",
+        "body":  [
+                     "Hercule Poirot is a detective created by Agatha Christie. He first appeared in her debut novel, The Mysterious Affair at Styles, published in 1920, and he returned in thirty-three novels, two plays and more than fifty short stories, until Curtain in 1975. Small, vain and brilliant, he relies not on fists but on what he calls the little grey cells, and on his ability to understand people.",
+                     "The television series Agatha Christie’s Poirot was made by ITV and ran from 1989 to 2013. David Suchet played the detective in all of it, and he is widely regarded as the definitive Poirot. He worked hard on the details of the character, from the walk to the voice. Over the years he and the producers adapted every one of the stories, which makes it a rare complete series, and the settings, in the 1930s, are elegant.",
+                     "Among the best-known stories are Murder on the Orient Express, Death on the Nile and The Murder of Roger Ackroyd. They are puzzles, in which the clues are given fairly, and the fun is in trying to solve them before the detective reveals the answer. They are also a picture of a vanished world of trains, hotels and country houses."
+                 ],
+        "start":  "Episodes are about 50 minutes to 1 hour 40 minutes. Murder on the Orient Express and The Murder of Roger Ackroyd make a good start.",
+        "together":  "Before the final reveal of each episode, write down your suspect and compare it with the other person.",
+        "ask":  "Do you prefer to guess the answer to a mystery or to be surprised by it?"
+    },
+    {
+        "id":  "ent-pick-636",
+        "theme":  "e13",
+        "title":  "Sonic the Hedgehog",
+        "hook":  "A blue hedgehog who cannot stop running was Sega\u0027s answer to Mario, and he turned speed into a style of platform game.",
+        "medium":  "Video game · Japan · 1991",
+        "body":  [
+                     "Sonic the Hedgehog was released by Sega in 1991 for the Mega Drive, which was sold in North America as the Genesis. It was made by a team within Sega that included the programmer Yuji Naka, the artist Naoto Ohshima and the designer Hirokazu Yasuhara. The company wanted a mascot to compete with Nintendo\u0027s Mario, and the team created a spiky blue hedgehog with an attitude, who is defined above all by his speed.",
+                     "In the game, Sonic races through colourful levels such as the Green Hill Zone, collecting golden rings that protect him from harm. He rolls into a ball to attack his enemies and to roll down slopes at high speed. The villain is Dr. Robotnik, known in Japan as Dr. Eggman, a mad scientist who turns the animals of the island into robots. The levels reward both quick reflexes and exploration, as there are often several routes to choose from.",
+                     "The game was a great success, and it helped the Mega Drive to compete with the Super Nintendo in the early 1990s. The music, by Masato Nakamura, remains well known. Sonic has since appeared in many sequels, cartoons, comics and films, though fans often say the original is a pleasure to return to, as it is short, bright and easy to pick up."
+                 ],
+        "start":  "The original is included in many collections, such as Sonic Origins, and it takes under two hours to finish. It is also available on phones.",
+        "together":  "Take turns playing a level, and see who can get through the Green Hill Zone fastest, and who can collect the most rings.",
+        "ask":  "Do you enjoy going fast and risking mistakes, or going slowly and getting everything right?"
     }
 ]

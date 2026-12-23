@@ -47156,5 +47156,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  52
+    },
+    {
+        "id":  "k53-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which English city was Stephen Hawking born?",
+        "options":  [
+                        "Oxford",
+                        "Cambridge",
+                        "London",
+                        "Edinburgh"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born there in 1942 and later worked at Cambridge.",
+        "source":  "https://en.wikipedia.org/wiki/Stephen_Hawking",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-002",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What does Hawking radiation suggest happens to black holes?",
+        "options":  [
+                        "They slowly lose energy and can evaporate",
+                        "They grow forever",
+                        "They turn into white holes",
+                        "They never change"
+                    ],
+        "answer":  0,
+        "explanation":  "He showed this in 1974 by combining quantum theory with relativity.",
+        "source":  "https://en.wikipedia.org/wiki/Hawking_radiation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-003",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which spacecraft took the Pale Blue Dot photograph of Earth in 1990?",
+        "options":  [
+                        "Voyager 1",
+                        "Apollo 11",
+                        "Hubble",
+                        "Cassini"
+                    ],
+        "answer":  0,
+        "explanation":  "Carl Sagan asked NASA to turn its camera back toward home.",
+        "source":  "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-004",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What was the name of Carl Sagan\u0027s 1980 television series?",
+        "options":  [
+                        "Cosmos",
+                        "Nova",
+                        "The Universe",
+                        "Space Odyssey"
+                    ],
+        "answer":  0,
+        "explanation":  "It was watched by hundreds of millions of people.",
+        "source":  "https://en.wikipedia.org/wiki/Cosmos:_A_Personal_Voyage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "In which year did Richard Feynman share the Nobel Prize in Physics?",
+        "options":  [
+                        "1965",
+                        "1945",
+                        "1975",
+                        "1986"
+                    ],
+        "answer":  0,
+        "explanation":  "It was for his work on quantum electrodynamics.",
+        "source":  "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-006",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What did Feynman put in a glass of ice water at the Challenger hearing?",
+        "options":  [
+                        "A piece of rubber seal",
+                        "A steel bolt",
+                        "A fuel filter",
+                        "A glass tube"
+                    ],
+        "answer":  0,
+        "explanation":  "It lost its flexibility in the cold.",
+        "source":  "https://en.wikipedia.org/wiki/Rogers_Commission_Report",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-007",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which company gave the zipper its name when it used it on boots in 1923?",
+        "options":  [
+                        "B.F. Goodrich",
+                        "Dunlop",
+                        "Michelin",
+                        "Ford"
+                    ],
+        "answer":  0,
+        "explanation":  "The boots were called Zippers.",
+        "source":  "https://en.wikipedia.org/wiki/Zipper",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-008",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which engineer designed the modern zipper with interlocking teeth?",
+        "options":  [
+                        "Gideon Sundback",
+                        "Whitcomb Judson",
+                        "Elias Howe",
+                        "Isaac Singer"
+                    ],
+        "answer":  0,
+        "explanation":  "He patented it in 1917.",
+        "source":  "https://en.wikipedia.org/wiki/Gideon_Sundback",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-009",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Into which sea does the Volga flow?",
+        "options":  [
+                        "The Caspian Sea",
+                        "The Black Sea",
+                        "The Baltic Sea",
+                        "The Aral Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "It ends in a delta near Astrakhan.",
+        "source":  "https://en.wikipedia.org/wiki/Volga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-010",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which Russian painter made Barge Haulers on the Volga?",
+        "options":  [
+                        "Ilya Repin",
+                        "Wassily Kandinsky",
+                        "Marc Chagall",
+                        "Kazimir Malevich"
+                    ],
+        "answer":  0,
+        "explanation":  "He painted it in the early 1870s.",
+        "source":  "https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-011",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which is the longest river in Asia?",
+        "options":  [
+                        "The Yangtze",
+                        "The Mekong",
+                        "The Ganges",
+                        "The Indus"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about 6,300 kilometres long.",
+        "source":  "https://en.wikipedia.org/wiki/Yangtze",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which freshwater dolphin of the Yangtze was declared functionally extinct after a 2006 survey?",
+        "options":  [
+                        "The baiji",
+                        "The finless porpoise",
+                        "The manatee",
+                        "The narwhal"
+                    ],
+        "answer":  0,
+        "explanation":  "It had lived in the river for millions of years.",
+        "source":  "https://en.wikipedia.org/wiki/Baiji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-013",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "About how fast did Concorde cruise?",
+        "options":  [
+                        "Twice the speed of sound",
+                        "Half the speed of sound",
+                        "Ten times the speed of sound",
+                        "Exactly the speed of sound"
+                    ],
+        "answer":  0,
+        "explanation":  "It flew at around Mach 2.",
+        "source":  "https://en.wikipedia.org/wiki/Concorde",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-014",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "In which year did Concorde make its last commercial flights?",
+        "options":  [
+                        "2003",
+                        "1989",
+                        "2010",
+                        "1995"
+                    ],
+        "answer":  0,
+        "explanation":  "The fleet was retired by British Airways and Air France.",
+        "source":  "https://en.wikipedia.org/wiki/Concorde",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-015",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Where was sugarcane first domesticated?",
+        "options":  [
+                        "New Guinea",
+                        "Brazil",
+                        "Egypt",
+                        "Mexico"
+                    ],
+        "answer":  0,
+        "explanation":  "It then spread to India and beyond.",
+        "source":  "https://en.wikipedia.org/wiki/Sugarcane",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-016",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which root crop, besides sugarcane, is a major source of sugar?",
+        "options":  [
+                        "Sugar beet",
+                        "Potato",
+                        "Carrot",
+                        "Turnip"
+                    ],
+        "answer":  0,
+        "explanation":  "It grows in cool climates.",
+        "source":  "https://en.wikipedia.org/wiki/Sugar_beet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Who patented the cotton gin in 1793?",
+        "options":  [
+                        "Eli Whitney",
+                        "Richard Arkwright",
+                        "James Hargreaves",
+                        "Samuel Crompton"
+                    ],
+        "answer":  0,
+        "explanation":  "It separated cotton fibre from the seeds much faster than by hand.",
+        "source":  "https://en.wikipedia.org/wiki/Cotton_gin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What caused the Cotton Famine in Lancashire in the early 1860s?",
+        "options":  [
+                        "The American Civil War",
+                        "The Napoleonic Wars",
+                        "The Crimean War",
+                        "The First World War"
+                    ],
+        "answer":  0,
+        "explanation":  "Southern ports were blockaded and raw cotton ran short.",
+        "source":  "https://en.wikipedia.org/wiki/Lancashire_Cotton_Famine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-019",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who built the pedal-less running machine of 1817?",
+        "options":  [
+                        "Karl von Drais",
+                        "John Kemp Starley",
+                        "John Boyd Dunlop",
+                        "Pierre Michaux"
+                    ],
+        "answer":  0,
+        "explanation":  "He showed it in Mannheim.",
+        "source":  "https://en.wikipedia.org/wiki/Karl_Drais",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What did John Boyd Dunlop develop in 1888 that made bicycle rides smoother?",
+        "options":  [
+                        "The air-filled rubber tyre",
+                        "The chain drive",
+                        "The disc brake",
+                        "The gear hub"
+                    ],
+        "answer":  0,
+        "explanation":  "He first fitted them to his son\u0027s tricycle.",
+        "source":  "https://en.wikipedia.org/wiki/John_Boyd_Dunlop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-021",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which Chinese scholar described a magnetised needle pointing south in 1088?",
+        "options":  [
+                        "Shen Kuo",
+                        "Confucius",
+                        "Sima Qian",
+                        "Zhang Heng"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote it in his Dream Pool Essays.",
+        "source":  "https://en.wikipedia.org/wiki/Shen_Kuo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-022",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Who argued in 1600 that the Earth behaves like a giant magnet?",
+        "options":  [
+                        "William Gilbert",
+                        "Galileo Galilei",
+                        "Isaac Newton",
+                        "Edmond Halley"
+                    ],
+        "answer":  0,
+        "explanation":  "He published De Magnete.",
+        "source":  "https://en.wikipedia.org/wiki/William_Gilbert_(physician)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-023",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In the word origami, what does kami mean?",
+        "options":  [
+                        "Paper",
+                        "Fold",
+                        "Crane",
+                        "Art"
+                    ],
+        "answer":  0,
+        "explanation":  "Ori means folding.",
+        "source":  "https://en.wikipedia.org/wiki/Origami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "k53-024",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What does the word tsunami mean in Japanese?",
+        "options":  [
+                        "Harbour wave",
+                        "Big storm",
+                        "Deep sea",
+                        "Angry water"
+                    ],
+        "answer":  0,
+        "explanation":  "Fishermen found their harbours wrecked after waves they had not noticed at sea.",
+        "source":  "https://en.wikipedia.org/wiki/Tsunami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote A Wizard of Earthsea?",
+        "options":  [
+                        "Ursula K. Le Guin",
+                        "J. R. R. Tolkien",
+                        "C. S. Lewis",
+                        "Terry Pratchett"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1968.",
+        "source":  "https://en.wikipedia.org/wiki/A_Wizard_of_Earthsea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "On which island is the school for wizards in Earthsea?",
+        "options":  [
+                        "Roke",
+                        "Gont",
+                        "Havnor",
+                        "Atuan"
+                    ],
+        "answer":  0,
+        "explanation":  "Ged goes there from his home island of Gont.",
+        "source":  "https://en.wikipedia.org/wiki/A_Wizard_of_Earthsea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Peter Pan?",
+        "options":  [
+                        "J. M. Barrie",
+                        "Lewis Carroll",
+                        "Kenneth Grahame",
+                        "A. A. Milne"
+                    ],
+        "answer":  0,
+        "explanation":  "It first appeared as a play in 1904.",
+        "source":  "https://en.wikipedia.org/wiki/Peter_Pan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which hospital received the rights to Peter Pan in 1929?",
+        "options":  [
+                        "Great Ormond Street Hospital",
+                        "St Thomas\u0027 Hospital",
+                        "Guy\u0027s Hospital",
+                        "The Royal Free"
+                    ],
+        "answer":  0,
+        "explanation":  "Barrie gave it to the children\u0027s hospital in London.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Ormond_Street_Hospital",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the headmistress in Matilda?",
+        "options":  [
+                        "Miss Trunchbull",
+                        "Miss Honey",
+                        "Mrs Wormwood",
+                        "Miss Havisham"
+                    ],
+        "answer":  0,
+        "explanation":  "She is the school\u0027s fearsome head.",
+        "source":  "https://en.wikipedia.org/wiki/Matilda_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote the music and lyrics for the stage musical Matilda?",
+        "options":  [
+                        "Tim Minchin",
+                        "Andrew Lloyd Webber",
+                        "Stephen Sondheim",
+                        "Lin-Manuel Miranda"
+                    ],
+        "answer":  0,
+        "explanation":  "It opened with the Royal Shakespeare Company in 2010.",
+        "source":  "https://en.wikipedia.org/wiki/Matilda_the_Musical",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-007",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What kind of view does Terraria use?",
+        "options":  [
+                        "A two-dimensional side view",
+                        "First-person 3D",
+                        "A top-down map",
+                        "Isometric"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a flat, side-on world.",
+        "source":  "https://en.wikipedia.org/wiki/Terraria",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-008",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which game is Terraria most often compared with?",
+        "options":  [
+                        "Minecraft",
+                        "Tetris",
+                        "Pac-Man",
+                        "Chess"
+                    ],
+        "answer":  0,
+        "explanation":  "Both are sandbox games about digging and building.",
+        "source":  "https://en.wikipedia.org/wiki/Terraria",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-009",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "In which year was Age of Empires II first released?",
+        "options":  [
+                        "1999",
+                        "1992",
+                        "2005",
+                        "2012"
+                    ],
+        "answer":  0,
+        "explanation":  "The Definitive Edition came out in 2019.",
+        "source":  "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-010",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which historical figure has a campaign in Age of Empires II?",
+        "options":  [
+                        "Joan of Arc",
+                        "Julius Caesar",
+                        "Napoleon",
+                        "Cleopatra"
+                    ],
+        "answer":  0,
+        "explanation":  "The campaigns tell stories from the Middle Ages.",
+        "source":  "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-011",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do you launch to escape the planet in Factorio?",
+        "options":  [
+                        "A rocket",
+                        "A boat",
+                        "A balloon",
+                        "A train"
+                    ],
+        "answer":  0,
+        "explanation":  "Building the factory leads up to this goal.",
+        "source":  "https://en.wikipedia.org/wiki/Factorio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-012",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In which country is the studio Wube Software, maker of Factorio, based?",
+        "options":  [
+                        "The Czech Republic",
+                        "Poland",
+                        "Finland",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "The game was fully released in 2020.",
+        "source":  "https://en.wikipedia.org/wiki/Factorio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-013",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which card game is Balatro based on?",
+        "options":  [
+                        "Poker",
+                        "Bridge",
+                        "Solitaire",
+                        "Blackjack"
+                    ],
+        "answer":  0,
+        "explanation":  "You play poker hands to reach a target score.",
+        "source":  "https://en.wikipedia.org/wiki/Balatro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-014",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What are the special cards that change the rules in Balatro called?",
+        "options":  [
+                        "Jokers",
+                        "Wildcards",
+                        "Relics",
+                        "Spells"
+                    ],
+        "answer":  0,
+        "explanation":  "They are bought in the shop between rounds.",
+        "source":  "https://en.wikipedia.org/wiki/Balatro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who played Captain Picard in Star Trek: The Next Generation?",
+        "options":  [
+                        "Patrick Stewart",
+                        "William Shatner",
+                        "Avery Brooks",
+                        "Kate Mulgrew"
+                    ],
+        "answer":  0,
+        "explanation":  "The series ran from 1987 to 1994.",
+        "source":  "https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-016",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Which cybernetic collective appears in The Best of Both Worlds?",
+        "options":  [
+                        "The Borg",
+                        "The Klingons",
+                        "The Romulans",
+                        "The Cardassians"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a famous two-part cliffhanger.",
+        "source":  "https://en.wikipedia.org/wiki/The_Best_of_Both_Worlds_(Star_Trek:_The_Next_Generation)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-017",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Dana Scully in The X-Files?",
+        "options":  [
+                        "Gillian Anderson",
+                        "Jodie Foster",
+                        "Sigourney Weaver",
+                        "Julianna Margulies"
+                    ],
+        "answer":  0,
+        "explanation":  "She plays the sceptical doctor and FBI agent.",
+        "source":  "https://en.wikipedia.org/wiki/The_X-Files",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who created The X-Files?",
+        "options":  [
+                        "Chris Carter",
+                        "Joss Whedon",
+                        "J. J. Abrams",
+                        "Vince Gilligan"
+                    ],
+        "answer":  0,
+        "explanation":  "It first aired in 1993.",
+        "source":  "https://en.wikipedia.org/wiki/The_X-Files",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-019",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which actor plays Michael Bluth in Arrested Development?",
+        "options":  [
+                        "Jason Bateman",
+                        "Will Arnett",
+                        "Michael Cera",
+                        "David Cross"
+                    ],
+        "answer":  0,
+        "explanation":  "He is the one reasonable member of the family.",
+        "source":  "https://en.wikipedia.org/wiki/Arrested_Development_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-020",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who narrates Arrested Development?",
+        "options":  [
+                        "Ron Howard",
+                        "Morgan Freeman",
+                        "Alec Baldwin",
+                        "Stephen Fry"
+                    ],
+        "answer":  0,
+        "explanation":  "He also helped to produce the show.",
+        "source":  "https://en.wikipedia.org/wiki/Arrested_Development_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-021",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of the college in Community?",
+        "options":  [
+                        "Greendale Community College",
+                        "Riverdale College",
+                        "Springfield College",
+                        "Pawnee Community College"
+                    ],
+        "answer":  0,
+        "explanation":  "The study group meets there.",
+        "source":  "https://en.wikipedia.org/wiki/Community_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-022",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which actor played Hercule Poirot in the long-running ITV series?",
+        "options":  [
+                        "David Suchet",
+                        "Peter Ustinov",
+                        "Kenneth Branagh",
+                        "Albert Finney"
+                    ],
+        "answer":  0,
+        "explanation":  "He played the detective from 1989 to 2013.",
+        "source":  "https://en.wikipedia.org/wiki/Agatha_Christie%27s_Poirot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-023",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which year did Poirot first appear in a novel?",
+        "options":  [
+                        "1920",
+                        "1935",
+                        "1950",
+                        "1975"
+                    ],
+        "answer":  0,
+        "explanation":  "The book was The Mysterious Affair at Styles.",
+        "source":  "https://en.wikipedia.org/wiki/Hercule_Poirot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
+    },
+    {
+        "id":  "e53-024",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "What is the name of the villain in the first Sonic the Hedgehog game?",
+        "options":  [
+                        "Dr. Robotnik",
+                        "Bowser",
+                        "Dr. Wily",
+                        "Ganon"
+                    ],
+        "answer":  0,
+        "explanation":  "He is called Dr. Eggman in Japan.",
+        "source":  "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  53
     }
 ]
