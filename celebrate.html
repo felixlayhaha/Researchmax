@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-title="title.home">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Celebrate</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  h1.ch { text-align:center; margin:14px 0 4px; font-size:1.9rem; text-shadow:0 2px 12px rgba(0,0,0,.5); }
+  .sub { text-align:center; color:#e9e2f2; margin:0 0 16px; }
+  .card { background:var(--paper); color:var(--ink); border-radius:16px; padding:16px 18px; margin-bottom:14px; box-shadow:0 4px 18px rgba(0,0,0,.3); }
+  .card h2 { margin:0 0 10px; font-size:1.1rem; }
+  .card label { display:block; font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); margin:10px 0 4px; }
+  .card select, .card input, .card textarea { width:100%; padding:9px 10px; border:1px solid #d9d0c0; border-radius:10px; font:inherit; background:#fff; color:var(--ink); }
+  .card textarea { min-height:70px; resize:vertical; }
+  .row { display:flex; gap:8px; } .row > * { flex:1; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .qc { border:0; border-radius:999px; padding:6px 12px; background:#f1e9d8; color:#4a3a1a; font:inherit; font-size:.88rem; cursor:pointer; }
+  .qc:hover { background:#e8dcc0; }
+  .go { margin-top:12px; border:0; border-radius:999px; padding:10px 20px; font:inherit; font-weight:600; cursor:pointer; background:var(--hol-b1,#2b2140); color:var(--hol-ink,#fff); }
+  .msg { margin-top:8px; min-height:1.2em; font-size:.9rem; }
+  .ok { color:#1f6b3a; } .err { color:#a32d2d; }
+  .item { display:flex; justify-content:space-between; gap:10px; align-items:flex-start; padding:9px 0; border-top:1px solid #eadfcc; }
+  .item:first-of-type { border-top:0; } .item small { color:var(--muted); display:block; }
+  .item .x { border:0; background:none; color:#a32d2d; cursor:pointer; font:inherit; }
+  .gr { padding:10px 12px; border-radius:12px; background:#f6f0e3; margin-bottom:8px; line-height:1.45; }
+  .gr small { display:block; color:var(--muted); margin-top:2px; }
+  .empty { color:var(--muted); }
+  .up a { display:flex; justify-content:space-between; gap:10px; color:inherit; text-decoration:none; padding:8px 0; border-top:1px solid #eadfcc; }
+  .up a:first-of-type { border-top:0; }
+</style>
+</head>
+<body data-nobanner>
+<main>
+  <a class="home" href="index.html">← Home</a>
+  <h1 class="ch">Celebrate</h1>
+  <p class="sub">Send a greeting, keep birthdays and anniversaries, and see what is coming up.</p>
+
+  <div class="card" id="sendCard">
+    <h2>💌 Send a greeting</h2>
+    <div id="noGroup" class="empty" hidden>Join or create a group first, then you can send greetings to the people in it. <a href="groups.html">Open Groups</a></div>
+    <div id="form">
+      <div class="row">
+        <div><label for="grp">Group</label><select id="grp"></select></div>
+        <div><label for="to">To</label><select id="to"></select></div>
+      </div>
+      <label for="occ">Occasion</label><select id="occ"></select>
+      <div class="chips" id="quick"></div>
+      <label for="body">Your message</label>
+      <textarea id="body" maxlength="200" placeholder="Merry Christmas!" data-share-edit="greeting"></textarea>
+      <button class="go" id="send">Send greeting</button>
+      <div class="msg" id="sendMsg"></div>
+    </div>
+  </div>
+
+  <div class="card"><h2>📬 Greetings for you</h2><div id="inbox"><span class="empty">Checking…</span></div></div>
+
+  <div class="card">
+    <h2>🎂 Birthdays and anniversaries</h2>
+    <div id="spList"><span class="empty">Checking…</span></div>
+    <div id="spForm">
+      <label>Add a day for your group</label>
+      <div class="row">
+        <select id="spKind"><option value="birthday">Birthday</option><option value="anniversary">Anniversary</option></select>
+        <input id="spLabel" maxlength="40" placeholder="Whose? e.g. Sam, or Our anniversary">
+      </div>
+      <div class="row" style="margin-top:8px">
+        <select id="spMonth"></select>
+        <input id="spDay" type="number" min="1" max="31" placeholder="Day">
+        <input id="spYear" type="number" min="1900" max="2100" placeholder="Year (optional)">
+      </div>
+      <button class="go" id="spAdd">Add</button>
+      <div class="msg" id="spMsg"></div>
+    </div>
+  </div>
+
+  <div class="card up"><h2>🗓️ Coming up</h2><div id="up"></div></div>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="holidays.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script>
+const T = window.Together, H = window.TogetherHol, C = window.TogetherCloud, $ = id => document.getElementById(id);
+const esc = s => T.esc(String(s == null ? '' : s));
+let groups = [], members = {}, qOcc = new URLSearchParams(location.search).get('o');
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+function say(id, text, ok) { const el = $(id); el.className = 'msg ' + (ok ? 'ok' : 'err'); el.textContent = text; }
+function errText(e) {
+  const m = (e && e.message) || '';
+  if (m.indexOf('slow') >= 0) return 'That is a lot of greetings for one day. Try again tomorrow.';
+  if (m.indexOf('notmember') >= 0) return 'That person is not in this group.';
+  if (m.indexOf('toobig') >= 0) return 'You have added the most days allowed for this group.';
+  if (m.indexOf('badbody') >= 0) return 'Check the message and the details, then try again.';
+  if (m.indexOf('function') >= 0 || m.indexOf('Could not find') >= 0) return 'This needs a one-time database update. Ask the site owner to run the holidays SQL.';
+  return 'That did not work. Try again in a moment.';
+}
+
+function fillOccasions() {
+  const sel = $('occ'), want = qOcc || H.defaultOccasion();
+  sel.innerHTML = H.OCC.map(o => '<option' + (o === want ? ' selected' : '') + '>' + esc(o) + '</option>').join('');
+  chips();
+}
+function chips() {
+  const q = H.QUICK[$('occ').value] || [];
+  $('quick').innerHTML = q.map(x => '<button type="button" class="qc">' + esc(x) + '</button>').join('');
+}
+async function loadMembers() {
+  const code = $('grp').value; if (!code) return;
+  const to = $('to'); to.innerHTML = '<option value="">Everyone in the group</option>';
+  try {
+    if (!members[code]) members[code] = await C.board(code);
+    members[code].filter(m => !m.is_me).forEach(m => { const o = document.createElement('option'); o.value = m.nickname; o.textContent = m.nickname; to.appendChild(o); });
+  } catch (e) {}
+}
+
+async function loadGroups() {
+  if (!C || !C.configured) { $('noGroup').hidden = false; $('form').hidden = true; $('spForm').hidden = true; return; }
+  try { groups = (await C.myGroups()) || []; } catch (e) { groups = []; }
+  if (!groups.length) { $('noGroup').hidden = false; $('form').hidden = true; $('spForm').hidden = true; $('inbox').innerHTML = '<span class="empty">Join a group to send and receive greetings.</span>'; $('spList').innerHTML = '<span class="empty">Join a group to share birthdays and anniversaries.</span>'; return; }
+  $('grp').innerHTML = groups.map(g => '<option value="' + esc(g.code) + '">' + esc(g.name) + '</option>').join('');
+  await loadMembers(); inbox(); specials();
+}
+
+async function inbox() {
+  try {
+    const rows = await C.myGreetings();
+    if (!rows || !rows.length) { $('inbox').innerHTML = '<span class="empty">Nothing yet. Greetings people send you will show here for two weeks.</span>'; return; }
+    $('inbox').innerHTML = rows.map(r => '<div class="gr">' + esc(r.body) + '<small>' + esc(r.nickname) + ' · ' + esc(r.occasion) + (r.to_all ? ' · to ' + esc(r.group_name) : '') + ' · ' + esc(new Date(r.created_at).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })) + '</small></div>').join('');
+    try { localStorage.setItem('together.greetseen', String(Math.max.apply(null, rows.map(r => Number(r.id))))); } catch (e) {}
+  } catch (e) { $('inbox').innerHTML = '<span class="empty">' + esc(errText(e)) + '</span>'; }
+}
+
+async function specials() {
+  try {
+    const rows = await H.refreshSpecials(true);
+    renderUp(rows);
+    if (!rows.length) { $('spList').innerHTML = '<span class="empty">No birthdays or anniversaries yet. Add the first one below.</span>'; return; }
+    const t = H.today();
+    const list = rows.map(r => ({ r, n: H.nextOccurrence(r, t) })).sort((a, b) => a.n - b.n);
+    $('spList').innerHTML = list.map(x => '<div class="item"><div>' + (x.r.kind === 'birthday' ? '🎂 ' : '💞 ') + esc(H.specialLabel(x.r, x.n)) + '<small>' + esc(H.fmt(x.n)) + ' · ' + esc(x.r.group_name) + ' · added by ' + esc(x.r.mine ? 'you' : x.r.nickname) + '</small></div>' +
+      (x.r.mine ? '<button class="x" data-id="' + x.r.id + '">Remove</button>' : '') + '</div>').join('');
+  } catch (e) { $('spList').innerHTML = '<span class="empty">' + esc(errText(e)) + '</span>'; renderUp([]); }
+}
+
+function renderUp() {
+  const t = H.today(), ev = H.events(t, t + 400);
+  const rows = [];
+  ev.forEach(e => {
+    if (e.kind === 'journey') rows.push({ n: e.start, t: e.meta.emoji + ' ' + e.meta.short + ' (' + e.j.len + ' days)', href: 'season.html?j=' + e.j.id });
+    else if (e.kind === 'day') rows.push({ n: e.start, t: e.h.emoji + ' ' + e.h.name, href: 'celebrate.html?o=' + encodeURIComponent(e.h.occ) });
+    else rows.push({ n: e.start, t: (e.r.kind === 'birthday' ? '🎂 ' : '💞 ') + H.specialLabel(e.r, e.start), href: 'celebrate.html?o=' + encodeURIComponent(e.r.kind === 'birthday' ? 'Birthday' : 'Anniversary') });
+  });
+  rows.sort((a, b) => a.n - b.n);
+  $('up').innerHTML = rows.slice(0, 8).map(r => { const d = r.n - t; return '<a href="' + esc(r.href) + '"><span>' + esc(r.t) + '</span><small>' + (d <= 0 ? 'now' : d === 1 ? 'tomorrow' : 'in ' + d + ' days · ' + esc(H.fmt(r.n, { day: 'numeric', month: 'short' }))) + '</small></a>'; }).join('') || '<span class="empty">Nothing in the next year.</span>';
+}
+
+$('occ').onchange = chips;
+$('grp').onchange = loadMembers;
+$('quick').onclick = e => { const b = e.target.closest('.qc'); if (b) { $('body').value = b.textContent; $('body').focus(); } };
+$('send').onclick = async () => {
+  const body = $('body').value.trim();
+  if (!body) { say('sendMsg', 'Write a message or tap one of the suggestions.', false); return; }
+  $('send').disabled = true;
+  try { await C.sendGreeting($('grp').value, $('to').value, $('occ').value, body); $('body').value = ''; say('sendMsg', 'Sent! ' + ($('to').value ? $('to').value : 'Your group') + ' will see it on their home page.', true); }
+  catch (e) { say('sendMsg', errText(e), false); }
+  $('send').disabled = false;
+};
+$('spMonth').innerHTML = MONTHS.map((m, i) => '<option value="' + (i + 1) + '">' + m + '</option>').join('');
+$('spAdd').onclick = async () => {
+  const label = $('spLabel').value.trim(), day = Number($('spDay').value), month = Number($('spMonth').value), year = $('spYear').value ? Number($('spYear').value) : null;
+  if (!label) { say('spMsg', 'Add a name, such as Sam or Our anniversary.', false); return; }
+  if (!(day >= 1 && day <= 31)) { say('spMsg', 'Enter the day of the month.', false); return; }
+  if (new Date(Date.UTC(2024, month - 1, day)).getUTCMonth() !== month - 1) { say('spMsg', 'That date does not exist.', false); return; }
+  $('spAdd').disabled = true;
+  try { await C.addSpecialDay($('grp').value, $('spKind').value, label, month, day, year); $('spLabel').value = ''; $('spDay').value = ''; $('spYear').value = ''; say('spMsg', 'Added. Everyone in the group will see it on the day.', true); specials(); }
+  catch (e) { say('spMsg', errText(e), false); }
+  $('spAdd').disabled = false;
+};
+$('spList').onclick = async e => {
+  const b = e.target.closest('.x'); if (!b) return;
+  try { await C.deleteSpecialDay(Number(b.dataset.id)); specials(); } catch (er) { say('spMsg', errText(er), false); }
+};
+fillOccasions(); renderUp(); loadGroups();
+</script>
+</body>
+</html>

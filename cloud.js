@@ -105,6 +105,11 @@
     myReminders: () => rpc('my_reminders'),
     markRemindersRead: ids => rpc('mark_reminders_read', { p_ids: ids }),
     chatUnread: (codes, seen) => rpc('chat_unread', { p_codes: codes, p_seen: seen }),
+    sendGreeting: (code, toNick, occasion, body) => rpc('send_greeting', { p_code: code, p_to_nick: toNick || '', p_occasion: occasion, p_body: body }),
+    myGreetings: () => rpc('my_greetings'),
+    addSpecialDay: (code, kind, label, month, day, year) => rpc('add_special_day', { p_code: code, p_kind: kind, p_label: label, p_month: month, p_day: day, p_year: year || null }),
+    deleteSpecialDay: id => rpc('delete_special_day', { p_id: id }),
+    groupSpecialDays: codes => rpc('group_special_days', { p_codes: codes }),
     streakOf
   };
 })();

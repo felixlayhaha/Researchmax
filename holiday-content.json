@@ -1,0 +1,185 @@
+{
+"xmas":[
+{"name":"Christmas Eve","emoji":"⭐","line":"The night before. Light a candle, put the kettle on, and learn one thing together.",
+ "topic":{"title":"Christmas Eve around the world: the night that gets its own traditions","hook":"In much of the world Christmas Eve, not Christmas Day, is when the celebration really happens.","body":[
+ "In Spain and Latin America the big meal is *Nochebuena*, the “good night”, eaten late and often followed by Midnight Mass. In Germany and much of central and northern Europe, gifts are opened on *Heiligabend*, Holy Evening, and in Sweden the family sits down together at three in the afternoon to watch the same Donald Duck cartoon special, a ritual broadcast every year since 1959.",
+ "Iceland has its own bookish habit, the *Jólabókaflóð*, or “Christmas book flood”. Books are the traditional gift, exchanged on Christmas Eve, and the evening is for reading them, often with chocolate. Publishers release most of their new titles in the weeks before, which is why the season sets the country’s publishing calendar.",
+ "Why the evening before? One reason is how the day used to be counted: in the old church reckoning a day began at sunset, so the evening of the 24th already belonged to Christmas. Another is simple practicality. A late night feast and a midnight service build the anticipation in a way that a morning routine does not.",
+ "However you spend it, there is something worth noticing: nearly every culture treats the night as a threshold, a hush before something. Tonight, ask each other which Christmas Eve ritual you would keep if you could only keep one."],
+ "ask":"Which Christmas Eve ritual, from any country, would you like to borrow for next year?"},
+ "pick":{"title":"The Muppet Christmas Carol","medium":"Film · 1992 · Brian Henson","hook":"Dickens’s ghost story, told by Kermit, Miss Piggy and Michael Caine playing it completely straight.","body":[
+ "Michael Caine plays Ebenezer Scrooge with total sincerity while the Muppets fill in around him: Kermit as Bob Cratchit, Miss Piggy as Emily Cratchit, and Gonzo as Dickens himself, narrating with Rizzo the Rat.",
+ "Much of the dialogue comes straight from the book, which is one reason it is so often named among the best adaptations. The songs, by Paul Williams, give the story a warmth the grim source sometimes keeps hidden.",
+ "It was the first Muppet film made after Jim Henson’s death in 1990, directed by his son Brian, and it is dedicated to Jim and to Richard Hunt."],
+ "start":"It runs about 85 minutes and is on most streaming services at Christmas time. Good for all ages.","together":"Pause at the Ghost of Christmas Yet to Come and ask: what would you want a ghost to show you about your own year?"},
+ "q":{"q":"In which European country is it a tradition to give books on Christmas Eve and read them that night, known as the “Christmas book flood”?","o":["Iceland","Italy","Portugal","Greece"],"e":"The Jólabókaflóð is Icelandic: books are exchanged on Christmas Eve and read that night."}},
+
+{"name":"A partridge in a pear tree","emoji":"🍐","line":"Day 1 of the Twelve Days. Christmas does not end tonight; it only starts.",
+ "topic":{"title":"The Twelve Days of Christmas: a song that began as a game","hook":"The twelve days begin on Christmas Day, not end on it. The song is older than most people think.","body":[
+ "In the church calendar Christmas lasts twelve days, from 25 December to 5 January, with Epiphany on the 6th. The song counts those days. The first known printing is from England in 1780, in a children’s book called *Mirth without Mischief*, where it appears as a memory game: players recited the growing list of gifts, and anyone who made a mistake paid a small forfeit, such as a kiss or a sweet.",
+ "The tune most of us sing is not the original. It comes from an arrangement made in 1909 by the English composer Frederic Austin, who also gave it the slowed-down flourish on “five gold rings”. Earlier versions had different melodies, and the words varied from place to place. Some versions even had “four colly birds”, an old word for blackbirds, which later turned into “calling birds”.",
+ "You may have heard that the song was a secret code for persecuted Catholics, with each gift standing for a point of doctrine. It is a nice story, but there is no evidence for it from before the twentieth century, and historians treat it as a modern legend.",
+ "What the song really shows is how much a list can delight. Tonight, try to remember all the gifts without looking, and see how far you get."],
+ "ask":"How many of the twelve gifts can you each recall without help?"},
+ "pick":{"title":"A Christmas Carol","medium":"Book · 1843 · Charles Dickens","hook":"A short novel that arguably did more than any other to shape the modern idea of Christmas.","body":[
+ "Dickens wrote it in a few weeks in late 1843, and it was on sale before Christmas that year. It follows Ebenezer Scrooge through a night of visits from the ghost of his dead partner and three spirits.",
+ "The book is only about 30,000 words, which makes it one of the most readable classics, and it works well read aloud. Dickens himself gave public readings of it for years.",
+ "It popularised phrases such as “Bah! Humbug!” and “Merry Christmas” as a heartfelt greeting, and its emphasis on generosity helped fix the season’s tone."],
+ "start":"Free in the public domain; many audiobook versions run about three hours.","together":"Read one stave aloud each evening of the twelve days, taking turns."},
+ "q":{"q":"The melody most people sing for “The Twelve Days of Christmas” comes from an arrangement made in 1909 by which English composer?","o":["Frederic Austin","Edward Elgar","Gustav Holst","Ralph Vaughan Williams"],"e":"Frederic Austin’s 1909 arrangement gave the song its familiar tune and the long “five gold rings”."}},
+
+{"name":"Two turtle doves","emoji":"🕊️","line":"Day 2: the day after. A good day to rest, to walk, and to wonder why it has so many names.",
+ "topic":{"title":"Boxing Day and St Stephen’s Day: the day after Christmas has two lives","hook":"One name comes from alms boxes, the other from a saint, and a wren is involved.","body":[
+ "In Britain and many Commonwealth countries 26 December is Boxing Day. The most common explanation is that servants and tradespeople, who worked on Christmas Day, were given a box of gifts or money the day after, and that churches opened their alms boxes to help the poor. The exact origin is debated, but the “box” part is not.",
+ "In Ireland the same day is St Stephen’s Day, named for the first Christian martyr, and it comes with an unusual custom. On *Lá an Dreoilín*, Wren Day, groups called wrenboys dress in straw costumes and go from house to house with music. The tradition once involved hunting a wren; today a fake bird is used.",
+ "St Stephen’s feast also gives us the carol “Good King Wenceslas”, whose story begins “on the Feast of Stephen”. The words were written by John Mason Neale in 1853 about a real tenth-century duke of Bohemia, Václav.",
+ "One day, many ways to spend it: sport, leftovers, long walks, or a nap. Whichever you choose, the day after the feast is a quiet pleasure of its own."],
+ "ask":"Do you prefer the day before a celebration, the day itself, or the day after?"},
+ "pick":{"title":"The Snowman","medium":"Animated short · 1982 · Dianne Jackson, from Raymond Briggs","hook":"Twenty-six minutes with no spoken words, and one of Britain’s most loved Christmas films.","body":[
+ "A boy builds a snowman that comes to life at midnight, and the two fly over the winter landscape. It is based on Raymond Briggs’s 1978 picture book, which tells its story with no text.",
+ "The film adds music by Howard Blake. “Walking in the Air”, sung in the film by a choirboy, became a hit in the UK.",
+ "It has been shown on British television almost every Christmas since 1982 and has a gentle, bittersweet ending."],
+ "start":"About 26 minutes; easy to find on streaming services or DVD.","together":"Afterwards, talk about what you would do with one night of flying."},
+ "q":{"q":"In Ireland, what is 26 December called?","o":["St Stephen’s Day","Twelfth Night","Epiphany","Candlemas"],"e":"Ireland calls 26 December St Stephen’s Day, the same date known as Boxing Day in Britain."}},
+
+{"name":"Three French hens","emoji":"🐔","line":"Day 3: something sweet. Today’s topic is a cake that looks like firewood.",
+ "topic":{"title":"The bûche de Noël: the Yule log you can eat","hook":"A cake shaped like a log, rolled and iced to look like bark. Its story begins with a real log.","body":[
+ "The *bûche de Noël* is a rolled sponge cake filled with cream and covered in chocolate icing, decorated to look like a piece of firewood, often with a sugar mushroom or a sprig of holly. It is the traditional dessert of a French Christmas.",
+ "It descends from the Yule log, a large log burned in the hearth over the twelve days of Christmas in many parts of Europe. People saved a piece of the charred wood to bring luck or protect the house through the year. Where the custom began is uncertain, though it was well established in Europe by the early modern period.",
+ "The cake itself is newer. The most common account is that pastry chefs in nineteenth-century France turned the hearth log into a dessert, and by the late 1800s it was a staple of bakery windows. Cooks today use many flavours, from chestnut to coffee.",
+ "A dessert that imitates a fire is a pleasingly odd idea: it keeps a tradition alive in a house that may no longer have a hearth."],
+ "ask":"Which tradition in your family has outlived the thing it was originally for?"},
+ "pick":{"title":"Love Actually","medium":"Film · 2003 · Richard Curtis","hook":"A web of intersecting love stories set in the five weeks before Christmas in London.","body":[
+ "Writer-director Richard Curtis gathers a very large British cast, including Hugh Grant, Emma Thompson, Colin Firth, Bill Nighy and Liam Neeson, for a set of stories that gradually touch each other.",
+ "It was a box-office success and has become a seasonal ritual for many, though critics have always been divided about it.",
+ "Its opening and closing scenes, filmed in the arrivals hall at Heathrow, give it the idea that real life is full of small, unnoticed affection."],
+ "start":"About two hours; check the age rating, as it contains adult scenes.","together":"Pick the story you find most moving and the one you find least convincing, and compare."},
+ "q":{"q":"The French Christmas cake called the bûche de Noël is shaped like what?","o":["A log","A star","A wreath","A bell"],"e":"The bûche de Noël, or “Christmas log”, imitates the Yule log once burned in the hearth."}},
+
+{"name":"Four calling birds","emoji":"🐦","line":"Day 4: a card in the post. Today’s story is about a robin and a postman.",
+ "topic":{"title":"The first Christmas card, and why the robin got on it","hook":"A civil servant in London had a lot of letters to answer, and invented a shortcut.","body":[
+ "In 1843 Sir Henry Cole, a busy London civil servant who later helped found the Victoria and Albert Museum, commissioned the artist John Callcott Horsley to design a card. About a thousand copies were printed and sold for a shilling each. The central panel showed a family raising a glass, flanked by scenes of feeding and clothing the poor.",
+ "The card caught on slowly and then quickly. Cheaper printing and the arrival of the penny post made sending greetings easy, and by the 1870s Christmas cards were a mass industry.",
+ "Robins began to appear on them for a charming reason. Victorian postmen in Britain wore red tunics and were nicknamed “robins”, so a robin bringing the news became a visual joke that stuck. Today the robin is still the most familiar British Christmas bird.",
+ "A printed card is a small thing, but it carries a very old idea: that someone thought of you at the right moment."],
+ "ask":"Who is one person you have been meaning to write to, and what would you say?"},
+ "pick":{"title":"The Lion, the Witch and the Wardrobe","medium":"Book · 1950 · C. S. Lewis","hook":"A land where it is “always winter and never Christmas”, until Father Christmas arrives.","body":[
+ "Four children find a wardrobe that leads to the land of Narnia, where a White Witch has frozen the country in permanent winter. The book is the first published of the seven Chronicles of Narnia.",
+ "Its Christmas scene, in which Father Christmas gives the children gifts, is one of the best known in children’s literature.",
+ "Lewis was a scholar of medieval literature and a Christian writer, and the story can be read as a straightforward adventure or as an allegory."],
+ "start":"About 200 pages; it reads well aloud over a week of evenings.","together":"Talk about which gift you would want from Father Christmas in Narnia: a tool, not a toy."},
+ "q":{"q":"Who commissioned the first commercially produced Christmas card in 1843?","o":["Sir Henry Cole","Charles Dickens","Prince Albert","Rowland Hill"],"e":"Henry Cole commissioned the card from John Callcott Horsley in 1843."}},
+
+{"name":"Five gold rings","emoji":"💍","line":"Day 5: something to share. A funny film, a warm drink, a lazy afternoon.",
+ "topic":{"title":"The ring: why we exchange them, and why on the fourth finger","hook":"Rings are among the oldest and most widely understood symbols of a promise.","body":[
+ "People have exchanged rings as tokens of commitment for thousands of years. Ancient Egyptians are often credited with early examples, and Romans used iron rings in betrothal customs. Over time the practice spread across Europe and became part of Christian marriage ceremonies.",
+ "The circle has an obvious appeal as a symbol: it has no beginning and no end. The question of which finger is more debated. Romans spoke of a vein running from the fourth finger of the left hand directly to the heart, the *vena amoris*. Modern anatomy shows no such vein, but the idea was repeated for centuries and the custom stuck in many places.",
+ "Not everywhere follows it: in several countries, including Germany, Austria, Russia, and Poland, wedding rings are traditionally worn on the right hand.",
+ "A ring is a very small object carrying a very large meaning. It is a good day to think of the objects that carry meaning in your own home."],
+ "ask":"What small object at home would you save first, and what does it stand for?"},
+ "pick":{"title":"Elf","medium":"Film · 2003 · Jon Favreau","hook":"Will Ferrell as a human raised among Santa’s elves, wandering through New York with total sincerity.","body":[
+ "Buddy, who grew up at the North Pole, travels to New York to find his real father. His enthusiasm for syrup, candy and carols bumps against a very cynical city.",
+ "The comedy depends on Ferrell playing it entirely straight, and on a supporting cast that includes James Caan, Zooey Deschanel and Bob Newhart.",
+ "Many scenes were shot with real passers-by who had no idea a film was being made."],
+ "start":"About an hour and a half; suitable for most ages.","together":"Pick a food you would put on spaghetti if nobody could stop you."},
+ "q":{"q":"In Germany, Austria and Poland, on which hand are wedding rings traditionally worn?","o":["The right hand","The left hand","Either, on the thumb","On a necklace"],"e":"Wedding rings are traditionally worn on the right hand in Germany, Austria and Poland, among other places."}},
+
+{"name":"Six geese a-laying","emoji":"🥚","line":"Day 6: a winter story. Today’s film is about a very unlikely Christmas hero.",
+ "topic":{"title":"Why do we have a tree indoors? The story of the Christmas tree","hook":"Bringing an evergreen into the house in winter is older than Christmas, and Germany did the most to spread it.","body":[
+ "Many winter customs involve evergreens, which stay green when everything else is bare. The decorated Christmas tree as we know it is generally traced to the Germanic lands in the sixteenth and early seventeenth centuries, with early records of trees decorated with apples, nuts and paper roses in towns such as Strasbourg.",
+ "It reached Britain in the early nineteenth century, partly through German-born royals. A widely published 1848 picture of Queen Victoria, Prince Albert and their children around a tree made it a fashion across Britain and America.",
+ "Candles were the original lights, which was as dangerous as it sounds. Electric tree lights arrived in the early twentieth century, and glass baubles, a speciality of Lauscha in Germany, spread through the nineteenth.",
+ "A tree in the middle of a room is a lovely, slightly odd idea. It turns a plain wintry corner into a place to gather."],
+ "ask":"What is the oldest ornament you own, and where did it come from?"},
+ "pick":{"title":"Die Hard","medium":"Film · 1988 · John McTiernan","hook":"An action classic that has been a fixture of Christmas debates ever since.","body":[
+ "New York police officer John McClane, played by Bruce Willis, arrives in Los Angeles on Christmas Eve to see his estranged wife, just as terrorists take over her office building’s Christmas party.",
+ "The film made Willis a star and Alan Rickman, in his film debut as Hans Gruber, an instantly famous villain.",
+ "Whether or not it is a “Christmas film” is a perennial argument. It is set at Christmas and the story concerns a family reunion, so there is at least a case."],
+ "start":"About two hours and ten minutes. It is violent and rated 15 or R, so not for all ages.","together":"Settle the argument: Christmas film or not? Each give one reason."},
+ "q":{"q":"Which northern European country is usually credited with the earliest decorated Christmas trees in the sixteenth century?","o":["Germany","Norway","Spain","Ireland"],"e":"The earliest records of decorated trees come from Germanic towns such as Strasbourg, around the 1500s and early 1600s."}},
+
+{"name":"Seven swans a-swimming","emoji":"🦢","line":"Day 7: New Year’s Eve. Tonight the whole world counts down together.",
+ "topic":{"title":"“Auld Lang Syne”: the song everyone sings and almost nobody knows","hook":"At midnight, hundreds of millions of people sing a song in Scots that most can only half remember.","body":[
+ "“Auld Lang Syne” means roughly “old long since”, or “for the sake of old times”. The words are credited to the Scottish poet Robert Burns, who in the late 1780s sent his own version of an older song he had heard sung to the Scots Musical Museum, a collection of folk songs. It was published in 1796, after his death.",
+ "Burns himself noted he had taken it down from an old man’s singing, so the song is a piece of folk memory rather than something he invented. The tune we know today became attached to the words later, and is one of several that have been used.",
+ "Its link with New Year’s Eve is first of all Scottish, where it is sung at Hogmanay, but it spread through the Scottish diaspora and then with broadcasting. The bandleader Guy Lombardo’s New Year’s Eve broadcasts, which began around 1929, helped make it a fixture in North America.",
+ "At midnight, with crossed hands, you sing about old friendships and a cup of kindness. It is a toast to the people who got you here."],
+ "ask":"Who is one old friend you would like to raise a cup to tonight?"},
+ "pick":{"title":"When Harry Met Sally…","medium":"Film · 1989 · Rob Reiner","hook":"Can men and women be just friends? A comedy about a decade of arguing and an unforgettable New Year’s Eve.","body":[
+ "Billy Crystal and Meg Ryan play two people who meet repeatedly over twelve years and argue about whether friendship between a man and a woman is possible. Nora Ephron wrote the screenplay.",
+ "The film is built around witty conversation and short interviews with elderly couples telling how they met.",
+ "Its ending is set on New Year’s Eve, and it is often chosen as one of the best romantic comedies."],
+ "start":"About an hour and 35 minutes; some adult humour.","together":"Argue the central question for two minutes each, then swap sides."},
+ "q":{"q":"Which Scottish poet is credited with the words of “Auld Lang Syne” as we know them?","o":["Robert Burns","Walter Scott","Robert Louis Stevenson","William McGonagall"],"e":"Robert Burns sent a version to the Scots Musical Museum in the late 1780s; it was published in 1796."}},
+
+{"name":"Eight maids a-milking","emoji":"🥛","line":"Day 8: a fresh start. Today’s topic is about why the year begins today.",
+ "topic":{"title":"Why does the year start on 1 January?","hook":"There is nothing astronomical about it. The date is a political and religious choice that took centuries to settle.","body":[
+ "In ancient Rome the year originally began in March, and the later months still carry the clue: September, October, November and December were once the seventh, eighth, ninth and tenth months. In 153 BC the Roman consuls began to take office on 1 January, and in 45 BC Julius Caesar’s new Julian calendar fixed the year’s start there. January is named for Janus, the god of doorways and beginnings, who looks both ways.",
+ "After the Roman Empire fell, medieval Europe did not agree. Different regions began the year on 25 December, 25 March or Easter. England used 25 March for centuries. Scotland moved to 1 January in 1600, and England and its colonies followed in 1752, when the calendar was also corrected by eleven days.",
+ "So the date we celebrate is a human agreement, built from old Roman habit. That makes it a good moment to start something new: nobody is stopping you.",
+ "Pick one small thing to begin today, and one thing to quietly stop."],
+ "ask":"What is one small habit you want to begin this year, and one you want to leave behind?"},
+ "pick":{"title":"The Vienna New Year’s Concert","medium":"Music · Vienna Philharmonic · since 1939","hook":"A broadcast of waltzes and polkas from the Musikverein in Vienna that millions watch on 1 January.","body":[
+ "The Vienna Philharmonic plays a programme dominated by the Strauss family, with waltzes, polkas and marches, in the Golden Hall of the Musikverein. It is broadcast to dozens of countries.",
+ "The first concert was held on 31 December 1939, and from 1941 it has taken place on 1 January. A different conductor leads each year.",
+ "Traditions include the encore of “The Blue Danube” and the Radetzky March, with the audience clapping along."],
+ "start":"Highlights and past concerts are easy to find online; the full concert runs about two hours.","together":"Waltz in the living room. It does not need to be good."},
+ "q":{"q":"Which Roman ruler’s calendar reform of 45 BC fixed 1 January as the start of the year?","o":["Julius Caesar","Augustus","Nero","Constantine"],"e":"The Julian calendar, introduced by Julius Caesar in 45 BC, began the year on 1 January."}},
+
+{"name":"Nine ladies dancing","emoji":"💃","line":"Day 9: the ballet of the season. A story about a nutcracker and a very large mouse.",
+ "topic":{"title":"The Nutcracker: the flop that became Christmas","hook":"It opened in St Petersburg in 1892 to a lukewarm reception. Now many ballet companies rely on it every December.","body":[
+ "*The Nutcracker* premiered at the Mariinsky Theatre in St Petersburg in December 1892, with music by Pyotr Ilyich Tchaikovsky and choreography credited to Marius Petipa and Lev Ivanov. It is based on a story by E. T. A. Hoffmann, “The Nutcracker and the Mouse King”, through a French adaptation by Alexandre Dumas.",
+ "The first reception was mixed. Critics disliked parts of the staging, though the music was admired, and Tchaikovsky’s suite of orchestral pieces from it was popular even before the ballet itself. The ballet became more regular in the West after the 1950s, particularly in the United States, where it is now a major source of income for many companies.",
+ "The famous “Dance of the Sugar Plum Fairy” uses the celesta, a keyboard instrument that sounds like bells, which Tchaikovsky had discovered in Paris and wanted to bring to Russia.",
+ "Tonight, listen to a few minutes of the score and see if you recognise it. You almost certainly do."],
+ "ask":"Which piece of music instantly takes you back to a particular holiday?"},
+ "pick":{"title":"Billy Elliot","medium":"Film · 2000 · Stephen Daldry","hook":"A boy in a mining town in the north-east of England discovers he wants to be a ballet dancer.","body":[
+ "Set during the 1984–85 miners’ strike in County Durham, the film follows eleven-year-old Billy, who swaps boxing lessons for ballet and then has to convince his family.",
+ "The cast includes Jamie Bell in his first film role and Julie Walters as his dance teacher. Elton John later wrote the music for a stage musical version.",
+ "It is both a funny family story and a portrait of a community under strain."],
+ "start":"About an hour and 50 minutes; some strong language.","together":"Talk about a dream someone in your family was once told to give up, or almost was."},
+ "q":{"q":"Which composer wrote the music for the ballet The Nutcracker, first performed in 1892?","o":["Pyotr Ilyich Tchaikovsky","Sergei Prokofiev","Igor Stravinsky","Modest Mussorgsky"],"e":"Tchaikovsky composed the score, and the ballet premiered in St Petersburg in December 1892."}},
+
+{"name":"Ten lords a-leaping","emoji":"🏔️","line":"Day 10: leap. Today’s story is about people who jump off a hill on purpose.",
+ "topic":{"title":"The Four Hills Tournament: ski jumping’s New Year tradition","hook":"Every year around New Year, the best ski jumpers in the world compete over four Alpine hills.","body":[
+ "The Four Hills Tournament, or *Vierschanzentournee*, takes place in Germany and Austria between late December and early January. The venues are Oberstdorf, Garmisch-Partenkirchen, Innsbruck and Bischofshofen. The first edition was held in the 1952–53 season.",
+ "Competitors are scored on their jump length and their style, and a winner is decided on the total across all four events. Winning every one of the four is extremely rare and is called a “grand slam”, a feat achieved by only a handful of jumpers.",
+ "The event is very popular in German-speaking countries, where New Year’s ski jumping is a family television tradition much as football is elsewhere.",
+ "Leaping is the right spirit for the first days of a year. The trick, as every jumper says, is committing to it."],
+ "ask":"What is something you have been hesitating to try that you would simply have to leap into?"},
+ "pick":{"title":"Cool Runnings","medium":"Film · 1993 · Jon Turteltaub","hook":"A Jamaican bobsled team heads to the Winter Olympics, loosely based on a true story.","body":[
+ "Four Jamaican athletes, some of them sprinters, try to qualify for the 1988 Calgary Winter Olympics in bobsled. John Candy plays their reluctant coach.",
+ "The film is a comedy with real heart. It takes liberties with the facts, but the Jamaican team did compete in Calgary in 1988.",
+ "It is warm, funny and suitable for families, and has the great line about being a winner."],
+ "start":"About an hour and 40 minutes; family friendly.","together":"Each pick a sport you would be terrible at but would try anyway."},
+ "q":{"q":"In which two countries is the Four Hills Tournament in ski jumping held?","o":["Germany and Austria","Norway and Sweden","Finland and Russia","Switzerland and Italy"],"e":"The four venues are Oberstdorf and Garmisch-Partenkirchen in Germany, and Innsbruck and Bischofshofen in Austria."}},
+
+{"name":"Eleven pipers piping","emoji":"🪈","line":"Day 11: a tune that led a town astray. Today’s story is half history, half legend.",
+ "topic":{"title":"The Pied Piper of Hamelin: the legend with a date","hook":"A town in Lower Saxony still remembers the day, 26 June 1284, when its children were said to vanish.","body":[
+ "The story is that the German town of Hamelin was overrun with rats, and a stranger in colourful clothes offered to remove them for a fee. He played his pipe and led the rats into the river. When the town refused to pay, he played again and led away the children, who were never seen again.",
+ "Unusually for a legend, the earliest records give a date. Town documents refer to the event as occurring in 1284, and a lost stained-glass window from around 1300 is thought to have depicted it. The number of children, 130, is given in later sources.",
+ "Historians have proposed many theories: a disease, a children’s crusade, or young people leaving the town to settle new lands in the east. None is certain, and no single explanation is accepted.",
+ "The poem by Robert Browning, published in 1842, made the story famous in English. It leaves us with the moral that promises should be kept."],
+ "ask":"Which old story do you think hides a real event?"},
+ "pick":{"title":"Sing Street","medium":"Film · 2016 · John Carney","hook":"A teenager in 1980s Dublin starts a band to impress a girl, and ends up finding his voice.","body":[
+ "Conor, played by Ferdia Walsh-Peelo, transfers to a rough Dublin school and forms a band with classmates. The songs borrow from the pop and new wave of the time, including Duran Duran and The Cure.",
+ "It was written and directed by John Carney, who also made *Once*, and the original songs are good enough to listen to on their own.",
+ "It is an upbeat film about making things with friends, with a sharp sense of the 1980s."],
+ "start":"About an hour and 45 minutes; some strong language.","together":"Make up the first line of a band’s song about your week, and the band’s name."},
+ "q":{"q":"In which year do the earliest records place the Pied Piper’s legendary event in Hamelin?","o":["1284","1066","1348","1492"],"e":"Town records date the children’s disappearance to 26 June 1284."}},
+
+{"name":"Twelve drummers drumming","emoji":"🥁","line":"Day 12: Twelfth Night. The last evening of the season, and the one with the most customs.",
+ "topic":{"title":"Twelfth Night: the end of Christmas and a play with its name","hook":"The evening of 5 January was once the biggest party of the winter, with a cake, a bean and a mock king.","body":[
+ "Twelfth Night, the eve of Epiphany on 6 January, was in medieval and Tudor England a night of revelry and role reversal, with a “Lord of Misrule” leading the fun. A cake containing a bean was baked, and whoever found it became king or queen of the party.",
+ "A cousin of this custom survives across Europe in the *galette des rois* in France and the *rosca de reyes* in Mexico and Spain, eaten on 6 January with a small figure hidden inside. Whoever finds it wears the paper crown.",
+ "Shakespeare’s comedy *Twelfth Night*, probably written around 1601, may have been first staged for the end of the Christmas season. It is full of mistaken identity, disguise and a world turned upside down, which suits the theme.",
+ "Tradition says that the decorations should come down by Twelfth Night. Tonight, you could take them down together, one ornament at a time, and remember where each came from."],
+ "ask":"What was the best moment of the last twelve days?"},
+ "pick":{"title":"Whiplash","medium":"Film · 2014 · Damien Chazelle","hook":"A young jazz drummer and a ferocious teacher: the most intense film ever made about practice.","body":[
+ "Miles Teller plays Andrew, a student drummer at a New York music conservatory, and J. K. Simmons plays Fletcher, the bandleader who drives him to the edge. Simmons won an Oscar for the role.",
+ "Chazelle made the film from his own experience in a competitive high-school jazz band. It runs just over 100 minutes and ends with a drumming sequence of almost unbearable tension.",
+ "The film asks a hard question, which is where the line sits between pushing someone and breaking them."],
+ "start":"About an hour and 45 minutes; strong language and intense scenes.","together":"Debate the ending: was it triumph or tragedy, or both?"},
+ "q":{"q":"On what date does Epiphany fall, the day after Twelfth Night?","o":["6 January","1 January","25 December","2 February"],"e":"Epiphany is on 6 January, and Twelfth Night is the evening before it."}}
+]
+}

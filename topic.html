@@ -10,6 +10,7 @@
 <body>
 <main>
   <a class="home" href="index.html" data-i18n="home">← Home</a>
+  <div id="holspecial"></div>
   <div id="view" data-i18n="loading">Loading…</div>
   <div class="pager">
     <button id="prev" data-i18n="prev">← Earlier</button>
@@ -20,6 +21,7 @@
 <script src="i18n.js"></script>
 <script src="schedule.js"></script>
 <script src="site.js"></script>
+<script src="holidays.js"></script>
 <script src="config.js"></script>
 <script src="cloud.js"></script>
 <script src="reads.js"></script>
@@ -43,6 +45,7 @@ function render(keepScroll) {
     '<div class="box"><h2>' + I.t('follow') + '</h2><ul>' + t.pointers.map(p => '<li>' + T.inline(p) + '</li>').join('') + '</ul></div>' +
     '<div class="box ask" style="--accent:' + th.acc + '"><h2>' + I.t('ask') + '</h2><p>' + T.inline(t.ask) + '</p></div>';
   T.applyTheme($('hero'), th);
+  if (window.TogetherHol) TogetherHol.renderSpecial('k', T.dayNumber(offset), $('holspecial'));
   $('when').textContent = offset === 0 ? I.t('today') + ' · ' + T.dateLabel(0) : T.dateLabel(offset);
   $('next').disabled = offset >= 0;
   if (!keepScroll) window.scrollTo(0, 0);

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" data-title="title.home">
+<head>
+<script src="redirect.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Together – Festive journey</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .sh { position:relative; overflow:hidden; border-radius:18px; padding:26px 22px 20px; margin-bottom:14px; box-shadow:0 8px 28px rgba(0,0,0,.4); }
+  .sh .glyph { position:absolute; right:-6px; top:-8px; font-size:7.5rem; opacity:.18; line-height:1; pointer-events:none; }
+  .sh .tag { position:relative; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; font-weight:600; opacity:.9; margin-bottom:8px; }
+  .sh h1 { position:relative; margin:0 0 8px; font-size:1.8rem; line-height:1.15; }
+  .sh p { position:relative; margin:0; line-height:1.5; opacity:.95; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; position:relative; }
+  .chip { background:rgba(0,0,0,.28); border-radius:999px; padding:4px 12px; font-size:.85rem; }
+  .game { background:rgba(20,16,40,.6); border:1px solid rgba(255,255,255,.2); border-radius:16px; padding:14px 14px 10px; margin-bottom:14px; }
+  .game h2 { margin:0 0 4px; font-size:1rem; } .game .sub { margin:0 0 12px; font-size:.85rem; opacity:.85; }
+  .string { position:relative; display:flex; flex-wrap:wrap; gap:8px 6px; padding-top:14px; }
+  .string::before { content:''; position:absolute; left:0; right:0; top:6px; height:3px; border-radius:3px; background:var(--hol-acc,#f2c94c); opacity:.55; }
+  .bead { position:relative; width:48px; height:60px; border:0; border-radius:12px; font:inherit; cursor:pointer; color:#fff; background:rgba(255,255,255,.12); display:grid; align-content:center; justify-items:center; gap:2px; }
+  .bead .sym { font-size:1.45rem; line-height:1; } .bead .num { font-size:.72rem; opacity:.85; }
+  .bead.locked { opacity:.4; cursor:default; }
+  .bead.todo .sym { filter:grayscale(1); opacity:.7; }
+  .bead.now { background:var(--hol-b2,#c0392b); outline:2px solid var(--hol-acc,#f2c94c); animation:pulse 1.6s ease-in-out infinite; }
+  .bead.now .sym { filter:none; opacity:1; }
+  .bead.done { background:rgba(255,255,255,.22); }
+  .bead.sel { box-shadow:0 0 0 2px #fff; }
+  .bead.pop { animation:pop .6s ease-out; }
+  @keyframes pulse { 50% { transform:translateY(-3px); } }
+  @keyframes pop { 0% { transform:scale(.6); } 60% { transform:scale(1.35); } 100% { transform:scale(1); } }
+  .day { background:var(--paper); color:var(--ink); border-radius:16px; padding:18px 20px; margin-bottom:14px; box-shadow:0 4px 18px rgba(0,0,0,.3); }
+  .day .dk { font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin-bottom:4px; }
+  .day h2 { margin:0 0 6px; font-size:1.35rem; } .day .ln { margin:0 0 12px; line-height:1.5; }
+  .acts { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
+  .acts a { text-decoration:none; background:var(--hol-b1,#1f4d3a); color:var(--hol-ink,#fff); padding:8px 14px; border-radius:999px; font-size:.9rem; }
+  .qb { border-top:1px solid #e6dfd2; padding-top:12px; }
+  .qb h3 { margin:0 0 10px; font-size:1rem; line-height:1.4; }
+  .opt { display:block; width:100%; text-align:left; margin:0 0 8px; padding:10px 12px; border-radius:10px; border:1px solid #d9d0c0; background:#fff; color:var(--ink); font:inherit; cursor:pointer; }
+  .opt:hover:not(:disabled) { background:#f6f1e6; }
+  .opt.ok { background:#dff3e4; border-color:#7bbf8a; } .opt.bad { background:#fbe3e0; border-color:#d98b83; }
+  .ex { margin:8px 0 0; font-size:.92rem; line-height:1.5; color:#4a443c; }
+  .fin { text-align:center; background:rgba(255,255,255,.14); border-radius:16px; padding:18px; margin-bottom:14px; }
+  .fin .burst { font-size:2.4rem; letter-spacing:.3em; }
+  .fin b { display:block; margin:6px 0 2px; font-size:1.2rem; }
+  .list { background:rgba(20,16,40,.5); border-radius:14px; padding:12px 14px; }
+  .list h2 { margin:0 0 8px; font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:#d9d0e8; }
+  .list a { display:flex; justify-content:space-between; gap:10px; color:#fff; text-decoration:none; padding:8px 4px; border-top:1px solid rgba(255,255,255,.12); }
+  .list a:first-of-type { border-top:0; } .list a small { opacity:.75; }
+</style>
+</head>
+<body data-nobanner>
+<main>
+  <a class="home" href="index.html">← Home</a>
+  <div id="view">Loading…</div>
+</main>
+<script src="i18n.js"></script>
+<script src="schedule.js"></script>
+<script src="site.js"></script>
+<script src="holidays.js"></script>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
+<script>
+const T = window.Together, H = window.TogetherHol, $ = id => document.getElementById(id);
+const esc = s => T.esc(String(s == null ? '' : s));
+let J = null, M = null, C = {}, sel = 0, justLit = -1;
+
+function pickJourney() {
+  const id = new URLSearchParams(location.search).get('j');
+  if (id) { const j = H.journeyById(id); if (j) return j; }
+  const t = H.today();
+  const list = H.journeysAround(t).filter(j => j.start + j.len > t);
+  return list[0] || H.journeysAround(t).slice(-1)[0];
+}
+function sym(i, done) {
+  if (J.type === 'cny') return done ? '🎆' : '🧨';
+  const e = (C[J.type] || [])[i]; return done ? (e && e.emoji || '🎁') : '○';
+}
+function render() {
+  const t = H.today(), st = H.stateOf(J), s = H.stats(J), ent = (C[J.type] || []);
+  const th = H.THEMES[M.theme];
+  const started = t >= J.start, over = t >= J.start + J.len;
+  const dayN = J.start + sel;
+  let h = '<div class="sh" id="sh"><div class="glyph">' + th.glyph + '</div><div class="tag" style="color:' + th.acc + '">' + esc(M.gameName) + '</div>' +
+    '<h1 style="font-family:\'' + th.font + '\',serif">' + esc(M.name) + '</h1>' +
+    '<p>' + esc(H.fmt(J.start)) + ' to ' + esc(H.fmt(J.start + J.len - 1)) + '. Every day has its own topic, pick and question. Answer each day’s question to ' + (J.type === 'cny' ? 'light another firecracker on the string.' : 'hang another ornament on the tree.') + '</p>' +
+    '<div class="chips"><span class="chip">' + s.lit + ' of ' + J.len + ' lit</span>' + (s.streak > 1 ? '<span class="chip">🔥 ' + s.streak + '-day streak</span>' : '') +
+    (!started ? '<span class="chip">Starts in ' + (J.start - t) + (J.start - t === 1 ? ' day' : ' days') + '</span>' : '') + '</div></div>';
+  if (s.all) h += '<div class="fin"><div class="burst">🎆🎇🎆</div><b>' + (J.type === 'cny' ? 'The whole string is lit!' : 'Every ornament is hung!') + '</b>You came back every day of ' + esc(M.short) + '. Send a greeting to celebrate.</div>';
+  h += '<div class="game"><h2>' + esc(M.gameName) + '</h2><p class="sub">' + (J.type === 'cny' ? 'Answer a day’s question to light its firecracker. Missed a day? You can still light it later.' : 'Answer a day’s question to hang its ornament. Missed a day? You can still add it later.') + '</p><div class="string">';
+  for (let i = 0; i < J.len; i++) {
+    const d = J.start + i, done = !!st[i], locked = d > t, now = d === t && !done;
+    h += '<button class="bead ' + (locked ? 'locked ' : '') + (done ? 'done ' : 'todo ') + (now ? 'now ' : '') + (i === sel ? 'sel ' : '') + (i === justLit ? 'pop' : '') + '" data-i="' + i + '" aria-label="' + esc(M.label(i)) + '">' +
+      '<span class="sym">' + sym(i, done) + '</span><span class="num">' + (i === 0 ? 'Eve' : i) + '</span></button>';
+  }
+  h += '</div></div>';
+  const e = ent[sel] || {};
+  const locked = dayN > t;
+  h += '<div class="day"><div class="dk">' + esc(M.label(sel)) + ' · ' + esc(H.fmt(dayN, { weekday: 'long' })) + '</div><h2>' + esc(e.name || '') + '</h2><p class="ln">' + esc(e.line || '') + '</p>';
+  if (locked) h += '<p class="ln"><b>Opens on ' + esc(H.fmt(dayN)) + '.</b> Come back then for the topic, the pick and the question.</p>';
+  else {
+    h += '<div class="acts"><a href="topic.html?d=' + dayN + '">📚 Special topic</a><a href="entertainment.html?d=' + dayN + '">🎬 Special pick</a>' + (dayN === t ? '<a href="wordsearch.html">🔎 Festive word search</a>' : '') + '<a href="celebrate.html?o=' + encodeURIComponent(J.type === 'cny' ? 'Lunar New Year' : (sel >= 7 && sel <= 8 ? 'New Year' : 'Christmas')) + '">💌 Send a greeting</a></div>';
+    if (e.q) {
+      const opts = H.shuffle(e.q.o.map((o, k) => ({ o, ok: k === 0 })), dayN * 7 + J.start);
+      const rec = st[sel];
+      h += '<div class="qb"><h3>' + esc(e.q.q) + '</h3>' + opts.map((x, k) => '<button class="opt' + (rec ? (x.ok ? ' ok' : '') : '') + '" data-ok="' + (x.ok ? 1 : 0) + '"' + (rec ? ' disabled' : '') + '>' + esc(x.o) + '</button>').join('');
+      if (rec) h += '<p class="ex">' + (rec.right ? 'Right! ' : 'Not quite. ') + esc(e.q.e) + (rec.late ? ' (added late)' : '') + '</p>';
+      h += '<p class="ex" id="exs"></p></div>';
+    }
+  }
+  h += '</div>';
+  h += '<div class="list"><h2>All days</h2>' + ent.map((x, i) => '<a href="#" data-i="' + i + '"><span>' + esc((i === 0 ? 'Eve' : 'Day ' + i) + ' · ' + x.name) + '</span><small>' + (st[i] ? 'lit' : (J.start + i > t ? H.fmt(J.start + i, { day: 'numeric', month: 'short' }) : 'open')) + '</small></a>').join('') + '</div>';
+  $('view').innerHTML = h;
+  T.applyTheme($('sh'), th);
+  justLit = -1;
+}
+document.addEventListener('click', ev => {
+  const b = ev.target.closest('.bead,.list a');
+  if (b && b.dataset.i !== undefined) { ev.preventDefault(); sel = Number(b.dataset.i); render(); if (b.matches('.list a')) window.scrollTo(0, 0); return; }
+  const o = ev.target.closest('.opt');
+  if (o && !o.disabled) {
+    const t = H.today(), dayN = J.start + sel;
+    if (dayN > t) return;
+    H.complete(J, sel, o.dataset.ok === '1', dayN < t);
+    justLit = sel; render();
+  }
+});
+Promise.all([H.content()]).then(r => {
+  C = r[0] || {}; J = pickJourney(); M = H.META[J.type];
+  H.applyThemeVars(M.theme);
+  const t = H.today(); sel = Math.max(0, Math.min(J.len - 1, t - J.start));
+  render();
+}).catch(() => { $('view').textContent = 'Could not load the festive journey. Try again later.'; });
+</script>
+</body>
+</html>
