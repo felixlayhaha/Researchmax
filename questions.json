@@ -48980,5 +48980,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  54
+    },
+    {
+        "id":  "k55-001",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "In which year did Winston Churchill first become prime minister?",
+        "options":  [
+                        "1940",
+                        "1939",
+                        "1945",
+                        "1951"
+                    ],
+        "answer":  0,
+        "explanation":  "He took over in May 1940 as German armies advanced in the west.",
+        "source":  "https://en.wikipedia.org/wiki/Winston_Churchill",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-002",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Which prize did Churchill win in 1953?",
+        "options":  [
+                        "The Nobel Prize in Literature",
+                        "The Nobel Peace Prize",
+                        "The Nobel Prize in Physics",
+                        "The Pulitzer Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "It honoured his historical writing and speeches.",
+        "source":  "https://www.nobelprize.org/prizes/literature/1953/churchill/facts/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-003",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the highest mountain in Africa?",
+        "options":  [
+                        "Kilimanjaro",
+                        "Mount Kenya",
+                        "Mount Stanley",
+                        "Toubkal"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands in northern Tanzania.",
+        "source":  "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-004",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the highest point on Kilimanjaro called?",
+        "options":  [
+                        "Uhuru Peak",
+                        "Kibo Point",
+                        "Meyer Peak",
+                        "Mawenzi Peak"
+                    ],
+        "answer":  0,
+        "explanation":  "Uhuru is Swahili for freedom.",
+        "source":  "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-005",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which two countries share Patagonia?",
+        "options":  [
+                        "Argentina and Chile",
+                        "Brazil and Uruguay",
+                        "Peru and Bolivia",
+                        "Chile and Peru"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies at the southern tip of South America.",
+        "source":  "https://en.wikipedia.org/wiki/Patagonia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which explorer wintered on the Patagonian coast in 1520?",
+        "options":  [
+                        "Ferdinand Magellan",
+                        "Christopher Columbus",
+                        "Francis Drake",
+                        "James Cook"
+                    ],
+        "answer":  0,
+        "explanation":  "His crew gave the people there the name Patagones.",
+        "source":  "https://en.wikipedia.org/wiki/Patagonia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What does the Mongolian word gobi mean?",
+        "options":  [
+                        "A waterless place",
+                        "A sea of sand",
+                        "A high mountain",
+                        "A great river"
+                    ],
+        "answer":  0,
+        "explanation":  "Most of the Gobi is bare rock and gravel, not dunes.",
+        "source":  "https://en.wikipedia.org/wiki/Gobi_Desert",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What did Roy Chapman Andrews\u0027 team find at the Flaming Cliffs in 1923?",
+        "options":  [
+                        "The first dinosaur eggs recognised as such",
+                        "A lost city",
+                        "A hoard of gold",
+                        "Genghis Khan\u0027s tomb"
+                    ],
+        "answer":  0,
+        "explanation":  "The expedition was run by the American Museum of Natural History.",
+        "source":  "https://en.wikipedia.org/wiki/Roy_Chapman_Andrews",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-009",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What is the top rank in sumo called?",
+        "options":  [
+                        "Yokozuna",
+                        "Ozeki",
+                        "Sekiwake",
+                        "Maegashira"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often translated as grand champion.",
+        "source":  "https://en.wikipedia.org/wiki/Yokozuna_(sumo)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-010",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What do sumo wrestlers throw into the ring to purify it?",
+        "options":  [
+                        "Salt",
+                        "Rice",
+                        "Water",
+                        "Sand"
+                    ],
+        "answer":  0,
+        "explanation":  "The custom comes from the Shinto religion.",
+        "source":  "https://en.wikipedia.org/wiki/Sumo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-011",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Who showed a lift safety brake by cutting the rope in 1854?",
+        "options":  [
+                        "Elisha Otis",
+                        "Thomas Edison",
+                        "Werner von Siemens",
+                        "Gustave Eiffel"
+                    ],
+        "answer":  0,
+        "explanation":  "He said All safe, gentlemen.",
+        "source":  "https://en.wikipedia.org/wiki/Elisha_Otis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-012",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What did elevators and steel frames together make possible?",
+        "options":  [
+                        "Skyscrapers",
+                        "Submarines",
+                        "Suspension bridges",
+                        "Canals"
+                    ],
+        "answer":  0,
+        "explanation":  "Upper floors became the most valuable.",
+        "source":  "https://en.wikipedia.org/wiki/Elevator",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-013",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What is the Japanese abacus called?",
+        "options":  [
+                        "Soroban",
+                        "Suanpan",
+                        "Schoty",
+                        "Kanban"
+                    ],
+        "answer":  0,
+        "explanation":  "It has one upper bead and four lower beads on each rod.",
+        "source":  "https://en.wikipedia.org/wiki/Soroban",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-014",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "In a famous 1946 contest in Tokyo, the abacus competed against what?",
+        "options":  [
+                        "An electric calculating machine",
+                        "A slide rule",
+                        "A mechanical clock",
+                        "A human computer"
+                    ],
+        "answer":  0,
+        "explanation":  "The abacus won four of the five rounds.",
+        "source":  "https://en.wikipedia.org/wiki/Abacus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-015",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What is the chemical reaction that makes soap from fat and alkali called?",
+        "options":  [
+                        "Saponification",
+                        "Fermentation",
+                        "Combustion",
+                        "Distillation"
+                    ],
+        "answer":  0,
+        "explanation":  "It also produces glycerine.",
+        "source":  "https://en.wikipedia.org/wiki/Saponification",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-016",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which doctor showed in 1847 that handwashing cut deaths in a Vienna maternity ward?",
+        "options":  [
+                        "Ignaz Semmelweis",
+                        "Joseph Lister",
+                        "Louis Pasteur",
+                        "Robert Koch"
+                    ],
+        "answer":  0,
+        "explanation":  "His colleagues rejected his idea at first.",
+        "source":  "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which 5,300-year-old man found in the Alps has 61 tattoos?",
+        "options":  [
+                        "Otzi the Iceman",
+                        "Kennewick Man",
+                        "Tollund Man",
+                        "Lindow Man"
+                    ],
+        "answer":  0,
+        "explanation":  "He was found in a glacier in 1991.",
+        "source":  "https://en.wikipedia.org/wiki/%C3%96tzi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-018",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "From which Polynesian word does the English word tattoo come?",
+        "options":  [
+                        "Tatau",
+                        "Moko",
+                        "Kapu",
+                        "Tapa"
+                    ],
+        "answer":  0,
+        "explanation":  "It was recorded on Captain Cook\u0027s voyages.",
+        "source":  "https://en.wikipedia.org/wiki/Tattoo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-019",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What did Jaak Panksepp find that young rats do when tickled?",
+        "options":  [
+                        "They make high-pitched chirps that may be laughter",
+                        "They fall asleep",
+                        "They stop eating",
+                        "They run away"
+                    ],
+        "answer":  0,
+        "explanation":  "The sounds are too high for human ears.",
+        "source":  "https://en.wikipedia.org/wiki/Jaak_Panksepp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-020",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which painting did Picasso make after the 1937 bombing of a Basque town?",
+        "options":  [
+                        "Guernica",
+                        "Les Demoiselles d\u0027Avignon",
+                        "The Weeping Woman",
+                        "The Dream"
+                    ],
+        "answer":  0,
+        "explanation":  "It now hangs in Madrid.",
+        "source":  "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-021",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "With which French painter did Picasso develop Cubism?",
+        "options":  [
+                        "Georges Braque",
+                        "Henri Matisse",
+                        "Claude Monet",
+                        "Paul Cezanne"
+                    ],
+        "answer":  0,
+        "explanation":  "They also invented collage.",
+        "source":  "https://en.wikipedia.org/wiki/Cubism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-022",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which Van Gogh painting shows a swirling night sky above a village?",
+        "options":  [
+                        "The Starry Night",
+                        "Sunflowers",
+                        "The Potato Eaters",
+                        "Irises"
+                    ],
+        "answer":  0,
+        "explanation":  "He painted it in 1889 while in an asylum at Saint-Remy.",
+        "source":  "https://en.wikipedia.org/wiki/The_Starry_Night",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-023",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which brother supported Van Gogh financially?",
+        "options":  [
+                        "Theo",
+                        "Paul",
+                        "Johannes",
+                        "Anton"
+                    ],
+        "answer":  0,
+        "explanation":  "Their letters survive in great numbers.",
+        "source":  "https://en.wikipedia.org/wiki/Theo_van_Gogh_(art_dealer)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "k55-024",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Which city did Peter the Great found in 1703?",
+        "options":  [
+                        "St Petersburg",
+                        "Moscow",
+                        "Kyiv",
+                        "Novgorod"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands at the mouth of the Neva River.",
+        "source":  "https://en.wikipedia.org/wiki/Saint_Petersburg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-001",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "Who composed the musical The Phantom of the Opera?",
+        "options":  [
+                        "Andrew Lloyd Webber",
+                        "Stephen Sondheim",
+                        "Lin-Manuel Miranda",
+                        "Claude-Michel Schonberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It opened in London in 1986.",
+        "source":  "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(1986_musical)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-002",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "In which city is the opera house of The Phantom of the Opera?",
+        "options":  [
+                        "Paris",
+                        "Vienna",
+                        "Milan",
+                        "London"
+                    ],
+        "answer":  0,
+        "explanation":  "The Phantom lives beneath it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-003",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many tiles does each player draw at the start of Scrabble?",
+        "options":  [
+                        "7",
+                        "5",
+                        "9",
+                        "10"
+                    ],
+        "answer":  0,
+        "explanation":  "They then build words on a 15 by 15 board.",
+        "source":  "https://en.wikipedia.org/wiki/Scrabble",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-004",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "How many bonus points do you get for using all seven tiles at once in Scrabble?",
+        "options":  [
+                        "50",
+                        "25",
+                        "100",
+                        "10"
+                    ],
+        "answer":  0,
+        "explanation":  "It is known as a bingo.",
+        "source":  "https://en.wikipedia.org/wiki/Scrabble",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-005",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "Who designed the original Super Smash Bros.?",
+        "options":  [
+                        "Masahiro Sakurai",
+                        "Shigeru Miyamoto",
+                        "Hideo Kojima",
+                        "Satoru Iwata"
+                    ],
+        "answer":  0,
+        "explanation":  "He also created Kirby.",
+        "source":  "https://en.wikipedia.org/wiki/Masahiro_Sakurai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-006",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "What is the name of the main character of Metroid?",
+        "options":  [
+                        "Samus Aran",
+                        "Lara Croft",
+                        "Link",
+                        "Kirby"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a space bounty hunter.",
+        "source":  "https://en.wikipedia.org/wiki/Samus_Aran",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-007",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What was the surprise at the end of the original Metroid?",
+        "options":  [
+                        "Samus is revealed to be a woman",
+                        "Samus is a robot",
+                        "Samus is a child",
+                        "Samus is a ghost"
+                    ],
+        "answer":  0,
+        "explanation":  "It surprised players in 1986.",
+        "source":  "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-008",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "Which company made Overwatch?",
+        "options":  [
+                        "Blizzard Entertainment",
+                        "Valve",
+                        "Electronic Arts",
+                        "Epic Games"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2016.",
+        "source":  "https://en.wikipedia.org/wiki/Overwatch_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-009",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "How many players are on each team in the original Overwatch?",
+        "options":  [
+                        "6",
+                        "5",
+                        "4",
+                        "8"
+                    ],
+        "answer":  0,
+        "explanation":  "Overwatch 2 later moved to teams of five.",
+        "source":  "https://en.wikipedia.org/wiki/Overwatch_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who voices Shrek in the original film?",
+        "options":  [
+                        "Mike Myers",
+                        "Eddie Murphy",
+                        "Cameron Diaz",
+                        "John Lithgow"
+                    ],
+        "answer":  0,
+        "explanation":  "He is said to have re-recorded his lines with a Scottish accent.",
+        "source":  "https://en.wikipedia.org/wiki/Shrek_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What kind of animal is Shrek\u0027s talkative companion?",
+        "options":  [
+                        "A donkey",
+                        "A horse",
+                        "A dragon",
+                        "A cat"
+                    ],
+        "answer":  0,
+        "explanation":  "He is voiced by Eddie Murphy.",
+        "source":  "https://en.wikipedia.org/wiki/Shrek_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-012",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What is the name of the city in Bloodborne?",
+        "options":  [
+                        "Yharnam",
+                        "Lordran",
+                        "Drangleic",
+                        "Boletaria"
+                    ],
+        "answer":  0,
+        "explanation":  "It is overrun by a beast plague.",
+        "source":  "https://en.wikipedia.org/wiki/Bloodborne",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Inception?",
+        "options":  [
+                        "Christopher Nolan",
+                        "Ridley Scott",
+                        "Denis Villeneuve",
+                        "David Fincher"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2010.",
+        "source":  "https://en.wikipedia.org/wiki/Inception",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-014",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What is the totem used by Cobb in Inception?",
+        "options":  [
+                        "A spinning top",
+                        "A coin",
+                        "A loaded die",
+                        "A chess piece"
+                    ],
+        "answer":  0,
+        "explanation":  "He spins it to check whether he is dreaming.",
+        "source":  "https://en.wikipedia.org/wiki/Inception",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which actor plays Forrest Gump?",
+        "options":  [
+                        "Tom Hanks",
+                        "Tom Cruise",
+                        "Kevin Costner",
+                        "Robin Williams"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Oscar for the role.",
+        "source":  "https://en.wikipedia.org/wiki/Forrest_Gump",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "According to Forrest Gump, what is life like?",
+        "options":  [
+                        "A box of chocolates",
+                        "A river",
+                        "A journey",
+                        "A rollercoaster"
+                    ],
+        "answer":  0,
+        "explanation":  "His mother told him this.",
+        "source":  "https://en.wikipedia.org/wiki/Forrest_Gump",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-017",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays the Terminator in the 1984 film?",
+        "options":  [
+                        "Arnold Schwarzenegger",
+                        "Sylvester Stallone",
+                        "Bruce Willis",
+                        "Michael Biehn"
+                    ],
+        "answer":  0,
+        "explanation":  "He plays a cyborg sent from 2029.",
+        "source":  "https://en.wikipedia.org/wiki/The_Terminator",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-018",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed The Terminator?",
+        "options":  [
+                        "James Cameron",
+                        "Ridley Scott",
+                        "John Carpenter",
+                        "Steven Spielberg"
+                    ],
+        "answer":  0,
+        "explanation":  "He later made Titanic.",
+        "source":  "https://en.wikipedia.org/wiki/The_Terminator",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-019",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "What is the giant monster in the final scene of Ghostbusters?",
+        "options":  [
+                        "The Stay Puft Marshmallow Man",
+                        "Godzilla",
+                        "King Kong",
+                        "Slimer"
+                    ],
+        "answer":  0,
+        "explanation":  "He towers over New York City.",
+        "source":  "https://en.wikipedia.org/wiki/Ghostbusters",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-020",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actor co-wrote Ghostbusters and also stars in it?",
+        "options":  [
+                        "Dan Aykroyd",
+                        "Chevy Chase",
+                        "Steve Martin",
+                        "Eddie Murphy"
+                    ],
+        "answer":  0,
+        "explanation":  "Harold Ramis also co-wrote and starred.",
+        "source":  "https://en.wikipedia.org/wiki/Ghostbusters",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-021",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Which actress plays the young Queen Elizabeth II in the first two series of The Crown?",
+        "options":  [
+                        "Claire Foy",
+                        "Olivia Colman",
+                        "Imelda Staunton",
+                        "Helen Mirren"
+                    ],
+        "answer":  0,
+        "explanation":  "The cast changed every two series.",
+        "source":  "https://en.wikipedia.org/wiki/The_Crown_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-022",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who created The Crown?",
+        "options":  [
+                        "Peter Morgan",
+                        "Julian Fellowes",
+                        "Steven Moffat",
+                        "Russell T Davies"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote the film The Queen.",
+        "source":  "https://en.wikipedia.org/wiki/The_Crown_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who voices the Genie in the 1992 film Aladdin?",
+        "options":  [
+                        "Robin Williams",
+                        "Jim Carrey",
+                        "Eddie Murphy",
+                        "Billy Crystal"
+                    ],
+        "answer":  0,
+        "explanation":  "He improvised many of his lines.",
+        "source":  "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
+    },
+    {
+        "id":  "e55-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which song from Aladdin won the Academy Award for Best Original Song?",
+        "options":  [
+                        "A Whole New World",
+                        "Friend Like Me",
+                        "Prince Ali",
+                        "One Jump Ahead"
+                    ],
+        "answer":  0,
+        "explanation":  "It is sung by Aladdin and Jasmine on a magic carpet.",
+        "source":  "https://en.wikipedia.org/wiki/A_Whole_New_World",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  55
     }
 ]
