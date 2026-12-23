@@ -45332,5 +45332,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  50
+    },
+    {
+        "id":  "k51-001",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "Who was the captain of HMS Bounty?",
+        "options":  [
+                        "William Bligh",
+                        "Fletcher Christian",
+                        "James Cook",
+                        "Horatio Nelson"
+                    ],
+        "answer":  0,
+        "explanation":  "He was set adrift in a small boat in 1789.",
+        "source":  "https://www.britannica.com/event/Bounty-mutiny",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-002",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which island did the Bounty mutineers settle on?",
+        "options":  [
+                        "Pitcairn",
+                        "Tahiti",
+                        "Fiji",
+                        "Easter Island"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a tiny island in the Pacific.",
+        "source":  "https://www.britannica.com/event/Bounty-mutiny",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "In which country are the Nazca lines?",
+        "options":  [
+                        "Peru",
+                        "Mexico",
+                        "Egypt",
+                        "Chile"
+                    ],
+        "answer":  0,
+        "explanation":  "They are in a dry desert plain.",
+        "source":  "https://whc.unesco.org/en/list/700/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-004",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "How were the Nazca lines made?",
+        "options":  [
+                        "By removing dark stones to reveal pale soil",
+                        "By carving deep trenches",
+                        "By painting on rock",
+                        "By planting crops"
+                    ],
+        "answer":  0,
+        "explanation":  "The lines are only a few centimetres deep.",
+        "source":  "https://whc.unesco.org/en/list/700/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which year was Copernicus\u0027s book on the Sun-centred system published?",
+        "options":  [
+                        "1543",
+                        "1492",
+                        "1610",
+                        "1687"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in the year he died.",
+        "source":  "https://www.britannica.com/biography/Nicolaus-Copernicus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-006",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "According to Copernicus, what is at the centre of the planets\u0027 orbits?",
+        "options":  [
+                        "The Sun",
+                        "The Earth",
+                        "The Moon",
+                        "Jupiter"
+                    ],
+        "answer":  0,
+        "explanation":  "The Earth is one of the planets.",
+        "source":  "https://www.britannica.com/biography/Nicolaus-Copernicus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-007",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which animal did Jane Goodall study in Gombe?",
+        "options":  [
+                        "Chimpanzees",
+                        "Gorillas",
+                        "Lions",
+                        "Elephants"
+                    ],
+        "answer":  0,
+        "explanation":  "She began in 1960.",
+        "source":  "https://www.britannica.com/biography/Jane-Goodall",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-008",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What did Goodall see chimpanzees do in 1960?",
+        "options":  [
+                        "Make and use tools",
+                        "Use fire",
+                        "Plant crops",
+                        "Build houses"
+                    ],
+        "answer":  0,
+        "explanation":  "They poked grass stems into termite mounds.",
+        "source":  "https://www.britannica.com/biography/Jane-Goodall",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Who wrote Silent Spring?",
+        "options":  [
+                        "Rachel Carson",
+                        "Jane Goodall",
+                        "Marie Curie",
+                        "Rosalind Franklin"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a marine biologist.",
+        "source":  "https://www.britannica.com/biography/Rachel-Carson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which pesticide was a main concern of Silent Spring?",
+        "options":  [
+                        "DDT",
+                        "Aspirin",
+                        "Chlorine",
+                        "Penicillin"
+                    ],
+        "answer":  0,
+        "explanation":  "It thinned the eggshells of birds.",
+        "source":  "https://www.britannica.com/biography/Rachel-Carson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-011",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What did Thor Heyerdahl sail across the Pacific in 1947?",
+        "options":  [
+                        "A balsa raft",
+                        "A steamship",
+                        "A canoe with an engine",
+                        "A submarine"
+                    ],
+        "answer":  0,
+        "explanation":  "It was called Kon-Tiki.",
+        "source":  "https://www.britannica.com/biography/Thor-Heyerdahl",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-012",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "Where did the Kon-Tiki voyage begin?",
+        "options":  [
+                        "Peru",
+                        "Chile",
+                        "Hawaii",
+                        "New Zealand"
+                    ],
+        "answer":  0,
+        "explanation":  "It left from near Lima.",
+        "source":  "https://www.britannica.com/biography/Thor-Heyerdahl",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-013",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Why is the 1918 flu called the Spanish flu?",
+        "options":  [
+                        "Spanish newspapers reported on it freely",
+                        "It started in Spain",
+                        "It was brought by Spanish sailors",
+                        "A Spanish doctor found it"
+                    ],
+        "answer":  0,
+        "explanation":  "Spain was neutral in the war.",
+        "source":  "https://www.cdc.gov/flu/pandemic-resources/1918-pandemic-h1n1.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-014",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "About how many people are estimated to have died in the 1918 flu pandemic?",
+        "options":  [
+                        "About 50 million",
+                        "About 500,000",
+                        "About 5 million",
+                        "About 5 billion"
+                    ],
+        "answer":  0,
+        "explanation":  "More than died in the First World War.",
+        "source":  "https://www.cdc.gov/flu/pandemic-resources/1918-pandemic-h1n1.html",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-015",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "What did Eratosthenes measure?",
+        "options":  [
+                        "The size of the Earth",
+                        "The height of Everest",
+                        "The age of the Sun",
+                        "The speed of light"
+                    ],
+        "answer":  0,
+        "explanation":  "He used shadows at two cities.",
+        "source":  "https://www.britannica.com/biography/Eratosthenes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-016",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which city was Eratosthenes chief librarian?",
+        "options":  [
+                        "Alexandria",
+                        "Athens",
+                        "Rome",
+                        "Cyrene"
+                    ],
+        "answer":  0,
+        "explanation":  "The city had a famous library.",
+        "source":  "https://www.britannica.com/biography/Eratosthenes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-017",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which country was Paul Erdos from?",
+        "options":  [
+                        "Hungary",
+                        "Poland",
+                        "Germany",
+                        "Austria"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born in Budapest.",
+        "source":  "https://www.britannica.com/biography/Paul-Erdos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-018",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "What does a person\u0027s Erdos number measure?",
+        "options":  [
+                        "Collaboration distance to Erdos",
+                        "Number of prizes won",
+                        "Number of theorems proved",
+                        "Age"
+                    ],
+        "answer":  0,
+        "explanation":  "Erdos himself has number zero.",
+        "source":  "https://www.britannica.com/biography/Paul-Erdos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-019",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Into which sea does the Danube flow?",
+        "options":  [
+                        "The Black Sea",
+                        "The Baltic Sea",
+                        "The North Sea",
+                        "The Adriatic Sea"
+                    ],
+        "answer":  0,
+        "explanation":  "Its delta is in Romania and Ukraine.",
+        "source":  "https://www.britannica.com/place/Danube-River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-020",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which of these capital cities is on the Danube?",
+        "options":  [
+                        "Budapest",
+                        "Paris",
+                        "Prague",
+                        "Warsaw"
+                    ],
+        "answer":  0,
+        "explanation":  "Vienna, Bratislava and Belgrade are also on it.",
+        "source":  "https://www.britannica.com/place/Danube-River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-021",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  1,
+        "question":  "In which city did the Lumiere brothers give the first public paid film show in 1895?",
+        "options":  [
+                        "Paris",
+                        "Lyon",
+                        "London",
+                        "New York"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in the basement of a cafe.",
+        "source":  "https://www.britannica.com/biography/Auguste-Lumiere",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-022",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What was the name of the Lumiere brothers\u0027 machine?",
+        "options":  [
+                        "The cinematographe",
+                        "The kinetoscope",
+                        "The zoetrope",
+                        "The phonograph"
+                    ],
+        "answer":  0,
+        "explanation":  "It was camera and projector in one.",
+        "source":  "https://www.britannica.com/biography/Auguste-Lumiere",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-023",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "What does the Chinese word Dao, in the Tao Te Ching, mean?",
+        "options":  [
+                        "The way",
+                        "The sword",
+                        "The emperor",
+                        "The sea"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the natural order of things.",
+        "source":  "https://plato.stanford.edu/entries/laozi/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "k51-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What type of reaction browns the crust of bread and seared meat?",
+        "options":  [
+                        "The Maillard reaction",
+                        "Fermentation",
+                        "Oxidation of fat",
+                        "Freezing"
+                    ],
+        "answer":  0,
+        "explanation":  "It involves amino acids and sugars.",
+        "source":  "https://www.britannica.com/science/Maillard-reaction",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Double Indemnity?",
+        "options":  [
+                        "Billy Wilder",
+                        "Alfred Hitchcock",
+                        "John Huston",
+                        "Orson Welles"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made Some Like It Hot.",
+        "source":  "https://en.wikipedia.org/wiki/Double_Indemnity_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What job does Walter Neff have in Double Indemnity?",
+        "options":  [
+                        "Insurance salesman",
+                        "Police detective",
+                        "Lawyer",
+                        "Banker"
+                    ],
+        "answer":  0,
+        "explanation":  "He tells the story into a recording machine.",
+        "source":  "https://en.wikipedia.org/wiki/Double_Indemnity_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-003",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Hot Fuzz?",
+        "options":  [
+                        "Edgar Wright",
+                        "Guy Ritchie",
+                        "Danny Boyle",
+                        "Matthew Vaughn"
+                    ],
+        "answer":  0,
+        "explanation":  "He also made Shaun of the Dead.",
+        "source":  "https://en.wikipedia.org/wiki/Hot_Fuzz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-004",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What is the name of the village in Hot Fuzz?",
+        "options":  [
+                        "Sandford",
+                        "Midsomer",
+                        "Walford",
+                        "Ambridge"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Gloucestershire.",
+        "source":  "https://en.wikipedia.org/wiki/Hot_Fuzz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-005",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "On which fictional island is Father Ted set?",
+        "options":  [
+                        "Craggy Island",
+                        "Skye",
+                        "Inisheer",
+                        "Achill"
+                    ],
+        "answer":  0,
+        "explanation":  "It is off the west coast of Ireland.",
+        "source":  "https://en.wikipedia.org/wiki/Father_Ted",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-006",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What does Mrs Doyle keep trying to give people in Father Ted?",
+        "options":  [
+                        "Tea",
+                        "Cake",
+                        "Whiskey",
+                        "Advice"
+                    ],
+        "answer":  0,
+        "explanation":  "She will not take no for an answer.",
+        "source":  "https://en.wikipedia.org/wiki/Father_Ted",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-007",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who narrates Blue Planet II?",
+        "options":  [
+                        "David Attenborough",
+                        "Morgan Freeman",
+                        "Stephen Fry",
+                        "Judi Dench"
+                    ],
+        "answer":  0,
+        "explanation":  "He is Britain\u0027s best known naturalist.",
+        "source":  "https://en.wikipedia.org/wiki/Blue_Planet_II",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-008",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What did Blue Planet II highlight in its final episode?",
+        "options":  [
+                        "Threats to the oceans, including plastic",
+                        "The history of ships",
+                        "Ocean currents only",
+                        "Coral reefs only"
+                    ],
+        "answer":  0,
+        "explanation":  "It was credited with a change in the public mood.",
+        "source":  "https://en.wikipedia.org/wiki/Blue_Planet_II",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-009",
+        "section":  "entertainment",
+        "genre":  "East Asian Drama \u0026 Anime",
+        "difficulty":  1,
+        "question":  "What kind of creature is Frieren?",
+        "options":  [
+                        "An elf mage",
+                        "A dwarf warrior",
+                        "A human knight",
+                        "A dragon"
+                    ],
+        "answer":  0,
+        "explanation":  "She lives for thousands of years.",
+        "source":  "https://en.wikipedia.org/wiki/Frieren",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Alice\u0027s Adventures in Wonderland?",
+        "options":  [
+                        "Lewis Carroll",
+                        "J. M. Barrie",
+                        "Kenneth Grahame",
+                        "A. A. Milne"
+                    ],
+        "answer":  0,
+        "explanation":  "His real name was Charles Dodgson.",
+        "source":  "https://www.britannica.com/topic/Alices-Adventures-in-Wonderland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does Alice follow down a hole at the start of the book?",
+        "options":  [
+                        "A white rabbit",
+                        "A cat",
+                        "A butterfly",
+                        "A mouse"
+                    ],
+        "answer":  0,
+        "explanation":  "It carries a pocket watch.",
+        "source":  "https://www.britannica.com/topic/Alices-Adventures-in-Wonderland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-012",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Three-Body Problem?",
+        "options":  [
+                        "Liu Cixin",
+                        "Mo Yan",
+                        "Yu Hua",
+                        "Haruki Murakami"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a Chinese science fiction writer.",
+        "source":  "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-013",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which prize did The Three-Body Problem win in 2015?",
+        "options":  [
+                        "The Hugo Award for Best Novel",
+                        "The Booker Prize",
+                        "The Nobel Prize",
+                        "The Pulitzer Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "The first translated Asian novel to win it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Three-Body_Problem_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-014",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Kokoro?",
+        "options":  [
+                        "Natsume Soseki",
+                        "Yasunari Kawabata",
+                        "Yukio Mishima",
+                        "Haruki Murakami"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1914.",
+        "source":  "https://en.wikipedia.org/wiki/Kokoro_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-015",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "How old is Yotsuba in Yotsuba\u0026!?",
+        "options":  [
+                        "Five",
+                        "Ten",
+                        "Two",
+                        "Fifteen"
+                    ],
+        "answer":  0,
+        "explanation":  "She has green hair.",
+        "source":  "https://en.wikipedia.org/wiki/Yotsuba%26!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-016",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is the name of Yotsuba\u0027s adoptive father?",
+        "options":  [
+                        "Koiwai",
+                        "Tanaka",
+                        "Sato",
+                        "Suzuki"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a translator.",
+        "source":  "https://en.wikipedia.org/wiki/Yotsuba%26!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-017",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "Who created the comic Bone?",
+        "options":  [
+                        "Jeff Smith",
+                        "Brian K. Vaughan",
+                        "Alan Moore",
+                        "Frank Miller"
+                    ],
+        "answer":  0,
+        "explanation":  "It ran from 1991 to 2004.",
+        "source":  "https://en.wikipedia.org/wiki/Bone_(comics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-018",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What are the three main characters of Bone?",
+        "options":  [
+                        "Cousins",
+                        "Brothers",
+                        "Friends from school",
+                        "Strangers"
+                    ],
+        "answer":  0,
+        "explanation":  "Fone, Phoney and Smiley.",
+        "source":  "https://en.wikipedia.org/wiki/Bone_(comics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-019",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "What kind of world do you explore in Subnautica?",
+        "options":  [
+                        "An ocean planet",
+                        "A desert planet",
+                        "A jungle",
+                        "A space station"
+                    ],
+        "answer":  0,
+        "explanation":  "You dive deeper as you progress.",
+        "source":  "https://en.wikipedia.org/wiki/Subnautica",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which ship crashes at the start of Subnautica?",
+        "options":  [
+                        "The Aurora",
+                        "The Enterprise",
+                        "The Nostromo",
+                        "The Normandy"
+                    ],
+        "answer":  0,
+        "explanation":  "You escape in a lifepod.",
+        "source":  "https://en.wikipedia.org/wiki/Subnautica",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-021",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  1,
+        "question":  "Which goddess does the player control in Okami?",
+        "options":  [
+                        "Amaterasu",
+                        "Izanami",
+                        "Benzaiten",
+                        "Kannon"
+                    ],
+        "answer":  0,
+        "explanation":  "She appears as a white wolf.",
+        "source":  "https://en.wikipedia.org/wiki/%C5%8Ckami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-022",
+        "section":  "entertainment",
+        "genre":  "Japanese \u0026 East Asian Games",
+        "difficulty":  2,
+        "question":  "What is the name of the magic brush in Okami?",
+        "options":  [
+                        "The Celestial Brush",
+                        "The Sacred Pen",
+                        "The Ink Staff",
+                        "The Dragon Brush"
+                    ],
+        "answer":  0,
+        "explanation":  "It lets you draw on the screen.",
+        "source":  "https://en.wikipedia.org/wiki/%C5%8Ckami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-023",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do you search in Her Story?",
+        "options":  [
+                        "A database of video clips",
+                        "A map",
+                        "A library of books",
+                        "A list of songs"
+                    ],
+        "answer":  0,
+        "explanation":  "The clips are police interviews.",
+        "source":  "https://en.wikipedia.org/wiki/Her_Story_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
+    },
+    {
+        "id":  "e51-024",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed Her Story?",
+        "options":  [
+                        "Sam Barlow",
+                        "Jonathan Blow",
+                        "Notch",
+                        "Toby Fox"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a British designer.",
+        "source":  "https://en.wikipedia.org/wiki/Her_Story_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  51
     }
 ]

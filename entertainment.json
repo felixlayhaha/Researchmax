@@ -9015,5 +9015,200 @@
         "start":  "Read the opening chapter, with the famous first line about the sky above the port.",
         "together":  "Talk about what Gibson got right about the future, and what he got wrong.",
         "ask":  "Is the internet more like a place or a tool?"
+    },
+    {
+        "id":  "ent-pick-598",
+        "theme":  "e1",
+        "title":  "Double Indemnity",
+        "hook":  "An insurance salesman and a bored housewife plan a perfect murder for the money, and tell it as a confession.",
+        "medium":  "Film · USA · 1944",
+        "body":  [
+                     "Double Indemnity is a film directed by Billy Wilder, written by Wilder and the crime novelist Raymond Chandler, from a novel by James M. Cain. It opens with Walter Neff, an insurance salesman, played by Fred MacMurray, stumbling into his office at night, wounded, and speaking into a recording machine. He confesses that he has committed a murder, and the rest of the film is told in flashback.",
+                     "Walter meets a woman named Phyllis Dietrichson, played by Barbara Stanwyck, who asks about an accident policy for her husband. Soon the two are plotting to kill him, so that she can collect a double payment, the double indemnity of the title. Their plan is clever, but it is investigated by a claims adjuster, Keyes, played by Edward G. Robinson, who has a gift for detecting fraud.",
+                     "The film is a classic of film noir, with dark shadows, sharp dialogue and a fatal woman. It was nominated for seven Academy Awards but won none, and has since been named one of the greatest American films. It is a good choice for a night when you want a tight, clever thriller."
+                 ],
+        "start":  "Watch the first ten minutes, with the confession and the first meeting at the house.",
+        "together":  "Discuss who you think is the more guilty of the two, and why.",
+        "ask":  "Why are we so drawn to stories in which the criminals are the main characters?"
+    },
+    {
+        "id":  "ent-pick-599",
+        "theme":  "e1",
+        "title":  "Hot Fuzz",
+        "hook":  "A top London police officer is sent to a sleepy village, where something sinister lies behind the perfect lawns.",
+        "medium":  "Film · UK · 2007",
+        "body":  [
+                     "Hot Fuzz is a British comedy directed by Edgar Wright, and written by Wright and Simon Pegg. Pegg plays Nicholas Angel, a police officer so successful that he makes his colleagues look bad, and who is transferred to the peaceful village of Sandford in Gloucestershire. There he is paired with a cheerful, action film loving constable, Danny Butterman, played by Nick Frost.",
+                     "At first, the work is trivial, such as looking for a missing swan. But a series of accidents begins to bother Angel, who suspects that they are murders. The film is both a parody of Hollywood action movies, with explosions, slow motion and gunfights, and a loving mystery story, in the English countryside, with a funny supporting cast.",
+                     "Hot Fuzz is the second film in what is called the Three Flavours Cornetto trilogy, with Shaun of the Dead and The World\u0027s End. It is fast, packed with jokes that reward a second viewing, and was a hit with both critics and audiences. It is a good film for a laugh, and for noticing how much is hidden in the background."
+                 ],
+        "start":  "Watch the opening sequence, which introduces Angel with a fast montage.",
+        "together":  "Spot a joke early on that you think will pay off later, and see if you are right.",
+        "ask":  "What does a quiet place hide that a big city cannot?"
+    },
+    {
+        "id":  "ent-pick-600",
+        "theme":  "e9",
+        "title":  "Father Ted",
+        "hook":  "Three priests and a housekeeper are exiled to a tiny island off the coast of Ireland, and cope badly.",
+        "medium":  "TV series · UK/Ireland · 1995",
+        "body":  [
+                     "Father Ted is a comedy series made by Channel 4, and written by Graham Linehan and Arthur Mathews. It ran for three series between 1995 and 1998. It is set on Craggy Island, a bleak and rainy place off the west coast of Ireland, where the Catholic church has sent priests who have been in disgrace. Father Ted Crilly, played by Dermot Morgan, was sent there after a scandal about money, and shares a house with the dim, sweet Father Dougal McGuire, and the elderly, drunken Father Jack Hackett.",
+                     "They are looked after by the housekeeper Mrs Doyle, who is always trying to make them a cup of tea, and who will not take no for an answer. In each episode, Ted gets into a scheme or a mess, and it gets worse before it gets better. The humour is silly, clever and sometimes surreal, and mixed with a gentle satire of Irish life and the church.",
+                     "The show is among the best loved British and Irish comedies, with only 25 episodes. Dermot Morgan died suddenly in March 1998, the day after filming the last episode of the third series. It is a good choice for a lighthearted evening, and it is best to watch the episodes in order of broadcast."
+                 ],
+        "start":  "Watch the first episode, Good Luck, Father Ted.",
+        "together":  "Talk about which of the characters you would least want to share a house with.",
+        "ask":  "Why do we find stories about people who are stuck in a small place so funny?"
+    },
+    {
+        "id":  "ent-pick-601",
+        "theme":  "e11",
+        "title":  "Blue Planet II",
+        "hook":  "Cameras go deep into the oceans, and discover a fish that uses tools, a whale that mourns and a sea full of plastic.",
+        "medium":  "Documentary series · UK · 2017",
+        "body":  [
+                     "Blue Planet II is a natural history series produced by the BBC, and narrated by Sir David Attenborough. It is a sequel to the original Blue Planet, from 2001. It has seven episodes, each focusing on a different part of the ocean, from the open sea to the deep, from coral reefs to coasts. Filming took four years, and used new technology, such as submersibles and special cameras that can film in the dark.",
+                     "The series shows many behaviours never filmed before. A tusk fish uses a rock as an anvil to open clams. A trevally leaps from the water to catch a bird in mid air. A mother pilot whale carries her dead calf for days. The deep sea shows unearthly creatures. The final episode, Our Blue Planet, turns to the threats from plastic, overfishing and climate change.",
+                     "The programme was watched by many millions, and was credited with a change in the public mood about plastic waste, sometimes called the Blue Planet effect. The music was composed by Hans Zimmer, and the show was nominated for several awards. It is best watched on the biggest screen that you have."
+                 ],
+        "start":  "Watch the first episode, One Ocean, and notice how the camera shows the scale.",
+        "together":  "Talk about the animal behaviour that surprised you most.",
+        "ask":  "What should we do now that we know what is happening in the sea?"
+    },
+    {
+        "id":  "ent-pick-602",
+        "theme":  "e10",
+        "title":  "Frieren: Beyond Journey\u0027s End",
+        "hook":  "After the hero\u0027s party defeats the Demon King, a long lived elf mage sets out to understand the human friends she barely noticed when they were alive.",
+        "medium":  "Anime · Japan · 2023",
+        "body":  [
+                     "Frieren: Beyond Journey\u0027s End, in Japanese Sousou no Frieren, is an anime series based on a manga by Kanehito Yamada and Tsukasa Abe, which began in 2020. It was made by the studio Madhouse, and first shown in 2023. Its story begins where most fantasy ends. A party of heroes, made up of Himmel the hero, Heiter the priest, Eisen the dwarf warrior and Frieren the elf mage, has defeated the Demon King, and returned home in triumph.",
+                     "Because elves live for thousands of years, Frieren sees the ten years of the journey as a short episode in her life. When Himmel dies of old age, fifty years later, she is shocked that she barely knew him, and sets off to revisit the places they went together, and to learn what she missed. She takes on a young apprentice, Fern, and a young warrior, Stark.",
+                     "It is a slow, gentle story about time, memory and friendship, with beautiful backgrounds and quiet scenes, and with plenty of magic and battles too. It was a hit with critics and viewers, and won major awards. It is a good choice for couples who like their fantasy to be thoughtful."
+                 ],
+        "start":  "Watch the first episode, which tells of the end of the quest and of Himmel\u0027s death.",
+        "together":  "Talk about which of the people in your life you would like to have known better.",
+        "ask":  "What do we miss when we think we have all the time in the world?"
+    },
+    {
+        "id":  "ent-pick-603",
+        "theme":  "e15",
+        "title":  "Alice\u0027s Adventures in Wonderland",
+        "hook":  "A girl follows a white rabbit down a hole, and meets a cat that grins, a hatter at a tea party and a queen who wants everyone beheaded.",
+        "medium":  "Novel · UK · 1865",
+        "body":  [
+                     "Alice\u0027s Adventures in Wonderland was written by Lewis Carroll, the pen name of Charles Dodgson, a mathematics lecturer at Oxford. It began as a story that he told on a boat trip on the River Thames, on 4 July 1862, to the daughters of a colleague, including ten year old Alice Liddell. She asked him to write it down, and it was published in 1865, with illustrations by John Tenniel.",
+                     "Alice falls down a rabbit hole into a strange world where nothing is as it should be. She shrinks and grows, attends a mad tea party, plays croquet with flamingos and meets characters such as the Cheshire Cat, the Caterpillar and the Queen of Hearts. Along the way, she questions the logic of the grown ups, and the book is full of puns, riddles, parodies and word play.",
+                     "A sequel, Through the Looking Glass, followed in 1871. The book is short, funny and strange, and has been translated into nearly every language. It has been reimagined in films, plays and games. It is a book that works as a children\u0027s story and as a puzzle for adults."
+                 ],
+        "start":  "Read the first chapter, Down the Rabbit Hole, aloud.",
+        "together":  "Make up your own nonsense rule that Alice would have to follow in Wonderland.",
+        "ask":  "What if the world made sense only to those who were willing to let go of common sense?"
+    },
+    {
+        "id":  "ent-pick-604",
+        "theme":  "e16",
+        "title":  "The Three-Body Problem",
+        "hook":  "Scientists in China are dying, a video game seems to be recruiting players, and a signal from space has changed everything.",
+        "medium":  "Novel · China · 2008",
+        "body":  [
+                     "The Three-Body Problem is a science fiction novel by the Chinese writer Liu Cixin. It was first published in instalments in 2006 in a magazine, and as a book in 2008. The English translation, by Ken Liu, appeared in 2014. In 2015, it won the Hugo Award for Best Novel, the first time that a book by an Asian author, translated, had won.",
+                     "The story begins during the Cultural Revolution in China in the 1960s, when a young astrophysicist watches her father be killed. She is later sent to a secret military base, where she makes a decision that will affect the fate of the Earth. Decades later, in the present, a series of scientists die, and a nanotechnology researcher is drawn into a virtual reality game, which depicts a world with three suns, whose orbits are chaotic.",
+                     "The title refers to a famous problem in physics, how to predict the motion of three bodies that pull on each other. The book is the first of three, called Remembrance of Earth\u0027s Past, and asks big questions about how humanity would respond to contact with a very different civilisation. A Netflix series was released in 2024. It is a thoughtful, ideas driven novel, rather than a fast adventure."
+                 ],
+        "start":  "Read the first chapters, set in the Cultural Revolution, before the story turns to science.",
+        "together":  "Talk about what you would do if you received a message from another world.",
+        "ask":  "Should humanity make itself known, or stay quiet?"
+    },
+    {
+        "id":  "ent-pick-605",
+        "theme":  "e16",
+        "title":  "Kokoro",
+        "hook":  "A young man in Tokyo befriends an older man he calls Sensei, who carries a secret that is connected to the end of an era.",
+        "medium":  "Novel · Japan · 1914",
+        "body":  [
+                     "Kokoro is a novel by Natsume Soseki, one of the most respected writers in Japan. It was published in 1914 in a newspaper, the Asahi Shimbun, and the title means heart, or the heart of things. It is in three parts. In the first two, a young university student meets an older man in Kamakura, whom he comes to call Sensei, which means teacher, and who seems tired of the world.",
+                     "Sensei is cold at times, and warm at others, and always seems to be keeping something back. Over time, the student learns about Sensei\u0027s past, including a friendship and a love affair that went wrong. The third part is a long letter, in which Sensei sets down what happened.",
+                     "The book is set in the late Meiji period, when Japan was changing quickly from a feudal society to a modern one. The death of the Emperor Meiji in 1912 and the suicide of General Nogi, which Soseki mentions, serve as a background to the questions about loyalty, guilt and loneliness in a new age. It is a short and quiet novel, which is often given to students in Japan."
+                 ],
+        "start":  "Read the first chapters, in which the narrator meets Sensei on the beach.",
+        "together":  "Talk about what a secret does to a friendship.",
+        "ask":  "What happens to a person who cannot forgive himself?"
+    },
+    {
+        "id":  "ent-pick-606",
+        "theme":  "e17",
+        "title":  "Yotsuba\u0026!",
+        "hook":  "A five year old girl with green hair has just moved to a new town, and everything, from stairs to cardboard boxes, is a wonder.",
+        "medium":  "Manga · Japan · 2003",
+        "body":  [
+                     "Yotsuba\u0026! is a Japanese manga written and drawn by Kiyohiko Azuma, which has been appearing in a magazine called Dengeki Daioh since 2003. It follows Yotsuba, a cheerful, energetic and curious five year old, who has been adopted by an easygoing translator, Koiwai, and who has moved to a new house in an ordinary suburb.",
+                     "Each chapter is a short story about one day, in which Yotsuba discovers a thing for the first time, such as a swing, a bicycle, the rain, a fan, a cicada or the idea of a summer festival. She gets into funny trouble, and is looked after by the neighbours and their three daughters, Ayu, Asagi and Fuuka. There is no violence or romance, only gentle comedy and affection.",
+                     "The art is clear and detailed, with backgrounds drawn with great care, which makes the world seem real. It has been published in English, and is liked by readers of all ages. It is perfect to read together, a chapter at a time, and good for remembering what it was like to see the world for the first time."
+                 ],
+        "start":  "Read the first chapter, in which Yotsuba arrives at her new home.",
+        "together":  "Pick a very ordinary thing, and try to describe it as if you had never seen it before.",
+        "ask":  "What would your day look like if everything were new?"
+    },
+    {
+        "id":  "ent-pick-607",
+        "theme":  "e17",
+        "title":  "Bone",
+        "hook":  "Three cousins, driven out of their home, stumble into a valley full of dragons, rat creatures, a farm girl and an ancient evil.",
+        "medium":  "Comic · USA · 1991",
+        "body":  [
+                     "Bone is a comic series by Jeff Smith, who began it in 1991 and published it himself in 55 issues, finishing in 2004. It is drawn in black and white, in a clear, cartoony style, and is a mix of humour and epic fantasy. The three Bone cousins are Fone Bone, who is gentle and a dreamer, the greedy and scheming Phoney Bone, and the goofy Smiley Bone. They are small, white and round, and look a little like cartoon ghosts.",
+                     "After being run out of Boneville, they get lost in a desert, and enter a valley where they meet a girl named Thorn and her tough grandmother. Fone Bone falls in love with Thorn, while Phoney Bone tries to profit from the locals. But a dark force is rising, and the cousins find that they are part of a much bigger struggle.",
+                     "The series won many awards, including Eisner Awards, and was reissued in colour editions by Scholastic from 2005. The tone shifts from slapstick to real peril, and the story has been compared to The Lord of the Rings. It is excellent for families, and is a long, rewarding read."
+                 ],
+        "start":  "Read the first chapters, in which the Bone cousins cross the desert.",
+        "together":  "Choose which Bone cousin you are most like.",
+        "ask":  "What makes a funny character stand up to a truly frightening enemy?"
+    },
+    {
+        "id":  "ent-pick-608",
+        "theme":  "e12",
+        "title":  "Subnautica",
+        "hook":  "You crash on an ocean planet with nothing but a lifepod, and must dive deeper to survive and to learn why you are there.",
+        "medium":  "Video game · USA · 2018",
+        "body":  [
+                     "Subnautica is an open world survival game made by the studio Unknown Worlds Entertainment, which was released in full in 2018, after a long early access period beginning in 2014. You play Ryley Robinson, a crew member of a spaceship called the Aurora, which is shot down over an alien ocean planet. You escape in a lifepod and land in a warm, shallow sea, with only a few supplies.",
+                     "From there, you must gather resources, make tools and build bases and submarines, and explore the underwater world, which becomes more dangerous the deeper you go. There are no guns, so you have to rely on your wits to survive the huge creatures. The game also has a story, which reveals itself through messages and discoveries, about the planet and its secrets.",
+                     "The game is praised for its sense of wonder, as well as its moments of fear, which are real. It is a good game to play with one person at the controls and another suggesting where to dive. A sequel, Below Zero, was released in 2021. If you are afraid of deep water, be warned."
+                 ],
+        "start":  "Play the first hour, until you have built your first tools and have found a safe place to build.",
+        "together":  "Choose a name and a use for each base you build.",
+        "ask":  "Would you rather explore the unknown with fear or with curiosity?"
+    },
+    {
+        "id":  "ent-pick-609",
+        "theme":  "e13",
+        "title":  "Okami",
+        "hook":  "A white wolf who is the sun goddess in disguise must restore colour and life to a land, by painting with a magic brush.",
+        "medium":  "Video game · Japan · 2006",
+        "body":  [
+                     "Okami is an action adventure game made by Clover Studio, a division of the company Capcom, and released in 2006 for the PlayStation 2. It was directed by Hideki Kamiya. The player takes the role of Amaterasu, the Shinto goddess of the Sun, who appears in the form of a white wolf, and sets out to defeat a demon, Orochi, who has cursed the land.",
+                     "The art is the most striking aspect of the game. It imitates traditional Japanese ink painting, with flowing lines and a paper texture, and the world seems to come to life as you restore it. The main gameplay mechanic is the Celestial Brush, with which you can freeze the game and draw on the screen, to make the sun rise, to cut through enemies or to bring flowers into bloom.",
+                     "The story draws on Japanese folklore and myth, including the tale of the eight headed serpent Orochi, and it has a gentle humour. It was not a big seller at first, but it won praise and awards, and was re released several times, including a high definition version in 2012. It is a good game for sharing, with one person drawing and the other advising."
+                 ],
+        "start":  "Play the opening chapters, which take about an hour.",
+        "together":  "Choose a place in the game that you would like to restore and describe it.",
+        "ask":  "Why does beauty work so well as a reward in a game?"
+    },
+    {
+        "id":  "ent-pick-610",
+        "theme":  "e14",
+        "title":  "Her Story",
+        "hook":  "Watch the video clips of a woman being interviewed by the police about her missing husband, and piece together what happened.",
+        "medium":  "Video game · UK · 2015",
+        "body":  [
+                     "Her Story is a game by the British designer Sam Barlow, released in 2015. It takes the form of an old computer, with a database of video clips from seven police interviews that took place in 1994 with a woman about her missing husband. You can type in words, and the database shows you the first clips in which the word is spoken. The clips come in no order, and it is your job to piece together the story.",
+                     "The woman is played by the actress and musician Viva Seifert, and the clips are filmed with real actors, in the style of full motion video. As you search, you find new words to look up, and slowly begin to understand what happened. There are no instructions, and no puzzle to solve in a regular way. Instead, you form your own theory.",
+                     "The game takes about two or three hours to finish, though there is more to discover afterwards. It won several awards, and is an example of how a game can tell a story through detective work. It is an excellent game to play as a pair, since each of you will notice different things, and you can compare your ideas."
+                 ],
+        "start":  "Start the game, and search for the word murder.",
+        "together":  "Compare which clips each of you found most surprising, and what you each think happened.",
+        "ask":  "How much can you trust a story when you only hear it in fragments?"
     }
 ]
