@@ -166,7 +166,7 @@ $('send').onclick = async () => {
   const body = $('body').value.trim();
   if (!body) { say('sendMsg', 'Write a message or tap one of the suggestions.', false); return; }
   $('send').disabled = true;
-  try { await C.sendGreeting($('grp').value, $('to').value, $('occ').value, body); $('body').value = ''; say('sendMsg', 'Sent! ' + ($('to').value ? $('to').value : 'Your group') + ' will see it on their home page.', true); }
+  try { await C.sendGreeting($('grp').value, $('to').value, $('occ').value, body); $('body').value = ''; say('sendMsg', $('to').value ? 'Sent! ' + $('to').value + ' will see it on their home page.' : 'Sent! Your group will see it on their home page, and it is now in the group chat too.', true); }
   catch (e) { say('sendMsg', errText(e), false); }
   $('send').disabled = false;
 };

@@ -47,6 +47,8 @@
   .m.me { align-self:flex-end; background:rgba(120,170,255,.35); }
   .m .by { font-size:.72rem; color:#d9d0e8; margin-bottom:2px; }
   .m .tx { white-space:pre-wrap; line-height:1.4; }
+  .m.greet { outline:2px solid #f2c94c; outline-offset:-2px; background-image:linear-gradient(rgba(242,201,76,.14),rgba(242,201,76,.14)); }
+  .m.greet .tx { font-weight:600; }
   .m .del { border:0; background:none; color:#ffb4ab; font-size:.7rem; cursor:pointer; padding:0 0 0 8px; }
   .none { text-align:center; color:#d9d0e8; padding:20px 0; }
   form.send { display:flex; gap:8px; margin-top:10px; }
@@ -139,7 +141,7 @@ function drawMsgs() {
   if (!msgs.length) { box.innerHTML = '<div class="none">' + T.esc(I.t('chat.empty')) + '</div>'; return; }
   box.innerHTML = msgs.map(m => {
     const tm = new Date(m.created_at).toLocaleTimeString(I.locale(), { hour: '2-digit', minute: '2-digit' });
-    return '<div class="m' + (m.is_me ? ' me' : '') + '"><div class="by">' + (m.is_me ? '' : T.esc(m.nickname) + ' · ') + T.esc(tm) +
+    return '<div class="m' + (m.is_me ? ' me' : '') + (String(m.body).indexOf('\u{1F48C} ') === 0 ? ' greet' : '') + '"><div class="by">' + (m.is_me ? '' : T.esc(m.nickname) + ' · ') + T.esc(tm) +
       (m.edited_at ? ' · ' + T.esc(I.t('chat.edited')) : '') +
       (m.is_me ? '<button class="del ed" data-id="' + m.id + '">' + T.esc(I.t('chat.edit')) + '</button>' : '') +
       (m.can_delete ? '<button class="del" data-id="' + m.id + '">' + T.esc(I.t('chat.del')) + '</button>' : '') + '</div><div class="tx">' + T.esc(m.body) + '</div></div>';
