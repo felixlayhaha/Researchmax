@@ -31,6 +31,9 @@
   .wall button:hover, .wall a:hover { background:rgba(255,255,255,.28); }
   #msg { text-align:center; margin-top:10px; font-size:.85rem; color:#e9e2f2; min-height:1.2em; }
   .note { text-align:center; margin-top:4px; font-size:.78rem; color:#c9c0d8; }
+  .ndm { display:flex; flex-wrap:wrap; gap:6px; align-items:center; padding:8px 4px 2px; }
+  .ndm small { flex:1 1 100%; opacity:.85; }
+  .ndm a { border-radius:999px; padding:6px 12px; background:rgba(255,255,255,.18); color:inherit; text-decoration:none; font-size:.9rem; }
 </style>
 </head>
 <body>
@@ -149,8 +152,18 @@ async function loadNotes() {
     const real = items.length;
     gs.forEach(g => { if (!items.some(x => x.href === 'group.html?g=' + encodeURIComponent(g.code))) items.push({ ic: '💬', href: 'group.html?g=' + encodeURIComponent(g.code),
       t: window.TogetherHol.tr('Open chat'), s: g.name || g.code }); });
-    if (!items.length) { say('n.none'); return; }
-    box.innerHTML = items.map(x => '<a class="nitem" href="' + T.esc(x.href) + '"><span class="ni">' + x.ic + '</span><span class="nt">' + T.esc(x.t) + '<small>' + T.esc(x.s) + '</small></span></a>').join('');
+    // private chat shortcuts, shown even when nothing is new (only once supabase-dm.sql has been run)
+    let dms = '';
+    try {
+      await C.dmUnread();
+      for (const g of gs) {
+        const others = (await C.board(g.code)).filter(m => !m.is_me);
+        if (others.length) dms += '<div class="ndm"><small class="notranslate" translate="no">' + T.esc(I.t('dm.sub', { group: g.name || g.code })) + '</small>' +
+          others.map(m => '<a class="notranslate" translate="no" href="group.html?g=' + encodeURIComponent(g.code) + '&dm=' + encodeURIComponent(m.nickname) + '">✉️ ' + T.esc(m.nickname) + '</a>').join('') + '</div>';
+      }
+    } catch (e) {}
+    if (!items.length && !dms) { say('n.none'); return; }
+    box.innerHTML = items.map(x => '<a class="nitem" href="' + T.esc(x.href) + '"><span class="ni">' + x.ic + '</span><span class="nt">' + T.esc(x.t) + '<small>' + T.esc(x.s) + '</small></span></a>').join('') + dms;
     badge.textContent = real; badge.hidden = !real;
   } catch (e) { say('n.none'); }
 }
