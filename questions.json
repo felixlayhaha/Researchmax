@@ -52628,5 +52628,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  58
+    },
+    {
+        "id":  "k59-001",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which naval surgeon tested citrus fruit against scurvy in 1747?",
+        "options":  [
+                        "James Lind",
+                        "Joseph Lister",
+                        "Edward Jenner",
+                        "John Snow"
+                    ],
+        "answer":  0,
+        "explanation":  "Sailors given oranges and lemons recovered much better.",
+        "source":  "https://en.wikipedia.org/wiki/James_Lind",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-002",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Scurvy is caused by a lack of which vitamin?",
+        "options":  [
+                        "Vitamin C",
+                        "Vitamin A",
+                        "Vitamin D",
+                        "Vitamin K"
+                    ],
+        "answer":  0,
+        "explanation":  "Citrus fruit provides it.",
+        "source":  "https://en.wikipedia.org/wiki/Scurvy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-003",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is a typical wild wolf pack?",
+        "options":  [
+                        "A family of parents and offspring",
+                        "Strangers led by the strongest fighter",
+                        "Only adult males",
+                        "A single wolf"
+                    ],
+        "answer":  0,
+        "explanation":  "The leaders are simply the parents.",
+        "source":  "https://en.wikipedia.org/wiki/Wolf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-004",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "To which US national park were wolves reintroduced in 1995?",
+        "options":  [
+                        "Yellowstone",
+                        "Yosemite",
+                        "Everglades",
+                        "Acadia"
+                    ],
+        "answer":  0,
+        "explanation":  "Elk behaviour changed afterwards.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_wolves_in_Yellowstone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is a shark\u0027s skeleton mainly made of?",
+        "options":  [
+                        "Cartilage",
+                        "Bone",
+                        "Shell",
+                        "Wood"
+                    ],
+        "answer":  0,
+        "explanation":  "It is firm and flexible.",
+        "source":  "https://en.wikipedia.org/wiki/Shark",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-006",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is the largest fish alive?",
+        "options":  [
+                        "The whale shark",
+                        "The great white shark",
+                        "The blue whale",
+                        "The tuna"
+                    ],
+        "answer":  0,
+        "explanation":  "It feeds on plankton and small fish.",
+        "source":  "https://en.wikipedia.org/wiki/Whale_shark",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Where do most cacti carry out photosynthesis?",
+        "options":  [
+                        "In the green stem",
+                        "In the spines",
+                        "In the roots",
+                        "In the flowers"
+                    ],
+        "answer":  0,
+        "explanation":  "Their spines are modified leaves.",
+        "source":  "https://en.wikipedia.org/wiki/Cactus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What red dye comes from an insect that lives on prickly pears?",
+        "options":  [
+                        "Cochineal",
+                        "Indigo",
+                        "Saffron",
+                        "Henna"
+                    ],
+        "answer":  0,
+        "explanation":  "It was once a very valuable export.",
+        "source":  "https://en.wikipedia.org/wiki/Cochineal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-009",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which trees are the tallest on Earth?",
+        "options":  [
+                        "Coast redwoods",
+                        "Giant sequoias",
+                        "Baobabs",
+                        "Oaks"
+                    ],
+        "answer":  0,
+        "explanation":  "One has been measured at about 115 metres.",
+        "source":  "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What is the giant sequoia often called the largest single tree by volume?",
+        "options":  [
+                        "General Sherman",
+                        "Hyperion",
+                        "Methuselah",
+                        "General Washington"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands in the Sierra Nevada.",
+        "source":  "https://en.wikipedia.org/wiki/General_Sherman_(tree)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-011",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "In which constellation is a famous nebula you can see without a telescope?",
+        "options":  [
+                        "Orion",
+                        "Leo",
+                        "Cygnus",
+                        "Taurus"
+                    ],
+        "answer":  0,
+        "explanation":  "It sits in the sword below the belt.",
+        "source":  "https://en.wikipedia.org/wiki/Orion_Nebula",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-012",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "The Crab Nebula is the remains of a star explosion recorded in which year?",
+        "options":  [
+                        "1054",
+                        "1572",
+                        "1604",
+                        "1987"
+                    ],
+        "answer":  0,
+        "explanation":  "Chinese astronomers noted it.",
+        "source":  "https://en.wikipedia.org/wiki/Crab_Nebula",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-013",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who built an early electric battery known as a pile around 1800?",
+        "options":  [
+                        "Alessandro Volta",
+                        "Michael Faraday",
+                        "Nikola Tesla",
+                        "Joseph Swan"
+                    ],
+        "answer":  0,
+        "explanation":  "The volt is named after him.",
+        "source":  "https://en.wikipedia.org/wiki/Voltaic_pile",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-014",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What did James Watt add to make steam engines far more efficient?",
+        "options":  [
+                        "A separate condenser",
+                        "A second boiler",
+                        "A petrol tank",
+                        "An electric motor"
+                    ],
+        "answer":  0,
+        "explanation":  "He patented it in 1769.",
+        "source":  "https://en.wikipedia.org/wiki/Watt_steam_engine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What was the name of the Stephensons\u0027 prize-winning locomotive of 1829?",
+        "options":  [
+                        "Rocket",
+                        "Arrow",
+                        "Comet",
+                        "Flyer"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Rainhill trials.",
+        "source":  "https://en.wikipedia.org/wiki/Stephenson%27s_Rocket",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "The word robot first appeared in a play by which writer?",
+        "options":  [
+                        "Karel Capek",
+                        "Isaac Asimov",
+                        "Jules Verne",
+                        "Mary Shelley"
+                    ],
+        "answer":  0,
+        "explanation":  "It comes from a Czech word for forced labour.",
+        "source":  "https://en.wikipedia.org/wiki/R.U.R.",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What was the name of the first industrial robot on a General Motors line?",
+        "options":  [
+                        "Unimate",
+                        "Asimo",
+                        "Sojourner",
+                        "Shakey"
+                    ],
+        "answer":  0,
+        "explanation":  "It started work in 1961.",
+        "source":  "https://en.wikipedia.org/wiki/Unimate",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-018",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What is the heavy grille that drops to close a castle gateway called?",
+        "options":  [
+                        "A portcullis",
+                        "A parapet",
+                        "A buttress",
+                        "A palisade"
+                    ],
+        "answer":  0,
+        "explanation":  "Gatehouses often had one.",
+        "source":  "https://en.wikipedia.org/wiki/Portcullis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-019",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What was the siege engine that hurled stones using a counterweight?",
+        "options":  [
+                        "A trebuchet",
+                        "A ballista tower",
+                        "A battering ram",
+                        "A mangrove"
+                    ],
+        "answer":  0,
+        "explanation":  "It could batter walls.",
+        "source":  "https://en.wikipedia.org/wiki/Trebuchet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-020",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "Which country has a national flag that is not a rectangle?",
+        "options":  [
+                        "Nepal",
+                        "Japan",
+                        "Chile",
+                        "Kenya"
+                    ],
+        "answer":  0,
+        "explanation":  "It is made of two stacked triangles.",
+        "source":  "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What is the study of flags called?",
+        "options":  [
+                        "Vexillology",
+                        "Heraldry",
+                        "Philately",
+                        "Numismatics"
+                    ],
+        "answer":  0,
+        "explanation":  "It comes from the Latin word for a banner.",
+        "source":  "https://en.wikipedia.org/wiki/Vexillology",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which soup is especially associated with Vietnam?",
+        "options":  [
+                        "Pho",
+                        "Borscht",
+                        "Gazpacho",
+                        "Miso"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a noodle soup.",
+        "source":  "https://en.wikipedia.org/wiki/Pho",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What are Polish filled dumplings called?",
+        "options":  [
+                        "Pierogi",
+                        "Momo",
+                        "Mandu",
+                        "Gyoza"
+                    ],
+        "answer":  0,
+        "explanation":  "They may be savoury or sweet.",
+        "source":  "https://en.wikipedia.org/wiki/Pierogi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "k59-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What do xiaolongbao famously contain besides the filling?",
+        "options":  [
+                        "Hot broth",
+                        "Ice cream",
+                        "Whole eggs",
+                        "Chocolate"
+                    ],
+        "answer":  0,
+        "explanation":  "A jellied stock melts when steamed.",
+        "source":  "https://en.wikipedia.org/wiki/Xiaolongbao",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-001",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "What happens to Pinocchio when he lies?",
+        "options":  [
+                        "His nose grows",
+                        "His ears shrink",
+                        "He turns green",
+                        "He loses his voice"
+                    ],
+        "answer":  0,
+        "explanation":  "It is his best known trait.",
+        "source":  "https://en.wikipedia.org/wiki/Pinocchio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-002",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote The Adventures of Pinocchio?",
+        "options":  [
+                        "Carlo Collodi",
+                        "Italo Calvino",
+                        "Gianni Rodari",
+                        "Umberto Eco"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in instalments.",
+        "source":  "https://en.wikipedia.org/wiki/The_Adventures_of_Pinocchio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote the novel Emma?",
+        "options":  [
+                        "Jane Austen",
+                        "Charlotte Bronte",
+                        "George Eliot",
+                        "Elizabeth Gaskell"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1815.",
+        "source":  "https://en.wikipedia.org/wiki/Emma_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which 1995 film retells Emma in a Beverly Hills school?",
+        "options":  [
+                        "Clueless",
+                        "Mean Girls",
+                        "Bridget Jones\u0027s Diary",
+                        "10 Things I Hate About You"
+                    ],
+        "answer":  0,
+        "explanation":  "Cher plays the matchmaker.",
+        "source":  "https://en.wikipedia.org/wiki/Clueless",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What are the tiny people in Gulliver\u0027s Travels called?",
+        "options":  [
+                        "Lilliputians",
+                        "Hobbits",
+                        "Munchkins",
+                        "Borrowers"
+                    ],
+        "answer":  0,
+        "explanation":  "Their land is Lilliput.",
+        "source":  "https://en.wikipedia.org/wiki/Lilliput_and_Blefuscu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does Crusoe find in the sand that terrifies him?",
+        "options":  [
+                        "A footprint",
+                        "A sword",
+                        "A bottle",
+                        "A skull"
+                    ],
+        "answer":  0,
+        "explanation":  "He is no longer sure he is alone.",
+        "source":  "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Robinson Crusoe?",
+        "options":  [
+                        "Daniel Defoe",
+                        "Jonathan Swift",
+                        "Henry Fielding",
+                        "Samuel Richardson"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1719.",
+        "source":  "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-008",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Which young man joins Athos, Porthos and Aramis?",
+        "options":  [
+                        "D\u0027Artagnan",
+                        "Valjean",
+                        "Dantes",
+                        "Cyrano"
+                    ],
+        "answer":  0,
+        "explanation":  "He comes to Paris to become a musketeer.",
+        "source":  "https://en.wikipedia.org/wiki/The_Three_Musketeers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-009",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote The Three Musketeers?",
+        "options":  [
+                        "Alexandre Dumas",
+                        "Victor Hugo",
+                        "Honore de Balzac",
+                        "Jules Verne"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked with a collaborator, Auguste Maquet.",
+        "source":  "https://en.wikipedia.org/wiki/The_Three_Musketeers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Along which river do Huck and Jim travel?",
+        "options":  [
+                        "The Mississippi",
+                        "The Hudson",
+                        "The Colorado",
+                        "The Missouri"
+                    ],
+        "answer":  0,
+        "explanation":  "They float south on a raft.",
+        "source":  "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote the 2024 novel James, retelling Huckleberry Finn from Jim\u0027s side?",
+        "options":  [
+                        "Percival Everett",
+                        "Colson Whitehead",
+                        "Toni Morrison",
+                        "Jesmyn Ward"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Pulitzer Prize.",
+        "source":  "https://en.wikipedia.org/wiki/James_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the dog in The Call of the Wild?",
+        "options":  [
+                        "Buck",
+                        "White Fang",
+                        "Lassie",
+                        "Balto"
+                    ],
+        "answer":  0,
+        "explanation":  "He becomes a sled dog.",
+        "source":  "https://en.wikipedia.org/wiki/The_Call_of_the_Wild",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which animal is Baloo in The Jungle Book?",
+        "options":  [
+                        "A bear",
+                        "A panther",
+                        "A tiger",
+                        "A wolf"
+                    ],
+        "answer":  0,
+        "explanation":  "He teaches Mowgli the law of the jungle.",
+        "source":  "https://en.wikipedia.org/wiki/Baloo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What kind of animal is Rikki-tikki-tavi?",
+        "options":  [
+                        "A mongoose",
+                        "A meerkat",
+                        "A squirrel",
+                        "A weasel"
+                    ],
+        "answer":  0,
+        "explanation":  "It faces cobras.",
+        "source":  "https://en.wikipedia.org/wiki/Rikki-Tikki-Tavi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Dr. Ryan Stone in Gravity?",
+        "options":  [
+                        "Sandra Bullock",
+                        "Jodie Foster",
+                        "Natalie Portman",
+                        "Amy Adams"
+                    ],
+        "answer":  0,
+        "explanation":  "George Clooney co-stars.",
+        "source":  "https://en.wikipedia.org/wiki/Gravity_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Gravity?",
+        "options":  [
+                        "Alfonso Cuaron",
+                        "Guillermo del Toro",
+                        "James Cameron",
+                        "Ron Howard"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Academy Award for it.",
+        "source":  "https://en.wikipedia.org/wiki/Gravity_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What animal does Mei turn into in Turning Red?",
+        "options":  [
+                        "A red panda",
+                        "A fox",
+                        "A tiger",
+                        "A bear"
+                    ],
+        "answer":  0,
+        "explanation":  "It happens when her feelings run high.",
+        "source":  "https://en.wikipedia.org/wiki/Turning_Red",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "In which city is Turning Red set?",
+        "options":  [
+                        "Toronto",
+                        "Vancouver",
+                        "San Francisco",
+                        "Seattle"
+                    ],
+        "answer":  0,
+        "explanation":  "The story takes place around 2002.",
+        "source":  "https://en.wikipedia.org/wiki/Turning_Red",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "On which book is the film Arrietty based?",
+        "options":  [
+                        "The Borrowers",
+                        "The BFG",
+                        "Stuart Little",
+                        "Thumbelina"
+                    ],
+        "answer":  0,
+        "explanation":  "Mary Norton wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/Arrietty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed Arrietty?",
+        "options":  [
+                        "Hiromasa Yonebayashi",
+                        "Goro Miyazaki",
+                        "Isao Takahata",
+                        "Mamoru Hosoda"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Studio Ghibli film.",
+        "source":  "https://en.wikipedia.org/wiki/Arrietty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many tiles are in a standard double-six domino set?",
+        "options":  [
+                        "Twenty-eight",
+                        "Twenty-four",
+                        "Thirty-two",
+                        "Fifty-two"
+                    ],
+        "answer":  0,
+        "explanation":  "Every pairing from blank to six.",
+        "source":  "https://en.wikipedia.org/wiki/Dominoes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Where are dominoes first recorded?",
+        "options":  [
+                        "China",
+                        "Egypt",
+                        "Peru",
+                        "Norway"
+                    ],
+        "answer":  0,
+        "explanation":  "A European set appeared much later.",
+        "source":  "https://en.wikipedia.org/wiki/Dominoes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-023",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed the card game Love Letter?",
+        "options":  [
+                        "Seiji Kanai",
+                        "Reiner Knizia",
+                        "Klaus Teuber",
+                        "Uwe Rosenberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2012.",
+        "source":  "https://en.wikipedia.org/wiki/Love_Letter_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
+    },
+    {
+        "id":  "e59-024",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many cards are in the original version of Love Letter?",
+        "options":  [
+                        "Sixteen",
+                        "Fifty-two",
+                        "Thirty",
+                        "Eight"
+                    ],
+        "answer":  0,
+        "explanation":  "Great tension from very little.",
+        "source":  "https://en.wikipedia.org/wiki/Love_Letter_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  59
     }
 ]

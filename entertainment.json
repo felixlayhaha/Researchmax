@@ -10575,5 +10575,200 @@
         "start":  "A basic game takes about fifteen minutes. Learn without the doubling cube first.",
         "together":  "Play best of five and let the loser make the tea.",
         "ask":  "When the dice go against you, do you get cross or get clever?"
+    },
+    {
+        "id":  "ent-pick-702",
+        "theme":  "e16",
+        "title":  "Pinocchio",
+        "hook":  "A wooden puppet wants to be a real boy, but first he has to stop running away from everything good for him.",
+        "medium":  "Novel · Italy · 1883",
+        "body":  [
+                     "Carlo Collodi\u0027s The Adventures of Pinocchio first appeared in instalments in a children\u0027s magazine. A poor woodcarver, Geppetto, makes a puppet that talks, kicks and promptly runs off. Pinocchio skips school, trusts a sly Fox and Cat and lands in one scrape after another.",
+                     "The original is stranger and rougher than the famous cartoon. The talking cricket meets a sharp end early on, and the puppet\u0027s troubles can be frightening. His nose grows when he lies, although this happens less often than people remember.",
+                     "Under the wild adventures is a story about growing up: learning to care about someone else. By the end, Pinocchio is working to look after the father who sacrificed for him."
+                 ],
+        "start":  "It has short chapters, ideal for bedtime. Choose a complete translation and preview the darker parts for small children.",
+        "together":  "Each tell a small fib you told as a child and what happened.",
+        "ask":  "Which lesson did you only learn by getting it wrong?"
+    },
+    {
+        "id":  "ent-pick-703",
+        "theme":  "e15",
+        "title":  "Emma",
+        "hook":  "A clever young woman sets out to arrange other people\u0027s love lives and misreads almost everything.",
+        "medium":  "Novel · UK · 1815",
+        "body":  [
+                     "Jane Austen\u0027s Emma Woodhouse is handsome, clever and rich, and has lived nearly twenty-one years with very little to vex her. In the village of Highbury she decides to find a good match for her young friend Harriet, with comic and painful results.",
+                     "Austen lets us see the world largely through Emma\u0027s confident eyes, so that alert readers can spot the clues she misses. Her old friend Mr. Knightley is one of the few who tells her when she is wrong.",
+                     "Little happens beyond visits, dinners and a picnic, yet one careless remark at that picnic is among the most uncomfortable moments in English fiction. It is a novel about learning to see other people properly."
+                 ],
+        "start":  "It is long and leisurely. The 1995 film Clueless moves the story to a Beverly Hills school and makes a fun companion.",
+        "together":  "Read the picnic scene aloud and discuss how Emma could make amends.",
+        "ask":  "Who tells you the truth when you would rather not hear it?"
+    },
+    {
+        "id":  "ent-pick-704",
+        "theme":  "e15",
+        "title":  "Gulliver\u0027s Travels",
+        "hook":  "Tiny people fighting over which end of an egg to break may remind you of arguments closer to home.",
+        "medium":  "Novel · Ireland · 1726",
+        "body":  [
+                     "Jonathan Swift\u0027s narrator, a ship\u0027s surgeon named Lemuel Gulliver, is shipwrecked and wakes to find himself tied down by people less than six inches tall. Later he visits giants, a flying island of absent-minded scholars and a land ruled by wise horses.",
+                     "Children\u0027s versions usually keep only the first two voyages. The full book is a fierce satire on politics, science and human pride, and it grows darker as it goes on.",
+                     "Its inventions have entered the language: lilliputian for tiny and yahoo for a coarse person. The quarrel between those who break eggs at the big end or the little end mocks disputes that people take with deadly seriousness."
+                 ],
+        "start":  "Read the first voyage and see whether you want the rest. An annotated edition helps with the political jokes.",
+        "together":  "Invent an absurd custom for an imaginary country and defend it solemnly.",
+        "ask":  "Which argument in your life would look silly from a great height?"
+    },
+    {
+        "id":  "ent-pick-705",
+        "theme":  "e15",
+        "title":  "Robinson Crusoe",
+        "hook":  "Shipwrecked alone, a man builds a life out of salvage, patience and a great many lists.",
+        "medium":  "Novel · UK · 1719",
+        "body":  [
+                     "Daniel Defoe\u0027s novel is told by Crusoe himself, who survives a wreck and spends twenty-eight years on an island. He rescues tools from the ship, builds a shelter, grows grain, keeps goats and counts the days by cutting notches on a post.",
+                     "The sight of a single footprint in the sand is one of the great chilling moments in literature. Later he saves a man whom he names Friday, who becomes his companion.",
+                     "It is often called one of the first English novels. Readers today will notice Crusoe\u0027s attitudes to Friday, to colonies and to slavery, which deserve discussion. The pleasure of watching someone make things from nothing remains strong."
+                 ],
+        "start":  "The opening before the shipwreck is slow; things pick up on the island. A good audiobook helps with the long sentences.",
+        "together":  "Choose three objects each to take to an island and justify them.",
+        "ask":  "What would you miss most if you were alone for a year?"
+    },
+    {
+        "id":  "ent-pick-706",
+        "theme":  "e16",
+        "title":  "The Three Musketeers",
+        "hook":  "A hot-headed young man arrives in Paris and manages to arrange three duels on his first day.",
+        "medium":  "Novel · France · 1844",
+        "body":  [
+                     "Alexandre Dumas, working with his collaborator Auguste Maquet, published this adventure in newspaper instalments. D\u0027Artagnan comes to Paris hoping to join the King\u0027s Musketeers and instead quarrels with Athos, Porthos and Aramis, who soon become his friends.",
+                     "There are sword fights, secret letters, a queen\u0027s diamonds to be recovered and the dangerous Milady, one of fiction\u0027s memorable villains, all under the shadow of Cardinal Richelieu.",
+                     "The motto all for one, one for all has become a byword for loyalty. The heroes behave badly at times by modern standards, but the pace and wit carry the reader along, as each instalment was written to make people want the next."
+                 ],
+        "start":  "It is long, so read it like a series, a few chapters at a time.",
+        "together":  "Agree a motto for the two of you, and be sure you both mean it.",
+        "ask":  "Who would ride through the night for you?"
+    },
+    {
+        "id":  "ent-pick-707",
+        "theme":  "e15",
+        "title":  "Adventures of Huckleberry Finn",
+        "hook":  "A boy and a man escaping slavery drift down the Mississippi on a raft, and the boy has to decide what is right.",
+        "medium":  "Novel · USA · 1884",
+        "body":  [
+                     "Mark Twain\u0027s novel is narrated by Huck in his own everyday voice, which was a bold choice at the time. Fleeing a violent father, he joins Jim, who has run away to avoid being sold. Together they float south past towns, swindlers and feuds.",
+                     "The heart of the book is Huck\u0027s struggle between what he has been taught and what he feels for his friend. Believing that helping Jim is wrong, he chooses to do it anyway.",
+                     "It is also much debated. Its repeated racial slur and its portrayal of Jim trouble many readers, and the last section is often criticised. It is best read with attention to its time, and with room to talk."
+                 ],
+        "start":  "It is better for adults and older teenagers, ideally with discussion. Some readers pair it with Percival Everett\u0027s James, which retells the story from Jim\u0027s side.",
+        "together":  "Talk about a time you had to choose between a rule and your conscience.",
+        "ask":  "How do you know when what you were taught is wrong?"
+    },
+    {
+        "id":  "ent-pick-708",
+        "theme":  "e15",
+        "title":  "The Call of the Wild",
+        "hook":  "A comfortable pet dog is stolen, sold north and has to remember what he is made of.",
+        "medium":  "Novel · USA · 1903",
+        "body":  [
+                     "Jack London\u0027s short novel follows Buck, a large dog living easily in California, who is taken and sold as a sled dog during the Klondike gold rush. He learns hard rules of cold, hunger, teamwork and rivalry.",
+                     "London had been to the Klondike himself, and the frozen trails feel vivid. Buck passes through cruel and careless owners until he meets John Thornton, who treats him with real affection.",
+                     "As the title suggests, something older stirs in Buck and draws him towards the forest. It is exciting and sometimes brutal, and asks what civilisation adds and what it takes away."
+                 ],
+        "start":  "It is around 100 pages. There is violence towards animals, so check before reading with young children.",
+        "together":  "Go for a walk somewhere wilder than usual and listen for a few quiet minutes.",
+        "ask":  "What calls to you when life becomes too tame?"
+    },
+    {
+        "id":  "ent-pick-709",
+        "theme":  "e15",
+        "title":  "The Jungle Book",
+        "hook":  "A boy raised by wolves learns the law of the jungle from a bear and a black panther.",
+        "medium":  "Stories · UK · 1894",
+        "body":  [
+                     "Rudyard Kipling wrote these stories while living in the United States, setting many in the forests of India, where he had been born. Mowgli is adopted by a wolf family and taught by Baloo the bear and Bagheera the panther, while the tiger Shere Khan waits.",
+                     "Not every story is about Mowgli. Rikki-tikki-tavi, about a brave mongoose facing cobras, and The White Seal are also in the book. The language is rhythmic and formal, with poems between the tales.",
+                     "It is more serious than the cartoon versions. It is concerned with belonging and rules. Kipling\u0027s imperial views are part of his legacy and are worth knowing about when reading him."
+                 ],
+        "start":  "Begin with Rikki-tikki-tavi, which stands alone and takes about half an hour.",
+        "together":  "Write three laws of your own household jungle.",
+        "ask":  "Where have you felt that you belonged and did not belong at once?"
+    },
+    {
+        "id":  "ent-pick-710",
+        "theme":  "e1",
+        "title":  "Gravity",
+        "hook":  "An astronaut is adrift with nothing to hold on to, and the film barely lets you breathe.",
+        "medium":  "Film · USA and UK · 2013",
+        "body":  [
+                     "Alfonso Cuaron\u0027s thriller stars Sandra Bullock as Dr. Ryan Stone, a medical engineer on her first space mission, and George Clooney as a veteran astronaut. Debris from a destroyed satellite wrecks their shuttle and leaves them stranded above the Earth.",
+                     "Long unbroken shots, silence where there is no air to carry sound and dazzling views of the planet make it unusually immersive. It won seven Academy Awards, including best director.",
+                     "The physics is not always accurate, but the emotional journey is clear: Stone, carrying a great grief, has to decide whether she wants to get home."
+                 ],
+        "start":  "It is a tight 91 minutes. A large screen and good sound help. It deals with the loss of a child.",
+        "together":  "Afterwards, sit outside or by a window and say what you are glad to have your feet on.",
+        "ask":  "What keeps you anchored when things spin?"
+    },
+    {
+        "id":  "ent-pick-711",
+        "theme":  "e11",
+        "title":  "Turning Red",
+        "hook":  "A thirteen-year-old wakes up as a giant red panda whenever her feelings run high.",
+        "medium":  "Film · USA · 2022",
+        "body":  [
+                     "Directed by Domee Shi for Pixar and set in Toronto around 2002, the film follows Mei Lee, a confident, eager-to-please girl devoted to her mother, her friends and a boy band. Then her strong emotions start turning her into a large, fluffy red panda.",
+                     "Her family explains that this has happened to the women for generations, and that a ritual can lock the panda away. Mei has to work out which parts of herself she wants to keep.",
+                     "Lively, funny and drawn with touches borrowed from anime, it treats growing up honestly and shows mothers and daughters with warmth on both sides."
+                 ],
+        "start":  "It runs about 1 hour 40 minutes. It may open conversations about puberty.",
+        "together":  "Each name the animal you turn into when overexcited.",
+        "ask":  "What part of yourself were you once asked to hide?"
+    },
+    {
+        "id":  "ent-pick-712",
+        "theme":  "e11",
+        "title":  "Arrietty",
+        "hook":  "A family of tiny people lives under the floor, borrowing sugar lumps and pins.",
+        "medium":  "Film · Japan · 2010",
+        "body":  [
+                     "Directed by Hiromasa Yonebayashi for Studio Ghibli, with a screenplay co-written by Hayao Miyazaki, the film adapts Mary Norton\u0027s novel The Borrowers. Fourteen-year-old Arrietty goes on her first borrowing expedition and is seen by Sho, a quiet, unwell boy staying in the house.",
+                     "The delight is in the scale. A postage stamp is a painting, a fishing hook a climbing tool, and a drop of tea comes out of the pot as a single heavy bead. Rain and footsteps sound enormous.",
+                     "It is gentle and a little melancholy, concerned with trust between very unequal beings and the harm that even well-meant help can do."
+                 ],
+        "start":  "It runs about 1 hour 35 minutes and suits all ages.",
+        "together":  "Find five tiny objects at home and decide what a borrower would use them for.",
+        "ask":  "When has someone\u0027s help been too big for what you needed?"
+    },
+    {
+        "id":  "ent-pick-713",
+        "theme":  "e14",
+        "title":  "Dominoes",
+        "hook":  "Small tiles with dots have been clicking onto tables for centuries.",
+        "medium":  "Tile game · China · medieval origins",
+        "body":  [
+                     "Dominoes are recorded in China many centuries ago, and a different-looking European set appears in Italy and France in the eighteenth century. The usual Western set has twenty-eight tiles, showing every pairing of numbers from blank to six.",
+                     "In the basic draw game, players take turns adding a tile whose end matches one already on the table. The first to use all their tiles wins the round and scores the dots left in the others\u0027 hands.",
+                     "It is especially loved in the Caribbean and Latin America, where games are lively, partners signal by their style of play and tiles are slammed down with gusto."
+                 ],
+        "start":  "Children can learn matching in a few minutes. Adults may try the scoring game called All Fives.",
+        "together":  "Build a toppling line with the tiles after the game, and take turns pushing the first one.",
+        "ask":  "What set off a chain of events in your life?"
+    },
+    {
+        "id":  "ent-pick-714",
+        "theme":  "e14",
+        "title":  "Love Letter",
+        "hook":  "Sixteen cards, one princess and a surprising amount of bluffing.",
+        "medium":  "Card game · Japan · 2012",
+        "body":  [
+                     "Love Letter was designed by Seiji Kanai. In the original version there are just sixteen cards. Players are suitors trying to get a letter to the princess by way of members of her household, each represented by a card with a power.",
+                     "On your turn you draw one card and play one of your two. Cards might let you guess an opponent\u0027s card, peek at it or force a swap. A round ends quickly, when one player remains or the deck runs out.",
+                     "It shows how much tension can come from very little. It fits in a pocket, can be taught in minutes and rewards remembering what has already been played."
+                 ],
+        "start":  "It works best with three or four players. Keep the card summary on the table for the first few rounds.",
+        "together":  "Play until someone has four tokens, then write the winner a real short note.",
+        "ask":  "When did you last write something affectionate by hand?"
     }
 ]
