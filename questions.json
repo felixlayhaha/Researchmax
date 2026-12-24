@@ -34413,15 +34413,15 @@
         "section":  "knowledge",
         "genre":  "Literature \u0026 Storytelling",
         "difficulty":  2,
-        "question":  "How many chapters does The Tale of Genji have?",
+        "question":  "Which empress did Murasaki Shikibu serve at court?",
         "options":  [
-                        "54",
-                        "24",
-                        "100",
-                        "12"
+                        "Shoshi",
+                        "Teishi",
+                        "Suiko",
+                        "Jingu"
                     ],
         "answer":  0,
-        "explanation":  "The last ten are often called the Uji chapters.",
+        "explanation":  "Her diary describes life in that circle.",
         "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
         "type":  "evergreen",
         "checked":  true,
@@ -48511,12 +48511,12 @@
         "section":  "knowledge",
         "genre":  "Psychology \u0026 the Mind",
         "difficulty":  1,
-        "question":  "What does REM stand for in REM sleep?",
+        "question":  "Which stage of sleep is most associated with vivid dreaming?",
         "options":  [
-                        "Rapid eye movement",
-                        "Restful energy mode",
-                        "Random eye motion",
-                        "Regular evening memory"
+                        "REM sleep",
+                        "Deep slow-wave sleep",
+                        "Light first-stage sleep",
+                        "Falling asleep"
                     ],
         "answer":  0,
         "explanation":  "It was identified in 1953 at the University of Chicago.",
