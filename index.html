@@ -133,6 +133,10 @@ async function loadNotes() {
     un.forEach(u => { if (Number(u.unread) > 0) items.push({ ic: '💬', href: 'group.html?g=' + encodeURIComponent(u.code),
       t: I.t('n.chat', { n: u.unread, group: u.name }), s: (u.last_nick ? u.last_nick + ': ' : '') + String(u.last_body || '').slice(0, 80) }); });
     try {
+      (await C.dmUnread()).forEach(u => items.push({ ic: '✉️', href: 'group.html?g=' + encodeURIComponent(u.code) + '&dm=' + encodeURIComponent(u.nickname),
+        t: I.t('n.dm', { n: u.unread, name: u.nickname }), s: u.group_name + ' · ' + String(u.last_body || '').slice(0, 80) }));
+    } catch (e) {}
+    try {
       const gr = await C.myGreetings(), seenG = Number(localStorage.getItem('together.greetseen') || 0);
       (gr || []).filter(g => Number(g.id) > seenG).slice(0, 5).forEach(g => items.unshift({ ic: '💌', href: 'celebrate.html',
         t: window.TogetherHol.tr('{name} sent you a greeting', { name: g.nickname }), s: window.TogetherHol.tr(g.occasion) + ': ' + String(g.body).slice(0, 80) }));
