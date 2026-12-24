@@ -14670,5 +14670,200 @@
         "start":  "Spot the Paris sights.",
         "together":  "March in two lines, then break them.",
         "ask":  "When were you braver than your size?"
+    },
+    {
+        "id":  "ent-pick-975",
+        "theme":  "e1",
+        "title":  "Babe",
+        "hook":  "A polite piglet learns to herd sheep.",
+        "medium":  "Film · Australia · 1995",
+        "body":  [
+                     "Chris Noonan blends live animals and effects with great charm.",
+                     "The farmer\u0027s quiet faith matters as much as the pig\u0027s courage.",
+                     "Some early scenes about farm life may upset the very young."
+                 ],
+        "start":  "Watch for the singing mice.",
+        "together":  "Practise asking for things kindly.",
+        "ask":  "Who believed you could do something unusual?"
+    },
+    {
+        "id":  "ent-pick-976",
+        "theme":  "e6",
+        "title":  "The Red Shoes",
+        "hook":  "A young dancer is torn between art and love.",
+        "medium":  "Film · UK · 1948",
+        "body":  [
+                     "Powell and Pressburger made a dazzling colour melodrama.",
+                     "The central ballet leaves the stage and enters a dreamworld.",
+                     "The ending is tragic."
+                 ],
+        "start":  "Give the ballet sequence your full attention.",
+        "together":  "Talk about what each of you would not give up.",
+        "ask":  "Can one devotion leave room for another?"
+    },
+    {
+        "id":  "ent-pick-977",
+        "theme":  "e2",
+        "title":  "Brief Encounter",
+        "hook":  "Two married strangers meet at a station tearoom.",
+        "medium":  "Film · UK · 1945",
+        "body":  [
+                     "David Lean directs Noël Coward\u0027s story with restraint.",
+                     "Celia Johnson\u0027s inner voice carries great feeling.",
+                     "Rachmaninoff\u0027s piano music surges around it."
+                 ],
+        "start":  "Notice the trains and the clock.",
+        "together":  "Discuss what duty means to you.",
+        "ask":  "What is left unsaid between people?"
+    },
+    {
+        "id":  "ent-pick-978",
+        "theme":  "e4",
+        "title":  "Duck Soup",
+        "hook":  "An absurd leader takes charge of a tiny bankrupt nation.",
+        "medium":  "Film · US · 1933",
+        "body":  [
+                     "The Marx Brothers attack pomposity and war.",
+                     "The mirror routine is a marvel of timing.",
+                     "It is short and relentlessly silly."
+                 ],
+        "start":  "Accept the nonsense from the first minute.",
+        "together":  "Try the mirror game in a doorway.",
+        "ask":  "What deserves to be laughed at?"
+    },
+    {
+        "id":  "ent-pick-979",
+        "theme":  "e9",
+        "title":  "The Great Dictator",
+        "hook":  "A humble barber is mistaken for a tyrant.",
+        "medium":  "Film · US · 1940",
+        "body":  [
+                     "Charlie Chaplin plays both roles.",
+                     "The globe ballet mocks dreams of power.",
+                     "It ends with a direct plea for humanity."
+                 ],
+        "start":  "Know that it was made as war spread.",
+        "together":  "Read a few lines of the closing speech afterwards.",
+        "ask":  "How can humour resist bullies?"
+    },
+    {
+        "id":  "ent-pick-980",
+        "theme":  "e8",
+        "title":  "Kes",
+        "hook":  "A neglected boy trains a kestrel and finds something of his own.",
+        "medium":  "Film · UK · 1969",
+        "body":  [
+                     "Ken Loach uses local voices and real places.",
+                     "The classroom talk about the bird is unforgettable.",
+                     "It is honest and in places painful."
+                 ],
+        "start":  "Turn on subtitles if the accents are unfamiliar.",
+        "together":  "Teach each other a skill you know well.",
+        "ask":  "What lets a child be seen?"
+    },
+    {
+        "id":  "ent-pick-981",
+        "theme":  "e12",
+        "title":  "Stand by Me",
+        "hook":  "Four boys walk along railway tracks to find something grim.",
+        "medium":  "Film · US · 1986",
+        "body":  [
+                     "Rob Reiner adapts a Stephen King novella.",
+                     "The talk between friends is funny, rude and tender.",
+                     "It suits older children and adults."
+                 ],
+        "start":  "Check the age rating first.",
+        "together":  "Tell each other about a childhood friend.",
+        "ask":  "Who knew you best at twelve?"
+    },
+    {
+        "id":  "ent-pick-982",
+        "theme":  "e16",
+        "title":  "Chariots of Fire",
+        "hook":  "Two British runners chase Olympic victory for very different reasons.",
+        "medium":  "Film · UK · 1981",
+        "body":  [
+                     "The story follows Eric Liddell and Harold Abrahams.",
+                     "Faith, prejudice and ambition all run beside them.",
+                     "Vangelis\u0027s music is famous."
+                 ],
+        "start":  "Remember that history has been dramatised.",
+        "together":  "Race along a path in slow motion.",
+        "ask":  "What do you run for?"
+    },
+    {
+        "id":  "ent-pick-983",
+        "theme":  "e3",
+        "title":  "Big Night",
+        "hook":  "Two Italian brothers stake their failing restaurant on one feast.",
+        "medium":  "Film · US · 1996",
+        "body":  [
+                     "Art and business pull the brothers apart.",
+                     "The great timbale is a triumph.",
+                     "A quiet final omelette says more than speeches."
+                 ],
+        "start":  "Do not watch hungry.",
+        "together":  "Cook one dish that takes real care.",
+        "ask":  "How does your family make up after a quarrel?"
+    },
+    {
+        "id":  "ent-pick-984",
+        "theme":  "e15",
+        "title":  "The Dish",
+        "hook":  "A radio telescope in an Australian sheep paddock helps to show the first Moon walk.",
+        "medium":  "Film · Australia · 2000",
+        "body":  [
+                     "Rob Sitch finds comedy in small town pride.",
+                     "The crew cope with wind and mishaps.",
+                     "Its warmth is easy to enjoy."
+                 ],
+        "start":  "Know that some events are invented.",
+        "together":  "Ask elders where they were for a big broadcast.",
+        "ask":  "What moment did your town share?"
+    },
+    {
+        "id":  "ent-pick-985",
+        "theme":  "e18",
+        "title":  "On the Waterfront",
+        "hook":  "A former boxer must decide whether to speak against a corrupt union boss.",
+        "medium":  "Film · US · 1954",
+        "body":  [
+                     "Marlon Brando\u0027s performance is strikingly natural.",
+                     "The taxi conversation is a classic.",
+                     "The director\u0027s own testimony to Congress shadows its meaning."
+                 ],
+        "start":  "Read a little about its background afterwards.",
+        "together":  "Discuss when silence protects and when it harms.",
+        "ask":  "What would make you speak up?"
+    },
+    {
+        "id":  "ent-pick-986",
+        "theme":  "e10",
+        "title":  "Witness",
+        "hook":  "A detective hides among the Amish to protect a boy who saw a killing.",
+        "medium":  "Film · US · 1985",
+        "body":  [
+                     "Peter Weir balances thriller and quiet romance.",
+                     "The barn raising sequence is lovely.",
+                     "It contains violence, and Amish life is seen from outside."
+                 ],
+        "start":  "Suited to adults and older teenagers.",
+        "together":  "Build something together afterwards.",
+        "ask":  "What could you do without for a week?"
+    },
+    {
+        "id":  "ent-pick-987",
+        "theme":  "e14",
+        "title":  "Moonrise Kingdom",
+        "hook":  "Two twelve year olds run away together on a small island.",
+        "medium":  "Film · US · 2012",
+        "body":  [
+                     "Wes Anderson arranges everything like a picture book.",
+                     "Adults search while showing their own loneliness.",
+                     "Britten\u0027s music runs through it."
+                 ],
+        "start":  "Enjoy the maps and the narrator.",
+        "together":  "Pack an imaginary runaway suitcase.",
+        "ask":  "What would you have taken at twelve?"
     }
 ]

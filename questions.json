@@ -71780,5 +71780,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  79
+    },
+    {
+        "id":  "k80-001",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which council in 325 sought a common practice for dating Easter?",
+        "options":  [
+                        "Nicaea",
+                        "Trent",
+                        "Chalcedon",
+                        "Ephesus"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first ecumenical council.",
+        "source":  "https://en.wikipedia.org/wiki/First_Council_of_Nicaea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-002",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What flat bread is eaten at Passover?",
+        "options":  [
+                        "Matzah",
+                        "Challah",
+                        "Pita",
+                        "Naan"
+                    ],
+        "answer":  0,
+        "explanation":  "It is unleavened.",
+        "source":  "https://en.wikipedia.org/wiki/Matzah",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-003",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is the ritual Passover meal called?",
+        "options":  [
+                        "Seder",
+                        "Iftar",
+                        "Langar",
+                        "Agape"
+                    ],
+        "answer":  0,
+        "explanation":  "The word means order.",
+        "source":  "https://en.wikipedia.org/wiki/Passover_Seder",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-004",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What is the bonfire ceremony on the eve of Holi called?",
+        "options":  [
+                        "Holika Dahan",
+                        "Lohri Puja",
+                        "Deepotsav",
+                        "Dussehra"
+                    ],
+        "answer":  0,
+        "explanation":  "It marks the burning of evil.",
+        "source":  "https://en.wikipedia.org/wiki/Holika_Dahan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-005",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What is the coloured powder of Holi often called?",
+        "options":  [
+                        "Gulal",
+                        "Henna",
+                        "Kumkum paste",
+                        "Rangoli"
+                    ],
+        "answer":  0,
+        "explanation":  "It is thrown in play.",
+        "source":  "https://en.wikipedia.org/wiki/Gulal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-006",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What are Sri Lankan stalls offering free food at Vesak called?",
+        "options":  [
+                        "Dansal",
+                        "Pandals",
+                        "Stupas",
+                        "Vihara"
+                    ],
+        "answer":  0,
+        "explanation":  "Anyone may come.",
+        "source":  "https://en.wikipedia.org/wiki/Vesak",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the emblem of the Camino de Santiago?",
+        "options":  [
+                        "A scallop shell",
+                        "A key",
+                        "An anchor",
+                        "A lantern"
+                    ],
+        "answer":  0,
+        "explanation":  "Pilgrims carry one.",
+        "source":  "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-008",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "From which animal do domestic dogs descend?",
+        "options":  [
+                        "The wolf",
+                        "The jackal",
+                        "The fox",
+                        "The coyote"
+                    ],
+        "answer":  0,
+        "explanation":  "An ancient wolf population.",
+        "source":  "https://en.wikipedia.org/wiki/Dog",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-009",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "From which wild animal does the domestic cat descend?",
+        "options":  [
+                        "The African wildcat",
+                        "The lynx",
+                        "The ocelot",
+                        "The serval"
+                    ],
+        "answer":  0,
+        "explanation":  "Grain stores drew rodents.",
+        "source":  "https://en.wikipedia.org/wiki/African_wildcat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What process powers the Sun?",
+        "options":  [
+                        "Nuclear fusion",
+                        "Nuclear fission",
+                        "Chemical burning",
+                        "Friction"
+                    ],
+        "answer":  0,
+        "explanation":  "Hydrogen becomes helium.",
+        "source":  "https://en.wikipedia.org/wiki/Sun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-011",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Who proposed the Latin cloud names in 1803?",
+        "options":  [
+                        "Luke Howard",
+                        "Francis Beaufort",
+                        "Anders Celsius",
+                        "John Dalton"
+                    ],
+        "answer":  0,
+        "explanation":  "A pharmacist.",
+        "source":  "https://en.wikipedia.org/wiki/Luke_Howard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which Latin word gives gold its chemical symbol?",
+        "options":  [
+                        "Aurum",
+                        "Argentum",
+                        "Aes",
+                        "Ferrum"
+                    ],
+        "answer":  0,
+        "explanation":  "Hence Au.",
+        "source":  "https://en.wikipedia.org/wiki/Gold",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-013",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What leaves do domesticated silkworms eat?",
+        "options":  [
+                        "Mulberry",
+                        "Oak",
+                        "Willow",
+                        "Fig"
+                    ],
+        "answer":  0,
+        "explanation":  "They feed almost constantly.",
+        "source":  "https://en.wikipedia.org/wiki/Bombyx_mori",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-014",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Who wrote The Castle of Otranto?",
+        "options":  [
+                        "Horace Walpole",
+                        "Ann Radcliffe",
+                        "Matthew Lewis",
+                        "William Beckford"
+                    ],
+        "answer":  0,
+        "explanation":  "Published in 1764.",
+        "source":  "https://en.wikipedia.org/wiki/The_Castle_of_Otranto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-015",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is a group of lions called?",
+        "options":  [
+                        "A pride",
+                        "A pack",
+                        "A herd",
+                        "A troop"
+                    ],
+        "answer":  0,
+        "explanation":  "Females are related.",
+        "source":  "https://en.wikipedia.org/wiki/Lion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-016",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  3,
+        "question":  "What is the hidden piece of matzah called?",
+        "options":  [
+                        "Afikoman",
+                        "Charoset",
+                        "Maror",
+                        "Karpas"
+                    ],
+        "answer":  0,
+        "explanation":  "Children search for it.",
+        "source":  "https://en.wikipedia.org/wiki/Afikoman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-017",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "About how long does sunlight take to reach Earth?",
+        "options":  [
+                        "Eight minutes",
+                        "Eight seconds",
+                        "Eight hours",
+                        "One second"
+                    ],
+        "answer":  0,
+        "explanation":  "About 150 million km.",
+        "source":  "https://en.wikipedia.org/wiki/Sun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-018",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What is the Sun\u0027s thin outer atmosphere called?",
+        "options":  [
+                        "The corona",
+                        "The photosphere",
+                        "The core",
+                        "The magnetosphere"
+                    ],
+        "answer":  0,
+        "explanation":  "It is very hot.",
+        "source":  "https://en.wikipedia.org/wiki/Stellar_corona",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-019",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which cloud type brings thunderstorms?",
+        "options":  [
+                        "Cumulonimbus",
+                        "Cirrus",
+                        "Stratocumulus",
+                        "Cirrostratus"
+                    ],
+        "answer":  0,
+        "explanation":  "It towers high.",
+        "source":  "https://en.wikipedia.org/wiki/Cumulonimbus_cloud",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-020",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Which scientist studied a silkworm disease in France?",
+        "options":  [
+                        "Louis Pasteur",
+                        "Claude Bernard",
+                        "Robert Koch",
+                        "Jean-Henri Fabre"
+                    ],
+        "answer":  0,
+        "explanation":  "It aided germ theory.",
+        "source":  "https://en.wikipedia.org/wiki/P%C3%A9brine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-021",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which Austen novel pokes fun at Gothic reading?",
+        "options":  [
+                        "Northanger Abbey",
+                        "Emma",
+                        "Persuasion",
+                        "Mansfield Park"
+                    ],
+        "answer":  0,
+        "explanation":  "Its heroine imagines crimes.",
+        "source":  "https://en.wikipedia.org/wiki/Northanger_Abbey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-022",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Where in Bulgaria was very ancient goldwork found?",
+        "options":  [
+                        "Varna",
+                        "Plovdiv",
+                        "Sofia",
+                        "Ruse"
+                    ],
+        "answer":  0,
+        "explanation":  "Over 6,000 years old.",
+        "source":  "https://en.wikipedia.org/wiki/Varna_Necropolis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-023",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "In which Indian forest do Asiatic lions survive?",
+        "options":  [
+                        "Gir",
+                        "Sundarbans",
+                        "Kanha",
+                        "Periyar"
+                    ],
+        "answer":  0,
+        "explanation":  "In Gujarat.",
+        "source":  "https://en.wikipedia.org/wiki/Gir_National_Park",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "k80-024",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In which Spanish region is Santiago de Compostela?",
+        "options":  [
+                        "Galicia",
+                        "Andalusia",
+                        "Catalonia",
+                        "Navarre"
+                    ],
+        "answer":  0,
+        "explanation":  "In the north west.",
+        "source":  "https://en.wikipedia.org/wiki/Santiago_de_Compostela",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "What does the pig Babe learn to do?",
+        "options":  [
+                        "Herd sheep",
+                        "Pull a cart",
+                        "Fly",
+                        "Guard hens"
+                    ],
+        "answer":  0,
+        "explanation":  "He is polite to them.",
+        "source":  "https://en.wikipedia.org/wiki/Babe_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who made The Red Shoes?",
+        "options":  [
+                        "Powell and Pressburger",
+                        "Carol Reed",
+                        "David Lean",
+                        "Alexander Korda"
+                    ],
+        "answer":  0,
+        "explanation":  "A 1948 film.",
+        "source":  "https://en.wikipedia.org/wiki/The_Red_Shoes_(1948_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-003",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Where do the lovers meet in Brief Encounter?",
+        "options":  [
+                        "A station tearoom",
+                        "A library",
+                        "A theatre",
+                        "A park bench"
+                    ],
+        "answer":  0,
+        "explanation":  "Trains pass.",
+        "source":  "https://en.wikipedia.org/wiki/Brief_Encounter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-004",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which comedy troupe made Duck Soup?",
+        "options":  [
+                        "The Marx Brothers",
+                        "The Three Stooges",
+                        "Monty Python",
+                        "Laurel and Hardy"
+                    ],
+        "answer":  0,
+        "explanation":  "A 1933 satire.",
+        "source":  "https://en.wikipedia.org/wiki/Duck_Soup_(1933_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-005",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays both the barber and the tyrant in The Great Dictator?",
+        "options":  [
+                        "Charlie Chaplin",
+                        "Buster Keaton",
+                        "Harold Lloyd",
+                        "Peter Sellers"
+                    ],
+        "answer":  0,
+        "explanation":  "He also directed.",
+        "source":  "https://en.wikipedia.org/wiki/The_Great_Dictator",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-006",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What bird does the boy train in Kes?",
+        "options":  [
+                        "A kestrel",
+                        "An owl",
+                        "A falcon chick named Jet",
+                        "A magpie"
+                    ],
+        "answer":  0,
+        "explanation":  "The title names it.",
+        "source":  "https://en.wikipedia.org/wiki/Kes_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-007",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Stand by Me is adapted from a novella by whom?",
+        "options":  [
+                        "Stephen King",
+                        "Ray Bradbury",
+                        "S. E. Hinton",
+                        "John Irving"
+                    ],
+        "answer":  0,
+        "explanation":  "The Body.",
+        "source":  "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who composed the music for Chariots of Fire?",
+        "options":  [
+                        "Vangelis",
+                        "John Williams",
+                        "Maurice Jarre",
+                        "John Barry"
+                    ],
+        "answer":  0,
+        "explanation":  "It won an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Chariots_of_Fire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "What dish is the centrepiece of the feast in Big Night?",
+        "options":  [
+                        "A timpano",
+                        "A paella",
+                        "A wellington",
+                        "A cassoulet"
+                    ],
+        "answer":  0,
+        "explanation":  "A great baked drum.",
+        "source":  "https://en.wikipedia.org/wiki/Big_Night",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-010",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What event does the Australian dish help broadcast?",
+        "options":  [
+                        "The first Moon walk",
+                        "A royal wedding",
+                        "The Olympics",
+                        "A comet\u0027s return"
+                    ],
+        "answer":  0,
+        "explanation":  "In 1969.",
+        "source":  "https://en.wikipedia.org/wiki/The_Dish",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who stars as Terry Malloy in On the Waterfront?",
+        "options":  [
+                        "Marlon Brando",
+                        "James Dean",
+                        "Paul Newman",
+                        "Montgomery Clift"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/On_the_Waterfront",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-012",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Among which community does the detective hide in Witness?",
+        "options":  [
+                        "The Amish",
+                        "The Shakers",
+                        "The Quakers",
+                        "The Hutterites"
+                    ],
+        "answer":  0,
+        "explanation":  "In Pennsylvania.",
+        "source":  "https://en.wikipedia.org/wiki/Witness_(1985_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Moonrise Kingdom?",
+        "options":  [
+                        "Wes Anderson",
+                        "Spike Jonze",
+                        "Noah Baumbach",
+                        "Michel Gondry"
+                    ],
+        "answer":  0,
+        "explanation":  "A 2012 film.",
+        "source":  "https://en.wikipedia.org/wiki/Moonrise_Kingdom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-014",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Babe?",
+        "options":  [
+                        "Chris Noonan",
+                        "Peter Jackson",
+                        "Joe Dante",
+                        "Carroll Ballard"
+                    ],
+        "answer":  0,
+        "explanation":  "George Miller co-wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/Babe_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Brief Encounter?",
+        "options":  [
+                        "David Lean",
+                        "Carol Reed",
+                        "Anthony Asquith",
+                        "Michael Powell"
+                    ],
+        "answer":  0,
+        "explanation":  "From a Coward play.",
+        "source":  "https://en.wikipedia.org/wiki/Brief_Encounter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Kes?",
+        "options":  [
+                        "Ken Loach",
+                        "Mike Leigh",
+                        "Tony Richardson",
+                        "Karel Reisz"
+                    ],
+        "answer":  0,
+        "explanation":  "Set in Yorkshire.",
+        "source":  "https://en.wikipedia.org/wiki/Kes_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-017",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Stand by Me?",
+        "options":  [
+                        "Rob Reiner",
+                        "Richard Donner",
+                        "Joe Johnston",
+                        "Ron Howard"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1986.",
+        "source":  "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-018",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "Which Scottish runner is a hero of Chariots of Fire?",
+        "options":  [
+                        "Eric Liddell",
+                        "Allan Wells",
+                        "Wyndham Halswelle",
+                        "Tom McKean"
+                    ],
+        "answer":  0,
+        "explanation":  "He would not race on Sunday.",
+        "source":  "https://en.wikipedia.org/wiki/Eric_Liddell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-019",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Witness?",
+        "options":  [
+                        "Peter Weir",
+                        "Alan Pakula",
+                        "Sidney Lumet",
+                        "Roland Joffe"
+                    ],
+        "answer":  0,
+        "explanation":  "An Australian director.",
+        "source":  "https://en.wikipedia.org/wiki/Witness_(1985_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-020",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed On the Waterfront?",
+        "options":  [
+                        "Elia Kazan",
+                        "John Huston",
+                        "Billy Wilder",
+                        "Fred Zinnemann"
+                    ],
+        "answer":  0,
+        "explanation":  "He testified to Congress.",
+        "source":  "https://en.wikipedia.org/wiki/Elia_Kazan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-021",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "Which composer\u0027s piano concerto runs through Brief Encounter?",
+        "options":  [
+                        "Rachmaninoff",
+                        "Grieg",
+                        "Tchaikovsky",
+                        "Chopin"
+                    ],
+        "answer":  0,
+        "explanation":  "His second concerto.",
+        "source":  "https://en.wikipedia.org/wiki/Brief_Encounter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-022",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "What is the bankrupt nation in Duck Soup called?",
+        "options":  [
+                        "Freedonia",
+                        "Ruritania",
+                        "Tomainia",
+                        "Zubrowka"
+                    ],
+        "answer":  0,
+        "explanation":  "Firefly leads it.",
+        "source":  "https://en.wikipedia.org/wiki/Duck_Soup_(1933_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "Which composer\u0027s music features in Moonrise Kingdom?",
+        "options":  [
+                        "Benjamin Britten",
+                        "Edward Elgar",
+                        "Aaron Copland",
+                        "Carl Orff"
+                    ],
+        "answer":  0,
+        "explanation":  "A young person\u0027s guide.",
+        "source":  "https://en.wikipedia.org/wiki/Moonrise_Kingdom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
+    },
+    {
+        "id":  "e80-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What animals sing in interludes in Babe?",
+        "options":  [
+                        "Mice",
+                        "Ducks",
+                        "Frogs",
+                        "Crickets"
+                    ],
+        "answer":  0,
+        "explanation":  "They introduce chapters.",
+        "source":  "https://en.wikipedia.org/wiki/Babe_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  80
     }
 ]
