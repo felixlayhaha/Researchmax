@@ -193,7 +193,7 @@
       if (p.value.length < 8) { msg().textContent = t('badPass'); return; }
       box.querySelectorAll('button').forEach(b => { b.disabled = true; }); msg().textContent = t('wait');
       try { await enter(user, p.value, create); location.reload(); }
-      catch (e) { msg().textContent = t(errKey(e)); box.querySelectorAll('button').forEach(b => { b.disabled = false; }); }
+      catch (e) { const k = errKey(e); msg().textContent = t(k) + (k === 'setup' || k === 'fail' ? ' [' + ((e && (e.message || e.code)) || e) + ']' : ''); box.querySelectorAll('button').forEach(b => { b.disabled = false; }); }
     };
     add('button', t('signin'), { className: 'btn', type: 'button', onclick: () => go(false) });
     add('button', t('create'), { className: 'btn ghost', type: 'button', onclick: () => go(true) });
