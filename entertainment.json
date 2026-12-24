@@ -13500,5 +13500,200 @@
         "start":  "For teens and adults who like a mild chill.",
         "together":  "Decide each reply by discussion.",
         "ask":  "Which words would you take back if you could?"
+    },
+    {
+        "id":  "ent-pick-897",
+        "theme":  "e6",
+        "title":  "Brooklyn Nine-Nine",
+        "hook":  "A talented but childish detective learns to grow up under a very serious captain.",
+        "medium":  "TV series · US · 2013",
+        "body":  [
+                     "Andy Samberg leads an ensemble in a New York police precinct.",
+                     "Quick jokes sit beside friendships that deepen over seasons.",
+                     "Some episodes take on prejudice with care."
+                 ],
+        "start":  "Give it a few episodes to find its rhythm.",
+        "together":  "Invent a yearly household contest like theirs.",
+        "ask":  "Who brings out your grown-up side?"
+    },
+    {
+        "id":  "ent-pick-898",
+        "theme":  "e9",
+        "title":  "Heartstopper",
+        "hook":  "Two schoolboys become friends and then something more.",
+        "medium":  "TV series · UK · 2022",
+        "body":  [
+                     "Alice Oseman adapts her own graphic novels.",
+                     "Small doodles float across the screen as feelings bloom.",
+                     "Gentle and hopeful, it also addresses bullying and mental health."
+                 ],
+        "start":  "Suitable for teens and parents together.",
+        "together":  "Talk about what made school friendships safe.",
+        "ask":  "Who made it easier to be yourself?"
+    },
+    {
+        "id":  "ent-pick-899",
+        "theme":  "e2",
+        "title":  "Portrait of a Lady on Fire",
+        "hook":  "A painter must secretly observe a young woman who refuses to pose.",
+        "medium":  "Film · France · 2019",
+        "body":  [
+                     "Céline Sciamma sets the story on an isolated coast in the eighteenth century.",
+                     "Looking and being looked at become a love story.",
+                     "Quiet, exact and intense, with memorable music used sparingly."
+                 ],
+        "start":  "For adults; watch without distraction.",
+        "together":  "Sketch each other for five minutes.",
+        "ask":  "What do you notice when you truly look?"
+    },
+    {
+        "id":  "ent-pick-900",
+        "theme":  "e10",
+        "title":  "Kubo and the Two Strings",
+        "hook":  "A boy with a magical lute sets out to find his father\u0027s armour.",
+        "medium":  "Animated film · US · 2016",
+        "body":  [
+                     "Laika\u0027s stop motion draws on Japanese art and legend.",
+                     "Paper figures spring to life as Kubo tells stories.",
+                     "It is beautiful and sometimes frightening, with loss at its centre."
+                 ],
+        "start":  "Good for older children.",
+        "together":  "Fold an origami character and give it a tale.",
+        "ask":  "Whose stories keep them close to you?"
+    },
+    {
+        "id":  "ent-pick-901",
+        "theme":  "e4",
+        "title":  "Flow",
+        "hook":  "A cat, a great flood and an unlikely boatload of animals, without a single spoken word.",
+        "medium":  "Animated film · Latvia · 2024",
+        "body":  [
+                     "Gints Zilbalodis made it with the free software Blender.",
+                     "The animals behave much like animals and slowly learn to share.",
+                     "It won the Academy Award for Best Animated Feature."
+                 ],
+        "start":  "Suits most ages; the flood scenes can be tense.",
+        "together":  "Narrate it afterwards from each animal\u0027s view.",
+        "ask":  "Who would you share your boat with?"
+    },
+    {
+        "id":  "ent-pick-902",
+        "theme":  "e18",
+        "title":  "Harvest",
+        "hook":  "Warm, plain songs of farm, road and longing.",
+        "medium":  "Album · Canada and US · 1972",
+        "body":  [
+                     "Neil Young recorded much of it with Nashville musicians.",
+                     "Harmonica and steel guitar carry melodies that stay in the mind.",
+                     "It moves from intimate songs to orchestral ones."
+                 ],
+        "start":  "Begin with Heart of Gold.",
+        "together":  "Play it on a slow drive or while cooking.",
+        "ask":  "What are you searching for?"
+    },
+    {
+        "id":  "ent-pick-903",
+        "theme":  "e12",
+        "title":  "Exploding Kittens",
+        "hook":  "Draw cards and try not to be the one who gets the explosive cat.",
+        "medium":  "Card game · US · 2015",
+        "body":  [
+                     "A silly and fast game of luck and mischief.",
+                     "Special cards let you peek, skip or push trouble onto others.",
+                     "It became a huge crowdfunding success."
+                 ],
+        "start":  "Explain the cards as they appear.",
+        "together":  "Draw your own ridiculous card.",
+        "ask":  "How do you take it when luck turns?"
+    },
+    {
+        "id":  "ent-pick-904",
+        "theme":  "e1",
+        "title":  "Telestrations",
+        "hook":  "Draw a word, pass it on, guess it, draw the guess and watch it drift.",
+        "medium":  "Party game · US · 2009",
+        "body":  [
+                     "It is the old whispering game with pencils.",
+                     "Poor drawing makes it funnier.",
+                     "Everyone plays at once and large groups work well."
+                 ],
+        "start":  "Skip scoring and just enjoy the reveals.",
+        "together":  "Make a homemade version with folded paper.",
+        "ask":  "Where do messages get changed in your family?"
+    },
+    {
+        "id":  "ent-pick-905",
+        "theme":  "e15",
+        "title":  "The Mind",
+        "hook":  "Play numbered cards in order, together, without saying a word.",
+        "medium":  "Card game · Germany · 2018",
+        "body":  [
+                     "Wolfgang Warsch\u0027s game has almost no rules.",
+                     "Players learn to read pauses and glances.",
+                     "It can feel oddly like mind reading when it works."
+                 ],
+        "start":  "Play the first few levels quietly.",
+        "together":  "Talk afterwards about how you judged the timing.",
+        "ask":  "Who do you understand without words?"
+    },
+    {
+        "id":  "ent-pick-906",
+        "theme":  "e14",
+        "title":  "Terraforming Mars",
+        "hook":  "Corporations compete to warm a planet and fill it with oceans and forests.",
+        "medium":  "Board game · Sweden · 2016",
+        "body":  [
+                     "Jacob Fryxelius and family built hundreds of project cards.",
+                     "Each game develops a different engine of resources.",
+                     "It is long and absorbing, best for keen players."
+                 ],
+        "start":  "Use the beginner corporations.",
+        "together":  "Debate whether people should change another world.",
+        "ask":  "What would make a place fit to live in?"
+    },
+    {
+        "id":  "ent-pick-907",
+        "theme":  "e11",
+        "title":  "Cartographers",
+        "hook":  "Sketch forests, farms and villages on your own map as the seasons pass.",
+        "medium":  "Board game · US · 2019",
+        "body":  [
+                     "Revealed cards give shapes to draw, while scoring goals change each game.",
+                     "Monsters drawn by neighbours can spoil your plans.",
+                     "It takes many players and little space."
+                 ],
+        "start":  "Use coloured pencils.",
+        "together":  "Name the places on your maps afterwards.",
+        "ask":  "How do you adapt when plans are interrupted?"
+    },
+    {
+        "id":  "ent-pick-908",
+        "theme":  "e16",
+        "title":  "Scythe",
+        "hook":  "In an alternative 1920s Europe, farms and giant machines share the fields.",
+        "medium":  "Board game · US · 2016",
+        "body":  [
+                     "Jamey Stegmaier built the game around Jakub Rozalski\u0027s paintings.",
+                     "Workers, resources and territory matter more than battles.",
+                     "The tension of possible conflict shapes every turn."
+                 ],
+        "start":  "Let each player read their own faction board first.",
+        "together":  "Invent a story for your character.",
+        "ask":  "Is strength more useful when not used?"
+    },
+    {
+        "id":  "ent-pick-909",
+        "theme":  "e3",
+        "title":  "Root",
+        "hook":  "Cats, birds and woodland rebels fight for a forest, each by different rules.",
+        "medium":  "Board game · US · 2018",
+        "body":  [
+                     "Cole Wehrle\u0027s factions play in strikingly unequal ways.",
+                     "Cute art hides a sharp contest about power.",
+                     "Learning takes patience, and the rewards are deep."
+                 ],
+        "start":  "Follow the guided first game.",
+        "together":  "Swap factions next time and compare views.",
+        "ask":  "Does fairness mean the same rules for all?"
     }
 ]

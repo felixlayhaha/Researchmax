@@ -66308,5 +66308,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  73
+    },
+    {
+        "id":  "k74-001",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which bridge type hangs its deck from cables over towers to anchorages?",
+        "options":  [
+                        "Suspension",
+                        "Beam",
+                        "Arch",
+                        "Truss"
+                    ],
+        "answer":  0,
+        "explanation":  "It allows very long spans.",
+        "source":  "https://en.wikipedia.org/wiki/Suspension_bridge",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-002",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who designed the ringed lighthouse lens?",
+        "options":  [
+                        "Augustin Fresnel",
+                        "Michael Faraday",
+                        "James Clerk Maxwell",
+                        "Joseph Fraunhofer"
+                    ],
+        "answer":  0,
+        "explanation":  "It is thinner than a solid lens.",
+        "source":  "https://en.wikipedia.org/wiki/Fresnel_lens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-003",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the point on the surface above an earthquake\u0027s origin called?",
+        "options":  [
+                        "Epicentre",
+                        "Focus",
+                        "Crater",
+                        "Ridge"
+                    ],
+        "answer":  0,
+        "explanation":  "The focus is underground.",
+        "source":  "https://en.wikipedia.org/wiki/Epicenter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-004",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which Chinese official is traditionally credited with inventing paper?",
+        "options":  [
+                        "Cai Lun",
+                        "Zhang Heng",
+                        "Bi Sheng",
+                        "Lu Ban"
+                    ],
+        "answer":  0,
+        "explanation":  "Around AD 105.",
+        "source":  "https://en.wikipedia.org/wiki/Cai_Lun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What is the main ingredient of ordinary glass?",
+        "options":  [
+                        "Silica sand",
+                        "Clay",
+                        "Chalk only",
+                        "Iron ore"
+                    ],
+        "answer":  0,
+        "explanation":  "Soda and lime are added.",
+        "source":  "https://en.wikipedia.org/wiki/Glass",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-006",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What kind of plant is bamboo?",
+        "options":  [
+                        "A grass",
+                        "A conifer",
+                        "A palm",
+                        "A fern"
+                    ],
+        "answer":  0,
+        "explanation":  "It has hollow jointed stems.",
+        "source":  "https://en.wikipedia.org/wiki/Bamboo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-007",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "How do foraging ants mainly guide others to food?",
+        "options":  [
+                        "Scent trails",
+                        "Loud calls",
+                        "Flashing lights",
+                        "Drawing maps"
+                    ],
+        "answer":  0,
+        "explanation":  "The chemicals are pheromones.",
+        "source":  "https://en.wikipedia.org/wiki/Ant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-008",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which animals are the closest living relatives of crocodiles?",
+        "options":  [
+                        "Birds",
+                        "Lizards",
+                        "Snakes",
+                        "Frogs"
+                    ],
+        "answer":  0,
+        "explanation":  "Both are archosaurs.",
+        "source":  "https://en.wikipedia.org/wiki/Crocodilia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-009",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "On which underwater ridge does Iceland sit?",
+        "options":  [
+                        "Mid-Atlantic Ridge",
+                        "East Pacific Rise",
+                        "Carlsberg Ridge",
+                        "Lomonosov Ridge"
+                    ],
+        "answer":  0,
+        "explanation":  "Two plates pull apart.",
+        "source":  "https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-010",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is a payment of company profits to shareholders called?",
+        "options":  [
+                        "Dividend",
+                        "Premium",
+                        "Levy",
+                        "Coupon"
+                    ],
+        "answer":  0,
+        "explanation":  "Not every company pays one.",
+        "source":  "https://en.wikipedia.org/wiki/Dividend",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-011",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Who popularised the term stress in biology and medicine?",
+        "options":  [
+                        "Hans Selye",
+                        "B. F. Skinner",
+                        "Sigmund Freud",
+                        "Jean Piaget"
+                    ],
+        "answer":  0,
+        "explanation":  "He borrowed from engineering.",
+        "source":  "https://en.wikipedia.org/wiki/Hans_Selye",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-012",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which dynasty founded the walled city of al-Qahira in 969?",
+        "options":  [
+                        "Fatimid",
+                        "Umayyad",
+                        "Ottoman",
+                        "Mamluk"
+                    ],
+        "answer":  0,
+        "explanation":  "It means the victorious.",
+        "source":  "https://en.wikipedia.org/wiki/Cairo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-013",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Most of Kiribati\u0027s islands are what kind of island?",
+        "options":  [
+                        "Coral atolls",
+                        "Volcanic peaks",
+                        "Continental islands",
+                        "River deltas"
+                    ],
+        "answer":  0,
+        "explanation":  "They lie very low.",
+        "source":  "https://en.wikipedia.org/wiki/Kiribati",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-014",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which American bridge twisted apart in the wind in 1940?",
+        "options":  [
+                        "Tacoma Narrows",
+                        "Golden Gate",
+                        "Brooklyn",
+                        "Mackinac"
+                    ],
+        "answer":  0,
+        "explanation":  "Engineers learned much.",
+        "source":  "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  3,
+        "question":  "Who rowed with her father to rescue wreck survivors in 1838?",
+        "options":  [
+                        "Grace Darling",
+                        "Ida Lewis",
+                        "Amelia Dyer",
+                        "Mary Kingsley"
+                    ],
+        "answer":  0,
+        "explanation":  "They kept a Farne Islands light.",
+        "source":  "https://en.wikipedia.org/wiki/Grace_Darling",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-016",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which country suffered the largest recorded earthquake in 1960?",
+        "options":  [
+                        "Chile",
+                        "Japan",
+                        "Indonesia",
+                        "Turkey"
+                    ],
+        "answer":  0,
+        "explanation":  "About magnitude 9.5.",
+        "source":  "https://en.wikipedia.org/wiki/1960_Valdivia_earthquake",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-017",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What natural volcanic glass was valued for sharp edges?",
+        "options":  [
+                        "Obsidian",
+                        "Basalt",
+                        "Pumice",
+                        "Granite"
+                    ],
+        "answer":  0,
+        "explanation":  "Lava cools quickly.",
+        "source":  "https://en.wikipedia.org/wiki/Obsidian",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-018",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "What is the hollow stem of bamboo called?",
+        "options":  [
+                        "Culm",
+                        "Frond",
+                        "Trunk bole",
+                        "Tiller root"
+                    ],
+        "answer":  0,
+        "explanation":  "It has solid joints.",
+        "source":  "https://en.wikipedia.org/wiki/Culm_(botany)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-019",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which Icelandic volcano\u0027s ash grounded flights in 2010?",
+        "options":  [
+                        "Eyjafjallajokull",
+                        "Hekla",
+                        "Katla",
+                        "Askja"
+                    ],
+        "answer":  0,
+        "explanation":  "Its name challenged newsreaders.",
+        "source":  "https://en.wikipedia.org/wiki/2010_eruptions_of_Eyjafjallaj%C3%B6kull",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is spreading money across many investments called?",
+        "options":  [
+                        "Diversification",
+                        "Liquidation",
+                        "Arbitrage",
+                        "Amortisation"
+                    ],
+        "answer":  0,
+        "explanation":  "It reduces some risk.",
+        "source":  "https://en.wikipedia.org/wiki/Diversification_(finance)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-021",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which hormone rises in the slower part of the stress response?",
+        "options":  [
+                        "Cortisol",
+                        "Insulin",
+                        "Melatonin",
+                        "Oxytocin"
+                    ],
+        "answer":  0,
+        "explanation":  "It comes from the adrenal glands.",
+        "source":  "https://en.wikipedia.org/wiki/Cortisol",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-022",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which famous Cairo mosque became a great centre of learning?",
+        "options":  [
+                        "Al-Azhar",
+                        "Blue Mosque",
+                        "Al-Aqsa",
+                        "Hassan II"
+                    ],
+        "answer":  0,
+        "explanation":  "It was founded in the tenth century.",
+        "source":  "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-023",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "What is the traditional community meeting house in Kiribati called?",
+        "options":  [
+                        "Maneaba",
+                        "Marae",
+                        "Fale",
+                        "Longhouse"
+                    ],
+        "answer":  0,
+        "explanation":  "Decisions are made there.",
+        "source":  "https://en.wikipedia.org/wiki/Maneaba",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "k74-024",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which shape makes a truss bridge stiff?",
+        "options":  [
+                        "Triangle",
+                        "Circle",
+                        "Square",
+                        "Hexagon"
+                    ],
+        "answer":  0,
+        "explanation":  "It holds its shape.",
+        "source":  "https://en.wikipedia.org/wiki/Truss_bridge",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-001",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the workplace in Brooklyn Nine-Nine?",
+        "options":  [
+                        "A police precinct",
+                        "A hospital",
+                        "A newspaper",
+                        "A law firm"
+                    ],
+        "answer":  0,
+        "explanation":  "Andy Samberg stars.",
+        "source":  "https://en.wikipedia.org/wiki/Brooklyn_Nine-Nine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-002",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who created the Heartstopper graphic novels?",
+        "options":  [
+                        "Alice Oseman",
+                        "Becky Albertalli",
+                        "Sally Rooney",
+                        "Noelle Stevenson"
+                    ],
+        "answer":  0,
+        "explanation":  "She also wrote the series.",
+        "source":  "https://en.wikipedia.org/wiki/Heartstopper_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-003",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Portrait of a Lady on Fire?",
+        "options":  [
+                        "Celine Sciamma",
+                        "Claire Denis",
+                        "Agnes Varda",
+                        "Julia Ducournau"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 2019.",
+        "source":  "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-004",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which studio made Kubo and the Two Strings?",
+        "options":  [
+                        "Laika",
+                        "Aardman",
+                        "Pixar",
+                        "Cartoon Saloon"
+                    ],
+        "answer":  0,
+        "explanation":  "It used stop motion.",
+        "source":  "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-005",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which free software was used to make Flow?",
+        "options":  [
+                        "Blender",
+                        "GIMP",
+                        "Audacity",
+                        "Inkscape"
+                    ],
+        "answer":  0,
+        "explanation":  "It won an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Flow_(2024_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-006",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who recorded the album Harvest?",
+        "options":  [
+                        "Neil Young",
+                        "Bob Dylan",
+                        "James Taylor",
+                        "Van Morrison"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1972.",
+        "source":  "https://en.wikipedia.org/wiki/Harvest_(Neil_Young_album)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-007",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What must players avoid drawing in Exploding Kittens?",
+        "options":  [
+                        "An exploding kitten",
+                        "A joker",
+                        "A red queen",
+                        "A dragon"
+                    ],
+        "answer":  0,
+        "explanation":  "Unless they can defuse it.",
+        "source":  "https://en.wikipedia.org/wiki/Exploding_Kittens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-008",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What do players alternate between in Telestrations?",
+        "options":  [
+                        "Drawing and guessing",
+                        "Singing and dancing",
+                        "Rolling and trading",
+                        "Bidding and passing"
+                    ],
+        "answer":  0,
+        "explanation":  "Messages drift.",
+        "source":  "https://en.wikipedia.org/wiki/Telestrations",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-009",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What may players not do in The Mind?",
+        "options":  [
+                        "Talk about their cards",
+                        "Look at their own cards",
+                        "Sit down",
+                        "Play a card"
+                    ],
+        "answer":  0,
+        "explanation":  "They read the pauses.",
+        "source":  "https://en.wikipedia.org/wiki/The_Mind_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-010",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which planet is being made habitable in Terraforming Mars?",
+        "options":  [
+                        "Mars",
+                        "Venus",
+                        "Titan",
+                        "Mercury"
+                    ],
+        "answer":  0,
+        "explanation":  "Corporations compete.",
+        "source":  "https://en.wikipedia.org/wiki/Terraforming_Mars_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-011",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What do players draw on in Cartographers?",
+        "options":  [
+                        "A map sheet",
+                        "A shared wall",
+                        "Cards",
+                        "Dice"
+                    ],
+        "answer":  0,
+        "explanation":  "Each has their own.",
+        "source":  "https://en.wikipedia.org/wiki/Cartographers_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-012",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Whose paintings inspired the world of Scythe?",
+        "options":  [
+                        "Jakub Rozalski",
+                        "Beatrice Alemagna",
+                        "Shaun Tan",
+                        "Klaus Voormann"
+                    ],
+        "answer":  0,
+        "explanation":  "Jamey Stegmaier designed it.",
+        "source":  "https://en.wikipedia.org/wiki/Scythe_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-013",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What do the factions in Root fight over?",
+        "options":  [
+                        "A woodland",
+                        "An ocean",
+                        "A space station",
+                        "A desert"
+                    ],
+        "answer":  0,
+        "explanation":  "Each has its own rules.",
+        "source":  "https://en.wikipedia.org/wiki/Root_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-014",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who plays Jake Peralta?",
+        "options":  [
+                        "Andy Samberg",
+                        "Joe Lo Truglio",
+                        "Terry Crews",
+                        "Adam Scott"
+                    ],
+        "answer":  0,
+        "explanation":  "The captain is Holt.",
+        "source":  "https://en.wikipedia.org/wiki/Brooklyn_Nine-Nine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-015",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What relationship is at the centre of Heartstopper?",
+        "options":  [
+                        "Between two schoolboys",
+                        "Between two teachers",
+                        "Between rival chefs",
+                        "Between siblings"
+                    ],
+        "answer":  0,
+        "explanation":  "Charlie and Nick.",
+        "source":  "https://en.wikipedia.org/wiki/Heartstopper_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What is the job of Marianne in Portrait of a Lady on Fire?",
+        "options":  [
+                        "Painter",
+                        "Nurse",
+                        "Governess",
+                        "Seamstress"
+                    ],
+        "answer":  0,
+        "explanation":  "She observes in secret.",
+        "source":  "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What instrument does Kubo play?",
+        "options":  [
+                        "A shamisen",
+                        "A violin",
+                        "A flute",
+                        "A harp"
+                    ],
+        "answer":  0,
+        "explanation":  "Paper comes alive.",
+        "source":  "https://en.wikipedia.org/wiki/Kubo_and_the_Two_Strings",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What animal is the hero of Flow?",
+        "options":  [
+                        "A cat",
+                        "A dog",
+                        "A fox",
+                        "A bear"
+                    ],
+        "answer":  0,
+        "explanation":  "A flood changes its world.",
+        "source":  "https://en.wikipedia.org/wiki/Flow_(2024_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-019",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which song from Harvest became a number one hit?",
+        "options":  [
+                        "Heart of Gold",
+                        "Old Man",
+                        "Harvest Moon",
+                        "Ohio"
+                    ],
+        "answer":  0,
+        "explanation":  "It features harmonica.",
+        "source":  "https://en.wikipedia.org/wiki/Heart_of_Gold_(Neil_Young_song)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who designed The Mind?",
+        "options":  [
+                        "Wolfgang Warsch",
+                        "Reiner Knizia",
+                        "Antoine Bauza",
+                        "Bruno Faidutti"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2018.",
+        "source":  "https://en.wikipedia.org/wiki/The_Mind_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-021",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Who directed Flow?",
+        "options":  [
+                        "Gints Zilbalodis",
+                        "Tomm Moore",
+                        "Michael Dudok de Wit",
+                        "Claude Barras"
+                    ],
+        "answer":  0,
+        "explanation":  "He is Latvian.",
+        "source":  "https://en.wikipedia.org/wiki/Gints_Zilbalodis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who designed Root?",
+        "options":  [
+                        "Cole Wehrle",
+                        "Jamey Stegmaier",
+                        "Vital Lacerda",
+                        "Eric Lang"
+                    ],
+        "answer":  0,
+        "explanation":  "Leder Games published it.",
+        "source":  "https://en.wikipedia.org/wiki/Root_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "In which century is Portrait of a Lady on Fire set?",
+        "options":  [
+                        "Eighteenth",
+                        "Fifteenth",
+                        "Twentieth",
+                        "Twelfth"
+                    ],
+        "answer":  0,
+        "explanation":  "On a remote coast.",
+        "source":  "https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
+    },
+    {
+        "id":  "e74-024",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  3,
+        "question":  "Where does Captain Holt lead the squad?",
+        "options":  [
+                        "New York",
+                        "Chicago",
+                        "Boston",
+                        "Los Angeles"
+                    ],
+        "answer":  0,
+        "explanation":  "Brooklyn is in the title.",
+        "source":  "https://en.wikipedia.org/wiki/Brooklyn_Nine-Nine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  74
     }
 ]
