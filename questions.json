@@ -56544,81 +56544,81 @@
         "batch":  63
     },
     {
-        "id":  "k63-015",
-        "section":  "knowledge",
-        "genre":  "Technology \u0026 Computing",
-        "difficulty":  1,
-        "question":  "How does most intercontinental internet data travel?",
-        "options":  [
-                        "Through undersea cables",
-                        "By satellite",
-                        "By radio relay balloons",
-                        "By microwave towers"
-                    ],
-        "answer":  0,
-        "explanation":  "Cables carry pulses of light.",
-        "source":  "https://en.wikipedia.org/wiki/Submarine_communications_cable",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  63
-    },
+    "id":  "k63-015",
+    "section":  "knowledge",
+    "genre":  "Technology \u0026 Computing",
+    "difficulty":  1,
+    "question":  "How does a refrigerator keep food cold?",
+    "options":  [
+                    "Moving heat from inside to outside",
+                    "Creating cold from nothing",
+                    "Blowing in outside air",
+                    "Using ice made at the factory"
+                ],
+    "answer":  0,
+    "explanation":  "Evaporation absorbs heat.",
+    "source":  "https://en.wikipedia.org/wiki/Refrigerator",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  63
+},
     {
-        "id":  "k63-016",
-        "section":  "knowledge",
-        "genre":  "Technology \u0026 Computing",
-        "difficulty":  2,
-        "question":  "Which huge steamship laid the successful transatlantic telegraph cable of 1866?",
-        "options":  [
-                        "Great Eastern",
-                        "Titanic",
-                        "Great Britain",
-                        "Mauretania"
-                    ],
-        "answer":  0,
-        "explanation":  "It could carry the whole length.",
-        "source":  "https://en.wikipedia.org/wiki/SS_Great_Eastern",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  63
-    },
+    "id":  "k63-016",
+    "section":  "knowledge",
+    "genre":  "Technology \u0026 Computing",
+    "difficulty":  2,
+    "question":  "Which American merchant shipped New England ice to the Caribbean and India?",
+    "options":  [
+                    "Frederic Tudor",
+                    "Andrew Carnegie",
+                    "John Jacob Astor",
+                    "Cyrus Field"
+                ],
+    "answer":  0,
+    "explanation":  "It was packed in sawdust.",
+    "source":  "https://en.wikipedia.org/wiki/Frederic_Tudor",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  63
+},
     {
-        "id":  "k63-017",
-        "section":  "knowledge",
-        "genre":  "Economics \u0026 Business",
-        "difficulty":  2,
-        "question":  "Who published a famous description of double-entry bookkeeping in 1494?",
-        "options":  [
-                        "Luca Pacioli",
-                        "Adam Smith",
-                        "Leonardo Fibonacci",
-                        "Cosimo de Medici"
-                    ],
-        "answer":  0,
-        "explanation":  "He did not invent it.",
-        "source":  "https://en.wikipedia.org/wiki/Luca_Pacioli",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  63
-    },
+    "id":  "k63-017",
+    "section":  "knowledge",
+    "genre":  "Economics \u0026 Business",
+    "difficulty":  2,
+    "question":  "What is interest earned on earlier interest called?",
+    "options":  [
+                    "Compound interest",
+                    "Simple interest",
+                    "Negative interest",
+                    "Fixed interest"
+                ],
+    "answer":  0,
+    "explanation":  "The total grows in a curve.",
+    "source":  "https://en.wikipedia.org/wiki/Compound_interest",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  63
+},
     {
-        "id":  "k63-018",
-        "section":  "knowledge",
-        "genre":  "Economics \u0026 Business",
-        "difficulty":  1,
-        "question":  "In double-entry bookkeeping, total debits should equal what?",
-        "options":  [
-                        "Total credits",
-                        "Total profit",
-                        "Total tax",
-                        "Total cash"
-                    ],
-        "answer":  0,
-        "explanation":  "A mismatch shows an error.",
-        "source":  "https://en.wikipedia.org/wiki/Double-entry_bookkeeping",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  63
-    },
+    "id":  "k63-018",
+    "section":  "knowledge",
+    "genre":  "Economics \u0026 Business",
+    "difficulty":  1,
+    "question":  "Using the rule of 72, about how long does money take to double at 6 per cent a year?",
+    "options":  [
+                    "12 years",
+                    "6 years",
+                    "36 years",
+                    "72 years"
+                ],
+    "answer":  0,
+    "explanation":  "Divide 72 by the rate.",
+    "source":  "https://en.wikipedia.org/wiki/Rule_of_72",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  63
+},
     {
         "id":  "k63-019",
         "section":  "knowledge",
@@ -58406,81 +58406,81 @@
         "batch":  65
     },
     {
-        "id":  "k65-017",
-        "section":  "knowledge",
-        "genre":  "Society, Food, Health \u0026 Sport",
-        "difficulty":  1,
-        "question":  "Which orange flower is strongly linked with the Day of the Dead?",
-        "options":  [
-                        "Marigold",
-                        "Tulip",
-                        "Lotus",
-                        "Daffodil"
-                    ],
-        "answer":  0,
-        "explanation":  "It is called cempasuchil.",
-        "source":  "https://en.wikipedia.org/wiki/Day_of_the_Dead",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  65
-    },
+    "id":  "k65-017",
+    "section":  "knowledge",
+    "genre":  "Society, Food, Health \u0026 Sport",
+    "difficulty":  1,
+    "question":  "What is another name in China for the Lunar New Year?",
+    "options":  [
+                    "Spring Festival",
+                    "Moon Festival",
+                    "Dragon Boat Festival",
+                    "Lantern Night"
+                ],
+    "answer":  0,
+    "explanation":  "It follows a lunisolar calendar.",
+    "source":  "https://en.wikipedia.org/wiki/Chinese_New_Year",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  65
+},
     {
-        "id":  "k65-018",
-        "section":  "knowledge",
-        "genre":  "Society, Food, Health \u0026 Sport",
-        "difficulty":  2,
-        "question":  "What is the offering table for departed relatives called?",
-        "options":  [
-                        "Ofrenda",
-                        "Pinata",
-                        "Retablo",
-                        "Zocalo"
-                    ],
-        "answer":  0,
-        "explanation":  "It holds photos and food.",
-        "source":  "https://en.wikipedia.org/wiki/Ofrenda",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  65
-    },
+    "id":  "k65-018",
+    "section":  "knowledge",
+    "genre":  "Society, Food, Health \u0026 Sport",
+    "difficulty":  2,
+    "question":  "What are money gifts at Lunar New Year usually placed in?",
+    "options":  [
+                    "Red envelopes",
+                    "White boxes",
+                    "Blue pouches",
+                    "Green bottles"
+                ],
+    "answer":  0,
+    "explanation":  "Elders give them with good wishes.",
+    "source":  "https://en.wikipedia.org/wiki/Red_envelope",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  65
+},
     {
-        "id":  "k65-019",
-        "section":  "knowledge",
-        "genre":  "Economics \u0026 Business",
-        "difficulty":  2,
-        "question":  "On which island were large rai stones used in exchanges?",
-        "options":  [
-                        "Yap",
-                        "Easter Island",
-                        "Bali",
-                        "Malta"
-                    ],
-        "answer":  0,
-        "explanation":  "It is in the western Pacific.",
-        "source":  "https://en.wikipedia.org/wiki/Rai_stones",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  65
-    },
+    "id":  "k65-019",
+    "section":  "knowledge",
+    "genre":  "Economics \u0026 Business",
+    "difficulty":  2,
+    "question":  "In which English town did the cooperative Pioneers open a shop in 1844?",
+    "options":  [
+                    "Rochdale",
+                    "Rugby",
+                    "Ripon",
+                    "Reading"
+                ],
+    "answer":  0,
+    "explanation":  "Their rules proved influential.",
+    "source":  "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  65
+},
     {
-        "id":  "k65-020",
-        "section":  "knowledge",
-        "genre":  "Economics \u0026 Business",
-        "difficulty":  3,
-        "question":  "Where was the stone for most rai quarried?",
-        "options":  [
-                        "Palau",
-                        "Hawaii",
-                        "New Zealand",
-                        "Japan"
-                    ],
-        "answer":  0,
-        "explanation":  "It was carried home by sea.",
-        "source":  "https://en.wikipedia.org/wiki/Rai_stones",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  65
-    },
+    "id":  "k65-020",
+    "section":  "knowledge",
+    "genre":  "Economics \u0026 Business",
+    "difficulty":  3,
+    "question":  "In a typical cooperative, how many votes does each member have?",
+    "options":  [
+                    "One",
+                    "One per coin invested",
+                    "None",
+                    "Ten"
+                ],
+    "answer":  0,
+    "explanation":  "It is democratic control.",
+    "source":  "https://en.wikipedia.org/wiki/Cooperative",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  65
+},
     {
         "id":  "k65-021",
         "section":  "knowledge",
@@ -59052,43 +59052,43 @@
         "batch":  66
     },
     {
-        "id":  "k66-003",
-        "section":  "knowledge",
-        "genre":  "Ancient \u0026 Classical History",
-        "difficulty":  2,
-        "question":  "Which Assyrian king assembled the great tablet library at Nineveh?",
-        "options":  [
-                        "Ashurbanipal",
-                        "Hammurabi",
-                        "Sargon of Akkad",
-                        "Nebuchadnezzar"
-                    ],
-        "answer":  0,
-        "explanation":  "He boasted that he could read.",
-        "source":  "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  66
-    },
+    "id":  "k66-003",
+    "section":  "knowledge",
+    "genre":  "Ancient \u0026 Classical History",
+    "difficulty":  2,
+    "question":  "Which monk\u0027s real journey to India inspired Journey to the West?",
+    "options":  [
+                    "Xuanzang",
+                    "Bodhidharma",
+                    "Faxian",
+                    "Kukai"
+                ],
+    "answer":  0,
+    "explanation":  "He sought scriptures.",
+    "source":  "https://en.wikipedia.org/wiki/Xuanzang",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  66
+},
     {
-        "id":  "k66-004",
-        "section":  "knowledge",
-        "genre":  "Ancient \u0026 Classical History",
-        "difficulty":  2,
-        "question":  "Which famous epic is partly known from copies found at Nineveh?",
-        "options":  [
-                        "Gilgamesh",
-                        "The Iliad",
-                        "Beowulf",
-                        "The Mahabharata"
-                    ],
-        "answer":  0,
-        "explanation":  "It includes a flood story.",
-        "source":  "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  66
-    },
+    "id":  "k66-004",
+    "section":  "knowledge",
+    "genre":  "Ancient \u0026 Classical History",
+    "difficulty":  2,
+    "question":  "What is the name of the Monkey King?",
+    "options":  [
+                    "Sun Wukong",
+                    "Zhu Bajie",
+                    "Sha Wujing",
+                    "Nezha"
+                ],
+    "answer":  0,
+    "explanation":  "He hatched from a stone.",
+    "source":  "https://en.wikipedia.org/wiki/Sun_Wukong",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  66
+},
     {
         "id":  "k66-005",
         "section":  "knowledge",
@@ -60116,24 +60116,24 @@
         "batch":  67
     },
     {
-        "id":  "k67-011",
-        "section":  "knowledge",
-        "genre":  "Economics \u0026 Business",
-        "difficulty":  2,
-        "question":  "Which bank did Muhammad Yunus found?",
-        "options":  [
-                        "Grameen Bank",
-                        "World Bank",
-                        "Barclays",
-                        "Mondragon"
-                    ],
-        "answer":  0,
-        "explanation":  "It lends small sums in Bangladesh.",
-        "source":  "https://en.wikipedia.org/wiki/Grameen_Bank",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  67
-    },
+    "id":  "k67-011",
+    "section":  "knowledge",
+    "genre":  "Economics \u0026 Business",
+    "difficulty":  2,
+    "question":  "What is the free community kitchen of a Sikh gurdwara called?",
+    "options":  [
+                    "Langar",
+                    "Ashram",
+                    "Iftar",
+                    "Seder"
+                ],
+    "answer":  0,
+    "explanation":  "Everyone may eat there.",
+    "source":  "https://en.wikipedia.org/wiki/Langar_(Sikhism)",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  67
+},
     {
         "id":  "k67-012",
         "section":  "knowledge",
@@ -61009,24 +61009,24 @@
         "batch":  68
     },
     {
-        "id":  "k68-010",
-        "section":  "knowledge",
-        "genre":  "Nature \u0026 Animals",
-        "difficulty":  1,
-        "question":  "Which researcher helped to popularise and later corrected the alpha wolf idea?",
-        "options":  [
-                        "David Mech",
-                        "Jane Goodall",
-                        "Konrad Lorenz",
-                        "Dian Fossey"
-                    ],
-        "answer":  0,
-        "explanation":  "Wild leaders are usually the parents.",
-        "source":  "https://en.wikipedia.org/wiki/Wolf",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  68
-    },
+    "id":  "k68-010",
+    "section":  "knowledge",
+    "genre":  "Nature \u0026 Animals",
+    "difficulty":  1,
+    "question":  "In which parts of the world do sloths live?",
+    "options":  [
+                    "Central and South America",
+                    "Central Africa",
+                    "Southeast Asia",
+                    "Australia"
+                ],
+    "answer":  0,
+    "explanation":  "They hang in forest trees.",
+    "source":  "https://en.wikipedia.org/wiki/Sloth",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  68
+},
     {
         "id":  "k68-011",
         "section":  "knowledge",
@@ -61902,24 +61902,24 @@
         "batch":  69
     },
     {
-        "id":  "k69-009",
-        "section":  "knowledge",
-        "genre":  "Psychology \u0026 the Mind",
-        "difficulty":  2,
-        "question":  "Who ran the famous line-judging conformity experiments?",
-        "options":  [
-                        "Solomon Asch",
-                        "Ivan Pavlov",
-                        "B. F. Skinner",
-                        "Jean Piaget"
-                    ],
-        "answer":  0,
-        "explanation":  "They date from the 1950s.",
-        "source":  "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  69
-    },
+    "id":  "k69-009",
+    "section":  "knowledge",
+    "genre":  "Psychology \u0026 the Mind",
+    "difficulty":  2,
+    "question":  "What is the ability to name a note without a reference called?",
+    "options":  [
+                    "Absolute pitch",
+                    "Relative pitch",
+                    "Vibrato",
+                    "Counterpoint"
+                ],
+    "answer":  0,
+    "explanation":  "It is rare.",
+    "source":  "https://en.wikipedia.org/wiki/Absolute_pitch",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  69
+},
     {
         "id":  "k69-010",
         "section":  "knowledge",
