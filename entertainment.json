@@ -13695,5 +13695,200 @@
         "start":  "Follow the guided first game.",
         "together":  "Swap factions next time and compare views.",
         "ask":  "Does fairness mean the same rules for all?"
+    },
+    {
+        "id":  "ent-pick-910",
+        "theme":  "e2",
+        "title":  "Für Elise",
+        "hook":  "A small piano piece that almost every learner longs to play.",
+        "medium":  "Piano piece · Austria · about 1810",
+        "body":  [
+                     "Beethoven\u0027s manuscript was published only decades after his death.",
+                     "Who Elise was remains uncertain.",
+                     "The gentle opening returns between livelier episodes, a simple and satisfying shape."
+                 ],
+        "start":  "Listen to the whole piece, not only the start.",
+        "together":  "Hum the tune and note when it returns.",
+        "ask":  "Whose name would you put on a piece of music?"
+    },
+    {
+        "id":  "ent-pick-911",
+        "theme":  "e14",
+        "title":  "Scheherazade by Rimsky-Korsakov",
+        "hook":  "A solo violin tells stories to a stern orchestra.",
+        "medium":  "Symphonic suite · Russia · 1888",
+        "body":  [
+                     "The four movements draw loosely on the Arabian Nights.",
+                     "The violin theme suggests the storyteller holding the sultan\u0027s attention.",
+                     "It is colourful and sweeping, with great solos."
+                 ],
+        "start":  "Listen for the returning violin.",
+        "together":  "Invent the story each movement tells.",
+        "ask":  "What tale would buy you one more night?"
+    },
+    {
+        "id":  "ent-pick-912",
+        "theme":  "e8",
+        "title":  "The Carnival of the Animals",
+        "hook":  "Lions march, a swan glides and pianists practise clumsily.",
+        "medium":  "Suite · France · 1886",
+        "body":  [
+                     "Camille Saint-Saëns wrote it as a private entertainment.",
+                     "Short movements poke gentle fun at animals and fellow composers.",
+                     "The Swan is lovely on its own."
+                 ],
+        "start":  "A perfect first concert piece for children.",
+        "together":  "Move like each animal as it appears.",
+        "ask":  "Which animal matches your week?"
+    },
+    {
+        "id":  "ent-pick-913",
+        "theme":  "e9",
+        "title":  "Scenes from Childhood",
+        "hook":  "Thirteen tiny piano pieces remember what it was to be small.",
+        "medium":  "Piano suite · Germany · 1838",
+        "body":  [
+                     "Robert Schumann wrote them as an adult looking back.",
+                     "Träumerei, meaning dreaming, is the best known.",
+                     "Each is brief and tender."
+                 ],
+        "start":  "Try Träumerei at bedtime.",
+        "together":  "Match each title with a family memory.",
+        "ask":  "What do you remember feeling at five?"
+    },
+    {
+        "id":  "ent-pick-914",
+        "theme":  "e16",
+        "title":  "The Sorcerer\u0027s Apprentice",
+        "hook":  "A young helper enchants a broom and cannot make it stop.",
+        "medium":  "Orchestral work · France · 1897",
+        "body":  [
+                     "Paul Dukas based it on a poem by Goethe.",
+                     "The music builds from mystery to comic chaos.",
+                     "Disney\u0027s Fantasia later made it famous with a certain mouse."
+                 ],
+        "start":  "Listen before watching the animation.",
+        "together":  "Draw the brooms multiplying.",
+        "ask":  "What did you start that got out of hand?"
+    },
+    {
+        "id":  "ent-pick-915",
+        "theme":  "e6",
+        "title":  "The Moldau",
+        "hook":  "A river begins as two springs and flows broad past a great city.",
+        "medium":  "Tone poem · Czech lands · 1874",
+        "body":  [
+                     "Bedřich Smetana composed it as part of a cycle about his homeland.",
+                     "Flutes start the trickle; a great tune carries it onward.",
+                     "Hunting horns, a wedding dance and rapids pass by."
+                 ],
+        "start":  "Follow the journey with a map.",
+        "together":  "Describe a river or road from your childhood.",
+        "ask":  "What landscape sounds like home?"
+    },
+    {
+        "id":  "ent-pick-916",
+        "theme":  "e3",
+        "title":  "Kind Hearts and Coronets",
+        "hook":  "A charming young man sets out to remove everyone between him and a dukedom.",
+        "medium":  "Film · UK · 1949",
+        "body":  [
+                     "Alec Guinness plays eight members of the same family.",
+                     "The dialogue is elegant and wickedly dry.",
+                     "It is a black comedy about class and resentment."
+                 ],
+        "start":  "For adults and older teens.",
+        "together":  "Spot Guinness in each disguise.",
+        "ask":  "How far can a grievance take someone?"
+    },
+    {
+        "id":  "ent-pick-917",
+        "theme":  "e4",
+        "title":  "The General",
+        "hook":  "A railway engineer chases his stolen locomotive with deadpan determination.",
+        "medium":  "Silent film · US · 1926",
+        "body":  [
+                     "Buster Keaton performs astonishing stunts on moving trains.",
+                     "The story is set in the American Civil War from a Southern side, which deserves discussion.",
+                     "Its timing is still superb."
+                 ],
+        "start":  "Choose a version with good music.",
+        "together":  "Act a scene without speaking.",
+        "ask":  "What can you say without words?"
+    },
+    {
+        "id":  "ent-pick-918",
+        "theme":  "e18",
+        "title":  "The Night of the Hunter",
+        "hook":  "Two children flee a smiling preacher who wants their father\u0027s money.",
+        "medium":  "Film · US · 1955",
+        "body":  [
+                     "Charles Laughton directed only this one film.",
+                     "Robert Mitchum is menacing, and Lillian Gish offers shelter.",
+                     "It looks like a dark fairy tale and was underrated at first."
+                 ],
+        "start":  "For adults and mature teens.",
+        "together":  "Discuss how to tell real kindness from a show of it.",
+        "ask":  "Who protected you as a child?"
+    },
+    {
+        "id":  "ent-pick-919",
+        "theme":  "e10",
+        "title":  "My Life as a Zucchini",
+        "hook":  "A boy arrives at a children\u0027s home and slowly finds friends.",
+        "medium":  "Animated film · Switzerland and France · 2016",
+        "body":  [
+                     "Claude Barras uses bright stop motion figures.",
+                     "It speaks honestly about loss and neglect.",
+                     "Short, humane and hopeful."
+                 ],
+        "start":  "For older children with an adult nearby.",
+        "together":  "Make a weather chart of moods like the one in the home.",
+        "ask":  "What makes a place feel safe?"
+    },
+    {
+        "id":  "ent-pick-920",
+        "theme":  "e15",
+        "title":  "The Kid",
+        "hook":  "A tramp raises an abandoned child, and the authorities want to take him away.",
+        "medium":  "Silent film · US · 1921",
+        "body":  [
+                     "Charlie Chaplin mixes slapstick with real feeling.",
+                     "Young Jackie Coogan is extraordinary.",
+                     "It runs about an hour and needs no translation."
+                 ],
+        "start":  "A fine first silent film for a family.",
+        "together":  "Count the moments that make you laugh and ache at once.",
+        "ask":  "What makes someone family?"
+    },
+    {
+        "id":  "ent-pick-921",
+        "theme":  "e12",
+        "title":  "Mr. Hulot\u0027s Holiday",
+        "hook":  "A tall, polite man brings chaos to a quiet seaside hotel.",
+        "medium":  "Film · France · 1953",
+        "body":  [
+                     "Jacques Tati builds comedy from sounds and small mishaps.",
+                     "There is hardly any plot.",
+                     "It captures the oddity and pleasure of holidays."
+                 ],
+        "start":  "Watch relaxed and look around the edges of the frame.",
+        "together":  "Recall your silliest holiday moment.",
+        "ask":  "Do you know how to do nothing?"
+    },
+    {
+        "id":  "ent-pick-922",
+        "theme":  "e1",
+        "title":  "The Shop Around the Corner",
+        "hook":  "Two quarrelling shop assistants do not know they are each other\u0027s secret pen friend.",
+        "medium":  "Film · US · 1940",
+        "body":  [
+                     "Ernst Lubitsch sets a gentle romance in a Budapest shop.",
+                     "James Stewart and Margaret Sullavan are delightful.",
+                     "Around them, ordinary workers worry about keeping their jobs."
+                 ],
+        "start":  "A lovely choice for winter.",
+        "together":  "Write each other a short letter.",
+        "ask":  "Who is different on paper than in person?"
     }
 ]

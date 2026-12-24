@@ -67220,5 +67220,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  74
+    },
+    {
+        "id":  "k75-001",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "How many legs do spiders have?",
+        "options":  [
+                        "Eight",
+                        "Six",
+                        "Ten",
+                        "Four"
+                    ],
+        "answer":  0,
+        "explanation":  "They are arachnids.",
+        "source":  "https://en.wikipedia.org/wiki/Spider",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-002",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Why do snakes flick their tongues?",
+        "options":  [
+                        "To gather scent particles",
+                        "To cool down",
+                        "To hear",
+                        "To spit venom"
+                    ],
+        "answer":  0,
+        "explanation":  "An organ in the mouth reads them.",
+        "source":  "https://en.wikipedia.org/wiki/Vomeronasal_organ",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-003",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the gravel nest of a salmon called?",
+        "options":  [
+                        "Redd",
+                        "Sett",
+                        "Drey",
+                        "Holt"
+                    ],
+        "answer":  0,
+        "explanation":  "The female digs it.",
+        "source":  "https://en.wikipedia.org/wiki/Spawning",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-004",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which moss is the chief builder of many peat bogs?",
+        "options":  [
+                        "Sphagnum",
+                        "Spanish moss",
+                        "Reindeer moss",
+                        "Club moss"
+                    ],
+        "answer":  0,
+        "explanation":  "It holds much water.",
+        "source":  "https://en.wikipedia.org/wiki/Sphagnum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which animal protects kelp by eating sea urchins?",
+        "options":  [
+                        "Sea otter",
+                        "Manatee",
+                        "Walrus",
+                        "Pelican"
+                    ],
+        "answer":  0,
+        "explanation":  "Urchins graze the kelp.",
+        "source":  "https://en.wikipedia.org/wiki/Sea_otter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which plant has the largest seed?",
+        "options":  [
+                        "Coco de mer",
+                        "Coconut",
+                        "Avocado",
+                        "Mango"
+                    ],
+        "answer":  0,
+        "explanation":  "It grows in the Seychelles.",
+        "source":  "https://en.wikipedia.org/wiki/Lodoicea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which scientist wrote a late book about earthworms and soil?",
+        "options":  [
+                        "Charles Darwin",
+                        "Carl Linnaeus",
+                        "Louis Agassiz",
+                        "Gregor Mendel"
+                    ],
+        "answer":  0,
+        "explanation":  "He studied them for decades.",
+        "source":  "https://en.wikipedia.org/wiki/The_Formation_of_Vegetable_Mould_through_the_Action_of_Worms",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the release of water vapour from plant leaves called?",
+        "options":  [
+                        "Transpiration",
+                        "Condensation",
+                        "Infiltration",
+                        "Sublimation"
+                    ],
+        "answer":  0,
+        "explanation":  "It cools the air.",
+        "source":  "https://en.wikipedia.org/wiki/Transpiration",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What gives Mars its reddish colour?",
+        "options":  [
+                        "Iron oxides",
+                        "Copper",
+                        "Sulphur",
+                        "Red algae"
+                    ],
+        "answer":  0,
+        "explanation":  "Essentially rust.",
+        "source":  "https://en.wikipedia.org/wiki/Mars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Who discovered Ceres in 1801?",
+        "options":  [
+                        "Giuseppe Piazzi",
+                        "William Herschel",
+                        "Edmond Halley",
+                        "Johann Galle"
+                    ],
+        "answer":  0,
+        "explanation":  "It was the first found in the belt.",
+        "source":  "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-011",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "In which year did Einstein present general relativity?",
+        "options":  [
+                        "1915",
+                        "1687",
+                        "1945",
+                        "1969"
+                    ],
+        "answer":  0,
+        "explanation":  "It describes curved spacetime.",
+        "source":  "https://en.wikipedia.org/wiki/General_relativity",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-012",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which of these can sound not travel through?",
+        "options":  [
+                        "A vacuum",
+                        "Water",
+                        "Steel",
+                        "Air"
+                    ],
+        "answer":  0,
+        "explanation":  "It needs a material.",
+        "source":  "https://en.wikipedia.org/wiki/Sound",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the enlarged petal of an orchid called?",
+        "options":  [
+                        "Lip",
+                        "Spur cap",
+                        "Bract",
+                        "Keel"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often a landing platform.",
+        "source":  "https://en.wikipedia.org/wiki/Labellum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is it called when young spiders drift away on silk threads?",
+        "options":  [
+                        "Ballooning",
+                        "Rafting",
+                        "Gliding",
+                        "Swarming"
+                    ],
+        "answer":  0,
+        "explanation":  "Air currents carry them.",
+        "source":  "https://en.wikipedia.org/wiki/Ballooning_(spider)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-015",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "What is the change preparing young salmon for the sea called?",
+        "options":  [
+                        "Smoltification",
+                        "Moulting",
+                        "Pupation",
+                        "Calving"
+                    ],
+        "answer":  0,
+        "explanation":  "Gills adapt to salt.",
+        "source":  "https://en.wikipedia.org/wiki/Smoltification",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-016",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the Danish bog body known for his peaceful face?",
+        "options":  [
+                        "Tollund Man",
+                        "Otzi",
+                        "Kennewick Man",
+                        "Lindow Woman"
+                    ],
+        "answer":  0,
+        "explanation":  "He dates to the Iron Age.",
+        "source":  "https://en.wikipedia.org/wiki/Tollund_Man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-017",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What is the giant volcano on Mars called?",
+        "options":  [
+                        "Olympus Mons",
+                        "Mauna Loa",
+                        "Maxwell Montes",
+                        "Elysium Peak"
+                    ],
+        "answer":  0,
+        "explanation":  "It dwarfs Everest.",
+        "source":  "https://en.wikipedia.org/wiki/Olympus_Mons",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-018",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What was the NASA mission that nudged an asteroid moon in 2022?",
+        "options":  [
+                        "DART",
+                        "Juno",
+                        "Cassini",
+                        "Kepler"
+                    ],
+        "answer":  0,
+        "explanation":  "A planetary defence test.",
+        "source":  "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-019",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "In what unit is sound frequency measured?",
+        "options":  [
+                        "Hertz",
+                        "Watt",
+                        "Pascal",
+                        "Ohm"
+                    ],
+        "answer":  0,
+        "explanation":  "Vibrations per second.",
+        "source":  "https://en.wikipedia.org/wiki/Hertz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-020",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which soil particles are the smallest?",
+        "options":  [
+                        "Clay",
+                        "Sand",
+                        "Silt",
+                        "Gravel"
+                    ],
+        "answer":  0,
+        "explanation":  "They hold water well.",
+        "source":  "https://en.wikipedia.org/wiki/Clay",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-021",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "About what share of Earth\u0027s water is salty ocean?",
+        "options":  [
+                        "97 per cent",
+                        "50 per cent",
+                        "70 per cent",
+                        "30 per cent"
+                    ],
+        "answer":  0,
+        "explanation":  "Fresh water is scarce.",
+        "source":  "https://en.wikipedia.org/wiki/Water_distribution_on_Earth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-022",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "Who showed a quick way to hand pollinate vanilla in 1841?",
+        "options":  [
+                        "Edmond Albius",
+                        "Joseph Banks",
+                        "Robert Fortune",
+                        "Kew Kingsley"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a boy on Reunion.",
+        "source":  "https://en.wikipedia.org/wiki/Edmond_Albius",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-023",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  3,
+        "question":  "What are kelps, biologically?",
+        "options":  [
+                        "Brown algae",
+                        "Mosses",
+                        "Flowering plants",
+                        "Fungi"
+                    ],
+        "answer":  0,
+        "explanation":  "They have holdfasts, not roots.",
+        "source":  "https://en.wikipedia.org/wiki/Kelp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "k75-024",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Where was the seed found that grew the date palm nicknamed Methuselah?",
+        "options":  [
+                        "Masada",
+                        "Pompeii",
+                        "Giza",
+                        "Ur"
+                    ],
+        "answer":  0,
+        "explanation":  "It was about two thousand years old.",
+        "source":  "https://en.wikipedia.org/wiki/Judean_date_palm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-001",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed Fur Elise?",
+        "options":  [
+                        "Beethoven",
+                        "Mozart",
+                        "Schubert",
+                        "Brahms"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published later.",
+        "source":  "https://en.wikipedia.org/wiki/F%C3%BCr_Elise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-002",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed the suite Scheherazade?",
+        "options":  [
+                        "Rimsky-Korsakov",
+                        "Borodin",
+                        "Mussorgsky",
+                        "Tchaikovsky"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1888.",
+        "source":  "https://en.wikipedia.org/wiki/Scheherazade_(Rimsky-Korsakov)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-003",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed The Carnival of the Animals?",
+        "options":  [
+                        "Saint-Saens",
+                        "Ravel",
+                        "Debussy",
+                        "Bizet"
+                    ],
+        "answer":  0,
+        "explanation":  "The Swan is from it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Carnival_of_the_Animals",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-004",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which composer wrote Scenes from Childhood?",
+        "options":  [
+                        "Robert Schumann",
+                        "Franz Liszt",
+                        "Felix Mendelssohn",
+                        "Edvard Grieg"
+                    ],
+        "answer":  0,
+        "explanation":  "Traumerei is in it.",
+        "source":  "https://en.wikipedia.org/wiki/Kinderszenen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-005",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Whose poem inspired The Sorcerer\u0027s Apprentice?",
+        "options":  [
+                        "Goethe",
+                        "Heine",
+                        "Byron",
+                        "Victor Hugo"
+                    ],
+        "answer":  0,
+        "explanation":  "Dukas set it in music.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sorcerer%27s_Apprentice_(Dukas)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-006",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed The Moldau?",
+        "options":  [
+                        "Smetana",
+                        "Dvorak",
+                        "Janacek",
+                        "Bartok"
+                    ],
+        "answer":  0,
+        "explanation":  "It follows a river.",
+        "source":  "https://en.wikipedia.org/wiki/M%C3%A1_vlast",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-007",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who plays eight relatives in Kind Hearts and Coronets?",
+        "options":  [
+                        "Alec Guinness",
+                        "Peter Sellers",
+                        "Rex Harrison",
+                        "Laurence Olivier"
+                    ],
+        "answer":  0,
+        "explanation":  "A famous feat.",
+        "source":  "https://en.wikipedia.org/wiki/Kind_Hearts_and_Coronets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who stars in The General?",
+        "options":  [
+                        "Buster Keaton",
+                        "Harold Lloyd",
+                        "Charlie Chaplin",
+                        "Oliver Hardy"
+                    ],
+        "answer":  0,
+        "explanation":  "A train chase classic.",
+        "source":  "https://en.wikipedia.org/wiki/The_General_(1926_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed The Night of the Hunter?",
+        "options":  [
+                        "Charles Laughton",
+                        "Alfred Hitchcock",
+                        "John Huston",
+                        "Orson Welles"
+                    ],
+        "answer":  0,
+        "explanation":  "His only film as director.",
+        "source":  "https://en.wikipedia.org/wiki/The_Night_of_the_Hunter_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Where does the boy live in My Life as a Zucchini?",
+        "options":  [
+                        "A children\u0027s home",
+                        "A lighthouse",
+                        "A circus",
+                        "A farm"
+                    ],
+        "answer":  0,
+        "explanation":  "He finds friends there.",
+        "source":  "https://en.wikipedia.org/wiki/My_Life_as_a_Courgette",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed and starred in The Kid?",
+        "options":  [
+                        "Charlie Chaplin",
+                        "Buster Keaton",
+                        "Mack Sennett",
+                        "Harold Lloyd"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1921.",
+        "source":  "https://en.wikipedia.org/wiki/The_Kid_(1921_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-012",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who is the young co-star of The Kid?",
+        "options":  [
+                        "Jackie Coogan",
+                        "Shirley Temple",
+                        "Mickey Rooney",
+                        "Freddie Bartholomew"
+                    ],
+        "answer":  0,
+        "explanation":  "He became a child star.",
+        "source":  "https://en.wikipedia.org/wiki/Jackie_Coogan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed The Shop Around the Corner?",
+        "options":  [
+                        "Ernst Lubitsch",
+                        "Frank Capra",
+                        "Billy Wilder",
+                        "George Cukor"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Budapest.",
+        "source":  "https://en.wikipedia.org/wiki/The_Shop_Around_the_Corner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-014",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  3,
+        "question":  "Was Elise\u0027s identity established for certain?",
+        "options":  [
+                        "No, it remains uncertain",
+                        "Yes, his sister",
+                        "Yes, a queen",
+                        "Yes, his wife"
+                    ],
+        "answer":  0,
+        "explanation":  "Scholars have proposals.",
+        "source":  "https://en.wikipedia.org/wiki/F%C3%BCr_Elise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-015",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which instrument represents the storyteller in Scheherazade?",
+        "options":  [
+                        "Solo violin",
+                        "Tuba",
+                        "Snare drum",
+                        "Piccolo"
+                    ],
+        "answer":  0,
+        "explanation":  "Its theme returns.",
+        "source":  "https://en.wikipedia.org/wiki/Scheherazade_(Rimsky-Korsakov)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-016",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which instrument plays The Swan?",
+        "options":  [
+                        "Cello",
+                        "Trumpet",
+                        "Oboe",
+                        "Harp alone"
+                    ],
+        "answer":  0,
+        "explanation":  "With piano accompaniment.",
+        "source":  "https://en.wikipedia.org/wiki/The_Carnival_of_the_Animals",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-017",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "What does Traumerei mean?",
+        "options":  [
+                        "Dreaming",
+                        "Dancing",
+                        "Running",
+                        "Praying"
+                    ],
+        "answer":  0,
+        "explanation":  "It is very gentle.",
+        "source":  "https://en.wikipedia.org/wiki/Kinderszenen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which Disney film features The Sorcerer\u0027s Apprentice?",
+        "options":  [
+                        "Fantasia",
+                        "Dumbo",
+                        "Bambi",
+                        "Pinocchio"
+                    ],
+        "answer":  0,
+        "explanation":  "Mickey plays the helper.",
+        "source":  "https://en.wikipedia.org/wiki/Fantasia_(1940_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-019",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which city does the river in The Moldau pass through?",
+        "options":  [
+                        "Prague",
+                        "Vienna",
+                        "Budapest",
+                        "Dresden"
+                    ],
+        "answer":  0,
+        "explanation":  "The Vltava.",
+        "source":  "https://en.wikipedia.org/wiki/Vltava",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-020",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What title is the hero of Kind Hearts and Coronets seeking?",
+        "options":  [
+                        "A dukedom",
+                        "A knighthood",
+                        "A bishopric",
+                        "A crown"
+                    ],
+        "answer":  0,
+        "explanation":  "Relatives stand in the way.",
+        "source":  "https://en.wikipedia.org/wiki/Kind_Hearts_and_Coronets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-021",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What vehicle is stolen in The General?",
+        "options":  [
+                        "A locomotive",
+                        "A ship",
+                        "A balloon",
+                        "A wagon"
+                    ],
+        "answer":  0,
+        "explanation":  "It is named The General.",
+        "source":  "https://en.wikipedia.org/wiki/The_General_(1926_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-022",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actor plays the menacing preacher in The Night of the Hunter?",
+        "options":  [
+                        "Robert Mitchum",
+                        "Gregory Peck",
+                        "Kirk Douglas",
+                        "Burt Lancaster"
+                    ],
+        "answer":  0,
+        "explanation":  "Lillian Gish co-stars.",
+        "source":  "https://en.wikipedia.org/wiki/The_Night_of_the_Hunter_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Mr. Hulot\u0027s Holiday?",
+        "options":  [
+                        "Jacques Tati",
+                        "Rene Clair",
+                        "Jean Renoir",
+                        "Louis Malle"
+                    ],
+        "answer":  0,
+        "explanation":  "He also plays Hulot.",
+        "source":  "https://en.wikipedia.org/wiki/Monsieur_Hulot%27s_Holiday",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
+    },
+    {
+        "id":  "e75-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Who directed My Life as a Zucchini?",
+        "options":  [
+                        "Claude Barras",
+                        "Sylvain Chomet",
+                        "Michel Ocelot",
+                        "Tomm Moore"
+                    ],
+        "answer":  0,
+        "explanation":  "It is stop motion.",
+        "source":  "https://en.wikipedia.org/wiki/My_Life_as_a_Courgette",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  75
     }
 ]
