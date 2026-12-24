@@ -14475,5 +14475,200 @@
         "start":  "Name the colours as you go.",
         "together":  "Paint a patchwork animal together.",
         "ask":  "What makes you stand out, kindly?"
+    },
+    {
+        "id":  "ent-pick-962",
+        "theme":  "e1",
+        "title":  "The Snail and the Whale",
+        "hook":  "A tiny snail with itchy feet hitches a ride on a whale and later saves its life.",
+        "medium":  "Picture book · UK · 2003",
+        "body":  [
+                     "Julia Donaldson\u0027s rhymes roll like waves.",
+                     "Axel Scheffler shows the world from very small and very large.",
+                     "It is about curiosity and returning a favour."
+                 ],
+        "start":  "Look for the snail on each page.",
+        "together":  "Write a message in a silver trail of glue.",
+        "ask":  "What small thing can you do that a big one cannot?"
+    },
+    {
+        "id":  "ent-pick-963",
+        "theme":  "e2",
+        "title":  "Love You Forever",
+        "hook":  "A mother sings the same lullaby as her son grows from baby to man.",
+        "medium":  "Picture book · Canada · 1986",
+        "body":  [
+                     "Robert Munsch\u0027s repeated song gathers feeling.",
+                     "The roles finally reverse.",
+                     "Some find parts odd, but many cannot finish it dry-eyed."
+                 ],
+        "start":  "Choose a moment when tears are welcome.",
+        "together":  "Share the song or saying of your family.",
+        "ask":  "Who may one day need you to sing to them?"
+    },
+    {
+        "id":  "ent-pick-964",
+        "theme":  "e8",
+        "title":  "The Giving Tree",
+        "hook":  "A tree gives a boy everything it has, stage by stage.",
+        "medium":  "Picture book · US · 1964",
+        "body":  [
+                     "Shel Silverstein draws with a spare black line.",
+                     "Readers disagree: is it generous love or one-sided taking?",
+                     "That disagreement makes it a fine discussion book."
+                 ],
+        "start":  "Read without telling anyone what to think.",
+        "together":  "Say what the boy could have given back.",
+        "ask":  "Is giving everything a good thing?"
+    },
+    {
+        "id":  "ent-pick-965",
+        "theme":  "e6",
+        "title":  "Last Stop on Market Street",
+        "hook":  "A boy rides the bus across town with his grandmother and learns to see beauty.",
+        "medium":  "Picture book · US · 2015",
+        "body":  [
+                     "Matt de la Peña\u0027s grandmother answers complaints with wonder.",
+                     "Christian Robinson\u0027s art is warm and bright.",
+                     "Their destination is a place where they help others."
+                 ],
+        "start":  "Read slowly and look at the passengers.",
+        "together":  "Take a bus ride and notice three lovely things.",
+        "ask":  "What beauty do you pass every day?"
+    },
+    {
+        "id":  "ent-pick-966",
+        "theme":  "e16",
+        "title":  "The Paper Bag Princess",
+        "hook":  "A dragon burns her wardrobe, and a princess sets out to rescue the prince.",
+        "medium":  "Picture book · Canada · 1980",
+        "body":  [
+                     "Robert Munsch turns the fairy tale round with glee.",
+                     "Wits defeat strength.",
+                     "The ending is delightfully decisive."
+                 ],
+        "start":  "Do a big dragon voice.",
+        "together":  "Design an outfit from a paper bag.",
+        "ask":  "Who is worth rescuing?"
+    },
+    {
+        "id":  "ent-pick-967",
+        "theme":  "e9",
+        "title":  "Sylvester and the Magic Pebble",
+        "hook":  "A young donkey wishes himself into a rock and cannot wish back.",
+        "medium":  "Picture book · US · 1969",
+        "body":  [
+                     "William Steig treats the parents\u0027 worry seriously.",
+                     "Seasons pass while Sylvester waits.",
+                     "The reunion is deeply satisfying."
+                 ],
+        "start":  "Reassure anxious listeners that he returns.",
+        "together":  "Each choose a careful wish.",
+        "ask":  "What do you already have that you would wish for?"
+    },
+    {
+        "id":  "ent-pick-968",
+        "theme":  "e12",
+        "title":  "Click, Clack, Moo: Cows That Type",
+        "hook":  "The cows find a typewriter and begin making demands.",
+        "medium":  "Picture book · US · 2000",
+        "body":  [
+                     "Doreen Cronin\u0027s farmer is exasperated by strikes.",
+                     "Betsy Lewin\u0027s loose art adds to the comedy.",
+                     "It is a cheerful first lesson in negotiation."
+                 ],
+        "start":  "Let children chant the sound words.",
+        "together":  "Write a polite list of household demands and replies.",
+        "ask":  "How do you ask for what you need?"
+    },
+    {
+        "id":  "ent-pick-969",
+        "theme":  "e3",
+        "title":  "I Want My Hat Back",
+        "hook":  "A bear politely asks each animal whether it has seen his hat.",
+        "medium":  "Picture book · Canada and US · 2011",
+        "body":  [
+                     "Jon Klassen\u0027s deadpan eyes say everything.",
+                     "Young readers spot the culprit before the bear does.",
+                     "The dark joke at the end divides opinion."
+                 ],
+        "start":  "Read the voices completely flat.",
+        "together":  "Discuss what you think happened.",
+        "ask":  "What do you notice only on second look?"
+    },
+    {
+        "id":  "ent-pick-970",
+        "theme":  "e15",
+        "title":  "The Lost Words",
+        "hook":  "Poems and paintings summon back everyday wild words such as acorn, bluebell and otter.",
+        "medium":  "Illustrated book · UK · 2017",
+        "body":  [
+                     "Robert Macfarlane writes spell-poems to be read aloud.",
+                     "Jackie Morris paints on a grand scale with gold.",
+                     "It was prompted by concern that children were losing nature words."
+                 ],
+        "start":  "Read one spell at a time.",
+        "together":  "Write your own for a creature near home.",
+        "ask":  "Which word would you hate to lose?"
+    },
+    {
+        "id":  "ent-pick-971",
+        "theme":  "e18",
+        "title":  "Duck, Death and the Tulip",
+        "hook":  "A duck notices that Death has been nearby, and they become companions.",
+        "medium":  "Picture book · Germany · 2007",
+        "body":  [
+                     "Wolf Erlbruch handles a hard subject with calm and gentle humour.",
+                     "There are no grand answers.",
+                     "It can help a family talk about dying."
+                 ],
+        "start":  "Read it yourself before sharing with a child.",
+        "together":  "Let questions come and admit what you do not know.",
+        "ask":  "What makes an ending gentle?"
+    },
+    {
+        "id":  "ent-pick-972",
+        "theme":  "e4",
+        "title":  "The Stinky Cheese Man",
+        "hook":  "Familiar fairy tales go wildly wrong, and so does the book itself.",
+        "medium":  "Picture book · US · 1992",
+        "body":  [
+                     "Jon Scieszka and Lane Smith scramble stories, title pages and type.",
+                     "Older children love the rule breaking.",
+                     "It teaches how books work by upsetting them."
+                 ],
+        "start":  "Know the original tales first.",
+        "together":  "Spoil a fairy tale of your own on purpose.",
+        "ask":  "Which rule is fun to bend?"
+    },
+    {
+        "id":  "ent-pick-973",
+        "theme":  "e10",
+        "title":  "Sector 7",
+        "hook":  "A boy on a school trip visits a factory in the sky where clouds are designed.",
+        "medium":  "Wordless picture book · US · 1999",
+        "body":  [
+                     "David Wiesner\u0027s clouds rebel against dull shapes.",
+                     "The boy helps them become fish.",
+                     "Details reward many visits."
+                 ],
+        "start":  "Let the child tell it to you.",
+        "together":  "Watch real clouds and draw new ones.",
+        "ask":  "What shape would you send up?"
+    },
+    {
+        "id":  "ent-pick-974",
+        "theme":  "e14",
+        "title":  "Madeline",
+        "hook":  "Twelve little girls in two straight lines, and the smallest is the boldest.",
+        "medium":  "Picture book · France in setting, US · 1939",
+        "body":  [
+                     "Ludwig Bemelmans rhymes his way round Paris.",
+                     "Madeline\u0027s operation turns into an envy of scars.",
+                     "Landmarks appear in loose yellow pictures."
+                 ],
+        "start":  "Spot the Paris sights.",
+        "together":  "March in two lines, then break them.",
+        "ask":  "When were you braver than your size?"
     }
 ]

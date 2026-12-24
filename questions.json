@@ -70868,5 +70868,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  78
+    },
+    {
+        "id":  "k79-001",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "How many pedals does a concert harp have?",
+        "options":  [
+                        "Seven",
+                        "Three",
+                        "Five",
+                        "Twelve"
+                    ],
+        "answer":  0,
+        "explanation":  "One for each note name.",
+        "source":  "https://en.wikipedia.org/wiki/Pedal_harp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-002",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "What are the lengthwise threads on a loom called?",
+        "options":  [
+                        "Warp",
+                        "Weft",
+                        "Nap",
+                        "Selvedge"
+                    ],
+        "answer":  0,
+        "explanation":  "The weft crosses them.",
+        "source":  "https://en.wikipedia.org/wiki/Warp_and_weft",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-003",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the wild ancestor of maize?",
+        "options":  [
+                        "Teosinte",
+                        "Emmer",
+                        "Sorghum",
+                        "Millet"
+                    ],
+        "answer":  0,
+        "explanation":  "A Mexican grass.",
+        "source":  "https://en.wikipedia.org/wiki/Zea_(plant)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-004",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "What is the value of the best alternative given up called?",
+        "options":  [
+                        "Opportunity cost",
+                        "Sunk cost",
+                        "Fixed cost",
+                        "Unit cost"
+                    ],
+        "answer":  0,
+        "explanation":  "Every choice has it.",
+        "source":  "https://en.wikipedia.org/wiki/Opportunity_cost",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-005",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "The sunk cost error is sometimes named after which aircraft?",
+        "options":  [
+                        "Concorde",
+                        "Zeppelin",
+                        "Spitfire",
+                        "Comet"
+                    ],
+        "answer":  0,
+        "explanation":  "Funding continued.",
+        "source":  "https://en.wikipedia.org/wiki/Sunk_cost",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-006",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In a famous experiment, what did many viewers miss while counting passes?",
+        "options":  [
+                        "A person in a gorilla suit",
+                        "A red balloon",
+                        "A barking dog",
+                        "A clown on a bicycle"
+                    ],
+        "answer":  0,
+        "explanation":  "Inattentional blindness.",
+        "source":  "https://en.wikipedia.org/wiki/Inattentional_blindness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-007",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "Who wrote Homo Ludens?",
+        "options":  [
+                        "Johan Huizinga",
+                        "Jean Piaget",
+                        "Roger Caillois",
+                        "Lev Vygotsky"
+                    ],
+        "answer":  0,
+        "explanation":  "It concerns play and culture.",
+        "source":  "https://en.wikipedia.org/wiki/Homo_Ludens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-008",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which of these is a Romance language descended from Latin?",
+        "options":  [
+                        "Romanian",
+                        "German",
+                        "Swedish",
+                        "Polish"
+                    ],
+        "answer":  0,
+        "explanation":  "So are Italian and French.",
+        "source":  "https://en.wikipedia.org/wiki/Romance_languages",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-009",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "In which direction is Arabic written?",
+        "options":  [
+                        "Right to left",
+                        "Left to right",
+                        "Top to bottom",
+                        "Bottom to top"
+                    ],
+        "answer":  0,
+        "explanation":  "Letters join together.",
+        "source":  "https://en.wikipedia.org/wiki/Arabic_script",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-010",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "What is switching between languages in one conversation called?",
+        "options":  [
+                        "Code-switching",
+                        "Loanwording",
+                        "Transliteration",
+                        "Pidgin drift"
+                    ],
+        "answer":  0,
+        "explanation":  "It is patterned.",
+        "source":  "https://en.wikipedia.org/wiki/Code-switching",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "To which animal family do otters belong?",
+        "options":  [
+                        "The weasel family",
+                        "The dog family",
+                        "The seal family",
+                        "The beaver family"
+                    ],
+        "answer":  0,
+        "explanation":  "Mustelids.",
+        "source":  "https://en.wikipedia.org/wiki/Otter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-012",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What did Prometheus steal for humankind?",
+        "options":  [
+                        "Fire",
+                        "Water",
+                        "Music",
+                        "Gold"
+                    ],
+        "answer":  0,
+        "explanation":  "Hidden in a fennel stalk.",
+        "source":  "https://en.wikipedia.org/wiki/Prometheus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-013",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What fruit\u0027s seeds bound Persephone to the underworld?",
+        "options":  [
+                        "Pomegranate",
+                        "Fig",
+                        "Apple",
+                        "Grape"
+                    ],
+        "answer":  0,
+        "explanation":  "She returns each year.",
+        "source":  "https://en.wikipedia.org/wiki/Persephone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-014",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which country treats its harp as a national symbol on coins?",
+        "options":  [
+                        "Ireland",
+                        "Austria",
+                        "Greece",
+                        "Malta"
+                    ],
+        "answer":  0,
+        "explanation":  "Old harpers were honoured.",
+        "source":  "https://en.wikipedia.org/wiki/Celtic_harp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which loom used punched cards around 1804?",
+        "options":  [
+                        "Jacquard",
+                        "Flying shuttle",
+                        "Spinning jenny",
+                        "Backstrap"
+                    ],
+        "answer":  0,
+        "explanation":  "It influenced computing.",
+        "source":  "https://en.wikipedia.org/wiki/Jacquard_machine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "What is cooking maize with lime or ash called?",
+        "options":  [
+                        "Nixtamalisation",
+                        "Malting",
+                        "Parboiling",
+                        "Pasteurising"
+                    ],
+        "answer":  0,
+        "explanation":  "It frees niacin.",
+        "source":  "https://en.wikipedia.org/wiki/Nixtamalization",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which geneticist found jumping genes by studying maize?",
+        "options":  [
+                        "Barbara McClintock",
+                        "Rosalind Franklin",
+                        "Nettie Stevens",
+                        "Lynn Margulis"
+                    ],
+        "answer":  0,
+        "explanation":  "She won a Nobel Prize.",
+        "source":  "https://en.wikipedia.org/wiki/Barbara_McClintock",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "Which writer contrasted what is seen with what is not seen?",
+        "options":  [
+                        "Frederic Bastiat",
+                        "Adam Smith",
+                        "David Ricardo",
+                        "Thorstein Veblen"
+                    ],
+        "answer":  0,
+        "explanation":  "The broken window.",
+        "source":  "https://en.wikipedia.org/wiki/Parable_of_the_broken_window",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-019",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which animal has the densest fur?",
+        "options":  [
+                        "Sea otter",
+                        "Polar bear",
+                        "Arctic fox",
+                        "Beaver"
+                    ],
+        "answer":  0,
+        "explanation":  "It traps air.",
+        "source":  "https://en.wikipedia.org/wiki/Sea_otter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-020",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What is the name of Prometheus\u0027 brother?",
+        "options":  [
+                        "Epimetheus",
+                        "Atlas",
+                        "Cronus",
+                        "Hyperion"
+                    ],
+        "answer":  0,
+        "explanation":  "His name suggests afterthought.",
+        "source":  "https://en.wikipedia.org/wiki/Epimetheus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-021",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Who is Persephone\u0027s mother?",
+        "options":  [
+                        "Demeter",
+                        "Hera",
+                        "Athena",
+                        "Artemis"
+                    ],
+        "answer":  0,
+        "explanation":  "Goddess of grain.",
+        "source":  "https://en.wikipedia.org/wiki/Demeter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-022",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "How many basic letters does the Arabic alphabet have?",
+        "options":  [
+                        "28",
+                        "22",
+                        "26",
+                        "33"
+                    ],
+        "answer":  0,
+        "explanation":  "Used for Arabic.",
+        "source":  "https://en.wikipedia.org/wiki/Arabic_alphabet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-023",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "In what language did Newton publish the Principia?",
+        "options":  [
+                        "Latin",
+                        "English",
+                        "French",
+                        "Greek"
+                    ],
+        "answer":  0,
+        "explanation":  "The scholarly language.",
+        "source":  "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "k79-024",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "Who noted down Irish harp tunes after the 1792 Belfast gathering?",
+        "options":  [
+                        "Edward Bunting",
+                        "Turlough O\u0027Carolan",
+                        "Thomas Moore",
+                        "John Field"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a young organist.",
+        "source":  "https://en.wikipedia.org/wiki/Edward_Bunting",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does the snail ride on in The Snail and the Whale?",
+        "options":  [
+                        "A whale\u0027s tail",
+                        "A ship\u0027s sail",
+                        "A gull\u0027s back",
+                        "A turtle"
+                    ],
+        "answer":  0,
+        "explanation":  "By Julia Donaldson.",
+        "source":  "https://en.wikipedia.org/wiki/The_Snail_and_the_Whale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Love You Forever?",
+        "options":  [
+                        "Robert Munsch",
+                        "Margaret Wise Brown",
+                        "Leo Buscaglia",
+                        "Jane Yolen"
+                    ],
+        "answer":  0,
+        "explanation":  "A lullaby repeats.",
+        "source":  "https://en.wikipedia.org/wiki/Love_You_Forever",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Giving Tree?",
+        "options":  [
+                        "Shel Silverstein",
+                        "Dr. Seuss",
+                        "William Steig",
+                        "Tomi Ungerer"
+                    ],
+        "answer":  0,
+        "explanation":  "Readers debate it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Giving_Tree",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Last Stop on Market Street?",
+        "options":  [
+                        "Matt de la Pena",
+                        "Kwame Alexander",
+                        "Jacqueline Woodson",
+                        "Derrick Barnes"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Newbery Medal.",
+        "source":  "https://en.wikipedia.org/wiki/Last_Stop_on_Market_Street",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does the princess wear after the dragon burns her clothes?",
+        "options":  [
+                        "A paper bag",
+                        "A curtain",
+                        "A sack of flour",
+                        "Leaves"
+                    ],
+        "answer":  0,
+        "explanation":  "She sets off anyway.",
+        "source":  "https://en.wikipedia.org/wiki/The_Paper_Bag_Princess",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does Sylvester turn into?",
+        "options":  [
+                        "A rock",
+                        "A tree",
+                        "A cloud",
+                        "A pond"
+                    ],
+        "answer":  0,
+        "explanation":  "He holds a magic pebble.",
+        "source":  "https://en.wikipedia.org/wiki/Sylvester_and_the_Magic_Pebble",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What do the cows use in Click, Clack, Moo?",
+        "options":  [
+                        "A typewriter",
+                        "A telephone",
+                        "A megaphone",
+                        "A drum"
+                    ],
+        "answer":  0,
+        "explanation":  "They make demands.",
+        "source":  "https://en.wikipedia.org/wiki/Click,_Clack,_Moo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created I Want My Hat Back?",
+        "options":  [
+                        "Jon Klassen",
+                        "Mo Willems",
+                        "Peter Brown",
+                        "Chris Haughton"
+                    ],
+        "answer":  0,
+        "explanation":  "Deadpan humour.",
+        "source":  "https://en.wikipedia.org/wiki/I_Want_My_Hat_Back",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who painted the pictures for The Lost Words?",
+        "options":  [
+                        "Jackie Morris",
+                        "Helen Oxenbury",
+                        "Emily Gravett",
+                        "Levi Pinfold"
+                    ],
+        "answer":  0,
+        "explanation":  "Robert Macfarlane wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lost_Words",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-010",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who created Duck, Death and the Tulip?",
+        "options":  [
+                        "Wolf Erlbruch",
+                        "Janosch",
+                        "Axel Scheffler",
+                        "Rotraut Berner"
+                    ],
+        "answer":  0,
+        "explanation":  "A German picture book.",
+        "source":  "https://en.wikipedia.org/wiki/Wolf_Erlbruch",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who illustrated The Stinky Cheese Man?",
+        "options":  [
+                        "Lane Smith",
+                        "David Small",
+                        "Adam Rex",
+                        "Dan Santat"
+                    ],
+        "answer":  0,
+        "explanation":  "Jon Scieszka wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Stinky_Cheese_Man_and_Other_Fairly_Stupid_Tales",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What are designed in the sky factory in Sector 7?",
+        "options":  [
+                        "Clouds",
+                        "Stars",
+                        "Rainbows",
+                        "Birds"
+                    ],
+        "answer":  0,
+        "explanation":  "By David Wiesner.",
+        "source":  "https://en.wikipedia.org/wiki/Sector_7_(book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "In which city does Madeline live?",
+        "options":  [
+                        "Paris",
+                        "London",
+                        "Rome",
+                        "Brussels"
+                    ],
+        "answer":  0,
+        "explanation":  "By Bemelmans.",
+        "source":  "https://en.wikipedia.org/wiki/Madeline",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created Madeline?",
+        "options":  [
+                        "Ludwig Bemelmans",
+                        "Jean de Brunhoff",
+                        "Antoine de Saint-Exupery",
+                        "Kay Thompson"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1939.",
+        "source":  "https://en.wikipedia.org/wiki/Ludwig_Bemelmans",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created Sylvester and the Magic Pebble?",
+        "options":  [
+                        "William Steig",
+                        "Arnold Lobel",
+                        "Roger Duvoisin",
+                        "James Daugherty"
+                    ],
+        "answer":  0,
+        "explanation":  "He also created Shrek\u0027s book.",
+        "source":  "https://en.wikipedia.org/wiki/William_Steig",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Click, Clack, Moo?",
+        "options":  [
+                        "Doreen Cronin",
+                        "Laura Numeroff",
+                        "Jane O\u0027Connor",
+                        "Karma Wilson"
+                    ],
+        "answer":  0,
+        "explanation":  "Betsy Lewin drew it.",
+        "source":  "https://en.wikipedia.org/wiki/Doreen_Cronin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who accompanies the boy on the bus in Last Stop on Market Street?",
+        "options":  [
+                        "His grandmother",
+                        "His father",
+                        "His teacher",
+                        "His sister"
+                    ],
+        "answer":  0,
+        "explanation":  "She sees beauty.",
+        "source":  "https://en.wikipedia.org/wiki/Last_Stop_on_Market_Street",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What has the bear lost?",
+        "options":  [
+                        "His hat",
+                        "His spoon",
+                        "His honey",
+                        "His scarf"
+                    ],
+        "answer":  0,
+        "explanation":  "He asks politely.",
+        "source":  "https://en.wikipedia.org/wiki/I_Want_My_Hat_Back",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Which words\u0027 removal from a junior dictionary prompted The Lost Words?",
+        "options":  [
+                        "Everyday nature words",
+                        "Sports terms",
+                        "Cooking terms",
+                        "Music terms"
+                    ],
+        "answer":  0,
+        "explanation":  "Such as acorn.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lost_Words",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the dragon-beating heroine\u0027s prince?",
+        "options":  [
+                        "Ronald",
+                        "Edward",
+                        "Philip",
+                        "George"
+                    ],
+        "answer":  0,
+        "explanation":  "He is ungrateful.",
+        "source":  "https://en.wikipedia.org/wiki/The_Paper_Bag_Princess",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-021",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What does Death carry in Erlbruch\u0027s book?",
+        "options":  [
+                        "A tulip",
+                        "A clock",
+                        "A lantern",
+                        "A net"
+                    ],
+        "answer":  0,
+        "explanation":  "It appears in the title.",
+        "source":  "https://en.wikipedia.org/wiki/Duck,_Death_and_the_Tulip",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What operation does Madeline have?",
+        "options":  [
+                        "Her appendix out",
+                        "Her tonsils out",
+                        "A broken leg set",
+                        "An eye test"
+                    ],
+        "answer":  0,
+        "explanation":  "She shows the scar.",
+        "source":  "https://en.wikipedia.org/wiki/Madeline",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What has the snail that makes it restless?",
+        "options":  [
+                        "An itchy foot",
+                        "A cracked shell",
+                        "A cold nose",
+                        "A short memory"
+                    ],
+        "answer":  0,
+        "explanation":  "It longs to travel.",
+        "source":  "https://en.wikipedia.org/wiki/The_Snail_and_the_Whale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
+    },
+    {
+        "id":  "e79-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does the tree offer the boy at different ages?",
+        "options":  [
+                        "Apples, branches and trunk",
+                        "Gold and jewels",
+                        "Books and tools",
+                        "Songs only"
+                    ],
+        "answer":  0,
+        "explanation":  "Finally a stump.",
+        "source":  "https://en.wikipedia.org/wiki/The_Giving_Tree",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  79
     }
 ]
