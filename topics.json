@@ -17715,8 +17715,64 @@
                      ],
         "ask":  "Which natural sound would you most like to be able to imitate?"
     },
-    ,
-    ,
+    {
+    "id":  "top-763",
+    "title":  "Refrigeration: keeping food cold",
+    "genre":  "Technology \u0026 Computing",
+    "hook":  "The humming box in the kitchen changed what people eat, where they shop and how far food can travel.",
+    "theme":  "k1",
+    "minutes":  4,
+    "body":  [
+                 "For most of history, keeping food from spoiling meant drying, salting, smoking, pickling or eating it quickly. Cold helped where nature supplied it. People stored winter ice in pits and insulated houses, and in some desert regions built clever domed structures that made and held ice.",
+                 "In the nineteenth century harvested ice became an international business. The American merchant Frederic Tudor shipped blocks cut from New England ponds as far as the Caribbean and India, packed in sawdust. Many people thought the idea absurd until the cargo arrived.",
+                 "Mechanical cooling rests on a simple fact: evaporation takes in heat. You feel it when sweat dries on your skin. A refrigerator circulates a special fluid that evaporates inside the cabinet, absorbing warmth, then is compressed and condenses outside, releasing that warmth into the room.",
+                 "So a fridge does not create cold. It moves heat from inside to outside. That is why the back or sides feel warm, and why leaving the door open will not cool a kitchen. The motor adds energy, and the room ends up slightly warmer.",
+                 "Inventors including Jacob Perkins, James Harrison and Carl von Linde developed practical machines during the nineteenth century. Early uses were industrial: brewing, ice making and meat. Refrigerated ships soon carried meat from Australia, New Zealand and South America to Europe.",
+                 "Home refrigerators spread during the twentieth century, first among wealthier households and later widely. Shopping could move from daily trips to a weekly visit. Frozen foods became convenient, helped by methods for freezing quickly so that large damaging ice crystals did not form.",
+                 "The chain matters from end to end. Vaccines, many medicines and fresh foods must be kept within set temperatures through trucks, warehouses, shops and homes. Where electricity is unreliable, a great deal of food is lost and clinics can struggle to store supplies.",
+                 "Early refrigerant gases could be toxic or flammable. Later chemicals called CFCs seemed safe but were found to damage the ozone layer, and an international agreement phased them out. Some replacements are strong greenhouse gases, so the search for better ones continues.",
+                 "Cold slows the growth of most microbes but does not kill them all. A home fridge is usually kept at about four or five degrees Celsius or below. Raw meat belongs low down, where drips cannot reach food that will be eaten uncooked.",
+                 "Not everything likes it. Bananas darken, tomatoes can lose flavour and bread goes stale faster. A little knowledge of storage reduces waste. So does a quick look inside before shopping and a habit of moving older items to the front.",
+                 "Where mains power is lacking, people use solar fridges or a simple arrangement of one clay pot inside another with wet sand between. As water evaporates from the sand, the inner pot cools, helping vegetables to last longer in hot dry weather.",
+                 "Older relatives may remember larders, cool stone shelves and daily milk deliveries, and asking about them is a quick way to see how much ordinary routines have changed within a single lifetime.",
+                 "We rarely think about the appliance until it stops. Then its quiet work becomes obvious, along with all it has made possible: ice on a hot day, milk that lasts the week and last night\u0027s dinner waiting safely to be enjoyed again."
+             ],
+    "pointers":  [
+                     "Refrigerators move heat rather than creating cold.",
+                     "Cold chains protect food and medicines.",
+                     "Refrigerant choices affect the environment."
+                 ],
+    "ask":  "Which food in your home would be hardest to keep without cold?"
+},
+    {
+    "id":  "top-764",
+    "title":  "Compound interest: growth that feeds on itself",
+    "genre":  "Economics \u0026 Business",
+    "hook":  "When interest earns interest, small amounts left alone can grow surprisingly large, and so can debts.",
+    "theme":  "k8",
+    "minutes":  4,
+    "body":  [
+                 "Put a hundred coins somewhere that pays ten per cent a year. After one year there are a hundred and ten. If the ten stays in, the next year\u0027s ten per cent is calculated on a hundred and ten, giving a hundred and twenty-one. That extra one is compounding.",
+                 "Simple interest would pay the same ten coins every year on the original sum. Compound interest pays on everything accumulated. At first the difference looks tiny. Over decades it becomes enormous, because the amount being multiplied keeps getting bigger.",
+                 "At ten per cent the hundred coins pass two hundred in a little over seven years, four hundred in about fifteen and exceed one thousand seven hundred in thirty. The growth is not a straight line but a curve that steepens.",
+                 "A handy estimate is the rule of seventy-two. Divide seventy-two by the yearly percentage to find roughly how many years it takes to double. At six per cent that is about twelve years. It is an approximation, but very useful for mental arithmetic.",
+                 "The same arithmetic works against borrowers. An unpaid credit card balance charged at a high rate can grow quickly, especially if only the minimum is paid. A purchase made on a whim may end up costing far more than the price on the label.",
+                 "Time is often the most powerful ingredient. Someone who saves modestly from early adulthood can end up with more than someone who saves larger sums but starts much later. This is an illustration of arithmetic, not a promise, since real returns vary and can be negative.",
+                 "Fees compound too. A charge of one or two per cent a year sounds small, yet over several decades it can remove a large share of the final amount. It is worth finding out what you pay and comparing before committing to any product.",
+                 "Inflation works in a similar way on prices. If they rise three per cent a year, money loses about half its buying power in roughly twenty-four years. The real gain on savings is what remains after inflation, and taxes where they apply.",
+                 "Old writings show that interest, and concern about it, go back thousands of years, to Mesopotamia. Several religious traditions have restricted or forbidden lending at interest, partly because debts that multiply can trap the poor. Those concerns remain understandable today.",
+                 "The mathematician Jacob Bernoulli asked what happens if interest is added more and more often. The total does not grow without limit but approaches a particular value. That investigation led to the number e, which appears throughout science.",
+                 "Children can see compounding with a jar of beans. Start with ten and add one tenth of the jar\u0027s contents at each round, rounding as needed. Draw the totals. The bend in the line is easier to believe once they have counted it themselves.",
+                 "Before signing any agreement, it is reasonable to ask the lender to show the total amount that will be repaid over the whole period, and to take time to read it calmly at home.",
+                 "The broader lesson is patience and caution together. Good habits, skills and friendships can also build on themselves. So can neglected problems. Noticing which way something is compounding, and acting early, often matters more than a dramatic effort later."
+             ],
+    "pointers":  [
+                     "Compound interest is earned on earlier interest as well as the original sum.",
+                     "The rule of 72 estimates doubling time.",
+                     "Debts and fees compound too."
+                 ],
+    "ask":  "What in your life is quietly compounding, for better or worse?"
+},
     {
         "id":  "top-765",
         "title":  "Noodles: a long history on a fork",
@@ -18410,7 +18466,35 @@
                      ],
         "ask":  "Which building near you do people argue about?"
     },
-    ,
+    {
+    "id":  "top-789",
+    "title":  "Lunar New Year: sweeping in fresh luck",
+    "genre":  "Religion, Myth \u0026 Folklore",
+    "hook":  "Red paper, reunion dinners and firecrackers welcome a new year for hundreds of millions of families.",
+    "theme":  "k17",
+    "minutes":  4,
+    "body":  [
+                 "Sometime between late January and late February, a great wave of travel begins as people head home. The Lunar New Year, known in China as the Spring Festival, is celebrated in many forms in East and Southeast Asia and by communities across the world.",
+                 "The date moves on the Western calendar because it follows a lunisolar system. Months track the Moon, and an extra month is added in some years to stay in step with the seasons. The new year usually begins at the second new moon after the winter solstice.",
+                 "Preparation matters. Homes are cleaned to sweep away the old year\u0027s misfortune, debts may be settled and new clothes bought. Red paper decorations with wishes for happiness and prosperity are pasted around doors. Cleaning on the first day is often avoided, so that luck is not swept out.",
+                 "The reunion dinner on New Year\u0027s Eve is the heart of it for many. Dishes carry meanings. The word for fish sounds like the word for surplus, and dumplings recall old silver ingots. In the south, sticky rice cake suggests rising higher each year.",
+                 "Children and unmarried young people often receive red envelopes containing money from elders, with good wishes exchanged. Today many are sent by phone, and family chat groups erupt in a cheerful scramble to grab digital envelopes.",
+                 "Stories explain the noise and colour. One popular legend tells of a beast called Nian that attacked villages until people discovered that it feared red, fire and loud sounds. Lion and dragon dances, drums and firecrackers keep up the spirit of chasing trouble away.",
+                 "A cycle of twelve animals names the years: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. People speak of their birth animal and its supposed traits, mostly as a pleasant topic of conversation.",
+                 "Korea celebrates Seollal with ancestral rites, bows to elders and a bowl of rice cake soup. Vietnam\u0027s Tet brings peach or apricot blossom and square sticky rice cakes. Each has its own history and should not be treated as simply a copy of another.",
+                 "Festivities may continue for days, traditionally ending in China with the Lantern Festival on the fifteenth. Streets and parks glow, people solve riddles written on lanterns and eat round sweet dumplings that suggest family togetherness.",
+                 "Not every experience is easy. Some people cannot get home, or face pointed questions from relatives about jobs and marriage. Others work through the holiday so that shops and transport continue. A kind message can mean much to someone celebrating alone.",
+                 "Anyone can share in the spirit respectfully. Learn a greeting used by your friends or neighbours, ask which food matters to them and why, and attend a public celebration. Questions asked with real interest are usually welcomed.",
+                 "Older family members are often the best guides, since each household keeps its own small rules about which dishes must appear, who is greeted first and what should never be said on the first morning.",
+                 "The customs make a shared moment out of an ordinary turn of the calendar. Clean the room, call the people you miss, cook something with a wish attached. Beginning again is easier when others are doing it beside you."
+             ],
+    "pointers":  [
+                     "The date follows a lunisolar calendar.",
+                     "Reunion meals and red envelopes are widespread customs.",
+                     "China, Korea and Vietnam each have distinct traditions."
+                 ],
+    "ask":  "How does your household mark a fresh start?"
+},
     {
     "id":  "top-790",
     "title":  "Cooperatives: businesses owned by their members",
@@ -18526,7 +18610,35 @@
                      ],
         "ask":  "What message would you leave for whoever repairs your home in a hundred years?"
     },
-    ,
+    {
+    "id":  "top-794",
+    "title":  "The Monkey King: rebel and pilgrim",
+    "genre":  "Literature \u0026 Storytelling",
+    "hook":  "Born from a stone, he stole immortality, fought the armies of heaven and then had to learn patience.",
+    "theme":  "k19",
+    "minutes":  4,
+    "body":  [
+                 "Few characters are as irrepressible as Sun Wukong, the Monkey King. He is the star of Journey to the West, a long Chinese novel published in the sixteenth century and usually attributed to Wu Cheng\u0027en, though the authorship is not certain.",
+                 "The story grew from history. In the seventh century the monk Xuanzang travelled overland to India to seek Buddhist scriptures, returning after many years with a large collection. Over the following centuries storytellers surrounded his real journey with marvels, demons and a monkey companion.",
+                 "Wukong hatches from a stone egg and becomes king of the monkeys. Seeking to escape death, he studies with a master and learns to transform into many shapes and to cross vast distances in one somersault. His weapon is an iron staff that changes size.",
+                 "Then pride takes over. He demands grand titles, gatecrashes a banquet, eats the peaches and pills of immortality and defies the heavenly army. At last the Buddha wagers that he cannot leap out of the Buddha\u0027s palm, and he fails.",
+                 "Imprisoned under a mountain for five hundred years, he is released to protect the pilgrim monk. A golden band is placed on his head, which tightens painfully when certain words are recited. Freedom now comes with responsibility, and not always willingly.",
+                 "His companions include Zhu Bajie, a greedy and lazy pig spirit, and Sha Wujing, a steady river dweller. A dragon prince becomes the monk\u0027s horse. Their squabbles provide much of the comedy, and they need one another more than they admit.",
+                 "On the road they meet a long series of obstacles: monsters who want to eat the monk, fiery mountains, a kingdom of women and tricksters in disguise. Wukong often sees through a false appearance that fools his kind but stubborn master.",
+                 "Readers have found many meanings. It can be read as a comic adventure, a satire of bureaucracy, with heaven run like a fussy government office, or an allegory of spiritual discipline in which the restless mind, likened to a monkey, is gradually trained.",
+                 "The character has leapt into opera, puppet theatre, animation, television, comics and video games across East Asia and beyond. Performers in Beijing opera are admired for the quick, itchy movements and acrobatics that bring him to life.",
+                 "Children usually love him at once. He is cheeky, brave and frequently wrong. That mixture invites good conversations: when was he clever, when was he merely showing off and what did the monk understand that his powerful protector did not?",
+                 "A complete translation runs to several volumes, such as the one by Anthony Yu. Arthur Waley\u0027s shorter version, called Monkey, gives a brisk taste. Picture book retellings of single episodes make an easy starting point for reading aloud.",
+                 "Comparing how different adaptations draw him is entertaining too: some make him a fierce warrior, others a mischievous child, and each choice tells us something about the audience that the makers had in mind.",
+                 "By the end the travellers reach their goal and receive rewards suited to their efforts. The greatest change is in Wukong himself. He keeps his spark, but learns to use it for something beyond his own glory."
+             ],
+    "pointers":  [
+                     "Journey to the West is a classic Chinese novel.",
+                     "It grew from the real pilgrimage of the monk Xuanzang.",
+                     "Sun Wukong moves from rebel to protector."
+                 ],
+    "ask":  "Which of your energies needs a golden band, and which needs freedom?"
+},
     {
         "id":  "top-795",
         "title":  "Parthia: the empire that stood up to Rome",
@@ -19107,7 +19219,35 @@
                      ],
         "ask":  "Who taught you a skill, and what was your first test piece?"
     },
-    ,
+    {
+    "id":  "top-815",
+    "title":  "Langar: the Sikh community kitchen",
+    "genre":  "Religion, Myth \u0026 Folklore",
+    "hook":  "In every Sikh place of worship, a free meal is served to anyone, and all sit together to eat it.",
+    "theme":  "k6",
+    "minutes":  4,
+    "body":  [
+                 "Walk into a gurdwara at mealtime and you may be offered lentils, flatbread, vegetables and rice pudding. There is no bill and no questioning about your faith or income. This community kitchen and the meal it serves are called langar.",
+                 "Sikhism began in the Punjab region with Guru Nanak, born in 1469. He taught devotion to one God, honest work and sharing with others. Nine Gurus followed him, and the scripture, the Guru Granth Sahib, is now honoured as the continuing Guru.",
+                 "The practice of a shared kitchen is linked with Guru Nanak and was strongly developed by his successors. At a time when caste rules often governed who might eat with whom, asking everyone to sit in the same rows made a direct statement about equality.",
+                 "A famous story says that the Mughal emperor Akbar came to meet the third Guru, Amar Das, and was asked first to eat in the langar like everyone else. Whatever the exact details, it expresses the idea that rank stops at the dining floor.",
+                 "The food is normally vegetarian, so that people with many different dietary rules can share it. Diners traditionally sit on the floor in lines, with heads covered in the gurdwara. Some places also provide seating for those who cannot manage the floor.",
+                 "Volunteers do the work: washing, chopping, kneading, cooking, serving and cleaning. This selfless service is called seva. A successful business owner may be scrubbing pots beside a student. Children often help by carrying water or offering bread.",
+                 "At the Golden Temple in Amritsar the kitchen feeds tens of thousands of people on an ordinary day, and more at festivals. Large griddles, huge pans and machines for making flatbread work alongside many pairs of hands.",
+                 "The spirit travels beyond temple walls. Sikh volunteers and organisations have taken meals to people affected by floods, earthquakes and other crises, and to those stranded or isolated during the pandemic. Help is offered without asking about belief.",
+                 "Visitors are generally welcome. Remove shoes, cover your head with a scarf, avoid bringing tobacco or alcohol and accept food with both hands where that is the custom. Take only what you can eat, and ask if you are unsure.",
+                 "The idea that service can be spiritual practice appears in many traditions. Christian soup kitchens, Muslim meals during Ramadan and offerings at Hindu and Buddhist sites also feed strangers. Each has its own meaning and deserves to be understood in its own terms.",
+                 "A household might borrow something modest: cook an extra portion for a neighbour, or volunteer together at a local food project. It is worth asking what the project needs, since turning up reliably is more useful than one grand gesture.",
+                 "Many gurdwaras publish their times and welcome school groups, and a short visit often clears up misunderstandings far better than reading about the custom, because guests experience the welcome for themselves.",
+                 "Langar turns a principle into a daily routine. It is easy to say that people are equal. Arranging for them to sit side by side and receive the same food from the same ladle, day after day, is a way of practising it."
+             ],
+    "pointers":  [
+                     "Langar is the free community kitchen of Sikh gurdwaras.",
+                     "Sitting together expresses equality.",
+                     "Volunteer service, or seva, keeps it running."
+                 ],
+    "ask":  "Who would you like to invite to share a simple meal?"
+},
     {
         "id":  "top-816",
         "title":  "Yodelling: leaping between two voices",
@@ -19368,7 +19508,35 @@
                      ],
         "ask":  "Which landscape do you feel most at home in?"
     },
-    ,
+    {
+    "id":  "top-825",
+    "title":  "Sloths: the art of going slowly",
+    "genre":  "Nature \u0026 Animals",
+    "hook":  "Hanging upside down and barely moving, the sloth is not failing at life. It is running a very thrifty one.",
+    "theme":  "k7",
+    "minutes":  4,
+    "body":  [
+                 "High in the forests of Central and South America lives an animal that seems to do everything in slow motion. Sloths spend most of their time in trees, hooked to branches by long curved claws, eating, sleeping and even giving birth while suspended.",
+                 "There are two main groups, commonly called two-toed and three-toed sloths. The names refer to the claws on the front limbs; both have three on each hind foot. Despite appearances, the two groups are not especially close relatives within the sloth family tree.",
+                 "Leaves make up much of the diet, especially for three-toed species. They are tough and low in energy. A large stomach with several chambers houses microbes that break them down, and a single meal may take many days to pass through.",
+                 "To live on so little, sloths save. They have less muscle than most mammals of their size, move sparingly and allow their body temperature to vary more than ours does. Basking in the sun warms them without spending precious fuel.",
+                 "Slowness also helps them avoid notice. Eagles and big cats often hunt by detecting movement. A still, shaggy shape among leaves is easy to miss. The coat may take on a greenish tinge from algae, adding to the disguise.",
+                 "That fur is a small world of its own, with algae, fungi and moths living in it. About once a week a three-toed sloth typically climbs down to the ground to relieve itself. The trip is risky, and scientists are still debating why it makes it.",
+                 "Surprisingly, they swim well, moving through flooded forest much faster than they travel on land. On the ground they are awkward, dragging themselves forward, because their limbs are built for hanging rather than for supporting weight from below.",
+                 "Three-toed sloths have extra vertebrae in the neck, which lets them turn their heads a remarkably long way. Without shifting the body, they can look around for danger or reach another leaf, an energy saving trick in itself.",
+                 "Their relatives once included giant ground sloths, some as large as elephants, which walked the Americas until around ten thousand years ago or a little later. Fossils and footprints show how varied this family used to be.",
+                 "Today roads and clearing break up their forests, and sloths crossing on power lines or the ground can be injured. Rope bridges between treetops and protected corridors help. Posing with captive sloths for photographs often harms them and encourages capture.",
+                 "The old name reflects the sin of laziness, which is unfair. An animal that has persisted for so long is doing something right. Its way of life suits its food, its climate and its enemies very well indeed.",
+                 "Rescue centres in the region care for orphaned and injured animals, teaching young ones to climb before release, a process that can take many months of patient work and careful observation by their keepers.",
+                 "Families might try moving like a sloth for one minute, reaching very slowly from chair to table. It is harder than expected and surprisingly calming. Then ask which parts of the day could happily be done at a gentler pace."
+             ],
+    "pointers":  [
+                     "Sloths save energy to live on a low-nutrient diet.",
+                     "Stillness helps them to avoid predators.",
+                     "Forest fragmentation is a growing threat."
+                 ],
+    "ask":  "Where would going more slowly actually work better for you?"
+},
     {
         "id":  "top-826",
         "title":  "Frogs: lives that change shape",
@@ -19659,7 +19827,35 @@
                      ],
         "ask":  "What would be hardest for your family to manage in a floating house?"
     },
-    ,
+    {
+    "id":  "top-836",
+    "title":  "Perfect pitch: naming a note from thin air",
+    "genre":  "Psychology \u0026 the Mind",
+    "hook":  "Some people can hear a doorbell and tell you the notes, without comparing them with anything.",
+    "theme":  "k4",
+    "minutes":  4,
+    "body":  [
+                 "Play a single note on a piano out of sight, and most listeners, even skilled musicians, cannot say which it is. A few answer instantly: that is an F sharp. This ability to identify a pitch without a reference is usually called absolute or perfect pitch.",
+                 "Most of us have relative pitch instead. We recognise intervals, the distances between notes. That is why you can sing Happy Birthday starting on almost any note and everyone joins in. The relationships carry the tune, and they are what matter most in music.",
+                 "Absolute pitch is rare, often estimated at fewer than one person in several thousand in some Western populations, though estimates vary with how it is tested. It is more frequent among musicians, especially those who began training very young.",
+                 "Early experience appears to be important. There may be a window in childhood, roughly before about six, when linking names with pitches is easier. Starting early does not guarantee it, however, and family studies suggest that genes may also contribute.",
+                 "Language may play a part. In tonal languages such as Mandarin or Vietnamese, pitch changes the meaning of a word. Studies of music students have found higher rates of absolute pitch among fluent speakers of tonal languages, though other factors are hard to separate.",
+                 "Perfect does not mean infallible. Many possessors make occasional mistakes, often by a semitone, and accuracy can drift with age. Some are more reliable on the piano than on other sounds, showing that tone colour can help or hinder.",
+                 "It is not necessary for musical greatness. Some celebrated composers are reported to have had it, while others seemingly did not. Rhythm, expression, listening to other players, imagination and persistence matter enormously and are not supplied by naming notes.",
+                 "It can even be a nuisance. A choir that gradually sinks in pitch may trouble a singer who hears every note as slightly wrong. Music performed at a different tuning standard, as some early music is, can also be disorienting.",
+                 "Ordinary listeners have more pitch memory than they think. In experiments, many people sing a favourite recording close to its original key. The memory is there, even if they cannot attach a letter name to what they are singing.",
+                 "Adults can improve at recognising pitches with practice, and some recent studies report encouraging gains. Whether this produces the same effortless skill as early acquisition is still debated. Training relative pitch is generally more useful for making music.",
+                 "Try a family game. Each person sings the first note of a well known song from memory, then play the recording and compare. Do not worry about being wrong. The closeness of some guesses is often a pleasant surprise.",
+                 "Musicians who have it describe it in different ways, some saying each note has its own character, much as colours do, while others simply know the name without being able to explain how they know.",
+                 "The subject shows how differently people can experience the same sound. To one listener a kettle is just a noise, to another it is a slightly flat B. Both can love music; they simply arrive by somewhat different doors."
+             ],
+    "pointers":  [
+                     "Absolute pitch means naming notes without a reference.",
+                     "Early musical experience seems important.",
+                     "Relative pitch is more common and very useful."
+                 ],
+    "ask":  "Which sound in your home has a tune of its own?"
+},
     {
         "id":  "top-837",
         "title":  "Introverts and extraverts",
