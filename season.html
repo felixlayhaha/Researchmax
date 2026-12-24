@@ -51,8 +51,8 @@
 </head>
 <body data-nobanner>
 <main>
-  <a class="home" href="index.html">← Home</a>
-  <div id="view">Loading…</div>
+  <a class="home" href="index.html" data-i18n="home">← Home</a>
+  <div id="view" translate="yes">…</div>
 </main>
 <script src="i18n.js"></script>
 <script src="schedule.js"></script>
@@ -63,6 +63,7 @@
 <script>
 const T = window.Together, H = window.TogetherHol, $ = id => document.getElementById(id);
 const esc = s => T.esc(String(s == null ? '' : s));
+const tr = H.tr;
 let J = null, M = null, C = {}, sel = 0, justLit = -1;
 
 function pickJourney() {
@@ -81,35 +82,35 @@ function render() {
   const th = H.THEMES[M.theme];
   const started = t >= J.start, over = t >= J.start + J.len;
   const dayN = J.start + sel;
-  let h = '<div class="sh" id="sh"><div class="glyph">' + th.glyph + '</div><div class="tag" style="color:' + th.acc + '">' + esc(M.gameName) + '</div>' +
-    '<h1 style="font-family:\'' + th.font + '\',serif">' + esc(M.name) + '</h1>' +
-    '<p>' + esc(H.fmt(J.start)) + ' to ' + esc(H.fmt(J.start + J.len - 1)) + '. Every day has its own topic, pick and question. Answer each day’s question to ' + (J.type === 'cny' ? 'light another firecracker on the string.' : 'hang another ornament on the tree.') + '</p>' +
-    '<div class="chips"><span class="chip">' + s.lit + ' of ' + J.len + ' lit</span>' + (s.streak > 1 ? '<span class="chip">🔥 ' + s.streak + '-day streak</span>' : '') +
-    (!started ? '<span class="chip">Starts in ' + (J.start - t) + (J.start - t === 1 ? ' day' : ' days') + '</span>' : '') + '</div></div>';
-  if (s.all) h += '<div class="fin"><div class="burst">🎆🎇🎆</div><b>' + (J.type === 'cny' ? 'The whole string is lit!' : 'Every ornament is hung!') + '</b>You came back every day of ' + esc(M.short) + '. Send a greeting to celebrate.</div>';
-  h += '<div class="game"><h2>' + esc(M.gameName) + '</h2><p class="sub">' + (J.type === 'cny' ? 'Answer a day’s question to light its firecracker. Missed a day? You can still light it later.' : 'Answer a day’s question to hang its ornament. Missed a day? You can still add it later.') + '</p><div class="string">';
+  let h = '<div class="sh" id="sh"><div class="glyph">' + th.glyph + '</div><div class="tag" style="color:' + th.acc + '">' + esc(tr(M.gameName)) + '</div>' +
+    '<h1 style="font-family:\'' + th.font + '\',serif">' + esc(tr(M.name)) + '</h1>' +
+    '<p>' + esc(tr('{start} to {end}. Every day has its own topic, pick and question.', { start: H.fmt(J.start), end: H.fmt(J.start + J.len - 1) })) + ' ' + esc(tr(J.type === 'cny' ? 'Answer each day’s question to light another firecracker on the string.' : 'Answer each day’s question to hang another ornament on the tree.')) + '</p>' +
+    '<div class="chips"><span class="chip">' + esc(tr('{n} of {total} lit', { n: s.lit, total: J.len })) + '</span>' + (s.streak > 1 ? '<span class="chip">' + esc(tr('🔥 {n}-day streak', { n: s.streak })) + '</span>' : '') +
+    (!started ? '<span class="chip">' + esc(tr(J.start - t === 1 ? 'Starts in 1 day' : 'Starts in {n} days', { n: J.start - t })) + '</span>' : '') + '</div></div>';
+  if (s.all) h += '<div class="fin"><div class="burst">🎆🎇🎆</div><b>' + esc(tr(J.type === 'cny' ? 'The whole string is lit!' : 'Every ornament is hung!')) + '</b>' + esc(tr('You came back every day of {name}. Send a greeting to celebrate.', { name: tr(M.short) })) + '</div>';
+  h += '<div class="game"><h2>' + esc(tr(M.gameName)) + '</h2><p class="sub">' + esc(tr(J.type === 'cny' ? 'Answer a day’s question to light its firecracker. Missed a day? You can still light it later.' : 'Answer a day’s question to hang its ornament. Missed a day? You can still add it later.')) + '</p><div class="string">';
   for (let i = 0; i < J.len; i++) {
     const d = J.start + i, done = !!st[i], locked = d > t, now = d === t && !done;
-    h += '<button class="bead ' + (locked ? 'locked ' : '') + (done ? 'done ' : 'todo ') + (now ? 'now ' : '') + (i === sel ? 'sel ' : '') + (i === justLit ? 'pop' : '') + '" data-i="' + i + '" aria-label="' + esc(M.label(i)) + '">' +
-      '<span class="sym">' + sym(i, done) + '</span><span class="num">' + (i === 0 ? 'Eve' : i) + '</span></button>';
+    h += '<button class="bead ' + (locked ? 'locked ' : '') + (done ? 'done ' : 'todo ') + (now ? 'now ' : '') + (i === sel ? 'sel ' : '') + (i === justLit ? 'pop' : '') + '" data-i="' + i + '" aria-label="' + esc(H.label(M, i)) + '">' +
+      '<span class="sym">' + sym(i, done) + '</span><span class="num">' + (i === 0 ? esc(tr('Eve')) : i) + '</span></button>';
   }
   h += '</div></div>';
   const e = ent[sel] || {};
   const locked = dayN > t;
-  h += '<div class="day"><div class="dk">' + esc(M.label(sel)) + ' · ' + esc(H.fmt(dayN, { weekday: 'long' })) + '</div><h2>' + esc(e.name || '') + '</h2><p class="ln">' + esc(e.line || '') + '</p>';
-  if (locked) h += '<p class="ln"><b>Opens on ' + esc(H.fmt(dayN)) + '.</b> Come back then for the topic, the pick and the question.</p>';
+  h += '<div class="day"><div class="dk">' + esc(H.label(M, sel)) + ' · ' + esc(H.fmt(dayN, { weekday: 'long' })) + '</div><h2>' + esc(e.name || '') + '</h2><p class="ln">' + esc(e.line || '') + '</p>';
+  if (locked) h += '<p class="ln"><b>' + esc(tr('Opens on {date}.', { date: H.fmt(dayN) })) + '</b> ' + esc(tr('Come back then for the topic, the pick and the question.')) + '</p>';
   else {
-    h += '<div class="acts"><a href="topic.html?d=' + dayN + '">📚 Special topic</a><a href="entertainment.html?d=' + dayN + '">🎬 Special pick</a>' + (dayN === t ? '<a href="wordsearch.html">🔎 Festive word search</a>' : '') + '<a href="celebrate.html?o=' + encodeURIComponent(J.type === 'cny' ? 'Lunar New Year' : (sel >= 7 && sel <= 8 ? 'New Year' : 'Christmas')) + '">💌 Send a greeting</a></div>';
+    h += '<div class="acts"><a href="topic.html?d=' + dayN + '">' + esc(tr('📚 Special topic')) + '</a><a href="entertainment.html?d=' + dayN + '">' + esc(tr('🎬 Special pick')) + '</a>' + (dayN === t ? '<a href="wordsearch.html">' + esc(tr('🔎 Festive word search')) + '</a>' : '') + '<a href="celebrate.html?o=' + encodeURIComponent(J.type === 'cny' ? 'Lunar New Year' : (sel >= 7 && sel <= 8 ? 'New Year' : 'Christmas')) + '">' + esc(tr('💌 Send a greeting')) + '</a></div>';
     if (e.q) {
       const opts = H.shuffle(e.q.o.map((o, k) => ({ o, ok: k === 0 })), dayN * 7 + J.start);
       const rec = st[sel];
       h += '<div class="qb"><h3>' + esc(e.q.q) + '</h3>' + opts.map((x, k) => '<button class="opt' + (rec ? (x.ok ? ' ok' : '') : '') + '" data-ok="' + (x.ok ? 1 : 0) + '"' + (rec ? ' disabled' : '') + '>' + esc(x.o) + '</button>').join('');
-      if (rec) h += '<p class="ex">' + (rec.right ? 'Right! ' : 'Not quite. ') + esc(e.q.e) + (rec.late ? ' (added late)' : '') + '</p>';
+      if (rec) h += '<p class="ex">' + esc(tr(rec.right ? 'Right!' : 'Not quite.')) + ' ' + esc(e.q.e) + (rec.late ? ' ' + esc(tr('(added late)')) : '') + '</p>';
       h += '<p class="ex" id="exs"></p></div>';
     }
   }
   h += '</div>';
-  h += '<div class="list"><h2>All days</h2>' + ent.map((x, i) => '<a href="#" data-i="' + i + '"><span>' + esc((i === 0 ? 'Eve' : 'Day ' + i) + ' · ' + x.name) + '</span><small>' + (st[i] ? 'lit' : (J.start + i > t ? H.fmt(J.start + i, { day: 'numeric', month: 'short' }) : 'open')) + '</small></a>').join('') + '</div>';
+  h += '<div class="list"><h2>' + esc(tr('All days')) + '</h2>' + ent.map((x, i) => '<a href="#" data-i="' + i + '"><span>' + esc((i === 0 ? tr('Eve') : tr('Day {n}', { n: i })) + ' · ' + x.name) + '</span><small>' + esc(st[i] ? tr('lit') : (J.start + i > t ? H.fmt(J.start + i, { day: 'numeric', month: 'short' }) : tr('open'))) + '</small></a>').join('') + '</div>';
   $('view').innerHTML = h;
   T.applyTheme($('sh'), th);
   justLit = -1;
@@ -130,7 +131,8 @@ Promise.all([H.content()]).then(r => {
   H.applyThemeVars(M.theme);
   const t = H.today(); sel = Math.max(0, Math.min(J.len - 1, t - J.start));
   render();
-}).catch(() => { $('view').textContent = 'Could not load the festive journey. Try again later.'; });
+}).catch(() => { $('view').textContent = tr('Could not load the festive journey. Try again later.'); });
+window.addEventListener('langchange', () => { if (J) render(); });
 </script>
 </body>
 </html>

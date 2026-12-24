@@ -73,9 +73,9 @@
     </a>
     <a class="tile celebrate" href="celebrate.html">
       <div class="big">💌</div>
-      <div class="kicker">Holidays & special days</div>
-      <h2>Celebrate</h2>
-      <p>Send a greeting, keep birthdays and anniversaries, and see what festival is next.</p>
+      <div class="kicker" data-hol="Holidays & special days">Holidays & special days</div>
+      <h2 data-hol="Celebrate">Celebrate</h2>
+      <p data-hol="Send a greeting, keep birthdays and anniversaries, and see what festival is next.">Send a greeting, keep birthdays and anniversaries, and see what festival is next.</p>
     </a>
     <section class="notes" id="notes">
       <div class="nhead"><span class="big">🔔</span><div><div class="kicker" data-i18n="n.kicker">For you</div><h2 data-i18n="n.title">Notifications</h2></div><span id="nbadge" class="nbadge" hidden></span></div>
@@ -133,16 +133,16 @@ async function loadNotes() {
     try {
       const gr = await C.myGreetings(), seenG = Number(localStorage.getItem('together.greetseen') || 0);
       (gr || []).filter(g => Number(g.id) > seenG).slice(0, 5).forEach(g => items.unshift({ ic: '💌', href: 'celebrate.html',
-        t: g.nickname + ' sent you a greeting', s: g.occasion + ': ' + String(g.body).slice(0, 80) }));
+        t: window.TogetherHol.tr('{name} sent you a greeting', { name: g.nickname }), s: window.TogetherHol.tr(g.occasion) + ': ' + String(g.body).slice(0, 80) }));
     } catch (e) {}
     try {
       const H = window.TogetherHol, rows = H ? await H.refreshSpecials(false) : [], t0 = H ? H.today() : 0;
       (rows || []).forEach(r => { const n = H.nextOccurrence(r, t0); if (n === t0 || n === t0 + 1) items.unshift({ ic: r.kind === 'birthday' ? '🎂' : '💞',
-        href: 'celebrate.html?o=' + (r.kind === 'birthday' ? 'Birthday' : 'Anniversary'), t: H.specialLabel(r, n) + (n === t0 ? ' is today' : ' is tomorrow'), s: r.group_name }); });
+        href: 'celebrate.html?o=' + (r.kind === 'birthday' ? 'Birthday' : 'Anniversary'), t: H.tr(n === t0 ? '{name} is today' : '{name} is tomorrow', { name: H.specialLabel(r, n) }), s: r.group_name }); });
     } catch (e) {}
     const real = items.length;
     gs.forEach(g => { if (!items.some(x => x.href === 'group.html?g=' + encodeURIComponent(g.code))) items.push({ ic: '💬', href: 'group.html?g=' + encodeURIComponent(g.code),
-      t: 'Open chat', s: g.name || g.code }); });
+      t: window.TogetherHol.tr('Open chat'), s: g.name || g.code }); });
     if (!items.length) { say('n.none'); return; }
     box.innerHTML = items.map(x => '<a class="nitem" href="' + T.esc(x.href) + '"><span class="ni">' + x.ic + '</span><span class="nt">' + T.esc(x.t) + '<small>' + T.esc(x.s) + '</small></span></a>').join('');
     badge.textContent = real; badge.hidden = !real;
