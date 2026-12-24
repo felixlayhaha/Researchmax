@@ -12274,17 +12274,17 @@
     {
         "id":  "ent-pick-815",
         "theme":  "e15",
-        "title":  "Sense and Sensibility",
-        "hook":  "Two sisters, one reserved and one impulsive, face love and money troubles.",
-        "medium":  "Novel · UK · 1811",
+        "title":  "Howards End",
+        "hook":  "Two cultured sisters become entangled with a practical business family and a much loved house.",
+        "medium":  "Novel · UK · 1910",
         "body":  [
-                     "Jane Austen follows Elinor and Marianne after their father\u0027s death leaves them with little.",
-                     "Each sister\u0027s way of feeling has strengths and costs.",
-                     "Sharp social comedy sits alongside real heartache. The 1995 film is a fine companion."
+                     "E. M. Forster brings the Schlegel sisters, lovers of books and music, into the orbit of the wealthy Wilcoxes.",
+                     "A young clerk named Leonard Bast shows how thin the line between security and ruin can be.",
+                     "Witty and serious, it asks who will inherit England and urges people to connect. A film followed in 1992."
                  ],
-        "start":  "Give the first chapters patience while the family situation is set out.",
-        "together":  "Say which sister each of you resembles, and why.",
-        "ask":  "Do you show your feelings or hold them in?"
+        "start":  "Note who owns the house at each stage.",
+        "together":  "Describe a house that has mattered to your family.",
+        "ask":  "What would help two very different people understand each other?"
     },
     {
         "id":  "ent-pick-816",

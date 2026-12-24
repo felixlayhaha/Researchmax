@@ -60614,16 +60614,16 @@
         "section":  "entertainment",
         "genre":  "Western Literature",
         "difficulty":  1,
-        "question":  "What are the names of the two sisters at the centre of Sense and Sensibility?",
+        "question":  "What is the surname of the two sisters in Howards End?",
         "options":  [
-                        "Elinor and Marianne",
-                        "Elizabeth and Jane",
-                        "Anne and Mary",
-                        "Emma and Harriet"
+                        "Schlegel",
+                        "Wilcox",
+                        "Bast",
+                        "Honeychurch"
                     ],
         "answer":  0,
-        "explanation":  "They differ in temperament.",
-        "source":  "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+        "explanation":  "They love books and music.",
+        "source":  "https://en.wikipedia.org/wiki/Howards_End",
         "type":  "evergreen",
         "checked":  true,
         "batch":  67
@@ -60804,16 +60804,16 @@
         "section":  "entertainment",
         "genre":  "Western Literature",
         "difficulty":  2,
-        "question":  "Who wrote Sense and Sensibility?",
+        "question":  "Who wrote Howards End?",
         "options":  [
-                        "Jane Austen",
-                        "Charlotte Bronte",
-                        "George Eliot",
-                        "Elizabeth Gaskell"
+                        "E. M. Forster",
+                        "Thomas Hardy",
+                        "Arnold Bennett",
+                        "John Galsworthy"
                     ],
         "answer":  0,
-        "explanation":  "It was published in 1811.",
-        "source":  "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+        "explanation":  "It was published in 1910.",
+        "source":  "https://en.wikipedia.org/wiki/Howards_End",
         "type":  "evergreen",
         "checked":  true,
         "batch":  67
