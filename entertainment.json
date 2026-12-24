@@ -11550,5 +11550,200 @@
         "start":  "Give it the first few episodes; the rhythm takes a moment.",
         "together":  "Start a weekly shared meal and keep it going for a month.",
         "ask":  "Which family habit would you keep and which would you change?"
+    },
+    {
+        "id":  "ent-pick-767",
+        "theme":  "e1",
+        "title":  "War Horse",
+        "hook":  "A farm horse is sold into the army, and his story is told from his own point of view.",
+        "medium":  "Novel · UK · 1982",
+        "body":  [
+                     "Michael Morpurgo\u0027s Joey is raised in Devon by a boy named Albert before the First World War carries him to France.",
+                     "Passing between owners on different sides, the horse witnesses both cruelty and kindness. Albert never stops hoping to find him.",
+                     "It is short and direct, a gentle way into a hard subject. The celebrated stage version uses life-size puppets."
+                 ],
+        "start":  "Suitable for older children; read together if they are sensitive to animals in danger.",
+        "together":  "Retell one chapter from the viewpoint of another animal.",
+        "ask":  "Why might it be easier to see war through an animal\u0027s eyes?"
+    },
+    {
+        "id":  "ent-pick-768",
+        "theme":  "e9",
+        "title":  "Tom\u0027s Midnight Garden",
+        "hook":  "When the hall clock strikes thirteen, a lonely boy finds a garden that should not be there.",
+        "medium":  "Novel · UK · 1958",
+        "body":  [
+                     "Philippa Pearce sends Tom to stay with relatives in a flat with no garden. At night the back door opens onto lawns from long ago.",
+                     "There he befriends a girl called Hatty, but time passes strangely for her.",
+                     "The mystery unfolds slowly to a deeply satisfying and tender ending about age and memory."
+                 ],
+        "start":  "Give the first few chapters time; the ending repays it.",
+        "together":  "Describe the garden you would want behind a secret door.",
+        "ask":  "What did an older relative play as a child? Do you know?"
+    },
+    {
+        "id":  "ent-pick-769",
+        "theme":  "e16",
+        "title":  "Goodnight Mister Tom",
+        "hook":  "A frightened evacuee is billeted with a gruff widower, and both begin to change.",
+        "medium":  "Novel · UK · 1981",
+        "body":  [
+                     "Michelle Magorian\u0027s story begins in 1939, when young William arrives in a village to escape the bombing of London.",
+                     "Old Tom has lived alone for years. Patiently he helps the boy to read, draw and make friends.",
+                     "Parts are distressing, including child abuse, but it is a powerful and warm account of trust being rebuilt."
+                 ],
+        "start":  "Read it first yourself before sharing with a child.",
+        "together":  "Name an adult who was patient with you when you needed it.",
+        "ask":  "What helps someone feel safe again?"
+    },
+    {
+        "id":  "ent-pick-770",
+        "theme":  "e8",
+        "title":  "Bridge to Terabithia",
+        "hook":  "Two neighbours invent a secret kingdom in the woods, reached by swinging on a rope.",
+        "medium":  "Novel · US · 1977",
+        "body":  [
+                     "Katherine Paterson follows Jess, who loves to draw, and Leslie, a new girl with a great imagination.",
+                     "In Terabithia they rule as king and queen and find courage for troubles at school and home.",
+                     "The book takes a sudden sorrowful turn and handles grief with honesty. It won the Newbery Medal."
+                 ],
+        "start":  "Be ready to talk, as the ending involves a death.",
+        "together":  "Invent the name and one law of your own secret kingdom.",
+        "ask":  "Which friend changed the way you see things?"
+    },
+    {
+        "id":  "ent-pick-771",
+        "theme":  "e2",
+        "title":  "Twenty Thousand Leagues Under the Seas",
+        "hook":  "A professor is taken aboard a mysterious submarine commanded by the proud and secretive Captain Nemo.",
+        "medium":  "Novel · France · 1870",
+        "body":  [
+                     "Jules Verne\u0027s adventure tours coral reefs, sunken ruins and the ice of the far south inside the Nautilus.",
+                     "There are marvels, a famous fight with giant squid and much cataloguing of sea creatures.",
+                     "Nemo remains the great puzzle: generous, cultured and consumed by anger at the world above."
+                 ],
+        "start":  "Choose a good modern translation and feel free to skim the longer lists of fish.",
+        "together":  "Draw a room you would have aboard your own submarine.",
+        "ask":  "Would you stay on board if you could never go home?"
+    },
+    {
+        "id":  "ent-pick-772",
+        "theme":  "e15",
+        "title":  "Murder on the Orient Express",
+        "hook":  "A train is stopped by snow, a passenger is dead and everyone aboard has a story.",
+        "medium":  "Novel · UK · 1934",
+        "body":  [
+                     "Agatha Christie\u0027s detective Hercule Poirot must solve the case before the line is cleared.",
+                     "The closed setting and careful interviews let readers weigh each clue alongside him.",
+                     "Its solution is one of the most famous in detective fiction, so try to avoid hearing it in advance."
+                 ],
+        "start":  "Keep a note of who is in which compartment.",
+        "together":  "Pause before the final chapters and each name your suspect.",
+        "ask":  "Can justice ever be done outside the law?"
+    },
+    {
+        "id":  "ent-pick-773",
+        "theme":  "e6",
+        "title":  "Modern Times",
+        "hook":  "Charlie Chaplin battles a factory, a feeding machine and the whole machine age.",
+        "medium":  "Film · US · 1936",
+        "body":  [
+                     "Chaplin\u0027s tramp tightens bolts on a speeding line until he loses control, then tumbles from one mishap to the next.",
+                     "Paulette Goddard plays a spirited young woman who joins him in the search for a home.",
+                     "Mostly silent, with music and sound effects, it remains very funny and surprisingly current about work."
+                 ],
+        "start":  "Watch with children; physical comedy needs no explanation.",
+        "together":  "Act out an everyday chore as silent comedy.",
+        "ask":  "Which machine do you feel you are serving?"
+    },
+    {
+        "id":  "ent-pick-774",
+        "theme":  "e10",
+        "title":  "E.T. the Extra-Terrestrial",
+        "hook":  "A boy hides a stranded alien from the grown-ups and tries to help it get home.",
+        "medium":  "Film · US · 1982",
+        "body":  [
+                     "Steven Spielberg keeps the camera close to a child\u0027s height as Elliott and his siblings protect their visitor.",
+                     "John Williams\u0027s music lifts the famous bicycle flight.",
+                     "Under the adventure is a story about a lonely boy in a changing family. It is moving and fun across generations."
+                 ],
+        "start":  "Good for a family night with children of about seven and up.",
+        "together":  "Explain one everyday object as if to a visitor from space.",
+        "ask":  "What would you most want a visitor to know about home?"
+    },
+    {
+        "id":  "ent-pick-775",
+        "theme":  "e4",
+        "title":  "Finding Nemo",
+        "hook":  "A nervous clownfish crosses the ocean to rescue his son.",
+        "medium":  "Animated film · US · 2003",
+        "body":  [
+                     "Pixar\u0027s Marlin teams up with Dory, a cheerful fish with short-term memory loss, meeting sharks and turtles on the way.",
+                     "Meanwhile Nemo plots an escape from a dentist\u0027s fish tank.",
+                     "It is bright and funny, with a real lesson for parents about letting children take risks."
+                 ],
+        "start":  "Note that the opening is sad; be ready for younger viewers.",
+        "together":  "Each say one thing you should let the other try alone.",
+        "ask":  "When is it time to let go?"
+    },
+    {
+        "id":  "ent-pick-776",
+        "theme":  "e12",
+        "title":  "The Four Seasons",
+        "hook":  "Birds, storms, a barking dog and chattering teeth appear in four violin concertos.",
+        "medium":  "Orchestral music · Italy · 1725",
+        "body":  [
+                     "Antonio Vivaldi published these concertos with short poems describing what the music depicts.",
+                     "Spring brings birdsong, summer a fierce storm, autumn a harvest celebration and winter icy shivers.",
+                     "Each concerto is about ten minutes long, so it is easy to take one at a time."
+                 ],
+        "start":  "Read the poem for a season, then listen for its images.",
+        "together":  "Guess the season from a movement without looking.",
+        "ask":  "Which season sounds most like you?"
+    },
+    {
+        "id":  "ent-pick-777",
+        "theme":  "e19",
+        "title":  "Kim\u0027s Convenience",
+        "hook":  "A Korean Canadian family runs a corner shop in Toronto and argues lovingly about everything.",
+        "medium":  "TV comedy · Canada · 2016",
+        "body":  [
+                     "Developed from Ins Choi\u0027s play, the series follows Appa and Umma, their daughter Janet and their estranged son Jung.",
+                     "Customers drift through with small problems, and Appa has firm advice for each.",
+                     "It is warm, quick and easy to watch, about generations and pride. It ran for five seasons."
+                 ],
+        "start":  "Episodes are short; try two or three.",
+        "together":  "Share a saying a parent repeats and what they really meant.",
+        "ask":  "What do you argue about that is really about love?"
+    },
+    {
+        "id":  "ent-pick-778",
+        "theme":  "e13",
+        "title":  "Kingdomino",
+        "hook":  "Draft domino-shaped tiles to build a little kingdom of wheat fields, forests and lakes.",
+        "medium":  "Board game · France · 2016",
+        "body":  [
+                     "Bruno Cathala\u0027s game takes minutes to learn. Choosing a better tile now means picking later next round.",
+                     "Regions score by multiplying their size by the crowns inside them.",
+                     "A game lasts around fifteen minutes and works well across ages. It won the Spiel des Jahres in 2017."
+                 ],
+        "start":  "Play once without bonus rules.",
+        "together":  "Name your kingdom and describe its favourite festival.",
+        "ask":  "Would you rather have a large plain land or a small rich one?"
+    },
+    {
+        "id":  "ent-pick-779",
+        "theme":  "e11",
+        "title":  "Gorogoa",
+        "hook":  "Slide hand-drawn panels over one another until separate pictures become connected.",
+        "medium":  "Video game · US · 2017",
+        "body":  [
+                     "Jason Roberts spent years illustrating this wordless puzzle about a boy searching for a mysterious creature.",
+                     "A doorway in one square may lead into another; zooming in can reveal a whole new place.",
+                     "It lasts a couple of hours and is perfect for two heads working together."
+                 ],
+        "start":  "Try moving, stacking and zooming everything.",
+        "together":  "Swap control whenever one of you has a theory.",
+        "ask":  "When did two unrelated things suddenly connect for you?"
     }
 ]

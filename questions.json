@@ -57188,5 +57188,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  63
+    },
+    {
+        "id":  "k64-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "On which island did the Minoan civilisation flourish?",
+        "options":  [
+                        "Crete",
+                        "Cyprus",
+                        "Sicily",
+                        "Rhodes"
+                    ],
+        "answer":  0,
+        "explanation":  "Knossos is there.",
+        "source":  "https://en.wikipedia.org/wiki/Minoan_civilization",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What is the undeciphered Minoan script called?",
+        "options":  [
+                        "Linear A",
+                        "Linear B",
+                        "Ogham",
+                        "Demotic"
+                    ],
+        "answer":  0,
+        "explanation":  "Linear B records early Greek.",
+        "source":  "https://en.wikipedia.org/wiki/Linear_A",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What was the name of the Hittite capital?",
+        "options":  [
+                        "Hattusa",
+                        "Nineveh",
+                        "Ur",
+                        "Thebes"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in modern Turkey.",
+        "source":  "https://en.wikipedia.org/wiki/Hattusa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-004",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "Who showed in 1915 that Hittite is an Indo-European language?",
+        "options":  [
+                        "Bedrich Hrozny",
+                        "Michael Ventris",
+                        "Jean-Francois Champollion",
+                        "Henry Rawlinson"
+                    ],
+        "answer":  0,
+        "explanation":  "Words for bread and water gave a clue.",
+        "source":  "https://en.wikipedia.org/wiki/Bed%C5%99ich_Hrozn%C3%BD",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-005",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What does the word monsoon originally refer to?",
+        "options":  [
+                        "A season",
+                        "A mountain",
+                        "A river",
+                        "A star"
+                    ],
+        "answer":  0,
+        "explanation":  "It probably comes from Arabic.",
+        "source":  "https://en.wikipedia.org/wiki/Monsoon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which Indian state usually receives the summer monsoon first on the mainland?",
+        "options":  [
+                        "Kerala",
+                        "Punjab",
+                        "Rajasthan",
+                        "Gujarat"
+                    ],
+        "answer":  0,
+        "explanation":  "It arrives around early June.",
+        "source":  "https://en.wikipedia.org/wiki/Monsoon_of_South_Asia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which rock is most associated with karst landscapes?",
+        "options":  [
+                        "Limestone",
+                        "Granite",
+                        "Basalt",
+                        "Obsidian"
+                    ],
+        "answer":  0,
+        "explanation":  "Weak acid dissolves it.",
+        "source":  "https://en.wikipedia.org/wiki/Karst",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which is the longest known cave system in the world?",
+        "options":  [
+                        "Mammoth Cave",
+                        "Carlsbad Cavern",
+                        "Lascaux",
+                        "Waitomo"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Kentucky.",
+        "source":  "https://en.wikipedia.org/wiki/Mammoth_Cave_National_Park",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-009",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Around which star was a planet reported by Mayor and Queloz in 1995?",
+        "options":  [
+                        "51 Pegasi",
+                        "Sirius",
+                        "Vega",
+                        "Betelgeuse"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a hot giant.",
+        "source":  "https://en.wikipedia.org/wiki/51_Pegasi_b",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-010",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What is a planet passing in front of its star called?",
+        "options":  [
+                        "A transit",
+                        "An eclipse season",
+                        "A conjunction of moons",
+                        "A flare"
+                    ],
+        "answer":  0,
+        "explanation":  "The star dims slightly.",
+        "source":  "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which enzyme in saliva begins to break down starch?",
+        "options":  [
+                        "Amylase",
+                        "Lactase",
+                        "Pepsin",
+                        "Insulin"
+                    ],
+        "answer":  0,
+        "explanation":  "Bread starts to taste sweet.",
+        "source":  "https://en.wikipedia.org/wiki/Amylase",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What do enzymes lower to speed up reactions?",
+        "options":  [
+                        "The activation energy",
+                        "The boiling point",
+                        "The mass",
+                        "The volume"
+                    ],
+        "answer":  0,
+        "explanation":  "They are not used up.",
+        "source":  "https://en.wikipedia.org/wiki/Enzyme",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What do pangolins mainly eat?",
+        "options":  [
+                        "Ants and termites",
+                        "Fish",
+                        "Fruit",
+                        "Grass"
+                    ],
+        "answer":  0,
+        "explanation":  "They have long sticky tongues.",
+        "source":  "https://en.wikipedia.org/wiki/Pangolin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What material are pangolin scales made of?",
+        "options":  [
+                        "Keratin",
+                        "Enamel",
+                        "Chitin",
+                        "Calcium carbonate"
+                    ],
+        "answer":  0,
+        "explanation":  "It is also in fingernails.",
+        "source":  "https://en.wikipedia.org/wiki/Pangolin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Who published the first tables of logarithms in 1614?",
+        "options":  [
+                        "John Napier",
+                        "Isaac Newton",
+                        "Rene Descartes",
+                        "Blaise Pascal"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Scottish.",
+        "source":  "https://en.wikipedia.org/wiki/John_Napier",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "What is the base ten logarithm of 1000?",
+        "options":  [
+                        "3",
+                        "10",
+                        "100",
+                        "2"
+                    ],
+        "answer":  0,
+        "explanation":  "Ten cubed is a thousand.",
+        "source":  "https://en.wikipedia.org/wiki/Logarithm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which letter is a single dot in Morse code?",
+        "options":  [
+                        "E",
+                        "T",
+                        "A",
+                        "S"
+                    ],
+        "answer":  0,
+        "explanation":  "It is very common in English.",
+        "source":  "https://en.wikipedia.org/wiki/Morse_code",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "In which year was the message What hath God wrought sent by telegraph?",
+        "options":  [
+                        "1844",
+                        "1776",
+                        "1901",
+                        "1866"
+                    ],
+        "answer":  0,
+        "explanation":  "From Washington to Baltimore.",
+        "source":  "https://en.wikipedia.org/wiki/Electrical_telegraph",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-019",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What is the great English survey of 1086 called?",
+        "options":  [
+                        "Domesday Book",
+                        "Magna Carta",
+                        "The Act of Union",
+                        "The Book of Kells"
+                    ],
+        "answer":  0,
+        "explanation":  "William the Conqueror ordered it.",
+        "source":  "https://en.wikipedia.org/wiki/Domesday_Book",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-020",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "In Aesop\u0027s famous race, who wins?",
+        "options":  [
+                        "The tortoise",
+                        "The hare",
+                        "The fox",
+                        "The crow"
+                    ],
+        "answer":  0,
+        "explanation":  "Slow and steady.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tortoise_and_the_Hare",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-021",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which French writer turned many fables into verse in the seventeenth century?",
+        "options":  [
+                        "Jean de La Fontaine",
+                        "Charles Perrault",
+                        "Voltaire",
+                        "Honore de Balzac"
+                    ],
+        "answer":  0,
+        "explanation":  "French children still learn them.",
+        "source":  "https://en.wikipedia.org/wiki/Jean_de_La_Fontaine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "In which country was the steelpan developed?",
+        "options":  [
+                        "Trinidad and Tobago",
+                        "Jamaica",
+                        "Barbados",
+                        "Cuba"
+                    ],
+        "answer":  0,
+        "explanation":  "It grew out of Carnival.",
+        "source":  "https://en.wikipedia.org/wiki/Steelpan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What is another name for the memory palace technique?",
+        "options":  [
+                        "The method of loci",
+                        "The Stroop method",
+                        "The pomodoro method",
+                        "The Socratic method"
+                    ],
+        "answer":  0,
+        "explanation":  "Loci means places.",
+        "source":  "https://en.wikipedia.org/wiki/Method_of_loci",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "k64-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which Greek poet is traditionally credited with discovering the memory palace idea?",
+        "options":  [
+                        "Simonides",
+                        "Homer",
+                        "Sappho",
+                        "Pindar"
+                    ],
+        "answer":  0,
+        "explanation":  "He recalled where guests had sat.",
+        "source":  "https://en.wikipedia.org/wiki/Simonides_of_Ceos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the horse in War Horse?",
+        "options":  [
+                        "Joey",
+                        "Boxer",
+                        "Flicka",
+                        "Ginger"
+                    ],
+        "answer":  0,
+        "explanation":  "Albert raises him.",
+        "source":  "https://en.wikipedia.org/wiki/War_Horse_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote War Horse?",
+        "options":  [
+                        "Michael Morpurgo",
+                        "Dick King-Smith",
+                        "Roald Dahl",
+                        "Philip Pullman"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1982.",
+        "source":  "https://en.wikipedia.org/wiki/War_Horse_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "How many times does the clock strike in Tom\u0027s Midnight Garden to signal the garden?",
+        "options":  [
+                        "Thirteen",
+                        "Twelve",
+                        "Three",
+                        "Seven"
+                    ],
+        "answer":  0,
+        "explanation":  "An impossible hour.",
+        "source":  "https://en.wikipedia.org/wiki/Tom%27s_Midnight_Garden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Goodnight Mister Tom?",
+        "options":  [
+                        "Michelle Magorian",
+                        "Nina Bawden",
+                        "Judith Kerr",
+                        "Robert Westall"
+                    ],
+        "answer":  0,
+        "explanation":  "It begins in 1939.",
+        "source":  "https://en.wikipedia.org/wiki/Goodnight_Mister_Tom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the secret kingdom in Katherine Paterson\u0027s novel?",
+        "options":  [
+                        "Terabithia",
+                        "Narnia",
+                        "Earthsea",
+                        "Prydain"
+                    ],
+        "answer":  0,
+        "explanation":  "Jess and Leslie rule it.",
+        "source":  "https://en.wikipedia.org/wiki/Bridge_to_Terabithia_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of Captain Nemo\u0027s submarine?",
+        "options":  [
+                        "Nautilus",
+                        "Argo",
+                        "Pequod",
+                        "Hispaniola"
+                    ],
+        "answer":  0,
+        "explanation":  "Verne wrote of it in 1870.",
+        "source":  "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which detective solves Murder on the Orient Express?",
+        "options":  [
+                        "Hercule Poirot",
+                        "Sherlock Holmes",
+                        "Miss Marple",
+                        "Father Brown"
+                    ],
+        "answer":  0,
+        "explanation":  "He is Belgian.",
+        "source":  "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed and starred in Modern Times?",
+        "options":  [
+                        "Charlie Chaplin",
+                        "Buster Keaton",
+                        "Harold Lloyd",
+                        "Orson Welles"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1936.",
+        "source":  "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed E.T. the Extra-Terrestrial?",
+        "options":  [
+                        "Steven Spielberg",
+                        "George Lucas",
+                        "James Cameron",
+                        "Ridley Scott"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1982.",
+        "source":  "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What kind of fish is Nemo?",
+        "options":  [
+                        "Clownfish",
+                        "Goldfish",
+                        "Angelfish",
+                        "Pufferfish"
+                    ],
+        "answer":  0,
+        "explanation":  "His father is Marlin.",
+        "source":  "https://en.wikipedia.org/wiki/Finding_Nemo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What is the name of the forgetful fish who helps Marlin?",
+        "options":  [
+                        "Dory",
+                        "Gill",
+                        "Bubbles",
+                        "Coral"
+                    ],
+        "answer":  0,
+        "explanation":  "She has short-term memory loss.",
+        "source":  "https://en.wikipedia.org/wiki/Finding_Nemo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-012",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed The Four Seasons?",
+        "options":  [
+                        "Antonio Vivaldi",
+                        "Johann Sebastian Bach",
+                        "George Frideric Handel",
+                        "Arcangelo Corelli"
+                    ],
+        "answer":  0,
+        "explanation":  "They are violin concertos.",
+        "source":  "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which city is the shop in Kim\u0027s Convenience?",
+        "options":  [
+                        "Toronto",
+                        "Vancouver",
+                        "Montreal",
+                        "Seattle"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Canadian comedy.",
+        "source":  "https://en.wikipedia.org/wiki/Kim%27s_Convenience",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-014",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed Kingdomino?",
+        "options":  [
+                        "Bruno Cathala",
+                        "Uwe Rosenberg",
+                        "Phil Walker-Harding",
+                        "Michael Kiesling"
+                    ],
+        "answer":  0,
+        "explanation":  "It won a major prize in 2017.",
+        "source":  "https://en.wikipedia.org/wiki/Kingdomino",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-015",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do players arrange to solve puzzles in Gorogoa?",
+        "options":  [
+                        "Illustrated panels",
+                        "Playing cards",
+                        "Musical notes",
+                        "Chess pieces"
+                    ],
+        "answer":  0,
+        "explanation":  "The pictures connect.",
+        "source":  "https://en.wikipedia.org/wiki/Gorogoa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-016",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who created Gorogoa?",
+        "options":  [
+                        "Jason Roberts",
+                        "Jonathan Blow",
+                        "Lucas Pope",
+                        "Toby Fox"
+                    ],
+        "answer":  0,
+        "explanation":  "He illustrated it by hand.",
+        "source":  "https://en.wikipedia.org/wiki/Gorogoa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Tom\u0027s Midnight Garden?",
+        "options":  [
+                        "Philippa Pearce",
+                        "Joan Aiken",
+                        "Lucy Boston",
+                        "Mary Norton"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Carnegie Medal.",
+        "source":  "https://en.wikipedia.org/wiki/Tom%27s_Midnight_Garden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Twenty Thousand Leagues Under the Seas?",
+        "options":  [
+                        "Jules Verne",
+                        "H. G. Wells",
+                        "Victor Hugo",
+                        "Alexandre Dumas"
+                    ],
+        "answer":  0,
+        "explanation":  "He was French.",
+        "source":  "https://en.wikipedia.org/wiki/Jules_Verne",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-019",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who composed the music for E.T.?",
+        "options":  [
+                        "John Williams",
+                        "Hans Zimmer",
+                        "Alan Silvestri",
+                        "Danny Elfman"
+                    ],
+        "answer":  0,
+        "explanation":  "It lifts the bicycle flight.",
+        "source":  "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(soundtrack)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In War Horse, to which country is Joey taken during the war?",
+        "options":  [
+                        "France",
+                        "Italy",
+                        "Egypt",
+                        "Russia"
+                    ],
+        "answer":  0,
+        "explanation":  "He serves on the Western Front.",
+        "source":  "https://en.wikipedia.org/wiki/War_Horse_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What stops the train in Murder on the Orient Express?",
+        "options":  [
+                        "Snow",
+                        "A flood",
+                        "A strike",
+                        "A rockfall"
+                    ],
+        "answer":  0,
+        "explanation":  "Everyone is stuck aboard.",
+        "source":  "https://en.wikipedia.org/wiki/Murder_on_the_Orient_Express",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-022",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "What accompanies each of Vivaldi\u0027s Four Seasons concertos?",
+        "options":  [
+                        "A short poem",
+                        "A painting",
+                        "A dance guide",
+                        "A recipe"
+                    ],
+        "answer":  0,
+        "explanation":  "The poems describe the scenes.",
+        "source":  "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which studio made Finding Nemo?",
+        "options":  [
+                        "Pixar",
+                        "DreamWorks",
+                        "Aardman",
+                        "Laika"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2003.",
+        "source":  "https://en.wikipedia.org/wiki/Finding_Nemo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
+    },
+    {
+        "id":  "e64-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "From which city is William evacuated in Goodnight Mister Tom?",
+        "options":  [
+                        "London",
+                        "Liverpool",
+                        "Coventry",
+                        "Glasgow"
+                    ],
+        "answer":  0,
+        "explanation":  "He goes to a village.",
+        "source":  "https://en.wikipedia.org/wiki/Goodnight_Mister_Tom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  64
     }
 ]
