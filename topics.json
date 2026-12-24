@@ -13645,7 +13645,7 @@
     {
         "id":  "top-605",
         "title":  "Eratosthenes: measuring the Earth with a stick and a shadow",
-        "genre":  "tncient \u0026 Classical History",
+        "genre":  "Ancient \u0026 Classical History",
         "hook":  "More than two thousand years ago, a librarian in tlexandria worked out how big the Earth is, and came remarkably close.",
         "theme":  "k1",
         "minutes":  4,
@@ -18203,5 +18203,381 @@
                          "It aids memory but does not replace understanding."
                      ],
         "ask":  "Which route would you use as your own memory palace?"
+    },
+    {
+        "id":  "top-780",
+        "title":  "The Etruscans: Italy before Rome",
+        "genre":  "Ancient \u0026 Classical History",
+        "hook":  "Before Rome ruled Italy, a confident people with their own language filled painted tombs with banquets and dancing.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "In the first millennium BC the land between the rivers Arno and Tiber, roughly modern Tuscany and its neighbours, was home to the Etruscans. They lived in independent cities, grew rich from farming, metals and seaborne trade, and for a time were a leading power in the western Mediterranean.",
+                     "Their cities shared a language, gods and customs, but they did not form a single state. Places such as Veii, Tarquinia, Cerveteri and Vulci each ran their own affairs. They met at a common sanctuary and sometimes cooperated, yet they could also leave one another to face danger alone.",
+                     "The Etruscan language is one of the more intriguing features. It was written in an alphabet adapted from the Greek one, so scholars can pronounce it reasonably well. It is not an Indo-European language, however, and understanding remains partial because most surviving texts are short, many of them funeral inscriptions.",
+                     "Much of what we know comes from tombs. Some cemeteries are laid out like towns, with streets and chambers carved to resemble houses, complete with beams, chairs and cushions in stone. These spaces suggest that families wished the dead to remain in comfortable and familiar surroundings.",
+                     "At Tarquinia the walls are painted with feasts, musicians, dancers, athletes, birds and leaping dolphins. The colours are still vivid in places. Later tombs sometimes show a darker mood, with guardian spirits and demons of the underworld, perhaps reflecting more troubled times.",
+                     "Women appear prominently. They are shown reclining beside their husbands at banquets, which surprised and scandalised some Greek writers. Inscriptions often record a mother\u0027s name as well as a father\u0027s. This does not mean that women ruled, but they seem to have enjoyed considerable visibility.",
+                     "Etruscan craftspeople were superb. They worked bronze with great skill and made tiny granulated decoration in gold that later jewellers struggled to reproduce. A famous terracotta sarcophagus shows a married couple smiling on a couch, turning a container for remains into a warm portrait.",
+                     "Religion paid close attention to signs. Specialist priests examined the livers of sacrificed animals and interpreted lightning. A bronze model of a liver found at Piacenza is marked with the names of gods, apparently a guide to reading the messages believed to be written there.",
+                     "Rome learned a great deal from these neighbours. Some early Roman kings were said to be Etruscan. Symbols of authority, certain rituals, engineering skills and elements of the alphabet that became our own Latin letters passed along this route from Greek models through Etruscan hands.",
+                     "Over several centuries Rome conquered the Etruscan cities one by one, beginning in earnest with Veii in 396 BC. The people were gradually absorbed and received Roman citizenship in the first century BC. Their language faded from everyday use, surviving for a while in religious practice.",
+                     "An old debate asked whether they had arrived from the east, as Herodotus claimed. Studies of ancient DNA published in recent years suggest that they were closely related to their Italian neighbours, which leaves the survival of their distinctive language as a fascinating puzzle.",
+                     "Their story reminds us that winners often write the accounts. Much of what Greeks and Romans said about the Etruscans was coloured by rivalry. The tombs offer another view, of people who seem to have valued company, music, skill and a good meal together."
+                 ],
+        "pointers":  [
+                         "The Etruscans lived in independent cities in central Italy before Roman rule.",
+                         "Their language can be read aloud but is only partly understood.",
+                         "Rome borrowed many practices from them."
+                     ],
+        "ask":  "What would you paint on a wall to show what you enjoyed most in life?"
+    },
+    {
+        "id":  "top-781",
+        "title":  "Atolls: rings of coral in the open sea",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "A circle of low islands around a calm lagoon may mark the spot where a volcano slowly sank out of sight.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "From the air an atoll looks like a necklace dropped on the ocean. A ring of reef, dotted with narrow sandy islands, surrounds a shallow turquoise lagoon. Outside the ring the water plunges to great depths. Many are found in the Pacific and Indian Oceans.",
+                     "How could such a shape arise far from any mainland? Charles Darwin offered an explanation during and after his voyage on the Beagle. He proposed that reefs begin as fringes around volcanic islands and continue growing upward as the islands slowly subside beneath them.",
+                     "The sequence has three stages. First a reef hugs the shore. As the volcano sinks, a lagoon opens between the reef and the shrinking island, forming a barrier reef. Finally the peak disappears altogether and only the ring remains, built on the skeletons of earlier corals.",
+                     "Drilling in the twentieth century supported the idea. At Enewetak in the Marshall Islands, boreholes passed through more than a thousand metres of reef limestone before reaching volcanic rock. Since reef corals need sunlit shallow water, those deep layers must once have been near the surface.",
+                     "Changes in sea level during the ice ages also shaped the details, exposing and flooding reef tops repeatedly. So the full story combines sinking foundations, rising and falling seas and the tireless growth of living things, rather than a single simple process.",
+                     "Corals are animals, small polyps that build limestone cups. Many carry tiny algae in their tissues that provide much of their food using sunlight. Other organisms, including hard red algae, help to cement the structure. Sand on the islands is often made of broken shells and skeletons.",
+                     "Life on an atoll requires ingenuity. Soil is thin and rivers are absent. Fresh water often floats as a shallow lens beneath an island, supplied by rain. People have relied on coconut palms, breadfruit, swamp taro grown in dug pits and the rich fishing of reef and lagoon.",
+                     "Pacific islanders reached and settled many of these small targets by remarkable navigation, reading stars, swells, clouds and birds. A greenish tint on the underside of a cloud could hint at a lagoon below, long before any land was visible from a canoe.",
+                     "Nations such as Kiribati, Tuvalu, the Marshall Islands and the Maldives consist largely or entirely of low coral islands. Rising seas bring flooding and can spoil fresh water with salt. Their governments have been prominent voices calling for action on climate change.",
+                     "The picture is not as simple as islands all vanishing at once. Studies show that some have held their area or even grown as waves deposit sand, while others erode. Healthy reefs help to supply material and break waves, so warming that bleaches coral is a serious threat.",
+                     "Some atolls also carry a troubling history. Bikini and Enewetak were used for nuclear weapons tests after the Second World War, and communities were moved from their homes. The consequences for health, land and identity are still discussed by their descendants today.",
+                     "Maps and satellite images make these shapes easy to explore from home, and no two rings are quite alike.",
+                     "An atoll shows how living creatures can build land where geology alone would have left open water. It is a partnership between a sinking mountain and countless tiny builders, each adding a little to what the previous generation left behind."
+                 ],
+        "pointers":  [
+                         "An atoll is a ring-shaped coral reef around a lagoon.",
+                         "Darwin proposed that reefs grow as volcanic islands subside.",
+                         "Low islands are exposed to sea level rise and reef damage."
+                     ],
+        "ask":  "What have you built on foundations laid by people you no longer see?"
+    },
+    {
+        "id":  "top-782",
+        "title":  "Meteorites: visitors from space",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "Some of the oldest things you could ever hold did not begin on Earth.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "On a clear night you may see a quick streak of light, often called a shooting star. It is usually a grain of dust or small pebble burning as it enters the atmosphere at great speed. The glowing streak is a meteor. If a piece survives to reach the ground, it is a meteorite.",
+                     "Most meteorites come from asteroids, rocky or metallic bodies mainly orbiting between Mars and Jupiter. Collisions knock off fragments, and some eventually cross Earth\u0027s path. A small number are known to come from the Moon or Mars, blasted into space by impacts.",
+                     "They fall into broad groups. Stony meteorites are by far the most common among observed falls. Iron meteorites, mostly iron and nickel, probably come from the cores of small bodies that broke apart. Stony irons mix metal and minerals, and some are strikingly beautiful when sliced.",
+                     "Certain stony ones, called chondrites, contain small round beads that formed in the early Solar System before the planets were complete. Dating them gives an age of about four and a half billion years, which is the basis for our estimate of the age of the Solar System.",
+                     "Some carbon-rich examples carry water locked in minerals and a variety of organic molecules, including amino acids. That does not show that life came from space, but it suggests that ingredients useful to life were available and could have been delivered to the young Earth.",
+                     "People once doubted that stones could fall from the sky. Scientists became convinced around 1800, helped by the careful investigation of a shower of thousands of stones at L\u0027Aigle in France in 1803, where many witnesses described the same event.",
+                     "Iron from the sky was precious before people learned to smelt ore. Analysis shows that a dagger buried with the Egyptian pharaoh Tutankhamun was made of meteoritic iron. Indigenous peoples in Greenland used fragments of a great iron meteorite for tools over centuries.",
+                     "Antarctica is a superb hunting ground. Dark stones stand out on the ice, and the movement of glaciers gathers them in certain places. Deserts are also productive, because dry conditions preserve the rocks and their dark crust contrasts with pale sand.",
+                     "Large impacts are rare but important. A body about ten kilometres across struck what is now Mexico around sixty-six million years ago, an event linked to the extinction of the non-bird dinosaurs. Today astronomers survey the sky to find potentially hazardous objects early.",
+                     "In 2022 NASA deliberately crashed a spacecraft into a small asteroid moon in the DART mission and measurably changed its orbit. It was a test of whether such a nudge could one day protect our planet, given enough warning, and it worked well.",
+                     "You can search for micrometeorites yourself. Tiny spheres settle on roofs all the time. A magnet swept through gutter sediment will collect many particles, most from ordinary sources, and a microscope may reveal a few candidates. Confirming them takes expert analysis.",
+                     "If you ever find a suspicious stone, note where it was and ask a museum or university geology department before cutting or cleaning it.",
+                     "Holding a meteorite in a museum is a quiet thrill. Its metal or grains may have formed before there were mountains or oceans here. After wandering for ages, it happened to arrive where someone could notice it and wonder where it had been."
+                 ],
+        "pointers":  [
+                         "A meteorite is a space rock that survives to reach the ground.",
+                         "Most come from asteroids.",
+                         "Primitive meteorites help to date the Solar System."
+                     ],
+        "ask":  "What is the oldest object you have ever touched?"
+    },
+    {
+        "id":  "top-783",
+        "title":  "Mitochondria: the power plants in your cells",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "Inside almost every cell of your body are tiny structures that were once free-living bacteria.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Walking, thinking and keeping warm all need energy. Much of it is released inside mitochondria, small structures found in the cells of animals, plants and fungi. A single cell may contain hundreds or even thousands of them, especially in busy tissues such as heart muscle.",
+                     "Their main task is to help turn the energy in food into a molecule called ATP, which cells spend like ready cash. Fragments of sugars and fats are broken down, electrons are passed along a chain of proteins and oxygen waits at the end to accept them.",
+                     "That is a large part of why we breathe. The oxygen you inhale travels in the blood to your cells, where mitochondria combine it with electrons and hydrogen to make water. The carbon dioxide you exhale comes largely from the breakdown of fuel there.",
+                     "The method is ingenious. Energy from the electrons is used to pump hydrogen ions across an inner membrane, building up a difference like water behind a dam. As the ions flow back through a protein machine that spins, ATP is made. Peter Mitchell won a Nobel Prize for this insight.",
+                     "The inner membrane is folded many times, which provides a large surface for the work. Under a powerful microscope the folds are easy to see. Far from being fixed beans, as diagrams suggest, mitochondria move, join together, split apart and form changing networks.",
+                     "They have their own small loop of DNA and their own machinery for making some proteins. They reproduce by dividing. These clues support the theory, championed by Lynn Margulis, that they descend from bacteria which took up residence inside another cell long ago.",
+                     "Over immense time the partners became inseparable. Most of the bacterial genes were lost or moved to the cell\u0027s nucleus. The arrangement provided a great deal of energy and is thought to have been a key step toward large, complex organisms like ourselves.",
+                     "In humans mitochondrial DNA is inherited almost entirely from the mother. Because it passes down a maternal line with only occasional changes, researchers use it to trace ancestry and ancient migrations. It tells the story of one thread among a great many ancestors.",
+                     "When mitochondria do not work properly, the organs that need most energy, such as brain, muscles and heart, are often affected. Some rare inherited diseases arise this way. Researchers are also studying links with ageing and common conditions, although the connections are complex.",
+                     "Exercise makes a difference. Regular endurance activity, such as brisk walking or cycling, prompts muscle cells to make more mitochondria and use oxygen better. This is one reason why a climb that left you puffing may feel easier after a few weeks of practice.",
+                     "They do other jobs too, including handling calcium, producing some heat and helping to decide when a damaged cell should die. In the brown fat of newborn babies they release energy directly as warmth, a neat way for a small body to avoid getting cold.",
+                     "Sleep and a varied diet matter too. No pill has been shown to replace movement as a way of keeping this machinery in good order, whatever some advertisements may promise about boosting your energy.",
+                     "It is a pleasing thought that none of us lives alone, even within a single cell. Every step you take is powered partly by the descendants of an ancient partnership that began long before there were animals to take steps at all."
+                 ],
+        "pointers":  [
+                         "Mitochondria help to make ATP, the cell\u0027s energy currency.",
+                         "They have their own DNA and likely descend from bacteria.",
+                         "Regular exercise encourages muscles to build more of them."
+                     ],
+        "ask":  "Which partnership in your life gives you energy?"
+    },
+    {
+        "id":  "top-784",
+        "title":  "Velcro and the art of copying nature",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "Burrs stuck to a dog\u0027s coat led to one of the most familiar fasteners in the world.",
+        "theme":  "k20",
+        "minutes":  4,
+        "body":  [
+                     "Anyone who has walked through long grass knows the small prickly seed heads that cling to socks. Most people pick them off with mild annoyance. A Swiss engineer named George de Mestral looked more closely and wondered exactly how they managed to hold on so well.",
+                     "The story goes that in the 1940s he returned from a hunting walk in the mountains to find burdock burrs on his clothes and his dog. Under magnification he saw that they were covered in tiny hooks, which caught in loops of fabric and hair.",
+                     "Turning the observation into a product took years. He needed one strip with hooks and another with loops that could be made reliably by machine. Weavers were sceptical. Eventually nylon proved ideal, since it could be formed into small durable hooks when treated with heat.",
+                     "He patented the idea in the 1950s. The name Velcro comes from two French words, velours for velvet and crochet for hook. It is a trade name belonging to a company, and the general product is often called a hook and loop fastener.",
+                     "Success was not immediate, and early versions looked unfashionable. Space programmes helped to give it an image of modernity. Astronauts used it to stop objects floating away, although the common belief that NASA invented it is mistaken. It was already on the market.",
+                     "Its virtues are simple. It can be fastened and unfastened thousands of times, needs no precise alignment and can be used with one hand. It appears on children\u0027s shoes, medical cuffs, sports gear and cable ties, and it is a help to people with limited dexterity.",
+                     "The tale is a favourite example of biomimicry, which means learning from the solutions found in living things. Nature has been testing designs for a very long time, and structures that work well can suggest ideas that engineers might not reach from a blank page.",
+                     "There are other examples. The long beak of the kingfisher inspired a quieter nose for a Japanese high-speed train. The water-shedding surface of the lotus leaf encouraged self-cleaning coatings. Studies of gecko feet have led to experimental dry adhesives.",
+                     "Copying is rarely direct. A burr evolved to spread seeds, not to close a jacket. The designer has to identify the principle, then rebuild it with different materials, sizes and manufacturing methods. That translation is often the hardest and most creative part.",
+                     "Not everything natural is better, and a label saying inspired by nature proves little on its own. A good design still has to be tested for strength, cost and safety. It should also be asked what happens to the material when the product wears out.",
+                     "You can practise the habit on a walk. Choose something, a seed, a shell, a spider\u0027s web, and ask what problem it solves. Then ask where people face a similar problem. Children are very good at this and seldom short of suggestions.",
+                     "Writing the question and the guess in a small notebook, with a quick sketch, is a good habit. Ideas that seem silly at first sometimes look sensible a week later, especially after someone else in the family has added a thought of their own.",
+                     "De Mestral\u0027s example shows the value of being curious about small irritations. The answer was clinging to his trousers. Countless people had brushed it away, and one stopped long enough to look, then persisted until the idea could be manufactured."
+                 ],
+        "pointers":  [
+                         "De Mestral was inspired by the hooks on burdock burrs.",
+                         "Velcro combines a strip of hooks with a strip of loops.",
+                         "Biomimicry adapts principles found in living things."
+                     ],
+        "ask":  "What small annoyance might contain a good idea?"
+    },
+    {
+        "id":  "top-785",
+        "title":  "Tango: a dance from the port cities",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "Born among migrants and working people along the River Plate, it went on to charm the salons of the world.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Tango took shape in the late nineteenth century in Buenos Aires and Montevideo, the cities on either side of the River Plate. Both were growing quickly, filling with migrants from Italy, Spain and elsewhere, with people from the countryside and with descendants of enslaved Africans.",
+                     "Its music drew on several sources, among them the Cuban habanera, the local milonga and candombe rhythms with African roots. In crowded tenements, dance halls and cafes, these elements mingled into something new. Exactly who contributed what is still a matter of study and affectionate argument.",
+                     "At first respectable society looked down on it, associating it with poor districts and rough company. Then, shortly before the First World War, it caused a sensation in Paris. Once fashionable Europeans had embraced it, many better-off Argentines began to view it with new enthusiasm.",
+                     "The instrument most closely linked with tango is the bandoneon, a type of concertina. It was developed in Germany and carried to South America by migrants. Its breathing, reedy voice can sound wistful or sharp, and mastering its many buttons takes years.",
+                     "Songs gave the music words. Carlos Gardel, its most beloved singer, recorded many and starred in films before dying in a plane crash in 1935. The lyrics often tell of lost love, the old neighbourhood, mothers, betrayal and the passing of time.",
+                     "The 1930s and 1940s are remembered as a golden age. Large orchestras played to packed dance floors, each with a recognisable style. Leaders such as Juan D\u0027Arienzo stressed a driving beat, while Carlos Di Sarli and Osvaldo Pugliese offered other moods.",
+                     "Social tango is largely improvised. Partners hold each other closely, and one suggests movements through subtle shifts of the body while the other responds and adds expression. The dramatic poses seen in shows are quite different from the quiet walking of an ordinary dance evening.",
+                     "An evening of dancing is called a milonga. Music is often played in short sets, after which couples change partners. A customary invitation made with a glance and a nod lets either person decline without embarrassment, a graceful piece of social design.",
+                     "Traditionally men led and women followed. Today many dancers learn both roles, and couples of any combination take the floor. Dancers often say that following is not passive: it asks for close listening and offers many choices about timing and style.",
+                     "Astor Piazzolla transformed the music in the second half of the century, blending it with classical and jazz ideas. Some traditionalists protested that it was no longer tango. His works are now played in concert halls around the world.",
+                     "In 2009 UNESCO recognised tango, at the joint request of Argentina and Uruguay, as part of humanity\u0027s intangible heritage. It was a fitting partnership for an art that grew on both banks of the same broad estuary.",
+                     "Many towns have a weekly class or a beginners\u0027 evening where nobody expects elegance. Dancers often say the first lesson is mainly learning to stand comfortably, shift weight clearly and listen to the music with another person. That is a modest goal, and a surprisingly satisfying one to reach together.",
+                     "To try it at home, put on a slow recording, stand facing a partner and simply walk together to the beat. Do not worry about steps. Noticing when the other person is about to move is already the heart of the matter."
+                 ],
+        "pointers":  [
+                         "Tango developed around the River Plate in the late nineteenth century.",
+                         "The bandoneon gives it a distinctive sound.",
+                         "Social tango is improvised and depends on close listening."
+                     ],
+        "ask":  "Do you prefer to lead or to follow, and why?"
+    },
+    {
+        "id":  "top-786",
+        "title":  "Reggae: a heartbeat from Jamaica",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "A relaxed off-beat rhythm from a small island carried messages of faith, struggle and hope around the world.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "Reggae emerged in Jamaica in the late 1960s. It grew from earlier local styles: the folk music called mento, the brisk and bouncy ska of the years around independence and the slower rocksteady that followed. American rhythm and blues, heard on radio and records, fed in too.",
+                     "You can recognise it by the feel. The guitar or keyboard strikes sharply on the off-beats, the bass plays deep melodic lines and the drums often place the weight on the third beat of the bar. The result is unhurried yet full of forward motion.",
+                     "Sound systems were central. Operators built huge loudspeakers and held dances in yards and streets, competing to play the best and newest records. Because studios supplied them, producers constantly experimented. For many people with little money, this was where music was heard.",
+                     "Producers such as Clement Dodd, Lee Perry and others shaped the sound. Engineers including King Tubby created dub, remixing tracks by dropping instruments out and adding echo. Performers talked and chanted over rhythms, a practice that fed into hip hop in New York.",
+                     "Many musicians were influenced by the Rastafari movement, which grew in Jamaica in the 1930s. It honours the Ethiopian emperor Haile Selassie, looks toward Africa and speaks of liberation from oppressive systems, often called Babylon. These themes run through many songs.",
+                     "Bob Marley became the music\u0027s best known ambassador. With the Wailers, and later with the I Threes singing alongside, he recorded songs of protest, love and unity. Peter Tosh and Bunny Wailer, original members, also built important careers of their own.",
+                     "Jimmy Cliff and the 1972 film The Harder They Come introduced many listeners abroad to Jamaican music and life. Toots and the Maytals had already used the word in a 1968 song title, one of the earliest appearances of the name on record.",
+                     "In 1978, during a period of violent political conflict, Marley performed at the One Love Peace Concert in Kingston and brought the two rival party leaders together on stage, joining their hands. It did not end the violence, but the image endured.",
+                     "Women have made vital contributions, from Marcia Griffiths and Rita Marley to Judy Mowatt, whose album Black Woman is highly admired. A later, softer style known as lovers rock became popular in Britain, where Caribbean communities developed their own reggae scenes.",
+                     "The influence spread widely, to punk bands in London, to musicians across Africa, to Latin America and the Pacific. In 2018 UNESCO added the reggae music of Jamaica to its list of intangible cultural heritage, noting its voice on issues of justice and humanity.",
+                     "As with many popular forms, some songs, particularly in related dancehall styles, have carried lyrics that are hostile or demeaning, and they have been criticised. Listening thoughtfully means enjoying what is generous in the tradition without pretending every voice within it agrees.",
+                     "Families can also compare versions of one song across the decades, hearing how a mento tune or an American soul number changes when a Jamaican band takes it on. The exercise shows that borrowing and reshaping have always been part of how this music lives and travels.",
+                     "Put on a classic track and clap on the off-beats, then follow the bass line with your voice. You may notice how much space there is between the sounds. That room to breathe is part of why the music feels so welcoming."
+                 ],
+        "pointers":  [
+                         "Reggae grew from ska and rocksteady in late 1960s Jamaica.",
+                         "Off-beat chords and deep bass mark its style.",
+                         "Rastafari ideas influenced many of its songs."
+                     ],
+        "ask":  "Which song gives you courage?"
+    },
+    {
+        "id":  "top-787",
+        "title":  "Cubism: seeing from several sides at once",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Two friends in Paris broke objects into facets and changed what a picture was allowed to do.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Since the Renaissance many European painters had aimed to show a scene as if through a window, from one viewpoint at one moment. In the early twentieth century Pablo Picasso and Georges Braque set out to do something quite different, and painting was never the same.",
+                     "They were not working from nothing. Paul Cezanne had built landscapes and still lifes from patches that emphasised solid forms, sometimes tilting a tabletop toward the viewer. Picasso was also struck by African and ancient Iberian sculpture, which did not copy appearances in the expected way.",
+                     "In 1907 Picasso painted Les Demoiselles d\u0027Avignon, with sharp angles and faces seen in unsettling ways. Braque saw it and was both startled and stimulated. Over the next years the two visited each other\u0027s studios constantly, comparing works like mountaineers roped together, as Braque later put it.",
+                     "A critic mocked Braque\u0027s forms as cubes, and the name stuck. In the first phase, often called analytic cubism, objects were broken into small overlapping planes. Colours were restrained, mostly browns and greys, so that attention fell on structure and space.",
+                     "A guitar, a bottle or a face might be shown partly from the front and partly from the side. The idea was that we know things by moving round them and remembering, not only by one frozen glance. Some pictures come very close to abstraction.",
+                     "Clues keep the viewer anchored: the curve of a violin, a few printed letters, the stem of a glass, a moustache. Finding them is a game. Looking becomes active, and the picture seems to assemble itself gradually rather than all at once.",
+                     "Around 1912 came synthetic cubism, built from larger flat shapes and brighter colour. The artists glued real materials onto their work, such as newspaper, wallpaper and printed oilcloth. This collage raised a playful question about what is real and what is represented.",
+                     "Others took up the approach in their own ways. Juan Gris brought clarity and elegance, Fernand Leger favoured cylinders and machine-like forms and artists such as Robert and Sonia Delaunay pursued colour and movement. Sculptors began to treat empty space as part of a figure.",
+                     "The First World War broke up the partnership. Braque served and was seriously wounded in the head. Picasso moved on restlessly to other styles. Yet their experiment had already spread to design, architecture and artists in Russia, Italy, Mexico and beyond.",
+                     "Many people find these works puzzling at first, and that is perfectly reasonable. Try not to ask what it looks like as a whole. Choose one recognisable detail and work outward. The title often supplies a helpful hint about the objects on the table.",
+                     "A simple exercise makes the idea clear. Draw a mug from the side, then from above, then its handle close up. Cut the drawings apart and arrange the pieces into one picture. It may look odd, but it can tell more about the mug.",
+                     "Seeing a real work in a gallery helps, because reproductions flatten the textures of paint, sand and pasted paper. Spend a few quiet minutes with one picture rather than hurrying past a whole room of them, and compare afterwards what each person managed to find.",
+                     "Cubism\u0027s lasting gift is permission. A picture need not imitate what a camera sees. It can gather different views, memories and materials and invite the viewer to do some of the work, which can make the experience much richer."
+                 ],
+        "pointers":  [
+                         "Picasso and Braque developed cubism in Paris.",
+                         "It shows multiple viewpoints through fragmented planes.",
+                         "Later works added collage and real materials."
+                     ],
+        "ask":  "Which familiar thing would you show from several sides?"
+    },
+    {
+        "id":  "top-788",
+        "title":  "Brutalism: the case for bare concrete",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Loved by some and loathed by others, these rugged buildings were often designed with generous hopes.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "Massive blocks, deep shadows, rough surfaces and concrete left exposed: brutalist buildings are hard to miss. The style flourished from the 1950s to the 1970s in universities, theatres, libraries, government offices and housing estates on many continents.",
+                     "The name does not mean brutal in the sense of cruel. It is linked to the French term beton brut, raw concrete, favoured by the architect Le Corbusier. British architects Alison and Peter Smithson and the critic Reyner Banham helped to popularise the term New Brutalism.",
+                     "The ideas included honesty about materials and structure. Rather than hiding how a building was made behind a smooth finish, designers displayed it. The marks of wooden moulds were often left visible, so that the surface records the planks and the labour of those who poured it.",
+                     "Timing mattered. After the Second World War many cities needed homes, schools and public buildings quickly. Concrete was relatively economical and flexible. Architects working for councils and governments often believed that good modern design could improve ordinary people\u0027s lives.",
+                     "Le Corbusier\u0027s Unite d\u0027Habitation in Marseille was an early landmark, a great slab of apartments with shops, a corridor like a street and a roof terrace for residents. It was imagined as a small vertical neighbourhood and influenced many later estates.",
+                     "Other well known examples include the Barbican Estate and National Theatre in London, Boston City Hall and works by Lina Bo Bardi in Brazil. Architects in India, Japan and the former Yugoslavia produced strikingly different versions suited to their own purposes and climates.",
+                     "Reputations soured. Concrete could stain badly in damp weather, some estates were poorly maintained or built cheaply and walkways intended as sociable streets sometimes felt unsafe. Critics saw the buildings as cold and overbearing, and a number have been demolished.",
+                     "It is not always fair to blame the style alone. Funding cuts, neglect and social problems affected many places. Where buildings have been cared for, residents often value the generous space, solid walls, daylight and views. The Barbican is now highly sought after.",
+                     "Recent years have brought new admiration, with photographs shared widely and campaigns to protect notable examples. There is also an environmental argument. Making cement releases much carbon dioxide, so reusing an existing concrete structure can be better than knocking it down and starting again.",
+                     "To look fairly, visit at different times. Low sun picks out texture and depth. Walk around to see how shapes change and notice where people actually gather. Ask what the architect was trying to provide and whether the building still provides it.",
+                     "Children often enjoy these places, which can look like castles or spaceships. Building a small model from cardboard boxes shows how overhangs, towers and repeated windows create rhythm. It also reveals how hard it is to make a large building feel friendly.",
+                     "Some cities now offer guided walks or open days that let visitors see inside, where the light and planning can surprise people who only knew the outside. Hearing from residents and caretakers adds something that photographs cannot: how a place actually works on an ordinary wet weekday.",
+                     "Disagreement about brutalism is really a conversation about what cities owe their inhabitants. Beauty, comfort, cost and care all come into it. You need not love the style to learn something from asking why it once inspired such confidence."
+                 ],
+        "pointers":  [
+                         "Brutalism is associated with exposed raw concrete and bold forms.",
+                         "It grew strongly during post-war rebuilding.",
+                         "Upkeep and context greatly affect how buildings are experienced."
+                     ],
+        "ask":  "Which building near you do people argue about?"
+    },
+    {
+        "id":  "top-789",
+        "title":  "Day of the Dead: welcoming loved ones home",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "With marigolds, candles and favourite foods, families in Mexico make remembering into a celebration.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Around the first and second of November, many families in Mexico and in Mexican communities elsewhere prepare for special guests. Dia de Muertos, the Day of the Dead, is a time when the departed are believed, or imagined, to return for a visit among the living.",
+                     "The celebration blends Indigenous traditions of honouring ancestors with the Catholic feasts of All Saints and All Souls brought by the Spanish. Customs vary greatly between regions, villages and households, so there is no single correct way to observe it.",
+                     "At home people often build an ofrenda, an offering table. It may hold photographs, candles, water, salt, incense and dishes or drinks that a relative especially enjoyed. A beloved pair of glasses or a tool can be placed there too, making each display personal.",
+                     "Orange marigolds, called cempasuchil, are everywhere. Their bright colour and strong scent are said to guide visitors, and petals are sometimes laid as a path to the door. Cut paper banners flutter overhead, their delicate patterns suggesting movement and the fragility of life.",
+                     "Food plays a warm part. Pan de muerto is a sweet bread often decorated with strips of dough suggesting bones. Little skulls made of sugar, sometimes bearing names, are given as treats. Once the spirits have enjoyed the essence, the living share the food.",
+                     "Families visit cemeteries to clean and decorate graves. In some places they stay through the night with candles, music and conversation. Grief is not absent, but it sits alongside stories and laughter, and children learn about relatives they may never have met.",
+                     "Skeletons dressed in fine clothes are a familiar sight. The elegant figure known as La Catrina derives from a satirical print by Jose Guadalupe Posada, made around the early 1910s, mocking social pretension. It was later popularised in a mural by Diego Rivera.",
+                     "The point of such images is partly that death treats everyone alike. Rich or poor, all have the same bones underneath. Playful verses called calaveras imagine living people, including politicians, meeting their end, a tradition of humour with a sharp edge.",
+                     "It is not the same as Halloween, although the dates are close and influences now cross. The mood centres less on fright and more on welcome. In 2008 UNESCO listed this Indigenous festivity dedicated to the dead as part of humanity\u0027s intangible heritage.",
+                     "Large public parades have grown in recent decades, including one in Mexico City that followed its depiction in a James Bond film. Animated films have also carried the imagery around the world. Many families continue their quieter observances much as before.",
+                     "Other cultures have their own days of remembrance. You might borrow the spirit respectfully without copying sacred details: set out a photograph, cook a dish that someone loved and tell a story about them that younger people have not yet heard.",
+                     "Teachers and parents sometimes find that children ask direct, practical questions about death during these activities. Simple and honest answers are usually enough, along with permission to feel several things at once. It is fine to say that you do not know, and to wonder about it together.",
+                     "There is wisdom in making a regular appointment with memory. Instead of avoiding the names of those who have gone, the day invites people to speak them aloud, over a shared table, with sadness and gratitude both allowed to be present."
+                 ],
+        "pointers":  [
+                         "The Day of the Dead honours departed relatives around early November.",
+                         "Ofrendas, marigolds and special bread are common features.",
+                         "It blends Indigenous and Catholic traditions."
+                     ],
+        "ask":  "Which dish would you place on a table for someone you miss?"
+    },
+    {
+        "id":  "top-790",
+        "title":  "Rai stones: money too big to carry",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "On the island of Yap, huge stone discs changed owners while often staying exactly where they were.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Coins and notes are designed to travel from hand to hand. The island of Yap, in the western Pacific, became famous for something that seems the opposite: great discs of stone, known as rai, some taller than a person and far too heavy to move casually.",
+                     "Most were carved from a kind of limestone that does not occur usefully on Yap itself. Voyagers quarried it on the islands of Palau, hundreds of kilometres away, and brought the discs home by canoe or raft. The journey was demanding and sometimes dangerous.",
+                     "A hole in the centre allowed a pole to be passed through for carrying smaller stones. The value of a disc did not depend on size alone. Fine workmanship, age, the difficulty of obtaining it and the people connected with its history all counted.",
+                     "Stones were used in important exchanges, such as marriages, alliances, compensation and help in hard times. They were not normally used to buy a basket of fish. Calling them money is useful but can hide how deeply they were tied to relationships.",
+                     "Because a large disc was awkward to move, ownership could change while the stone stayed put, often along a path or beside a meeting house. What mattered was that the community knew and accepted who held rights in it. Memory and public agreement kept the record.",
+                     "A much repeated story tells of a stone lost at sea on the way home. The crew reported its size and quality, people accepted their account and it continued to be counted as wealth, although nobody could see it. Details come from early outside observers.",
+                     "In the late nineteenth century an American named David O\u0027Keefe helped Yapese workers to obtain stones using iron tools and larger ships, in exchange for goods he wanted, especially dried coconut. More discs arrived, but those made with greater hardship were often valued more highly.",
+                     "Economists have found the example irresistible. Milton Friedman wrote about it, comparing it with the way central banks once moved gold ownership by relabelling stacks in a vault. In both cases the object stayed still while belief about who owned it changed.",
+                     "Some people also compare the shared memory of Yap with the ledgers behind digital currencies. The likeness can be overstated. A small community with personal relationships and customary authority is very different from a computer network connecting strangers.",
+                     "The stones have not vanished. Many still stand on Yap, protected as cultural heritage, and they can still feature in traditional exchanges, although everyday purchases are made with United States dollars. Visitors are expected to treat them with respect.",
+                     "The idea is closer to home than it seems. Most money today exists as entries in bank records. When you pay by card, no coins travel. Trusted institutions update figures, and everyone accepts the result, much as neighbours accepted a change of ownership.",
+                     "The example also shows that records need guardians. On Yap, elders and families kept the history of each disc, and disputes could arise. Our modern systems rely on banks, courts and careful bookkeeping for the same purpose, and trouble follows quickly when people stop believing that those records are honest.",
+                     "Try asking a child why a paper note is worth more than a drawing on similar paper. The answer leads quickly to law, habit and trust. Yap\u0027s great discs simply make visible something that our small cards and screens tend to hide."
+                 ],
+        "pointers":  [
+                         "Rai are large stone discs used on Yap in important exchanges.",
+                         "Ownership could change without moving the stone.",
+                         "Money relies heavily on shared agreement and trust."
+                     ],
+        "ask":  "What has value in your family only because you all agree that it does?"
+    },
+    {
+        "id":  "top-791",
+        "title":  "Palindromes: words that read both ways",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "Level, noon and racecar look the same from either end, and people have been playing with the idea for centuries.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "A palindrome is a word, number or phrase that reads the same backwards as forwards. English has plenty of short ones: mum, dad, eye, civic, radar and rotator. The term comes from Greek words meaning running back again.",
+                     "Longer sentences are allowed to ignore spaces, capitals and punctuation. A man, a plan, a canal: Panama is a famous example, attributed to the British wordplay enthusiast Leigh Mercer. Was it a car or a cat I saw is another that children enjoy checking.",
+                     "The game is old. A square of five Latin words, beginning with Sator, was found scratched at Pompeii, which was buried in AD 79. Arranged in rows, it can be read across, down and backwards. Its intended meaning has been debated ever since.",
+                     "Greek inscriptions on some church fonts advised washing one\u0027s sins and not only one\u0027s face, in a sentence that reads the same both ways in Greek letters. The form pleased the eye and seemed to suit a basin that people might walk around.",
+                     "Other languages have their own treasures. Finnish, with its regular spelling and many vowels, offers very long single words. In Chinese, poets composed verses that could be read in reverse character order to give a second meaningful poem, a demanding and admired skill.",
+                     "Numbers can be palindromes too, such as 121 or 1331. Take a number, reverse its digits and add the two. Often a palindrome appears after a few steps. Some numbers, 196 being the famous case, have been computed enormously far without yet producing one.",
+                     "Dates provide occasional excitement. The second of February 2020, written 02/02/2020, read the same in several common date formats. Such days depend entirely on how we choose to write dates, which does not stop people from celebrating or getting married on them.",
+                     "Music has played the game. Joseph Haydn wrote a minuet in one of his symphonies in which the second half is the first played backwards. A listener may not notice, but the players can enjoy the neatness of the construction on the page.",
+                     "Nature offers a related pattern. Certain stretches of DNA are called palindromic because one strand read in one direction matches the partner strand read in the opposite direction. Many enzymes that cut DNA recognise sites of this kind, which makes them useful in laboratories.",
+                     "Why do they appeal? They reward close attention and set a strict rule that pushes writers into odd and comic places. Constraints often help creativity. Trying to make sense under a tight limit can produce images that nobody would have planned.",
+                     "To make your own, start in the middle and grow outward, adding letters to both ends. Keep a list of words that become other words when reversed, such as stop and pots or live and evil. These pairs are the bricks of longer sentences.",
+                     "Poets and puzzle makers still hold friendly competitions for new ones, and the best are those that sound almost natural when spoken aloud. A sentence that is perfectly reversible but makes no sense is easy enough to build; one that also raises a smile takes real patience and many discarded attempts.",
+                     "On a long journey, challenge one another to spot palindromes on number plates and signs. It costs nothing, suits several ages and trains the eye to see letters as shapes in a row, not merely as familiar words rushing past."
+                 ],
+        "pointers":  [
+                         "A palindrome reads the same in both directions.",
+                         "The Sator square was found at Pompeii.",
+                         "The idea appears in numbers, music and DNA."
+                     ],
+        "ask":  "Is there a palindrome hiding in your names or birthdays?"
+    },
+    {
+        "id":  "top-792",
+        "title":  "The veto: the power to say no",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "One person or one country can sometimes stop what many others want. When is that a safeguard, and when a trap?",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Veto is Latin for I forbid. It names the power to block a decision that would otherwise go ahead. The word takes us back to the Roman Republic, where officials called tribunes of the plebs could halt actions that they believed harmed ordinary citizens.",
+                     "A tribune did not need to propose a better plan. Standing in the way was enough. The power protected people with less influence, but it could also be used by one tribune, sometimes encouraged by powerful allies, to obstruct a reform favoured by many.",
+                     "Modern constitutions use versions of it. A president of the United States can reject a bill passed by Congress. Congress can still make it law if two thirds of both chambers vote to override. The threat of rejection often shapes bills before they arrive.",
+                     "Some monarchs keep a formal power that is practically never used. In Britain, a sovereign has not refused assent to a bill passed by Parliament since 1708. A power on paper and a power in practice can be very different things.",
+                     "The best known veto today belongs to the five permanent members of the United Nations Security Council: China, France, Russia, the United Kingdom and the United States. A negative vote by any one of them stops a substantive resolution, even if all the others agree.",
+                     "The founders in 1945 reasoned that the organisation could not work if it tried to act against a great power, and that those powers would not join otherwise. Critics reply that it can leave the council paralysed during terrible crises and reflects an old balance of power.",
+                     "Reforms have been proposed for decades, including asking members to refrain from using the veto in cases of mass atrocities. Changing the formal rule would require the agreement of the permanent members themselves, which shows how hard it is to remove such a power.",
+                     "The Polish-Lithuanian Commonwealth offers a cautionary tale. Under the liberum veto, a single deputy could end a session of parliament and cancel its decisions. It was meant to express equality among nobles, but it was increasingly exploited, sometimes by foreign interests.",
+                     "Unanimity rules elsewhere work in a similar way. Some decisions of the European Union require every member to agree. This protects smaller states on sensitive matters, and it also means that one government can delay everyone or bargain for something unrelated.",
+                     "Designers of rules face a trade-off. The easier it is to block, the harder it is to abuse majority power, but also the harder to change anything. Time limits, overrides and requirements to explain a refusal are ways of seeking a balance.",
+                     "Families and clubs have informal vetoes as well. Perhaps anyone may reject a film or a holiday idea. It can help to agree that whoever uses it must offer another suggestion, or that each person gets only a few each year.",
+                     "It is also worth noticing the quieter forms of blocking, such as never putting an item on the agenda or delaying until a deadline passes. These are not called vetoes, yet they can have the same effect and are often harder to see, to challenge or to hold anyone responsible for.",
+                     "The next time you hear that something was vetoed, ask who holds the power, whether it can be overridden and what it was designed to prevent. Saying no can protect, but a system also needs ways of eventually saying yes."
+                 ],
+        "pointers":  [
+                         "A veto lets one actor block a decision.",
+                         "Roman tribunes used an early form of it.",
+                         "The five permanent members of the UN Security Council hold vetoes."
+                     ],
+        "ask":  "In your household, who has a veto, and over what?"
     }
 ]

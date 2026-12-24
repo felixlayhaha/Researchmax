@@ -58100,5 +58100,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  64
+    },
+    {
+        "id":  "k65-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Roughly which modern Italian region was the heartland of the Etruscans?",
+        "options":  [
+                        "Tuscany",
+                        "Sicily",
+                        "Venice and its lagoon",
+                        "Piedmont"
+                    ],
+        "answer":  0,
+        "explanation":  "They also held nearby lands.",
+        "source":  "https://en.wikipedia.org/wiki/Etruscan_civilization",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "Near which city was a bronze model liver used for divination found?",
+        "options":  [
+                        "Piacenza",
+                        "Naples",
+                        "Bari",
+                        "Turin"
+                    ],
+        "answer":  0,
+        "explanation":  "It is marked with names of gods.",
+        "source":  "https://en.wikipedia.org/wiki/Liver_of_Piacenza",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-003",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What lies in the middle of an atoll?",
+        "options":  [
+                        "A lagoon",
+                        "A volcano in eruption",
+                        "A glacier",
+                        "A desert"
+                    ],
+        "answer":  0,
+        "explanation":  "A ring of reef surrounds it.",
+        "source":  "https://en.wikipedia.org/wiki/Atoll",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-004",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Who proposed that atolls form as volcanic islands subside?",
+        "options":  [
+                        "Charles Darwin",
+                        "James Cook",
+                        "Alfred Wegener",
+                        "Charles Lyell"
+                    ],
+        "answer":  0,
+        "explanation":  "He thought of it around the Beagle voyage.",
+        "source":  "https://en.wikipedia.org/wiki/Atoll",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What do we call a space rock that survives to reach the ground?",
+        "options":  [
+                        "A meteorite",
+                        "A meteor",
+                        "A comet",
+                        "A nebula"
+                    ],
+        "answer":  0,
+        "explanation":  "The streak of light is the meteor.",
+        "source":  "https://en.wikipedia.org/wiki/Meteorite",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-006",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What was NASA\u0027s DART mission designed to test?",
+        "options":  [
+                        "Deflecting an asteroid",
+                        "Landing on Europa",
+                        "Mining the Moon",
+                        "Cooling a satellite"
+                    ],
+        "answer":  0,
+        "explanation":  "It struck a small asteroid moon.",
+        "source":  "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What energy-carrying molecule do mitochondria help to make?",
+        "options":  [
+                        "ATP",
+                        "DNA",
+                        "Haemoglobin",
+                        "Cellulose"
+                    ],
+        "answer":  0,
+        "explanation":  "Cells spend it like cash.",
+        "source":  "https://en.wikipedia.org/wiki/Mitochondrion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-008",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "From which parent is human mitochondrial DNA almost entirely inherited?",
+        "options":  [
+                        "The mother",
+                        "The father",
+                        "Both equally",
+                        "Neither"
+                    ],
+        "answer":  0,
+        "explanation":  "It traces a maternal line.",
+        "source":  "https://en.wikipedia.org/wiki/Mitochondrial_DNA",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-009",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What inspired George de Mestral to create Velcro?",
+        "options":  [
+                        "Burdock burrs",
+                        "Spider silk",
+                        "Gecko feet",
+                        "Fish scales"
+                    ],
+        "answer":  0,
+        "explanation":  "They have tiny hooks.",
+        "source":  "https://en.wikipedia.org/wiki/Hook-and-loop_fastener",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-010",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What is learning design ideas from living things called?",
+        "options":  [
+                        "Biomimicry",
+                        "Alchemy",
+                        "Cartography",
+                        "Taxidermy"
+                    ],
+        "answer":  0,
+        "explanation":  "Nature suggests solutions.",
+        "source":  "https://en.wikipedia.org/wiki/Biomimetics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-011",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which instrument is most closely associated with tango?",
+        "options":  [
+                        "Bandoneon",
+                        "Banjo",
+                        "Sitar",
+                        "Bagpipe"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a type of concertina.",
+        "source":  "https://en.wikipedia.org/wiki/Bandone%C3%B3n",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-012",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What is a social evening of tango dancing called?",
+        "options":  [
+                        "A milonga",
+                        "A fiesta brava",
+                        "A ceilidh",
+                        "A hootenanny"
+                    ],
+        "answer":  0,
+        "explanation":  "It is also a musical style.",
+        "source":  "https://en.wikipedia.org/wiki/Milonga_(place)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-013",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "In which country did reggae originate?",
+        "options":  [
+                        "Jamaica",
+                        "Ghana",
+                        "Brazil",
+                        "Cuba"
+                    ],
+        "answer":  0,
+        "explanation":  "It emerged in the late 1960s.",
+        "source":  "https://en.wikipedia.org/wiki/Reggae",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-014",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which style came just before reggae in Jamaica?",
+        "options":  [
+                        "Rocksteady",
+                        "Bossa nova",
+                        "Salsa",
+                        "Zouk"
+                    ],
+        "answer":  0,
+        "explanation":  "It followed ska.",
+        "source":  "https://en.wikipedia.org/wiki/Rocksteady",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-015",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which two artists are chiefly credited with developing cubism?",
+        "options":  [
+                        "Picasso and Braque",
+                        "Monet and Renoir",
+                        "Dali and Magritte",
+                        "Klimt and Schiele"
+                    ],
+        "answer":  0,
+        "explanation":  "They worked closely in Paris.",
+        "source":  "https://en.wikipedia.org/wiki/Cubism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "The French phrase linked to the name brutalism refers to what?",
+        "options":  [
+                        "Raw concrete",
+                        "Rough stone",
+                        "Broken glass",
+                        "Rusted iron"
+                    ],
+        "answer":  0,
+        "explanation":  "Beton brut.",
+        "source":  "https://en.wikipedia.org/wiki/Brutalist_architecture",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which orange flower is strongly linked with the Day of the Dead?",
+        "options":  [
+                        "Marigold",
+                        "Tulip",
+                        "Lotus",
+                        "Daffodil"
+                    ],
+        "answer":  0,
+        "explanation":  "It is called cempasuchil.",
+        "source":  "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-018",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the offering table for departed relatives called?",
+        "options":  [
+                        "Ofrenda",
+                        "Pinata",
+                        "Retablo",
+                        "Zocalo"
+                    ],
+        "answer":  0,
+        "explanation":  "It holds photos and food.",
+        "source":  "https://en.wikipedia.org/wiki/Ofrenda",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "On which island were large rai stones used in exchanges?",
+        "options":  [
+                        "Yap",
+                        "Easter Island",
+                        "Bali",
+                        "Malta"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in the western Pacific.",
+        "source":  "https://en.wikipedia.org/wiki/Rai_stones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "Where was the stone for most rai quarried?",
+        "options":  [
+                        "Palau",
+                        "Hawaii",
+                        "New Zealand",
+                        "Japan"
+                    ],
+        "answer":  0,
+        "explanation":  "It was carried home by sea.",
+        "source":  "https://en.wikipedia.org/wiki/Rai_stones",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-021",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "Which of these words is a palindrome?",
+        "options":  [
+                        "Level",
+                        "Lever",
+                        "Ladder",
+                        "Letter"
+                    ],
+        "answer":  0,
+        "explanation":  "It reads the same both ways.",
+        "source":  "https://en.wikipedia.org/wiki/Palindrome",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-022",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "Where was an early Latin word square beginning with Sator found?",
+        "options":  [
+                        "Pompeii",
+                        "Athens",
+                        "Carthage",
+                        "Luxor"
+                    ],
+        "answer":  0,
+        "explanation":  "The town was buried in AD 79.",
+        "source":  "https://en.wikipedia.org/wiki/Sator_Square",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-023",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "What does the Latin word veto mean?",
+        "options":  [
+                        "I forbid",
+                        "I agree",
+                        "I vote",
+                        "I delay"
+                    ],
+        "answer":  0,
+        "explanation":  "Roman tribunes used the power.",
+        "source":  "https://en.wikipedia.org/wiki/Veto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "k65-024",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "How many permanent members of the UN Security Council hold a veto?",
+        "options":  [
+                        "Five",
+                        "Three",
+                        "Seven",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "China, France, Russia, UK and US.",
+        "source":  "https://en.wikipedia.org/wiki/United_Nations_Security_Council_veto_power",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What kind of animal is Winn-Dixie?",
+        "options":  [
+                        "A dog",
+                        "A cat",
+                        "A pig",
+                        "A parrot"
+                    ],
+        "answer":  0,
+        "explanation":  "Opal finds him in a supermarket.",
+        "source":  "https://en.wikipedia.org/wiki/Because_of_Winn-Dixie_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Because of Winn-Dixie?",
+        "options":  [
+                        "Kate DiCamillo",
+                        "Beverly Cleary",
+                        "Judy Blume",
+                        "Sharon Creech"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2000.",
+        "source":  "https://en.wikipedia.org/wiki/Because_of_Winn-Dixie_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What game does Pollyanna play?",
+        "options":  [
+                        "The glad game",
+                        "The silent game",
+                        "The guessing game",
+                        "The queen game"
+                    ],
+        "answer":  0,
+        "explanation":  "She finds something to be glad about.",
+        "source":  "https://en.wikipedia.org/wiki/Pollyanna",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote White Fang?",
+        "options":  [
+                        "Jack London",
+                        "Mark Twain",
+                        "Joseph Conrad",
+                        "Ernest Hemingway"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote The Call of the Wild.",
+        "source":  "https://en.wikipedia.org/wiki/White_Fang",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Candide?",
+        "options":  [
+                        "Voltaire",
+                        "Rousseau",
+                        "Diderot",
+                        "Montaigne"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1759.",
+        "source":  "https://en.wikipedia.org/wiki/Candide",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "What is the name of the tutor in Candide who insists all is for the best?",
+        "options":  [
+                        "Pangloss",
+                        "Martin",
+                        "Cacambo",
+                        "Jacques"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a satire on optimism.",
+        "source":  "https://en.wikipedia.org/wiki/Candide",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-007",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Convenience Store Woman?",
+        "options":  [
+                        "Sayaka Murata",
+                        "Banana Yoshimoto",
+                        "Yoko Ogawa",
+                        "Hiromi Kawakami"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in Japan in 2016.",
+        "source":  "https://en.wikipedia.org/wiki/Convenience_Store_Woman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Whose family does the novel Hamnet imagine?",
+        "options":  [
+                        "Shakespeare\u0027s",
+                        "Dickens\u0027s",
+                        "Chaucer\u0027s",
+                        "Milton\u0027s"
+                    ],
+        "answer":  0,
+        "explanation":  "The son died in 1596.",
+        "source":  "https://en.wikipedia.org/wiki/Hamnet_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Hamnet?",
+        "options":  [
+                        "Maggie O\u0027Farrell",
+                        "Hilary Mantel",
+                        "Sarah Waters",
+                        "Ali Smith"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2020.",
+        "source":  "https://en.wikipedia.org/wiki/Hamnet_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-010",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In City Lights, what does the young woman sell?",
+        "options":  [
+                        "Flowers",
+                        "Newspapers",
+                        "Matches",
+                        "Bread"
+                    ],
+        "answer":  0,
+        "explanation":  "She is blind.",
+        "source":  "https://en.wikipedia.org/wiki/City_Lights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed Porco Rosso?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Isao Takahata",
+                        "Satoshi Kon",
+                        "Mamoru Hosoda"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1992.",
+        "source":  "https://en.wikipedia.org/wiki/Porco_Rosso",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What animal does Porco Rosso look like?",
+        "options":  [
+                        "A pig",
+                        "A bear",
+                        "A fox",
+                        "A dog"
+                    ],
+        "answer":  0,
+        "explanation":  "The title means crimson pig.",
+        "source":  "https://en.wikipedia.org/wiki/Porco_Rosso",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-013",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed The Nutcracker?",
+        "options":  [
+                        "Tchaikovsky",
+                        "Prokofiev",
+                        "Stravinsky",
+                        "Delibes"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1892.",
+        "source":  "https://en.wikipedia.org/wiki/The_Nutcracker",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-014",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which instrument gives the Sugar Plum Fairy\u0027s dance its bell-like sound?",
+        "options":  [
+                        "Celesta",
+                        "Harpsichord",
+                        "Xylophone",
+                        "Harp"
+                    ],
+        "answer":  0,
+        "explanation":  "It looks like a small piano.",
+        "source":  "https://en.wikipedia.org/wiki/Celesta",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-015",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed Pictures at an Exhibition?",
+        "options":  [
+                        "Mussorgsky",
+                        "Rimsky-Korsakov",
+                        "Borodin",
+                        "Glinka"
+                    ],
+        "answer":  0,
+        "explanation":  "It honours an artist friend.",
+        "source":  "https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-016",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who made a famous orchestral arrangement of Pictures at an Exhibition in 1922?",
+        "options":  [
+                        "Maurice Ravel",
+                        "Claude Debussy",
+                        "Gustav Holst",
+                        "Erik Satie"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often performed.",
+        "source":  "https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-017",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What filming style does Modern Family imitate?",
+        "options":  [
+                        "A documentary",
+                        "A silent film",
+                        "A game show",
+                        "A news bulletin"
+                    ],
+        "answer":  0,
+        "explanation":  "Characters speak to camera.",
+        "source":  "https://en.wikipedia.org/wiki/Modern_Family",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  3,
+        "question":  "How many seasons did Modern Family run?",
+        "options":  [
+                        "Eleven",
+                        "Five",
+                        "Eight",
+                        "Fourteen"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in 2009.",
+        "source":  "https://en.wikipedia.org/wiki/Modern_Family",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-019",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do players use to build windows in Sagrada?",
+        "options":  [
+                        "Coloured dice",
+                        "Playing cards",
+                        "Marbles",
+                        "Dominoes"
+                    ],
+        "answer":  0,
+        "explanation":  "Each die is a pane.",
+        "source":  "https://en.wikipedia.org/wiki/Sagrada_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "Which animal eats the bamboo in Takenoko?",
+        "options":  [
+                        "A panda",
+                        "A rabbit",
+                        "A goat",
+                        "A deer"
+                    ],
+        "answer":  0,
+        "explanation":  "A gardener grows it.",
+        "source":  "https://en.wikipedia.org/wiki/Takenoko_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed Takenoko?",
+        "options":  [
+                        "Antoine Bauza",
+                        "Bruno Cathala",
+                        "Reiner Knizia",
+                        "Klaus Teuber"
+                    ],
+        "answer":  0,
+        "explanation":  "He also designed Hanabi.",
+        "source":  "https://en.wikipedia.org/wiki/Takenoko_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which US state is Because of Winn-Dixie set?",
+        "options":  [
+                        "Florida",
+                        "Texas",
+                        "Maine",
+                        "Montana"
+                    ],
+        "answer":  0,
+        "explanation":  "Opal is new in town.",
+        "source":  "https://en.wikipedia.org/wiki/Because_of_Winn-Dixie_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-023",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Where does Keiko work in Convenience Store Woman?",
+        "options":  [
+                        "A convenience store",
+                        "A library",
+                        "A bank",
+                        "A bakery"
+                    ],
+        "answer":  0,
+        "explanation":  "She has been there eighteen years.",
+        "source":  "https://en.wikipedia.org/wiki/Convenience_Store_Woman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
+    {
+        "id":  "e65-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays the tramp in City Lights?",
+        "options":  [
+                        "Charlie Chaplin",
+                        "Buster Keaton",
+                        "Stan Laurel",
+                        "Harold Lloyd"
+                    ],
+        "answer":  0,
+        "explanation":  "He also directed it.",
+        "source":  "https://en.wikipedia.org/wiki/City_Lights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
     }
 ]

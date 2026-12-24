@@ -11745,5 +11745,200 @@
         "start":  "Try moving, stacking and zooming everything.",
         "together":  "Swap control whenever one of you has a theory.",
         "ask":  "When did two unrelated things suddenly connect for you?"
+    },
+    {
+        "id":  "ent-pick-780",
+        "theme":  "e3",
+        "title":  "Because of Winn-Dixie",
+        "hook":  "A girl adopts a scruffy dog in a supermarket and, through him, meets half the town.",
+        "medium":  "Novel · US · 2000",
+        "body":  [
+                     "Kate DiCamillo\u0027s ten-year-old Opal is new to a small Florida town and misses the mother who left.",
+                     "Winn-Dixie\u0027s friendly nature leads her to a librarian, a pet shop guitarist and a woman rumoured to be a witch.",
+                     "It is short, warm and honest about loneliness, with plenty of gentle humour."
+                 ],
+        "start":  "A good read-aloud over a week or two.",
+        "together":  "Each tell ten things about someone you miss or love, as Opal does.",
+        "ask":  "Who helped you feel at home somewhere new?"
+    },
+    {
+        "id":  "ent-pick-781",
+        "theme":  "e9",
+        "title":  "Pollyanna",
+        "hook":  "An orphaned girl plays a game of finding something to be glad about, and a whole town is affected.",
+        "medium":  "Novel · US · 1913",
+        "body":  [
+                     "Eleanor H. Porter sends Pollyanna to live with a stern aunt who has little patience for cheerfulness.",
+                     "Her glad game softens neighbours one by one, until a serious accident tests whether she can play it herself.",
+                     "The name is now used for blind optimism, but the book is more thoughtful than that about hardship."
+                 ],
+        "start":  "Enjoy it as a period story and talk about what has changed.",
+        "together":  "Try the glad game once at dinner, without forcing it.",
+        "ask":  "When does looking on the bright side help, and when does it not?"
+    },
+    {
+        "id":  "ent-pick-782",
+        "theme":  "e16",
+        "title":  "White Fang",
+        "hook":  "A wild wolf-dog learns cruelty from some people and trust from another.",
+        "medium":  "Novel · US · 1906",
+        "body":  [
+                     "Jack London tells the story largely through the animal\u0027s experience in the frozen Yukon and beyond.",
+                     "It is a companion in reverse to The Call of the Wild, moving from wilderness toward a home.",
+                     "There are harsh scenes of violence, but the arc bends toward patience and affection."
+                 ],
+        "start":  "Best for teenagers and adults; some passages are brutal.",
+        "together":  "Discuss what made the difference in White Fang\u0027s behaviour.",
+        "ask":  "How is trust earned after it has been broken?"
+    },
+    {
+        "id":  "ent-pick-783",
+        "theme":  "e12",
+        "title":  "Candide",
+        "hook":  "A young optimist is taught that all is for the best, then meets one disaster after another.",
+        "medium":  "Satire · France · 1759",
+        "body":  [
+                     "Voltaire sends Candide across continents through war, earthquake and swindles at breakneck speed.",
+                     "His tutor Pangloss keeps explaining why everything is perfectly arranged, however absurd that becomes.",
+                     "It is brief, very funny and dark, ending with a famous suggestion about cultivating our garden."
+                 ],
+        "start":  "Read a modern translation and take the chapters quickly.",
+        "together":  "Argue about what the final line about the garden means.",
+        "ask":  "What small patch is yours to look after?"
+    },
+    {
+        "id":  "ent-pick-784",
+        "theme":  "e2",
+        "title":  "Convenience Store Woman",
+        "hook":  "A woman feels at home only in the bright routines of the shop where she has worked for eighteen years.",
+        "medium":  "Novel · Japan · 2016",
+        "body":  [
+                     "Sayaka Murata\u0027s Keiko has learned how to seem normal by copying colleagues and following the store manual.",
+                     "Family and friends press her to marry or find a proper career, with strange results.",
+                     "Short, funny and unsettling, it asks who decides what a good life looks like. Ginny Tapley Takemori translated it into English."
+                 ],
+        "start":  "It can be read in an evening or two.",
+        "together":  "List the unwritten rules you each follow without thinking.",
+        "ask":  "Which expectation would you happily drop?"
+    },
+    {
+        "id":  "ent-pick-785",
+        "theme":  "e15",
+        "title":  "Hamnet",
+        "hook":  "A family in Stratford loses a young son whose name is all but shared with a famous play.",
+        "medium":  "Novel · UK · 2020",
+        "body":  [
+                     "Maggie O\u0027Farrell imagines the life of Agnes, Shakespeare\u0027s wife, a healer with keen intuition.",
+                     "The story moves between their courtship and the summer of 1596, when illness strikes. The playwright is never named.",
+                     "It is beautifully written and very moving, centred on grief and on what art can do with it."
+                 ],
+        "start":  "Choose a time when you can manage a sad story.",
+        "together":  "Talk about how each of you expresses grief.",
+        "ask":  "What do you keep of someone who is gone?"
+    },
+    {
+        "id":  "ent-pick-786",
+        "theme":  "e6",
+        "title":  "City Lights",
+        "hook":  "A penniless tramp falls for a blind flower seller who believes he is a rich man.",
+        "medium":  "Film · US · 1931",
+        "body":  [
+                     "Charlie Chaplin made this largely silent comedy after talking pictures had arrived.",
+                     "A boxing match and a millionaire who is friendly only when drunk provide superb slapstick.",
+                     "Its final moments are among the most loved in cinema, simple and deeply affecting."
+                 ],
+        "start":  "Watch without distractions so the last scene can land.",
+        "together":  "Act out a greeting using no words at all.",
+        "ask":  "Have you ever been seen for who you really are?"
+    },
+    {
+        "id":  "ent-pick-787",
+        "theme":  "e4",
+        "title":  "Porco Rosso",
+        "hook":  "A flying ace with the face of a pig battles air pirates over the Adriatic.",
+        "medium":  "Animated film · Japan · 1992",
+        "body":  [
+                     "Hayao Miyazaki sets his adventure between the world wars among red seaplanes and blue water.",
+                     "Porco is grumpy and brave; young Fio, an aircraft designer, is more than a match for him.",
+                     "It mixes comedy and romance with a touch of melancholy, and the flying scenes are glorious."
+                 ],
+        "start":  "Good for older children and adults.",
+        "together":  "Design a small aircraft and paint it your own colour.",
+        "ask":  "Why do you think he looks like a pig?"
+    },
+    {
+        "id":  "ent-pick-788",
+        "theme":  "e7",
+        "title":  "The Nutcracker",
+        "hook":  "A girl\u0027s Christmas present comes to life and leads her to a land of sweets.",
+        "medium":  "Ballet · Russia · 1892",
+        "body":  [
+                     "Tchaikovsky\u0027s music accompanies a battle with mice, a snowy forest and a parade of dances.",
+                     "The Sugar Plum Fairy uses the celesta, an instrument with a delicate bell-like sound.",
+                     "Many companies perform it each winter, and the suite is a friendly way into orchestral music."
+                 ],
+        "start":  "Listen to the suite first; it is short.",
+        "together":  "Invent a dance for your favourite sweet.",
+        "ask":  "Which toy of yours deserved to come to life?"
+    },
+    {
+        "id":  "ent-pick-789",
+        "theme":  "e18",
+        "title":  "Pictures at an Exhibition",
+        "hook":  "Walk through an art gallery with your ears, from a chattering marketplace to a great gate.",
+        "medium":  "Piano suite · Russia · 1874",
+        "body":  [
+                     "Modest Mussorgsky wrote it in memory of his friend, the artist and architect Viktor Hartmann.",
+                     "A recurring Promenade theme represents the visitor strolling between pictures.",
+                     "Maurice Ravel\u0027s orchestral arrangement of 1922 is especially popular and full of colour."
+                 ],
+        "start":  "Listen to the Promenade first, then spot it as it returns.",
+        "together":  "Draw what you imagine for one movement before reading its title.",
+        "ask":  "Which picture from your home would you set to music?"
+    },
+    {
+        "id":  "ent-pick-790",
+        "theme":  "e19",
+        "title":  "Modern Family",
+        "hook":  "Three connected households bumble through parenting, marriage and in-laws in front of a documentary camera.",
+        "medium":  "TV comedy · US · 2009",
+        "body":  [
+                     "Jay, his children Claire and Mitchell and their partners and kids form a loud extended family.",
+                     "Short interviews to camera let each person explain, often unconvincingly, what just happened.",
+                     "It is quick and affectionate, running for eleven seasons."
+                 ],
+        "start":  "The pilot sets things up neatly.",
+        "together":  "Record a mock interview about a recent family mishap.",
+        "ask":  "Which relative would get the most screen time?"
+    },
+    {
+        "id":  "ent-pick-791",
+        "theme":  "e13",
+        "title":  "Sagrada",
+        "hook":  "Build a stained glass window from coloured dice without letting like touch like.",
+        "medium":  "Board game · US · 2017",
+        "body":  [
+                     "Players draft dice and place them on their window, obeying colour and number patterns.",
+                     "Neighbouring squares may not share a colour or value, so each choice narrows the next.",
+                     "It is a calm, pretty puzzle for one to four, lasting about forty minutes."
+                 ],
+        "start":  "Begin with an easier window pattern.",
+        "together":  "Give your finished window a title and a story.",
+        "ask":  "Do you plan ahead or adapt as you go?"
+    },
+    {
+        "id":  "ent-pick-792",
+        "theme":  "e14",
+        "title":  "Takenoko",
+        "hook":  "Grow a bamboo garden for the emperor while a hungry panda eats it.",
+        "medium":  "Board game · France · 2011",
+        "body":  [
+                     "Antoine Bauza\u0027s game has players lay garden plots, irrigate them and grow bamboo in three colours.",
+                     "You score secret goals involving the gardener\u0027s work, the panda\u0027s meals or the shape of the land.",
+                     "The wooden pieces are delightful and the rules suit families."
+                 ],
+        "start":  "Explain the three kinds of goal before starting.",
+        "together":  "Name the panda and narrate its adventures.",
+        "ask":  "Are you more gardener or panda this week?"
     }
 ]
