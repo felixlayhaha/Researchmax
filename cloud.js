@@ -79,6 +79,7 @@
 
   window.TogetherCloud = {
     configured,
+    client: load,
     errKey,
     myGroups: () => rpc('my_groups'),
     createGroup: (name, nick) => rpc('create_group', { p_name: name, p_nick: nick }),

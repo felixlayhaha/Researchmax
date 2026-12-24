@@ -92,7 +92,8 @@
   <div class="wall">
     <button id="pick" data-i18n="wall.change">🖼️ Change wallpaper</button>
     <button id="reset" data-i18n="wall.reset">Reset</button>
-    <a href="groups.html" data-i18n="wall.groups">👥 Groups</a>
+    <a href="groups.html#acct" data-hol="👤 Account">👤 Account</a>
+      <a href="groups.html" data-i18n="wall.groups">👥 Groups</a>
     <input type="file" id="file" accept="image/*" hidden>
   </div>
   <div id="msg"></div>
@@ -105,6 +106,7 @@
 <script src="holidays.js"></script>
 <script src="config.js"></script>
 <script src="cloud.js"></script>
+<script src="account.js"></script>
 <script src="reads.js"></script>
 <script>
 const T = window.Together, I = window.TogetherI18n, $ = id => document.getElementById(id);

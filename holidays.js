@@ -133,6 +133,7 @@
     "Loading…": ["Caricamento…","加载中…","Cargando…","Memuatkan…","Chargement…"],
     "Could not load the festive journey. Try again later.": ["Impossibile caricare il percorso. Riprova più tardi.","无法加载节日内容，请稍后再试。","No se pudo cargar el recorrido. Inténtalo más tarde.","Tidak dapat memuatkan perjalanan perayaan. Cuba lagi nanti.","Impossible de charger le parcours. Réessayez plus tard."],
     "{name} sent you a greeting": ["{name} ti ha mandato un augurio","{name} 给你发了祝福","{name} te ha enviado una felicitación","{name} menghantar ucapan kepada anda","{name} vous a envoyé des vœux"],
+    "👤 Account": ["👤 Account","👤 账号","👤 Cuenta","👤 Akaun","👤 Compte"],
     "Open chat": ["Apri la chat","打开聊天","Abrir el chat","Buka sembang","Ouvrir la discussion"],
     "{name} is today": ["{name}: è oggi","{name}就是今天","{name} es hoy","{name} hari ini","{name}, c’est aujourd’hui"]
   };

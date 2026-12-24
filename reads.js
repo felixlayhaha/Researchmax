@@ -18,9 +18,13 @@
   const done = (kind, day) => { const a = all(); return !!(a[kind] && a[kind][day]); };
   function mark(kind, day, v) {
     const a = all(); a[kind] = a[kind] || {};
-    if (v) a[kind][day] = Date.now(); else delete a[kind][day];
+    if (v) a[kind][day] = Date.now(); else { delete a[kind][day]; untick(kind, day); }
     save(a);
     if (v) sync();
+  }
+  // remembered so that un-ticking also reaches your other devices
+  function untick(kind, day) {
+    try { const u = JSON.parse(localStorage.getItem('together.unread') || '{}') || {}; (u[kind] = u[kind] || {})[day] = Date.now(); localStorage.setItem('together.unread', JSON.stringify(u)); } catch (e) {}
   }
   function missed(kind) {
     const out = [], t = today();
