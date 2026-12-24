@@ -11940,5 +11940,200 @@
         "start":  "Explain the three kinds of goal before starting.",
         "together":  "Name the panda and narrate its adventures.",
         "ask":  "Are you more gardener or panda this week?"
+    },
+    {
+        "id":  "ent-pick-793",
+        "theme":  "e1",
+        "title":  "Mrs. Frisby and the Rats of NIMH",
+        "hook":  "A widowed field mouse seeks help to save her sick son before the plough arrives.",
+        "medium":  "Novel · US · 1971",
+        "body":  [
+                     "Robert C. O\u0027Brien\u0027s heroine must move her home, but her youngest is too ill to travel.",
+                     "Her search leads to a community of unusually clever rats with a secret history in a laboratory.",
+                     "It is an exciting adventure that also asks what makes a good society. It won the Newbery Medal."
+                 ],
+        "start":  "Read aloud a chapter or two each night.",
+        "together":  "Plan how your household would move house in an emergency, mouse style.",
+        "ask":  "What quiet courage have you seen in someone?"
+    },
+    {
+        "id":  "ent-pick-794",
+        "theme":  "e9",
+        "title":  "The Diary of a Young Girl",
+        "hook":  "A teenager in hiding writes with candour about fear, family and hopes for the future.",
+        "medium":  "Diary · Netherlands · 1947",
+        "body":  [
+                     "Anne Frank kept her diary while concealed with her family and others in Amsterdam from 1942 to 1944.",
+                     "Alongside the danger are quarrels, a first romance and a sharp, funny wish to be a writer.",
+                     "She died in the camp at Bergen-Belsen. Her father Otto survived and saw the diary published."
+                 ],
+        "start":  "Read in short stretches and learn a little about the period.",
+        "together":  "Talk about what you would want to record about your own days.",
+        "ask":  "What do you only tell a notebook?"
+    },
+    {
+        "id":  "ent-pick-795",
+        "theme":  "e16",
+        "title":  "Stoner",
+        "hook":  "An unremarkable life in a university English department becomes quietly extraordinary.",
+        "medium":  "Novel · US · 1965",
+        "body":  [
+                     "John Williams follows William Stoner from a poor farm to decades of teaching.",
+                     "An unhappy marriage, office feuds and a brief love are told with great restraint.",
+                     "Little noticed at first, it found a wide audience much later for its honesty about work and dignity."
+                 ],
+        "start":  "Give it a quiet weekend.",
+        "together":  "Name a teacher or subject that changed your direction.",
+        "ask":  "What would make an ordinary life feel well spent?"
+    },
+    {
+        "id":  "ent-pick-796",
+        "theme":  "e8",
+        "title":  "Cold Comfort Farm",
+        "hook":  "A brisk young woman descends on her gloomy rural relatives and sets about tidying their lives.",
+        "medium":  "Comic novel · UK · 1932",
+        "body":  [
+                     "Stella Gibbons sends Flora Poste to the Starkadders, who brood magnificently and remember something nasty in the woodshed.",
+                     "Flora meets every melodrama with common sense and a plan.",
+                     "It parodies heavy rural novels, but no prior reading is needed to enjoy the wit."
+                 ],
+        "start":  "Read a few chapters aloud in your best gloomy voices.",
+        "together":  "Decide which problem at home Flora would solve first.",
+        "ask":  "Who in your life cuts through the drama?"
+    },
+    {
+        "id":  "ent-pick-797",
+        "theme":  "e15",
+        "title":  "Three Men in a Boat",
+        "hook":  "Three friends and a dog row up the Thames and manage everything badly.",
+        "medium":  "Comic novel · UK · 1889",
+        "body":  [
+                     "Jerome K. Jerome\u0027s narrator wanders from packing disasters to historical musings and tall tales.",
+                     "The tin of pineapple with no opener is a classic of frustration.",
+                     "It reads as fresh and silly more than a century later."
+                 ],
+        "start":  "Open at the packing chapter for a taste.",
+        "together":  "Tell your own worst holiday mishap.",
+        "ask":  "Which friends would you trust in a small boat?"
+    },
+    {
+        "id":  "ent-pick-798",
+        "theme":  "e3",
+        "title":  "I Capture the Castle",
+        "hook":  "A seventeen-year-old records her eccentric, penniless family in a crumbling English castle.",
+        "medium":  "Novel · UK · 1948",
+        "body":  [
+                     "Dodie Smith\u0027s Cassandra writes in notebooks about her blocked novelist father and restless sister.",
+                     "The arrival of two American brothers upends everything.",
+                     "Her voice is funny, observant and vulnerable as she grows up over a few months."
+                 ],
+        "start":  "A lovely choice for readers from the teens upward.",
+        "together":  "Describe the room you are in as Cassandra might.",
+        "ask":  "When did you first feel grown up?"
+    },
+    {
+        "id":  "ent-pick-799",
+        "theme":  "e6",
+        "title":  "Paterson",
+        "hook":  "A bus driver writes poems in the gaps of a very regular week.",
+        "medium":  "Film · US · 2016",
+        "body":  [
+                     "Jim Jarmusch follows Paterson, who lives in the New Jersey city of the same name, through seven days.",
+                     "He drives, listens to passengers, walks the dog and visits a bar, while his partner Laura bursts with projects.",
+                     "Calm and gently funny, it finds beauty in routine."
+                 ],
+        "start":  "Settle in for a slow pace; that is the point.",
+        "together":  "Each write four lines about something on the table.",
+        "ask":  "What small thing do you notice that others miss?"
+    },
+    {
+        "id":  "ent-pick-800",
+        "theme":  "e4",
+        "title":  "Shaun the Sheep Movie",
+        "hook":  "A clever sheep\u0027s day off goes wrong and sends the whole flock to the big city.",
+        "medium":  "Animated film · UK · 2015",
+        "body":  [
+                     "Aardman\u0027s stop motion adventure has no spoken dialogue, only grunts, bleats and superb timing.",
+                     "The farmer loses his memory, and Shaun must bring him home while dodging an animal catcher.",
+                     "It is very funny for small children and adults alike."
+                 ],
+        "start":  "Easy for any age.",
+        "together":  "Make a clay character and give it one funny walk.",
+        "ask":  "What would you do with a day off from routine?"
+    },
+    {
+        "id":  "ent-pick-801",
+        "theme":  "e19",
+        "title":  "Call the Midwife",
+        "hook":  "Young midwives cycle through London\u0027s East End in the 1950s delivering babies and much care.",
+        "medium":  "TV drama · UK · 2012",
+        "body":  [
+                     "Inspired by Jennifer Worth\u0027s memoirs, the series follows nurses working alongside an order of nuns.",
+                     "Each episode brings births, hardship and community, with social changes unfolding over the years.",
+                     "It is warm but frank, with some medically intense and sad moments."
+                 ],
+        "start":  "Watch the first episode and see how you find the childbirth scenes.",
+        "together":  "Ask an older relative about the day someone in the family was born.",
+        "ask":  "Who cared for you that you never properly thanked?"
+    },
+    {
+        "id":  "ent-pick-802",
+        "theme":  "e13",
+        "title":  "Jaipur",
+        "hook":  "Two traders compete in a market for jewels, spices, leather and camels.",
+        "medium":  "Card game · France · 2009",
+        "body":  [
+                     "Sebastien Pauchon\u0027s two-player game offers a simple choice each turn: take cards or sell them.",
+                     "Selling early wins better tokens, while waiting to sell many earns a bonus.",
+                     "Rounds are quick and tense, ideal for a couple at the kitchen table."
+                 ],
+        "start":  "Play one practice round with cards face up.",
+        "together":  "Haggle aloud in your best market voice.",
+        "ask":  "Do you sell early or hold out?"
+    },
+    {
+        "id":  "ent-pick-803",
+        "theme":  "e7",
+        "title":  "Rhapsody in Blue",
+        "hook":  "A clarinet slides upward and jazz walks into the concert hall.",
+        "medium":  "Orchestral work · US · 1924",
+        "body":  [
+                     "George Gershwin wrote it quickly for bandleader Paul Whiteman, with himself at the piano.",
+                     "Bluesy tunes, lively rhythms and a broad romantic theme follow one another.",
+                     "It lasts about a quarter of an hour and evokes a busy city."
+                 ],
+        "start":  "Listen for the famous opening slide and the big slow melody.",
+        "together":  "Say which city scene each section suggests.",
+        "ask":  "What does your own town sound like?"
+    },
+    {
+        "id":  "ent-pick-804",
+        "theme":  "e12",
+        "title":  "Clair de Lune",
+        "hook":  "Soft piano chords seem to shimmer like moonlight on water.",
+        "medium":  "Piano piece · France · 1905",
+        "body":  [
+                     "It is the third movement of Claude Debussy\u0027s Suite bergamasque, sharing its name with a poem by Paul Verlaine.",
+                     "The rhythm floats, and the music swells gently before fading.",
+                     "It is short, familiar from many films and rewards close listening."
+                 ],
+        "start":  "Play it with the lights low.",
+        "together":  "Sit quietly for five minutes and then compare pictures that came to mind.",
+        "ask":  "What helps you slow down?"
+    },
+    {
+        "id":  "ent-pick-805",
+        "theme":  "e18",
+        "title":  "Pachelbel\u0027s Canon",
+        "hook":  "One short bass pattern repeats while three violins chase each other with the same melody.",
+        "medium":  "Chamber music · Germany · Baroque",
+        "body":  [
+                     "Johann Pachelbel wrote it around the turn of the eighteenth century, though the exact date is unknown.",
+                     "Each violin enters later with what the previous one played, building layers.",
+                     "It became hugely popular in the late twentieth century, especially at weddings."
+                 ],
+        "start":  "First follow only the bass, then one violin.",
+        "together":  "Sing a round such as Frere Jacques to feel how a canon works.",
+        "ask":  "Which tune would you walk down an aisle to?"
     }
 ]

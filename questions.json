@@ -59012,5 +59012,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  65
+    },
+    {
+        "id":  "k66-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Of which empire was Nabonidus the last native king?",
+        "options":  [
+                        "Babylonian",
+                        "Assyrian",
+                        "Hittite",
+                        "Egyptian"
+                    ],
+        "answer":  0,
+        "explanation":  "Cyrus conquered it in 539 BC.",
+        "source":  "https://en.wikipedia.org/wiki/Nabonidus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "At which Arabian oasis did Nabonidus live for about ten years?",
+        "options":  [
+                        "Tayma",
+                        "Siwa",
+                        "Petra",
+                        "Palmyra"
+                    ],
+        "answer":  0,
+        "explanation":  "His son managed Babylon.",
+        "source":  "https://en.wikipedia.org/wiki/Nabonidus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Assyrian king assembled the great tablet library at Nineveh?",
+        "options":  [
+                        "Ashurbanipal",
+                        "Hammurabi",
+                        "Sargon of Akkad",
+                        "Nebuchadnezzar"
+                    ],
+        "answer":  0,
+        "explanation":  "He boasted that he could read.",
+        "source":  "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-004",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which famous epic is partly known from copies found at Nineveh?",
+        "options":  [
+                        "Gilgamesh",
+                        "The Iliad",
+                        "Beowulf",
+                        "The Mahabharata"
+                    ],
+        "answer":  0,
+        "explanation":  "It includes a flood story.",
+        "source":  "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-005",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "At which battle did the Parthians defeat the Roman general Crassus?",
+        "options":  [
+                        "Carrhae",
+                        "Cannae",
+                        "Actium",
+                        "Zama"
+                    ],
+        "answer":  0,
+        "explanation":  "It was fought in 53 BC.",
+        "source":  "https://en.wikipedia.org/wiki/Battle_of_Carrhae",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What mainly carved the valleys that became fjords?",
+        "options":  [
+                        "Glaciers",
+                        "Volcanoes",
+                        "Wind",
+                        "Earthworms"
+                    ],
+        "answer":  0,
+        "explanation":  "The sea later flooded them.",
+        "source":  "https://en.wikipedia.org/wiki/Fjord",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-007",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "From which country does the word geyser come?",
+        "options":  [
+                        "Iceland",
+                        "Italy",
+                        "Japan",
+                        "Peru"
+                    ],
+        "answer":  0,
+        "explanation":  "Geysir gave its name to others.",
+        "source":  "https://en.wikipedia.org/wiki/Geysir",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which national park is home to the geyser Old Faithful?",
+        "options":  [
+                        "Yellowstone",
+                        "Yosemite",
+                        "Banff",
+                        "Fiordland"
+                    ],
+        "answer":  0,
+        "explanation":  "It erupts often.",
+        "source":  "https://en.wikipedia.org/wiki/Old_Faithful",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-009",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Among seahorses, which parent carries the developing young?",
+        "options":  [
+                        "The male",
+                        "The female",
+                        "Both in turn",
+                        "Neither"
+                    ],
+        "answer":  0,
+        "explanation":  "He has a pouch.",
+        "source":  "https://en.wikipedia.org/wiki/Seahorse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-010",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What large mangrove forest spans India and Bangladesh?",
+        "options":  [
+                        "The Sundarbans",
+                        "The Pantanal",
+                        "The Everglades",
+                        "The Okavango"
+                    ],
+        "answer":  0,
+        "explanation":  "Tigers live there.",
+        "source":  "https://en.wikipedia.org/wiki/Sundarbans",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-011",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Researchers describe procrastination largely as a problem of managing what?",
+        "options":  [
+                        "Feelings",
+                        "Money",
+                        "Eyesight",
+                        "Memory for faces"
+                    ],
+        "answer":  0,
+        "explanation":  "Avoidance brings quick relief.",
+        "source":  "https://en.wikipedia.org/wiki/Procrastination",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-012",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "Who coined the word nostalgia in 1688?",
+        "options":  [
+                        "Johannes Hofer",
+                        "Sigmund Freud",
+                        "William James",
+                        "Robert Burton"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a medical student.",
+        "source":  "https://en.wikipedia.org/wiki/Nostalgia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-013",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  1,
+        "question":  "What do we call words that imitate sounds?",
+        "options":  [
+                        "Onomatopoeia",
+                        "Palindromes",
+                        "Acronyms",
+                        "Synonyms"
+                    ],
+        "answer":  0,
+        "explanation":  "Buzz is one.",
+        "source":  "https://en.wikipedia.org/wiki/Onomatopoeia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-014",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "In a well known experiment, which invented word is usually matched with a spiky shape?",
+        "options":  [
+                        "Kiki",
+                        "Bouba",
+                        "Momo",
+                        "Lulu"
+                    ],
+        "answer":  0,
+        "explanation":  "Bouba goes with the round one.",
+        "source":  "https://en.wikipedia.org/wiki/Bouba/kiki_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "How many degrees of longitude correspond to one hour of time?",
+        "options":  [
+                        "15",
+                        "10",
+                        "24",
+                        "30"
+                    ],
+        "answer":  0,
+        "explanation":  "360 divided by 24.",
+        "source":  "https://en.wikipedia.org/wiki/Time_zone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Which country skipped 30 December in 2011 by moving across the date line?",
+        "options":  [
+                        "Samoa",
+                        "Fiji",
+                        "Iceland",
+                        "Chile"
+                    ],
+        "answer":  0,
+        "explanation":  "It aligned with trading neighbours.",
+        "source":  "https://en.wikipedia.org/wiki/Time_in_Samoa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-017",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What is the Japanese puppet theatre with large dolls called?",
+        "options":  [
+                        "Bunraku",
+                        "Kabuki",
+                        "Noh",
+                        "Rakugo"
+                    ],
+        "answer":  0,
+        "explanation":  "Three people handle each main figure.",
+        "source":  "https://en.wikipedia.org/wiki/Bunraku",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-018",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which country is wayang kulit shadow puppetry a celebrated tradition?",
+        "options":  [
+                        "Indonesia",
+                        "Turkey",
+                        "Greece",
+                        "Mexico"
+                    ],
+        "answer":  0,
+        "explanation":  "The puppeteer is the dalang.",
+        "source":  "https://en.wikipedia.org/wiki/Wayang_kulit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-019",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which country did water puppetry develop?",
+        "options":  [
+                        "Vietnam",
+                        "Norway",
+                        "Egypt",
+                        "Cuba"
+                    ],
+        "answer":  0,
+        "explanation":  "It is linked with the rice-growing north.",
+        "source":  "https://en.wikipedia.org/wiki/Water_puppetry",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-020",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which idea did Simone Weil call a rare form of generosity?",
+        "options":  [
+                        "Attention",
+                        "Ambition",
+                        "Thrift",
+                        "Irony"
+                    ],
+        "answer":  0,
+        "explanation":  "It means waiting and truly seeing.",
+        "source":  "https://en.wikipedia.org/wiki/Simone_Weil",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-021",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  3,
+        "question":  "Which book by Simone Weil argues that obligations come before rights?",
+        "options":  [
+                        "The Need for Roots",
+                        "The Second Sex",
+                        "Being and Time",
+                        "The Human Condition"
+                    ],
+        "answer":  0,
+        "explanation":  "It was written in wartime.",
+        "source":  "https://en.wikipedia.org/wiki/The_Need_for_Roots",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-022",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What is the large vaulted hall open on one side, used in Parthian architecture, called?",
+        "options":  [
+                        "Iwan",
+                        "Atrium",
+                        "Nave",
+                        "Stoa"
+                    ],
+        "answer":  0,
+        "explanation":  "It lasted into later architecture.",
+        "source":  "https://en.wikipedia.org/wiki/Iwan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-023",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the shallow ridge near the mouth of many fjords called?",
+        "options":  [
+                        "A sill",
+                        "A delta",
+                        "A mesa",
+                        "A geode"
+                    ],
+        "answer":  0,
+        "explanation":  "It limits water exchange.",
+        "source":  "https://en.wikipedia.org/wiki/Fjord",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "k66-024",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "How do some mangroves get rid of excess salt?",
+        "options":  [
+                        "Through glands in their leaves",
+                        "By shedding their roots",
+                        "By flowering at night",
+                        "By changing into freshwater plants"
+                    ],
+        "answer":  0,
+        "explanation":  "Crystals can appear on leaves.",
+        "source":  "https://en.wikipedia.org/wiki/Mangrove",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What kind of animal is Mrs. Frisby?",
+        "options":  [
+                        "A mouse",
+                        "A rabbit",
+                        "A mole",
+                        "A squirrel"
+                    ],
+        "answer":  0,
+        "explanation":  "Clever rats help her.",
+        "source":  "https://en.wikipedia.org/wiki/Mrs._Frisby_and_the_Rats_of_NIMH",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "In which city was Anne Frank hiding when she wrote her diary?",
+        "options":  [
+                        "Amsterdam",
+                        "Berlin",
+                        "Paris",
+                        "Vienna"
+                    ],
+        "answer":  0,
+        "explanation":  "She wrote from 1942 to 1944.",
+        "source":  "https://en.wikipedia.org/wiki/Anne_Frank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote the novel Stoner?",
+        "options":  [
+                        "John Williams",
+                        "John Steinbeck",
+                        "Richard Yates",
+                        "Saul Bellow"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1965.",
+        "source":  "https://en.wikipedia.org/wiki/Stoner_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Cold Comfort Farm?",
+        "options":  [
+                        "Stella Gibbons",
+                        "Nancy Mitford",
+                        "Barbara Pym",
+                        "E. M. Delafield"
+                    ],
+        "answer":  0,
+        "explanation":  "It parodies gloomy rural novels.",
+        "source":  "https://en.wikipedia.org/wiki/Cold_Comfort_Farm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "On which river do the Three Men in a Boat travel?",
+        "options":  [
+                        "The Thames",
+                        "The Seine",
+                        "The Severn",
+                        "The Danube"
+                    ],
+        "answer":  0,
+        "explanation":  "A dog goes too.",
+        "source":  "https://en.wikipedia.org/wiki/Three_Men_in_a_Boat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote I Capture the Castle?",
+        "options":  [
+                        "Dodie Smith",
+                        "Daphne du Maurier",
+                        "Rumer Godden",
+                        "Noel Streatfeild"
+                    ],
+        "answer":  0,
+        "explanation":  "She also wrote The Hundred and One Dalmatians.",
+        "source":  "https://en.wikipedia.org/wiki/I_Capture_the_Castle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-007",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What job does the poet Paterson have in the film Paterson?",
+        "options":  [
+                        "Bus driver",
+                        "Postman",
+                        "Baker",
+                        "Librarian"
+                    ],
+        "answer":  0,
+        "explanation":  "He writes between shifts.",
+        "source":  "https://en.wikipedia.org/wiki/Paterson_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "Who directed Paterson?",
+        "options":  [
+                        "Jim Jarmusch",
+                        "Wes Anderson",
+                        "Richard Linklater",
+                        "Spike Jonze"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2016.",
+        "source":  "https://en.wikipedia.org/wiki/Paterson_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-009",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which studio made Shaun the Sheep Movie?",
+        "options":  [
+                        "Aardman",
+                        "Pixar",
+                        "Ghibli",
+                        "Illumination"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses stop motion.",
+        "source":  "https://en.wikipedia.org/wiki/Shaun_the_Sheep_Movie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-010",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "In which part of London is Call the Midwife set?",
+        "options":  [
+                        "The East End",
+                        "Mayfair",
+                        "Hampstead",
+                        "Richmond"
+                    ],
+        "answer":  0,
+        "explanation":  "It begins in the 1950s.",
+        "source":  "https://en.wikipedia.org/wiki/Call_the_Midwife",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-011",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Whose memoirs inspired Call the Midwife?",
+        "options":  [
+                        "Jennifer Worth",
+                        "James Herriot",
+                        "Monica Dickens",
+                        "Vera Brittain"
+                    ],
+        "answer":  0,
+        "explanation":  "She was a nurse.",
+        "source":  "https://en.wikipedia.org/wiki/Jennifer_Worth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-012",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many players is the card game Jaipur designed for?",
+        "options":  [
+                        "Two",
+                        "Three",
+                        "Five",
+                        "Eight"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a duel of traders.",
+        "source":  "https://en.wikipedia.org/wiki/Jaipur_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-013",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed Rhapsody in Blue?",
+        "options":  [
+                        "George Gershwin",
+                        "Aaron Copland",
+                        "Duke Ellington",
+                        "Leonard Bernstein"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1924.",
+        "source":  "https://en.wikipedia.org/wiki/Rhapsody_in_Blue",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-014",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Which instrument opens Rhapsody in Blue with a rising slide?",
+        "options":  [
+                        "Clarinet",
+                        "Trumpet",
+                        "Violin",
+                        "Flute"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a famous glissando.",
+        "source":  "https://en.wikipedia.org/wiki/Rhapsody_in_Blue",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-015",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed Clair de Lune, part of the Suite bergamasque?",
+        "options":  [
+                        "Claude Debussy",
+                        "Erik Satie",
+                        "Gabriel Faure",
+                        "Frederic Chopin"
+                    ],
+        "answer":  0,
+        "explanation":  "The title means moonlight.",
+        "source":  "https://en.wikipedia.org/wiki/Suite_bergamasque",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-016",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "How many violins share the melody in Pachelbel\u0027s Canon?",
+        "options":  [
+                        "Three",
+                        "One",
+                        "Six",
+                        "Eight"
+                    ],
+        "answer":  0,
+        "explanation":  "They enter one after another.",
+        "source":  "https://en.wikipedia.org/wiki/Pachelbel%27s_Canon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Where did the clever rats in Mrs. Frisby\u0027s story gain their abilities?",
+        "options":  [
+                        "In a laboratory",
+                        "In a wizard\u0027s tower",
+                        "At a circus",
+                        "On a ship"
+                    ],
+        "answer":  0,
+        "explanation":  "NIMH refers to a research institute.",
+        "source":  "https://en.wikipedia.org/wiki/Mrs._Frisby_and_the_Rats_of_NIMH",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which member of the Frank family survived and saw the diary published?",
+        "options":  [
+                        "Otto",
+                        "Margot",
+                        "Edith",
+                        "Peter"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Anne\u0027s father.",
+        "source":  "https://en.wikipedia.org/wiki/Otto_Frank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the surname of the gloomy family in Cold Comfort Farm?",
+        "options":  [
+                        "Starkadder",
+                        "Bennet",
+                        "Durbeyfield",
+                        "Earnshaw"
+                    ],
+        "answer":  0,
+        "explanation":  "Flora sets them straight.",
+        "source":  "https://en.wikipedia.org/wiki/Cold_Comfort_Farm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the narrator of I Capture the Castle?",
+        "options":  [
+                        "Cassandra",
+                        "Rebecca",
+                        "Harriet",
+                        "Flora"
+                    ],
+        "answer":  0,
+        "explanation":  "She writes in notebooks.",
+        "source":  "https://en.wikipedia.org/wiki/I_Capture_the_Castle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-021",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "How much spoken dialogue does Shaun the Sheep Movie have?",
+        "options":  [
+                        "None",
+                        "A great deal",
+                        "Only songs",
+                        "A narrator throughout"
+                    ],
+        "answer":  0,
+        "explanation":  "It relies on sounds and timing.",
+        "source":  "https://en.wikipedia.org/wiki/Shaun_the_Sheep_Movie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which of these can be traded in the game Jaipur?",
+        "options":  [
+                        "Spices",
+                        "Spaceships",
+                        "Castles",
+                        "Dinosaurs"
+                    ],
+        "answer":  0,
+        "explanation":  "Also jewels and leather.",
+        "source":  "https://en.wikipedia.org/wiki/Jaipur_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What food causes trouble when the Three Men have no tin opener?",
+        "options":  [
+                        "Pineapple",
+                        "Beans",
+                        "Sardines",
+                        "Peaches"
+                    ],
+        "answer":  0,
+        "explanation":  "A classic comic struggle.",
+        "source":  "https://en.wikipedia.org/wiki/Three_Men_in_a_Boat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
+    {
+        "id":  "e66-024",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "What repeats underneath Pachelbel\u0027s Canon?",
+        "options":  [
+                        "A short bass pattern",
+                        "A drum roll",
+                        "A choir chant",
+                        "A bell peal"
+                    ],
+        "answer":  0,
+        "explanation":  "The same notes recur throughout.",
+        "source":  "https://en.wikipedia.org/wiki/Pachelbel%27s_Canon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
     }
 ]
