@@ -12525,5 +12525,200 @@
         "start":  "Explain the discounts with one example.",
         "together":  "Name your merchant house and its motto.",
         "ask":  "Do you save for big goals or take small wins?"
+    },
+    {
+        "id":  "ent-pick-832",
+        "theme":  "e1",
+        "title":  "Danny, the Champion of the World",
+        "hook":  "A boy and his father share a caravan, a filling station and a daring secret.",
+        "medium":  "Novel · UK · 1975",
+        "body":  [
+                     "Roald Dahl gives Danny a father who makes kites, tells stories and turns out to be a poacher.",
+                     "Together they plan to outwit a pompous landowner.",
+                     "It is gentler than much of Dahl, and at heart a portrait of a loving parent."
+                 ],
+        "start":  "Lovely for a parent and child to read together.",
+        "together":  "Make or fly something you built yourselves.",
+        "ask":  "What did you discover about a parent that surprised you?"
+    },
+    {
+        "id":  "ent-pick-833",
+        "theme":  "e9",
+        "title":  "Just So Stories",
+        "hook":  "How did the camel get his hump and the elephant\u0027s child his trunk?",
+        "medium":  "Stories · UK · 1902",
+        "body":  [
+                     "Rudyard Kipling wrote these playful explanations to be spoken aloud to a child.",
+                     "Repeated phrases invite listeners to join in.",
+                     "They are musical and funny, though some words and attitudes reflect their era and merit a chat."
+                 ],
+        "start":  "Begin with The Elephant\u0027s Child.",
+        "together":  "Invent how another animal got its shape.",
+        "ask":  "Which bedtime story do you remember word for word?"
+    },
+    {
+        "id":  "ent-pick-834",
+        "theme":  "e8",
+        "title":  "Northern Lights",
+        "hook":  "In a world where people\u0027s souls walk beside them as animals, a girl sets out for the far North.",
+        "medium":  "Novel · UK · 1995",
+        "body":  [
+                     "Philip Pullman\u0027s Lyra is bold, quick to invent tales and fiercely loyal.",
+                     "Armoured bears, witches and a truth-telling instrument fill the journey.",
+                     "Published in the US as The Golden Compass, it opens the His Dark Materials trilogy and raises big questions."
+                 ],
+        "start":  "Best for confident readers from about eleven.",
+        "together":  "Choose an animal companion for each other.",
+        "ask":  "What would your companion say about you?"
+    },
+    {
+        "id":  "ent-pick-835",
+        "theme":  "e16",
+        "title":  "The Graveyard Book",
+        "hook":  "An orphaned toddler wanders into a cemetery and is raised by its residents.",
+        "medium":  "Novel · UK and US · 2008",
+        "body":  [
+                     "Neil Gaiman\u0027s Bod learns lessons from ghosts and a mysterious guardian.",
+                     "Each chapter shows him a little older as danger from outside draws nearer.",
+                     "Spooky and tender, it is really about growing up and leaving home. It won the Newbery and Carnegie medals."
+                 ],
+        "start":  "The opening is frightening; preview it for younger readers.",
+        "together":  "Say what each person in your home taught you.",
+        "ask":  "Who helped raise you besides your parents?"
+    },
+    {
+        "id":  "ent-pick-836",
+        "theme":  "e3",
+        "title":  "The NeverEnding Story",
+        "hook":  "A lonely boy reading a stolen book finds that the story needs him.",
+        "medium":  "Novel · Germany · 1979",
+        "body":  [
+                     "Michael Ende\u0027s Bastian follows the hero Atreyu through a land being swallowed by Nothing.",
+                     "Halfway through, the reader steps inside and must learn what wishing costs.",
+                     "It is richer and stranger than the well known film."
+                 ],
+        "start":  "A long book to enjoy over weeks.",
+        "together":  "Draw a map of an imaginary land and name its dangers.",
+        "ask":  "Which book have you felt inside?"
+    },
+    {
+        "id":  "ent-pick-837",
+        "theme":  "e2",
+        "title":  "Karlsson on the Roof",
+        "hook":  "A small round man with a propeller on his back drops in on a lonely boy.",
+        "medium":  "Novel · Sweden · 1955",
+        "body":  [
+                     "Astrid Lindgren\u0027s Karlsson is boastful, greedy and irresistible fun.",
+                     "His pranks land Smidge in trouble that no grown-up will believe.",
+                     "It suits young children who enjoy a friend who breaks the rules."
+                 ],
+        "start":  "Read a chapter at bedtime.",
+        "together":  "Invent what Karlsson would do in your kitchen.",
+        "ask":  "Did you have an imaginary friend?"
+    },
+    {
+        "id":  "ent-pick-838",
+        "theme":  "e15",
+        "title":  "Ronia, the Robber\u0027s Daughter",
+        "hook":  "Born in a castle split by lightning, a girl befriends the son of a rival gang.",
+        "medium":  "Novel · Sweden · 1981",
+        "body":  [
+                     "Lindgren\u0027s Ronia roams a forest of harpies and grey dwarfs.",
+                     "Her friendship with Birk forces two proud fathers to think again.",
+                     "It is wild, warm and serious about loving parents while disagreeing with them."
+                 ],
+        "start":  "Good for reading aloud outdoors.",
+        "together":  "Walk in woodland and name places as Ronia might.",
+        "ask":  "When did you disagree with your family and still love them?"
+    },
+    {
+        "id":  "ent-pick-839",
+        "theme":  "e14",
+        "title":  "Redwall",
+        "hook":  "Peaceful abbey mice must defend their home against a rat warlord.",
+        "medium":  "Novel · UK · 1986",
+        "body":  [
+                     "Brian Jacques mixes battles, riddles and lavish feasts.",
+                     "Young Matthias searches for a legendary warrior\u0027s sword.",
+                     "It is a long, old-fashioned adventure with clear heroes, and begins a large series."
+                 ],
+        "start":  "Suits readers who like quests.",
+        "together":  "Plan a Redwall-style feast.",
+        "ask":  "What would you defend?"
+    },
+    {
+        "id":  "ent-pick-840",
+        "theme":  "e6",
+        "title":  "David Copperfield",
+        "hook":  "A man looks back on a hard childhood and the unforgettable people who shaped it.",
+        "medium":  "Novel · UK · 1850",
+        "body":  [
+                     "Charles Dickens drew partly on his own experience of factory work as a child.",
+                     "Peggotty, Aunt Betsey, Mr Micawber and the creeping Uriah Heep crowd the pages.",
+                     "It is long but generous, comic and affecting. The 2019 film offers a lively introduction."
+                 ],
+        "start":  "Read in instalments, as its first audience did.",
+        "together":  "Describe a relative with one Dickensian habit.",
+        "ask":  "Who took you in or stood up for you?"
+    },
+    {
+        "id":  "ent-pick-841",
+        "theme":  "e18",
+        "title":  "Tess of the d\u0027Urbervilles",
+        "hook":  "A country girl\u0027s life is overturned after her family learns of noble ancestors.",
+        "medium":  "Novel · UK · 1891",
+        "body":  [
+                     "Thomas Hardy follows Tess with deep sympathy through injustice and hard labour.",
+                     "He challenges the double standards applied to women and men.",
+                     "It is beautiful and tragic, dealing with sexual violence, and is for adults."
+                 ],
+        "start":  "Allow time; the landscapes are part of the story.",
+        "together":  "Discuss which judgments in the book persist today.",
+        "ask":  "Who is judged unfairly around you?"
+    },
+    {
+        "id":  "ent-pick-842",
+        "theme":  "e12",
+        "title":  "Far from the Madding Crowd",
+        "hook":  "An independent young farmer is courted by three very different men.",
+        "medium":  "Novel · UK · 1874",
+        "body":  [
+                     "Hardy\u0027s Bathsheba Everdene inherits a farm and runs it herself.",
+                     "A steady shepherd, a solemn neighbour and a dashing sergeant test her judgment.",
+                     "Storms, sheep and harvests give it vivid life, with films from 1967 and 2015."
+                 ],
+        "start":  "A friendly first Hardy.",
+        "together":  "Say which suitor you would warn her about.",
+        "ask":  "What does steady loyalty look like?"
+    },
+    {
+        "id":  "ent-pick-843",
+        "theme":  "e10",
+        "title":  "The Grapes of Wrath",
+        "hook":  "A family driven off their land heads west to California in an overloaded truck.",
+        "medium":  "Novel · US · 1939",
+        "body":  [
+                     "John Steinbeck follows the Joads during the Dust Bowl years.",
+                     "Ma Joad holds them together as hope meets low wages and hostility.",
+                     "Angry and compassionate, it was controversial and influential."
+                 ],
+        "start":  "A serious read for adults.",
+        "together":  "Trace a move in your own family history.",
+        "ask":  "What would you take if you had to leave?"
+    },
+    {
+        "id":  "ent-pick-844",
+        "theme":  "e7",
+        "title":  "East of Eden",
+        "hook":  "Two generations in a California valley replay the rivalry of brothers.",
+        "medium":  "Novel · US · 1952",
+        "body":  [
+                     "Steinbeck weaves the Trask and Hamilton families into an ambitious saga.",
+                     "Its talk about a single Hebrew word turns on whether people can choose to be good.",
+                     "Large and uneven, it rewards those who like big moral questions."
+                 ],
+        "start":  "Give the family histories time to connect.",
+        "together":  "Discuss whether character is inherited or chosen.",
+        "ask":  "Which family pattern have you decided not to repeat?"
     }
 ]

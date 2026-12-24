@@ -61748,5 +61748,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  68
+    },
+    {
+        "id":  "k69-001",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Who is credited with founding kabuki in Kyoto?",
+        "options":  [
+                        "Izumo no Okuni",
+                        "Sei Shonagon",
+                        "Sen no Rikyu",
+                        "Lady Murasaki"
+                    ],
+        "answer":  0,
+        "explanation":  "Her troupe danced there.",
+        "source":  "https://en.wikipedia.org/wiki/Izumo_no_Okuni",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-002",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What is the walkway through the audience in kabuki called?",
+        "options":  [
+                        "Hanamichi",
+                        "Tokonoma",
+                        "Engawa",
+                        "Torii"
+                    ],
+        "answer":  0,
+        "explanation":  "Actors make entrances along it.",
+        "source":  "https://en.wikipedia.org/wiki/Hanamichi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What is a widely used Maori name for New Zealand?",
+        "options":  [
+                        "Aotearoa",
+                        "Hawaiki",
+                        "Rapa Nui",
+                        "Samoa"
+                    ],
+        "answer":  0,
+        "explanation":  "Often rendered as land of the long white cloud.",
+        "source":  "https://en.wikipedia.org/wiki/Aotearoa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What large flightless birds became extinct after people arrived in New Zealand?",
+        "options":  [
+                        "Moa",
+                        "Dodo",
+                        "Emu",
+                        "Kiwi"
+                    ],
+        "answer":  0,
+        "explanation":  "Some stood very tall.",
+        "source":  "https://en.wikipedia.org/wiki/Moa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-005",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which leader spent twenty-seven years in prison before becoming president?",
+        "options":  [
+                        "Nelson Mandela",
+                        "Desmond Tutu",
+                        "Steve Biko",
+                        "F. W. de Klerk"
+                    ],
+        "answer":  0,
+        "explanation":  "He was released in 1990.",
+        "source":  "https://en.wikipedia.org/wiki/Nelson_Mandela",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-006",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which year did South Africans of all races first vote together?",
+        "options":  [
+                        "1994",
+                        "1976",
+                        "1985",
+                        "2000"
+                    ],
+        "answer":  0,
+        "explanation":  "Queues were very long.",
+        "source":  "https://en.wikipedia.org/wiki/1994_South_African_general_election",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Since which year has the International Space Station been continuously occupied?",
+        "options":  [
+                        "2000",
+                        "1969",
+                        "1986",
+                        "2011"
+                    ],
+        "answer":  0,
+        "explanation":  "Crews rotate.",
+        "source":  "https://en.wikipedia.org/wiki/International_Space_Station",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Why do astronauts float on the station?",
+        "options":  [
+                        "They are in continuous free fall",
+                        "There is no gravity there",
+                        "The air is thinner inside",
+                        "Magnets hold them up"
+                    ],
+        "answer":  0,
+        "explanation":  "Gravity is still strong there.",
+        "source":  "https://en.wikipedia.org/wiki/Weightlessness",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-009",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Who ran the famous line-judging conformity experiments?",
+        "options":  [
+                        "Solomon Asch",
+                        "Ivan Pavlov",
+                        "B. F. Skinner",
+                        "Jean Piaget"
+                    ],
+        "answer":  0,
+        "explanation":  "They date from the 1950s.",
+        "source":  "https://en.wikipedia.org/wiki/Asch_conformity_experiments",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-010",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Who made the terms introvert and extravert popular?",
+        "options":  [
+                        "Carl Jung",
+                        "Sigmund Freud",
+                        "Alfred Adler",
+                        "William James"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Swiss.",
+        "source":  "https://en.wikipedia.org/wiki/Extraversion_and_introversion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-011",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In the Muller-Lyer illusion, what appears to differ?",
+        "options":  [
+                        "The length of two lines",
+                        "The colour of two dots",
+                        "The speed of two cars",
+                        "The pitch of two notes"
+                    ],
+        "answer":  0,
+        "explanation":  "Arrowheads cause it.",
+        "source":  "https://en.wikipedia.org/wiki/M%C3%BCller-Lyer_illusion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which retinal cells mainly provide colour vision?",
+        "options":  [
+                        "Cones",
+                        "Rods",
+                        "Platelets",
+                        "Neurons of the spine"
+                    ],
+        "answer":  0,
+        "explanation":  "There are usually three types.",
+        "source":  "https://en.wikipedia.org/wiki/Cone_cell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-013",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which chemist described his own colour vision deficiency in 1794?",
+        "options":  [
+                        "John Dalton",
+                        "Antoine Lavoisier",
+                        "Humphry Davy",
+                        "Joseph Priestley"
+                    ],
+        "answer":  0,
+        "explanation":  "His eye tissue was later tested.",
+        "source":  "https://en.wikipedia.org/wiki/John_Dalton",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-014",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which tea master is most revered in the Japanese way of tea?",
+        "options":  [
+                        "Sen no Rikyu",
+                        "Basho",
+                        "Hokusai",
+                        "Murasaki"
+                    ],
+        "answer":  0,
+        "explanation":  "He favoured simplicity.",
+        "source":  "https://en.wikipedia.org/wiki/Sen_no_Riky%C5%AB",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What is the Mongolian name for the round felt home?",
+        "options":  [
+                        "Ger",
+                        "Igloo",
+                        "Tipi",
+                        "Chalet"
+                    ],
+        "answer":  0,
+        "explanation":  "Often called a yurt elsewhere.",
+        "source":  "https://en.wikipedia.org/wiki/Yurt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the basic three ball juggling pattern called?",
+        "options":  [
+                        "The cascade",
+                        "The carousel",
+                        "The helix",
+                        "The pendulum"
+                    ],
+        "answer":  0,
+        "explanation":  "Balls cross between hands.",
+        "source":  "https://en.wikipedia.org/wiki/Cascade_(juggling)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which poet is celebrated at suppers around 25 January?",
+        "options":  [
+                        "Robert Burns",
+                        "William Blake",
+                        "John Keats",
+                        "W. B. Yeats"
+                    ],
+        "answer":  0,
+        "explanation":  "He was born in 1759.",
+        "source":  "https://en.wikipedia.org/wiki/Burns_supper",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-018",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What are the brush, ink, paper and inkstone called in Chinese tradition?",
+        "options":  [
+                        "The four treasures of the study",
+                        "The four noble truths",
+                        "The four classics",
+                        "The four guardians"
+                    ],
+        "answer":  0,
+        "explanation":  "They are calligraphy tools.",
+        "source":  "https://en.wikipedia.org/wiki/Four_Treasures_of_the_Study",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-019",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "What is the frozen dramatic pose in kabuki called?",
+        "options":  [
+                        "Mie",
+                        "Kata",
+                        "Haiku",
+                        "Noren"
+                    ],
+        "answer":  0,
+        "explanation":  "Clappers often mark it.",
+        "source":  "https://en.wikipedia.org/wiki/Mie_(pose)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-020",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which township did pupils protest in 1976?",
+        "options":  [
+                        "Soweto",
+                        "Sharpeville",
+                        "Mamelodi",
+                        "Langa"
+                    ],
+        "answer":  0,
+        "explanation":  "They opposed Afrikaans instruction.",
+        "source":  "https://en.wikipedia.org/wiki/Soweto_uprising",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-021",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Roughly how long does the space station take to orbit Earth?",
+        "options":  [
+                        "About 90 minutes",
+                        "About 24 hours",
+                        "About 10 minutes",
+                        "About one week"
+                    ],
+        "answer":  0,
+        "explanation":  "Crews see many sunrises.",
+        "source":  "https://en.wikipedia.org/wiki/International_Space_Station",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-022",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which style of Arabic script is known for its angular forms?",
+        "options":  [
+                        "Kufic",
+                        "Cursive Latin",
+                        "Uncial",
+                        "Devanagari"
+                    ],
+        "answer":  0,
+        "explanation":  "It appears on early manuscripts.",
+        "source":  "https://en.wikipedia.org/wiki/Kufic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-023",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  3,
+        "question":  "What does the saying ichigo ichie express?",
+        "options":  [
+                        "One time, one meeting",
+                        "Seven falls, eight rises",
+                        "The guest is king",
+                        "Silence is golden"
+                    ],
+        "answer":  0,
+        "explanation":  "Each gathering is unique.",
+        "source":  "https://en.wikipedia.org/wiki/Ichi-go_ichi-e",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "k69-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is haggis traditionally mixed with besides offal?",
+        "options":  [
+                        "Oatmeal",
+                        "Rice",
+                        "Lentils",
+                        "Cornmeal"
+                    ],
+        "answer":  0,
+        "explanation":  "With onion, suet and spices.",
+        "source":  "https://en.wikipedia.org/wiki/Haggis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does Danny\u0027s father secretly do at night?",
+        "options":  [
+                        "Poach pheasants",
+                        "Paint portraits",
+                        "Race cars",
+                        "Guard a lighthouse"
+                    ],
+        "answer":  0,
+        "explanation":  "He outwits a landowner.",
+        "source":  "https://en.wikipedia.org/wiki/Danny,_the_Champion_of_the_World",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote the Just So Stories?",
+        "options":  [
+                        "Rudyard Kipling",
+                        "Kenneth Grahame",
+                        "J. M. Barrie",
+                        "Lewis Carroll"
+                    ],
+        "answer":  0,
+        "explanation":  "They appeared in 1902.",
+        "source":  "https://en.wikipedia.org/wiki/Just_So_Stories",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the heroine of Northern Lights?",
+        "options":  [
+                        "Lyra",
+                        "Coraline",
+                        "Matilda",
+                        "Lucy"
+                    ],
+        "answer":  0,
+        "explanation":  "She travels north.",
+        "source":  "https://en.wikipedia.org/wiki/Northern_Lights_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Where is Bod raised in The Graveyard Book?",
+        "options":  [
+                        "In a cemetery",
+                        "In a lighthouse",
+                        "In a circus",
+                        "In a library"
+                    ],
+        "answer":  0,
+        "explanation":  "Ghosts look after him.",
+        "source":  "https://en.wikipedia.org/wiki/The_Graveyard_Book",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-005",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote The NeverEnding Story?",
+        "options":  [
+                        "Michael Ende",
+                        "Cornelia Funke",
+                        "Erich Kaestner",
+                        "Gunter Grass"
+                    ],
+        "answer":  0,
+        "explanation":  "It was first published in German.",
+        "source":  "https://en.wikipedia.org/wiki/The_Neverending_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-006",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What does Karlsson have on his back?",
+        "options":  [
+                        "A propeller",
+                        "A shell",
+                        "Wings of wax",
+                        "A parachute"
+                    ],
+        "answer":  0,
+        "explanation":  "He flies to the window.",
+        "source":  "https://en.wikipedia.org/wiki/Karlsson-on-the-Roof",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-007",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What is Ronia\u0027s father?",
+        "options":  [
+                        "A robber chief",
+                        "A king",
+                        "A woodcutter",
+                        "A sea captain"
+                    ],
+        "answer":  0,
+        "explanation":  "She befriends a rival\u0027s son.",
+        "source":  "https://en.wikipedia.org/wiki/Ronia,_the_Robber%27s_Daughter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What kind of animals defend Redwall Abbey?",
+        "options":  [
+                        "Mice and their friends",
+                        "Wolves",
+                        "Horses",
+                        "Ravens"
+                    ],
+        "answer":  0,
+        "explanation":  "A rat warlord attacks.",
+        "source":  "https://en.wikipedia.org/wiki/Redwall",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote David Copperfield?",
+        "options":  [
+                        "Charles Dickens",
+                        "Anthony Trollope",
+                        "William Thackeray",
+                        "Wilkie Collins"
+                    ],
+        "answer":  0,
+        "explanation":  "It was completed in 1850.",
+        "source":  "https://en.wikipedia.org/wiki/David_Copperfield",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Tess of the d\u0027Urbervilles?",
+        "options":  [
+                        "Thomas Hardy",
+                        "George Eliot",
+                        "Charlotte Bronte",
+                        "George Gissing"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1891.",
+        "source":  "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the heroine\u0027s name in Far from the Madding Crowd?",
+        "options":  [
+                        "Bathsheba Everdene",
+                        "Eustacia Vye",
+                        "Sue Bridehead",
+                        "Dorothea Brooke"
+                    ],
+        "answer":  0,
+        "explanation":  "She runs a farm.",
+        "source":  "https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which family travels west in The Grapes of Wrath?",
+        "options":  [
+                        "The Joads",
+                        "The Trasks",
+                        "The Finches",
+                        "The Marches"
+                    ],
+        "answer":  0,
+        "explanation":  "They head to California.",
+        "source":  "https://en.wikipedia.org/wiki/The_Grapes_of_Wrath",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which biblical story does East of Eden echo?",
+        "options":  [
+                        "Cain and Abel",
+                        "David and Goliath",
+                        "Noah\u0027s Ark",
+                        "Jonah and the whale"
+                    ],
+        "answer":  0,
+        "explanation":  "Brothers compete for love.",
+        "source":  "https://en.wikipedia.org/wiki/East_of_Eden_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the US title of Northern Lights?",
+        "options":  [
+                        "The Golden Compass",
+                        "The Subtle Knife",
+                        "The Silver Chair",
+                        "The Amber Spyglass"
+                    ],
+        "answer":  0,
+        "explanation":  "The trilogy is His Dark Materials.",
+        "source":  "https://en.wikipedia.org/wiki/Northern_Lights_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-015",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which author created both Karlsson and Ronia?",
+        "options":  [
+                        "Astrid Lindgren",
+                        "Tove Jansson",
+                        "Selma Lagerlof",
+                        "Maria Gripe"
+                    ],
+        "answer":  0,
+        "explanation":  "She also created Pippi.",
+        "source":  "https://en.wikipedia.org/wiki/Astrid_Lindgren",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the oily clerk in David Copperfield?",
+        "options":  [
+                        "Uriah Heep",
+                        "Mr Micawber",
+                        "Bill Sikes",
+                        "Mr Pecksniff"
+                    ],
+        "answer":  0,
+        "explanation":  "He claims to be humble.",
+        "source":  "https://en.wikipedia.org/wiki/Uriah_Heep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Redwall?",
+        "options":  [
+                        "Brian Jacques",
+                        "Richard Adams",
+                        "Robin Jarvis",
+                        "Erin Hunter"
+                    ],
+        "answer":  0,
+        "explanation":  "It began a long series.",
+        "source":  "https://en.wikipedia.org/wiki/Redwall",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the shepherd in Far from the Madding Crowd?",
+        "options":  [
+                        "Gabriel Oak",
+                        "Sergeant Troy",
+                        "William Boldwood",
+                        "Angel Clare"
+                    ],
+        "answer":  0,
+        "explanation":  "He is steadfast.",
+        "source":  "https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-019",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What threatens to swallow the land in The NeverEnding Story?",
+        "options":  [
+                        "The Nothing",
+                        "A great flood",
+                        "A dragon",
+                        "Endless winter"
+                    ],
+        "answer":  0,
+        "explanation":  "Atreyu seeks a cure.",
+        "source":  "https://en.wikipedia.org/wiki/The_Neverending_Story",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which creature\u0027s child gets his trunk in the Just So Stories?",
+        "options":  [
+                        "The elephant\u0027s child",
+                        "The camel\u0027s child",
+                        "The whale\u0027s child",
+                        "The kangaroo\u0027s child"
+                    ],
+        "answer":  0,
+        "explanation":  "A crocodile pulls his nose.",
+        "source":  "https://en.wikipedia.org/wiki/Just_So_Stories",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which author wrote both Danny and The BFG?",
+        "options":  [
+                        "Roald Dahl",
+                        "Dick King-Smith",
+                        "Michael Bond",
+                        "Joan Aiken"
+                    ],
+        "answer":  0,
+        "explanation":  "Danny appeared in 1975.",
+        "source":  "https://en.wikipedia.org/wiki/Danny,_the_Champion_of_the_World",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is Tom Joad\u0027s mother usually called?",
+        "options":  [
+                        "Ma Joad",
+                        "Aunt Polly",
+                        "Marmee",
+                        "Mrs Gargery"
+                    ],
+        "answer":  0,
+        "explanation":  "She holds the family together.",
+        "source":  "https://en.wikipedia.org/wiki/The_Grapes_of_Wrath",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Which Hebrew word is debated in East of Eden?",
+        "options":  [
+                        "Timshel",
+                        "Shalom",
+                        "Hallel",
+                        "Selah"
+                    ],
+        "answer":  0,
+        "explanation":  "It concerns choice.",
+        "source":  "https://en.wikipedia.org/wiki/East_of_Eden_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
+    {
+        "id":  "e69-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which two medals did The Graveyard Book win?",
+        "options":  [
+                        "Newbery and Carnegie",
+                        "Booker and Pulitzer",
+                        "Hugo and Booker",
+                        "Caldecott and Nobel"
+                    ],
+        "answer":  0,
+        "explanation":  "Gaiman won both.",
+        "source":  "https://en.wikipedia.org/wiki/The_Graveyard_Book",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
     }
 ]
