@@ -9990,5 +9990,200 @@
         "start":  "The film runs about 1 hour 30 minutes. It is widely available to rent or stream, and it is suitable for all ages.",
         "together":  "Decide on your three wishes each, and then reveal them and discuss which one you would have to think hardest about.",
         "ask":  "If you could only make one wish, how would you stop yourself from wasting it?"
+    },
+    {
+        "id":  "ent-pick-663",
+        "theme":  "e15",
+        "title":  "A Christmas Carol",
+        "hook":  "A miser is visited by three spirits in one night and wakes up a different man.",
+        "medium":  "Novella · UK · 1843",
+        "body":  [
+                     "Charles Dickens published A Christmas Carol in December 1843, having written it in about six weeks. Ebenezer Scrooge is a moneylender who hates Christmas, underpays his clerk Bob Cratchit and refuses to give to the poor. On Christmas Eve the ghost of his dead partner, Jacob Marley, appears in chains and warns him that three spirits are coming.",
+                     "The Ghosts of Christmas Past, Present and Yet to Come show him the lonely boy he once was, the happiness and hardship going on around him, including the Cratchit family and their frail son Tiny Tim, and a bleak future in which nobody mourns his death. It is funny, frightening and moving in quick turns, and Dickens writes as if he is telling it aloud by the fire.",
+                     "Dickens was angry about child poverty, and the story was his way of making readers feel it. It sold out its first printing within days and has never been out of print. The word scrooge has entered the language for a mean person, and there have been countless stage, film and television versions."
+                 ],
+        "start":  "It is short, about 100 pages, and free to read because it is out of copyright. It can be read aloud in five evenings, one part at a time.",
+        "together":  "Read the final part aloud, taking turns, and name one small kindness you will do this week.",
+        "ask":  "Which of the three spirits would you least like to meet, and why?"
+    },
+    {
+        "id":  "ent-pick-664",
+        "theme":  "e11",
+        "title":  "The Nightmare Before Christmas",
+        "hook":  "The king of Halloween Town discovers Christmas and decides that he can do it too.",
+        "medium":  "Film · USA · 1993",
+        "body":  [
+                     "The Nightmare Before Christmas was directed by Henry Selick from a story and characters created by Tim Burton, with songs and score by Danny Elfman. It is made with stop-motion animation, in which puppets are moved a tiny amount between each frame. Every second of film needs many separate adjustments, and the production took about three years.",
+                     "Jack Skellington, the tall skeleton who organises Halloween, is tired of doing the same thing every year. He stumbles into Christmas Town, is enchanted by the lights and snow, and persuades his neighbours to take over the holiday, with alarming results. Sally, a rag doll stitched together by a scientist, sees trouble coming.",
+                     "The look is gothic, crooked and playful, and the film has a warm heart underneath. It is about restlessness, enthusiasm that runs ahead of understanding, and finding that what you are good at has value. People still argue cheerfully about whether it is a Halloween film or a Christmas one."
+                 ],
+        "start":  "It runs about 76 minutes and is widely available to stream. Very young children may find some creatures scary.",
+        "together":  "Settle the debate: is it a Halloween film or a Christmas film? Each person must give one reason.",
+        "ask":  "Have you ever tried to copy something you admired without quite understanding it?"
+    },
+    {
+        "id":  "ent-pick-665",
+        "theme":  "e11",
+        "title":  "Klaus",
+        "hook":  "A spoiled postman is sent to a frozen town where nobody sends letters, and accidentally starts a legend.",
+        "medium":  "Film · Spain · 2019",
+        "body":  [
+                     "Klaus is an animated film directed by Sergio Pablos and made at his studio in Madrid, released by Netflix in 2019. Jesper, a lazy young man from a wealthy postal family, is posted to Smeerensburg, a remote island town whose two clans have been feuding for so long that they barely remember why. He must deliver six thousand letters or lose his comfortable life.",
+                     "He meets Klaus, a gruff woodsman with a house full of handmade toys, and sees a way to get children writing letters. His motives are selfish at first, but the small acts of generosity begin to change the town. The film offers its own playful explanation for Christmas customs, from the stockings to the reindeer.",
+                     "Visually it is unusual: hand-drawn animation with new lighting techniques that give the figures depth and a painted glow. It won the BAFTA for best animated film and was nominated for an Academy Award. Its central idea, that one kind act can spark another, is stated simply and earned by the story."
+                 ],
+        "start":  "It runs about 96 minutes on Netflix and suits all ages.",
+        "together":  "After watching, each write a short real letter or card to someone, and send it.",
+        "ask":  "Can a good deed done for a selfish reason still be good?"
+    },
+    {
+        "id":  "ent-pick-666",
+        "theme":  "e15",
+        "title":  "Animal Farm",
+        "hook":  "The animals throw out the farmer and declare that all animals are equal. Then the pigs start making changes.",
+        "medium":  "Novella · UK · 1945",
+        "body":  [
+                     "George Orwell published Animal Farm in 1945. The animals of Manor Farm, inspired by an old boar, drive out their drunken owner and set up their own society with seven commandments. The pigs, being clever, take charge of the organising. Two of them, Napoleon and Snowball, soon disagree.",
+                     "Bit by bit the rules are rewritten. Napoleon drives out his rival, uses dogs to enforce his will and relies on a smooth-talking pig, Squealer, to explain that everything is for the others\u0027 good. The hardworking horse Boxer keeps saying that he will work harder. The final form of the main commandment, that some animals are more equal than others, is one of the most quoted lines in English.",
+                     "Orwell meant it as a satire of the Russian Revolution and Stalin\u0027s rule, and several publishers turned it down while Britain and the Soviet Union were wartime allies. It can be read as a simple fable or as a study of how language is used to hide the abuse of power."
+                 ],
+        "start":  "It is about 100 pages and can be read in an afternoon.",
+        "together":  "Each pick the animal you would probably have been, and be honest about why.",
+        "ask":  "What small change to a rule have you accepted without asking who it helped?"
+    },
+    {
+        "id":  "ent-pick-667",
+        "theme":  "e15",
+        "title":  "Catch-22",
+        "hook":  "A pilot can be excused from flying if he is insane, but asking to be excused proves that he is sane.",
+        "medium":  "Novel · USA · 1961",
+        "body":  [
+                     "Joseph Heller\u0027s Catch-22 follows Yossarian, a bombardier in the United States Army Air Forces stationed on a small Mediterranean island during the Second World War. He wants to stay alive, and every time he nears the number of missions required to go home, the colonel raises it. Heller had flown as a bombardier himself.",
+                     "The book is famous for its circular logic. The rule that gives it its name says that concern for one\u0027s own safety in the face of real danger is the mark of a rational mind, so anyone who asks to be grounded must be fit to fly. The story jumps around in time, returning to the same events until their full horror becomes clear.",
+                     "It is very funny, with a parade of absurd officers and schemers, such as Milo, who builds a business empire that even trades with the enemy. It is also angry and sad. The phrase catch-22 is now used for any no-win situation created by rules."
+                 ],
+        "start":  "It is around 450 pages. Give it about fifty pages before judging, as the jumping timeline takes some getting used to.",
+        "together":  "Each describe a catch-22 you have met at work, school or with a company.",
+        "ask":  "When does following the rules stop making sense?"
+    },
+    {
+        "id":  "ent-pick-668",
+        "theme":  "e15",
+        "title":  "The Kite Runner",
+        "hook":  "A boy fails his closest friend on the day of a kite contest and spends years trying to face what he did.",
+        "medium":  "Novel · USA · 2003",
+        "body":  [
+                     "Khaled Hosseini\u0027s first novel is narrated by Amir, who grows up in a comfortable home in Kabul in the 1970s. His companion is Hassan, the son of the family\u0027s servant, who is devoted to him. On the day Amir wins a great kite-fighting contest, something terrible happens to Hassan, and Amir watches and does nothing.",
+                     "The guilt follows him as war forces him and his father to flee to the United States. Years later a phone call gives him a chance, at real risk, to make some amends in an Afghanistan now ruled by the Taliban.",
+                     "Hosseini, born in Kabul, wrote it while working as a doctor in California. For many readers it was a first vivid picture of Afghan life before and after decades of war. It deals with violence and abuse, so it is for adults and older teenagers. Its themes are friendship, fathers and sons, and whether it is ever too late to do right."
+                 ],
+        "start":  "It is about 370 pages. There is also a 2007 film and a graphic novel version.",
+        "together":  "Talk about an apology that mattered to you, given or received, without pressing for details.",
+        "ask":  "Is it ever too late to make something right?"
+    },
+    {
+        "id":  "ent-pick-669",
+        "theme":  "e20",
+        "title":  "Wicked",
+        "hook":  "Before Dorothy arrived, two very different students shared a room, and one of them was green.",
+        "medium":  "Stage musical · USA · 2003",
+        "body":  [
+                     "Wicked is a musical with songs by Stephen Schwartz and a script by Winnie Holzman, based on Gregory Maguire\u0027s 1995 novel, which reimagines the world of The Wizard of Oz. It opened on Broadway in 2003 with Idina Menzel as Elphaba and Kristin Chenoweth as Glinda, and it has played around the world ever since.",
+                     "Elphaba is clever, blunt and shunned for her green skin. Glinda is popular, bubbly and used to getting her way. Forced to share a room, they dislike each other and then become friends, until the politics of Oz push them apart and one of them is branded wicked.",
+                     "Songs such as Defying Gravity, which closes the first act, and Popular have become standards. The show asks who decides what counts as good, and how a story about someone can be manufactured. A film adaptation was released in two parts, in 2024 and 2025."
+                 ],
+        "start":  "The stage show runs about two and three quarter hours with an interval. The cast recording is a good first taste.",
+        "together":  "Listen to Popular and Defying Gravity, then say which character each of you is more like.",
+        "ask":  "Who in a familiar story might look different if they told it themselves?"
+    },
+    {
+        "id":  "ent-pick-670",
+        "theme":  "e14",
+        "title":  "Mahjong",
+        "hook":  "The clatter of tiles being shuffled is the sound of family gatherings across much of Asia.",
+        "medium":  "Tile game · China · 19th century",
+        "body":  [
+                     "Mahjong developed in China in the nineteenth century, growing out of older card and tile games, and spread widely in the early twentieth century. In the 1920s it became a craze in the United States and Europe. It is usually played by four people with a set of 136 or 144 tiles.",
+                     "The tiles include three suits, called dots, bamboo and characters, plus winds and dragons, and in many sets flowers and seasons. Players take turns drawing and discarding, trying to complete a winning hand, typically four sets and a pair. A tile thrown away by someone else can sometimes be claimed, so watching your neighbours matters.",
+                     "Rules differ considerably between Hong Kong, Japan, Taiwan, America and elsewhere, so agree on them before you start. The game mixes luck and skill, but much of its charm is social: the chatter, the snacks and the noisy washing of the tiles at the end of each hand."
+                 ],
+        "start":  "Start with a simple set of rules, such as basic Hong Kong style, and leave out complicated scoring for the first evening.",
+        "together":  "Ask an older relative or friend to teach you the version they grew up with.",
+        "ask":  "Which game did your family play, and what were the unwritten rules?"
+    },
+    {
+        "id":  "ent-pick-671",
+        "theme":  "e14",
+        "title":  "Cluedo",
+        "hook":  "Was it the colonel in the library with the candlestick? There is only one way to find out.",
+        "medium":  "Board game · UK · 1949",
+        "body":  [
+                     "Cluedo, sold in North America as Clue, was devised by Anthony Pratt, a musician from Birmingham, during the Second World War, with help from his wife Elva on the design of the board. It was released by Waddingtons in 1949, after wartime shortages had delayed it.",
+                     "A murder has taken place in a country house. Three cards, showing a suspect, a weapon and a room, are hidden in an envelope, and the rest are shared among the players. You move around the house making suggestions, and others must show you a card that disproves them if they can. By noting what you see, and what others seem unable to show, you close in on the answer.",
+                     "It is simple enough for children and rewards careful thinking. The best players learn from other people\u0027s questions as much as from their own. The characters, such as Miss Scarlett and Professor Plum, have appeared in books, a much-loved 1985 film and a stage play."
+                 ],
+        "start":  "Games take under an hour for three to six players. Use the notepad and mark every answer you hear.",
+        "together":  "After a game, explain to each other the clue that gave the answer away.",
+        "ask":  "Are you better at spotting facts or at reading people\u0027s faces?"
+    },
+    {
+        "id":  "ent-pick-672",
+        "theme":  "e9",
+        "title":  "Mr. Bean",
+        "hook":  "A grown man who behaves like a child, says almost nothing and is understood everywhere.",
+        "medium":  "TV comedy · UK · 1990",
+        "body":  [
+                     "Mr. Bean was created by Rowan Atkinson and Richard Curtis, with Atkinson playing the title role. The first episode was broadcast on British television in 1990, and only fifteen episodes were made, ending in 1995. They have been shown in a very large number of countries since.",
+                     "Bean is a solitary man with a tweed jacket, a small green-yellow car and a teddy bear. Ordinary tasks, such as sitting an exam, going to the dentist or making a sandwich, become elaborate disasters because of the odd solutions he invents. He can be childish and selfish, which is part of the joke.",
+                     "Because the humour is almost entirely visual, it needs no translation. Atkinson draws on the traditions of silent comedians such as Charlie Chaplin and on the French performer Jacques Tati, using his face and body with great precision. An animated series and two feature films followed."
+                 ],
+        "start":  "Each episode is about 25 minutes. The very first one, with the exam and the church, is a good place to begin.",
+        "together":  "Act out an everyday task in silence, the Mr. Bean way, while others guess what it is.",
+        "ask":  "Why do you think a silent joke travels so much further than a spoken one?"
+    },
+    {
+        "id":  "ent-pick-673",
+        "theme":  "e1",
+        "title":  "Jumanji",
+        "hook":  "Roll the dice and the jungle comes to you.",
+        "medium":  "Film · USA · 1995",
+        "body":  [
+                     "Jumanji was directed by Joe Johnston and based on a 1981 picture book by Chris Van Allsburg. In 1969 a boy named Alan Parrish finds an old board game and is sucked into it. Twenty-six years later two children, Judy and Peter, start playing and release a grown-up Alan, played by Robin Williams.",
+                     "Each roll of the dice unleashes a new danger in their town: monkeys, a lion, a stampede, a relentless hunter. The only way to undo the chaos is to finish the game, which means finding the woman who was playing with Alan as a child, played by Bonnie Hunt.",
+                     "It is a lively family adventure with a serious thread about fear, loss and a difficult relationship between a father and son. Some of the early computer effects look dated, but the idea remains irresistible. Later films moved the story into a video game."
+                 ],
+        "start":  "It runs about 1 hour 44 minutes. Some scenes may frighten small children.",
+        "together":  "Invent one new square for the game board each, with a danger and a way to escape it.",
+        "ask":  "Is there something you started long ago that you still feel you should finish?"
+    },
+    {
+        "id":  "ent-pick-674",
+        "theme":  "e17",
+        "title":  "Vinland Saga",
+        "hook":  "A boy raised on revenge grows up to ask whether there is another way to live.",
+        "medium":  "Manga · Japan · 2005",
+        "body":  [
+                     "Vinland Saga is a manga by Makoto Yukimura that began in 2005 and ran for about twenty years. Set around the year 1000, it follows Thorfinn, a young Icelander whose father is killed by a band of mercenaries. Thorfinn joins that very band in the hope of one day killing its leader, Askeladd, in a fair duel.",
+                     "The early part is a fast and violent story of Vikings fighting in England. Then the series changes direction. Thorfinn, having lost the purpose that drove him, has to work out who he is without it, and begins to dream of a land in the west called Vinland where people might live without war.",
+                     "It draws on the Icelandic sagas and on real figures, including King Canute and the explorer Leif Erikson, while inventing freely. The art is detailed and the characters are complicated. It contains graphic violence and slavery, so it is for older readers. There is also an anime adaptation."
+                 ],
+        "start":  "Begin with the first volume or the first season of the anime, and be patient with the change of pace in the second part.",
+        "together":  "Discuss what you think a true warrior means, before and after reading.",
+        "ask":  "What would you do with your life if an old grudge suddenly vanished?"
+    },
+    {
+        "id":  "ent-pick-675",
+        "theme":  "e11",
+        "title":  "Encanto",
+        "hook":  "Every member of the Madrigal family has a magical gift, except one.",
+        "medium":  "Film · USA · 2021",
+        "body":  [
+                     "Encanto is a Disney animated film directed by Byron Howard and Jared Bush, with Charise Castro Smith as co-director, and songs by Lin-Manuel Miranda. It is set in Colombia, where the Madrigals live in an enchanted house. One sister is immensely strong, another makes flowers bloom, and Mirabel has no gift at all.",
+                     "When cracks appear in the house and the magic starts to fail, Mirabel sets out to find out why. What she uncovers is the strain her relatives carry as they try to live up to what is expected of them, and the old loss that shaped her grandmother\u0027s fears.",
+                     "The film has no traditional villain; its drama is inside a family. Its colours, food, clothes and music draw on Colombian traditions. The song We Don\u0027t Talk About Bruno became a worldwide hit, and the film won the Academy Award for best animated feature."
+                 ],
+        "start":  "It runs about 1 hour 40 minutes and suits all ages.",
+        "together":  "Name a quiet gift you see in each other that does not get enough credit.",
+        "ask":  "What is expected of you in your family, and is it fair?"
     }
 ]

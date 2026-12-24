@@ -49892,5 +49892,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  55
+    },
+    {
+        "id":  "k56-001",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What did George Washington do at the end of 1783 that surprised many people?",
+        "options":  [
+                        "Resigned his command and went home",
+                        "Declared himself king",
+                        "Moved to England",
+                        "Disbanded Congress"
+                    ],
+        "answer":  0,
+        "explanation":  "He returned to Mount Vernon instead of taking power.",
+        "source":  "https://en.wikipedia.org/wiki/George_Washington",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-002",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which river did Washington cross on the night of 25 December 1776?",
+        "options":  [
+                        "The Delaware",
+                        "The Potomac",
+                        "The Hudson",
+                        "The Mississippi"
+                    ],
+        "answer":  0,
+        "explanation":  "He went on to surprise the garrison at Trenton.",
+        "source":  "https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-003",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "What were Franklin Roosevelt\u0027s radio talks to the nation called?",
+        "options":  [
+                        "Fireside chats",
+                        "Kitchen talks",
+                        "Evening bulletins",
+                        "Porch speeches"
+                    ],
+        "answer":  0,
+        "explanation":  "The first was about the banking crisis in 1933.",
+        "source":  "https://en.wikipedia.org/wiki/Fireside_chats",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-004",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "How many presidential elections did Franklin Roosevelt win?",
+        "options":  [
+                        "Four",
+                        "Two",
+                        "Three",
+                        "Five"
+                    ],
+        "answer":  0,
+        "explanation":  "No one else has won more than two.",
+        "source":  "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-005",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "On which Greek island did Eupalinos dig a water tunnel from both ends?",
+        "options":  [
+                        "Samos",
+                        "Crete",
+                        "Rhodes",
+                        "Corfu"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from the sixth century BCE.",
+        "source":  "https://en.wikipedia.org/wiki/Tunnel_of_Eupalinos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-006",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What is the longest railway tunnel in the world?",
+        "options":  [
+                        "The Gotthard Base Tunnel",
+                        "The Channel Tunnel",
+                        "The Thames Tunnel",
+                        "The Simplon Tunnel"
+                    ],
+        "answer":  0,
+        "explanation":  "It is about 57 kilometres long and opened in 2016.",
+        "source":  "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-007",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which Japanese culture is named after the cord marks on its pots?",
+        "options":  [
+                        "Jomon",
+                        "Yayoi",
+                        "Edo",
+                        "Heian"
+                    ],
+        "answer":  0,
+        "explanation":  "The name means cord-marked.",
+        "source":  "https://en.wikipedia.org/wiki/J%C5%8Dmon_period",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-008",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "What is a broken piece of pottery found by archaeologists called?",
+        "options":  [
+                        "A sherd",
+                        "A flint",
+                        "A slag",
+                        "A tessera"
+                    ],
+        "answer":  0,
+        "explanation":  "Sherds help to date sites.",
+        "source":  "https://en.wikipedia.org/wiki/Sherd",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-009",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "Which hero\u0027s long journey home does the Odyssey describe?",
+        "options":  [
+                        "Odysseus",
+                        "Achilles",
+                        "Hector",
+                        "Aeneas"
+                    ],
+        "answer":  0,
+        "explanation":  "He was king of Ithaca.",
+        "source":  "https://en.wikipedia.org/wiki/Odyssey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-010",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Who recorded singers in Yugoslavia to study how oral poems are composed, along with Albert Lord?",
+        "options":  [
+                        "Milman Parry",
+                        "Heinrich Schliemann",
+                        "Arthur Evans",
+                        "John Chadwick"
+                    ],
+        "answer":  0,
+        "explanation":  "His work explained the repeated phrases in Homer.",
+        "source":  "https://en.wikipedia.org/wiki/Milman_Parry",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-011",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "What does Don Quixote mistake for giants?",
+        "options":  [
+                        "Windmills",
+                        "Trees",
+                        "Towers",
+                        "Sheep"
+                    ],
+        "answer":  0,
+        "explanation":  "This gave us the phrase tilting at windmills.",
+        "source":  "https://en.wikipedia.org/wiki/Don_Quixote",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-012",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "What is the name of Don Quixote\u0027s squire?",
+        "options":  [
+                        "Sancho Panza",
+                        "Figaro",
+                        "Sganarelle",
+                        "Passepartout"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a practical farmer who loves proverbs.",
+        "source":  "https://en.wikipedia.org/wiki/Sancho_Panza",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-013",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which famous ceiling did Michelangelo paint between 1508 and 1512?",
+        "options":  [
+                        "The Sistine Chapel",
+                        "St Mark\u0027s Basilica",
+                        "Florence Cathedral",
+                        "The Pantheon"
+                    ],
+        "answer":  0,
+        "explanation":  "He was asked by Pope Julius II.",
+        "source":  "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-014",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which is the only work Michelangelo is known to have signed?",
+        "options":  [
+                        "The Pieta",
+                        "David",
+                        "Moses",
+                        "The Creation of Adam"
+                    ],
+        "answer":  0,
+        "explanation":  "He carved his name on the band across Mary\u0027s chest.",
+        "source":  "https://en.wikipedia.org/wiki/Piet%C3%A0_(Michelangelo)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-015",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "What is the wedge-shaped writing of Mesopotamia called?",
+        "options":  [
+                        "Cuneiform",
+                        "Hieroglyphs",
+                        "Runes",
+                        "Linear B"
+                    ],
+        "answer":  0,
+        "explanation":  "The name comes from the Latin for wedge.",
+        "source":  "https://en.wikipedia.org/wiki/Cuneiform",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-016",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "The Sumerians counted using a system based on which number?",
+        "options":  [
+                        "Sixty",
+                        "Ten",
+                        "Twelve",
+                        "Twenty"
+                    ],
+        "answer":  0,
+        "explanation":  "It is why an hour has sixty minutes.",
+        "source":  "https://en.wikipedia.org/wiki/Sexagesimal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-017",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What Chinese dynasty did Kublai Khan proclaim in 1271?",
+        "options":  [
+                        "Yuan",
+                        "Ming",
+                        "Tang",
+                        "Qing"
+                    ],
+        "answer":  0,
+        "explanation":  "It lasted until 1368.",
+        "source":  "https://en.wikipedia.org/wiki/Yuan_dynasty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-018",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which country did Kublai Khan twice try and fail to invade by sea?",
+        "options":  [
+                        "Japan",
+                        "India",
+                        "Sri Lanka",
+                        "The Philippines"
+                    ],
+        "answer":  0,
+        "explanation":  "Storms damaged his fleets in 1274 and 1281.",
+        "source":  "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-019",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "How does a dolphin rest without drowning?",
+        "options":  [
+                        "One half of its brain sleeps at a time",
+                        "It floats on its back all night",
+                        "It sleeps on the sea floor for days",
+                        "It never rests at all"
+                    ],
+        "answer":  0,
+        "explanation":  "The two halves take turns.",
+        "source":  "https://en.wikipedia.org/wiki/Unihemispheric_slow-wave_sleep",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-020",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Which colour is on the outside of an ordinary rainbow?",
+        "options":  [
+                        "Red",
+                        "Violet",
+                        "Green",
+                        "Blue"
+                    ],
+        "answer":  0,
+        "explanation":  "In a second bow the order is reversed.",
+        "source":  "https://en.wikipedia.org/wiki/Rainbow",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-021",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What is the darker strip of sky between two rainbows called?",
+        "options":  [
+                        "Alexander\u0027s band",
+                        "Newton\u0027s ring",
+                        "Halley\u0027s belt",
+                        "Descartes\u0027 arc"
+                    ],
+        "answer":  0,
+        "explanation":  "It is named after Alexander of Aphrodisias.",
+        "source":  "https://en.wikipedia.org/wiki/Alexander%27s_band",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Why should honey not be given to babies under one year old?",
+        "options":  [
+                        "It can carry spores that cause infant botulism",
+                        "It contains caffeine",
+                        "It is too salty",
+                        "It always causes tooth loss"
+                    ],
+        "answer":  0,
+        "explanation":  "The illness is rare but serious.",
+        "source":  "https://www.nhs.uk/conditions/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which country is the largest producer of olive oil?",
+        "options":  [
+                        "Spain",
+                        "Italy",
+                        "Greece",
+                        "Turkey"
+                    ],
+        "answer":  0,
+        "explanation":  "It produces far more than any other country.",
+        "source":  "https://en.wikipedia.org/wiki/Olive_oil",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "k56-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the name of the bitter compound in fresh olives?",
+        "options":  [
+                        "Oleuropein",
+                        "Caffeine",
+                        "Capsaicin",
+                        "Quinine"
+                    ],
+        "answer":  0,
+        "explanation":  "Curing removes much of it.",
+        "source":  "https://en.wikipedia.org/wiki/Oleuropein",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the miser in A Christmas Carol?",
+        "options":  [
+                        "Ebenezer Scrooge",
+                        "Jacob Marley",
+                        "Bob Cratchit",
+                        "Fagin"
+                    ],
+        "answer":  0,
+        "explanation":  "His name now means a mean person.",
+        "source":  "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which year was A Christmas Carol first published?",
+        "options":  [
+                        "1843",
+                        "1812",
+                        "1870",
+                        "1901"
+                    ],
+        "answer":  0,
+        "explanation":  "Dickens wrote it in about six weeks.",
+        "source":  "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-003",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is the name of the skeleton hero of The Nightmare Before Christmas?",
+        "options":  [
+                        "Jack Skellington",
+                        "Oogie Boogie",
+                        "Victor Van Dort",
+                        "Beetlejuice"
+                    ],
+        "answer":  0,
+        "explanation":  "He is the king of Halloween Town.",
+        "source":  "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-004",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed The Nightmare Before Christmas?",
+        "options":  [
+                        "Henry Selick",
+                        "Tim Burton",
+                        "Nick Park",
+                        "Wes Anderson"
+                    ],
+        "answer":  0,
+        "explanation":  "Tim Burton created the story and produced it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-005",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is Jesper\u0027s job in the film Klaus?",
+        "options":  [
+                        "Postman",
+                        "Baker",
+                        "Teacher",
+                        "Fisherman"
+                    ],
+        "answer":  0,
+        "explanation":  "He is sent to a remote town to deliver letters.",
+        "source":  "https://en.wikipedia.org/wiki/Klaus_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-006",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed Klaus?",
+        "options":  [
+                        "Sergio Pablos",
+                        "Guillermo del Toro",
+                        "Pete Docter",
+                        "Tomm Moore"
+                    ],
+        "answer":  0,
+        "explanation":  "His studio is in Madrid.",
+        "source":  "https://en.wikipedia.org/wiki/Klaus_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which animals take charge in Animal Farm?",
+        "options":  [
+                        "The pigs",
+                        "The horses",
+                        "The dogs",
+                        "The sheep"
+                    ],
+        "answer":  0,
+        "explanation":  "Napoleon and Snowball are both pigs.",
+        "source":  "https://en.wikipedia.org/wiki/Animal_Farm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Animal Farm?",
+        "options":  [
+                        "George Orwell",
+                        "Aldous Huxley",
+                        "H. G. Wells",
+                        "Roald Dahl"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1945.",
+        "source":  "https://en.wikipedia.org/wiki/Animal_Farm",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the main character of Catch-22?",
+        "options":  [
+                        "Yossarian",
+                        "Milo",
+                        "Gatsby",
+                        "Holden"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a bombardier who wants to stay alive.",
+        "source":  "https://en.wikipedia.org/wiki/Catch-22",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Catch-22?",
+        "options":  [
+                        "Joseph Heller",
+                        "Kurt Vonnegut",
+                        "Norman Mailer",
+                        "John Steinbeck"
+                    ],
+        "answer":  0,
+        "explanation":  "He had flown as a bombardier himself.",
+        "source":  "https://en.wikipedia.org/wiki/Catch-22",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "In which city does The Kite Runner begin?",
+        "options":  [
+                        "Kabul",
+                        "Tehran",
+                        "Lahore",
+                        "Baghdad"
+                    ],
+        "answer":  0,
+        "explanation":  "Amir grows up there in the 1970s.",
+        "source":  "https://en.wikipedia.org/wiki/The_Kite_Runner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Kite Runner?",
+        "options":  [
+                        "Khaled Hosseini",
+                        "Salman Rushdie",
+                        "Orhan Pamuk",
+                        "Yann Martel"
+                    ],
+        "answer":  0,
+        "explanation":  "It was his first novel.",
+        "source":  "https://en.wikipedia.org/wiki/The_Kite_Runner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-013",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  1,
+        "question":  "What colour is Elphaba\u0027s skin in Wicked?",
+        "options":  [
+                        "Green",
+                        "Blue",
+                        "Purple",
+                        "Silver"
+                    ],
+        "answer":  0,
+        "explanation":  "She becomes known as the Wicked Witch of the West.",
+        "source":  "https://en.wikipedia.org/wiki/Wicked_(musical)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-014",
+        "section":  "entertainment",
+        "genre":  "Podcasts, Stage, Comedy \u0026 Local Scenes",
+        "difficulty":  2,
+        "question":  "Who wrote the songs for the musical Wicked?",
+        "options":  [
+                        "Stephen Schwartz",
+                        "Stephen Sondheim",
+                        "Alan Menken",
+                        "Jerry Herman"
+                    ],
+        "answer":  0,
+        "explanation":  "The show opened on Broadway in 2003.",
+        "source":  "https://en.wikipedia.org/wiki/Wicked_(musical)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-015",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many people usually play mahjong?",
+        "options":  [
+                        "Four",
+                        "Two",
+                        "Six",
+                        "Eight"
+                    ],
+        "answer":  0,
+        "explanation":  "Each draws and discards in turn.",
+        "source":  "https://en.wikipedia.org/wiki/Mahjong",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-016",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which of these is one of the three suits in mahjong?",
+        "options":  [
+                        "Bamboo",
+                        "Hearts",
+                        "Swords",
+                        "Coins and cups"
+                    ],
+        "answer":  0,
+        "explanation":  "The others are dots and characters.",
+        "source":  "https://en.wikipedia.org/wiki/Mahjong_tiles",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-017",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What is Cluedo called in North America?",
+        "options":  [
+                        "Clue",
+                        "Mystery",
+                        "Detective",
+                        "Sleuth"
+                    ],
+        "answer":  0,
+        "explanation":  "It first appeared in Britain in 1949.",
+        "source":  "https://en.wikipedia.org/wiki/Cluedo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-018",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who devised Cluedo?",
+        "options":  [
+                        "Anthony Pratt",
+                        "Charles Darrow",
+                        "Alfred Butts",
+                        "Klaus Teuber"
+                    ],
+        "answer":  0,
+        "explanation":  "He was a musician from Birmingham.",
+        "source":  "https://en.wikipedia.org/wiki/Anthony_E._Pratt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-019",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "Who plays Mr. Bean?",
+        "options":  [
+                        "Rowan Atkinson",
+                        "John Cleese",
+                        "Hugh Laurie",
+                        "Stephen Fry"
+                    ],
+        "answer":  0,
+        "explanation":  "He also co-created the character.",
+        "source":  "https://en.wikipedia.org/wiki/Mr._Bean",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-020",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays the grown-up Alan Parrish in Jumanji?",
+        "options":  [
+                        "Robin Williams",
+                        "Tom Hanks",
+                        "Jim Carrey",
+                        "Dwayne Johnson"
+                    ],
+        "answer":  0,
+        "explanation":  "The film came out in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/Jumanji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-021",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "Who created the manga Vinland Saga?",
+        "options":  [
+                        "Makoto Yukimura",
+                        "Kentaro Miura",
+                        "Takehiko Inoue",
+                        "Naoki Urasawa"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in 2005.",
+        "source":  "https://en.wikipedia.org/wiki/Vinland_Saga_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-022",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  1,
+        "question":  "What is the name of the young hero of Vinland Saga?",
+        "options":  [
+                        "Thorfinn",
+                        "Guts",
+                        "Eren",
+                        "Musashi"
+                    ],
+        "answer":  0,
+        "explanation":  "He sets out to avenge his father.",
+        "source":  "https://en.wikipedia.org/wiki/Vinland_Saga_(manga)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "In which country is Encanto set?",
+        "options":  [
+                        "Colombia",
+                        "Mexico",
+                        "Peru",
+                        "Spain"
+                    ],
+        "answer":  0,
+        "explanation":  "The Madrigals live in an enchanted house.",
+        "source":  "https://en.wikipedia.org/wiki/Encanto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
+    },
+    {
+        "id":  "e56-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who wrote the songs for Encanto?",
+        "options":  [
+                        "Lin-Manuel Miranda",
+                        "Alan Menken",
+                        "Elton John",
+                        "Randy Newman"
+                    ],
+        "answer":  0,
+        "explanation":  "They include We Don\u0027t Talk About Bruno.",
+        "source":  "https://en.wikipedia.org/wiki/Encanto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  56
     }
 ]
