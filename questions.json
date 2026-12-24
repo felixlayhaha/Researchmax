@@ -72692,5 +72692,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  80
+    },
+    {
+        "id":  "k81-001",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is the largest living cat?",
+        "options":  [
+                        "The tiger",
+                        "The lion",
+                        "The jaguar",
+                        "The leopard"
+                    ],
+        "answer":  0,
+        "explanation":  "Large males exceed 200 kg.",
+        "source":  "https://en.wikipedia.org/wiki/Tiger",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-002",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "What is a general rise in prices called?",
+        "options":  [
+                        "Inflation",
+                        "Deflation",
+                        "Recession",
+                        "Devaluation"
+                    ],
+        "answer":  0,
+        "explanation":  "Money buys less.",
+        "source":  "https://en.wikipedia.org/wiki/Inflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-003",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which voting system lets people rank candidates and transfers votes?",
+        "options":  [
+                        "Single transferable vote",
+                        "First past the post",
+                        "Closed list",
+                        "Block vote"
+                    ],
+        "answer":  0,
+        "explanation":  "Used in Ireland.",
+        "source":  "https://en.wikipedia.org/wiki/Single_transferable_vote",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-004",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which country chooses its monarch in rotation among state rulers?",
+        "options":  [
+                        "Malaysia",
+                        "Jordan",
+                        "Morocco",
+                        "Bhutan"
+                    ],
+        "answer":  0,
+        "explanation":  "Nine states take part.",
+        "source":  "https://en.wikipedia.org/wiki/Yang_di-Pertuan_Agong",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-005",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What Greek word of Aristotle is often translated as flourishing?",
+        "options":  [
+                        "Eudaimonia",
+                        "Ataraxia",
+                        "Hedone",
+                        "Arete"
+                    ],
+        "answer":  0,
+        "explanation":  "Living well.",
+        "source":  "https://en.wikipedia.org/wiki/Eudaimonia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-006",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which branch of philosophy studies beauty and art?",
+        "options":  [
+                        "Aesthetics",
+                        "Epistemology",
+                        "Ontology",
+                        "Logic"
+                    ],
+        "answer":  0,
+        "explanation":  "It asks about taste.",
+        "source":  "https://en.wikipedia.org/wiki/Aesthetics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-007",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Who compared the newborn mind to white paper?",
+        "options":  [
+                        "John Locke",
+                        "Rene Descartes",
+                        "Gottfried Leibniz",
+                        "Plato"
+                    ],
+        "answer":  0,
+        "explanation":  "An empiricist.",
+        "source":  "https://en.wikipedia.org/wiki/Tabula_rasa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-008",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What is the French slang that reverses syllables called?",
+        "options":  [
+                        "Verlan",
+                        "Argot noir",
+                        "Louchebem",
+                        "Franglais"
+                    ],
+        "answer":  0,
+        "explanation":  "From l\u0027envers.",
+        "source":  "https://en.wikipedia.org/wiki/Verlan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-009",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What niche in a mosque shows the direction of prayer?",
+        "options":  [
+                        "Mihrab",
+                        "Minbar",
+                        "Minaret",
+                        "Iwan"
+                    ],
+        "answer":  0,
+        "explanation":  "It faces Mecca.",
+        "source":  "https://en.wikipedia.org/wiki/Mihrab",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-010",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "From which Indian structure did the pagoda develop?",
+        "options":  [
+                        "Stupa",
+                        "Gopuram",
+                        "Vihara",
+                        "Chaitya arch"
+                    ],
+        "answer":  0,
+        "explanation":  "A relic mound.",
+        "source":  "https://en.wikipedia.org/wiki/Stupa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-011",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "Who invented the water organ in Alexandria?",
+        "options":  [
+                        "Ctesibius",
+                        "Archimedes",
+                        "Hero",
+                        "Euclid"
+                    ],
+        "answer":  0,
+        "explanation":  "Third century BC.",
+        "source":  "https://en.wikipedia.org/wiki/Water_organ",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-012",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What does a score of love mean in tennis?",
+        "options":  [
+                        "Zero",
+                        "Fifteen",
+                        "A tie",
+                        "Match point"
+                    ],
+        "answer":  0,
+        "explanation":  "Its origin is unclear.",
+        "source":  "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-013",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which queen\u0027s 1840 wedding popularised the white dress?",
+        "options":  [
+                        "Victoria",
+                        "Elizabeth I",
+                        "Marie Antoinette",
+                        "Isabella"
+                    ],
+        "answer":  0,
+        "explanation":  "Earlier brides wore many colours.",
+        "source":  "https://en.wikipedia.org/wiki/Wedding_dress_of_Queen_Victoria",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What do researchers use to tell individual tigers apart?",
+        "options":  [
+                        "Stripe patterns",
+                        "Tail length",
+                        "Eye colour",
+                        "Roar volume"
+                    ],
+        "answer":  0,
+        "explanation":  "Each is unique.",
+        "source":  "https://en.wikipedia.org/wiki/Tiger",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-015",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is the usual central bank response to high inflation?",
+        "options":  [
+                        "Raising interest rates",
+                        "Printing more money",
+                        "Cutting interest rates",
+                        "Banning imports"
+                    ],
+        "answer":  0,
+        "explanation":  "Spending slows.",
+        "source":  "https://en.wikipedia.org/wiki/Monetary_policy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-016",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "What are generally falling prices called?",
+        "options":  [
+                        "Deflation",
+                        "Stagflation",
+                        "Reflation",
+                        "Depreciation"
+                    ],
+        "answer":  0,
+        "explanation":  "It can be harmful.",
+        "source":  "https://en.wikipedia.org/wiki/Deflation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-017",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "Which of these is a formula for allocating list seats?",
+        "options":  [
+                        "D\u0027Hondt",
+                        "Fibonacci",
+                        "Dewey",
+                        "Pareto"
+                    ],
+        "answer":  0,
+        "explanation":  "Widely used.",
+        "source":  "https://en.wikipedia.org/wiki/D%27Hondt_method",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-018",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  3,
+        "question":  "Which Japanese idea values the imperfect and weathered?",
+        "options":  [
+                        "Wabi-sabi",
+                        "Ikigai",
+                        "Bushido",
+                        "Kaizen"
+                    ],
+        "answer":  0,
+        "explanation":  "An aesthetic.",
+        "source":  "https://en.wikipedia.org/wiki/Wabi-sabi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-019",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Who wrote that thoughts without content are empty?",
+        "options":  [
+                        "Immanuel Kant",
+                        "David Hume",
+                        "John Stuart Mill",
+                        "George Berkeley"
+                    ],
+        "answer":  0,
+        "explanation":  "He joined two schools.",
+        "source":  "https://en.wikipedia.org/wiki/Critique_of_Pure_Reason",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-020",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  3,
+        "question":  "What was the British coded slang used by some gay men called?",
+        "options":  [
+                        "Polari",
+                        "Cant Latin",
+                        "Shelta",
+                        "Pidgin"
+                    ],
+        "answer":  0,
+        "explanation":  "It protected talk.",
+        "source":  "https://en.wikipedia.org/wiki/Polari",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-021",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In which Malian town is a great earthen mosque replastered yearly?",
+        "options":  [
+                        "Djenne",
+                        "Bamako",
+                        "Gao",
+                        "Mopti"
+                    ],
+        "answer":  0,
+        "explanation":  "A community festival.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What controls bring sets of organ pipes into play?",
+        "options":  [
+                        "Stops",
+                        "Frets",
+                        "Dampers",
+                        "Mutes"
+                    ],
+        "answer":  0,
+        "explanation":  "Hence pulling them all out.",
+        "source":  "https://en.wikipedia.org/wiki/Organ_stop",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "In which year was the first Wimbledon championship held?",
+        "options":  [
+                        "1877",
+                        "1896",
+                        "1850",
+                        "1913"
+                    ],
+        "answer":  0,
+        "explanation":  "At a croquet club.",
+        "source":  "https://en.wikipedia.org/wiki/1877_Wimbledon_Championship",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "k81-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Which country first recognised same sex marriage in 2001?",
+        "options":  [
+                        "The Netherlands",
+                        "Belgium",
+                        "Spain",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "Others followed.",
+        "source":  "https://en.wikipedia.org/wiki/Same-sex_marriage_in_the_Netherlands",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Bell Jar?",
+        "options":  [
+                        "Sylvia Plath",
+                        "Anne Sexton",
+                        "Joan Didion",
+                        "Carson McCullers"
+                    ],
+        "answer":  0,
+        "explanation":  "Published in 1963.",
+        "source":  "https://en.wikipedia.org/wiki/The_Bell_Jar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote To the Lighthouse?",
+        "options":  [
+                        "Virginia Woolf",
+                        "Katherine Mansfield",
+                        "Dorothy Richardson",
+                        "Elizabeth Bowen"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1927.",
+        "source":  "https://en.wikipedia.org/wiki/To_the_Lighthouse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote the 1952 novel Invisible Man?",
+        "options":  [
+                        "Ralph Ellison",
+                        "Richard Wright",
+                        "James Baldwin",
+                        "Chester Himes"
+                    ],
+        "answer":  0,
+        "explanation":  "Set partly in Harlem.",
+        "source":  "https://en.wikipedia.org/wiki/Invisible_Man",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Their Eyes Were Watching God?",
+        "options":  [
+                        "Zora Neale Hurston",
+                        "Nella Larsen",
+                        "Gwendolyn Brooks",
+                        "Jessie Fauset"
+                    ],
+        "answer":  0,
+        "explanation":  "Janie tells her story.",
+        "source":  "https://en.wikipedia.org/wiki/Their_Eyes_Were_Watching_God",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Color Purple?",
+        "options":  [
+                        "Alice Walker",
+                        "Toni Morrison",
+                        "Maya Angelou",
+                        "Gloria Naylor"
+                    ],
+        "answer":  0,
+        "explanation":  "Told in letters.",
+        "source":  "https://en.wikipedia.org/wiki/The_Color_Purple",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which US state is My Antonia mainly set?",
+        "options":  [
+                        "Nebraska",
+                        "Kansas",
+                        "Iowa",
+                        "Montana"
+                    ],
+        "answer":  0,
+        "explanation":  "On the prairie.",
+        "source":  "https://en.wikipedia.org/wiki/My_%C3%81ntonia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Age of Innocence?",
+        "options":  [
+                        "Edith Wharton",
+                        "Henry James",
+                        "Kate Chopin",
+                        "Ellen Glasgow"
+                    ],
+        "answer":  0,
+        "explanation":  "It won a Pulitzer.",
+        "source":  "https://en.wikipedia.org/wiki/The_Age_of_Innocence",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote North and South in 1855?",
+        "options":  [
+                        "Elizabeth Gaskell",
+                        "George Eliot",
+                        "Charlotte Yonge",
+                        "Anne Bronte"
+                    ],
+        "answer":  0,
+        "explanation":  "A mill town.",
+        "source":  "https://en.wikipedia.org/wiki/North_and_South_(Gaskell_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Moonstone?",
+        "options":  [
+                        "Wilkie Collins",
+                        "Sheridan Le Fanu",
+                        "Anthony Trollope",
+                        "Charles Reade"
+                    ],
+        "answer":  0,
+        "explanation":  "An early detective novel.",
+        "source":  "https://en.wikipedia.org/wiki/The_Moonstone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-010",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Cry, the Beloved Country?",
+        "options":  [
+                        "Alan Paton",
+                        "Nadine Gordimer",
+                        "Peter Abrahams",
+                        "J. M. Coetzee"
+                    ],
+        "answer":  0,
+        "explanation":  "South Africa, 1948.",
+        "source":  "https://en.wikipedia.org/wiki/Cry,_the_Beloved_Country",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Where does the disputed incident happen in A Passage to India?",
+        "options":  [
+                        "In the Marabar Caves",
+                        "At a temple tank",
+                        "On a train",
+                        "In a garden"
+                    ],
+        "answer":  0,
+        "explanation":  "What happened stays unclear.",
+        "source":  "https://en.wikipedia.org/wiki/A_Passage_to_India",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Gilead?",
+        "options":  [
+                        "Marilynne Robinson",
+                        "Anne Tyler",
+                        "Annie Proulx",
+                        "Jane Smiley"
+                    ],
+        "answer":  0,
+        "explanation":  "A letter to a son.",
+        "source":  "https://en.wikipedia.org/wiki/Gilead_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which two cities are in Dickens\u0027s tale of revolution?",
+        "options":  [
+                        "London and Paris",
+                        "London and Rome",
+                        "Paris and Vienna",
+                        "Dublin and London"
+                    ],
+        "answer":  0,
+        "explanation":  "Published in 1859.",
+        "source":  "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the narrator of Gilead by profession?",
+        "options":  [
+                        "A minister",
+                        "A doctor",
+                        "A teacher",
+                        "A farmer"
+                    ],
+        "answer":  0,
+        "explanation":  "John Ames.",
+        "source":  "https://en.wikipedia.org/wiki/Gilead_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the heroine of Their Eyes Were Watching God?",
+        "options":  [
+                        "Janie",
+                        "Sula",
+                        "Celie",
+                        "Pecola"
+                    ],
+        "answer":  0,
+        "explanation":  "She finds her voice.",
+        "source":  "https://en.wikipedia.org/wiki/Their_Eyes_Were_Watching_God",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the letter writer at the centre of The Color Purple?",
+        "options":  [
+                        "Celie",
+                        "Janie",
+                        "Sethe",
+                        "Meridian"
+                    ],
+        "answer":  0,
+        "explanation":  "She grows into freedom.",
+        "source":  "https://en.wikipedia.org/wiki/The_Color_Purple",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the Moonstone?",
+        "options":  [
+                        "A diamond",
+                        "A pearl",
+                        "A meteorite",
+                        "A statue"
+                    ],
+        "answer":  0,
+        "explanation":  "It vanishes.",
+        "source":  "https://en.wikipedia.org/wiki/The_Moonstone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who is the heroine of North and South?",
+        "options":  [
+                        "Margaret Hale",
+                        "Dorothea Brooke",
+                        "Lucy Snowe",
+                        "Mary Barton"
+                    ],
+        "answer":  0,
+        "explanation":  "She moves north.",
+        "source":  "https://en.wikipedia.org/wiki/North_and_South_(Gaskell_novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote A Passage to India?",
+        "options":  [
+                        "E. M. Forster",
+                        "Rudyard Kipling",
+                        "Paul Scott",
+                        "George Orwell"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1924.",
+        "source":  "https://en.wikipedia.org/wiki/E._M._Forster",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote My Antonia?",
+        "options":  [
+                        "Willa Cather",
+                        "Laura Ingalls Wilder",
+                        "Sinclair Lewis",
+                        "Edna Ferber"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1918.",
+        "source":  "https://en.wikipedia.org/wiki/Willa_Cather",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which city is The Age of Innocence set?",
+        "options":  [
+                        "New York",
+                        "Boston",
+                        "Philadelphia",
+                        "Chicago"
+                    ],
+        "answer":  0,
+        "explanation":  "Old society families.",
+        "source":  "https://en.wikipedia.org/wiki/The_Age_of_Innocence",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which city does the heroine of The Bell Jar visit for a summer?",
+        "options":  [
+                        "New York",
+                        "San Francisco",
+                        "London",
+                        "Paris"
+                    ],
+        "answer":  0,
+        "explanation":  "A magazine placement.",
+        "source":  "https://en.wikipedia.org/wiki/The_Bell_Jar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "What is the surname of the family in To the Lighthouse?",
+        "options":  [
+                        "Ramsay",
+                        "Dalloway",
+                        "Pargiter",
+                        "Flanders"
+                    ],
+        "answer":  0,
+        "explanation":  "On Skye.",
+        "source":  "https://en.wikipedia.org/wiki/To_the_Lighthouse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
+    },
+    {
+        "id":  "e81-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Who gives his life for another at the end of A Tale of Two Cities?",
+        "options":  [
+                        "Sydney Carton",
+                        "Charles Darnay",
+                        "Jarvis Lorry",
+                        "Ernest Defarge"
+                    ],
+        "answer":  0,
+        "explanation":  "A far better thing.",
+        "source":  "https://en.wikipedia.org/wiki/Sydney_Carton",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  81
     }
 ]

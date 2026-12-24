@@ -24320,5 +24320,405 @@
                          "Habitat loss and conflict threaten them."
                      ],
         "ask":  "Which animal would you choose for your family\u0027s banner?"
+    },
+    {
+        "id":  "top-988",
+        "title":  "Tigers: the striped solitary hunter",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "The largest of the cats moves almost invisibly through tall grass, despite a coat that seems impossible to miss.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "The tiger is the biggest living cat. Large males can weigh well over two hundred kilograms. Wild populations are found in parts of Asia, from the mangroves of the Bay of Bengal to the snowy forests of the Russian Far East, each living under very different conditions.",
+                     "Unlike lions, adults mostly live alone. Each holds a territory, marking trees with scratches and scent so that neighbours know who is about. A male\u0027s range may overlap those of several females. Encounters are often avoided through these messages, which saves the risk of injury.",
+                     "The stripes break up the outline of the body among reeds and shadows. Many of the animals they hunt, such as deer, do not see orange and green as differently as we do, so the colour that looks so bold to us can blend into vegetation.",
+                     "Every individual\u0027s pattern is unique, like a fingerprint. Researchers set up automatic cameras along trails and compare the stripes on each side to count animals without ever catching them. The pattern is present on the skin as well as in the fur.",
+                     "Hunting relies on stealth. A tiger creeps as close as possible before a short rush and often seizes the throat or neck. Many attempts fail. After a success it may drag the carcass into cover and feed on it over several days.",
+                     "They are strong swimmers and often cool themselves in water, which surprises people who think of cats as hating it. In the Sundarbans they swim between islands, coping with tides and brackish channels in one of the most difficult habitats they occupy.",
+                     "A mother raises her cubs alone, usually two or three. They stay with her for around two years, learning where to find water, how to stalk and what to avoid. A large share of young tigers do not survive to adulthood.",
+                     "Numbers fell catastrophically during the twentieth century through hunting, forest clearance and the loss of prey. Several distinct populations, including those of Bali, Java and the Caspian region, disappeared. Skins, bones and other parts are still targeted by illegal traders.",
+                     "Concerted protection has brought recovery in some countries, notably India and Nepal, through reserves, anti-poaching patrols and corridors linking forests. Progress is uneven, and in parts of South East Asia they have vanished or become extremely rare.",
+                     "Living beside them is not easy. They can kill livestock and, occasionally, people. Conservation succeeds best when villagers share in the benefits, receive fair and prompt compensation and have a voice, rather than being told simply to move out of the way.",
+                     "Many tigers are kept in captivity, not always responsibly. Places that offer cub cuddling or photographs with sedated animals often encourage harmful breeding. Reputable sanctuaries and accredited zoos do not treat them as props, and visitors can choose accordingly.",
+                     "Across Asia the animal appears as guardian, symbol of courage and sign of the zodiac. Korean folk paintings often show one with a magpie, sometimes looking comically foolish, which was a playful way of mocking the powerful.",
+                     "With children, make stripe patterns with thumbprints or paint and see whether anyone can match two. Then hide paper animals in long grass or among striped cloth and discover how quickly a bright shape can vanish.",
+                     "To protect a tiger is to protect the forest it needs, along with the rivers and countless smaller creatures within it. The hope is that the striped shape at dusk remains a living presence and not only a picture."
+                 ],
+        "pointers":  [
+                         "Tigers are solitary and territorial.",
+                         "Stripes provide camouflage and identify individuals.",
+                         "Protection has helped some populations recover."
+                     ],
+        "ask":  "What would you give up to keep a forest wild?"
+    },
+    {
+        "id":  "top-989",
+        "title":  "Inflation: when money buys less",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "A grandparent remembers when a sweet cost a penny. The sweet has not changed much, but the penny has.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "Inflation is a general rise in prices over time, so that each unit of money buys less. One item becoming dearer is not inflation by itself. A poor harvest may lift the price of onions while many other things stay the same or fall.",
+                     "Statisticians measure it with a basket of goods and services that typical households buy: food, rent, transport, clothing and so on. Each is given a weight according to how much people spend on it, and the total is compared from month to month.",
+                     "Your own experience may differ from the official figure. A family that drives long distances feels fuel prices sharply, while a pensioner who heats a draughty home feels energy costs. Poorer households often spend more of their income on essentials.",
+                     "It has several causes. Demand may outrun what an economy can produce. Costs such as energy or shipping may jump. Expectations matter too: if everyone assumes prices will rise, workers ask for more and firms raise prices in advance.",
+                     "The money supply is also involved, especially when governments create large amounts to cover spending they cannot fund otherwise. In extreme cases, called hyperinflation, prices can double within days, savings are destroyed and people return to barter or foreign currency.",
+                     "Many central banks aim for a low and steady rate, often around two per cent a year. A little inflation gives room to adjust and discourages hoarding cash. Too much makes planning difficult and quietly transfers wealth between groups.",
+                     "The usual tool against high inflation is raising interest rates. Borrowing becomes dearer, spending slows and price pressures ease. The medicine has side effects: mortgage payments rise, investment falls and some people lose their jobs.",
+                     "Falling prices, or deflation, may sound pleasant but can be harmful. Shoppers delay purchases, firms earn less and cut staff and debts become heavier in real terms. Japan struggled with very weak or falling prices for a long period.",
+                     "Borrowers with fixed repayments may benefit when wages and prices rise, because the debt shrinks in real value. Savers lose if the interest they earn is below the rate of inflation. What matters is the purchasing power, not the number.",
+                     "A pay rise of three per cent when prices rise by five is in practice a cut. Economists call figures adjusted in this way real. It is worth making the comparison before celebrating or despairing over any headline number.",
+                     "Firms sometimes shrink a package while keeping its price, nicknamed shrinkflation. Checking the price per kilogram or litre on the shelf label reveals it. The same habit often shows that a large size or special offer is not the bargain it appears.",
+                     "Public arguments about blame can be fierce, pointing at governments, companies, unions, wars or central banks. More than one factor is usually at work, and their weight differs from episode to episode. Caution about single explanations is wise.",
+                     "Ask older relatives what a bus fare or loaf cost when they were young, and also what they earned in a week. Work out how many minutes of work each bought then and now. The answer is often surprising in both directions.",
+                     "Money is a promise about what can be had tomorrow. Inflation is the slow or sudden loosening of that promise, and keeping it reasonably firm is one of the less glamorous things that holds everyday life together."
+                 ],
+        "pointers":  [
+                         "Inflation is a broad rise in prices.",
+                         "It has several causes and affects groups differently.",
+                         "Real values account for changes in purchasing power."
+                     ],
+        "ask":  "Which price do you notice most, and why?"
+    },
+    {
+        "id":  "top-990",
+        "title":  "Proportional representation",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "If a party wins a third of the votes, should it win a third of the seats? Countries answer differently.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "Elections turn votes into seats, and the method chosen matters greatly. In the system called first past the post, each district elects one person, the one with the most votes. A party spread thinly can win many votes yet very few seats.",
+                     "Proportional representation tries to match the share of seats to the share of votes. It usually requires districts that elect several members, or a national list. There are many versions, and each makes its own compromises.",
+                     "In list systems voters choose a party, and seats are filled from its list of candidates. Some lists are closed, with the order fixed by the party. Open lists let voters influence which individuals are elected.",
+                     "Mathematical formulas allocate seats when the division is not exact. Names such as D\u0027Hondt and Sainte-Laguë refer to two common ones. They differ slightly in how they treat large and small parties, which can matter in a close contest.",
+                     "Germany and New Zealand combine local representatives with lists that top up each party\u0027s total toward proportionality. Voters have two votes. This keeps a link with a local member while correcting the overall imbalance.",
+                     "Ireland and Malta use the single transferable vote. People rank candidates in order, and surplus or eliminated votes are passed on according to the next preference. Counting takes longer but lets voters choose among individuals, even within one party.",
+                     "Many countries set a threshold, such as five per cent, that a party must reach to win list seats. It reduces fragmentation but means that votes for very small parties may not be represented. Where to set it is a political choice.",
+                     "Supporters argue that fewer votes are wasted, a wider range of views is heard and parliaments often include more women and minorities. They also say that cooperation between parties can produce policies that last beyond one government.",
+                     "Critics reply that coalitions can be slow to form and unstable, that small parties may gain outsized influence and that voters cannot easily remove a government. Deals made after polling day may surprise those who voted.",
+                     "Single member districts offer a clear local representative and often a decisive result. But they can produce large majorities from a minority of votes and make the outcome depend on a few closely fought areas, encouraging tactical voting.",
+                     "No method satisfies every reasonable wish at once. The question is which values a society weighs most: proportionality, local ties, simplicity, stable government or choice. Honest debate compares trade-offs rather than claiming one system is perfect.",
+                     "Changing the rules is delicate because those in power were elected under the old ones. Referendums, citizens\u0027 assemblies and independent commissions have been used so that the decision is not left entirely to parties that stand to gain.",
+                     "Try it at the table. Let everyone vote for a film, a meal or an outing using two methods, such as most first choices and ranked transfers. See whether the winner changes and who feels their preference counted.",
+                     "Some countries also use mixed systems in which the two parts run side by side without correcting one another, which gives a result somewhere between the two approaches. Reading the small print of a system therefore matters, since similar sounding names can produce quite different parliaments.",
+                     "Behind the formulas lies an old democratic question of who is heard. Understanding how your own votes are counted is a useful step, whatever system you would design if you were starting again."
+                 ],
+        "pointers":  [
+                         "Proportional systems link seat shares to vote shares.",
+                         "There are several designs with different effects.",
+                         "Each system involves trade-offs."
+                     ],
+        "ask":  "What matters most to you in a fair vote?"
+    },
+    {
+        "id":  "top-991",
+        "title":  "Monarchy: crowns old and new",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "Some monarchs still rule, many only reign, and a few are chosen by election rather than birth.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "A monarchy is a state headed by a king, queen, emperor, sultan or similar figure who usually holds the position for life. It is among the oldest forms of government, found in ancient Egypt, China, West Africa, Europe and many other places.",
+                     "Rulers have justified their position in various ways: descent from gods, a mandate from Heaven, anointing, conquest or ancient custom. The Chinese idea that Heaven could withdraw its mandate from a bad ruler allowed rebellion to be seen as legitimate.",
+                     "In absolute monarchy the ruler holds supreme power. In constitutional monarchy, law limits it, and elected governments do the governing. The change often came gradually, through struggle and bargaining, and sometimes through revolution and restoration.",
+                     "Britain, Japan, Sweden, Spain, the Netherlands, Belgium, Norway, Denmark and Thailand are among today\u0027s monarchies, though their rules differ. Some monarchs have formal powers that are rarely used; others have very little. Some retain considerable political influence.",
+                     "Several states, including Saudi Arabia and Brunei, remain places where the ruler has very extensive authority. Freedom to criticise the crown also varies, and in some countries insulting the monarch can lead to long prison sentences.",
+                     "Not every throne passes from parent to child. Malaysia\u0027s head of state is chosen in rotation from among the hereditary rulers of nine states. The Pope, head of Vatican City, is elected by cardinals. Many historical kingdoms also used election.",
+                     "Succession rules have often favoured sons. Several European monarchies have changed them so that the eldest child inherits regardless of sex. Disputed succession was once a frequent cause of war, so clear rules served an important purpose.",
+                     "Supporters say that a monarch above party politics can unite people, provide continuity and perform ceremonial duties, leaving elected leaders to govern. Some highly democratic and prosperous countries are monarchies, though that alone does not show the crown caused it.",
+                     "Critics argue that public office should not be inherited, that royal families enjoy wealth and privilege and that ties to empire and slavery need honest examination. Some countries have voted or legislated to become republics, while others have chosen to keep their crown.",
+                     "Republics vary just as widely, from vibrant democracies to harsh dictatorships. The label alone tells us little. More important questions concern elections, courts, a free press, rights and whether power can be checked and peacefully transferred.",
+                     "Traditional rulers continue in many places within republics, such as chiefs and kings in parts of Ghana, Nigeria and Uganda. They may settle disputes, guard customs and speak for communities alongside the official state.",
+                     "Ceremonies attract huge audiences: coronations, weddings, processions. They offer music, costume and a sense of occasion. One can enjoy the spectacle and still ask what it costs, what it symbolises and who is left out.",
+                     "At home, invent a kingdom and write its rules. How is the ruler chosen, what can they not do and how can a bad one be removed? Children often discover constitutional law within ten minutes of the first unfair decree.",
+                     "Royal households also employ many people and maintain palaces, collections and archives that historians study closely. How open those archives are, and how public money is accounted for, are practical questions that can be asked whatever one thinks of the institution itself.",
+                     "A crown is a piece of metal with meaning that people give to it. Whether that meaning should continue is for each society to decide, ideally through open discussion rather than habit or fear."
+                 ],
+        "pointers":  [
+                         "Monarchs may rule absolutely or reign under constitutions.",
+                         "Succession methods vary, including election.",
+                         "Supporters and critics weigh continuity against equality."
+                     ],
+        "ask":  "If you made the rules, how would a leader be removed?"
+    },
+    {
+        "id":  "top-992",
+        "title":  "Happiness: what helps",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "We chase it, measure it and argue about what it is, while it often turns up when we are busy with something else.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "Happiness can mean a passing feeling of joy, a general satisfaction with life or a sense that one\u0027s life is meaningful. These overlap but are not identical. Raising a child may be exhausting on a given day and deeply worthwhile overall.",
+                     "Ancient philosophers discussed it at length. Aristotle\u0027s word, eudaimonia, is often translated as flourishing: living well and exercising one\u0027s best capacities, rather than simply feeling pleasant. Other traditions emphasise contentment, harmony, duty or freedom from craving.",
+                     "Researchers usually ask people to rate their lives or report their moods. Such answers are imperfect but informative. International surveys show that income, health, social support, freedom and trust are linked with how people evaluate their lives.",
+                     "Money matters, especially where it buys security and relief from worry. Extra income tends to make less difference to those already comfortable, though researchers continue to debate exactly how the relationship behaves at higher levels.",
+                     "Close relationships stand out in many studies. A very long study of adult development at Harvard has highlighted the importance of warm ties for health and satisfaction in later life. Quality counts more than a long list of contacts.",
+                     "We adapt. A new purchase or promotion delights for a while and then becomes normal. Experiences shared with others often leave more lasting satisfaction than objects, perhaps because they become stories and are harder to compare.",
+                     "Some simple habits have modest support: physical activity, sufficient sleep, time outdoors, gratitude, helping others and absorbing activities. None is a cure or a guarantee, and what suits one person may irritate another.",
+                     "Pressure to be cheerful can backfire. Sadness, anger and anxiety are normal responses that carry information. Telling someone to look on the bright side may make them feel unheard. Sitting with them is often more helpful.",
+                     "Depression is not simply unhappiness, and willpower alone does not lift it. Persistent low mood, loss of interest, changes in sleep or appetite or thoughts of self harm deserve prompt help from a doctor or other qualified professional.",
+                     "Circumstances matter. Advice about mindset should not distract from poverty, discrimination, unsafe housing or overwork. Societies can influence wellbeing through health care, fair conditions, green spaces and places where people can meet.",
+                     "Looking too hard for it may spoil it. Stopping every few minutes to ask whether one is enjoying oneself interrupts the enjoyment. Attention to a person, a craft or a cause often brings contentment as a by-product.",
+                     "Small pleasures deserve notice: warm bread, a good joke, clean sheets, the dog\u0027s welcome. Savouring one for half a minute longer than usual costs nothing, and describing it to someone else can double it.",
+                     "At the end of the day, let each person name one good moment and one hard one. Including both keeps it honest. Listen without fixing. Over weeks, a family learns what actually lifts and weighs on each member.",
+                     "Comparison can wear contentment away. Scrolling through other people\u0027s holidays and achievements shows their brightest moments without the dull or difficult ones. Noticing this, and deliberately spending a little time on something absorbing instead, is a small change that many people find helpful.",
+                     "A happy life is unlikely to be one without clouds. It may be one with people to share them, something to care about and enough quiet to notice when, for a little while, things are good."
+                 ],
+        "pointers":  [
+                         "Happiness includes feelings, satisfaction and meaning.",
+                         "Relationships and security matter greatly.",
+                         "Persistent low mood deserves professional help."
+                     ],
+        "ask":  "What was one good moment today?"
+    },
+    {
+        "id":  "top-993",
+        "title":  "Beauty: is it in the eye?",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "We argue about whether a song is lovely as if there were something to get right, not merely something we like.",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "Saying that you like liquorice reports your taste, and nobody need agree. Saying that a sunset or a piece of music is beautiful seems to invite others to see it too. Aesthetics, a branch of philosophy, asks what is going on in such judgments.",
+                     "Some ancient thinkers located beauty in the object, especially in proportion, harmony and order. Pythagorean ideas about musical ratios encouraged this view. Plato imagined that lovely things share in a perfect form of Beauty itself, beyond the senses.",
+                     "David Hume argued that beauty is not a quality in things but depends on the mind that views them. Yet he did not think all opinions equal. Practised, attentive and unprejudiced critics could guide us, and works admired across ages had passed a test.",
+                     "Immanuel Kant held that a judgment of beauty rests on feeling and is disinterested, not based on wanting to own or use the object, yet claims the agreement of others. This puzzle of a personal feeling with a universal voice still intrigues.",
+                     "Familiarity, culture and history plainly shape preferences. What one society finds elegant another may find dull or strange. Fashion changes quickly. Yet certain things, such as flowing water or a skilful performance, attract admiration very widely.",
+                     "Some scientists study possible evolutionary roots, for instance liking landscapes with water and open views or symmetrical faces. Such findings describe tendencies. They do not settle which painting is good, or why a broken and irregular thing can move us.",
+                     "Japanese aesthetics offers ideas such as wabi-sabi, an appreciation of the imperfect, weathered and passing. Many traditions judge objects together with their use, so that a bowl is lovely partly because it sits well in the hands.",
+                     "Not all great art is pretty. Tragedy, dissonance and images of suffering can be powerful and truthful. Philosophers have used the word sublime for experiences of vastness or danger that thrill and humble us, such as a storm seen from safety.",
+                     "Ideas of human beauty can be harmful when narrow and relentlessly advertised, favouring certain skin tones, ages or bodies. Edited images set impossible standards. It is worth reminding children and ourselves that a face in real life moves and breathes.",
+                     "Moral and visual language mix: a beautiful gesture, an ugly remark. Some argue that goodness and beauty are linked; others warn that attractive surfaces can hide cruelty. We should be wary of judging character by appearance.",
+                     "Attention may be the key. Something ordinary, such as a puddle, a worn step or a relative\u0027s hands, can become beautiful when looked at slowly. Artists often teach us to see what we had walked past.",
+                     "Disagreement can be fruitful. Instead of saying it is good or bad, try saying what you noticed. Listen for the colour, rhythm or memory the other person heard. You may still disagree, but you will perceive more.",
+                     "Ask each person to bring one beautiful thing to the table and explain it: a stone, a song, a spoon. Forbid mockery. It is surprisingly revealing and can feel more personal than expected.",
+                     "Makers often speak of rightness rather than beauty, the moment when a line, a phrase or a joint finally sits as it should. That sense is learned through long practice, and watching someone adjust their work until it settles can teach a great deal.",
+                     "Whether beauty waits in the world or arises when a mind meets it, the meeting matters. It gives us reasons to pause and to share, saying look at this, in the hope that someone else will."
+                 ],
+        "pointers":  [
+                         "Aesthetics studies judgments of beauty.",
+                         "Philosophers disagree about its objectivity.",
+                         "Culture, attention and familiarity shape what we see."
+                     ],
+        "ask":  "What did you find beautiful that others overlooked?"
+    },
+    {
+        "id":  "top-994",
+        "title":  "Reason or experience: how do we know?",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "Is the mind a blank sheet written on by the senses, or does it bring some knowledge and structure of its own?",
+        "theme":  "k10",
+        "minutes":  4,
+        "body":  [
+                     "How do you know that fire burns or that two and three make five? You might say experience for the first and thinking for the second. Philosophers have argued for centuries about which source is more basic and how far each can reach.",
+                     "Rationalists hold that reason can discover important truths independently of the senses. They often admired mathematics, where conclusions follow with certainty from clear starting points. Some proposed that certain ideas or principles are innate in the mind.",
+                     "Empiricists hold that knowledge of the world comes chiefly from experience. John Locke compared the newborn mind to white paper on which experience writes. Without sensation and reflection upon it, he argued, there would be nothing to think about.",
+                     "Descartes, usually counted among the rationalists, doubted everything he could, including the testimony of his senses, and sought an indubitable foundation in the fact that he was thinking. Spinoza and Leibniz also built ambitious systems by reasoning.",
+                     "Berkeley pushed empiricism to a surprising conclusion, that physical things exist in being perceived. Hume argued that experience cannot prove that the future will resemble the past, so even our confidence about causes rests largely on habit.",
+                     "Immanuel Kant tried to bring the two together. Knowledge begins with experience, he said, but the mind organises it through forms such as space, time and cause. Thoughts without content are empty, and perceptions without concepts are blind.",
+                     "The neat division into two camps is partly a later simplification. Many of the thinkers listed did experiments, reasoned mathematically and corresponded with one another. Labels help as a map but should not replace reading what each person said.",
+                     "Similar questions were explored elsewhere. Indian philosophers analysed the valid sources of knowledge, including perception, inference and testimony. Scholars writing in Arabic, such as Ibn Sina and al-Ghazali, examined certainty and doubt with great subtlety.",
+                     "Testimony deserves attention. Most of what we know, including our own birthday, comes from others. We cannot check everything. The skill lies in judging who is well placed to know, whether they have reason to mislead and whether accounts agree.",
+                     "Modern science combines both strands: observation and experiment, together with mathematical models that sometimes predict things nobody has yet seen. When prediction and measurement clash, something must be revised, though it is not always obvious what.",
+                     "Research on infants suggests that they arrive with some expectations, for instance about objects and faces, and learn enormously from experience. The old debate about nature and learning continues in new forms, with interaction rather than either alone.",
+                     "In everyday quarrels, it helps to ask what would change your mind. If it is a matter of fact, what observation would count? If it concerns logic or values, which step in the reasoning does each person reject?",
+                     "Try a kitchen test. Ask whether a full glass with ice will overflow when the ice melts. Let everyone reason first, then watch. The pleasure lies in being surprised and then working out why the argument succeeded or failed.",
+                     "Humility helps both camps. Our senses can be fooled by illusions, and our reasoning by hidden assumptions or wishful thinking. Checking one against the other, and asking other people to check us, is perhaps the most practical lesson of the whole long debate.",
+                     "We stand on both feet, looking and thinking. A mind that only collected impressions would have a heap, and one that only reasoned might build a splendid castle in the wrong country. Each needs the other."
+                 ],
+        "pointers":  [
+                         "Rationalists stress reason; empiricists stress experience.",
+                         "Kant sought to combine them.",
+                         "Testimony is also a major source of knowledge."
+                     ],
+        "ask":  "What would change your mind about something you feel sure of?"
+    },
+    {
+        "id":  "top-995",
+        "title":  "Slang: language at play",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "Words that baffle parents this year may sound hopelessly dated by the next, or end up in the dictionary.",
+        "theme":  "k16",
+        "minutes":  4,
+        "body":  [
+                     "Slang is informal vocabulary, often playful, vivid and tied to a particular group. It can offer new words for money, friends, food, excitement and disapproval. Every generation tends to think that it invented the practice, and every generation is mistaken.",
+                     "Ancient comic writers and graffiti already contain colourful everyday speech. In London, rhyming slang replaced a word with a phrase that rhymed with it, then often dropped the rhyming part, so that outsiders were left thoroughly puzzled.",
+                     "One function is belonging. Using a term correctly signals that you are one of the group. Using it slightly wrongly signals the opposite, which explains the groans when a parent attempts the latest expression at breakfast.",
+                     "Another is secrecy. Traders, performers, prisoners and persecuted communities have developed coded vocabularies. Polari, used in Britain among some gay men and theatre people when homosexuality was criminalised, allowed conversation that eavesdroppers could not easily follow.",
+                     "French has verlan, which reverses syllables, so that the word itself is named after l\u0027envers, meaning the reverse. Some of its creations have become so familiar that younger speakers have reversed them again to restore their edge.",
+                     "New terms are made by shortening, blending, borrowing from other languages, changing a meaning or using a noun as a verb. Words meaning good have included cool, wicked and sick. Turning a negative into praise is a common move.",
+                     "Many popular expressions originate in particular communities, notably African American English, and spread through music and the internet. Those who borrow them may be praised while the original speakers are judged for the same words, an unfairness worth noticing.",
+                     "Some slang lasts. Booze is centuries old, and OK began as a joke abbreviation in American newspapers in the 1830s. Other terms vanish within months. Nobody can reliably predict which will survive, not even the people coining them.",
+                     "It is not lazy or a sign of a small vocabulary. Skilled speakers move between registers, using one with friends and another in a job interview. Knowing when to switch is a real accomplishment that deserves recognition.",
+                     "Some words are meant to wound, demeaning people for race, sex, disability or other traits. Children may repeat them without understanding. Explain calmly what a term means and why it hurts, rather than only reacting with alarm.",
+                     "Dictionaries record usage rather than granting permission. Lexicographers watch for a word to appear widely over time. An entry may note that it is informal, offensive or dated, information that helps readers to judge the setting.",
+                     "Online life speeds everything up. An expression can travel the world in days, and be adopted by advertisers soon afterwards, at which point many young people drop it. Commercial enthusiasm is a reliable sign that the moment has passed.",
+                     "Hold a slang exchange across the generations. Grandparents offer words from their youth and children offer theirs. Everyone guesses meanings before being told. Keep it kind, and note how many ideas simply repeat in new clothes.",
+                     "Teachers sometimes use it as a doorway into grammar. Pupils who are experts in their own expressions can analyse how those words behave, discovering that informal speech follows rules too, and that they already know far more about language than they suspected when the lesson began.",
+                     "Language is a toy as well as a tool. Slang shows people bending it for fun, closeness and defiance. What sounds like nonsense today may be an ordinary word that a great grandchild uses without a second thought."
+                 ],
+        "pointers":  [
+                         "Slang is informal and linked to groups.",
+                         "It can signal belonging or protect privacy.",
+                         "Some terms fade while others enter general use."
+                     ],
+        "ask":  "Which word from your youth would you revive?"
+    },
+    {
+        "id":  "top-996",
+        "title":  "Mosques: places of prayer",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "From mud walls in Mali to tiled domes in Iran, a simple need for clean space and direction has taken many forms.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "A mosque is a Muslim place of worship. The Arabic word, masjid, means a place of prostration. The essential requirement is modest: a clean space in which worshippers can stand, bow and kneel facing the direction of the Kaaba in Mecca.",
+                     "The Prophet\u0027s house and courtyard in Medina served as an early model, with an open space and a shaded area. Many large buildings since then have kept the courtyard, providing light, air and room for large gatherings.",
+                     "A niche in the wall, called the mihrab, shows the direction of prayer. Beside it in congregational mosques stands the minbar, a stepped pulpit from which the Friday sermon is delivered. The floor is usually covered with carpets or mats.",
+                     "Worshippers perform ablutions before prayer, so there are fountains or washing areas. Shoes are removed to keep the floor clean. Men and women often pray in separate spaces or rows, with arrangements that vary between communities.",
+                     "Minarets are tall towers historically used for the call to prayer. Domes can cover a wide hall and draw the eye upward. Neither is religiously required, and many mosques around the world are plain rooms in ordinary buildings.",
+                     "Because the tradition generally avoids images of people and animals in places of worship, decoration developed through calligraphy, geometry and plant forms. Patterns that could repeat endlessly invite contemplation and show remarkable mathematical skill.",
+                     "Regional styles are striking. The Great Mosque of Córdoba has a forest of columns and striped arches. In Isfahan blue tiles cover vast portals. Ottoman architects such as Sinan balanced great domes above spacious, unified interiors.",
+                     "At Djenné in Mali, the great building of earth bricks is replastered every year in a community festival, with teams carrying mud while others smooth it. In China some mosques resemble temple complexes with wooden halls and curved roofs.",
+                     "They are often much more than prayer halls: places of study, charity, counsel, meals during Ramadan and help for newcomers. Historically some were linked with schools, libraries, hospitals and public kitchens that served the wider neighbourhood.",
+                     "Modern architects have explored new shapes, using concrete, timber, glass and natural light, and some designs give particular care to women\u0027s space and accessibility. Debate about tradition and innovation is as lively here as in any architecture.",
+                     "Attacks on houses of worship of any faith cause lasting fear. Neighbours who offer support after such events, or simply get to know one another beforehand, help to protect the ordinary freedom to gather and pray.",
+                     "Many welcome visitors, especially on open days. Dress modestly, carry or wear a head covering if requested, remove shoes and avoid walking in front of someone praying. Ask before taking photographs.",
+                     "Children can explore geometric design with a compass or circular lids. Draw overlapping circles, then join the points to reveal stars and hexagons. Extend the pattern across several sheets and watch it grow without a natural edge.",
+                     "During festivals the space often overflows, with rows of worshippers extending into courtyards and even streets. Afterwards people embrace, exchange greetings and share sweets, and many families mark the morning with new clothes, visits to relatives and gifts of money for the children.",
+                     "Great or small, the building does one central thing: it turns many people in the same direction. Standing shoulder to shoulder, differences of rank are meant to matter less for the length of a prayer."
+                 ],
+        "pointers":  [
+                         "Mosques provide space for prayer facing Mecca.",
+                         "Key features include the mihrab and washing areas.",
+                         "Architecture varies widely across regions."
+                     ],
+        "ask":  "Which building makes you lower your voice?"
+    },
+    {
+        "id":  "top-997",
+        "title":  "Pagodas: towers of merit",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Tier upon tier of curved roofs rise above East Asian temples, descendants of an ancient Indian mound.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "A pagoda is a tiered tower associated mainly with Buddhism, especially in China, Japan, Korea and Vietnam. The word is also used in English for monuments in Myanmar. Though the forms look very different, many share a purpose of holding or honouring sacred relics.",
+                     "Their ancestor is the Indian stupa, a domed mound containing relics of the Buddha or other revered figures. The stupa at Sanchi is a famous early example. Worshippers walk around it, keeping it on their right, as an act of reverence.",
+                     "As Buddhism travelled east, the form merged with local traditions of multi-storey towers. The mound and its crowning mast shrank into a finial on top, while the tower below grew. Builders used timber, brick, stone and occasionally iron or glazed tiles.",
+                     "Most have an odd number of tiers, often three, five or seven, numbers with auspicious meanings. Many cannot be climbed at all; they are objects of devotion rather than viewing platforms. Others contain stairs and images on each floor.",
+                     "Japanese wooden examples have survived many earthquakes. The five storey tower at Horyuji temple is among the oldest wooden structures in the world. Loosely stacked floors can sway somewhat independently, and engineers still study why they perform so well.",
+                     "A central pillar runs up the middle of many. In some it rests on a stone, and in others it hangs from above without touching the ground. Its exact role in resisting shaking is debated, but it has inspired modern tower design.",
+                     "The Tokyo Skytree, completed in 2012, includes a central concrete column whose vibration control was named in reference to these old towers. It is a pleasing example of ancient craft giving designers a way to think about a new problem.",
+                     "Curving eaves are both beautiful and practical. Wide overhangs carry rain away from wooden walls. Intricate interlocking brackets transfer the weight of heavy tiled roofs to the columns, often with little reliance on metal nails.",
+                     "In Myanmar the gilded Shwedagon rises above Yangon and is deeply venerated. Visitors walk barefoot around its broad platform, pouring water over small shrines associated with the day of the week on which they were born.",
+                     "China\u0027s Giant Wild Goose Pagoda in Xi\u0027an is linked with the monk Xuanzang, who travelled to India in the seventh century and returned with scriptures to translate. His journey later inspired the novel Journey to the West.",
+                     "Europeans became fascinated with them, building garden versions such as the one at Kew in London in the eighteenth century. These borrowed the silhouette, often with little understanding of the religious meaning, as fashions for distant styles tend to do.",
+                     "When visiting one in use, follow local practice: dress modestly, remove shoes where required, move quietly and walk in the customary direction. It is a place of devotion for many, not only a subject for photographs.",
+                     "Build a tiered tower from cups and cardboard squares on a tray. Shake the tray gently. Then add a hanging weight or a central straw and compare. Children enjoy discovering that a little flexibility can help a structure survive.",
+                     "Seen against hills or city lights, the stacked roofs lead the eye upward one step at a time. Whether one shares the faith or not, the rhythm suggests patience, each level resting on the care taken below."
+                 ],
+        "pointers":  [
+                         "Pagodas developed from the Indian stupa.",
+                         "They are usually sacred monuments with tiers.",
+                         "Traditional wooden towers have resisted earthquakes well."
+                     ],
+        "ask":  "What would you place at the heart of a tower?"
+    },
+    {
+        "id":  "top-998",
+        "title":  "The pipe organ: a building that sings",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "Thousands of pipes, several keyboards and a player using both feet can fill a cathedral with one person\u0027s music.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "A pipe organ makes sound by sending air under pressure into pipes. Pressing a key opens a valve, and the pipe speaks for as long as the key is held. Unlike a piano note, the sound does not naturally fade away.",
+                     "Its ancestor is the hydraulis, invented in Alexandria in the third century BC by the engineer Ctesibius, which used water to steady the air pressure. Romans heard it at games and public entertainments, a far cry from its later church associations.",
+                     "In medieval Europe it became established in cathedrals and monasteries. Early instruments could be clumsy and loud, and required several people to work the bellows. Over centuries builders added refinements, more keyboards and sets of pipes with contrasting voices.",
+                     "Pipes range from longer than a house is tall to smaller than a pencil. Long ones give deep notes that are felt in the chest as much as heard. Those visible at the front are often only a small fraction of the whole.",
+                     "Each set of pipes of a particular sound is called a rank. Knobs or tabs called stops bring ranks into play, imitating flutes, strings, reeds and trumpets. The expression pulling out all the stops comes from this practice.",
+                     "The player may use several keyboards, called manuals, and a pedalboard played with the feet. Reading three lines of music at once while changing sounds requires great coordination. Some organists perform in special shoes to slide between pedals.",
+                     "Johann Sebastian Bach was celebrated in his lifetime as a brilliant organist and expert on the instruments. His preludes, fugues and chorale settings remain central. French composers later wrote rich works for large symphonic organs.",
+                     "The room is part of the instrument. A builder adjusts each pipe to suit the space, a process called voicing. Stone walls give a long echo that blends chords, so players often leave tiny gaps and adjust their speed.",
+                     "Temperature changes affect tuning, and dust, damp and worn leather cause faults. Restoration is slow and expensive. Some historic instruments survive with pipes many centuries old, carefully preserving sounds that earlier listeners would have recognised.",
+                     "Smaller ones travelled beyond churches. Fairground and street organs played music from punched cards or pinned barrels, and grand cinema organs accompanied silent films with effects such as bells, drums and bird calls.",
+                     "Digital instruments imitate the sound and are cheaper and easier to maintain. Many congregations use them happily. Enthusiasts argue that moving air in real pipes creates something that loudspeakers cannot fully reproduce. Listen to both and judge.",
+                     "Many churches and concert halls offer free lunchtime recitals. Sit where you like and feel the low notes through the seat. Some organists are delighted to show curious children the console afterwards if asked politely.",
+                     "Blow across the tops of bottles filled to different levels. The shorter the air column, the higher the note. Line up several and try a tune. You have built a very modest relative of the great instrument.",
+                     "Improvisation is a treasured skill among players, especially in France and Germany, where a performer may be handed a melody and asked to build an entire piece on the spot. Listeners often cannot tell that nothing was written down until someone explains afterwards.",
+                     "It is easy to forget that the thunder comes from moving air and one attentive person. When the final chord stops and the building keeps ringing for a moment, the whole room seems to have been playing."
+                 ],
+        "pointers":  [
+                         "Organs sound pipes with pressurised air.",
+                         "They date back to ancient Alexandria.",
+                         "Stops and pedals give great variety."
+                     ],
+        "ask":  "Where have you felt music as well as heard it?"
+    },
+    {
+        "id":  "top-999",
+        "title":  "Tennis: love, deuce and advantage",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "A game with royal ancestors and a puzzling way of counting is now played on city courts around the world.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "Two players or two pairs hit a felt covered ball over a net, trying to make it land in the court so that the opponent cannot return it. The idea is simple. Controlling where the ball goes is what takes years.",
+                     "An older game, now called real or royal tennis, was played indoors by French and English nobles, at first with the palm of the hand. The name is often traced to the French tenez, meaning take this, called out when serving.",
+                     "The modern outdoor version took shape in Britain in the 1870s, helped by lawnmowers and rubber balls that could bounce on grass. The first Wimbledon championship was held in 1877, at a club that had been mainly devoted to croquet.",
+                     "The scoring goes love, fifteen, thirty, forty and game. Its origin is uncertain; a popular story involving a clock face is unproven. Love for zero is sometimes traced to the French word for egg, but that too is doubtful.",
+                     "At forty each the score is deuce, and a player must win two points in a row. Games make up sets, and sets make up matches. A tiebreak usually settles a set that reaches six games all.",
+                     "The four great tournaments are the Australian Open, the French Open, Wimbledon and the US Open. They differ in surface: clay slows the ball and lifts it high, grass keeps it low and fast and hard courts lie between.",
+                     "Equality was fought for. In 1973 Billie Jean King and others formed an association for women players and campaigned for fair prize money, and that year the US Open offered equal amounts. The other majors took much longer to follow.",
+                     "Althea Gibson broke the colour barrier at the major championships in the 1950s. Arthur Ashe became a champion and a voice against apartheid. Venus and Serena Williams, from public courts in California, transformed the power and reach of the sport.",
+                     "Wheelchair tennis, developed from the 1970s, allows the ball to bounce twice. It is played on the same courts with the same rackets and net, and has its own events at the major tournaments and the Paralympic Games.",
+                     "It offers running, balance, coordination and quick decisions, and can be played into old age. Warm up, build up gradually and take elbow or shoulder pain seriously. Coaching can help with technique before bad habits settle.",
+                     "Cost and access vary. Private clubs can be expensive and intimidating, while public courts, school schemes and borrowed rackets open the door. Related games such as table tennis, badminton and padel offer other ways in.",
+                     "Courtesy is part of play: calling lines honestly, waiting until a neighbouring rally finishes before fetching your ball and shaking hands at the end. Watching young players apologise for a lucky net cord is rather charming.",
+                     "At home, use a balloon and paper plate rackets over a string tied between chairs. The slow flight gives small children and grandparents time to reach it. Count rallies together instead of points, and try to beat your record.",
+                     "Rackets have changed greatly, from heavy wooden frames strung with gut to light composites with synthetic strings. The newer equipment allows harder hitting and more spin, which has altered tactics, with rallies now often fought from the baseline rather than at the net.",
+                     "Every match is a long conversation in which each shot answers the last. Much of it is waiting, adjusting and recovering from mistakes, and the next point always begins again from nothing, or rather from love."
+                 ],
+        "pointers":  [
+                         "Modern lawn tennis developed in 1870s Britain.",
+                         "Surfaces change how the game plays.",
+                         "Players campaigned for equality and wider access."
+                     ],
+        "ask":  "What mistake do you need to leave behind before the next point?"
+    },
+    {
+        "id":  "top-1000",
+        "title":  "Weddings: promises in company",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Rings, garlands, a shared cup or a simple signature: the details differ, the wish to be witnessed is widespread.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Across the world people mark the beginning of a marriage with ceremony. It may be a registry office with two witnesses or several days of feasting. In each case a private bond is declared before others, who are asked to recognise and support it.",
+                     "For much of history marriage was closely tied to property, family alliances, inheritance and children, and couples often had limited choice. The ideal of marrying mainly for love became dominant in some societies only in recent centuries.",
+                     "Forced and child marriage still occur and cause serious harm. Free and full consent of both people is recognised as a human right in the Universal Declaration of 1948, which also speaks of equal rights in marriage.",
+                     "Customs are wonderfully varied. Many Hindu couples walk around a sacred fire. Jewish couples stand under a canopy and often a glass is broken. In Chinese tradition tea may be offered to elders. Yoruba celebrations include abundant gifts and dancing.",
+                     "Rings are common but not universal. The Romans used them, and the belief that a vein runs from the fourth finger to the heart is an old and charming error. Some people wear bangles, necklaces or nothing at all.",
+                     "The white dress is often traced to Queen Victoria\u0027s wedding in 1840, which popularised it in Britain and beyond. Before that many brides wore their best dress of any colour. In several Asian traditions red signifies good fortune.",
+                     "Laws about who may marry have changed. Bans on marriage between people of different races were struck down in the United States in 1967. Since 2001, when the Netherlands led the way, a growing number of countries have recognised same sex marriage.",
+                     "Money can weigh heavily. Lavish expectations leave some couples or parents in debt. Dowry, bride price and other transfers carry different meanings and can become coercive. A generous celebration need not be an expensive one.",
+                     "Planning is a first test of partnership: whose guests, which customs, how much to spend. Interfaith and intercultural couples may weave two sets of traditions together, which takes patience and often produces the most memorable moments.",
+                     "Not everyone wishes to marry, and committed households take many forms. Guests can be sensitive by not asking single friends when it will be their turn, or childless couples about plans that may be painful to discuss.",
+                     "The day is not the marriage. Studies and common experience suggest that respect, kindness during disagreement and shared responsibility matter far more over time than flowers or photographs. Seeking help when troubled is a sign of care.",
+                     "Guests have a role beyond eating cake. Witnesses can later offer meals when a baby arrives, listen when times are hard and remind the couple of what they promised. Community is part of what the ceremony asks for.",
+                     "If there is a married couple in your family, ask about their day: what went wrong, who cried, what they ate. The mishaps are usually retold with more affection than the things that went to plan.",
+                     "Sometimes the smallest ceremonies are the most affecting: two people, a registrar and a borrowed witness, followed by lunch. Couples who marry quietly may later hold a gathering, or may simply keep the day as something that belongs especially to them.",
+                     "Words spoken in a few minutes are lived out over years of ordinary mornings. The ceremony cannot do that work, but it can give people a moment to look back to, surrounded by faces that wished them well."
+                 ],
+        "pointers":  [
+                         "Wedding customs differ widely.",
+                         "Free consent is essential.",
+                         "The lasting relationship matters more than the event."
+                     ],
+        "ask":  "What promise is worth making in front of others?"
     }
 ]

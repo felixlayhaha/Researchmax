@@ -14865,5 +14865,200 @@
         "start":  "Enjoy the maps and the narrator.",
         "together":  "Pack an imaginary runaway suitcase.",
         "ask":  "What would you have taken at twelve?"
+    },
+    {
+        "id":  "ent-pick-988",
+        "theme":  "e1",
+        "title":  "The Bell Jar",
+        "hook":  "A gifted young woman wins a summer in New York and feels herself closing in.",
+        "medium":  "Novel · US · 1963",
+        "body":  [
+                     "Sylvia Plath writes with sharp wit and clarity.",
+                     "It follows depression, treatment and a suicide attempt.",
+                     "Readers for whom this is close may prefer another time."
+                 ],
+        "start":  "Choose a period when you feel steady.",
+        "together":  "Talk about pressures to choose one life.",
+        "ask":  "What helps someone feel less shut in?"
+    },
+    {
+        "id":  "ent-pick-989",
+        "theme":  "e6",
+        "title":  "To the Lighthouse",
+        "hook":  "A family plans a boat trip that takes ten years to happen.",
+        "medium":  "Novel · UK · 1927",
+        "body":  [
+                     "Virginia Woolf moves through the minds at a holiday house.",
+                     "A short middle section lets time do terrible work.",
+                     "It asks for slow reading and rewards it."
+                 ],
+        "start":  "Read the dinner scene aloud.",
+        "together":  "Each recall a house you stayed in.",
+        "ask":  "What did a parent hold together?"
+    },
+    {
+        "id":  "ent-pick-990",
+        "theme":  "e2",
+        "title":  "Invisible Man",
+        "hook":  "A young Black man finds that people see only their idea of him.",
+        "medium":  "Novel · US · 1952",
+        "body":  [
+                     "Ralph Ellison\u0027s narrator moves from the South to Harlem.",
+                     "The writing is dreamlike, furious and funny.",
+                     "It contains violence and racist abuse."
+                 ],
+        "start":  "Read the prologue twice.",
+        "together":  "Discuss when you felt unseen.",
+        "ask":  "Whom do you fail to see?"
+    },
+    {
+        "id":  "ent-pick-991",
+        "theme":  "e8",
+        "title":  "Their Eyes Were Watching God",
+        "hook":  "Janie tells a friend how she came to find her own voice.",
+        "medium":  "Novel · US · 1937",
+        "body":  [
+                     "Zora Neale Hurston gives Black Southern speech its full music.",
+                     "Three marriages teach Janie different things.",
+                     "The hurricane chapters are gripping."
+                 ],
+        "start":  "Hear the dialogue in your head or aloud.",
+        "together":  "Share a story as you would on a porch.",
+        "ask":  "When did you find your own voice?"
+    },
+    {
+        "id":  "ent-pick-992",
+        "theme":  "e16",
+        "title":  "The Color Purple",
+        "hook":  "Celie writes letters about a life that slowly opens into freedom.",
+        "medium":  "Novel · US · 1982",
+        "body":  [
+                     "Alice Walker begins with severe abuse.",
+                     "Friendship and love between women bring change.",
+                     "The later pages are full of joy."
+                 ],
+        "start":  "Know that the opening is very hard.",
+        "together":  "Write a letter you may or may not send.",
+        "ask":  "Who showed you that you mattered?"
+    },
+    {
+        "id":  "ent-pick-993",
+        "theme":  "e9",
+        "title":  "My Ántonia",
+        "hook":  "A man remembers an immigrant girl and the Nebraska prairie of his youth.",
+        "medium":  "Novel · US · 1918",
+        "body":  [
+                     "Willa Cather\u0027s prose is clear and spacious.",
+                     "Hardship and resilience sit side by side.",
+                     "Some attitudes reflect their time."
+                 ],
+        "start":  "Let the landscape set the pace.",
+        "together":  "Ask an elder about a childhood companion.",
+        "ask":  "Which place shaped you?"
+    },
+    {
+        "id":  "ent-pick-994",
+        "theme":  "e4",
+        "title":  "The Age of Innocence",
+        "hook":  "A man engaged to the right woman falls for her unconventional cousin.",
+        "medium":  "Novel · US · 1920",
+        "body":  [
+                     "Edith Wharton dissects old New York society with precision.",
+                     "Much is decided by what is not said.",
+                     "The final chapter is quietly devastating."
+                 ],
+        "start":  "Watch the manners for hidden moves.",
+        "together":  "Debate the last decision.",
+        "ask":  "Which unwritten rule governs you?"
+    },
+    {
+        "id":  "ent-pick-995",
+        "theme":  "e12",
+        "title":  "North and South",
+        "hook":  "A southern vicar\u0027s daughter moves to a smoky mill town.",
+        "medium":  "Novel · UK · 1855",
+        "body":  [
+                     "Elizabeth Gaskell pairs a romance with a strike.",
+                     "Workers and owners each get a hearing.",
+                     "Margaret Hale is brave and sometimes wrong."
+                 ],
+        "start":  "Stay through the move north.",
+        "together":  "Argue one side of the dispute, then swap.",
+        "ask":  "When did you change your mind about a place?"
+    },
+    {
+        "id":  "ent-pick-996",
+        "theme":  "e3",
+        "title":  "The Moonstone",
+        "hook":  "A sacred diamond vanishes from an English country house.",
+        "medium":  "Novel · UK · 1868",
+        "body":  [
+                     "Wilkie Collins lets several narrators take turns.",
+                     "It is an early and very enjoyable detective story.",
+                     "Its treatment of empire repays discussion."
+                 ],
+        "start":  "Keep a list of suspects.",
+        "together":  "Guess the thief before each new narrator.",
+        "ask":  "Whose account would you trust?"
+    },
+    {
+        "id":  "ent-pick-997",
+        "theme":  "e15",
+        "title":  "Cry, the Beloved Country",
+        "hook":  "A rural priest travels to Johannesburg to find his missing son.",
+        "medium":  "Novel · South Africa · 1948",
+        "body":  [
+                     "Alan Paton writes in a grave, rhythmic style.",
+                     "Two fathers are joined by a tragedy.",
+                     "It was published as apartheid began to be imposed."
+                 ],
+        "start":  "Read the opening description slowly.",
+        "together":  "Discuss what repair could look like.",
+        "ask":  "Can grief bring strangers together?"
+    },
+    {
+        "id":  "ent-pick-998",
+        "theme":  "e18",
+        "title":  "A Passage to India",
+        "hook":  "An outing to some caves leads to an accusation that divides a city.",
+        "medium":  "Novel · UK · 1924",
+        "body":  [
+                     "E. M. Forster examines friendship under colonial rule.",
+                     "What happened in the cave stays uncertain.",
+                     "It is a British view and can be read alongside Indian ones."
+                 ],
+        "start":  "Notice who is invited where.",
+        "together":  "Talk about barriers to friendship.",
+        "ask":  "What makes trust difficult between unequals?"
+    },
+    {
+        "id":  "ent-pick-999",
+        "theme":  "e10",
+        "title":  "Gilead",
+        "hook":  "An elderly minister writes to the young son he will not see grow up.",
+        "medium":  "Novel · US · 2004",
+        "body":  [
+                     "Marilynne Robinson\u0027s voice is patient and luminous.",
+                     "An old friend\u0027s son returns and tests his charity.",
+                     "Little happens, and much is felt."
+                 ],
+        "start":  "Read a few pages at a time.",
+        "together":  "Each write a page to someone in the future.",
+        "ask":  "What would you want them to know?"
+    },
+    {
+        "id":  "ent-pick-1000",
+        "theme":  "e14",
+        "title":  "A Tale of Two Cities",
+        "hook":  "London and Paris, love and revolution, and one great sacrifice.",
+        "medium":  "Novel · UK · 1859",
+        "body":  [
+                     "Charles Dickens builds toward a tense climax.",
+                     "The opening lines are famous for good reason.",
+                     "The violence of the Terror is vivid."
+                 ],
+        "start":  "Be patient with the early coach journey.",
+        "together":  "Read the first and last pages aloud.",
+        "ask":  "What makes a life count?"
     }
 ]
