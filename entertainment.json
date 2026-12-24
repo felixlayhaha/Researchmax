@@ -13890,5 +13890,200 @@
         "start":  "A lovely choice for winter.",
         "together":  "Write each other a short letter.",
         "ask":  "Who is different on paper than in person?"
+    },
+    {
+        "id":  "ent-pick-923",
+        "theme":  "e1",
+        "title":  "Miracle on 34th Street",
+        "hook":  "A kindly man insists that he really is Santa Claus, and it ends up in court.",
+        "medium":  "Film · US · 1947",
+        "body":  [
+                     "A sceptical mother and daughter are slowly won over.",
+                     "Edmund Gwenn is a delightful Kris Kringle.",
+                     "Gentle and witty, it pokes fun at commerce while defending imagination."
+                 ],
+        "start":  "A good choice for Christmas Eve.",
+        "together":  "Argue the case for something you cannot prove.",
+        "ask":  "What do you choose to believe in?"
+    },
+    {
+        "id":  "ent-pick-924",
+        "theme":  "e16",
+        "title":  "The Snowman",
+        "hook":  "A boy\u0027s snowman comes to life and takes him flying through the night.",
+        "medium":  "Animated film · UK · 1982",
+        "body":  [
+                     "It adapts Raymond Briggs\u0027s wordless picture book.",
+                     "Soft crayon-like drawing carries the story with music.",
+                     "The ending is quietly sad."
+                 ],
+        "start":  "Twenty-six minutes, ideal before bed.",
+        "together":  "Draw a friend you would bring to life.",
+        "ask":  "How do you talk about things that melt away?"
+    },
+    {
+        "id":  "ent-pick-925",
+        "theme":  "e6",
+        "title":  "The Polar Express",
+        "hook":  "A doubting boy boards a midnight train to the North Pole.",
+        "medium":  "Picture book · US · 1985",
+        "body":  [
+                     "Chris Van Allsburg\u0027s rich pictures make a short text feel vast.",
+                     "A sleigh bell becomes a test of belief.",
+                     "It reads aloud in a few minutes."
+                 ],
+        "start":  "Read by a lamp with a small bell nearby.",
+        "together":  "Say what you would ask for as a first gift.",
+        "ask":  "What can you still hear that you heard as a child?"
+    },
+    {
+        "id":  "ent-pick-926",
+        "theme":  "e2",
+        "title":  "The Gift of the Magi",
+        "hook":  "A young couple with almost no money each find a way to buy a present.",
+        "medium":  "Short story · US · 1905",
+        "body":  [
+                     "O. Henry tells it with a famous twist.",
+                     "The sacrifices are foolish and wise at the same time.",
+                     "It takes about a quarter of an hour to read."
+                 ],
+        "start":  "Read it aloud as a couple.",
+        "together":  "Exchange a gift that costs nothing.",
+        "ask":  "What would you give up for the other?"
+    },
+    {
+        "id":  "ent-pick-927",
+        "theme":  "e3",
+        "title":  "A Child\u0027s Christmas in Wales",
+        "hook":  "A poet remembers snows, uncles and presents, all running together.",
+        "medium":  "Prose · Wales · 1950s",
+        "body":  [
+                     "Dylan Thomas piles up playful, musical phrases.",
+                     "Memory exaggerates cheerfully.",
+                     "Hearing it read is half the pleasure."
+                 ],
+        "start":  "Find a recording or read it slowly.",
+        "together":  "Tell one holiday memory with all the exaggeration it deserves.",
+        "ask":  "Which Christmas blends into all the others?"
+    },
+    {
+        "id":  "ent-pick-928",
+        "theme":  "e9",
+        "title":  "Elf",
+        "hook":  "A human raised among elves goes to New York to find his father.",
+        "medium":  "Film · US · 2003",
+        "body":  [
+                     "Will Ferrell plays wholehearted innocence.",
+                     "Silly jokes lead to a real question about belonging.",
+                     "It has become a modern holiday favourite."
+                 ],
+        "start":  "Good for a relaxed family evening.",
+        "together":  "Make an elaborate breakfast, sensibly.",
+        "ask":  "Who could use your enthusiasm?"
+    },
+    {
+        "id":  "ent-pick-929",
+        "theme":  "e12",
+        "title":  "Arthur Christmas",
+        "hook":  "One child\u0027s present has been missed, and Santa\u0027s clumsy younger son sets out to deliver it.",
+        "medium":  "Animated film · UK and US · 2011",
+        "body":  [
+                     "Aardman imagines a high-tech delivery operation.",
+                     "Three generations of Santas disagree about how to do things.",
+                     "It is funny and unexpectedly thoughtful."
+                 ],
+        "start":  "Suits most ages.",
+        "together":  "Draw up your family\u0027s delivery plan.",
+        "ask":  "Does every single person count?"
+    },
+    {
+        "id":  "ent-pick-930",
+        "theme":  "e8",
+        "title":  "Home Alone",
+        "hook":  "A boy left behind by mistake defends the house against two burglars.",
+        "medium":  "Film · US · 1990",
+        "body":  [
+                     "Macaulay Culkin carries the film with cheek and courage.",
+                     "The slapstick traps are famous.",
+                     "A side story about a lonely neighbour gives it warmth."
+                 ],
+        "start":  "Remind young viewers that the traps are not for trying.",
+        "together":  "Plan what everyone should do if left in charge.",
+        "ask":  "Which neighbour have you misjudged?"
+    },
+    {
+        "id":  "ent-pick-931",
+        "theme":  "e14",
+        "title":  "Charlie Brown Christmas",
+        "hook":  "A gloomy boy tries to find what the season is really about, with a very small tree.",
+        "medium":  "Animated special · US · 1965",
+        "body":  [
+                     "Children voice the characters, which gives it charm.",
+                     "Vince Guaraldi\u0027s jazz score is beloved in its own right.",
+                     "It gently questions commercialism."
+                 ],
+        "start":  "It is short and calm.",
+        "together":  "Decorate the humblest thing in the house.",
+        "ask":  "What overlooked thing needs a little care?"
+    },
+    {
+        "id":  "ent-pick-932",
+        "theme":  "e4",
+        "title":  "The Best Christmas Pageant Ever",
+        "hook":  "The worst-behaved children in town take over the Nativity play.",
+        "medium":  "Novel · US · 1972",
+        "body":  [
+                     "Barbara Robinson\u0027s short comedy is told by a child.",
+                     "The unruly Herdmans hear the story as if for the first time.",
+                     "Laughter turns into something tender."
+                 ],
+        "start":  "Read a chapter each evening.",
+        "together":  "Cast your household in a play.",
+        "ask":  "Who sees a familiar story freshly?"
+    },
+    {
+        "id":  "ent-pick-933",
+        "theme":  "e18",
+        "title":  "Tokyo Godfathers",
+        "hook":  "Three homeless companions find a baby on Christmas Eve and search for its family.",
+        "medium":  "Animated film · Japan · 2003",
+        "body":  [
+                     "Satoshi Kon mixes coincidence, comedy and pain.",
+                     "Each of the three carries a past.",
+                     "It is for older viewers, lively and humane."
+                 ],
+        "start":  "For adults and mature teens.",
+        "together":  "Talk about what makes a family.",
+        "ask":  "Who have you stopped seeing on your street?"
+    },
+    {
+        "id":  "ent-pick-934",
+        "theme":  "e15",
+        "title":  "The Box of Delights",
+        "hook":  "A boy is entrusted with a magical box as villains close in before Christmas.",
+        "medium":  "Novel · UK · 1935",
+        "body":  [
+                     "John Masefield weaves snow, time travel and old magic.",
+                     "The adventure moves briskly and strangely.",
+                     "A television version of the 1980s is fondly remembered."
+                 ],
+        "start":  "Best read across the days of the holiday.",
+        "together":  "Fill a small box with things that delight you.",
+        "ask":  "What would you keep safe at any cost?"
+    },
+    {
+        "id":  "ent-pick-935",
+        "theme":  "e7",
+        "title":  "Love Actually",
+        "hook":  "Several tangled stories of love in London run up to Christmas.",
+        "medium":  "Film · UK · 2003",
+        "body":  [
+                     "Richard Curtis gathers a large cast.",
+                     "Some threads are sweet and funny, others painful.",
+                     "Attitudes in a few of them have aged awkwardly, which gives plenty to discuss."
+                 ],
+        "start":  "For adults.",
+        "together":  "Choose your favourite and least favourite story.",
+        "ask":  "Which gesture would feel loving, and which would not?"
     }
 ]

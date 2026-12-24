@@ -68132,5 +68132,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  75
+    },
+    {
+        "id":  "k76-001",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What event does Christmas celebrate?",
+        "options":  [
+                        "The birth of Jesus",
+                        "The Last Supper",
+                        "The flight from Egypt",
+                        "The founding of Rome"
+                    ],
+        "answer":  0,
+        "explanation":  "The Gospels give no date.",
+        "source":  "https://en.wikipedia.org/wiki/Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-002",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which mountain range was the potato domesticated?",
+        "options":  [
+                        "Andes",
+                        "Alps",
+                        "Himalayas",
+                        "Rockies"
+                    ],
+        "answer":  0,
+        "explanation":  "Peru and Bolivia.",
+        "source":  "https://en.wikipedia.org/wiki/Potato",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-003",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "In which present-day country were 14,000-year-old flatbread crumbs found?",
+        "options":  [
+                        "Jordan",
+                        "Italy",
+                        "China",
+                        "Mexico"
+                    ],
+        "answer":  0,
+        "explanation":  "It predates farming.",
+        "source":  "https://en.wikipedia.org/wiki/Bread",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-004",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which year was the Football Association founded?",
+        "options":  [
+                        "1863",
+                        "1904",
+                        "1930",
+                        "1885"
+                    ],
+        "answer":  0,
+        "explanation":  "In London.",
+        "source":  "https://en.wikipedia.org/wiki/The_Football_Association",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-005",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which industrialist funded over 2,500 libraries?",
+        "options":  [
+                        "Andrew Carnegie",
+                        "John D. Rockefeller",
+                        "Henry Ford",
+                        "J. P. Morgan"
+                    ],
+        "answer":  0,
+        "explanation":  "In several countries.",
+        "source":  "https://en.wikipedia.org/wiki/Carnegie_library",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-006",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Which painting gave Impressionism its name?",
+        "options":  [
+                        "Impression, Sunrise",
+                        "Water Lilies",
+                        "The Starry Night",
+                        "Luncheon of the Boating Party"
+                    ],
+        "answer":  0,
+        "explanation":  "Monet painted it.",
+        "source":  "https://en.wikipedia.org/wiki/Impression,_Sunrise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-007",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What are the earliest substantial Chinese writings found on?",
+        "options":  [
+                        "Oracle bones",
+                        "Silk scrolls",
+                        "Paper books",
+                        "Bronze coins"
+                    ],
+        "answer":  0,
+        "explanation":  "Late Shang dynasty.",
+        "source":  "https://en.wikipedia.org/wiki/Oracle_bone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-008",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which laboratory demonstrated a practical silicon solar cell in 1954?",
+        "options":  [
+                        "Bell Laboratories",
+                        "Los Alamos",
+                        "CERN",
+                        "Xerox PARC"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a milestone.",
+        "source":  "https://en.wikipedia.org/wiki/Solar_cell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-009",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who first produced and detected radio waves in the laboratory in the 1880s?",
+        "options":  [
+                        "Heinrich Hertz",
+                        "Thomas Edison",
+                        "Samuel Morse",
+                        "Alexander Bell"
+                    ],
+        "answer":  0,
+        "explanation":  "The unit of frequency honours him.",
+        "source":  "https://en.wikipedia.org/wiki/Heinrich_Hertz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-010",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Who wrote Le Morte d\u0027Arthur?",
+        "options":  [
+                        "Thomas Malory",
+                        "Geoffrey Chaucer",
+                        "Geoffrey of Monmouth",
+                        "Edmund Spenser"
+                    ],
+        "answer":  0,
+        "explanation":  "Caxton printed it in 1485.",
+        "source":  "https://en.wikipedia.org/wiki/Le_Morte_d%27Arthur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-011",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which psychologist used the 2-4-6 task?",
+        "options":  [
+                        "Peter Wason",
+                        "Daniel Kahneman",
+                        "Solomon Asch",
+                        "Jean Piaget"
+                    ],
+        "answer":  0,
+        "explanation":  "It showed a testing habit.",
+        "source":  "https://en.wikipedia.org/wiki/Peter_Cathcart_Wason",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-012",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Who wrote that man is born free and everywhere he is in chains?",
+        "options":  [
+                        "Rousseau",
+                        "Hobbes",
+                        "Locke",
+                        "Voltaire"
+                    ],
+        "answer":  0,
+        "explanation":  "The Social Contract, 1762.",
+        "source":  "https://en.wikipedia.org/wiki/The_Social_Contract",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-013",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "In which type of auction does the price start high and fall?",
+        "options":  [
+                        "Dutch",
+                        "English",
+                        "Sealed bid",
+                        "Silent"
+                    ],
+        "answer":  0,
+        "explanation":  "Used in flower markets.",
+        "source":  "https://en.wikipedia.org/wiki/Dutch_auction",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-014",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Who commissioned the first commercial Christmas card in 1843?",
+        "options":  [
+                        "Henry Cole",
+                        "Charles Dickens",
+                        "Prince Albert",
+                        "Rowland Hill"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in London.",
+        "source":  "https://en.wikipedia.org/wiki/Christmas_card",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What disease destroyed Ireland\u0027s potato crops from 1845?",
+        "options":  [
+                        "Blight",
+                        "Rust",
+                        "Wilt",
+                        "Mosaic virus"
+                    ],
+        "answer":  0,
+        "explanation":  "A water mould caused it.",
+        "source":  "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Where was the first men\u0027s football World Cup held?",
+        "options":  [
+                        "Uruguay",
+                        "Italy",
+                        "Brazil",
+                        "England"
+                    ],
+        "answer":  0,
+        "explanation":  "In 1930.",
+        "source":  "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which American woman exhibited with the Impressionists?",
+        "options":  [
+                        "Mary Cassatt",
+                        "Georgia O\u0027Keeffe",
+                        "Lee Krasner",
+                        "Grandma Moses"
+                    ],
+        "answer":  0,
+        "explanation":  "She often painted mothers and children.",
+        "source":  "https://en.wikipedia.org/wiki/Mary_Cassatt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-018",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "What system writes Mandarin sounds with Latin letters?",
+        "options":  [
+                        "Pinyin",
+                        "Kanji",
+                        "Hangul",
+                        "Katakana"
+                    ],
+        "answer":  0,
+        "explanation":  "It helps typing.",
+        "source":  "https://en.wikipedia.org/wiki/Pinyin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-019",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What device turns solar direct current into alternating current?",
+        "options":  [
+                        "Inverter",
+                        "Transformer",
+                        "Capacitor",
+                        "Dynamo"
+                    ],
+        "answer":  0,
+        "explanation":  "Homes use alternating current.",
+        "source":  "https://en.wikipedia.org/wiki/Power_inverter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What does FM stand for?",
+        "options":  [
+                        "Frequency modulation",
+                        "Fixed modulation",
+                        "Field magnet",
+                        "Fast messaging"
+                    ],
+        "answer":  0,
+        "explanation":  "It reduces crackle.",
+        "source":  "https://en.wikipedia.org/wiki/Frequency_modulation",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-021",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Who wrote Leviathan?",
+        "options":  [
+                        "Thomas Hobbes",
+                        "John Locke",
+                        "David Hume",
+                        "Francis Bacon"
+                    ],
+        "answer":  0,
+        "explanation":  "Published in 1651.",
+        "source":  "https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-022",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is it called when the auction winner has overestimated the value?",
+        "options":  [
+                        "Winner\u0027s curse",
+                        "Sunk cost",
+                        "Moral hazard",
+                        "Price floor"
+                    ],
+        "answer":  0,
+        "explanation":  "Uncertain value causes it.",
+        "source":  "https://en.wikipedia.org/wiki/Winner%27s_curse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-023",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  3,
+        "question":  "Which French writer introduced Lancelot\u0027s love for Guinevere?",
+        "options":  [
+                        "Chretien de Troyes",
+                        "Francois Villon",
+                        "Rabelais",
+                        "Marie de France"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote in the twelfth century.",
+        "source":  "https://en.wikipedia.org/wiki/Lancelot,_the_Knight_of_the_Cart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "k76-024",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  3,
+        "question":  "Where was Silent Night first performed in 1818?",
+        "options":  [
+                        "Near Salzburg",
+                        "In Rome",
+                        "In London",
+                        "In Prague"
+                    ],
+        "answer":  0,
+        "explanation":  "With guitar.",
+        "source":  "https://en.wikipedia.org/wiki/Silent_Night",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which film does a man go to court over being Santa Claus?",
+        "options":  [
+                        "Miracle on 34th Street",
+                        "Elf",
+                        "Home Alone",
+                        "Scrooge"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1947.",
+        "source":  "https://en.wikipedia.org/wiki/Miracle_on_34th_Street",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-002",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who wrote the picture book The Snowman?",
+        "options":  [
+                        "Raymond Briggs",
+                        "Quentin Blake",
+                        "Judith Kerr",
+                        "Eric Carle"
+                    ],
+        "answer":  0,
+        "explanation":  "It has no words.",
+        "source":  "https://en.wikipedia.org/wiki/The_Snowman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created The Polar Express?",
+        "options":  [
+                        "Chris Van Allsburg",
+                        "Maurice Sendak",
+                        "Dr. Seuss",
+                        "Shel Silverstein"
+                    ],
+        "answer":  0,
+        "explanation":  "A train goes north.",
+        "source":  "https://en.wikipedia.org/wiki/The_Polar_Express",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Gift of the Magi?",
+        "options":  [
+                        "O. Henry",
+                        "Mark Twain",
+                        "Edgar Allan Poe",
+                        "Jack London"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a twist.",
+        "source":  "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote A Child\u0027s Christmas in Wales?",
+        "options":  [
+                        "Dylan Thomas",
+                        "R. S. Thomas",
+                        "Roald Dahl",
+                        "Seamus Heaney"
+                    ],
+        "answer":  0,
+        "explanation":  "A poet\u0027s memories.",
+        "source":  "https://en.wikipedia.org/wiki/A_Child%27s_Christmas_in_Wales",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-006",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who stars as Buddy in Elf?",
+        "options":  [
+                        "Will Ferrell",
+                        "Jim Carrey",
+                        "Steve Carell",
+                        "Ben Stiller"
+                    ],
+        "answer":  0,
+        "explanation":  "He goes to New York.",
+        "source":  "https://en.wikipedia.org/wiki/Elf_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-007",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which studio made Arthur Christmas?",
+        "options":  [
+                        "Aardman",
+                        "Laika",
+                        "Ghibli",
+                        "Illumination"
+                    ],
+        "answer":  0,
+        "explanation":  "With Sony Pictures.",
+        "source":  "https://en.wikipedia.org/wiki/Arthur_Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Kevin in Home Alone?",
+        "options":  [
+                        "Macaulay Culkin",
+                        "Haley Joel Osment",
+                        "Elijah Wood",
+                        "Jake Lloyd"
+                    ],
+        "answer":  0,
+        "explanation":  "He sets traps.",
+        "source":  "https://en.wikipedia.org/wiki/Home_Alone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-009",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who composed the jazz score for A Charlie Brown Christmas?",
+        "options":  [
+                        "Vince Guaraldi",
+                        "Dave Brubeck",
+                        "Henry Mancini",
+                        "Duke Ellington"
+                    ],
+        "answer":  0,
+        "explanation":  "It is much loved.",
+        "source":  "https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Best Christmas Pageant Ever?",
+        "options":  [
+                        "Barbara Robinson",
+                        "Beverly Cleary",
+                        "Judy Blume",
+                        "Katherine Paterson"
+                    ],
+        "answer":  0,
+        "explanation":  "It features the Herdmans.",
+        "source":  "https://en.wikipedia.org/wiki/The_Best_Christmas_Pageant_Ever",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed Tokyo Godfathers?",
+        "options":  [
+                        "Satoshi Kon",
+                        "Mamoru Hosoda",
+                        "Isao Takahata",
+                        "Makoto Shinkai"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set on Christmas Eve.",
+        "source":  "https://en.wikipedia.org/wiki/Tokyo_Godfathers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Box of Delights?",
+        "options":  [
+                        "John Masefield",
+                        "Walter de la Mare",
+                        "Arthur Ransome",
+                        "E. Nesbit"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Poet Laureate.",
+        "source":  "https://en.wikipedia.org/wiki/The_Box_of_Delights",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who wrote and directed Love Actually?",
+        "options":  [
+                        "Richard Curtis",
+                        "Nora Ephron",
+                        "Mike Leigh",
+                        "Stephen Daldry"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in London.",
+        "source":  "https://en.wikipedia.org/wiki/Love_Actually",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-014",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "Who played Kris Kringle in the 1947 film?",
+        "options":  [
+                        "Edmund Gwenn",
+                        "James Stewart",
+                        "Alastair Sim",
+                        "Bing Crosby"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Edmund_Gwenn",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-015",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What does the snowman do with the boy?",
+        "options":  [
+                        "Takes him flying",
+                        "Teaches him to swim",
+                        "Builds a house",
+                        "Sails a ship"
+                    ],
+        "answer":  0,
+        "explanation":  "They visit a snow party.",
+        "source":  "https://en.wikipedia.org/wiki/The_Snowman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What gift tests belief in The Polar Express?",
+        "options":  [
+                        "A sleigh bell",
+                        "A toy train",
+                        "A red scarf",
+                        "A gold coin"
+                    ],
+        "answer":  0,
+        "explanation":  "Only believers hear it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Polar_Express",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does Della sell in The Gift of the Magi?",
+        "options":  [
+                        "Her hair",
+                        "Her piano",
+                        "Her ring",
+                        "Her coat"
+                    ],
+        "answer":  0,
+        "explanation":  "She buys a watch chain.",
+        "source":  "https://en.wikipedia.org/wiki/The_Gift_of_the_Magi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "In which country did Dylan Thomas set his Christmas memories?",
+        "options":  [
+                        "Wales",
+                        "Ireland",
+                        "Scotland",
+                        "England"
+                    ],
+        "answer":  0,
+        "explanation":  "By the sea.",
+        "source":  "https://en.wikipedia.org/wiki/A_Child%27s_Christmas_in_Wales",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-019",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which city does Buddy look for his father?",
+        "options":  [
+                        "New York",
+                        "Chicago",
+                        "London",
+                        "Toronto"
+                    ],
+        "answer":  0,
+        "explanation":  "He works in publishing.",
+        "source":  "https://en.wikipedia.org/wiki/Elf_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who is Arthur\u0027s family in Arthur Christmas?",
+        "options":  [
+                        "The Claus family",
+                        "The Grinches",
+                        "A toymaker\u0027s clan",
+                        "Reindeer"
+                    ],
+        "answer":  0,
+        "explanation":  "Generations of Santas.",
+        "source":  "https://en.wikipedia.org/wiki/Arthur_Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-021",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Home Alone?",
+        "options":  [
+                        "Chris Columbus",
+                        "John Hughes",
+                        "Joe Dante",
+                        "Ron Howard"
+                    ],
+        "answer":  0,
+        "explanation":  "John Hughes wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/Home_Alone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-022",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What does Charlie Brown bring back for the play?",
+        "options":  [
+                        "A small scraggly tree",
+                        "A giant turkey",
+                        "A star lantern",
+                        "A sleigh"
+                    ],
+        "answer":  0,
+        "explanation":  "It gets some love.",
+        "source":  "https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What do the three companions find in Tokyo Godfathers?",
+        "options":  [
+                        "A baby",
+                        "A suitcase of money",
+                        "A dog",
+                        "A lost map"
+                    ],
+        "answer":  0,
+        "explanation":  "They seek the parents.",
+        "source":  "https://en.wikipedia.org/wiki/Tokyo_Godfathers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
+    },
+    {
+        "id":  "e76-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What play do the Herdman children take over?",
+        "options":  [
+                        "A Nativity pageant",
+                        "Hamlet",
+                        "A pantomime",
+                        "Peter Pan"
+                    ],
+        "answer":  0,
+        "explanation":  "With comic results.",
+        "source":  "https://en.wikipedia.org/wiki/The_Best_Christmas_Pageant_Ever",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  76
     }
 ]
