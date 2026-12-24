@@ -53770,24 +53770,24 @@
         "batch":  60
     },
     {
-        "id":  "k60-013",
-        "section":  "knowledge",
-        "genre":  "Society, Food, Health \u0026 Sport",
-        "difficulty":  1,
-        "question":  "Which gas produced by yeast makes bread dough rise?",
-        "options":  [
-                        "Carbon dioxide",
-                        "Oxygen",
-                        "Nitrogen",
-                        "Hydrogen"
-                    ],
-        "answer":  0,
-        "explanation":  "Gluten traps the bubbles.",
-        "source":  "https://en.wikipedia.org/wiki/Fermentation_in_food_processing",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  60
-    },
+    "id":  "k60-013",
+    "section":  "knowledge",
+    "genre":  "Society, Food, Health \u0026 Sport",
+    "difficulty":  1,
+    "question":  "Which microorganism is used to make ordinary bread dough rise?",
+    "options":  [
+                    "Yeast",
+                    "Plankton",
+                    "Algae",
+                    "Mould from cheese"
+                ],
+    "answer":  0,
+    "explanation":  "It is a tiny fungus.",
+    "source":  "https://en.wikipedia.org/wiki/Baker%27s_yeast",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  60
+},
     {
         "id":  "k60-014",
         "section":  "knowledge",
@@ -55556,24 +55556,24 @@
         "batch":  62
     },
     {
-        "id":  "k62-011",
-        "section":  "knowledge",
-        "genre":  "Music \u0026 Performing Arts",
-        "difficulty":  1,
-        "question":  "Which country is fado from?",
-        "options":  [
-                        "Portugal",
-                        "Spain",
-                        "Italy",
-                        "Brazil"
-                    ],
-        "answer":  0,
-        "explanation":  "It is linked with Lisbon.",
-        "source":  "https://en.wikipedia.org/wiki/Fado",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  62
-    },
+    "id":  "k62-011",
+    "section":  "knowledge",
+    "genre":  "Music \u0026 Performing Arts",
+    "difficulty":  1,
+    "question":  "Which city is most closely associated with the birth of fado?",
+    "options":  [
+                    "Lisbon",
+                    "Madrid",
+                    "Naples",
+                    "Seville"
+                ],
+    "answer":  0,
+    "explanation":  "Coimbra has its own style too.",
+    "source":  "https://en.wikipedia.org/wiki/Fado",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  62
+},
     {
         "id":  "k62-012",
         "section":  "knowledge",
@@ -61484,24 +61484,24 @@
         "batch":  68
     },
     {
-        "id":  "e68-011",
-        "section":  "entertainment",
-        "genre":  "Hollywood \u0026 Anglophone Film",
-        "difficulty":  2,
-        "question":  "Who directed Amelie?",
-        "options":  [
-                        "Jean-Pierre Jeunet",
-                        "Luc Besson",
-                        "Francois Truffaut",
-                        "Michel Gondry"
-                    ],
-        "answer":  0,
-        "explanation":  "It is set in Montmartre.",
-        "source":  "https://en.wikipedia.org/wiki/Am%C3%A9lie",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  68
-    },
+    "id":  "e68-011",
+    "section":  "entertainment",
+    "genre":  "Hollywood \u0026 Anglophone Film",
+    "difficulty":  2,
+    "question":  "Who directed Monsoon Wedding?",
+    "options":  [
+                    "Mira Nair",
+                    "Deepa Mehta",
+                    "Zoya Akhtar",
+                    "Gurinder Chadha"
+                ],
+    "answer":  0,
+    "explanation":  "It was released in 2001.",
+    "source":  "https://en.wikipedia.org/wiki/Monsoon_Wedding",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  68
+},
     {
         "id":  "e68-012",
         "section":  "entertainment",
@@ -61731,24 +61731,24 @@
         "batch":  68
     },
     {
-        "id":  "e68-024",
-        "section":  "entertainment",
-        "genre":  "Hollywood \u0026 Anglophone Film",
-        "difficulty":  2,
-        "question":  "In which city is Amelie set?",
-        "options":  [
-                        "Paris",
-                        "Lyon",
-                        "Brussels",
-                        "Marseille"
-                    ],
-        "answer":  0,
-        "explanation":  "She works in a cafe.",
-        "source":  "https://en.wikipedia.org/wiki/Am%C3%A9lie",
-        "type":  "evergreen",
-        "checked":  true,
-        "batch":  68
-    },
+    "id":  "e68-024",
+    "section":  "entertainment",
+    "genre":  "Hollywood \u0026 Anglophone Film",
+    "difficulty":  2,
+    "question":  "In which city is Monsoon Wedding set?",
+    "options":  [
+                    "Delhi",
+                    "Mumbai",
+                    "Kolkata",
+                    "Chennai"
+                ],
+    "answer":  0,
+    "explanation":  "A family gathers there.",
+    "source":  "https://en.wikipedia.org/wiki/Monsoon_Wedding",
+    "type":  "evergreen",
+    "checked":  true,
+    "batch":  68
+},
     {
         "id":  "k69-001",
         "section":  "knowledge",

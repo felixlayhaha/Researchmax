@@ -12467,20 +12467,20 @@
         "ask":  "Who should keep a great find?"
     },
     {
-        "id":  "ent-pick-828",
-        "theme":  "e18",
-        "title":  "Amelie",
-        "hook":  "A shy waitress in Paris decides to improve the lives of those around her.",
-        "medium":  "Film · France · 2001",
-        "body":  [
-                     "Jean-Pierre Jeunet paints Montmartre in warm reds and greens.",
-                     "Amelie plays secret matchmaker and prankster while avoiding her own chance at love.",
-                     "It is whimsical and tender, with some adult content."
-                 ],
-        "start":  "For adults; watch with subtitles.",
-        "together":  "Do one small anonymous kindness this week.",
-        "ask":  "What tiny pleasure do you love?"
-    },
+    "id":  "ent-pick-828",
+    "theme":  "e18",
+    "title":  "Monsoon Wedding",
+    "hook":  "A big family gathers in Delhi for an arranged marriage, and the rain is on its way.",
+    "medium":  "Film · India · 2001",
+    "body":  [
+                 "Mira Nair follows the Verma family through the hectic days before a wedding.",
+                 "Romance blooms in unexpected corners while an old and painful family secret comes to light.",
+                 "It is colourful, musical and funny, but also deals seriously with child abuse."
+             ],
+    "start":  "For adults; be aware of the difficult thread before watching.",
+    "together":  "Share the most chaotic family gathering you remember.",
+    "ask":  "When does loyalty to family mean speaking up?"
+},
     {
         "id":  "ent-pick-829",
         "theme":  "e7",
