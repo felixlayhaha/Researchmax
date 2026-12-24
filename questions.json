@@ -69956,5 +69956,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  77
+    },
+    {
+        "id":  "k78-001",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Power in the wind rises with what power of its speed?",
+        "options":  [
+                        "The cube",
+                        "The square",
+                        "The first",
+                        "The fourth"
+                    ],
+        "answer":  0,
+        "explanation":  "Double speed gives eight times.",
+        "source":  "https://en.wikipedia.org/wiki/Wind_power",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-002",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What carries excess water safely past a dam?",
+        "options":  [
+                        "A spillway",
+                        "A penstock cap",
+                        "A keystone",
+                        "A sluice roof"
+                    ],
+        "answer":  0,
+        "explanation":  "It prevents overtopping.",
+        "source":  "https://en.wikipedia.org/wiki/Spillway",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-003",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Who demonstrated a safety device for lifts in the 1850s?",
+        "options":  [
+                        "Elisha Otis",
+                        "George Westinghouse",
+                        "Werner Siemens",
+                        "Gustave Eiffel"
+                    ],
+        "answer":  0,
+        "explanation":  "It caught a falling platform.",
+        "source":  "https://en.wikipedia.org/wiki/Elisha_Otis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-004",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What was the first nuclear-powered submarine called?",
+        "options":  [
+                        "Nautilus",
+                        "Turtle",
+                        "Trieste",
+                        "Nemo"
+                    ],
+        "answer":  0,
+        "explanation":  "Launched in 1954.",
+        "source":  "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Who discovered X-rays in 1895?",
+        "options":  [
+                        "Wilhelm Rontgen",
+                        "Marie Curie",
+                        "Henri Becquerel",
+                        "J. J. Thomson"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the first physics Nobel.",
+        "source":  "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What was the first widely used fully synthetic plastic?",
+        "options":  [
+                        "Bakelite",
+                        "Celluloid",
+                        "Nylon",
+                        "Rayon"
+                    ],
+        "answer":  0,
+        "explanation":  "Baekeland made it in 1907.",
+        "source":  "https://en.wikipedia.org/wiki/Bakelite",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-007",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Steel is mainly iron with a small amount of what?",
+        "options":  [
+                        "Carbon",
+                        "Copper",
+                        "Tin",
+                        "Lead"
+                    ],
+        "answer":  0,
+        "explanation":  "Under about two per cent.",
+        "source":  "https://en.wikipedia.org/wiki/Steel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-008",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What were early private collections of marvels called?",
+        "options":  [
+                        "Cabinets of curiosities",
+                        "Reading rooms",
+                        "Salons of record",
+                        "Treasure courts"
+                    ],
+        "answer":  0,
+        "explanation":  "They preceded public museums.",
+        "source":  "https://en.wikipedia.org/wiki/Cabinet_of_curiosities",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-009",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who designed materials letting young children choose and repeat activities?",
+        "options":  [
+                        "Maria Montessori",
+                        "John Dewey",
+                        "Friedrich Froebel",
+                        "Jean Piaget"
+                    ],
+        "answer":  0,
+        "explanation":  "Her method is widely used.",
+        "source":  "https://en.wikipedia.org/wiki/Maria_Montessori",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-010",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "About how many people give a better than even chance of a shared birthday?",
+        "options":  [
+                        "23",
+                        "50",
+                        "183",
+                        "365"
+                    ],
+        "answer":  0,
+        "explanation":  "There are many pairs.",
+        "source":  "https://en.wikipedia.org/wiki/Birthday_problem",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-011",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "In which year did Turkey introduce its surname law?",
+        "options":  [
+                        "1934",
+                        "1875",
+                        "1960",
+                        "1923"
+                    ],
+        "answer":  0,
+        "explanation":  "Kemal became Ataturk.",
+        "source":  "https://en.wikipedia.org/wiki/Surname_Law_(Turkey)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-012",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What are the regions of Switzerland called?",
+        "options":  [
+                        "Cantons",
+                        "Lander",
+                        "Oblasts",
+                        "Prefectures"
+                    ],
+        "answer":  0,
+        "explanation":  "They have real powers.",
+        "source":  "https://en.wikipedia.org/wiki/Cantons_of_Switzerland",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-013",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "In which year was the Refugee Convention agreed?",
+        "options":  [
+                        "1951",
+                        "1919",
+                        "1975",
+                        "1999"
+                    ],
+        "answer":  0,
+        "explanation":  "A 1967 protocol widened it.",
+        "source":  "https://en.wikipedia.org/wiki/Convention_Relating_to_the_Status_of_Refugees",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-014",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What is land reclaimed by drainage in the Netherlands called?",
+        "options":  [
+                        "Polder",
+                        "Fen",
+                        "Levee",
+                        "Delta"
+                    ],
+        "answer":  0,
+        "explanation":  "Windmills pumped it.",
+        "source":  "https://en.wikipedia.org/wiki/Polder",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which temples were moved to escape the waters of the Aswan High Dam?",
+        "options":  [
+                        "Abu Simbel",
+                        "Karnak",
+                        "Luxor",
+                        "Edfu"
+                    ],
+        "answer":  0,
+        "explanation":  "An international effort.",
+        "source":  "https://en.wikipedia.org/wiki/Abu_Simbel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "What is the tallest building in the world, in Dubai?",
+        "options":  [
+                        "Burj Khalifa",
+                        "Shanghai Tower",
+                        "Taipei 101",
+                        "Petronas Towers"
+                    ],
+        "answer":  0,
+        "explanation":  "Over 800 metres.",
+        "source":  "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-017",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which metal makes steel stainless?",
+        "options":  [
+                        "Chromium",
+                        "Aluminium",
+                        "Magnesium",
+                        "Zinc"
+                    ],
+        "answer":  0,
+        "explanation":  "It forms a protective film.",
+        "source":  "https://en.wikipedia.org/wiki/Stainless_steel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-018",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which scientist used X-ray methods to find the structure of vitamin B12?",
+        "options":  [
+                        "Dorothy Hodgkin",
+                        "Lise Meitner",
+                        "Barbara McClintock",
+                        "Chien-Shiung Wu"
+                    ],
+        "answer":  0,
+        "explanation":  "She won a Nobel Prize.",
+        "source":  "https://en.wikipedia.org/wiki/Dorothy_Hodgkin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-019",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "What principle bars returning people to serious danger?",
+        "options":  [
+                        "Non-refoulement",
+                        "Habeas corpus",
+                        "Subsidiarity",
+                        "Sovereign immunity"
+                    ],
+        "answer":  0,
+        "explanation":  "A French term.",
+        "source":  "https://en.wikipedia.org/wiki/Non-refoulement",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What do submarines use to detect objects by sound?",
+        "options":  [
+                        "Sonar",
+                        "Radar",
+                        "Lidar",
+                        "Periscope"
+                    ],
+        "answer":  0,
+        "explanation":  "Echoes are timed.",
+        "source":  "https://en.wikipedia.org/wiki/Sonar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-021",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Who introduced a process of blowing air through molten iron in the 1850s?",
+        "options":  [
+                        "Henry Bessemer",
+                        "Abraham Darby",
+                        "James Watt",
+                        "Andrew Carnegie"
+                    ],
+        "answer":  0,
+        "explanation":  "It cut costs.",
+        "source":  "https://en.wikipedia.org/wiki/Bessemer_process",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-022",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What are tiny plastic fragments called?",
+        "options":  [
+                        "Microplastics",
+                        "Nanofibres only",
+                        "Pellicles",
+                        "Aerosols"
+                    ],
+        "answer":  0,
+        "explanation":  "They are widespread.",
+        "source":  "https://en.wikipedia.org/wiki/Microplastics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-023",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Smith, Schmidt and Kovac all refer to what trade?",
+        "options":  [
+                        "Metalworking",
+                        "Baking",
+                        "Weaving",
+                        "Fishing"
+                    ],
+        "answer":  0,
+        "explanation":  "Occupational surnames.",
+        "source":  "https://en.wikipedia.org/wiki/Smith_(surname)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "k78-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Which sisters published the melody later used for Happy Birthday?",
+        "options":  [
+                        "Patty and Mildred Hill",
+                        "The Bronte sisters",
+                        "Jane and Ann Taylor",
+                        "The Andrews sisters"
+                    ],
+        "answer":  0,
+        "explanation":  "A classroom greeting.",
+        "source":  "https://en.wikipedia.org/wiki/Happy_Birthday_to_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Tale of Peter Rabbit?",
+        "options":  [
+                        "Beatrix Potter",
+                        "Enid Blyton",
+                        "Kenneth Grahame",
+                        "A. A. Milne"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1902.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Peter_Rabbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Velveteen Rabbit?",
+        "options":  [
+                        "Margery Williams",
+                        "Frances Hodgson Burnett",
+                        "Louisa May Alcott",
+                        "E. B. White"
+                    ],
+        "answer":  0,
+        "explanation":  "A toy becomes real.",
+        "source":  "https://en.wikipedia.org/wiki/The_Velveteen_Rabbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What would Ferdinand rather do than fight?",
+        "options":  [
+                        "Smell flowers",
+                        "Run races",
+                        "Sing songs",
+                        "Swim"
+                    ],
+        "answer":  0,
+        "explanation":  "A peaceful bull.",
+        "source":  "https://en.wikipedia.org/wiki/The_Story_of_Ferdinand",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is Corduroy missing?",
+        "options":  [
+                        "A button",
+                        "A shoe",
+                        "An ear",
+                        "A hat"
+                    ],
+        "answer":  0,
+        "explanation":  "He searches for it.",
+        "source":  "https://en.wikipedia.org/wiki/Corduroy_(book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created The Snowy Day?",
+        "options":  [
+                        "Ezra Jack Keats",
+                        "Maurice Sendak",
+                        "Virginia Lee Burton",
+                        "Ludwig Bemelmans"
+                    ],
+        "answer":  0,
+        "explanation":  "Bold collage art.",
+        "source":  "https://en.wikipedia.org/wiki/The_Snowy_Day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What kind of animal is Stellaluna?",
+        "options":  [
+                        "A fruit bat",
+                        "An owl",
+                        "A squirrel",
+                        "A finch"
+                    ],
+        "answer":  0,
+        "explanation":  "Birds raise it.",
+        "source":  "https://en.wikipedia.org/wiki/Stellaluna",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who illustrated The Day the Crayons Quit?",
+        "options":  [
+                        "Oliver Jeffers",
+                        "Jon Klassen",
+                        "Mo Willems",
+                        "David Shannon"
+                    ],
+        "answer":  0,
+        "explanation":  "Drew Daywalt wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Day_the_Crayons_Quit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Green Eggs and Ham?",
+        "options":  [
+                        "Dr. Seuss",
+                        "Roald Dahl",
+                        "Shel Silverstein",
+                        "Richard Scarry"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses few words.",
+        "source":  "https://en.wikipedia.org/wiki/Green_Eggs_and_Ham",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created Each Peach Pear Plum?",
+        "options":  [
+                        "Janet and Allan Ahlberg",
+                        "Pat Hutchins and family",
+                        "The Berenstains",
+                        "The Provensens"
+                    ],
+        "answer":  0,
+        "explanation":  "A spotting game.",
+        "source":  "https://en.wikipedia.org/wiki/Each_Peach_Pear_Plum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What colour is the door the girl draws in Aaron Becker\u0027s Journey?",
+        "options":  [
+                        "Red",
+                        "Blue",
+                        "Green",
+                        "Yellow"
+                    ],
+        "answer":  0,
+        "explanation":  "No words are used.",
+        "source":  "https://en.wikipedia.org/wiki/Journey_(picture_book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Owl Babies?",
+        "options":  [
+                        "Martin Waddell",
+                        "Nick Butterworth",
+                        "Mairi Hedderwick",
+                        "Mick Inkpen"
+                    ],
+        "answer":  0,
+        "explanation":  "The mother returns.",
+        "source":  "https://en.wikipedia.org/wiki/Owl_Babies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What appears on the boy\u0027s doorstep in Lost and Found?",
+        "options":  [
+                        "A penguin",
+                        "A puppy",
+                        "A seal",
+                        "A polar bear"
+                    ],
+        "answer":  0,
+        "explanation":  "He rows south.",
+        "source":  "https://en.wikipedia.org/wiki/Lost_and_Found_(Jeffers_book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What kind of animal is Elmer?",
+        "options":  [
+                        "An elephant",
+                        "A giraffe",
+                        "A zebra",
+                        "A hippo"
+                    ],
+        "answer":  0,
+        "explanation":  "He is patchwork.",
+        "source":  "https://en.wikipedia.org/wiki/Elmer_the_Patchwork_Elephant",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Into whose garden does Peter Rabbit squeeze?",
+        "options":  [
+                        "Mr. McGregor\u0027s",
+                        "Mr. Brown\u0027s",
+                        "Farmer Giles\u0027s",
+                        "Mrs. Tiggy\u0027s"
+                    ],
+        "answer":  0,
+        "explanation":  "He was told not to.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Peter_Rabbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which toy explains becoming real to the Velveteen Rabbit?",
+        "options":  [
+                        "The Skin Horse",
+                        "The Tin Soldier",
+                        "The Wooden Lion",
+                        "The Clockwork Mouse"
+                    ],
+        "answer":  0,
+        "explanation":  "He is old and wise.",
+        "source":  "https://en.wikipedia.org/wiki/The_Velveteen_Rabbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Who wrote The Story of Ferdinand?",
+        "options":  [
+                        "Munro Leaf",
+                        "Hugh Lofting",
+                        "Robert McCloskey",
+                        "Wanda Gag"
+                    ],
+        "answer":  0,
+        "explanation":  "Robert Lawson drew it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Story_of_Ferdinand",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Who created Corduroy?",
+        "options":  [
+                        "Don Freeman",
+                        "H. A. Rey",
+                        "Syd Hoff",
+                        "Crockett Johnson"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1968.",
+        "source":  "https://en.wikipedia.org/wiki/Don_Freeman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Who created Stellaluna?",
+        "options":  [
+                        "Janell Cannon",
+                        "Jan Brett",
+                        "Audrey Wood",
+                        "Denise Fleming"
+                    ],
+        "answer":  0,
+        "explanation":  "It includes bat facts.",
+        "source":  "https://en.wikipedia.org/wiki/Janell_Cannon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created Elmer?",
+        "options":  [
+                        "David McKee",
+                        "Tony Ross",
+                        "Babette Cole",
+                        "Colin McNaughton"
+                    ],
+        "answer":  0,
+        "explanation":  "First in this form 1989.",
+        "source":  "https://en.wikipedia.org/wiki/David_McKee",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What do the crayons send to Duncan?",
+        "options":  [
+                        "Letters",
+                        "Presents",
+                        "Maps",
+                        "Bills"
+                    ],
+        "answer":  0,
+        "explanation":  "They complain.",
+        "source":  "https://en.wikipedia.org/wiki/The_Day_the_Crayons_Quit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What tea does Peter get at bedtime?",
+        "options":  [
+                        "Camomile",
+                        "Mint",
+                        "Ginger",
+                        "Lemon"
+                    ],
+        "answer":  0,
+        "explanation":  "He is unwell.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tale_of_Peter_Rabbit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "How many owl babies are there?",
+        "options":  [
+                        "Three",
+                        "Two",
+                        "Four",
+                        "Five"
+                    ],
+        "answer":  0,
+        "explanation":  "Sarah, Percy and Bill.",
+        "source":  "https://en.wikipedia.org/wiki/Owl_Babies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "About how many different words does Green Eggs and Ham use?",
+        "options":  [
+                        "Fifty",
+                        "Five hundred",
+                        "Fifteen",
+                        "Two hundred"
+                    ],
+        "answer":  0,
+        "explanation":  "A famous constraint.",
+        "source":  "https://en.wikipedia.org/wiki/Green_Eggs_and_Ham",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
+    },
+    {
+        "id":  "e78-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What weather delights Peter in Keats\u0027s book?",
+        "options":  [
+                        "Snow",
+                        "Rain",
+                        "Fog",
+                        "Wind"
+                    ],
+        "answer":  0,
+        "explanation":  "He explores outside.",
+        "source":  "https://en.wikipedia.org/wiki/The_Snowy_Day",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  78
     }
 ]

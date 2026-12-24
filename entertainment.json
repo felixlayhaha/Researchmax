@@ -14280,5 +14280,200 @@
         "start":  "Give each listener an animal\u0027s voice.",
         "together":  "Design a broom with a seat for everyone.",
         "ask":  "Who would you make room for?"
+    },
+    {
+        "id":  "ent-pick-949",
+        "theme":  "e1",
+        "title":  "The Tale of Peter Rabbit",
+        "hook":  "A disobedient young rabbit squeezes into a forbidden garden.",
+        "medium":  "Picture book · UK · 1902",
+        "body":  [
+                     "Beatrix Potter\u0027s small format suits small hands.",
+                     "Her exact watercolours and crisp sentences create real suspense.",
+                     "Peter ends the day with camomile tea."
+                 ],
+        "start":  "Read the original text with her pictures.",
+        "together":  "Plant something a rabbit would love.",
+        "ask":  "When did curiosity get you into trouble?"
+    },
+    {
+        "id":  "ent-pick-950",
+        "theme":  "e6",
+        "title":  "The Velveteen Rabbit",
+        "hook":  "A stuffed toy wonders what it means to become real.",
+        "medium":  "Children\u0027s book · UK and US · 1922",
+        "body":  [
+                     "Margery Williams tells how a toy is changed by being loved.",
+                     "A wise old horse explains that it takes time.",
+                     "Illness and loss make it quite emotional."
+                 ],
+        "start":  "Choose a quiet bedtime.",
+        "together":  "Hear the history of an old toy.",
+        "ask":  "What has love worn smooth in your home?"
+    },
+    {
+        "id":  "ent-pick-951",
+        "theme":  "e2",
+        "title":  "The Story of Ferdinand",
+        "hook":  "A huge bull would rather sit and smell the flowers than fight.",
+        "medium":  "Picture book · US · 1936",
+        "body":  [
+                     "Munro Leaf\u0027s story is brief and funny.",
+                     "Robert Lawson\u0027s drawings give Ferdinand great calm.",
+                     "It was read as a pacifist tale and banned in some places."
+                 ],
+        "start":  "Read it before talking about its history.",
+        "together":  "Sit quietly outside for five minutes.",
+        "ask":  "What do you prefer not to fight about?"
+    },
+    {
+        "id":  "ent-pick-952",
+        "theme":  "e9",
+        "title":  "Corduroy",
+        "hook":  "A toy bear with a missing button searches a department store at night.",
+        "medium":  "Picture book · US · 1968",
+        "body":  [
+                     "Don Freeman gives the bear a modest wish for a home.",
+                     "A girl spends her savings and sews the button.",
+                     "It is gentle and reassuring."
+                 ],
+        "start":  "Good for young children.",
+        "together":  "Sew or draw a button for someone\u0027s toy.",
+        "ask":  "What small flaw does not matter at all?"
+    },
+    {
+        "id":  "ent-pick-953",
+        "theme":  "e8",
+        "title":  "The Snowy Day",
+        "hook":  "A small boy explores his neighbourhood after snow has fallen.",
+        "medium":  "Picture book · US · 1962",
+        "body":  [
+                     "Ezra Jack Keats uses bold collage.",
+                     "Its Black child hero was a landmark in American picture books.",
+                     "Simple discoveries are full of wonder."
+                 ],
+        "start":  "Let the child describe the pictures.",
+        "together":  "Go looking for tracks or make some.",
+        "ask":  "What did a change in weather once let you discover?"
+    },
+    {
+        "id":  "ent-pick-954",
+        "theme":  "e16",
+        "title":  "Stellaluna",
+        "hook":  "A baby fruit bat is raised by birds and tries to eat insects.",
+        "medium":  "Picture book · US · 1993",
+        "body":  [
+                     "Janell Cannon paints warm, detailed animals.",
+                     "The friends find they are different and still close.",
+                     "Notes on bats are included."
+                 ],
+        "start":  "Pause to compare bats and birds.",
+        "together":  "Each describe a habit you learned from another family.",
+        "ask":  "Can you belong where you do things differently?"
+    },
+    {
+        "id":  "ent-pick-955",
+        "theme":  "e4",
+        "title":  "The Day the Crayons Quit",
+        "hook":  "A box of crayons writes letters of complaint.",
+        "medium":  "Picture book · US · 2013",
+        "body":  [
+                     "Drew Daywalt gives each colour a personality.",
+                     "Oliver Jeffers draws with a child\u0027s freedom.",
+                     "It is very funny and quietly about listening."
+                 ],
+        "start":  "Use a different voice for each letter.",
+        "together":  "Write a complaint from a household object.",
+        "ask":  "Who feels overworked at home?"
+    },
+    {
+        "id":  "ent-pick-956",
+        "theme":  "e3",
+        "title":  "Green Eggs and Ham",
+        "hook":  "A persistent character will not take no for an answer about an unusual breakfast.",
+        "medium":  "Early reader · US · 1960",
+        "body":  [
+                     "Dr. Seuss used only fifty different words.",
+                     "The rhymes build quickly and invite shouting.",
+                     "The ending rewards trying something."
+                 ],
+        "start":  "Speed up as the list grows.",
+        "together":  "Taste one new food, with permission to dislike it.",
+        "ask":  "What did you refuse and later enjoy?"
+    },
+    {
+        "id":  "ent-pick-957",
+        "theme":  "e12",
+        "title":  "Each Peach Pear Plum",
+        "hook":  "Spot a nursery character hiding on every page.",
+        "medium":  "Picture book · UK · 1978",
+        "body":  [
+                     "Janet and Allan Ahlberg join a rhyme with a game of I spy.",
+                     "Familiar figures reappear in surprising places.",
+                     "Babies and toddlers grow into it."
+                 ],
+        "start":  "Let the finger point first.",
+        "together":  "Play the game with things in the room.",
+        "ask":  "What hides in plain sight here?"
+    },
+    {
+        "id":  "ent-pick-958",
+        "theme":  "e15",
+        "title":  "Journey by Aaron Becker",
+        "hook":  "A lonely girl draws a red door on her wall and steps through.",
+        "medium":  "Wordless picture book · US · 2013",
+        "body":  [
+                     "Detailed paintings carry an adventure without any text.",
+                     "Each reader tells it differently.",
+                     "Canals, airships and a captive bird await."
+                 ],
+        "start":  "Take turns narrating each spread.",
+        "together":  "Draw the door you would open.",
+        "ask":  "Where would your crayon lead?"
+    },
+    {
+        "id":  "ent-pick-959",
+        "theme":  "e18",
+        "title":  "Owl Babies",
+        "hook":  "Three little owls wake to find their mother gone.",
+        "medium":  "Picture book · UK · 1992",
+        "body":  [
+                     "Martin Waddell voices worry simply.",
+                     "Patrick Benson\u0027s night pictures are full of texture.",
+                     "The mother returns, which matters greatly."
+                 ],
+        "start":  "Helpful for children anxious about partings.",
+        "together":  "Make a plan for saying goodbye.",
+        "ask":  "What helps you wait?"
+    },
+    {
+        "id":  "ent-pick-960",
+        "theme":  "e10",
+        "title":  "Lost and Found",
+        "hook":  "A boy finds a penguin on his doorstep and rows to take it home.",
+        "medium":  "Picture book · UK · 2005",
+        "body":  [
+                     "Oliver Jeffers\u0027s spare art carries deep feeling.",
+                     "The boy misunderstands what the penguin needs.",
+                     "It is about loneliness and friendship."
+                 ],
+        "start":  "Ask what the penguin wants before the end.",
+        "together":  "Build a cardboard boat.",
+        "ask":  "When did you mistake company for something to be fixed?"
+    },
+    {
+        "id":  "ent-pick-961",
+        "theme":  "e14",
+        "title":  "Elmer",
+        "hook":  "A patchwork elephant wonders whether to be the same colour as everyone else.",
+        "medium":  "Picture book · UK · 1989",
+        "body":  [
+                     "David McKee\u0027s bright checks are unmistakable.",
+                     "Elmer\u0027s jokes matter as much as his colours.",
+                     "The herd learns to celebrate him."
+                 ],
+        "start":  "Name the colours as you go.",
+        "together":  "Paint a patchwork animal together.",
+        "ask":  "What makes you stand out, kindly?"
     }
 ]

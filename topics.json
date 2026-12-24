@@ -23153,5 +23153,392 @@
                          "It works best as sincere inquiry rather than a trap."
                      ],
         "ask":  "Which word do you use often but find hard to define?"
+    },
+    {
+        "id":  "top-949",
+        "title":  "Windmills and turbines: harvesting the wind",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "Sails that once ground grain have grown into towering machines that light whole towns.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "Moving air carries energy, and people have been catching it for a very long time. Sails drove boats thousands of years ago. Later, builders fixed sails to a shaft so that the wind could turn millstones or lift water, sparing human and animal muscle a great deal of dull labour.",
+                     "Early windmills in Persia, recorded more than a thousand years ago, spun around a vertical axis, with reed or cloth sails inside walls that directed the breeze. In medieval Europe a different design appeared, with sails turning on a roughly horizontal shaft facing into the wind.",
+                     "The wind changes direction, so millers had to follow it. A post mill turned its whole body on a central timber. A tower mill rotated only the cap. Some had a small fantail that automatically swung the sails round, an elegant early piece of self-adjusting machinery.",
+                     "In the Netherlands mills pumped water from low land, helping to create fields called polders. They also sawed timber, pressed oil and ground pigments. The positions in which the sails were stopped could signal news to neighbours, including a celebration or a death in the family.",
+                     "Steam engines and electricity gradually took over. On the plains of North America and Australia, however, small multi-bladed wind pumps continued to draw water for cattle and homes. In Denmark, experimenters around 1900 began using the wind to generate electricity.",
+                     "A modern turbine usually has three long blades shaped like aircraft wings. Air flowing over them creates lift, which turns a shaft connected to a generator. Sensors and motors swing the head to face the wind and tilt the blades to control speed.",
+                     "Size matters greatly. Power available in the wind rises with the cube of its speed, so doubling the speed offers about eight times as much. A longer blade sweeps a much larger area. That is why towers have grown so tall, reaching steadier and stronger air.",
+                     "No turbine can capture all the energy, since air must still flow away behind it. The theoretical limit, worked out about a century ago and named after Albert Betz, is a little under sixty per cent. Good modern designs come reasonably close to it.",
+                     "Offshore sites have strong and consistent winds and room for very large machines, but building and repairing them at sea is costly. Floating platforms are being developed for deeper water, borrowing ideas from the oil industry to hold a tall structure steady in waves.",
+                     "Wind does not blow on demand. Grids balance it with other sources, storage, connections across wide areas and flexible use. Forecasts have become good enough to plan hours or days ahead, which makes the variation much easier to manage than it once seemed.",
+                     "There are concerns about views, noise and harm to birds and bats. Careful siting, changes to operation during migration and genuine consultation can reduce problems. Communities that share in ownership or benefits often feel differently from those who simply find towers arriving.",
+                     "Make a pinwheel from a square of paper, a pin and a pencil with a rubber on the end. Try it at different places and angles. Children soon discover that walls and corners change the breeze, much as landscape matters to engineers.",
+                     "The same air that snatches hats and dries washing can turn a generator. It is a satisfying continuity: a modern power station and a child\u0027s paper toy rest on the same simple fact that moving things can push."
+                 ],
+        "pointers":  [
+                         "Windmills have served for more than a thousand years.",
+                         "Power rises steeply with wind speed.",
+                         "Siting and grid planning are important."
+                     ],
+        "ask":  "What could the wind do for you today?"
+    },
+    {
+        "id":  "top-950",
+        "title":  "Dams: holding back a river",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "A wall across a valley can bring water, power and flood control, while drowning homes and changing a river for ever.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Rivers rarely deliver water when and where people want it: too much in one season, too little in another. A dam stores it behind a barrier to form a reservoir, from which it can be released for farms and towns or passed through turbines to make electricity.",
+                     "People have built them for thousands of years. Remains of ancient works are found in Jordan, Egypt, Mesopotamia and Sri Lanka, where kings created large tanks to irrigate rice. Some old structures are still in use after careful repair, a tribute to their builders.",
+                     "Water pushes harder the deeper it is. A gravity dam resists by sheer weight, broad at the base and narrow at the top. An arch dam curves upstream and transfers the force into solid valley walls, allowing a much thinner structure where rock is strong.",
+                     "Embankment dams are great mounds of earth and rock with a watertight core. They suit many sites and use local materials. Every design needs a spillway to carry off excess water safely, since water flowing over an earth bank can quickly wash it away.",
+                     "Hydroelectric power is one of the oldest and largest sources of renewable electricity. Gates can be opened within minutes to meet demand. Some schemes pump water uphill when power is plentiful and let it run down later, acting as a giant rechargeable store.",
+                     "The Hoover Dam on the Colorado, completed in the 1930s, became a symbol of engineering ambition. China\u0027s Three Gorges project on the Yangtze is the world\u0027s largest power station by capacity. Each brought large benefits along with serious social and environmental costs.",
+                     "Tens of millions of people have been displaced by reservoirs around the world, often poor or Indigenous communities with little say. Compensation has frequently been inadequate. Villages, graves, temples and farmland vanish beneath the water, losses that cannot be fully measured in money.",
+                     "Some monuments have been rescued. When Egypt built the Aswan High Dam, an international effort in the 1960s cut the temples of Abu Simbel into blocks and reassembled them on higher ground. It helped to inspire the idea of shared world heritage.",
+                     "Rivers carry sediment as well as water. Trapped behind a wall, it slowly fills the reservoir, while land downstream and deltas are starved of it. Fish cannot migrate easily, and the timing and temperature of flows change, affecting many living things.",
+                     "Where a river crosses borders, building upstream can alarm those downstream. Agreements on filling and release, shared data and ways to settle disputes are important. The Nile, the Mekong and the Indus each show how water ties neighbouring countries together.",
+                     "Old structures need inspection and repair. Failures can be catastrophic, as communities have learned at great cost. In several countries, small dams that no longer serve a purpose are being removed, and rivers have often recovered faster than expected.",
+                     "In a garden or sandpit, build a small barrier across a trickle and watch. Where does the water go, and what happens when it tops the wall? Then imagine a village on either side and discuss who gains and who should be asked.",
+                     "A dam is a decision frozen in concrete or earth. Its benefits may reach a distant city while its costs fall on a nearby valley. Weighing that fairly requires engineering, but also listening to people whose homes lie below the waterline."
+                 ],
+        "pointers":  [
+                         "Dams store water for supply, power and flood control.",
+                         "Different designs resist water pressure in different ways.",
+                         "They can displace people and disrupt rivers."
+                     ],
+        "ask":  "Who should be consulted before a big change in your area?"
+    },
+    {
+        "id":  "top-951",
+        "title":  "Skyscrapers: building upward",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Steel frames and safe lifts turned expensive city land into stacks of floors reaching into the clouds.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "For most of history, tall buildings needed immensely thick walls at the bottom to carry the weight above, leaving little usable space. Climbing many flights of stairs was also tiring, so the upper rooms were often the cheapest. Two inventions changed this arrangement.",
+                     "The first was the metal frame. Instead of walls holding up the floors, a skeleton of iron and later steel carries the load down to the foundations. The outer skin can then be light, hanging on the frame rather like a curtain, with plenty of windows.",
+                     "The second was the safe lift. In the 1850s Elisha Otis demonstrated a device that would catch the platform if the rope broke, reportedly cutting the rope while standing on it before a crowd. People could now trust a machine to carry them upward.",
+                     "Chicago, rebuilding after its great fire of 1871, became a laboratory for tall design. The Home Insurance Building of 1885 is often called the first skyscraper, although historians argue about the definition. New York soon joined the race with ever higher towers.",
+                     "The Empire State Building rose in little more than a year and opened in 1931, during the Depression. It remained the world\u0027s tallest for about four decades. Photographs of workers sitting calmly on beams remind us of the risks borne by those who built it.",
+                     "Wind is a major challenge at great height. A tower must be stiff and also damped so that occupants do not feel seasick. Some contain a huge suspended weight that swings against the motion. Tapering or twisting shapes can break up gusts.",
+                     "Today the tallest is the Burj Khalifa in Dubai, at more than eight hundred metres. Its stepped, buttressed form helps it to resist wind. Very tall projects often aim at prestige as much as practical space, since the top parts can be costly to use.",
+                     "Lifts limit the design. More floors need more shafts, which eat into the space below. Engineers use express lifts to sky lobbies, where passengers change to local ones, and clever control systems that group people going to nearby floors.",
+                     "Safety standards cover fire resistant materials, protected stairways, sprinklers and alarms. Tragedies have shown what happens when flammable cladding is used or warnings are ignored. Residents deserve clear information and a real hearing when they raise concerns about their homes.",
+                     "Height can house many people near transport and work, saving land. It can also cast long shadows, create windy streets and offer flats that few can afford. A well planned neighbourhood of medium height buildings may achieve high density with more street life.",
+                     "Materials are changing. Some new buildings use engineered timber, which stores carbon and is light, although their heights remain modest beside steel and concrete giants. Reusing and adapting existing towers can save much of the carbon needed to build anew.",
+                     "Stack books or blocks and see how a wide base helps. Then give the structure a gentle push, or fan it, and try adding cross braces made from straws. Children find out quickly that tall things must handle sideways forces as well as weight.",
+                     "A skyline tells a story about money, ambition and crowded land. Next time you look up, ask what each tower is for and who is inside. Behind every lit window is someone\u0027s ordinary day, many storeys above the pavement."
+                 ],
+        "pointers":  [
+                         "Metal frames and safe lifts made skyscrapers practical.",
+                         "Wind is a key design challenge.",
+                         "Safety and liveability matter as much as height."
+                     ],
+        "ask":  "Would you rather live high up or near the ground?"
+    },
+    {
+        "id":  "top-952",
+        "title":  "Submarines: travelling beneath the sea",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "To dive, take on weight; to rise, let it go. Making that safe under crushing pressure was far harder.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "A submarine floats or sinks by changing its overall density. Ballast tanks fill with sea water to make it heavier. To surface, compressed air pushes the water out again. Small adjustments and movable fins then keep the vessel level at the chosen depth.",
+                     "Around 1620 the Dutch inventor Cornelis Drebbel demonstrated a rowed diving boat in the River Thames. In 1776 a one person vessel called Turtle tried unsuccessfully to attach explosives to a British warship. Early craft were brave, cramped and hazardous.",
+                     "In the nineteenth century inventors experimented with many forms of power. A practical combination emerged around 1900: petrol or diesel engines on the surface, charging batteries for silent travel underwater. The diesel boat had to come up regularly for air.",
+                     "Submarines transformed naval warfare in both world wars, attacking merchant ships as well as warships. Many thousands of sailors and civilians died. Crews endured foul air, damp and the fear of depth charges, and losses among submariners themselves were extremely heavy.",
+                     "In 1954 the United States launched Nautilus, the first nuclear-powered submarine. A reactor needs no air and very rarely needs refuelling, so such a boat can stay submerged for months, limited mainly by food and the endurance of its crew.",
+                     "Air must be managed. Oxygen can be made from sea water by electrolysis, carbon dioxide is removed with chemical scrubbers and fresh water is distilled. Life goes on without sunrise or sunset, following watches timed by clocks and changes in lighting.",
+                     "Seeing is almost impossible underwater, so crews listen. Sonar detects sounds or sends pulses and times their echoes. Skilled operators can distinguish ships, whales and snapping shrimp. Being quiet is essential for a vessel that does not wish to be found.",
+                     "Water pressure rises by about one atmosphere for every ten metres. Hulls are therefore strong and usually rounded. Going beyond the design depth can cause sudden collapse, so testing, maintenance and discipline are matters of life and death.",
+                     "Scientific and civilian craft explore where military boats do not go. Deep submersibles have visited hydrothermal vents, shipwrecks and the deepest trenches. In 1960 the bathyscaphe Trieste carried two men to the bottom of the Challenger Deep for the first time.",
+                     "Robots now do much underwater work, inspecting cables and pipelines, mapping the sea floor and sampling water. They can stay down long without risking lives. Much of the ocean floor has still not been mapped in fine detail.",
+                     "Fiction was early to the depths. Jules Verne\u0027s Captain Nemo cruised in the Nautilus, a name later given to real vessels. The closed world of a crew under pressure has inspired many tense stories about trust, leadership and hard decisions.",
+                     "Make a diver from a pen cap weighted with a little modelling clay and put it in a full plastic bottle. Squeeze the bottle and it sinks; release and it rises. The trapped air shrinks and grows, changing how buoyant it is.",
+                     "Life aboard also means very little privacy. Bunks may be shared in shifts, food becomes a highlight of the day and messages from home can be brief, so crews often develop their own jokes and rituals to keep spirits up.",
+                     "There is something humbling about a vessel that carries its own small atmosphere into darkness. Everyone aboard depends on everyone else to close the right valve. Deep water makes cooperation a plain necessity rather than a pleasant ideal."
+                 ],
+        "pointers":  [
+                         "Submarines control depth using ballast tanks.",
+                         "Nuclear power allows very long dives.",
+                         "Sonar lets crews perceive surroundings by sound."
+                     ],
+        "ask":  "Whom do you rely on to close the right valve?"
+    },
+    {
+        "id":  "top-953",
+        "title":  "X-rays: seeing inside",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "A mysterious glow in a darkened laboratory let doctors look at bones without making a single cut.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "In November 1895 the German physicist Wilhelm Rontgen was experimenting with a discharge tube covered in black card. He noticed a coated screen across the room glowing. Something invisible was passing through the covering. He called it X, the symbol for the unknown.",
+                     "Within weeks he had made an image of his wife\u0027s hand, showing the bones and her ring. The news spread around the world with astonishing speed. Doctors used the rays almost immediately to find bullets and broken bones. Rontgen received the first Nobel Prize in Physics.",
+                     "X-rays are a form of electromagnetic radiation, like light but with far shorter wavelength and more energy. They pass readily through soft tissue but are absorbed more by dense material such as bone and metal, which therefore appears pale on the image.",
+                     "The dangers were not at first understood. Early workers suffered burns, lost fingers and developed cancers. Some shoe shops in the mid twentieth century even had machines for viewing children\u0027s feet. Such uses ended as the risks became clear.",
+                     "Modern doses in medicine are kept as low as reasonably possible, with shielding, careful aim and good detectors. A single dental or chest image carries a very small risk. Tell staff if you might be pregnant, and ask why a scan is needed if unsure.",
+                     "Computed tomography takes many views from around the body, and a computer builds cross sections. It gives far more detail than one flat picture, with a higher dose. The development earned Godfrey Hounsfield and Allan Cormack a Nobel Prize in 1979.",
+                     "Other imaging methods work differently. Ultrasound uses sound, and magnetic resonance imaging uses strong magnets and radio waves, without this kind of radiation. Each has strengths, so doctors choose according to the question they need to answer.",
+                     "Beyond medicine, the rays revealed the structure of matter. When they pass through a crystal they scatter into patterns from which the arrangement of atoms can be worked out. This method helped to show the structures of many minerals, medicines and proteins.",
+                     "Rosalind Franklin\u0027s diffraction photographs of DNA were crucial to understanding the double helix. Dorothy Hodgkin used similar methods to determine the structures of penicillin and vitamin B12, and later insulin. Patient measurement and calculation turned spots into shapes.",
+                     "Airports screen luggage with them, engineers check welds and art historians look beneath paintings to find earlier sketches or changes of mind. A portrait may conceal a whole other figure, painted over when money for a new canvas was short.",
+                     "The sky sends them too, from very hot gas around black holes, exploded stars and clusters of galaxies. Our atmosphere absorbs them, which is good for health and means that telescopes must be carried into space to detect them.",
+                     "Children facing a scan often fear that it will hurt. Explaining that it is like having a special photograph taken, and that they will need to keep very still, can help. Practising the stillness with a toy camera turns it into a game.",
+                     "Radiographers, the people who take the images, need both technical skill and a gentle manner, since patients are often in pain or worried and must be helped into exactly the right position.",
+                     "A chance glow, noticed by someone who stopped to ask why, opened a window into the body and the atom. It is a fine example of curiosity paying off in directions nobody could have planned at the start."
+                 ],
+        "pointers":  [
+                         "Rontgen discovered X-rays in 1895.",
+                         "Dense tissues absorb more and appear pale.",
+                         "They are useful but must be used with care."
+                     ],
+        "ask":  "What surprising thing have you noticed by chance?"
+    },
+    {
+        "id":  "top-954",
+        "title":  "Plastics: the material that would not leave",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "Light, cheap and durable, it solved many problems and created one that we can see on almost every beach.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Look around and count: pens, packaging, pipes, clothing, medical syringes, keyboards. Plastics are materials made of very long chain molecules that can be shaped by heat or pressure. The long chains are called polymers, built by joining many small units.",
+                     "Nature makes polymers too, including cellulose, silk, rubber and our own DNA. In the nineteenth century inventors modified natural materials to make substitutes for scarce ivory and tortoiseshell. Celluloid was one result, used for combs, collars and photographic film.",
+                     "In 1907 Leo Baekeland produced Bakelite, the first widely used fully synthetic plastic. It was hard, heat resistant and did not conduct electricity, ideal for telephones and switches. Chemists later created nylon, polythene, PVC, polystyrene and many more.",
+                     "Most are made from oil and gas. Their properties can be tuned: soft or rigid, clear or coloured, stretchy or strong. They keep food fresh, make vehicles lighter and provide sterile single-use equipment in hospitals. Many of these benefits are very real.",
+                     "The difficulty is that the same durability persists after use. Many types do not rot in any useful sense. Sunlight and waves break them into smaller and smaller pieces, called microplastics, now found in oceans, soil, air, food and human bodies.",
+                     "Their effects on health are being studied, and there is still much uncertainty. Effects on wildlife are clearer: animals become entangled or swallow pieces that fill their stomachs. Lost fishing gear can go on trapping creatures for years.",
+                     "Recycling helps but has limits. Different kinds must be separated, food and dyes contaminate them and quality often falls with each cycle. Only a small share of all plastic ever produced has been recycled. The numbers in triangles identify types, not a promise.",
+                     "Reducing what is made and used therefore matters, especially short-lived packaging. Reusable containers, refill shops, deposit schemes and better product design can all play a part. Laws that make producers responsible for waste change what companies choose to make.",
+                     "Replacements are not automatically better. Paper, glass and cotton have their own costs in water, land and energy. A cloth bag needs to be used many times to justify itself. The most useful habit is often to keep using what you already have.",
+                     "Some things are essential, including for people with disabilities who rely on straws or packaged medical supplies. A blanket ban without thought can harm. Good policy asks which uses are necessary and which exist mainly for a moment of convenience.",
+                     "In many places informal waste pickers recover much of what is recycled, often in unsafe conditions and with little recognition. Including them in planning, with fair pay and protection, is both a matter of justice and a practical advantage.",
+                     "Try keeping every piece of plastic packaging from your household for two days, clean and dry. Spread it out and sort it together. Which items could be avoided, reused or swapped? Choose one change that is easy enough to keep.",
+                     "Clearing a beach or riverbank with neighbours will not solve the problem at its source, but it protects local wildlife and often changes how participants shop afterwards, having seen so clearly what is left behind.",
+                     "A bottle used for twenty minutes may outlast the person who drank from it. Seeing that mismatch is the beginning of wiser design, and of a little more thought at the checkout about what we really need to carry home."
+                 ],
+        "pointers":  [
+                         "Plastics are polymers, mostly made from fossil fuels.",
+                         "Durability leads to long-lasting pollution and microplastics.",
+                         "Reducing and reusing matter alongside recycling."
+                     ],
+        "ask":  "Which single-use item could you easily give up?"
+    },
+    {
+        "id":  "top-955",
+        "title":  "Steel: iron made strong",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "A little carbon turns a soft metal into the backbone of bridges, tools, ships and kitchen drawers.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Iron is abundant, making up much of the Earth, but pure iron is fairly soft. Add a small amount of carbon, typically under two per cent, and the result is steel. The carbon atoms sit among the iron atoms and make it harder for layers to slide.",
+                     "Getting iron from ore means removing oxygen. Early furnaces heated ore with charcoal to produce a spongy lump that smiths hammered. China developed blast furnaces that made molten cast iron more than two thousand years ago, far earlier than Europe.",
+                     "Cast iron holds more carbon and is brittle. Wrought iron has very little and bends. Making something between the two, reliably and in quantity, was the challenge. Skilled smiths in India, the Middle East and Japan created prized blades by careful methods.",
+                     "Heat treatment can change its character dramatically. Plunging red hot metal into water or oil makes it very hard but brittle. Gently reheating, called tempering, restores some toughness. Smiths judged temperatures by watching colours, knowledge handed from master to apprentice.",
+                     "In the 1850s Henry Bessemer introduced a process that blew air through molten iron, burning out excess carbon quickly. Others improved it. The price fell and output soared, supplying rails, ships, girders and machines, and changing the scale of industry.",
+                     "Adding other elements creates many varieties. Chromium, at around eleven per cent or more, produces a thin self-repairing oxide film that resists rust: stainless steel. Harry Brearley in Sheffield is often credited with its development in the early twentieth century.",
+                     "Ordinary steel does rust when exposed to water and oxygen, and salt speeds the process. Paint, oil, zinc coating and design that sheds water protect it. A neglected bridge or bicycle chain shows how quickly orange flakes can spread.",
+                     "It is among the most recycled materials in the world. Magnets separate it easily from other waste, and it can be melted again with little loss of quality. Electric furnaces using scrap need far less coal than making new metal from ore.",
+                     "New production from ore is a large source of carbon dioxide, since coke both heats the furnace and removes oxygen. Using hydrogen made with clean electricity is one alternative being trialled. Costs and supply remain obstacles to rapid change.",
+                     "Steel towns built strong communities around hard and dangerous work. When plants closed, whole regions lost jobs and identity. A fair change to cleaner methods needs to consider the workers and places that depend on the present industry.",
+                     "In the kitchen, notice the different kinds: a knife that keeps an edge, a flexible whisk, a pan that may or may not stick to a magnet. Some stainless types are magnetic and others are not, depending on their internal structure.",
+                     "Test with a fridge magnet around the house and make a list of surprises. Then look for signs of rust outdoors and guess why it started there. A screw head or a scratch often tells where water found its way in.",
+                     "Concrete and steel are often partners. Concrete bears squeezing well but cracks when stretched, so bars are cast inside it to take the pull, an arrangement found in floors, tunnels and pavements all around us.",
+                     "We rarely praise a paperclip or a reinforcing bar hidden in concrete. Yet much of modern life rests on this partnership of iron and carbon, a small ingredient making a great difference to what can be trusted to hold."
+                 ],
+        "pointers":  [
+                         "Steel is iron with a small amount of carbon.",
+                         "Heat treatment and added elements change its properties.",
+                         "It is highly recyclable but carbon-intensive to make from ore."
+                     ],
+        "ask":  "What small ingredient makes your household stronger?"
+    },
+    {
+        "id":  "top-956",
+        "title":  "Museums: keeping and showing",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "A glass case invites us to look closely, and also raises questions about who chose the object and how it got there.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "A museum collects, cares for, studies and displays things so that people can learn from and enjoy them. The things may be paintings, fossils, teapots, aircraft or recordings of voices. Without such care, much would be lost to decay, war or simple forgetting.",
+                     "The word comes from the Greek for a place of the Muses. In Renaissance Europe wealthy collectors filled cabinets of curiosities with shells, coins, instruments and marvels. Visiting was a privilege. Public institutions such as the British Museum and the Louvre opened in the eighteenth century.",
+                     "Displays are choices. Only a small part of most collections is on view at any time. What is shown, what stands beside it and what the label says all shape the story. Two exhibitions of the same objects could leave visitors with very different ideas.",
+                     "Many great collections grew during empire, through purchase, gifts, excavation and outright looting. Calls for return, including the Benin bronzes and human remains, have grown stronger. Some institutions have handed objects back; others resist, citing law or their role as global collections.",
+                     "These debates are worth approaching with curiosity. Who made the object, who took it and under what conditions? What do descendants ask for? Might loans, shared research or copies help? Answers differ from case to case, but the questions should not be avoided.",
+                     "Behind the scenes conservators control light, humidity and pests. Textiles and watercolours fade, so they may be shown only briefly in dim rooms. The notice asking visitors not to touch protects surfaces from oils that accumulate over thousands of fingers.",
+                     "Small local collections deserve attention. A farming museum or a town house may hold the tools, photographs and memories of ordinary lives. Volunteers often know the donor of every item and are delighted to explain what a mysterious implement once did.",
+                     "Good ones have become more welcoming, with hands-on tables, seating, quiet hours, audio description and sign language tours. Entry costs and an intimidating atmosphere still keep some people away. Free days and community projects can help to change that.",
+                     "You do not need to see everything. Choose one room or even three objects. Look before reading the label and ask what it might be for. Fatigue sets in quickly, and leaving while still interested makes a return more likely.",
+                     "With children, try a hunt: something older than grandparents, something you would take home, something puzzling. Let them lead. A child may spend ten minutes on a door handle and ignore a masterpiece, which is perfectly reasonable.",
+                     "Many collections can be explored online, with images that allow closer inspection than a crowded gallery. This helps those who cannot travel. It does not quite replace standing before the actual object and sensing its size and the marks of its making.",
+                     "At home, make a tiny exhibition on a shelf. Each person lends one thing and writes a label saying what it is, where it came from and why it matters. You may learn stories that nobody had thought to tell.",
+                     "Sleepover nights, object handling sessions and volunteer guiding can turn a once in a lifetime visit into a habit, so that the building begins to feel like part of the neighbourhood rather than a formal destination.",
+                     "In keeping objects, a society says that the past is worth meeting and that future people should have the chance too. The harder question, always worth asking, is whose past is being kept and who is invited to speak about it."
+                 ],
+        "pointers":  [
+                         "Museums collect, conserve, research and display.",
+                         "Displays reflect choices about stories.",
+                         "The return of contested objects is a live issue."
+                     ],
+        "ask":  "What would you put in your family\u0027s museum?"
+    },
+    {
+        "id":  "top-957",
+        "title":  "Schools: a short history of the classroom",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Rows of desks and timetables seem natural, but universal schooling is a surprisingly recent achievement.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "Children have always learned: by watching, helping, playing and being told stories. Setting aside a place and a teacher for this is also old. Clay tablets from Mesopotamia include pupils\u0027 copying exercises and an account of a schoolboy complaining of being beaten.",
+                     "For most of history, formal lessons reached only a minority, often boys being prepared as scribes, priests or officials. China\u0027s examination system drew candidates into years of study of classic texts. Religious institutions in many traditions taught reading in order to read scripture.",
+                     "In the eighteenth and nineteenth centuries several states, Prussia prominent among them, built compulsory elementary systems. Motives were mixed: literacy, religion, national loyalty and disciplined workers. Over time, attendance laws and public funding spread to many other countries.",
+                     "Grouping by age, ringing bells and fixed subjects made it possible to teach large numbers with limited staff. These arrangements have advantages and drawbacks. It is a popular but oversimplified claim that they were simply designed to imitate factories.",
+                     "Girls were long excluded or given a narrower curriculum. Great progress has been made, yet many millions of children, girls and boys, remain out of school because of poverty, conflict, disability, distance or discrimination. Some are in class but not learning to read.",
+                     "Education has also been used to erase. Residential schools in Canada, the United States and Australia separated Indigenous children from families and punished their languages. The harm continues across generations and calls for honest acknowledgement in any history of the classroom.",
+                     "Reformers proposed other ways. Maria Montessori designed materials that let young children choose and repeat activities. Others have emphasised play, projects, outdoor learning or dialogue. Evidence favours no single label; skilled teaching, safety and good relationships matter a great deal.",
+                     "Some research on memory is useful anywhere. Recalling something from memory strengthens it more than rereading, and spacing practice over time beats cramming. A quick quiz that carries no penalty can be a tool for learning rather than a judgment.",
+                     "Families influence learning without needing to act as teachers. Talking over meals, reading together, showing interest and protecting sleep all help. Asking what did you wonder about today may open more than what did you get on the test.",
+                     "Teachers do complex work, attending to many children with different needs at once. Large classes, paperwork and low pay drive some away. A note of thanks costs little. So does raising concerns calmly and assuming at first that everyone wants the child to thrive.",
+                     "Learning need not end at a certain age. Evening classes, apprenticeships, libraries and online courses allow adults to begin again. Someone who disliked school may discover that they enjoy studying when they choose the subject and the pace.",
+                     "Ask an older relative to describe their classroom: how they got there, what was on the wall, what happened to those who talked. Compare it with today. Children often find it amazing, and the elder remembers more than expected.",
+                     "The building itself matters too. Daylight, fresh air, space to move and somewhere quiet to sit all affect how well people concentrate, and many children remember a particular corner of a playground for the rest of their lives.",
+                     "A school is a promise that knowledge built up by others will be offered to the newcomer. Keeping that promise well means asking not only what children should know but whether each of them can walk in and feel they belong."
+                 ],
+        "pointers":  [
+                         "Universal schooling is relatively recent.",
+                         "Schools have both opened opportunities and been used to suppress cultures.",
+                         "Recall and spaced practice support learning."
+                     ],
+        "ask":  "What is the most useful thing you learned outside a classroom?"
+    },
+    {
+        "id":  "top-958",
+        "title":  "Birthdays: marking another year",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Candles, cake and a slightly embarrassing song turn an ordinary date into a day about one person.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Celebrating the day of your birth seems obvious, yet many people in history did not know the exact date or did not mark it. Rulers and gods were more likely to have celebrated birthdays than farmers. Wider observance grew with calendars and written records.",
+                     "Herodotus reported that Persians valued the birthday above other days and served a larger meal. Romans marked them with offerings. Some early Christians were wary of the custom, preferring to remember the dates on which saints died.",
+                     "Cakes with candles are linked with several traditions, including German celebrations for children in the eighteenth century, where candles showed the years, sometimes with an extra one for the year to come. Today a wish is often made before blowing them out.",
+                     "The melody of Happy Birthday to You came from a song published by the American sisters Patty and Mildred Hill in the 1890s as a classroom greeting. After long legal disputes over copyright, it was recognised in the United States around 2016 as free to use.",
+                     "Customs elsewhere vary delightfully. Long noodles may be eaten for long life in China. Mexican children may swing at a pinata. In several countries the person\u0027s ears are tugged, and in others the birthday child brings treats to share with classmates.",
+                     "In some cultures particular ages matter most: a first birthday, a coming of age or sixty, completing a cycle of the Chinese calendar. In parts of East Asia age was traditionally counted differently, with everyone adding a year at the new year.",
+                     "Name days are celebrated instead or as well in countries such as Greece and several in central Europe, honouring the saint whose name one shares. Friends can tell from the calendar when to call, without needing to know anyone\u0027s age.",
+                     "Not everyone enjoys the attention. Some find ageing uncomfortable, some carry sad memories and some religious groups choose not to celebrate. Asking what a person would like, a party, a walk or simply a message, is a kindness in itself.",
+                     "Children\u0027s parties can grow into competitions of expense. A few friends, a simple game and something to eat are usually remembered fondly. Include a plan for allergies, and consider how guests who cannot bring costly presents will feel welcome.",
+                     "A shared day has a neat mathematical surprise. In a group of just twenty-three people, the chance that two have the same birthday is slightly better than even, because there are so many possible pairs to compare.",
+                     "One lovely custom is to write a short letter each year describing who the child is now: favourite words, fears and funny sayings. Keep them together and hand them over much later. The details that seem unforgettable fade surprisingly fast.",
+                     "Around the table, each guest might name one thing they have noticed and appreciated about the person during the year. It takes two minutes and often matters more than any wrapped object. Allow shy ones to write it instead.",
+                     "Adults deserve the fuss as well. A favourite breakfast, an hour free of chores or a phone call from an old friend can matter a great deal to someone who usually organises everyone else\u0027s celebrations.",
+                     "The Earth has gone round the Sun once more, which in itself takes no effort. What we add is the pause to say that we are glad someone was born, a sentence that most people do not hear often enough."
+                 ],
+        "pointers":  [
+                         "Widespread birthday celebration is relatively recent.",
+                         "Customs differ across cultures and faiths.",
+                         "Attention and thoughtfulness can matter more than expense."
+                     ],
+        "ask":  "What would you like someone to notice about your year?"
+    },
+    {
+        "id":  "top-959",
+        "title":  "Surnames: what a family is called",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "Smith, Tanaka, Garcia, Singh: a second name can record a trade, a place, an ancestor or a decision by an official.",
+        "theme":  "k16",
+        "minutes":  4,
+        "body":  [
+                     "In a small village, one name may be enough. As towns grow and records multiply, John the baker must be told apart from John by the river. Descriptions of this kind often hardened into hereditary names, passed on even when they no longer fitted.",
+                     "Common sources are easy to spot. Occupations give Smith, Schmidt, Ferrari and Kovac, all referring to metalworking. Places give Hill, Ford or Castillo. Nicknames give Brown or Klein. Parents\u0027 names give Johnson, Ivanov, Mac and O prefixes and Arabic forms with ibn or bint.",
+                     "Timing differs enormously. Chinese family names are very ancient, and a handful such as Wang, Li and Zhang are each shared by many tens of millions. In much of Europe fixed surnames spread during the Middle Ages, in some places far later.",
+                     "Japan required commoners to register family names in the 1870s. Turkey introduced a surname law in 1934, and Mustafa Kemal received the name Ataturk. Such reforms helped states to tax, conscript and keep records, and families sometimes chose names with care or humour.",
+                     "Order varies. In China, Japan, Korea and Hungary the family name usually comes first. Spanish speakers often carry two, one from each parent. Iceland mostly uses patronymics or matronymics, so that a brother and sister have different endings from their father.",
+                     "Many Sikhs use Singh for men and Kaur for women, a practice linked with rejecting caste distinctions. Some people in South India or Indonesia have used a single name or initials, which can cause trouble with forms that insist on two boxes.",
+                     "Names have also been taken by force. Enslaved Africans in the Americas were often recorded under owners\u0027 surnames, and Indigenous people were renamed by officials or schools. Some descendants have chosen new names or recovered old ones as an act of identity.",
+                     "Changing a name at marriage is customary in some places and not in others. Couples may keep their own, take one, join both or create a new one. There is no single correct way, and it is courteous to use what each person chooses.",
+                     "Spelling was flexible for centuries, so branches of one family may write it differently. A popular story says that officials at Ellis Island changed immigrants\u0027 names, but historians note that lists were usually compiled before the ships arrived, and changes often came later.",
+                     "Be cautious with websites that sell a family crest for your surname. In several heraldic traditions, arms were granted to particular individuals, not to everyone who shares a name. A shared surname does not necessarily mean a shared ancestor.",
+                     "Genealogy can be rewarding. Begin with living relatives, photographs and documents, working backwards one step at a time and noting sources. Be prepared for surprises and treat private information about others, especially the living, with discretion.",
+                     "At dinner, ask what each family name is thought to mean and who decided on first names. Then invent a surname for each person based on a habit, such as Toastburner or Sockfinder, taking care that everyone enjoys the joke.",
+                     "Forms and software could be kinder. Systems that reject hyphens, apostrophes, accents or very short names make real people feel like errors, and careful designers increasingly allow a full name to be written as its owner writes it.",
+                     "A name arrives before we can have any say in it, carrying traces of work, landscape, faith and paperwork. What it comes to mean, however, depends largely on the people who answer to it."
+                 ],
+        "pointers":  [
+                         "Many surnames derive from jobs, places, nicknames or parents.",
+                         "Naming systems differ widely.",
+                         "Names are bound up with identity and history."
+                     ],
+        "ask":  "What would your surname be if it were given today?"
+    },
+    {
+        "id":  "top-960",
+        "title":  "Federalism: sharing out power",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "Some countries divide authority between a national government and regions that have rights of their own.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "Who should decide the school curriculum, the speed limit or the currency? In a federation the answer is split. A central government handles some matters and states, provinces or cantons handle others, with both levels deriving authority from the constitution.",
+                     "This differs from a unitary state, where regions may have powers that the centre has delegated and can in principle take back. In practice the line can blur, since some unitary countries devolve a great deal and some federations are quite centralised.",
+                     "Federations include the United States, Canada, Mexico, Brazil, Germany, Switzerland, Austria, India, Nigeria, Australia, Malaysia and others. They vary greatly in size, history and purpose. Some joined formerly separate units; others divided a large state to manage diversity.",
+                     "One argument in favour is closeness. Regional governments may know local needs and can respond to different languages, religions or economies. A minority in the nation may be a majority in one province and able to protect its way of life there.",
+                     "Another is experiment. One state can try a new health or transport policy while others watch. A successful idea may spread and a failed one remain contained. It also offers some check on a central government, since power is not held in one place.",
+                     "There are costs. Rules that differ across borders can confuse citizens and businesses. Regions may compete by lowering standards. Rich areas may resent supporting poor ones, while poor ones struggle to provide equal services without transfers from the centre.",
+                     "Money is therefore central. Who raises taxes and who spends them? Many federations have formulas for sharing revenue and evening out differences. Negotiations over these can be as heated as any election, though they seldom make exciting television.",
+                     "Courts often referee. When both levels claim a matter, judges interpret the constitution. New problems such as the internet, pandemics or climate change rarely fit neatly into lists written long ago, so cooperation between governments becomes unavoidable.",
+                     "Local autonomy can protect rights, but it has also been used to deny them, as when regional governments enforced racial segregation. Whether authority should sit higher or lower cannot be judged without asking what it is being used to do.",
+                     "The European idea of subsidiarity suggests that decisions be taken at the lowest level able to handle them well. It is a helpful guide, though people disagree about what handling well means, particularly where effects spill across boundaries.",
+                     "Find out which level of government is responsible for something you care about, such as a bus service or a clinic. Knowing whom to write to makes participation far more effective than a general complaint about the authorities.",
+                     "A family has its own division of powers. Parents set safety rules, children decide how to arrange their rooms and some matters are settled jointly. Writing down who decides what can prevent quarrels in which everyone believes it was theirs.",
+                     "Some countries treat different regions differently, giving one more powers over language or law than others. This can ease tensions where a region has a distinct history, though it may also prompt others to ask why they do not receive the same.",
+                     "Federal systems are never quite finished. The balance shifts with crises, court rulings and public mood. That constant negotiation may look untidy, but it is one way of letting people be different and still belong to the same country."
+                 ],
+        "pointers":  [
+                         "Federalism constitutionally divides power between levels.",
+                         "It allows diversity and experiment but raises coordination and fairness issues.",
+                         "Courts and fiscal transfers play major roles."
+                     ],
+        "ask":  "Which decisions in your home should be local ones?"
+    },
+    {
+        "id":  "top-961",
+        "title":  "Refugees: seeking safety",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "Behind every large number is a person who decided that staying had become more dangerous than leaving.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "People have fled war and persecution throughout history. After the Second World War left millions uprooted in Europe, states agreed the Refugee Convention of 1951. A 1967 protocol removed its original limits of time and, largely, of place.",
+                     "It defines a refugee as someone outside their country who has a well founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, and who cannot or will not rely on that country\u0027s protection.",
+                     "A central principle is non-refoulement, a French term for not returning a person to a place where they face serious threats to life or freedom. It is widely regarded as binding even beyond the treaty, although it is not always respected.",
+                     "Terms are often confused. An asylum seeker has applied for protection and awaits a decision. A migrant moves for many possible reasons. Internally displaced people have fled but remain inside their own country, and they are very numerous indeed.",
+                     "Most of those who cross a border stay nearby. Low and middle income countries host the great majority, often with limited resources. News coverage focusing on journeys to wealthy states can give a misleading picture of where the responsibility chiefly falls.",
+                     "The United Nations refugee agency, established in 1950, helps to protect and assist. Lasting solutions are usually described as voluntary return when safe, integration where they are or resettlement to a third country. Only a small fraction are resettled each year.",
+                     "Waiting can last many years. Some children are born and grow up in camps or in legal uncertainty. Permission to work and attend school changes lives and allows people to contribute, while long enforced idleness damages health and hope.",
+                     "Governments face real questions about processing claims, borders, costs, housing and public confidence. People disagree sharply about policy. A fair discussion can acknowledge those pressures while still insisting on accurate facts, lawful treatment and the dignity of each person.",
+                     "Many famous people have been refugees, but no one should need to be exceptional to deserve safety. Most want what others want: a locked door, work, school for the children and news that relatives are alive.",
+                     "Neighbours can make a large difference by helping with language practice, forms, bus routes or a shared meal. It is wise not to press for stories of what happened. Let people choose what to tell, and treat them as more than that chapter.",
+                     "With children, begin from their own experience: what would you pack if you had to leave tonight with one small bag? Keep the tone gentle. Then ask what a newcomer at school might need on the first day.",
+                     "Local organisations often ask for particular things: time, interpreting, bicycles or professional skills. Checking before donating avoids handing over boxes that cannot be used. Money given to reputable groups is frequently the most flexible help.",
+                     "Schools are often where a new life begins to feel ordinary again. A classmate who explains the lunch queue, saves a seat or invites a newcomer into a game may be remembered for decades, long after the forms and appointments have faded.",
+                     "The idea of asylum is old, found in sanctuaries and in customs of hospitality. Keeping it alive requires laws and institutions, but also ordinary willingness to imagine that circumstances could one day be reversed."
+                 ],
+        "pointers":  [
+                         "The 1951 Convention defines refugee status.",
+                         "Non-refoulement forbids returning people to serious danger.",
+                         "Most refugees are hosted near their countries of origin."
+                     ],
+        "ask":  "How would you welcome someone who arrived with one bag?"
     }
 ]
