@@ -69044,5 +69044,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  76
+    },
+    {
+        "id":  "k77-001",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which drum can imitate the tones of speech by squeezing its cords?",
+        "options":  [
+                        "Talking drum",
+                        "Snare drum",
+                        "Bass drum",
+                        "Timpani"
+                    ],
+        "answer":  0,
+        "explanation":  "It has an hourglass shape.",
+        "source":  "https://en.wikipedia.org/wiki/Talking_drum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-002",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "What is the melody pipe of a bagpipe called?",
+        "options":  [
+                        "Chanter",
+                        "Drone",
+                        "Bellows",
+                        "Reed cap"
+                    ],
+        "answer":  0,
+        "explanation":  "It has finger holes.",
+        "source":  "https://en.wikipedia.org/wiki/Chanter",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-003",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which is the highest of the four usual choir parts?",
+        "options":  [
+                        "Soprano",
+                        "Alto",
+                        "Tenor",
+                        "Bass"
+                    ],
+        "answer":  0,
+        "explanation":  "Bass is the lowest.",
+        "source":  "https://en.wikipedia.org/wiki/Soprano",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-004",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which country is samba most associated with?",
+        "options":  [
+                        "Brazil",
+                        "Cuba",
+                        "Argentina",
+                        "Portugal"
+                    ],
+        "answer":  0,
+        "explanation":  "It has Afro-Brazilian roots.",
+        "source":  "https://en.wikipedia.org/wiki/Samba",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-005",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "In true fresco, onto what are pigments applied?",
+        "options":  [
+                        "Wet lime plaster",
+                        "Dry canvas",
+                        "Polished wood",
+                        "Glazed tile"
+                    ],
+        "answer":  0,
+        "explanation":  "The colour binds as it dries.",
+        "source":  "https://en.wikipedia.org/wiki/Fresco",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-006",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "What material resists the dye in batik?",
+        "options":  [
+                        "Wax",
+                        "Sand",
+                        "Salt",
+                        "Glass"
+                    ],
+        "answer":  0,
+        "explanation":  "It is removed afterwards.",
+        "source":  "https://en.wikipedia.org/wiki/Batik",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-007",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which country treats archery as its national sport?",
+        "options":  [
+                        "Bhutan",
+                        "Peru",
+                        "Kenya",
+                        "Iceland"
+                    ],
+        "answer":  0,
+        "explanation":  "Matches include song and teasing.",
+        "source":  "https://en.wikipedia.org/wiki/Archery_in_Bhutan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-008",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the 1971 opening through sport between the US and China called?",
+        "options":  [
+                        "Ping pong diplomacy",
+                        "Shuttle diplomacy",
+                        "Gunboat diplomacy",
+                        "Football truce"
+                    ],
+        "answer":  0,
+        "explanation":  "A visit by table tennis players.",
+        "source":  "https://en.wikipedia.org/wiki/Ping-pong_diplomacy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-009",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which explorer crossed Greenland on skis in 1888?",
+        "options":  [
+                        "Fridtjof Nansen",
+                        "Roald Amundsen",
+                        "Robert Peary",
+                        "Ernest Shackleton"
+                    ],
+        "answer":  0,
+        "explanation":  "It inspired wide interest.",
+        "source":  "https://en.wikipedia.org/wiki/Fridtjof_Nansen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-010",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which Hawaiian swimmer spread surfing abroad?",
+        "options":  [
+                        "Duke Kahanamoku",
+                        "Kelly Slater",
+                        "Eddie Aikau",
+                        "Laird Hamilton"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an Olympic champion.",
+        "source":  "https://en.wikipedia.org/wiki/Duke_Kahanamoku",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-011",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which feeling is wanting to be engaged but not managing it?",
+        "options":  [
+                        "Boredom",
+                        "Nostalgia",
+                        "Envy",
+                        "Awe"
+                    ],
+        "answer":  0,
+        "explanation":  "It may signal a need to change.",
+        "source":  "https://en.wikipedia.org/wiki/Boredom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-012",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What is the view that freedom and determinism can both be true?",
+        "options":  [
+                        "Compatibilism",
+                        "Fatalism",
+                        "Nihilism",
+                        "Solipsism"
+                    ],
+        "answer":  0,
+        "explanation":  "Hume argued along these lines.",
+        "source":  "https://en.wikipedia.org/wiki/Compatibilism",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-013",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Through whose writings do we mainly know Socrates?",
+        "options":  [
+                        "Plato\u0027s",
+                        "Aristophanes only",
+                        "Homer\u0027s",
+                        "Cicero\u0027s"
+                    ],
+        "answer":  0,
+        "explanation":  "Socrates wrote nothing.",
+        "source":  "https://en.wikipedia.org/wiki/Socrates",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-014",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What are the sustained notes of a bagpipe produced by?",
+        "options":  [
+                        "Drones",
+                        "Chanters",
+                        "Frets",
+                        "Valves"
+                    ],
+        "answer":  0,
+        "explanation":  "They sound continuously.",
+        "source":  "https://en.wikipedia.org/wiki/Drone_(music)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-015",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which softer style grew from samba in the late 1950s?",
+        "options":  [
+                        "Bossa nova",
+                        "Tango",
+                        "Salsa",
+                        "Reggae"
+                    ],
+        "answer":  0,
+        "explanation":  "Jobim and Gilberto shaped it.",
+        "source":  "https://en.wikipedia.org/wiki/Bossa_nova",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-016",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Who painted the Sistine Chapel ceiling?",
+        "options":  [
+                        "Michelangelo",
+                        "Raphael",
+                        "Giotto",
+                        "Botticelli"
+                    ],
+        "answer":  0,
+        "explanation":  "He worked standing.",
+        "source":  "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  3,
+        "question":  "What is the Javanese wax drawing tool called?",
+        "options":  [
+                        "Canting",
+                        "Kris",
+                        "Gamelan",
+                        "Wayang"
+                    ],
+        "answer":  0,
+        "explanation":  "A small copper spouted cup.",
+        "source":  "https://en.wikipedia.org/wiki/Canting",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-018",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "How many points usually win a modern table tennis game, with a two-point margin?",
+        "options":  [
+                        "11",
+                        "21",
+                        "15",
+                        "25"
+                    ],
+        "answer":  0,
+        "explanation":  "It used to be 21.",
+        "source":  "https://en.wikipedia.org/wiki/Table_tennis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-019",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the Japanese way of the bow called?",
+        "options":  [
+                        "Kyudo",
+                        "Kendo",
+                        "Judo",
+                        "Aikido"
+                    ],
+        "answer":  0,
+        "explanation":  "Composure matters.",
+        "source":  "https://en.wikipedia.org/wiki/Ky%C5%ABd%C5%8D",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-020",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which dialogue asks whether something is holy because the gods love it?",
+        "options":  [
+                        "Euthyphro",
+                        "Phaedo",
+                        "Meno",
+                        "Symposium"
+                    ],
+        "answer":  0,
+        "explanation":  "By Plato.",
+        "source":  "https://en.wikipedia.org/wiki/Euthyphro_dilemma",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Where was the surfing event of the Paris 2024 Olympics held?",
+        "options":  [
+                        "Tahiti",
+                        "Biarritz",
+                        "Hawaii",
+                        "Nice"
+                    ],
+        "answer":  0,
+        "explanation":  "At Teahupoo.",
+        "source":  "https://en.wikipedia.org/wiki/Surfing_at_the_2024_Summer_Olympics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "Which university did the Fisk Jubilee Singers tour to support?",
+        "options":  [
+                        "Fisk",
+                        "Howard",
+                        "Tuskegee",
+                        "Spelman"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1871.",
+        "source":  "https://en.wikipedia.org/wiki/Fisk_Jubilee_Singers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-023",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  3,
+        "question":  "Whose experiments on the timing of decisions were reported in the 1980s?",
+        "options":  [
+                        "Benjamin Libet",
+                        "Ivan Pavlov",
+                        "Wilder Penfield",
+                        "Roger Sperry"
+                    ],
+        "answer":  0,
+        "explanation":  "Their meaning is debated.",
+        "source":  "https://en.wikipedia.org/wiki/Benjamin_Libet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "k77-024",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "In which country do taiko ensembles come from?",
+        "options":  [
+                        "Japan",
+                        "China",
+                        "Thailand",
+                        "Vietnam"
+                    ],
+        "answer":  0,
+        "explanation":  "Taiko means drum.",
+        "source":  "https://en.wikipedia.org/wiki/Taiko",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Zog?",
+        "options":  [
+                        "Julia Donaldson",
+                        "Roald Dahl",
+                        "Michael Rosen",
+                        "Judith Kerr"
+                    ],
+        "answer":  0,
+        "explanation":  "Axel Scheffler illustrated it.",
+        "source":  "https://en.wikipedia.org/wiki/Julia_Donaldson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who created Where the Wild Things Are?",
+        "options":  [
+                        "Maurice Sendak",
+                        "Eric Carle",
+                        "Dr. Seuss",
+                        "Arnold Lobel"
+                    ],
+        "answer":  0,
+        "explanation":  "Max becomes king.",
+        "source":  "https://en.wikipedia.org/wiki/Where_the_Wild_Things_Are",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does the very hungry caterpillar become?",
+        "options":  [
+                        "A butterfly",
+                        "A bee",
+                        "A moth grub",
+                        "A dragonfly"
+                    ],
+        "answer":  0,
+        "explanation":  "After its cocoon.",
+        "source":  "https://en.wikipedia.org/wiki/The_Very_Hungry_Caterpillar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What animals star in Guess How Much I Love You?",
+        "options":  [
+                        "Hares",
+                        "Bears",
+                        "Mice",
+                        "Foxes"
+                    ],
+        "answer":  0,
+        "explanation":  "Big and little ones.",
+        "source":  "https://en.wikipedia.org/wiki/Guess_How_Much_I_Love_You",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Tiger Who Came to Tea?",
+        "options":  [
+                        "Judith Kerr",
+                        "Shirley Hughes",
+                        "Helen Oxenbury",
+                        "Jill Murphy"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1968.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tiger_Who_Came_to_Tea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Frog and Toad Are Friends?",
+        "options":  [
+                        "Arnold Lobel",
+                        "Russell Hoban",
+                        "Else Minarik",
+                        "James Marshall"
+                    ],
+        "answer":  0,
+        "explanation":  "Short gentle stories.",
+        "source":  "https://en.wikipedia.org/wiki/Frog_and_Toad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who sends the pets in Dear Zoo?",
+        "options":  [
+                        "The zoo",
+                        "A farm",
+                        "A shop",
+                        "A circus"
+                    ],
+        "answer":  0,
+        "explanation":  "Behind flaps.",
+        "source":  "https://en.wikipedia.org/wiki/Dear_Zoo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does the Rainbow Fish share?",
+        "options":  [
+                        "Shiny scales",
+                        "Pearls",
+                        "Shells",
+                        "Food"
+                    ],
+        "answer":  0,
+        "explanation":  "It gains friends.",
+        "source":  "https://en.wikipedia.org/wiki/The_Rainbow_Fish",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What colour is Harold\u0027s crayon?",
+        "options":  [
+                        "Purple",
+                        "Red",
+                        "Green",
+                        "Blue"
+                    ],
+        "answer":  0,
+        "explanation":  "He draws his world.",
+        "source":  "https://en.wikipedia.org/wiki/Harold_and_the_Purple_Crayon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote the words of We\u0027re Going on a Bear Hunt?",
+        "options":  [
+                        "Michael Rosen",
+                        "Allan Ahlberg",
+                        "Quentin Blake",
+                        "John Burningham"
+                    ],
+        "answer":  0,
+        "explanation":  "Helen Oxenbury illustrated it.",
+        "source":  "https://en.wikipedia.org/wiki/We%27re_Going_on_a_Bear_Hunt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What does the Lorax speak for?",
+        "options":  [
+                        "The trees",
+                        "The rivers only",
+                        "The moon",
+                        "The roads"
+                    ],
+        "answer":  0,
+        "explanation":  "By Dr. Seuss.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lorax",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Whom does the Gruffalo\u0027s Child seek?",
+        "options":  [
+                        "The Big Bad Mouse",
+                        "The Fox King",
+                        "The Snow Owl",
+                        "The Old Snake"
+                    ],
+        "answer":  0,
+        "explanation":  "A shadow helps.",
+        "source":  "https://en.wikipedia.org/wiki/The_Gruffalo%27s_Child",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What breaks in Room on the Broom?",
+        "options":  [
+                        "The broom",
+                        "The cauldron",
+                        "The wand",
+                        "The hat"
+                    ],
+        "answer":  0,
+        "explanation":  "Too many passengers.",
+        "source":  "https://en.wikipedia.org/wiki/Room_on_the_Broom",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the boy\u0027s name in Where the Wild Things Are?",
+        "options":  [
+                        "Max",
+                        "Harold",
+                        "Peter",
+                        "Sam"
+                    ],
+        "answer":  0,
+        "explanation":  "He sails away.",
+        "source":  "https://en.wikipedia.org/wiki/Where_the_Wild_Things_Are",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who created The Very Hungry Caterpillar?",
+        "options":  [
+                        "Eric Carle",
+                        "Leo Lionni",
+                        "Rod Campbell",
+                        "Lucy Cousins"
+                    ],
+        "answer":  0,
+        "explanation":  "Collage art.",
+        "source":  "https://en.wikipedia.org/wiki/Eric_Carle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who illustrated Zog?",
+        "options":  [
+                        "Axel Scheffler",
+                        "Tony Ross",
+                        "Quentin Blake",
+                        "Nick Sharratt"
+                    ],
+        "answer":  0,
+        "explanation":  "A frequent partner of Donaldson.",
+        "source":  "https://en.wikipedia.org/wiki/Axel_Scheffler",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which country was Marcus Pfister\u0027s Rainbow Fish created?",
+        "options":  [
+                        "Switzerland",
+                        "Sweden",
+                        "Spain",
+                        "Scotland"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1992.",
+        "source":  "https://en.wikipedia.org/wiki/Marcus_Pfister",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Where does the family go after the tiger leaves no food?",
+        "options":  [
+                        "To a cafe",
+                        "To a farm",
+                        "To bed hungry",
+                        "To the zoo"
+                    ],
+        "answer":  0,
+        "explanation":  "Supper out.",
+        "source":  "https://en.wikipedia.org/wiki/The_Tiger_Who_Came_to_Tea",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Guess How Much I Love You?",
+        "options":  [
+                        "Sam McBratney",
+                        "Martin Waddell",
+                        "Jez Alborough",
+                        "David Lucas"
+                    ],
+        "answer":  0,
+        "explanation":  "Anita Jeram drew it.",
+        "source":  "https://en.wikipedia.org/wiki/Sam_McBratney",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Who wrote Dear Zoo?",
+        "options":  [
+                        "Rod Campbell",
+                        "Eric Hill",
+                        "Jan Pienkowski",
+                        "Ruth Brown"
+                    ],
+        "answer":  0,
+        "explanation":  "A flap book.",
+        "source":  "https://en.wikipedia.org/wiki/Rod_Campbell_(author)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  3,
+        "question":  "Who created Harold and the Purple Crayon?",
+        "options":  [
+                        "Crockett Johnson",
+                        "Robert McCloskey",
+                        "H. A. Rey",
+                        "Munro Leaf"
+                    ],
+        "answer":  0,
+        "explanation":  "From 1955.",
+        "source":  "https://en.wikipedia.org/wiki/Crockett_Johnson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is left at the end of The Lorax?",
+        "options":  [
+                        "A single seed",
+                        "A golden axe",
+                        "A new factory",
+                        "A map"
+                    ],
+        "answer":  0,
+        "explanation":  "It offers hope.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lorax",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which two animals are the friends in Lobel\u0027s stories?",
+        "options":  [
+                        "A frog and a toad",
+                        "A mouse and a mole",
+                        "A bear and a hare",
+                        "A duck and a pig"
+                    ],
+        "answer":  0,
+        "explanation":  "They share adventures.",
+        "source":  "https://en.wikipedia.org/wiki/Frog_and_Toad",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
+    },
+    {
+        "id":  "e77-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What do the family search for on their outing?",
+        "options":  [
+                        "A bear",
+                        "A dragon",
+                        "A treasure",
+                        "A lost dog"
+                    ],
+        "answer":  0,
+        "explanation":  "Through mud and snow.",
+        "source":  "https://en.wikipedia.org/wiki/We%27re_Going_on_a_Bear_Hunt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  77
     }
 ]

@@ -14085,5 +14085,200 @@
         "start":  "For adults.",
         "together":  "Choose your favourite and least favourite story.",
         "ask":  "Which gesture would feel loving, and which would not?"
+    },
+    {
+        "id":  "ent-pick-936",
+        "theme":  "e1",
+        "title":  "Zog",
+        "hook":  "A keen young dragon keeps getting hurt at school, and a kind girl patches him up.",
+        "medium":  "Picture book · UK · 2010",
+        "body":  [
+                     "Julia Donaldson\u0027s rhymes bounce along beside Axel Scheffler\u0027s pictures.",
+                     "The princess has ambitions of her own.",
+                     "It is funny and pleasing to read aloud."
+                 ],
+        "start":  "Leave gaps for the child to supply rhymes.",
+        "together":  "Play doctors with a toy dragon.",
+        "ask":  "What would you rather be than what is expected?"
+    },
+    {
+        "id":  "ent-pick-937",
+        "theme":  "e6",
+        "title":  "Where the Wild Things Are",
+        "hook":  "A cross boy sails to a land of monsters and becomes their king.",
+        "medium":  "Picture book · US · 1963",
+        "body":  [
+                     "Maurice Sendak uses very few words.",
+                     "Pictures grow to fill the page as imagination takes over.",
+                     "Anger is allowed, and supper is still waiting."
+                 ],
+        "start":  "Let the wordless pages take as long as they like.",
+        "together":  "Hold a short wild rumpus, then rest.",
+        "ask":  "Where do you go when you are cross?"
+    },
+    {
+        "id":  "ent-pick-938",
+        "theme":  "e9",
+        "title":  "The Very Hungry Caterpillar",
+        "hook":  "A small creature eats its way through a week and then changes completely.",
+        "medium":  "Picture book · US · 1969",
+        "body":  [
+                     "Eric Carle\u0027s bright collage and holes in the pages invite small fingers.",
+                     "Days and counting slip in naturally.",
+                     "It remains a first favourite."
+                 ],
+        "start":  "Let a toddler turn the pages.",
+        "together":  "Act out the cocoon and butterfly.",
+        "ask":  "How have you changed lately?"
+    },
+    {
+        "id":  "ent-pick-939",
+        "theme":  "e2",
+        "title":  "Guess How Much I Love You",
+        "hook":  "Two hares compete to describe the size of their love.",
+        "medium":  "Picture book · UK · 1994",
+        "body":  [
+                     "Sam McBratney\u0027s text is simple and tender.",
+                     "Anita Jeram\u0027s watercolours give the hares great character.",
+                     "It ends quietly at bedtime."
+                 ],
+        "start":  "Do the actions together.",
+        "together":  "Invent your own measurements of love.",
+        "ask":  "How do you show what words cannot measure?"
+    },
+    {
+        "id":  "ent-pick-940",
+        "theme":  "e8",
+        "title":  "The Tiger Who Came to Tea",
+        "hook":  "A very large, very polite guest eats everything in the house.",
+        "medium":  "Picture book · UK · 1968",
+        "body":  [
+                     "Judith Kerr tells an extraordinary event with complete calm.",
+                     "The family simply goes out for supper.",
+                     "Its gentle oddness is the charm."
+                 ],
+        "start":  "Read with a pretend tea set.",
+        "together":  "Plan what you would serve a tiger.",
+        "ask":  "How do you welcome the unexpected?"
+    },
+    {
+        "id":  "ent-pick-941",
+        "theme":  "e16",
+        "title":  "Frog and Toad Are Friends",
+        "hook":  "Two friends wait for letters, look for buttons and keep each other company.",
+        "medium":  "Early reader · US · 1970",
+        "body":  [
+                     "Arnold Lobel\u0027s short stories use plain words with deep feeling.",
+                     "Toad grumbles and Frog is patient.",
+                     "Adults often find them unexpectedly moving."
+                 ],
+        "start":  "Take turns reading a page.",
+        "together":  "Send a real letter to a friend.",
+        "ask":  "Are you more Frog or Toad?"
+    },
+    {
+        "id":  "ent-pick-942",
+        "theme":  "e12",
+        "title":  "Dear Zoo",
+        "hook":  "The zoo keeps sending pets, and none is quite right.",
+        "medium":  "Flap book · UK · 1982",
+        "body":  [
+                     "Rod Campbell hides each animal behind a flap.",
+                     "Repetition lets very young children join in.",
+                     "The right pet arrives at last."
+                 ],
+        "start":  "Guess before lifting each flap.",
+        "together":  "Make flaps with envelopes and drawings.",
+        "ask":  "What pet would suit our home?"
+    },
+    {
+        "id":  "ent-pick-943",
+        "theme":  "e3",
+        "title":  "The Rainbow Fish",
+        "hook":  "A beautiful fish learns that keeping every shiny scale is lonely.",
+        "medium":  "Picture book · Switzerland · 1992",
+        "body":  [
+                     "Marcus Pfister\u0027s foil scales catch the light.",
+                     "Sharing brings friends.",
+                     "Some readers question whether one must give away part of oneself to be liked, which is worth discussing."
+                 ],
+        "start":  "Let children find the shimmering scales.",
+        "together":  "Ask what is good to share and what is all right to keep.",
+        "ask":  "Where is the line between generosity and pleasing others?"
+    },
+    {
+        "id":  "ent-pick-944",
+        "theme":  "e15",
+        "title":  "Harold and the Purple Crayon",
+        "hook":  "A small boy draws the world as he walks through it.",
+        "medium":  "Picture book · US · 1955",
+        "body":  [
+                     "Crockett Johnson uses a single line of colour.",
+                     "Harold draws his way into trouble and out again.",
+                     "It is an invitation to make things up."
+                 ],
+        "start":  "Read it with a crayon in hand.",
+        "together":  "Continue one line across a long roll of paper.",
+        "ask":  "What would you draw to get home?"
+    },
+    {
+        "id":  "ent-pick-945",
+        "theme":  "e4",
+        "title":  "We\u0027re Going on a Bear Hunt",
+        "hook":  "A family wades through grass, mud and snow in search of a bear.",
+        "medium":  "Picture book · UK · 1989",
+        "body":  [
+                     "Michael Rosen\u0027s chant and Helen Oxenbury\u0027s pictures make it a game.",
+                     "Each obstacle has its own noise.",
+                     "Then everything happens again in reverse, very fast."
+                 ],
+        "start":  "Perform it rather than just read it.",
+        "together":  "Build an obstacle course indoors.",
+        "ask":  "What can you not go over or under, only through?"
+    },
+    {
+        "id":  "ent-pick-946",
+        "theme":  "e18",
+        "title":  "The Lorax",
+        "hook":  "A small, gruff creature speaks up for the trees as a factory grows.",
+        "medium":  "Picture book · US · 1971",
+        "body":  [
+                     "Dr. Seuss rhymes about greed and loss.",
+                     "The ending leaves a single seed and a choice.",
+                     "It is a clear way to begin talking about the environment."
+                 ],
+        "start":  "Read slowly; the message is weighty.",
+        "together":  "Plant something together.",
+        "ask":  "What would you speak up for?"
+    },
+    {
+        "id":  "ent-pick-947",
+        "theme":  "e14",
+        "title":  "The Gruffalo\u0027s Child",
+        "hook":  "A little monster sets out on a snowy night to find the dreaded Big Bad Mouse.",
+        "medium":  "Picture book · UK · 2004",
+        "body":  [
+                     "Julia Donaldson turns the original story round.",
+                     "A shadow does the frightening.",
+                     "Familiar animals return with new warnings."
+                 ],
+        "start":  "Read the first Gruffalo book before it.",
+        "together":  "Make shadow creatures with a torch.",
+        "ask":  "What looks bigger in the dark?"
+    },
+    {
+        "id":  "ent-pick-948",
+        "theme":  "e10",
+        "title":  "Room on the Broom",
+        "hook":  "A witch keeps picking up passengers until the broom snaps.",
+        "medium":  "Picture book · UK · 2001",
+        "body":  [
+                     "Julia Donaldson\u0027s refrain invites everyone to join in.",
+                     "The new friends later save the day together.",
+                     "Kindness pays back in an inventive way."
+                 ],
+        "start":  "Give each listener an animal\u0027s voice.",
+        "together":  "Design a broom with a seat for everyone.",
+        "ask":  "Who would you make room for?"
     }
 ]

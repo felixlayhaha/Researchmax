@@ -22774,5 +22774,384 @@
                          "Setting a limit beforehand guards against overbidding."
                      ],
         "ask":  "What have you wanted more because someone else did?"
+    },
+    {
+        "id":  "top-936",
+        "title":  "Drums: the oldest conversation in music",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "Strike a stretched skin and you have a signal, a dance or a whole language of rhythm.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Before anyone tuned a string, people could clap, stamp and beat on hollow things. A drum is simply a resonating body, usually with a membrane stretched across it, struck by hands or sticks. Clay, wood, metal and animal skins have all served, in an enormous range of shapes and sizes.",
+                     "Archaeologists have found evidence of drums from several thousand years ago, including pottery examples in China, sometimes once covered with crocodile skin. Older ones may have existed, but wood and hide decay quickly, so the earliest rhythms are lost to us. Pictures and carvings from many places show players.",
+                     "Tighten the skin and the pitch rises. A larger drum generally sounds lower. Where you strike matters too: the centre gives a deep full tone and the edge a sharper crack. Skilled hand drummers draw a remarkable variety of sounds from one instrument by changing the shape of the hand.",
+                     "In West Africa the talking drum has an hourglass shape with cords joining its two skins. Squeezing the cords under the arm changes the tension and bends the pitch. Because several languages of the region use tone to distinguish words, a player can imitate the rise and fall of speech.",
+                     "Messages once travelled between villages in this way, often using set phrases long enough to remove confusion. A name might be accompanied by a descriptive line, so that the listener could tell it apart from similar patterns. It is a clever solution to sending meaning over distance without writing.",
+                     "The djembe, a goblet-shaped drum associated with the Mande peoples of West Africa, is now played around the world. In its home setting it often accompanies particular dances and occasions, with several players whose parts interlock. Learning those contexts enriches the music far beyond simply keeping a beat.",
+                     "Japanese taiko ensembles combine very large drums with choreographed movement, so that players train like athletes. Indian tabla players learn spoken syllables for each stroke and can recite a complex composition before playing it. Saying a rhythm aloud turns out to be an excellent way to remember it.",
+                     "The familiar drum kit is quite recent. It developed in the United States in the late nineteenth and early twentieth centuries as one person took over parts once shared by a band, helped by the foot pedal. Jazz, rock and popular music grew around it.",
+                     "Drumming has had uses beyond entertainment: rallying soldiers, marking work, accompanying worship and announcing important events. Some authorities feared that power. Colonial and slave-holding rulers banned drums in several places, and people kept rhythms alive with their bodies, household objects and new instruments.",
+                     "Playing together requires listening. A steady part that sounds simple may hold everything else in place. When two patterns of different lengths overlap, a rich new texture appears, and the players must trust one another to return to the same moment without anyone shouting instructions.",
+                     "Loud playing can damage hearing, so ear protection is sensible for regular players, and quieter practice pads help family peace. Hand drummers should keep wrists relaxed and stop if they feel pain. Children usually need no encouragement, only a suitable time of day and a sturdy surface.",
+                     "Try a kitchen circle. One person keeps a slow pulse on a saucepan, another adds a pattern on a box and a third claps only now and then. Swap roles after a minute. Speaking a phrase such as apple, apple, banana helps even the hesitant to join.",
+                     "A beat is something we share almost without deciding to, tapping a foot in a queue or nodding along in a car. The drum makes that impulse public. Around it, strangers can find the same pulse in a matter of seconds."
+                 ],
+        "pointers":  [
+                         "Drums appear in cultures worldwide and are very ancient.",
+                         "Talking drums can imitate tonal speech.",
+                         "The modern drum kit is a relatively recent invention."
+                     ],
+        "ask":  "Which rhythm do you tap without thinking?"
+    },
+    {
+        "id":  "top-937",
+        "title":  "Bagpipes: a bag full of music",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "Strongly linked with Scotland, this instrument has relatives across Europe, North Africa and Asia.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "A bagpipe is a wind instrument with a clever trick. The player blows air into a bag, or pumps it with bellows, and squeezes it under the arm so that the pipes keep sounding even while taking a breath. The result is an unbroken stream of sound that carries remarkably far.",
+                     "One pipe, the chanter, has finger holes and plays the melody. Most kinds also have one or more drones, pipes that sound a single continuous note. The tune moves against that steady background, growing tense on some notes and restful on others, much as in Indian classical music.",
+                     "Reeds inside the pipes do the vibrating. They are delicate and respond to moisture and temperature, so pipers spend a good deal of time adjusting. Traditionally the bag was made from animal skin, and many players now use synthetic materials that need less care and hold air reliably.",
+                     "Because the chanter sounds all the time, a piper cannot separate two identical notes by simply stopping. Instead quick grace notes are slipped between them. These ornaments give the music much of its sparkle and take years to play cleanly, especially while marching in step with others.",
+                     "Where did it begin? References to pipes with bags are found from around the Roman period, and it is possible that the emperor Nero played one. Medieval European carvings and manuscripts show many pipers. Exact lines of descent are uncertain, and similar ideas may have arisen more than once.",
+                     "Scotland\u0027s Great Highland Bagpipe became famous through clan life, military regiments and migration. Its classical music, called piobaireachd, consists of long variations on a slow theme, a serious and meditative art quite unlike the lively marches and dance tunes that most people recognise.",
+                     "Ireland has the uilleann pipes, played seated with bellows under one arm, so that the player need not blow. Their gentle tone and extended range suit indoor music. In Galicia and Asturias in Spain the gaita leads festivals, and Brittany pairs a high pipe with a shrill oboe-like partner.",
+                     "Bulgarian, Greek, Italian, Tunisian and Iranian traditions have their own forms. Some have no drone at all, some have a double chanter. Seeing them side by side shows how one basic idea has been fitted to different scales, dances and materials by generations of makers.",
+                     "The sound divides opinion, partly because it was made to be heard outdoors. Indoors it can be overwhelming. Heard across a glen, at a funeral or from the other end of a street, it has a power that many people find deeply moving without being able to explain why.",
+                     "Learners usually start on a practice chanter, a small quiet pipe without a bag, mastering finger movements and memorising tunes. Only after many months do they manage the full instrument. That patient path protects both the student\u0027s enthusiasm and the neighbours\u0027 goodwill.",
+                     "Pipers mark many occasions: weddings, graduations, the arrival of the haggis at a Burns supper and farewells. A single player can gather a crowd\u0027s attention and give shape to a moment when ordinary speech would feel too small or too casual for what is happening.",
+                     "To hear the difference a drone makes, have one person hum a low steady note while another sings a simple tune. Listen for the places that clash and those that settle. Then try whistling without pausing for breath, and you will appreciate the purpose of the bag.",
+                     "It is an instrument that makes no attempt to be discreet. Perhaps that is its charm. It asks for open air and for listeners willing to stop for a few minutes, while its long note holds the space between one breath and the next."
+                 ],
+        "pointers":  [
+                         "A bag provides a continuous flow of air to the pipes.",
+                         "The chanter plays melody and drones sustain notes.",
+                         "Many countries have their own bagpipe traditions."
+                     ],
+        "ask":  "Which sound can stop you in your tracks?"
+    },
+    {
+        "id":  "top-938",
+        "title":  "Choirs: many voices, one sound",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "Ordinary people standing together and breathing together can produce something none could manage alone.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Singing in a group is among the most widespread human activities. Work crews, worshippers, football crowds and families at a birthday all do it. A choir is a more organised version, in which people rehearse, listen carefully to one another and often divide into separate parts.",
+                     "The common arrangement has sopranos, altos, tenors and basses. Each section follows its own line, and together they make chords. The first time a beginner holds their part while hearing a different one beside them can feel like trying to stay upright on a moving bus.",
+                     "In medieval Europe monks and nuns sang chant in a single line. Gradually musicians added other voices, first moving closely alongside and later with independent rhythms. By the sixteenth century composers such as Palestrina wove many parts into flowing, clear textures for sacred words.",
+                     "Other traditions developed their own riches. Georgian men and women sing in striking three part harmony. South African choirs blend strong rhythm with movement, and groups such as Ladysmith Black Mambazo made a soft close style famous. Bulgarian women\u0027s ensembles are admired for bright, pungent chords.",
+                     "In the United States, African American singers created spirituals out of the experience of slavery, later arranged for concert choirs. The Fisk Jubilee Singers toured from 1871 to raise money for their university, introducing many audiences to this music. Gospel choirs grew from related roots.",
+                     "Good choral sound depends less on powerful individual voices than on blend. Singers match vowels, start consonants together and watch the conductor. Someone who can listen and adjust is often more valuable than a soloist who cannot stop being heard above everyone else.",
+                     "Breathing becomes a shared act. Where a phrase is longer than one person can manage, members stagger their breaths so that the line never breaks. Each relies on neighbours to carry the sound for a moment, a small and literal experience of mutual support.",
+                     "Research suggests that group singing can lift mood and strengthen feelings of belonging. Choirs for people living with dementia or lung conditions have reported benefits, though studies vary in quality. It is not a medical cure, but it offers structure, company and pleasure.",
+                     "Many people believe that they cannot sing, often because of an unkind remark in childhood. Most can improve considerably with practice and encouragement. Community groups without auditions welcome them. Singing softly near a confident neighbour is a perfectly good way to begin.",
+                     "Reading music helps but is not essential. Many traditions teach by ear, phrase by phrase, and some groups use simplified systems such as syllables for the notes. What matters is turning up, warming up gently and being willing to make an audible mistake now and then.",
+                     "Looking after the voice is simple: drink water, avoid shouting over noise, rest when hoarse and see a doctor if hoarseness lasts more than a few weeks. Adolescent voices change, sometimes unpredictably, and kind directors let young singers move to another part without fuss.",
+                     "At home try a round, such as a familiar children\u0027s song begun by one person and joined by another a line later. If it falls apart, start again more slowly. The moment it works, with everyone holding their own, is usually greeted with surprised laughter.",
+                     "A choir shows a kind of community in which being different is the point. If all sang the same note there would be no harmony, and if none listened there would be only noise. Between those two lies something worth a weekly evening."
+                 ],
+        "pointers":  [
+                         "Choirs often divide into soprano, alto, tenor and bass.",
+                         "Many cultures have distinctive choral traditions.",
+                         "Blend and listening matter more than individual power."
+                     ],
+        "ask":  "Which song could your family sing together?"
+    },
+    {
+        "id":  "top-939",
+        "title":  "Samba: rhythm with a history",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "Born among Afro-Brazilian communities and once harassed by police, it became a proud symbol of a nation.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Hear the deep drum on the second beat, the chatter of tambourines and a small bright guitar, and Brazil comes to mind. Samba is both a family of music and a way of dancing. Its cheerful surface carries a history of struggle, invention and neighbourhood pride.",
+                     "Its roots lie with enslaved Africans and their descendants, especially traditions from the Congo and Angola region, which gathered around circles of drumming and dance. Brazil received more enslaved people than any other country and abolished slavery only in 1888, later than the rest of the Americas.",
+                     "In Bahia a circle dance with clapping and call and response, samba de roda, was one important form. Migrants from Bahia settled in Rio de Janeiro, where women such as Tia Ciata held gatherings in their homes at which musicians met and new songs took shape.",
+                     "In 1916 a tune called Pelo Telefone was registered and soon became a hit, often cited as the first recorded samba. Arguments about who really composed it show that songs shaped in company do not always fit neatly into the idea of a single author.",
+                     "At first the music and its players were often treated with suspicion and police harassment, partly from racial prejudice. Later, in the 1930s, the government of Getulio Vargas promoted it as a national symbol, bringing wider acceptance together with pressure to sing approved themes.",
+                     "Samba schools are community associations rather than schools in the usual sense. They rehearse for months and compete at Carnival with a theme, a song, floats, costumes and a percussion section that may number in the hundreds. Judges score many separate elements, and results are passionately disputed.",
+                     "The drum section, or bateria, combines large surdo drums keeping the pulse with snares, tambourines, the squeaking cuica and bells. Each has a fairly clear job. Together they create a rolling, syncopated groove that makes standing still very difficult.",
+                     "There are quieter styles too. In a roda, friends sit round a table and sing, adding whatever percussion is to hand, even a matchbox. Songs speak of love, hardship, humour and the neighbourhood, and everyone who knows the chorus joins in.",
+                     "In the late 1950s Joao Gilberto, Antonio Carlos Jobim and others created bossa nova, a softer, intimate style drawing on samba rhythm and new harmonies. The Girl from Ipanema travelled round the world, often leaving listeners unaware of the older music beneath it.",
+                     "The dance looks dazzlingly fast. Its basic step is a quick shifting of weight with bent, relaxed knees. Ballroom samba, taught internationally, is a related but distinct version. Trying slowly, with music at an easy pace, is far more enjoyable than copying a champion.",
+                     "Lyrics have often delivered social comment with a smile, mocking the powerful or describing life in poorer neighbourhoods. In recent years some Carnival themes have honoured Black and Indigenous figures left out of school textbooks, turning the parade into a lively public history lesson.",
+                     "For a family session, one person keeps a steady two-beat on a box while others add a shaker made from a jar of rice. Count one, two, and emphasise the two. Then walk in time, adding the hips only if you wish.",
+                     "It is music that can hold sorrow and joy in the same song. A line about loss may be carried by a rhythm that insists on dancing. That is not denial; it is a way of keeping company with difficulty and continuing to move."
+                 ],
+        "pointers":  [
+                         "Samba has deep Afro-Brazilian roots.",
+                         "Samba schools are neighbourhood associations that parade at Carnival.",
+                         "Bossa nova drew on samba in the late 1950s."
+                     ],
+        "ask":  "Which song lets you feel sad and hopeful at once?"
+    },
+    {
+        "id":  "top-940",
+        "title":  "Fresco: painting into wet plaster",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "By brushing colour onto damp lime, painters made the picture part of the wall itself.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Many of the most famous paintings in the world cannot be taken to a museum, because they are the wall. Fresco, from the Italian for fresh, is a method in which pigments mixed with water are applied to plaster made with lime while it is still wet.",
+                     "As the plaster dries, the lime reacts with carbon dioxide in the air and forms a thin layer of calcium carbonate, much like limestone, which locks the colours in place. No glue is needed. In suitable dry conditions such a painting can stay bright for thousands of years.",
+                     "The catch is time. A painter can cover only as much as will remain damp during a working session, so plaster is laid in patches, each called a day\u0027s work. Close inspection often reveals the joins, allowing scholars to work out the order in which a scene was painted.",
+                     "Mistakes are hard to correct. A change may require cutting out the section and plastering again. Details can be added afterwards on the dry surface, using a binder, but those additions tend to flake away sooner. Some colours, particularly certain blues, could not survive wet lime.",
+                     "Painters often enlarged their designs on full size drawings. They transferred outlines by pricking small holes and dusting charcoal through them, or by tracing with a pointed tool into the soft surface. Then they worked rapidly and confidently, knowing that the clock was running.",
+                     "The Minoans of Crete painted leaping bulls and dolphins on their walls. Roman houses at Pompeii had gardens, myths and imitation marble, preserved by volcanic ash. In India the caves of Ajanta contain Buddhist scenes of great grace, though their technique differs from Italian practice.",
+                     "In Italy around 1300 Giotto covered the Arena Chapel in Padua with scenes whose figures have weight and emotion. Masaccio used mathematical perspective in the 1420s. A century later Raphael painted the School of Athens, gathering philosophers beneath great imagined arches.",
+                     "Michelangelo painted the ceiling of the Sistine Chapel between 1508 and 1512, mostly standing on scaffolding with his head tipped back, not lying down as often imagined. He considered himself primarily a sculptor, and complained about the strain in a comic poem.",
+                     "Cleaning of that ceiling in the late twentieth century revealed startlingly bright colours beneath centuries of soot and old varnish. Some critics feared that original finishing touches had been lost. The dispute shows how hard it is to know what an artist intended a surface to look like.",
+                     "In twentieth century Mexico, Diego Rivera, Jose Clemente Orozco and David Alfaro Siqueiros revived wall painting to tell the nation\u0027s history in public buildings. Art need not be bought or hung at home; it can speak to anyone walking past on the way to work.",
+                     "Damp is the great enemy, along with salts, earthquakes, war and crowds, whose breath changes the air. Some sites limit numbers or time. Conservators work slowly, recording each step so that later specialists can understand and, if necessary, reverse their interventions.",
+                     "Try a small version with plaster of Paris in a shallow lid. Paint on it while still damp with watercolour and watch the colour soak in. It is not true lime fresco, but it shows the need to decide quickly and accept what results.",
+                     "Standing beneath a painted ceiling, one is inside the picture rather than in front of it. The work was made for that room, that light and those visitors, a reminder that some things are best met in their own place."
+                 ],
+        "pointers":  [
+                         "In true fresco, pigment bonds with drying lime plaster.",
+                         "Painters work in sections called day\u0027s work.",
+                         "The method was used from ancient times to modern murals."
+                     ],
+        "ask":  "What picture would you paint on a wall forever?"
+    },
+    {
+        "id":  "top-941",
+        "title":  "Batik: drawing with wax",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Cover part of the cloth with wax, dye the rest and a pattern appears as if by patient magic.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "The principle is simple. Where wax covers fabric, dye cannot easily reach. Draw a design in hot wax, dip the cloth, remove the wax and the covered parts remain pale. Repeat the steps with more wax and more colours, and very complex patterns can be built up.",
+                     "Forms of resist dyeing are found in many places, including China, India, West Africa and ancient Egypt. The word batik comes from Indonesia, where the craft reached extraordinary refinement, particularly on the island of Java. Malaysia also has a much loved tradition of its own.",
+                     "A traditional Javanese tool called a canting is a small copper cup with a fine spout, fixed to a handle. It holds melted wax and lets the maker draw lines and dots freehand. A detailed cloth worked on both sides may take weeks or months.",
+                     "In the nineteenth century copper stamps made production faster. A craftsperson presses the stamp into wax and then onto the fabric, repeating with careful alignment. Today cheap printed cloth imitates the look without any wax, which is not batik in the craft sense.",
+                     "You can often tell by turning the fabric over. Wax and dye usually soak through, so hand-made work shows a clear design on the back. Printed imitations tend to be faint there. Small irregularities and fine cracks of colour can also reveal the touch of the process.",
+                     "Motifs carry meanings. In the royal cities of Yogyakarta and Surakarta certain patterns were once reserved for the court. Others are chosen for weddings or for wrapping a newborn, expressing wishes for harmony, prosperity or endurance. Coastal centres developed brighter designs influenced by traders.",
+                     "Chinese, Arab, Indian and European contacts all left traces: phoenixes, clouds, flowers and geometric forms mingle with local plants and creatures. A single cloth can therefore be read as a record of the ships that called and the people who settled.",
+                     "In 2009 UNESCO recognised Indonesian batik as part of the intangible cultural heritage of humanity. Indonesians celebrate National Batik Day in early October, and many wear it to work and on formal occasions, so it remains a living garment rather than a museum piece.",
+                     "Dyes once came from plants such as indigo and the bark of certain trees. Synthetic colours are now common and convenient. Without proper treatment, dye and wax waste can pollute streams, so some workshops have invested in filtering or returned to natural sources.",
+                     "Skilled drawers are often women working at home or in small workshops, and pay can be low relative to the time involved. Buying directly from makers or cooperatives, and asking how a piece was produced, helps the craft to remain worth learning.",
+                     "For children, a safer version uses a paste of flour and water squeezed from a bottle onto cotton. Let it dry, paint over with fabric paint, dry again and scrape it away. Melted wax should be handled only by adults with great care.",
+                     "The method rewards thinking backwards. One must draw what is to stay light before colouring the dark. Errors cannot easily be erased, and drips may become part of the design. Many makers say that steady breathing produces a steadier line.",
+                     "A cloth made this way holds time within it, the slow drawing and repeated dipping visible to anyone who knows where to look. Wearing or hanging it keeps a skilled pair of hands, however far away, in quiet daily company."
+                 ],
+        "pointers":  [
+                         "Batik uses wax to resist dye.",
+                         "Java is especially renowned for the craft.",
+                         "Hand-made pieces usually show the design on both sides."
+                     ],
+        "ask":  "Which pattern would tell your family\u0027s story?"
+    },
+    {
+        "id":  "top-942",
+        "title":  "Archery: the bow and the breath",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Once a matter of food and war, it is now a sport in which stillness counts as much as strength.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "A bow stores energy. As the archer draws the string, the limbs bend; on release they spring back and hand that energy to the arrow. This simple device, many thousands of years old, allowed hunters to strike from a distance and with little noise.",
+                     "Stone arrowheads and preserved wooden pieces show that people used bows long before writing. Designs adapted to local materials. The English and Welsh longbow was a tall stave of yew. Peoples of the Asian steppe built short, powerful composite bows of wood, horn and sinew.",
+                     "Mounted archers could shoot at full gallop, and even backwards while appearing to retreat. That tactic, associated with the Parthians, gave rise to the expression a Parthian shot, sometimes heard as a parting shot for a sharp final remark as someone leaves.",
+                     "Firearms gradually replaced the bow in warfare, but it survived in hunting, ceremony and games. Bhutan treats archery as its national sport, with village matches over long distances accompanied by singing, teasing and dancing. Mongolia includes it in the summer Naadam festival.",
+                     "In Japan kyudo, the way of the bow, uses a very long asymmetrical bow held below its middle. Practitioners follow a careful sequence of movements and value composure and sincerity alongside accuracy. Hitting the target is welcome, but it is not considered the whole point.",
+                     "Modern target sport commonly uses the recurve bow, whose tips bend away from the archer, or the compound bow with pulleys that reduce the holding effort. Olympic events use the recurve at seventy metres, where the centre ring looks tiny indeed.",
+                     "The sport was among the earliest in the Olympics to include women, who competed in 1904. Today archers of many ages and bodies take part. Para-archery includes some remarkable athletes who draw the bow with feet or mouth, using adapted equipment and great skill.",
+                     "Consistency is everything. Feet, posture, grip, anchor point by the chin and release should be the same each time. A tiny change at the hand becomes a large miss far away. Coaches often ask beginners to forget the target and attend to the sequence.",
+                     "Breathing and attention matter. A racing heart or an anxious thought can move the arrow. Many archers learn to pause, breathe out partly and allow the release to happen without snatching. The skill of calming oneself is useful well beyond the range.",
+                     "Safety rules are strict and simple: shoot only when the signal is given, never point a bow at anyone and collect arrows only when all have stopped. Never loose an arrow into the air. A supervised club is the right place to begin.",
+                     "Legends love a good shot. Arjuna in the Mahabharata sees only the eye of the target bird, Robin Hood splits an arrow and Odysseus proves his identity with a great bow. Accuracy stands for focus and for being truly who one claims to be.",
+                     "A home version can use soft suction-tipped toy bows or simply beanbags tossed at a chalk target, with the same ritual of standing, breathing and releasing. Keep score if you like, or merely notice whether rushing changes the result.",
+                     "An arrow cannot be called back. The preparation before release is therefore where all the control lies. Some people find in that a friendly lesson for difficult conversations: stand well, breathe, aim with care and then let go."
+                 ],
+        "pointers":  [
+                         "Bows store elastic energy and are very ancient.",
+                         "Different cultures developed distinct bows and practices.",
+                         "Consistency, calm and strict safety are essential."
+                     ],
+        "ask":  "Where would a calmer release help you?"
+    },
+    {
+        "id":  "top-943",
+        "title":  "Table tennis: the small ball at speed",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "An after-dinner amusement played with whatever was to hand became an Olympic sport of astonishing reflexes.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "In late nineteenth century England, people played miniature tennis on dining tables, using books for a net and improvised bats. Celluloid balls gave a lively bounce. A manufacturer registered the name ping pong, imitating the sound, and the craze spread through parlours.",
+                     "The game grew more organised in the 1920s, and the International Table Tennis Federation was formed in 1926. The early world championships were dominated by players from Hungary and central Europe. From the 1950s Japan and then China brought new grips, rubbers and speed.",
+                     "Bats made a large difference. Sheets of sponge beneath rubber allowed far more speed and spin than the old pimpled surface or plain wood. Players could make the ball curve, dip or leap sideways, so that reading the opponent\u0027s wrist became as important as reaching the ball.",
+                     "Spin is the soul of the game. Brushing up the back of the ball gives topspin, which makes it arc down and kick forward. Brushing under gives backspin, which tends to make it float and then drop off the opponent\u0027s bat into the net.",
+                     "Matches today are played to eleven points, with serves changing every two points and a margin of two needed to win a game. Earlier games ran to twenty-one. Several rule changes, including a slightly larger ball, were intended to make rallies easier to follow.",
+                     "It joined the Olympic programme in 1988. China has been extraordinarily strong, with a deep system of training from early childhood. Players from Sweden, Korea, Germany, Japan and elsewhere have also achieved great things, and international rivalry remains keen.",
+                     "In 1971 an American team was invited to China after a friendly encounter between players at a tournament in Japan. This episode, known as ping pong diplomacy, helped to prepare the way for President Nixon\u0027s visit the following year after long hostility.",
+                     "Few sports are so accessible. Public tables stand in parks, schools and community centres. A grandparent can play a grandchild, wheelchair players compete at a high level and the space required is modest. Indoors it goes on regardless of the weather.",
+                     "Research suggests that racket games can support coordination, quick decisions and general activity in older people. Clubs for people with Parkinson\u0027s disease have reported enjoyment and some benefits. It is not a treatment on its own, but it gets people moving and laughing.",
+                     "For beginners, a relaxed grip and small movements work better than mighty swings. Keep the eyes on the ball, stand a little back from the table and try to make a long rally together before trying to win. Cooperation is an excellent teacher.",
+                     "A kitchen table still serves, with a line of cereal boxes as a net. Protect breakable things and agree what counts when the ball strikes the fruit bowl. Much of the joy lies in the odd rules that each household invents.",
+                     "Round the table is a good game for groups: each person hits once and then runs to the other end. It mixes skill levels and produces a great deal of friendly confusion, with the last two settling it by a short duel.",
+                     "The small white ball travels too fast for long thought. Players respond, adjust and respond again. For a quarter of an hour, worries have difficulty getting a word in, which may be reason enough to clear the table after supper."
+                 ],
+        "pointers":  [
+                         "The game began as an indoor pastime in England.",
+                         "Spin and equipment transformed the sport.",
+                         "It played a part in US-China diplomacy in 1971."
+                     ],
+        "ask":  "Which household game has rules that only your family knows?"
+    },
+    {
+        "id":  "top-944",
+        "title":  "Skiing: sliding over snow",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Long before it was a holiday, strapping boards to one\u0027s feet was how people got through winter.",
+        "theme":  "k18",
+        "minutes":  4,
+        "body":  [
+                     "Deep snow makes walking exhausting. A long narrow board spreads the weight so that the wearer stays near the surface and can glide. Across northern Europe and Asia, people used this idea for thousands of years to hunt, herd, visit and carry messages.",
+                     "Wooden fragments preserved in bogs in Russia and Scandinavia are several thousand years old. Rock carvings in northern Norway show a figure on remarkably long boards. In the Altai region of Central Asia, some people still make wooden ones lined with horsehide.",
+                     "The fur helps in a clever way. The hairs lie smooth when sliding forward and grip when pushed backward, so the skier can climb without slipping. Modern touring skiers attach synthetic skins to the base for exactly the same purpose, peeling them off before descending.",
+                     "The Sami people of the far north have a long skiing tradition. Norwegian history also tells of loyal skiers carrying a royal infant to safety during a civil war in 1206, an event now commemorated by a popular long distance race called the Birkebeinerrennet.",
+                     "In the nineteenth century people in the Norwegian region of Telemark developed better bindings and graceful turns, and skiing became a sport. Fridtjof Nansen\u0027s crossing of Greenland on skis in 1888 attracted wide attention, and enthusiasm spread to the Alps and beyond.",
+                     "Downhill or alpine skiing fixes the heel and uses lifts to reach the top. Cross-country keeps the heel free and relies on the skier\u0027s own effort. Ski jumping, freestyle and ski mountaineering add further variety, and snowboarding arrived in the later twentieth century.",
+                     "Turning relies on edges and weight. Tipping a shaped ski onto its side lets it carve a curve. Beginners learn a wedge shape, points together and tails apart, which controls speed. Falling is normal, and learning to get up is part of the first lesson.",
+                     "Mountains carry real risks. Avalanches can be deadly, especially off marked runs, so training, local bulletins and rescue equipment matter. Cold, altitude and collisions are hazards too. A helmet is sensible, and skiing within one\u0027s ability protects others as well as oneself.",
+                     "Resorts bring jobs to mountain valleys that might otherwise empty. They also use land, water and energy, and warming winters threaten lower slopes. Artificial snow helps but has costs. Communities are considering year-round activities and more modest developments.",
+                     "It can be expensive, which limits who takes part. Borrowing equipment, visiting smaller local hills, trying cross-country in a park after snowfall or joining a club may cost much less than a week at a famous resort.",
+                     "Cross-country skiing works almost the whole body and is gentler on joints than running. The quiet of a forest trail, broken only by the swish of the boards and one\u0027s own breathing, is what many enthusiasts describe most fondly.",
+                     "Without snow, try the movement in socks on a smooth floor, sliding and pushing alternately, with furniture well out of the way. Or look at a winter map and imagine how a family would have reached neighbours before cleared roads.",
+                     "Older relatives from snowy places may remember wooden pairs made or mended at home, which is worth asking about.",
+                     "What began as a practical answer to a hard season became a pleasure. That often happens: a skill learned from necessity is kept because moving well feels good, and the landscape looks different to someone who can travel across it lightly."
+                 ],
+        "pointers":  [
+                         "Skis have been used for thousands of years.",
+                         "Alpine and cross-country are the main styles.",
+                         "Avalanche awareness and caution are important."
+                     ],
+        "ask":  "Which useful skill has become a pleasure for you?"
+    },
+    {
+        "id":  "top-945",
+        "title":  "Surfing: standing on moving water",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Catching a wave takes paddling, timing and a willingness to fall off again and again.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "From the beach it looks effortless: a figure rises and glides down the face of a wave. In truth, most of a session is spent paddling, waiting and reading the sea. The few seconds of riding are what bring people back before dawn in all weathers.",
+                     "Riding waves on boards or bundles has been practised in several places, including coastal Peru and West Africa. Surfing as we know it owes most to Polynesia and especially Hawaii, where men and women of all ranks rode long wooden boards and the sport had its own rituals.",
+                     "Missionary disapproval, disease and the upheaval of colonisation caused it to decline in the nineteenth century, though it never vanished. In the early twentieth century Hawaiians including Duke Kahanamoku revived and demonstrated it, taking it to Australia and the American mainland.",
+                     "Waves are energy travelling through water, mostly raised by distant winds. The water itself moves largely in loops and does not travel with the wave across the ocean. As the sea floor grows shallow, the wave slows, steepens and finally breaks.",
+                     "Reefs, sandbanks and headlands shape how it breaks. A gradual sandy slope gives gentler waves good for learners. Surfers check wind, tide and swell forecasts. An offshore breeze, blowing from land to sea, can hold up the face and make cleaner shapes.",
+                     "Heavy wooden boards gave way to lighter foam and fibreglass in the mid twentieth century, and shorter designs allowed sharper turns. Wetsuits opened cold coasts such as those of Ireland, Norway and Canada, where surfers now brave icy water under grey skies.",
+                     "Surfing made its Olympic debut at the Games held in Tokyo in 2021. At the Paris Games of 2024 the event took place in Tahiti, on the famous reef break of Teahupoo, thousands of kilometres from the host city.",
+                     "Etiquette prevents collisions and quarrels. The rider closest to the breaking part of the wave normally has priority, so others should not drop in. Hold on to your board, look out for swimmers and respect people who live beside the break.",
+                     "The sea has dangers. Rip currents carry swimmers away from shore; a common advice is not to fight straight against them but to float, signal and move across. Learn with a qualified instructor, use a leash and choose lifeguarded beaches.",
+                     "Many surfers become keen defenders of coasts, campaigning against sewage pollution and plastic. Time in the water makes the state of it personal. Schemes that take young people or veterans surfing have reported improvements in confidence and mood.",
+                     "Artificial wave pools now make identical waves on demand, far from any sea. They help people practise and compete. Some feel that they lose the essential part, the waiting on an ocean that keeps its own schedule and offers no two rides alike.",
+                     "On land, practise the pop up: lie on a towel, then spring to your feet with knees bent and arms out. It is harder than it sounds. Children usually manage it better than adults, and are very willing to say so.",
+                     "Local surf clubs often welcome volunteers who prefer to keep watch from the sand and help newcomers.",
+                     "There is a patient lesson in sitting on a board, watching the horizon for a set to arrive. One cannot make a wave, only be ready for it, choose it and paddle hard at the right moment."
+                 ],
+        "pointers":  [
+                         "Modern surfing owes much to Hawaii and Polynesia.",
+                         "Waves carry energy and break as water shallows.",
+                         "Safety and courtesy are essential in the water."
+                     ],
+        "ask":  "Which opportunity would you like to be ready for?"
+    },
+    {
+        "id":  "top-946",
+        "title":  "Boredom: a signal worth hearing",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "That restless, empty feeling may be the mind\u0027s way of asking for something that matters.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "A slow queue, a dull meeting, a long wet afternoon: everyone knows the feeling. Attention slides off whatever is in front of us, time crawls and we want to be doing something else without quite knowing what. Boredom is common, uncomfortable and surprisingly interesting.",
+                     "Researchers describe it as a state in which we wish to be engaged but cannot manage it. It can arise when a task is too easy, too hard or seemingly pointless, or when we feel trapped. It differs from relaxation, in which doing little feels pleasant.",
+                     "Why would such a feeling exist? Some psychologists suggest that it works rather like mild pain, a signal that the present activity is not serving us and that we might look elsewhere. Without it, we could stay stuck indefinitely in things that give nothing back.",
+                     "The signal does not say where to go. Some people reach for a snack, gamble, pick a quarrel or scroll without end. Others learn something or make something. In one striking laboratory study, some participants chose to give themselves a mild electric shock rather than sit with their thoughts.",
+                     "That result has been much discussed and should not be overstated, but it suggests that empty time can be hard. Phones offer instant escape. The relief is real, yet quick entertainment may leave little room to discover what we would actually like to do.",
+                     "Claims that boredom automatically makes people creative are also too simple. Some experiments find that a dull task is followed by more inventive ideas, others do not. What seems to matter is whether someone has the freedom and energy to follow a wandering thought.",
+                     "Children often announce that they are bored as though it were an emergency. Rushing to fill the gap is tempting. Offering a little company, a few open materials and some patience often leads to dens, invented games and drawings that no planned activity would have produced.",
+                     "Persistent boredom can be a sign of something more. Low mood, attention difficulties, loneliness, grief or a job that offers no control may show up this way. If nothing feels interesting for weeks, including things once enjoyed, it is worth speaking to a doctor.",
+                     "Work design matters. Repetitive tasks with no choice and no visible purpose wear people down and can contribute to mistakes. Variety, some say over how things are done and knowing who benefits can change the experience without changing the basic activity very much.",
+                     "We can also change our own attention. Look for three new details in a familiar room, set a small challenge within a chore or ask a question about the object in your hand. Interest is partly something we bring, not only something delivered.",
+                     "The philosopher Kierkegaard wrote wittily about boredom and suggested a method like crop rotation: varying not so much what one does as how one looks. A person forced to endure a dull speaker might become fascinated by the pattern of their gestures.",
+                     "Make a family jar of small ideas for empty moments: draw the view, ring a relative, build the tallest tower, learn a knot. Let it be an offer, not an obligation. Sometimes the best choice is still to stare out of the window.",
+                     "Instead of treating the feeling as an enemy to be destroyed at once, we might greet it with a question: what is missing just now? Company, challenge, rest, meaning? The answer is often more useful than whatever was first on the screen."
+                 ],
+        "pointers":  [
+                         "Boredom is wanting to be engaged but not managing it.",
+                         "It may signal a need to change activity or attention.",
+                         "Long-lasting loss of interest deserves professional help."
+                     ],
+        "ask":  "What do you do in the first minute of having nothing to do?"
+    },
+    {
+        "id":  "top-947",
+        "title":  "Free will: are we choosing?",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "If every event has causes, including what happens in the brain, in what sense could you have done otherwise?",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "You reach for an apple instead of a biscuit. It certainly feels as though you chose and could have chosen differently. Yet your choice had causes: hunger, habit, upbringing, the state of your brain. The puzzle of free will is how to fit these two pictures together.",
+                     "Determinism is the view that earlier conditions together with the laws of nature fix what happens next. If it is true, then given exactly the same past, only one future is possible. Some conclude that no one could ever really have done otherwise.",
+                     "Those who agree and deny free will are often called hard determinists. They argue that praise and blame, as usually understood, are mistaken, though we might still encourage good conduct and protect one another from harm for practical and compassionate reasons.",
+                     "Compatibilists reply that freedom never required escaping causes. An act is free if it flows from your own reasons and character, without compulsion or manipulation. A person who returns a wallet because they care about honesty is acting freely, however they came to care.",
+                     "David Hume argued along these lines. What would undermine responsibility is not causation but being forced, as with a gun to the head. Indeed, if actions had no causes in our character, it would be hard to see why they should count as ours.",
+                     "Libertarians in philosophy, not to be confused with the political kind, hold that we do have a freedom incompatible with determinism. Quantum physics suggests that nature may involve chance, but randomness alone does not help: a coin toss in the head is not a choice.",
+                     "In the 1980s Benjamin Libet reported brain activity building up before people became aware of deciding to move a finger. Some took this to show that the brain decides first. Critics question the timing and interpretation, and a simple flick differs greatly from deliberating over a career.",
+                     "Harry Frankfurt suggested looking at layers of desire. Someone may want a cigarette while wishing not to want it. Freedom of the will could mean that the desires we act on are those we endorse on reflection, which leaves room for struggle and growth.",
+                     "The question matters in law. Courts consider coercion, age, mental illness and intention, treating some actions as less blameworthy. These judgments do not wait for metaphysics to be settled; they ask about particular capacities to understand, deliberate and control oneself.",
+                     "It matters personally too. Believing that nothing is up to us may encourage resignation. Believing that everything is, ignores poverty, illness, trauma and chance. A humane middle course asks what influence a person really has and how it might be enlarged.",
+                     "Sleep, stress, hunger and surroundings all affect self-control. Arranging the environment, such as putting fruit where it is seen and the phone in another room, is itself an exercise of agency: choosing today what will make tomorrow\u0027s choice easier.",
+                     "Try a family discussion with a story: someone breaks a vase because they were pushed, because they were careless or because they were angry. Where does responsibility differ, and why? Even young children have firm and often subtle views about this.",
+                     "The argument has continued for more than two thousand years without a verdict. Meanwhile each of us must still decide what to have for supper and whether to apologise. Perhaps deciding thoughtfully is the best evidence we can offer either way."
+                 ],
+        "pointers":  [
+                         "The puzzle concerns choice in a world of causes.",
+                         "Compatibilists hold that freedom and determinism can coexist.",
+                         "Brain experiments have not settled the question."
+                     ],
+        "ask":  "When do you feel most like the author of your choice?"
+    },
+    {
+        "id":  "top-948",
+        "title":  "The Socratic method: thinking by asking",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "Instead of handing over answers, ask a question, listen closely and ask what follows.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "Socrates of Athens wrote nothing. We know him mainly through his pupil Plato and the writer Xenophon. In their accounts he wanders the city asking people who seem confident, a general, a priest, a poet, to explain what courage, piety or justice actually is.",
+                     "The person offers a definition. Socrates agrees to examine it and asks further questions. Soon an example appears that the definition cannot handle, or two of the speaker\u0027s beliefs turn out to clash. They try again, and often the conversation ends without a final answer.",
+                     "This process is sometimes called elenchus, a Greek word for examination or refutation. Its purpose was not simply to win. Discovering that one does not know what one thought one knew clears the ground for learning, and makes a person a little more careful.",
+                     "Plato\u0027s dialogue Euthyphro gives a fine example. Asked what holiness is, a confident young man says it is what the gods love. Socrates asks whether the gods love it because it is holy, or whether it is holy because they love it. The difficulty is still discussed.",
+                     "Socrates compared himself to a midwife, helping others to bring ideas to birth, and to a gadfly stinging a sluggish horse. Not everyone enjoyed being stung. In 399 BC he was tried for impiety and corrupting the young, and condemned to death.",
+                     "Modern teachers borrow the approach in seminars and law schools. A good question makes students state their reasons and test them against cases. Therapists use a gentler form to help someone examine a painful belief, such as I always fail, against the evidence.",
+                     "Not every series of questions qualifies. If the questioner already has the answer and is merely steering someone toward it, or trying to trap and humiliate, the spirit is lost. Genuine inquiry accepts that the reply may change the questioner\u0027s own mind.",
+                     "Useful questions include: what do you mean by that word? Can you give an example? Is there a case where it would not be true? What are you assuming? If that is right, what follows? Asked warmly, they slow a quarrel into an investigation.",
+                     "Tone decides a great deal. A string of whys can sound like an interrogation. Saying I\u0027m curious, help me understand, and then actually waiting, gives the other person room. Admitting where one is unsure makes it safer for them to do the same.",
+                     "With children the method can be delightful. Is a hot dog a sandwich? Is it fair if everyone gets the same amount when one is much hungrier? Follow their reasoning, offer a tricky case and resist announcing the correct answer at the end.",
+                     "It has limits. Some things are learned by being told, and someone in distress may need comfort rather than cross-examination. Facts about the world require observation, not only conversation. Knowing when to question and when simply to listen is itself a form of wisdom.",
+                     "Try it on yourself in writing. Put down one firm belief and interview it politely. What would someone sensible say against it? Which example would embarrass it? You may keep the belief, but it will probably be expressed with more precision.",
+                     "The legacy is a way of being together: taking one another\u0027s words seriously enough to examine them. It assumes that ordinary people can reason, and that a conversation which ends in an honest I don\u0027t know yet has not been wasted."
+                 ],
+        "pointers":  [
+                         "Socrates is known mainly through others\u0027 writings.",
+                         "The method tests beliefs through questions and examples.",
+                         "It works best as sincere inquiry rather than a trap."
+                     ],
+        "ask":  "Which word do you use often but find hard to define?"
     }
 ]
