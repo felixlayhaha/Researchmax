@@ -51716,5 +51716,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  57
+    },
+    {
+        "id":  "k58-001",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which region did the main ancestor of the apple grow wild?",
+        "options":  [
+                        "Central Asia",
+                        "West Africa",
+                        "South America",
+                        "Australia"
+                    ],
+        "answer":  0,
+        "explanation":  "Wild apple forests survive around Kazakhstan.",
+        "source":  "https://en.wikipedia.org/wiki/Malus_sieversii",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-002",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What did an Italian name pomodoro originally mean?",
+        "options":  [
+                        "Golden apple",
+                        "Red heart",
+                        "Sun berry",
+                        "Love fruit"
+                    ],
+        "answer":  0,
+        "explanation":  "Early tomatoes in Italy were often yellow.",
+        "source":  "https://en.wikipedia.org/wiki/Tomato",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-003",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "Which gas produced by yeast makes bread dough rise?",
+        "options":  [
+                        "Carbon dioxide",
+                        "Oxygen",
+                        "Nitrogen",
+                        "Helium"
+                    ],
+        "answer":  0,
+        "explanation":  "Gluten traps the bubbles.",
+        "source":  "https://en.wikipedia.org/wiki/Baker%27s_yeast",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-004",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What is amber made from?",
+        "options":  [
+                        "Fossilised tree resin",
+                        "Cooled lava",
+                        "Compressed sand",
+                        "Coral"
+                    ],
+        "answer":  0,
+        "explanation":  "It hardens over millions of years.",
+        "source":  "https://en.wikipedia.org/wiki/Amber",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "How many chambers does the human heart have?",
+        "options":  [
+                        "Four",
+                        "Two",
+                        "Three",
+                        "Five"
+                    ],
+        "answer":  0,
+        "explanation":  "Two receive blood and two pump it out.",
+        "source":  "https://en.wikipedia.org/wiki/Heart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-006",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who published evidence in 1628 that blood circulates?",
+        "options":  [
+                        "William Harvey",
+                        "Galen",
+                        "Louis Pasteur",
+                        "Edward Jenner"
+                    ],
+        "answer":  0,
+        "explanation":  "It overturned long-held teaching.",
+        "source":  "https://en.wikipedia.org/wiki/William_Harvey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-007",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In Phillippa Lally\u0027s study, roughly how long did a habit typically take to form?",
+        "options":  [
+                        "About two months",
+                        "About three days",
+                        "Exactly 21 days",
+                        "About five years"
+                    ],
+        "answer":  0,
+        "explanation":  "The range was very wide.",
+        "source":  "https://en.wikipedia.org/wiki/Habit",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-008",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Who proposed the information gap theory of curiosity?",
+        "options":  [
+                        "George Loewenstein",
+                        "Sigmund Freud",
+                        "B. F. Skinner",
+                        "Jean Piaget"
+                    ],
+        "answer":  0,
+        "explanation":  "We want what we notice is missing.",
+        "source":  "https://en.wikipedia.org/wiki/Curiosity",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-009",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What was the capital of the Byzantine Empire?",
+        "options":  [
+                        "Constantinople",
+                        "Athens",
+                        "Alexandria",
+                        "Antioch"
+                    ],
+        "answer":  0,
+        "explanation":  "It is now Istanbul.",
+        "source":  "https://en.wikipedia.org/wiki/Constantinople",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-010",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "In which year did Constantinople fall to the Ottomans?",
+        "options":  [
+                        "1453",
+                        "1204",
+                        "1066",
+                        "1517"
+                    ],
+        "answer":  0,
+        "explanation":  "Mehmed II led the siege.",
+        "source":  "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is a young kangaroo usually called?",
+        "options":  [
+                        "A joey",
+                        "A cub",
+                        "A kit",
+                        "A foal"
+                    ],
+        "answer":  0,
+        "explanation":  "It grows up in the pouch.",
+        "source":  "https://en.wikipedia.org/wiki/Kangaroo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What helps a kangaroo hop so efficiently?",
+        "options":  [
+                        "Springy tendons in the legs",
+                        "Hollow bones full of air",
+                        "A second stomach",
+                        "Webbed feet"
+                    ],
+        "answer":  0,
+        "explanation":  "The tendons store and return energy.",
+        "source":  "https://en.wikipedia.org/wiki/Kangaroo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-013",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "How many bones are in a giraffe\u0027s neck?",
+        "options":  [
+                        "Seven",
+                        "Fourteen",
+                        "Twenty",
+                        "Thirty"
+                    ],
+        "answer":  0,
+        "explanation":  "The same number as in humans.",
+        "source":  "https://en.wikipedia.org/wiki/Giraffe",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-014",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What are a giraffe\u0027s skin-covered horns called?",
+        "options":  [
+                        "Ossicones",
+                        "Antlers",
+                        "Tusks",
+                        "Keratins"
+                    ],
+        "answer":  0,
+        "explanation":  "Both sexes have them.",
+        "source":  "https://en.wikipedia.org/wiki/Ossicone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-015",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "On which continent did horses first evolve?",
+        "options":  [
+                        "North America",
+                        "Africa",
+                        "Europe",
+                        "Australia"
+                    ],
+        "answer":  0,
+        "explanation":  "They later died out there and were reintroduced.",
+        "source":  "https://en.wikipedia.org/wiki/Evolution_of_the_horse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-016",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which unit of power is named after an animal?",
+        "options":  [
+                        "Horsepower",
+                        "Oxpower",
+                        "Camelpower",
+                        "Mulepower"
+                    ],
+        "answer":  0,
+        "explanation":  "James Watt promoted the unit.",
+        "source":  "https://en.wikipedia.org/wiki/Horsepower",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-017",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which of these does a jellyfish NOT have?",
+        "options":  [
+                        "A brain",
+                        "Tentacles",
+                        "A mouth",
+                        "Stinging cells"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a net of nerves instead.",
+        "source":  "https://en.wikipedia.org/wiki/Jellyfish",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-018",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which protein first taken from a jellyfish became a major research tool?",
+        "options":  [
+                        "Green fluorescent protein",
+                        "Keratin",
+                        "Insulin",
+                        "Collagen"
+                    ],
+        "answer":  0,
+        "explanation":  "It won a Nobel Prize in Chemistry in 2008.",
+        "source":  "https://en.wikipedia.org/wiki/Green_fluorescent_protein",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-019",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What is the network of fine threads of a fungus called?",
+        "options":  [
+                        "Mycelium",
+                        "Xylem",
+                        "Cambium",
+                        "Plankton"
+                    ],
+        "answer":  0,
+        "explanation":  "The mushroom grows from it.",
+        "source":  "https://en.wikipedia.org/wiki/Mycelium",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-020",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who discovered penicillin in 1928?",
+        "options":  [
+                        "Alexander Fleming",
+                        "Marie Curie",
+                        "Joseph Lister",
+                        "Robert Koch"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from a mould.",
+        "source":  "https://en.wikipedia.org/wiki/Penicillin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the method of joining a cutting onto another tree\u0027s roots called?",
+        "options":  [
+                        "Grafting",
+                        "Pruning",
+                        "Mulching",
+                        "Pollarding"
+                    ],
+        "answer":  0,
+        "explanation":  "It keeps an apple variety the same.",
+        "source":  "https://en.wikipedia.org/wiki/Grafting",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "To which plant family does the tomato belong?",
+        "options":  [
+                        "Nightshade",
+                        "Rose",
+                        "Grass",
+                        "Pea"
+                    ],
+        "answer":  0,
+        "explanation":  "Potatoes belong to it too.",
+        "source":  "https://en.wikipedia.org/wiki/Solanaceae",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-023",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Which emperor had Hagia Sophia rebuilt, completed in 537?",
+        "options":  [
+                        "Justinian",
+                        "Constantine XI",
+                        "Augustus",
+                        "Nero"
+                    ],
+        "answer":  0,
+        "explanation":  "Its dome amazed visitors.",
+        "source":  "https://en.wikipedia.org/wiki/Hagia_Sophia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "k58-024",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which scientist showed that fermentation is linked to living microbes?",
+        "options":  [
+                        "Louis Pasteur",
+                        "Isaac Newton",
+                        "Charles Darwin",
+                        "Antoine Lavoisier"
+                    ],
+        "answer":  0,
+        "explanation":  "His experiments were in the nineteenth century.",
+        "source":  "https://en.wikipedia.org/wiki/Louis_Pasteur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who tells the story in Black Beauty?",
+        "options":  [
+                        "The horse himself",
+                        "A stable boy",
+                        "A cab driver",
+                        "A farmer"
+                    ],
+        "answer":  0,
+        "explanation":  "It is told in the first person.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Beauty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Black Beauty?",
+        "options":  [
+                        "Anna Sewell",
+                        "Enid Blyton",
+                        "Beatrix Potter",
+                        "George Eliot"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her only novel.",
+        "source":  "https://en.wikipedia.org/wiki/Black_Beauty",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-003",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who is Phileas Fogg\u0027s valet?",
+        "options":  [
+                        "Passepartout",
+                        "Planchet",
+                        "Sancho",
+                        "Jeeves"
+                    ],
+        "answer":  0,
+        "explanation":  "He is French.",
+        "source":  "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-004",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Around the World in Eighty Days?",
+        "options":  [
+                        "Jules Verne",
+                        "Victor Hugo",
+                        "Alexandre Dumas",
+                        "H. G. Wells"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1872.",
+        "source":  "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-005",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What do the grey men take from people in Momo?",
+        "options":  [
+                        "Their time",
+                        "Their money",
+                        "Their names",
+                        "Their shadows"
+                    ],
+        "answer":  0,
+        "explanation":  "They promise to save it for them.",
+        "source":  "https://en.wikipedia.org/wiki/Momo_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-006",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Momo?",
+        "options":  [
+                        "Michael Ende",
+                        "Erich Kastner",
+                        "Cornelia Funke",
+                        "Hermann Hesse"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote The Neverending Story.",
+        "source":  "https://en.wikipedia.org/wiki/Michael_Ende",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-007",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "In which mountains does Heidi live with her grandfather?",
+        "options":  [
+                        "The Alps",
+                        "The Andes",
+                        "The Pyrenees",
+                        "The Carpathians"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is set in Switzerland.",
+        "source":  "https://en.wikipedia.org/wiki/Heidi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-008",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which German city is Heidi sent to?",
+        "options":  [
+                        "Frankfurt",
+                        "Berlin",
+                        "Munich",
+                        "Hamburg"
+                    ],
+        "answer":  0,
+        "explanation":  "There she is a companion to Clara.",
+        "source":  "https://en.wikipedia.org/wiki/Heidi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which character in The Wind in the Willows becomes obsessed with motor cars?",
+        "options":  [
+                        "Toad",
+                        "Mole",
+                        "Badger",
+                        "Rat"
+                    ],
+        "answer":  0,
+        "explanation":  "His driving lands him in prison.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Wind in the Willows?",
+        "options":  [
+                        "Kenneth Grahame",
+                        "A. A. Milne",
+                        "Lewis Carroll",
+                        "J. M. Barrie"
+                    ],
+        "answer":  0,
+        "explanation":  "Milne later adapted it for the stage.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wind_in_the_Willows",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Mary Poppins in the 1964 film?",
+        "options":  [
+                        "Julie Andrews",
+                        "Emily Blunt",
+                        "Angela Lansbury",
+                        "Audrey Hepburn"
+                    ],
+        "answer":  0,
+        "explanation":  "It was her first film role.",
+        "source":  "https://en.wikipedia.org/wiki/Mary_Poppins_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-012",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who wrote the Mary Poppins books?",
+        "options":  [
+                        "P. L. Travers",
+                        "Roald Dahl",
+                        "Mary Norton",
+                        "Noel Streatfeild"
+                    ],
+        "answer":  0,
+        "explanation":  "Travers had doubts about the film.",
+        "source":  "https://en.wikipedia.org/wiki/P._L._Travers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Big Fish?",
+        "options":  [
+                        "Tim Burton",
+                        "Wes Anderson",
+                        "Peter Jackson",
+                        "Rob Marshall"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on a novel by Daniel Wallace.",
+        "source":  "https://en.wikipedia.org/wiki/Big_Fish",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-014",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who plays the young Edward Bloom in Big Fish?",
+        "options":  [
+                        "Ewan McGregor",
+                        "Johnny Depp",
+                        "Jude Law",
+                        "Billy Crudup"
+                    ],
+        "answer":  0,
+        "explanation":  "Albert Finney plays him when old.",
+        "source":  "https://en.wikipedia.org/wiki/Big_Fish",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "At which organisation do the women in Hidden Figures work?",
+        "options":  [
+                        "NASA",
+                        "IBM",
+                        "The FBI",
+                        "The United Nations"
+                    ],
+        "answer":  0,
+        "explanation":  "They work at Langley Research Center.",
+        "source":  "https://en.wikipedia.org/wiki/Hidden_Figures",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which astronaut asked for Katherine Johnson to check the figures?",
+        "options":  [
+                        "John Glenn",
+                        "Neil Armstrong",
+                        "Alan Shepard",
+                        "Buzz Aldrin"
+                    ],
+        "answer":  0,
+        "explanation":  "This was before his orbit of the Earth.",
+        "source":  "https://en.wikipedia.org/wiki/Katherine_Johnson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-017",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "What art does Billy Elliot discover he loves?",
+        "options":  [
+                        "Ballet",
+                        "Painting",
+                        "Opera singing",
+                        "Poetry"
+                    ],
+        "answer":  0,
+        "explanation":  "He was meant to be at boxing class.",
+        "source":  "https://en.wikipedia.org/wiki/Billy_Elliot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "In which country is the film Luca set?",
+        "options":  [
+                        "Italy",
+                        "Greece",
+                        "Spain",
+                        "France"
+                    ],
+        "answer":  0,
+        "explanation":  "It takes place on the Riviera.",
+        "source":  "https://en.wikipedia.org/wiki/Luca_(2021_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What do Luca and Alberto dream of owning?",
+        "options":  [
+                        "A Vespa",
+                        "A boat",
+                        "A piano",
+                        "A telescope"
+                    ],
+        "answer":  0,
+        "explanation":  "They enter a race to win the money.",
+        "source":  "https://en.wikipedia.org/wiki/Luca_(2021_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who narrates the documentary series Our Planet?",
+        "options":  [
+                        "David Attenborough",
+                        "Morgan Freeman",
+                        "Brian Cox",
+                        "Jane Goodall"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2019.",
+        "source":  "https://en.wikipedia.org/wiki/Our_Planet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What kind of animal is Claire in A Short Hike?",
+        "options":  [
+                        "A bird",
+                        "A fox",
+                        "A cat",
+                        "A rabbit"
+                    ],
+        "answer":  0,
+        "explanation":  "She wants to reach Hawk Peak.",
+        "source":  "https://en.wikipedia.org/wiki/A_Short_Hike",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Why does Claire climb to Hawk Peak?",
+        "options":  [
+                        "To get phone reception",
+                        "To find treasure",
+                        "To win a race",
+                        "To see a dragon"
+                    ],
+        "answer":  0,
+        "explanation":  "She is waiting for a call.",
+        "source":  "https://en.wikipedia.org/wiki/A_Short_Hike",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-023",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many pieces does each player have in backgammon?",
+        "options":  [
+                        "Fifteen",
+                        "Twelve",
+                        "Sixteen",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "Thirty in all.",
+        "source":  "https://en.wikipedia.org/wiki/Backgammon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
+    },
+    {
+        "id":  "e58-024",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What was added to backgammon in the twentieth century?",
+        "options":  [
+                        "The doubling cube",
+                        "A third die",
+                        "A timer",
+                        "Trump cards"
+                    ],
+        "answer":  0,
+        "explanation":  "It raises the stakes of a game.",
+        "source":  "https://en.wikipedia.org/wiki/Backgammon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  58
     }
 ]

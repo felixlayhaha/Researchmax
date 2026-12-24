@@ -10380,5 +10380,200 @@
         "start":  "It runs about 1 hour 40 minutes in Danish and French with subtitles. Eat before or during it.",
         "together":  "Cook one dish for each other with more care than the occasion requires.",
         "ask":  "What is the most generous meal anyone has made for you?"
+    },
+    {
+        "id":  "ent-pick-689",
+        "theme":  "e15",
+        "title":  "Black Beauty",
+        "hook":  "A horse tells his own life story, and readers have never looked at a carriage the same way since.",
+        "medium":  "Novel · UK · 1877",
+        "body":  [
+                     "Anna Sewell\u0027s only novel follows a handsome black horse from a happy youth in an English meadow through a series of owners, some kind and some careless or cruel. He works as a carriage horse, a cab horse in London and a cart horse, and meets other horses with histories of their own, including the spirited Ginger.",
+                     "Sewell, who had been unable to walk far since an injury in youth and depended on horse-drawn transport, wanted to encourage kindness to horses. She wrote while seriously ill, and died a few months after the book appeared.",
+                     "The plain first-person voice is its great strength. It drew attention to practices such as the tight bearing rein, which forced horses to hold their heads unnaturally high. It remains a moving book about how the powerless are treated."
+                 ],
+        "start":  "It is about 250 pages in short chapters. Some episodes are sad, so read with younger children beside you.",
+        "together":  "Choose an animal you both know and tell part of its day in its own voice.",
+        "ask":  "Who around you depends on your kindness without being able to ask for it?"
+    },
+    {
+        "id":  "ent-pick-690",
+        "theme":  "e16",
+        "title":  "Around the World in Eighty Days",
+        "hook":  "A very punctual gentleman bets his fortune that he can circle the globe before a deadline.",
+        "medium":  "Novel · France · 1872",
+        "body":  [
+                     "Jules Verne\u0027s novel begins at a London club, where Phileas Fogg wagers that new railways and steamships make it possible to go round the world in eighty days. He sets off that very evening with his newly hired French valet, Passepartout.",
+                     "Their journey takes them through Europe, Egypt, India, East Asia and America, with delays at every turn: an unfinished railway, a rescue, an elephant ride, and a detective who believes Fogg is a bank robber and follows him. The ending turns on a delightful detail of geography.",
+                     "It moves briskly and is very funny, especially when the calm Fogg meets chaos. Its pictures of other peoples reflect nineteenth century European attitudes. Despite what many posters show, Fogg does not travel by balloon in the book."
+                 ],
+        "start":  "It is around 250 pages. Pick a modern translation and keep a map nearby.",
+        "together":  "Plan your own eighty-day route, choosing three places each.",
+        "ask":  "Would you rather travel fast and see many places, or slowly and see one?"
+    },
+    {
+        "id":  "ent-pick-691",
+        "theme":  "e16",
+        "title":  "Momo",
+        "hook":  "Grey men persuade a whole city to save time, and somehow everyone has less of it than before.",
+        "medium":  "Novel · Germany · 1973",
+        "body":  [
+                     "Michael Ende, who also wrote The Neverending Story, tells of Momo, a ragged girl who lives in the ruins of an old amphitheatre. She has one remarkable gift: she listens so well that people find their own answers.",
+                     "Then the men in grey arrive, offering to store people\u0027s saved time in a Time Savings Bank. Neighbours stop chatting, parents hurry past their children and work loses its joy. With the help of a tortoise and the keeper of time, Momo must set things right.",
+                     "Written for young readers, it speaks sharply to busy adults. The point is not that efficiency is wicked but that time spent with others is not wasted."
+                 ],
+        "start":  "It is about 300 pages. It reads aloud well, a chapter a night.",
+        "together":  "Give each other half an hour of listening with no phones and no advice.",
+        "ask":  "What did you do last week that was a wonderful waste of time?"
+    },
+    {
+        "id":  "ent-pick-692",
+        "theme":  "e16",
+        "title":  "Heidi",
+        "hook":  "An orphan girl is sent up a mountain to a gruff grandfather and thaws him completely.",
+        "medium":  "Novel · Switzerland · 1880",
+        "body":  [
+                     "Johanna Spyri\u0027s story begins with five-year-old Heidi being taken to live with her grandfather, who keeps to himself high in the Swiss Alps. She takes to the goats, the fir trees, the hay bed and her friend Peter, the goatherd.",
+                     "Later she is sent to Frankfurt as a companion to Clara, a girl who cannot walk. Heidi learns to read there, but grows ill with longing for the mountains. When she returns, and Clara visits, the good air and friendship bring changes.",
+                     "It is a warm, simple story about belonging, with vivid food and landscape: toasted cheese and goat\u0027s milk have rarely sounded so good. It has been adapted many times, including a well-loved Japanese animated series of 1974."
+                 ],
+        "start":  "It is around 300 pages. Choose a complete translation rather than a very short retelling.",
+        "together":  "Toast some bread and cheese and talk about the place where you each felt most at home as a child.",
+        "ask":  "What place do you get homesick for?"
+    },
+    {
+        "id":  "ent-pick-693",
+        "theme":  "e15",
+        "title":  "The Wind in the Willows",
+        "hook":  "A mole abandons his spring cleaning, meets a water rat and discovers the joy of messing about in boats.",
+        "medium":  "Children\u0027s book · UK · 1908",
+        "body":  [
+                     "Kenneth Grahame\u0027s book follows four friends on and near a river: shy Mole, easy-going Rat, wise and gruff Badger, and the boastful Toad of Toad Hall, who develops a disastrous passion for motor cars.",
+                     "Toad\u0027s escapades, including prison and an escape dressed as a washerwoman, provide the comedy. Between them are quiet, lyrical chapters about home, seasons and friendship. When Mole suddenly smells his old house on a winter night, many adult readers feel a lump in the throat.",
+                     "The language is rich and old-fashioned, and rewards reading aloud. It began partly as bedtime stories for the author\u0027s son."
+                 ],
+        "start":  "It is about 200 pages. If the quieter chapters feel slow for children, start with Toad.",
+        "together":  "Pack a picnic like Rat\u0027s, even if you eat it on the floor at home.",
+        "ask":  "Which friend are you, and which friend do you need?"
+    },
+    {
+        "id":  "ent-pick-694",
+        "theme":  "e1",
+        "title":  "Mary Poppins",
+        "hook":  "A nanny arrives by umbrella, and tidying the nursery becomes a game.",
+        "medium":  "Film · USA · 1964",
+        "body":  [
+                     "Walt Disney\u0027s musical is based on the books by P. L. Travers. Julie Andrews, in her first film role, plays Mary Poppins, who comes to look after Jane and Michael Banks in Edwardian London. Dick Van Dyke plays Bert, a cheerful street artist and chimney sweep.",
+                     "The film mixes live action with animation and is full of songs by the Sherman brothers, such as A Spoonful of Sugar and Chim Chim Cher-ee. Outings include a jump into a chalk pavement picture and a tea party on the ceiling.",
+                     "Beneath the fun, the real story is about a father too busy to notice his children. Travers had serious reservations about the adaptation, which was later dramatised in the film Saving Mr. Banks."
+                 ],
+        "start":  "It runs about 2 hours 20 minutes. An interval after the rooftop dance works well.",
+        "together":  "Turn a dull chore into a game and do it together to music.",
+        "ask":  "What would you like someone to notice about your day?"
+    },
+    {
+        "id":  "ent-pick-695",
+        "theme":  "e1",
+        "title":  "Big Fish",
+        "hook":  "A son wants the truth from his dying father, who has only ever told tall tales.",
+        "medium":  "Film · USA · 2003",
+        "body":  [
+                     "Tim Burton\u0027s film, from a novel by Daniel Wallace, tells the life of Edward Bloom, played as an old man by Albert Finney and as a young man by Ewan McGregor. In his stories he meets a giant, finds a hidden town, joins a circus and courts the love of his life with a field of daffodils.",
+                     "His son Will, a journalist, is tired of the legends and feels he does not know the real man. As his father\u0027s health fails, he tries to separate fact from invention.",
+                     "The result is warm, colourful and deeply touching, especially in its final section. It suggests that the stories people tell about themselves can be a true portrait even when the details are not."
+                 ],
+        "start":  "It runs about two hours. It deals with a parent\u0027s death, so choose your moment, and keep tissues nearby.",
+        "together":  "Each tell one family story, then guess which parts have grown over the years.",
+        "ask":  "Which story about you would you like to be remembered by?"
+    },
+    {
+        "id":  "ent-pick-696",
+        "theme":  "e1",
+        "title":  "Hidden Figures",
+        "hook":  "Before electronic computers could be trusted, brilliant women did the sums that sent people into space.",
+        "medium":  "Film · USA · 2016",
+        "body":  [
+                     "Directed by Theodore Melfi and based on a book by Margot Lee Shetterly, the film follows three Black women mathematicians at NASA\u0027s Langley Research Center in the early 1960s: Katherine Johnson, Dorothy Vaughan and Mary Jackson, played by Taraji P. Henson, Octavia Spencer and Janelle Monae.",
+                     "As the space race with the Soviet Union heats up, they calculate flight paths, learn to program the new machines and fight to become engineers, while facing segregation and being overlooked because they were women.",
+                     "It is rousing and accessible. Some events are compressed or invented for drama, but the achievements are real. Before orbiting the Earth, the astronaut John Glenn asked for Johnson to check the computer\u0027s figures."
+                 ],
+        "start":  "It runs about two hours and suits families with older children.",
+        "together":  "Name someone whose unseen work makes your life possible, and tell them.",
+        "ask":  "When has your own contribution gone unnoticed, and what did you do?"
+    },
+    {
+        "id":  "ent-pick-697",
+        "theme":  "e1",
+        "title":  "Billy Elliot",
+        "hook":  "A miner\u0027s son goes to boxing class and wanders into ballet instead.",
+        "medium":  "Film · UK · 2000",
+        "body":  [
+                     "Directed by Stephen Daldry from a script by Lee Hall, the film is set in a mining town in north-east England during the strike of 1984 to 1985. Eleven-year-old Billy, played by Jamie Bell, discovers that he loves to dance, and a sharp-tongued teacher, played by Julie Walters, sees his talent.",
+                     "His father and brother are locked in a bitter struggle for their jobs, money is desperately short and ballet seems to them no thing for a boy. Billy practises in secret, dancing through the streets to the music of T. Rex and The Jam.",
+                     "It is funny, rough and very moving, especially as the family begins to understand what he needs and what they can give up for him. It later became a stage musical with music by Elton John."
+                 ],
+        "start":  "It runs about 1 hour 50 minutes. There is strong language.",
+        "together":  "Put on one loud song and each dance however you like.",
+        "ask":  "What did you love as a child that others did not expect of you?"
+    },
+    {
+        "id":  "ent-pick-698",
+        "theme":  "e11",
+        "title":  "Luca",
+        "hook":  "Two sea monsters discover that on dry land they look like ordinary boys, as long as they stay dry.",
+        "medium":  "Film · USA · 2021",
+        "body":  [
+                     "Pixar\u0027s Luca, directed by Enrico Casarosa, is set in a seaside town on the Italian Riviera around the middle of the twentieth century. Luca, a young sea creature, has been warned never to go to the surface. His bold new friend Alberto persuades him otherwise.",
+                     "Dreaming of owning a Vespa, they join a girl called Giulia to train for a local race involving swimming, pasta eating and cycling. A splash of water at the wrong moment could reveal their secret.",
+                     "It is a sunny, gentle film about summer friendship, curiosity and being accepted as you are. The colours, the gelato and the steep lanes make it feel like a holiday."
+                 ],
+        "start":  "It runs about 1 hour 35 minutes and suits all ages.",
+        "together":  "Make pasta with pesto and tell each other about a friend from one special summer.",
+        "ask":  "Which friend made you braver?"
+    },
+    {
+        "id":  "ent-pick-699",
+        "theme":  "e11",
+        "title":  "Our Planet",
+        "hook":  "Extraordinary wildlife footage with a clear message about what stands to be lost.",
+        "medium":  "Documentary series · UK · 2019",
+        "body":  [
+                     "Our Planet was made by Silverback Films with the World Wide Fund for Nature and narrated by David Attenborough for Netflix. Each episode explores a kind of habitat, from frozen worlds and jungles to deserts, grasslands, forests and the seas.",
+                     "Filming took several years and crews in many countries. The sequences are astonishing, from hunting packs to tiny dancing birds. Unlike many older nature series, it repeatedly shows how human activity and climate change are affecting what you are watching.",
+                     "Some scenes, including a sequence with walruses, are upsetting. The series also shows places where nature has recovered once given room, which leaves viewers with something hopeful."
+                 ],
+        "start":  "Each episode is about 50 minutes and can be watched in any order. Forests is a good place to begin.",
+        "together":  "After an episode, choose one small change to try for a month.",
+        "ask":  "Which wild place would you most like your grandchildren to be able to see?"
+    },
+    {
+        "id":  "ent-pick-700",
+        "theme":  "e14",
+        "title":  "A Short Hike",
+        "hook":  "A young bird climbs a mountain to get a phone signal, and finds plenty to do on the way.",
+        "medium":  "Video game · Canada · 2019",
+        "body":  [
+                     "A Short Hike was made mainly by the developer Adam Robinson-Yu. You play Claire, a bird staying at a provincial park, who needs to reach Hawk Peak to receive an important call.",
+                     "You can head straight up or wander: chat with other hikers, hunt for golden feathers that help you climb, fish, race and glide across the island on the breeze. Gliding is a particular joy.",
+                     "The chunky, soft graphics recall older handheld games, and the music changes with what you are doing. It is small, friendly and quietly touching at the end. It is a good choice for someone new to video games."
+                 ],
+        "start":  "It takes about two hours. It is available on computers and consoles.",
+        "together":  "Swap the controller at every new character you meet.",
+        "ask":  "Who would you climb a mountain to talk to?"
+    },
+    {
+        "id":  "ent-pick-701",
+        "theme":  "e14",
+        "title":  "Backgammon",
+        "hook":  "Two dice, thirty pieces and a contest where luck and judgement wrestle every turn.",
+        "medium":  "Board game · Middle East · ancient roots",
+        "body":  [
+                     "Backgammon belongs to a very old family of race games. Related games were played by the Romans, and boards for still older race games have been found in the ancient Near East. The modern name appeared in England in the seventeenth century.",
+                     "Each player has fifteen pieces and moves them around twenty-four narrow triangles according to two dice. A single piece left alone can be hit and sent back to start again, while two or more together make a safe point. The first to bear off all pieces wins.",
+                     "In the twentieth century a doubling cube was added, letting players raise the stakes of a game. It is popular in cafes from Greece to Turkey, Lebanon and Iran, where the clack of pieces is part of the atmosphere."
+                 ],
+        "start":  "A basic game takes about fifteen minutes. Learn without the doubling cube first.",
+        "together":  "Play best of five and let the loser make the tea.",
+        "ask":  "When the dice go against you, do you get cross or get clever?"
     }
 ]
