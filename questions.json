@@ -59924,5 +59924,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  66
+    },
+    {
+        "id":  "k67-001",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "In which metal was superconductivity first observed, in 1911?",
+        "options":  [
+                        "Mercury",
+                        "Copper",
+                        "Iron",
+                        "Gold"
+                    ],
+        "answer":  0,
+        "explanation":  "Onnes cooled it with liquid helium.",
+        "source":  "https://en.wikipedia.org/wiki/Superconductivity",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-002",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What is the antiparticle of the electron called?",
+        "options":  [
+                        "Positron",
+                        "Proton",
+                        "Neutron",
+                        "Photon"
+                    ],
+        "answer":  0,
+        "explanation":  "It has positive charge.",
+        "source":  "https://en.wikipedia.org/wiki/Positron",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-003",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Who first observed a quasicrystal in 1982?",
+        "options":  [
+                        "Dan Shechtman",
+                        "Linus Pauling",
+                        "Rosalind Franklin",
+                        "Max Perutz"
+                    ],
+        "answer":  0,
+        "explanation":  "He later won a Nobel Prize.",
+        "source":  "https://en.wikipedia.org/wiki/Dan_Shechtman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-004",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which moss is the main builder of many peat bogs?",
+        "options":  [
+                        "Sphagnum",
+                        "Reindeer lichen",
+                        "Bracken",
+                        "Kelp"
+                    ],
+        "answer":  0,
+        "explanation":  "It holds lots of water.",
+        "source":  "https://en.wikipedia.org/wiki/Sphagnum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What are a hedgehog\u0027s spines made of?",
+        "options":  [
+                        "Keratin",
+                        "Bone",
+                        "Enamel",
+                        "Wood"
+                    ],
+        "answer":  0,
+        "explanation":  "They are modified hairs.",
+        "source":  "https://en.wikipedia.org/wiki/Hedgehog",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-006",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What causes a road mirage on a hot day?",
+        "options":  [
+                        "Light bending in air of different temperatures",
+                        "Water rising from the tar",
+                        "Dust reflecting the Sun",
+                        "A fault in the eye"
+                    ],
+        "answer":  0,
+        "explanation":  "The sky appears on the ground.",
+        "source":  "https://en.wikipedia.org/wiki/Mirage",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "Roughly how fast does sound travel in air, in metres per second?",
+        "options":  [
+                        "340",
+                        "34",
+                        "3400",
+                        "300000"
+                    ],
+        "answer":  0,
+        "explanation":  "It varies with temperature.",
+        "source":  "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-008",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who designed the first pendulum clock in 1656?",
+        "options":  [
+                        "Christiaan Huygens",
+                        "Isaac Newton",
+                        "Robert Hooke",
+                        "John Harrison"
+                    ],
+        "answer":  0,
+        "explanation":  "Accuracy improved greatly.",
+        "source":  "https://en.wikipedia.org/wiki/Pendulum_clock",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-009",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What did Foucault\u0027s pendulum demonstrate?",
+        "options":  [
+                        "The rotation of the Earth",
+                        "The speed of light",
+                        "The age of the Sun",
+                        "The weight of air"
+                    ],
+        "answer":  0,
+        "explanation":  "It was shown in Paris in 1851.",
+        "source":  "https://en.wikipedia.org/wiki/Foucault_pendulum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-010",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What was a young learner in a guild workshop called?",
+        "options":  [
+                        "Apprentice",
+                        "Alderman",
+                        "Squire",
+                        "Friar"
+                    ],
+        "answer":  0,
+        "explanation":  "Next came journeyman.",
+        "source":  "https://en.wikipedia.org/wiki/Guild",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-011",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which bank did Muhammad Yunus found?",
+        "options":  [
+                        "Grameen Bank",
+                        "World Bank",
+                        "Barclays",
+                        "Mondragon"
+                    ],
+        "answer":  0,
+        "explanation":  "It lends small sums in Bangladesh.",
+        "source":  "https://en.wikipedia.org/wiki/Grameen_Bank",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-012",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Yodelling switches rapidly between chest voice and what?",
+        "options":  [
+                        "Falsetto",
+                        "Whisper",
+                        "Humming",
+                        "Growl"
+                    ],
+        "answer":  0,
+        "explanation":  "The break is made a feature.",
+        "source":  "https://en.wikipedia.org/wiki/Yodeling",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-013",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Traditional East Asian lacquer is made from what?",
+        "options":  [
+                        "Tree sap",
+                        "Fish scales",
+                        "Beeswax",
+                        "Volcanic glass"
+                    ],
+        "answer":  0,
+        "explanation":  "The raw sap can cause a rash.",
+        "source":  "https://en.wikipedia.org/wiki/Lacquer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-014",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  3,
+        "question":  "What is the Japanese technique of sprinkling gold powder onto lacquer called?",
+        "options":  [
+                        "Maki-e",
+                        "Ikebana",
+                        "Sashiko",
+                        "Raku"
+                    ],
+        "answer":  0,
+        "explanation":  "It forms pictures.",
+        "source":  "https://en.wikipedia.org/wiki/Maki-e",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In which country are kites generally thought to have originated?",
+        "options":  [
+                        "China",
+                        "Brazil",
+                        "Norway",
+                        "Egypt"
+                    ],
+        "answer":  0,
+        "explanation":  "Bamboo and silk suited them.",
+        "source":  "https://en.wikipedia.org/wiki/Kite",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-016",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which medical scan uses positrons?",
+        "options":  [
+                        "PET scan",
+                        "X-ray",
+                        "Ultrasound",
+                        "Thermometer reading"
+                    ],
+        "answer":  0,
+        "explanation":  "P stands for positron.",
+        "source":  "https://en.wikipedia.org/wiki/Positron_emission_tomography",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-017",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What effect lets a magnet float above a superconductor?",
+        "options":  [
+                        "The expulsion of magnetic fields",
+                        "Static cling",
+                        "Surface tension",
+                        "Buoyancy"
+                    ],
+        "answer":  0,
+        "explanation":  "Called the Meissner effect.",
+        "source":  "https://en.wikipedia.org/wiki/Meissner_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-018",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which mathematician described well known tilings that never repeat periodically?",
+        "options":  [
+                        "Roger Penrose",
+                        "Carl Gauss",
+                        "Alan Turing",
+                        "Emmy Noether"
+                    ],
+        "answer":  0,
+        "explanation":  "They relate to quasicrystals.",
+        "source":  "https://en.wikipedia.org/wiki/Penrose_tiling",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-019",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "What is the spectacular towering kind of mirage called?",
+        "options":  [
+                        "Fata Morgana",
+                        "Aurora",
+                        "Brocken spectre",
+                        "Green flash"
+                    ],
+        "answer":  0,
+        "explanation":  "It is named after an enchantress.",
+        "source":  "https://en.wikipedia.org/wiki/Fata_Morgana_(mirage)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-020",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What should you NOT give a hedgehog to drink?",
+        "options":  [
+                        "Milk",
+                        "Water",
+                        "Rainwater",
+                        "Tap water"
+                    ],
+        "answer":  0,
+        "explanation":  "It upsets their stomachs.",
+        "source":  "https://en.wikipedia.org/wiki/Hedgehog",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-021",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "The word masterpiece comes from the test work needed to become what?",
+        "options":  [
+                        "A guild master",
+                        "A knight",
+                        "A bishop",
+                        "A mayor"
+                    ],
+        "answer":  0,
+        "explanation":  "It proved skill.",
+        "source":  "https://en.wikipedia.org/wiki/Masterpiece",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-022",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which mobile money service began in Kenya in 2007?",
+        "options":  [
+                        "M-Pesa",
+                        "PayPal",
+                        "Alipay",
+                        "Venmo"
+                    ],
+        "answer":  0,
+        "explanation":  "People send money by phone.",
+        "source":  "https://en.wikipedia.org/wiki/M-Pesa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-023",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "A pendulum\u0027s swing time depends mainly on gravity and what?",
+        "options":  [
+                        "Its length",
+                        "Its colour",
+                        "Its weight",
+                        "Its material"
+                    ],
+        "answer":  0,
+        "explanation":  "Longer swings more slowly.",
+        "source":  "https://en.wikipedia.org/wiki/Pendulum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "k67-024",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "On which day are kites traditionally flown in Bermuda?",
+        "options":  [
+                        "Good Friday",
+                        "New Year\u0027s Day",
+                        "Halloween",
+                        "Midsummer"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a family occasion.",
+        "source":  "https://en.wikipedia.org/wiki/Bermuda_kite",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Where does Barney find Stig?",
+        "options":  [
+                        "In a chalk pit used as a dump",
+                        "On a mountain",
+                        "In a castle cellar",
+                        "On an island"
+                    ],
+        "answer":  0,
+        "explanation":  "Stig lives among the rubbish.",
+        "source":  "https://en.wikipedia.org/wiki/Stig_of_the_Dump",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which poet wrote The Iron Man?",
+        "options":  [
+                        "Ted Hughes",
+                        "Seamus Heaney",
+                        "Philip Larkin",
+                        "W. H. Auden"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1968.",
+        "source":  "https://en.wikipedia.org/wiki/The_Iron_Man_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-003",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "To which city does Emil travel in Emil and the Detectives?",
+        "options":  [
+                        "Berlin",
+                        "Vienna",
+                        "Paris",
+                        "Rome"
+                    ],
+        "answer":  0,
+        "explanation":  "His money is stolen on the way.",
+        "source":  "https://en.wikipedia.org/wiki/Emil_and_the_Detectives",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-004",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Emil and the Detectives?",
+        "options":  [
+                        "Erich Kaestner",
+                        "Hermann Hesse",
+                        "Michael Ende",
+                        "Otfried Preussler"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1929.",
+        "source":  "https://en.wikipedia.org/wiki/Erich_K%C3%A4stner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Never Let Me Go?",
+        "options":  [
+                        "Kazuo Ishiguro",
+                        "Ian McEwan",
+                        "Julian Barnes",
+                        "Zadie Smith"
+                    ],
+        "answer":  0,
+        "explanation":  "Kathy narrates it.",
+        "source":  "https://en.wikipedia.org/wiki/Never_Let_Me_Go_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-006",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who plays Fin in The Station Agent?",
+        "options":  [
+                        "Peter Dinklage",
+                        "Paul Giamatti",
+                        "Steve Buscemi",
+                        "Bill Murray"
+                    ],
+        "answer":  0,
+        "explanation":  "Fin loves trains.",
+        "source":  "https://en.wikipedia.org/wiki/The_Station_Agent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-007",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What do the experts do in The Repair Shop?",
+        "options":  [
+                        "Restore treasured objects",
+                        "Cook against the clock",
+                        "Sell antiques at auction",
+                        "Redesign gardens"
+                    ],
+        "answer":  0,
+        "explanation":  "Owners share the stories.",
+        "source":  "https://en.wikipedia.org/wiki/The_Repair_Shop_(TV_series)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-008",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed Swan Lake?",
+        "options":  [
+                        "Tchaikovsky",
+                        "Prokofiev",
+                        "Stravinsky",
+                        "Chopin"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1877.",
+        "source":  "https://en.wikipedia.org/wiki/Swan_Lake",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-009",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "What is the name of the swan princess in Swan Lake?",
+        "options":  [
+                        "Odette",
+                        "Aurora",
+                        "Giselle",
+                        "Clara"
+                    ],
+        "answer":  0,
+        "explanation":  "Odile is her double.",
+        "source":  "https://en.wikipedia.org/wiki/Swan_Lake",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-010",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed the Gymnopedies?",
+        "options":  [
+                        "Erik Satie",
+                        "Claude Debussy",
+                        "Maurice Ravel",
+                        "Cesar Franck"
+                    ],
+        "answer":  0,
+        "explanation":  "The first is best known.",
+        "source":  "https://en.wikipedia.org/wiki/Gymnop%C3%A9dies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-011",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Which famous chorus comes from Handel\u0027s Messiah?",
+        "options":  [
+                        "Hallelujah",
+                        "Ode to Joy",
+                        "Bridal Chorus",
+                        "Anvil Chorus"
+                    ],
+        "answer":  0,
+        "explanation":  "Audiences often stand.",
+        "source":  "https://en.wikipedia.org/wiki/Messiah_(Handel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-012",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "In which city was Messiah first performed?",
+        "options":  [
+                        "Dublin",
+                        "London",
+                        "Vienna",
+                        "Edinburgh"
+                    ],
+        "answer":  0,
+        "explanation":  "The year was 1742.",
+        "source":  "https://en.wikipedia.org/wiki/Messiah_(Handel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-013",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What are the names of the two sisters at the centre of Sense and Sensibility?",
+        "options":  [
+                        "Elinor and Marianne",
+                        "Elizabeth and Jane",
+                        "Anne and Mary",
+                        "Emma and Harriet"
+                    ],
+        "answer":  0,
+        "explanation":  "They differ in temperament.",
+        "source":  "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which Italian city does A Room with a View begin?",
+        "options":  [
+                        "Florence",
+                        "Venice",
+                        "Naples",
+                        "Milan"
+                    ],
+        "answer":  0,
+        "explanation":  "Lucy stays at a pension.",
+        "source":  "https://en.wikipedia.org/wiki/A_Room_with_a_View",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote A Room with a View?",
+        "options":  [
+                        "E. M. Forster",
+                        "D. H. Lawrence",
+                        "Virginia Woolf",
+                        "Henry James"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1908.",
+        "source":  "https://en.wikipedia.org/wiki/A_Room_with_a_View",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "How many children form the Mysterious Benedict Society?",
+        "options":  [
+                        "Four",
+                        "Three",
+                        "Five",
+                        "Seven"
+                    ],
+        "answer":  0,
+        "explanation":  "Reynie, Sticky, Kate and Constance.",
+        "source":  "https://en.wikipedia.org/wiki/The_Mysterious_Benedict_Society",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-017",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What must tiles in a Qwirkle line share?",
+        "options":  [
+                        "A colour or a shape",
+                        "A number",
+                        "A letter",
+                        "A suit and rank"
+                    ],
+        "answer":  0,
+        "explanation":  "Lines can reach six.",
+        "source":  "https://en.wikipedia.org/wiki/Qwirkle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-018",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who designed Qwirkle?",
+        "options":  [
+                        "Susan McKinley Ross",
+                        "Leslie Scott",
+                        "Elizabeth Hargrave",
+                        "Inka Brand"
+                    ],
+        "answer":  0,
+        "explanation":  "It won a major prize in 2011.",
+        "source":  "https://en.wikipedia.org/wiki/Qwirkle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the boy who befriends the Iron Man?",
+        "options":  [
+                        "Hogarth",
+                        "Barney",
+                        "Emil",
+                        "Charlie"
+                    ],
+        "answer":  0,
+        "explanation":  "He finds a solution for the village.",
+        "source":  "https://en.wikipedia.org/wiki/The_Iron_Man_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who narrates Never Let Me Go?",
+        "options":  [
+                        "Kathy",
+                        "Ruth",
+                        "Tommy",
+                        "Miss Lucy"
+                    ],
+        "answer":  0,
+        "explanation":  "She looks back on school days.",
+        "source":  "https://en.wikipedia.org/wiki/Never_Let_Me_Go_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Stig of the Dump?",
+        "options":  [
+                        "Clive King",
+                        "Alan Garner",
+                        "Leon Garfield",
+                        "Roger Lancelyn Green"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1963.",
+        "source":  "https://en.wikipedia.org/wiki/Stig_of_the_Dump",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-022",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  3,
+        "question":  "Who wrote and directed The Station Agent?",
+        "options":  [
+                        "Tom McCarthy",
+                        "Alexander Payne",
+                        "Noah Baumbach",
+                        "Kelly Reichardt"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2003.",
+        "source":  "https://en.wikipedia.org/wiki/The_Station_Agent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Sense and Sensibility?",
+        "options":  [
+                        "Jane Austen",
+                        "Charlotte Bronte",
+                        "George Eliot",
+                        "Elizabeth Gaskell"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1811.",
+        "source":  "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
+    {
+        "id":  "e67-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Mysterious Benedict Society?",
+        "options":  [
+                        "Trenton Lee Stewart",
+                        "Rick Riordan",
+                        "Blue Balliett",
+                        "Lemony Snicket"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 2007.",
+        "source":  "https://en.wikipedia.org/wiki/The_Mysterious_Benedict_Society",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
     }
 ]

@@ -18955,5 +18955,382 @@
                          "The Need for Roots argues that obligations come before rights."
                      ],
         "ask":  "When did someone last give you their complete attention?"
+    },
+    {
+        "id":  "top-806",
+        "title":  "Superconductivity: electricity without resistance",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "Cool certain materials far enough and an electric current can circulate with no measurable loss at all.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "A phone charger grows warm because the wires and parts inside resist the flow of electricity, turning some of the energy into heat. In most situations this is unavoidable. Yet there are materials in which, below a certain temperature, electrical resistance does not merely become small. It vanishes.",
+                     "The discovery came in 1911 in the Dutch city of Leiden. Heike Kamerlingh Onnes had recently learned to turn helium into a liquid, which allowed experiments only a few degrees above absolute zero. Measuring mercury as it cooled, his team saw the resistance suddenly drop to nothing.",
+                     "A current started in a closed loop of superconductor can keep flowing for a very long time without a battery pushing it. Experiments have watched such currents persist for years with no detectable fading. It sounds like perpetual motion, but no useful energy is being created from nothing.",
+                     "Superconductors also push magnetic fields out of their interior. This was observed in 1933 by Walther Meissner and Robert Ochsenfeld. It is why a small magnet can float above a cooled superconducting disc, one of the most charming demonstrations in physics.",
+                     "Explaining the effect took decades. In 1957 John Bardeen, Leon Cooper and John Robert Schrieffer showed that electrons can act in pairs, helped by vibrations in the crystal. The pairs move together in a coordinated state that ordinary bumps and jostles cannot easily disturb.",
+                     "That theory suggested that the effect should be limited to extremely cold conditions. Then in 1986 Georg Bednorz and Alex Muller found it in a ceramic material at a much higher temperature than expected. Others soon found compounds that work when cooled with liquid nitrogen.",
+                     "Liquid nitrogen is far cheaper and easier to handle than liquid helium, so the news caused great excitement. These so-called high temperature materials are still very cold by everyday standards, and scientists do not yet fully agree on how they work.",
+                     "The most familiar use is in hospital MRI scanners, where superconducting coils create strong, steady magnetic fields. Particle accelerators such as the Large Hadron Collider use thousands of superconducting magnets to guide beams. Some experimental trains float on magnetic forces produced in this way.",
+                     "Very sensitive detectors built from superconductors can measure tiny magnetic signals, including those from the brain. Superconducting circuits are also one of the leading approaches to building quantum computers, which need delicate states protected from disturbance.",
+                     "A material that superconducts at room temperature and ordinary pressure would be transformative, potentially cutting losses in power lines and making magnets far more convenient. Claims of success appear from time to time. So far none has survived careful repetition by other laboratories.",
+                     "Those episodes show science working as it should. A startling result is published, other groups try to make it happen and the details decide. Excitement is natural, but a single announcement, however widely shared, is only the beginning of the test.",
+                     "Cooling remains the practical hurdle. Keeping magnets cold requires insulated vessels, pumps and careful engineering, and helium is a limited resource that must be handled thoughtfully. That is why a small rise in the working temperature of a useful material can matter so much to engineers.",
+                     "It is remarkable that such strange behaviour hides inside ordinary substances like mercury, lead and tin, waiting for the cold. The world at low temperatures follows the same laws as ours, yet shows us a face we would never have guessed."
+                 ],
+        "pointers":  [
+                         "Superconductors carry current with no electrical resistance below a critical temperature.",
+                         "They expel magnetic fields.",
+                         "MRI scanners are a major everyday application."
+                     ],
+        "ask":  "What would you change if nothing in your life lost energy to friction?"
+    },
+    {
+        "id":  "top-807",
+        "title":  "Antimatter: the mirror side of particles",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "Every common particle has a partner with opposite charge, and when the two meet they disappear in a flash of energy.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Antimatter sounds like something invented for a starship, but it is perfectly real. For each kind of particle that makes up ordinary matter there is a corresponding antiparticle with the same mass and opposite properties, such as electric charge. The electron\u0027s partner is the positron.",
+                     "It was predicted before it was seen. In the late 1920s Paul Dirac sought an equation describing electrons that agreed with both quantum theory and relativity. The mathematics allowed a second kind of solution, and he eventually concluded that it implied a new positively charged particle.",
+                     "In 1932 Carl Anderson found its track while studying cosmic rays, particles arriving from space. A curve in a magnetic field bent the wrong way for an electron. The positron had been found, and it was a striking success for the power of theory.",
+                     "When a particle meets its antiparticle they can annihilate, converting their mass into other forms of energy, often pairs of gamma rays. Because of Einstein\u0027s relation between mass and energy, even a minute amount of matter and antimatter releases a great deal.",
+                     "Antimatter is closer than you might think. Some natural radioactive atoms emit positrons, including a form of potassium found in bananas and in our own bodies. Thunderstorms can produce them too. Each one survives only briefly before meeting an electron.",
+                     "Hospitals put this to use in PET scans, short for positron emission tomography. A patient receives a mildly radioactive tracer that gathers in active tissues. Detectors pick up the paired gamma rays from annihilations and a computer works out where they came from.",
+                     "At the CERN laboratory near Geneva, physicists make antihydrogen, an antiproton with a positron around it. They hold it in magnetic traps so that it does not touch the walls. In 2023 an experiment showed that antihydrogen falls downward under gravity, as expected.",
+                     "Stories imagine antimatter as fuel or a weapon. In practice making it takes vastly more energy than it could give back, and the total ever produced in laboratories is minute. Storing any substantial amount is far beyond current technology.",
+                     "The deepest puzzle concerns the beginning. Theory suggests that the early universe should have produced matter and antimatter in nearly equal quantities. If they had matched exactly, they would have destroyed one another, leaving mostly radiation and no stars, planets or people.",
+                     "Yet we are here, so there was a slight surplus of matter. Small differences in how some particles and antiparticles behave have been measured, but they appear too small to explain the imbalance. Experiments continue to search for the missing piece.",
+                     "To picture the idea with children, pair up black and white counters and remove each pair while clapping once to stand for the flash. Then add one extra white counter in every large batch. Those few leftovers are, in this cartoon, everything we see.",
+                     "Spacecraft and balloon experiments also watch for antiparticles arriving from far away. So far the universe around us appears to be made overwhelmingly of ordinary matter, with no sign of whole galaxies of the opposite kind meeting ours and lighting up the boundary.",
+                     "The story links a line of algebra to a hospital scanner and to the question of why anything exists. Few subjects travel so quickly from the practical to the profound, and it began with a physicist taking an odd solution seriously."
+                 ],
+        "pointers":  [
+                         "Antiparticles have the same mass but opposite charge.",
+                         "Positrons are used in PET scans.",
+                         "Why the universe holds more matter than antimatter is an open question."
+                     ],
+        "ask":  "Which everyday thing seems most surprising to you when you think about it?"
+    },
+    {
+        "id":  "top-808",
+        "title":  "Quasicrystals: order that never repeats",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "A scientist saw a pattern that the textbooks said was impossible, and was told to read them again.",
+        "theme":  "k16",
+        "minutes":  4,
+        "body":  [
+                     "Look at a tiled floor. Squares, triangles and hexagons can cover it with a pattern that repeats regularly in every direction. Regular pentagons cannot: gaps appear. For a long time scientists applied the same idea to crystals, whose atoms were assumed to form periodic repeating arrangements.",
+                     "From this it followed that a crystal could not have five-fold symmetry, the symmetry of a pentagon or a starfish. In April 1982 Dan Shechtman, working in the United States, examined a rapidly cooled alloy of aluminium and manganese with an electron microscope.",
+                     "The pattern on his screen had sharp bright spots, showing order, but they were arranged with ten-fold symmetry. He wrote the number in his notebook with question marks. Sharp spots meant the atoms were not jumbled, yet the symmetry meant they could not repeat in the ordinary way.",
+                     "The reaction was hostile. The head of his research group reportedly handed him a textbook and later asked him to leave the team. The great chemist Linus Pauling argued for years that the effect came from ordinary crystals joined together in a twinned arrangement.",
+                     "Shechtman and colleagues published in 1984, after some difficulty. Other laboratories soon reproduced similar materials. The evidence grew, and the name quasicrystal came into use: order, but without a pattern that repeats by simply shifting it along.",
+                     "Mathematics had prepared the ground. In the 1970s Roger Penrose described tilings made from two shapes that cover a flat surface without ever repeating periodically, while showing patches with five-fold symmetry. Medieval Islamic tilework contains some strikingly related designs, although their makers\u0027 methods are debated.",
+                     "In 1992 the international body for crystallography changed its definition of a crystal to include any solid giving such sharp diffraction patterns. A basic concept in the science was rewritten. In 2011 Shechtman received the Nobel Prize in Chemistry.",
+                     "Natural examples were later found in fragments of a meteorite from far eastern Russia, showing that such structures can form and survive outside the laboratory. The search for them involved a long chase through museum samples and a difficult expedition.",
+                     "Quasicrystals tend to be hard, rather slippery and poor at conducting heat for materials made of metals. These features have suggested uses in coatings and in strengthening certain steels, although they remain a specialised class rather than an everyday material.",
+                     "The episode is often told as a lone hero against blind experts. There is truth in it, but doubt was not unreasonable at first. What mattered was that the measurements could be repeated, and that in time the community changed its mind.",
+                     "Try the problem yourself by cutting out many identical regular pentagons and fitting them together. The gaps appear at once. Then look up a Penrose tiling and follow one shape across the picture, searching for a place where the whole design simply starts again.",
+                     "It also shows the value of keeping a careful notebook. The date and those question marks survive as a record of the moment when an observation and an expectation collided. Writing down what you actually see, before explaining it away, is a useful habit in any field.",
+                     "Nature, it turns out, had more ways of being orderly than the rule allowed. A good scientific rule is a summary of what has been seen so far. When something clear and repeatable refuses to fit, the rule is what must move."
+                 ],
+        "pointers":  [
+                         "Quasicrystals are ordered but not periodic.",
+                         "Shechtman observed one in 1982 and faced strong doubt.",
+                         "Penrose tilings give a flat mathematical picture of the idea."
+                     ],
+        "ask":  "Which rule have you had to revise after seeing an exception?"
+    },
+    {
+        "id":  "top-809",
+        "title":  "Mosses: small plants with big talents",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "They have no flowers, no seeds and no true roots, yet they have thrived for hundreds of millions of years.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "A green cushion on a wall is easy to walk past. Look closely and it becomes a miniature forest of tiny stems and leaves. Mosses are among the oldest groups of land plants, with many thousands of species living from the polar regions to tropical mountains.",
+                     "They lack the internal plumbing that lets trees lift water high into the air, which is one reason they stay small. Instead of true roots they have fine threads that anchor them. Water and dissolved minerals are absorbed largely through the thin leaves themselves.",
+                     "Many can dry out almost completely and then recover. A crisp brown patch in summer may turn fresh green within minutes of rain. Leaves unfold, and the machinery of photosynthesis starts again. Few plants with flowers can survive such treatment in their adult form.",
+                     "Reproduction happens without seeds. Male cells swim through a film of water to reach the egg, so moisture is needed. The result is a slender stalk with a capsule on top, which releases dust-like spores that the wind carries away.",
+                     "Bog moss, called sphagnum, is especially important. Its special hollow cells can hold many times the moss\u0027s dry weight in water. It also makes its surroundings acidic, which slows decay. Layer upon layer of partly rotted plants builds into peat over thousands of years.",
+                     "Peatlands cover only a few per cent of the land surface but store an enormous amount of carbon, more than all the world\u0027s forest vegetation. Draining or burning them releases it. Restoring the water table can help to keep that store in place.",
+                     "During the First World War, dried sphagnum was collected in large quantities for wound dressings. It was very absorbent and helpful when cotton was scarce. Volunteers, including children, gathered it from moorland and cleaned it by hand.",
+                     "Mosses help to start soil on bare rock, trap dust and moisture and shelter a crowd of small creatures, including the famous water bears, or tardigrades. A teaspoon of wet moss viewed under a microscope can reveal a lively community.",
+                     "In Japan some temple gardens are celebrated for their mosses, carefully swept and tended, where shades of green create a sense of calm. The most famous, Saihoji in Kyoto, is often simply called the moss temple and admits visitors by arrangement.",
+                     "On roofs and paths people often scrub mosses away. Sometimes that is sensible for safety or drainage. Elsewhere they do little harm and add beauty and habitat. Stripping large amounts from woodland to decorate shops or gardens can damage places that recover slowly.",
+                     "Take a hand lens outdoors and compare three patches from a wall, a tree and damp ground. Notice shapes, colours and capsules. Drip a little water on a dry one and watch for a minute or two. The change is one of the quickest shows in botany.",
+                     "Scientists even use mosses as monitors. Because they take in much of what they need from rain and air, they can collect traces of metals and other pollutants. Sampling them in different places gives a relatively cheap picture of what has been drifting through the atmosphere.",
+                     "Mosses suggest that success need not mean being large. By staying low, tolerating drought and using very little, they have outlasted many grander living things. Their quiet persistence is easy to admire once you have knelt down to look."
+                 ],
+        "pointers":  [
+                         "Mosses lack true roots, flowers and seeds.",
+                         "Many can revive after drying out.",
+                         "Sphagnum peatlands store vast amounts of carbon."
+                     ],
+        "ask":  "What small thing near you have you never looked at closely?"
+    },
+    {
+        "id":  "top-810",
+        "title":  "Hedgehogs: the gardener\u0027s prickly visitor",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "Thousands of spines, a good nose and a long winter sleep help this small mammal through the year.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "A rustle and a loud snuffle after dark may announce a hedgehog. These small insect-eating mammals live in Europe, Asia and Africa. The western European hedgehog, the one familiar in British gardens, is roughly the size of a small loaf of bread.",
+                     "Its back carries several thousand spines, which are modified hairs made of keratin. They are not barbed and do not fly out. A ring of strong muscle allows the animal to pull the skin around itself like a drawstring bag, forming a prickly ball.",
+                     "Young hedgehogs are born blind, with soft spines lying beneath swollen skin, which protects the mother during birth. Within hours the first pale spines appear. The mother cares for the litter alone, and they begin exploring with her after a few weeks.",
+                     "Their eyesight is modest, but smell and hearing are excellent. They eat beetles, caterpillars, earthworms and other small creatures, and will take eggs or carrion when they find them. A single animal may travel a kilometre or two in one night while foraging.",
+                     "They have an odd habit called self-anointing. On meeting a new smell, a hedgehog may chew it, work up frothy saliva and spread it over its spines with contortions. Nobody is entirely sure why. Camouflage of scent and defence are among the suggestions.",
+                     "In cold regions they hibernate from roughly late autumn to spring. Body temperature falls dramatically and the heart slows to a small fraction of its normal rate. They survive on fat stored earlier, so a good autumn meal can be a matter of life and death.",
+                     "Hedgehog numbers have fallen in several countries, including Britain, especially in the countryside. Loss of hedges and insects, larger fields, roads and fenced gardens all seem to play a part. Gathering reliable counts for a shy night animal is not easy.",
+                     "Gardens can help. A gap about thirteen centimetres square at the bottom of a fence lets them pass from one plot to another. A wild corner with leaves and logs offers nesting places and food. Neighbours can create a route together.",
+                     "Leave out water, and if you wish a little meaty pet food, but not milk, which upsets their stomachs. Check long grass before cutting and bonfire heaps before lighting. Netting and drains are other hazards that can easily be made safer.",
+                     "A hedgehog out in the daytime, wobbling, lying in the sun or surrounded by flies usually needs help. Contact a wildlife rescue, lift it with thick gloves and keep it warm and quiet in a high-sided box while you ask for advice.",
+                     "The animal appears in many stories, from Beatrix Potter\u0027s washerwoman Mrs Tiggy-winkle to a Greek saying that the fox knows many things but the hedgehog knows one big thing. The philosopher Isaiah Berlin used that line to sort thinkers into two types.",
+                     "Road traffic is a particular danger, so drivers can help by slowing on lanes and residential streets after dusk, especially in spring and autumn. Reporting sightings to local wildlife surveys, including unfortunate casualties, shows conservation groups where crossings and habitat work are needed most.",
+                     "Looking for droppings or tracks with children turns an ordinary evening into detective work. A shallow tunnel with paper and harmless paint can record footprints overnight. Even finding nothing raises useful questions about what a hedgehog would need in your street."
+                 ],
+        "pointers":  [
+                         "Hedgehog spines are modified hairs.",
+                         "They hibernate on stored fat in colder places.",
+                         "Small fence gaps and wild corners help them."
+                     ],
+        "ask":  "Are you a fox who knows many things or a hedgehog who knows one big thing?"
+    },
+    {
+        "id":  "top-811",
+        "title":  "Mirages: seeing water that is not there",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "A hot road seems to shine with puddles that retreat as you approach. Your eyes are not exactly lying.",
+        "theme":  "k20",
+        "minutes":  4,
+        "body":  [
+                     "On a summer afternoon the road ahead may glisten as if it had just rained. Drive nearer and the water slides away. This is a mirage. It is not a hallucination, since a camera records it too. The light really does arrive at your eye along an unexpected path.",
+                     "Light travels at slightly different speeds in air of different density, and hot air is less dense than cool air. When light crosses layers of changing temperature, it bends. Over hot tarmac or sand, the air just above the ground is much hotter than the air higher up.",
+                     "A ray from the sky heading down toward the road curves gradually and travels back upward before it touches the surface. Your brain assumes that light moves in straight lines, so it places the patch of sky on the ground. A blue shimmer looks like water.",
+                     "This is called an inferior mirage, because the image appears below the real object. Distant trees or cars may seem to be reflected, just as they would in a pond. The shimmer flickers because pockets of hot air rise and mix continually.",
+                     "The opposite occurs when cold air lies under warmer air, as over chilly seas or ice. Light bends downward, and objects can appear higher than they are or even float above the horizon. Land normally hidden by the Earth\u0027s curve may come into view.",
+                     "The most spectacular version is called Fata Morgana. Complex layers of temperature stretch and stack images into towers, walls and fantastic castles that change from minute to minute. The name refers to Morgan le Fay, an enchantress of Arthurian legend, and is linked with Italy\u0027s Strait of Messina.",
+                     "Such sights have probably fed tales of phantom islands, ghost ships and cities in the sky. Some historians have suggested that certain explorers reported mountains that were not there because of them. Particular cases are often difficult to prove afterwards.",
+                     "Desert travellers in films stagger toward imaginary lakes with palm trees. A real mirage can indeed suggest water, but it does not conjure up detailed scenes of things that are nowhere nearby. It rearranges light from real objects and the real sky.",
+                     "A related effect alters sunsets. Because the atmosphere bends light, we can still see the Sun for a short while when it is geometrically just below the horizon. Its lower edge is bent more than its upper edge, which makes it look flattened.",
+                     "You can hunt for mirages safely as a passenger on a warm day. Lower your viewpoint and the effect often grows. Note where the shining patch begins and how it moves as you do. Never stare at the Sun while looking for atmospheric effects.",
+                     "A glass tank with a strong salt or sugar solution beneath fresh water can bend a light beam in a similar manner, a favourite school demonstration. It shows that a gradual change can curve light smoothly, without any sharp mirror.",
+                     "Sailors and polar travellers learned to treat distant sights with care. Reports of coastlines looming where charts showed open sea make more sense once the bending of light is understood. Modern measurements still have to allow for it, for example in precise surveying over long distances.",
+                     "Mirages offer a gentle lesson about perception. We interpret what reaches us using assumptions that usually work well. When conditions change, a confident impression can be mistaken even though the signal is genuine. Walking closer remains a good way of checking."
+                 ],
+        "pointers":  [
+                         "Mirages result from light bending through air of differing temperatures.",
+                         "Hot ground can make the sky appear like water.",
+                         "Fata Morgana creates complex towering images."
+                     ],
+        "ask":  "When has something looked quite different once you got closer?"
+    },
+    {
+        "id":  "top-812",
+        "title":  "Echoes: sound that comes back",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "Shout into a valley and hear yourself reply. The delay is a measuring tape made of sound.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Sound spreads through air as ripples of pressure. When those ripples meet a large hard surface, such as a cliff or the side of a building, much of the energy bounces back. If the returning sound arrives late enough to be heard separately, we call it an echo.",
+                     "In air at ordinary temperatures sound travels about three hundred and forty metres each second. To hear a distinct repeat of a short sound, the delay usually needs to be around a tenth of a second or more. That means a surface at least some seventeen metres away.",
+                     "Timing gives distance. Clap and count two seconds before the clap returns, and the sound has travelled roughly six hundred and eighty metres there and back. The wall is therefore about three hundred and forty metres away. No ruler or walking is required.",
+                     "In smaller rooms the reflections arrive so quickly and so often that they blur together. This lingering wash is called reverberation. A bathroom or stone church has plenty of it, while a room full of sofas, curtains and carpets absorbs sound and feels hushed.",
+                     "Designing concert halls involves managing it. Too little and music sounds dry and thin; too much and fast passages turn to mud, while speech becomes hard to follow. Around 1900 the physicist Wallace Sabine began putting such questions on a scientific footing.",
+                     "Some buildings are famous for acoustic tricks. In the Whispering Gallery of St Paul\u0027s Cathedral in London, a soft voice can be heard far across the dome because sound travels around the curved wall. Curves can guide and focus sound in surprising ways.",
+                     "Animals use echoes to find their way. Many bats and dolphins send out calls and interpret what returns, judging distance, size and movement. Some blind people learn to use tongue clicks in a similar way to detect walls, doorways and parked cars.",
+                     "Technology does likewise. Sonar measures the depth of the sea and finds shoals of fish. Ultrasound scanners send very high pitched sound into the body and build pictures from the reflections, allowing parents to glimpse a baby before birth without using ionising radiation.",
+                     "Geologists send vibrations into the ground and record what bounces back from rock layers. Engineers use similar methods to find hidden cracks in metal. In each case the principle is the same as shouting at a cliff and waiting.",
+                     "Greek myth tells of Echo, a nymph condemned to repeat only the last words of others, who faded until just her voice remained. The story captures something of the eeriness of hearing your own words returned from an empty hillside.",
+                     "Try a sound walk with your family. Clap in a stairwell, a tunnel, a field and a furnished room, and describe each. Outdoors, look for a large flat wall with open space in front, then estimate its distance before pacing it out.",
+                     "Noise is the other side of the story. Hard classrooms and restaurants can become tiring because every voice lingers and everyone speaks louder to compete. Rugs, hangings, bookshelves and ceiling panels often make conversation noticeably easier, especially for people who have hearing loss.",
+                     "Our ears gather far more information about space than we usually notice. Close your eyes in a new room and speak. You can probably guess whether it is large or small, bare or soft, simply from the way your own voice comes home."
+                 ],
+        "pointers":  [
+                         "An echo is a reflected sound heard separately.",
+                         "Timing an echo can estimate distance.",
+                         "Sonar and ultrasound use the same principle."
+                     ],
+        "ask":  "Which place do you remember by how it sounded?"
+    },
+    {
+        "id":  "top-813",
+        "title":  "The pendulum: a swing that keeps time",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "A weight on a string helped to make clocks far more accurate and even showed that the Earth turns.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "Tie a key to a thread and let it swing. It moves to and fro with a steady beat. Such a simple object, a pendulum, turned out to be one of the most useful tools in the history of measurement, and it rewards a few minutes of play.",
+                     "A well known story says that the young Galileo watched a lamp swaying in Pisa Cathedral and timed it with his pulse. The tale may be embellished, but he did study pendulums carefully and noticed that the time of a swing changes very little as the swings die down.",
+                     "That near constancy holds for small swings. The time depends chiefly on the length of the pendulum and the strength of gravity, not on how heavy the weight is. A longer string swings more slowly. To double the time of a swing you need four times the length.",
+                     "In 1656 the Dutch scientist Christiaan Huygens designed a pendulum clock. Earlier mechanical clocks might drift by many minutes a day. The new ones reduced the error to seconds, a dramatic improvement that made minute and second hands far more meaningful.",
+                     "A pendulum about one metre long takes close to one second to swing from one side to the other. Tall longcase clocks use this length, which explains their shape. In the nineteenth century they were nicknamed grandfather clocks after a popular song.",
+                     "Clockmakers faced a subtle problem. Metal expands when warm, lengthening the pendulum and slowing the clock. They devised ingenious cures, combining metals that expand by different amounts or using containers of mercury that rise as the rod grows downward.",
+                     "Gravity varies slightly from place to place. In the 1670s the French astronomer Jean Richer found that his clock ran slow near the equator in South America. This helped to show that the Earth is not a perfect sphere and that gravity there is weaker.",
+                     "In 1851 Leon Foucault hung a heavy ball on a very long wire in the Pantheon in Paris. Over hours the direction of its swing slowly rotated relative to the floor. The floor was turning beneath it, a visible demonstration of the Earth\u0027s rotation.",
+                     "Quartz crystals and later atomic clocks took over precise timekeeping in the twentieth century. Pendulums still matter in other ways. Some tall buildings contain huge suspended weights that move against the sway caused by wind or earthquakes, reducing the motion.",
+                     "A playground swing is a pendulum too. Push in time with its natural rhythm and the arc grows with little effort; push at random and you fight yourself. This matching of rhythm, called resonance, appears throughout physics and engineering.",
+                     "Experiment at home with a string and a few washers. Time twenty swings and divide by twenty for accuracy. Change the weight, then change the length, one at a time. Children often predict that the heavier weight will be faster and enjoy finding out.",
+                     "Sailors, too, needed accurate time to find their longitude, but a swinging weight is useless on a rolling ship. That challenge pushed the English clockmaker John Harrison to build remarkable spring-driven timekeepers instead, a reminder that the best tool always depends on where it must work.",
+                     "There is something soothing in the regular swing, but its history is restless. People kept refining it, noticing small errors and asking what caused them. Some of the errors turned out to be discoveries about the planet itself."
+                 ],
+        "pointers":  [
+                         "A pendulum\u0027s period depends mainly on length and gravity.",
+                         "Huygens\u0027s pendulum clock greatly improved accuracy.",
+                         "Foucault\u0027s pendulum demonstrated the Earth\u0027s rotation."
+                     ],
+        "ask":  "What gives your days their steady rhythm?"
+    },
+    {
+        "id":  "top-814",
+        "title":  "Medieval guilds: the craft clubs of the town",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "hook":  "Bakers, weavers and goldsmiths banded together to train newcomers, set standards and keep outsiders out.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Walk through an old European city and you may find streets named for bakers, butchers or tanners, and handsome halls built by trade associations. These recall the guilds, organisations that shaped working life in many towns from the Middle Ages into the early modern period.",
+                     "A guild brought together people in the same line of work. Merchant guilds dealt with trade, and craft guilds with particular skills. Town or royal authorities often granted them privileges, including the right to decide who could practise a trade within the walls.",
+                     "Training followed stages. A young person became an apprentice, living with a master for several years, learning the craft and doing chores. Families often paid for the place. Afterwards the learner became a journeyman, a skilled worker earning wages, and might travel to gain experience.",
+                     "To become a master one had to meet the guild\u0027s requirements, often including a test piece of fine work and various fees. That is the origin of the word masterpiece. In later periods the cost could make the step very hard for those without family connections.",
+                     "Guilds set rules on quality. They might specify materials, forbid night work, where poor light led to poor results, and inspect goods. Marks stamped on metalwork allowed faults to be traced. Buyers gained some protection in an age without modern consumer law.",
+                     "The same rules could protect members\u0027 incomes. Limiting numbers, fixing practices and shutting out competitors raised prices and discouraged new methods. Historians disagree about the balance between the benefits for quality and training and the harm done to outsiders and customers.",
+                     "Guilds were social bodies too. Members paid into funds that could help the sick, support widows and give a decent funeral. They held feasts, maintained altars, marched in processions and in some English towns staged plays retelling scenes from the Bible.",
+                     "Women took part in various ways, often as widows running a late husband\u0027s workshop, as family members and in some cities in trades where women predominated, such as silk making. Their opportunities differed greatly between places and tended to narrow in some over time.",
+                     "Similar associations existed elsewhere, including in the Islamic world, India, China and Japan, though their organisation and powers differed. Wherever skilled people share an interest, there is a temptation both to help one another and to control who may join.",
+                     "Their power declined as states and new forms of production changed the economy. France abolished them during the Revolution, and other countries reformed them during the eighteenth and nineteenth centuries. Some survive as charitable or ceremonial bodies, such as the livery companies of London.",
+                     "Echoes remain in professional bodies that license doctors, lawyers and engineers, and in apprenticeship schemes. The familiar questions have not gone away: how should skill be certified, who benefits from the barrier and how can newcomers without money get through it?",
+                     "Guild records are valuable to historians today. Account books, membership lists and disputes reveal what people earned, ate at feasts and quarrelled about. A complaint that a neighbour used poor leather or worked after the bell can bring a distant street surprisingly close, with all its rivalries, friendships and ordinary concerns.",
+                     "Ask a family member how they learned their trade or a favourite skill. There was probably a patient teacher, a period of clumsy practice and a moment of being trusted to work alone. The guild gave formal names to stages many of us recognise."
+                 ],
+        "pointers":  [
+                         "Guilds regulated trades in many towns.",
+                         "Training moved from apprentice to journeyman to master.",
+                         "They protected quality and members, but also restricted competition."
+                     ],
+        "ask":  "Who taught you a skill, and what was your first test piece?"
+    },
+    {
+        "id":  "top-815",
+        "title":  "Microfinance: small loans and large hopes",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "Lending tiny sums to people without collateral won a Nobel Prize. The results proved more modest than the promise.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "A woman who sells snacks might need a small sum to buy a better stove. An ordinary bank may refuse, because she has no property to pledge and the loan is too small to be worth the paperwork. Microfinance tries to serve people in that position.",
+                     "Saving and lending in small groups is very old. Rotating clubs, in which members pay in regularly and take turns receiving the pot, exist across Africa, Asia and Latin America. Modern microfinance built on the trust found within such communities.",
+                     "In the 1970s the economist Muhammad Yunus began lending small amounts to villagers in Bangladesh. The effort grew into the Grameen Bank. Borrowers, mostly women, often met in groups whose members encouraged and monitored one another in place of conventional collateral.",
+                     "Reported repayment rates were high, and the idea spread worldwide. It offered an appealing story: a little capital would let people start businesses and lift themselves out of poverty. In 2006 Yunus and the Grameen Bank received the Nobel Peace Prize.",
+                     "Then economists tested the claim with randomised studies in several countries, comparing places or people offered loans with similar ones that were not. The findings were more sober. Access to credit did not, on average, transform household income or consumption.",
+                     "Benefits did appear in some forms. Borrowers could have more choice about how to earn and spend, manage irregular income or buy equipment. Some existing businesses grew. A tool can be useful without being a cure for poverty.",
+                     "There have been harms. In parts of India, rapid expansion and several loans to the same households were followed around 2010 by a crisis, with reports of heavy pressure on borrowers. High interest rates, partly reflecting the cost of small loans, drew criticism.",
+                     "Many practitioners now speak of financial inclusion more broadly. Safe places to save, affordable insurance and cheap ways to send money may matter as much as credit, or more. A shock such as illness can undo years of progress without some protection.",
+                     "Mobile money has been especially important. In Kenya the M-Pesa service, launched in 2007, let people store and send money by phone. Relatives could help one another quickly across long distances without carrying cash on a risky journey.",
+                     "Good practice includes clear terms, sensible limits, flexible repayment and listening to what clients actually want. Asking whether a loan leaves someone better off is more useful than counting how many loans have been made.",
+                     "The same questions apply at home. Borrowing for something that earns or saves money differs from borrowing to cover a regular shortfall. It helps to know the total cost, not just the weekly payment, before agreeing to anything.",
+                     "It also matters who tells the story. A single successful shopkeeper makes a moving photograph, while the many borrowers whose lives stayed much the same do not. Careful studies count both. Whenever a programme is praised through one inspiring example, it is fair to ask what happened to everyone else, including those who struggled to repay and seldom appear in any brochure or report.",
+                     "The history is instructive because an attractive idea was examined and partly corrected. Disappointment about miracles need not become cynicism. Knowing what a tool can and cannot do is the way to use it kindly and well."
+                 ],
+        "pointers":  [
+                         "Microfinance offers small financial services to people often excluded by banks.",
+                         "Randomised studies found modest average effects of microcredit.",
+                         "Savings, insurance and payments matter alongside loans."
+                     ],
+        "ask":  "What small resource once made a big difference to you?"
+    },
+    {
+        "id":  "top-816",
+        "title":  "Yodelling: leaping between two voices",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "A quick flip from a deep chest note to a high ringing one can carry a melody across a valley.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Yodelling is singing that jumps rapidly back and forth between the lower chest voice and the higher head voice or falsetto. Most trained singers try to smooth over the join between the two. A yodeller makes it a feature, with a clear and cheerful crack.",
+                     "The sound is often sung on syllables without ordinary meaning, such as hol-di-o. Changing vowels on each leap helps the voice to switch cleanly. Wide jumps in pitch give the lines a bouncing quality that is instantly recognisable.",
+                     "It is closely associated with the Alps, in Switzerland, Austria and southern Germany. Herders used loud calls to communicate across distances and to gather cattle. These practical calls and musical yodelling are related, although the exact history is not easy to trace.",
+                     "In Switzerland one quiet and solemn form, the natural yodel, is sung without words, often by a small choir holding slow chords beneath a solo voice. It can sound more like a hymn to a landscape than the jolly display that visitors expect.",
+                     "Techniques of this kind are not only Alpine. Peoples of central Africa have rich traditions of interlocking song using similar vocal leaps. Forms of yodelling are also found in parts of Scandinavia, the Caucasus, Oceania and elsewhere.",
+                     "In the nineteenth century touring family groups from the Alps performed in Europe and North America, wearing regional dress. Audiences were delighted. Their popularity helped to create the image of the yodelling mountaineer that still appears in advertisements.",
+                     "American country music took up the sound. Jimmie Rodgers became known for his blue yodels in the late 1920s, combining them with blues forms. Later cowboy singers made yodelling part of the imagined soundscape of the western plains.",
+                     "It turns up in popular music in small touches too, wherever a singer lets the voice flip for emotion or surprise. Listen for that sudden lift in certain folk, country and pop songs, and you will find it more often than you expect.",
+                     "The mechanics lie in the vocal folds. In chest voice they vibrate with more of their mass; in falsetto they are stretched thinner and touch more lightly. Switching quickly between the two requires relaxed control rather than force.",
+                     "To experiment, say yoo-hoo as if calling to a friend and notice the change of gear in your throat. Then try alternating a low oh with a high ee. Gentle practice is best; stop if your voice feels strained or hoarse.",
+                     "Swiss yodel festivals draw large crowds of singers, alphorn players and flag throwers. Clubs have welcomed younger members and new styles, and in recent years the tradition has been put forward for wider international recognition as living heritage.",
+                     "Recordings are a good doorway. Compare a slow Swiss choir with a brisk Austrian dance tune and an American cowboy song, listening for the moment the voice turns over. Each uses the same physical trick to create a different mood, from quiet reverence to playful swagger. Children usually pick out the flip at once and want to copy it, which is how many singers first begin.",
+                     "Much of the pleasure is its lack of embarrassment. A yodel cannot easily be delivered timidly. It is a voice showing off its own hinge, and when a room of beginners tries it together, laughter usually arrives before harmony does."
+                 ],
+        "pointers":  [
+                         "Yodelling alternates rapidly between chest voice and falsetto.",
+                         "It is linked with Alpine herding but found in many cultures.",
+                         "It entered American country music."
+                     ],
+        "ask":  "What call do you use to summon your family?"
+    },
+    {
+        "id":  "top-817",
+        "title":  "Lacquer: a glossy art from tree sap",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Layer after thin layer of a treacherous sap hardens into one of the most beautiful and durable finishes ever made.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "A black bowl with a deep soft shine, scattered with gold, may be made of wood light enough to lift with two fingers. Its surface is lacquer. In East Asia the traditional material is the refined sap of a particular tree, a relative of poison ivy.",
+                     "People discovered its qualities very early. Lacquered objects several thousand years old have been found in China and Japan. The finish resists water, many acids and insects, and it protects the wood, bamboo or cloth beneath, so that delicate things could be used daily.",
+                     "Collecting the sap is slow. Workers make shallow cuts in the bark and scrape out small quantities of liquid. A tree yields only a little. The raw sap can cause a painful rash, and craftspeople must handle it with care until it has hardened.",
+                     "Oddly, it does not dry like ordinary paint by losing a solvent to dry air. It cures through a chemical reaction that needs moisture and gentle warmth. Workshops therefore place pieces in humid cupboards, where each coat slowly sets.",
+                     "Coats are thin. After one has hardened it is smoothed with charcoal or fine abrasive and the next is applied. A good piece may receive dozens of layers. The depth of the final gloss comes from this patient repetition and careful polishing.",
+                     "Colour was traditionally limited. Black and red, made with iron or carbon and with minerals such as cinnabar, are classics. In China, craftspeople built up very thick layers and then carved them, revealing intricate landscapes and flowers in relief.",
+                     "Japanese artists developed maki-e, in which gold or silver powder is sprinkled onto wet lacquer to form pictures. Korea became renowned for inlaying shimmering mother-of-pearl. Burma and Vietnam also have distinctive and lively lacquer traditions.",
+                     "The same material is used in kintsugi, the Japanese practice of repairing broken pottery and dusting the joins with gold, so that the history of damage stays visible. The lacquer is both the glue and the ground for the metal.",
+                     "European traders carried lacquerware home from the sixteenth century onwards, and it became a luxury. Craftspeople in Europe, lacking the tree, imitated the effect with other varnishes, a fashion known as japanning. The word lacquer now covers many modern synthetic coatings.",
+                     "Genuine pieces ask for gentle treatment. They dislike long direct sunlight, very dry air and dishwashers. Wiping with a soft damp cloth and drying is usually enough. Used with care, a well made bowl can serve more than one generation.",
+                     "In a museum, move slowly around a lacquered box and let the light travel across it. Look for tiny differences in height, specks of gold and the edges of inlaid shell. Photographs rarely capture the warmth of the surface.",
+                     "The time involved explains the price. A finely made piece can take months from bare core to final polish, with much of the work invisible in the finished object. Cheaper goods may look similar at a glance but use synthetic coatings sprayed in a few steps. Neither is wrong, but it helps to know which one you are buying and caring for.",
+                     "Behind the shine lies a lesson in pacing. No single coat makes much difference, and none can be rushed. The maker trusts that many modest layers, each allowed to set properly, will add up to something deep and lasting."
+                 ],
+        "pointers":  [
+                         "Traditional East Asian lacquer comes from tree sap.",
+                         "It cures in humid air and is applied in many thin layers.",
+                         "Techniques include carving, maki-e and shell inlay."
+                     ],
+        "ask":  "What in your life has been built up in thin, patient layers?"
+    },
+    {
+        "id":  "top-818",
+        "title":  "Kites: the oldest flying machines",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Paper, sticks and string let people touch the wind long before anyone could ride on it.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "A kite is heavier than air, yet it climbs. It does so by meeting the wind at an angle. Air pushes against the face and flows around the edges, producing lift and drag, while the string holds the kite in place so that the wind keeps streaming past.",
+                     "Kites are generally thought to have originated in China well over two thousand years ago, though peoples of Southeast Asia and the Pacific also have old traditions. Bamboo and silk, and later paper, made light and strong frames and sails possible.",
+                     "Old Chinese stories tell of kites used to measure distances or carry signals in wartime. It is hard to separate fact from legend in some of them. Over the centuries flying kites became a widely loved seasonal pastime, with shapes of birds, butterflies and long dragons.",
+                     "The idea travelled across Asia, developing local forms. In parts of India, Pakistan and Afghanistan, skies fill during festivals, and some fliers compete to cut one another\u0027s strings. Sharp coated strings have injured people and birds, so many authorities restrict them.",
+                     "In Japan giant kites needing teams of people are flown at local festivals. Balinese villages launch enormous ones too. On Good Friday in Bermuda, people fly colourful geometric kites and share traditional food, a much anticipated family occasion.",
+                     "Kites served science. In the eighteenth century Benjamin Franklin described an experiment with a kite in a thunderstorm to investigate lightning and electricity. It was extremely dangerous, and nobody should ever fly one near storms or power lines.",
+                     "Around 1900 the Wright brothers tested ideas with kites and gliders before building a powered aeroplane. Weather stations sent instruments aloft on kites. Large box kites could even lift people, which was explored for military observation.",
+                     "Today kitesurfing and kite buggying use the same force to pull riders over water and sand. Engineers are also experimenting with tethered wings that generate electricity from the stronger, steadier winds found higher above the ground.",
+                     "A simple diamond kite needs two light sticks, string, paper or a plastic bag and a tail. The cross piece sits about a quarter or a third of the way down. The bridle, the short lines joining the flying string, sets the angle to the wind.",
+                     "Choose an open space away from trees, roads and wires, on a day with a steady moderate breeze. Stand with your back to the wind, let a helper release the kite and pay out line gently. Running wildly usually helps less than people expect.",
+                     "When it dives, the cause is often a tail that is too short or an uneven bridle. Change one thing at a time. The process of trying, crashing, mending and trying again is half the fun and excellent practical engineering.",
+                     "Older relatives may have memories of making kites from newspaper, garden canes and flour paste. Asking how they did it can start a shared project, with one person measuring, another tying knots and a child decorating the sail. Write your names on it, so that even a short flight becomes something to remember.",
+                     "Once the kite is up, something pleasant happens. The string tugs like a living thing and everyone looks upward. For a few minutes there is nothing to do but feel the wind and respond to it, which is a rare kind of rest."
+                 ],
+        "pointers":  [
+                         "A kite gains lift by meeting the wind at an angle.",
+                         "Kite traditions are especially old in Asia and the Pacific.",
+                         "Kites helped early flight research."
+                     ],
+        "ask":  "When did you last simply watch the sky together?"
     }
 ]

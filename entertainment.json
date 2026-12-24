@@ -12135,5 +12135,200 @@
         "start":  "First follow only the bass, then one violin.",
         "together":  "Sing a round such as Frere Jacques to feel how a canon works.",
         "ask":  "Which tune would you walk down an aisle to?"
+    },
+    {
+        "id":  "ent-pick-806",
+        "theme":  "e1",
+        "title":  "Stig of the Dump",
+        "hook":  "A boy falls into a chalk pit and finds a cave dweller living among the rubbish.",
+        "medium":  "Novel · UK · 1963",
+        "body":  [
+                     "Clive King\u0027s Barney befriends Stig, who speaks no English but is brilliant at making things from what others throw away.",
+                     "Together they improve the den, chop wood and have small adventures.",
+                     "It is funny and inventive, and quietly asks what counts as waste."
+                 ],
+        "start":  "Read a chapter at a time; each is an episode.",
+        "together":  "Build something useful from items in the recycling.",
+        "ask":  "What did you once make from scraps?"
+    },
+    {
+        "id":  "ent-pick-807",
+        "theme":  "e9",
+        "title":  "The Iron Man",
+        "hook":  "A giant made of metal walks to the edge of a cliff and into a village\u0027s life.",
+        "medium":  "Novel · UK · 1968",
+        "body":  [
+                     "Ted Hughes tells of a mysterious giant that eats farm machinery until a boy named Hogarth finds a solution.",
+                     "Later the Iron Man must defend the world against a space creature of enormous size.",
+                     "Short and poetic, it reads aloud wonderfully and inspired the film The Iron Giant."
+                 ],
+        "start":  "Read it over five nights, one for each chapter.",
+        "together":  "Draw the giant and label what he likes to eat.",
+        "ask":  "How might a fear turn into a friendship?"
+    },
+    {
+        "id":  "ent-pick-808",
+        "theme":  "e3",
+        "title":  "Emil and the Detectives",
+        "hook":  "A boy\u0027s money is stolen on a train, and a gang of city children help him catch the thief.",
+        "medium":  "Novel · Germany · 1929",
+        "body":  [
+                     "Erich Kaestner sends Emil to Berlin with savings pinned inside his jacket.",
+                     "Children organise lookouts, messengers and a telephone base with great seriousness.",
+                     "It is brisk and cheerful, an early detective story where young people take charge."
+                 ],
+        "start":  "Suits readers from about eight.",
+        "together":  "Plan your own message chain for finding a lost object.",
+        "ask":  "Who would be in your detective gang?"
+    },
+    {
+        "id":  "ent-pick-809",
+        "theme":  "e16",
+        "title":  "Never Let Me Go",
+        "hook":  "Friends remember a sheltered English boarding school whose purpose only slowly becomes clear.",
+        "medium":  "Novel · UK · 2005",
+        "body":  [
+                     "Kazuo Ishiguro lets Kathy narrate in a calm, everyday voice that makes the truth more disturbing.",
+                     "Love, jealousy and loyalty unfold among three friends as they grow up.",
+                     "It is quiet and devastating, raising questions about humanity and acceptance. A film followed in 2010."
+                 ],
+        "start":  "Avoid plot summaries before reading.",
+        "together":  "Discuss why the characters respond as they do.",
+        "ask":  "What do you accept that you might question?"
+    },
+    {
+        "id":  "ent-pick-810",
+        "theme":  "e6",
+        "title":  "The Station Agent",
+        "hook":  "A solitary man inherits a disused railway depot and finds neighbours who will not leave him alone.",
+        "medium":  "Film · US · 2003",
+        "body":  [
+                     "Peter Dinklage plays Fin, who loves trains and wants peace.",
+                     "A talkative coffee seller and a grieving painter gradually draw him into friendship.",
+                     "Writer and director Tom McCarthy keeps it small, funny and humane."
+                 ],
+        "start":  "A good choice for a calm evening; it has adult language.",
+        "together":  "Take a slow walk with no destination.",
+        "ask":  "Who became your friend by persistence?"
+    },
+    {
+        "id":  "ent-pick-811",
+        "theme":  "e19",
+        "title":  "The Repair Shop",
+        "hook":  "Worn and broken heirlooms arrive, and skilled hands bring them back to life.",
+        "medium":  "TV series · UK · 2017",
+        "body":  [
+                     "In a rural barn, specialists restore clocks, toys, furniture, ceramics and more.",
+                     "Owners explain why each object matters, often because of someone they have lost.",
+                     "It is gentle, informative and frequently tearful."
+                 ],
+        "start":  "Any episode will do; each stands alone.",
+        "together":  "Choose one broken thing and mend it together.",
+        "ask":  "Which object in your home holds the biggest story?"
+    },
+    {
+        "id":  "ent-pick-812",
+        "theme":  "e7",
+        "title":  "Swan Lake",
+        "hook":  "A prince meets a woman who is a swan by day, under a sorcerer\u0027s spell.",
+        "medium":  "Ballet · Russia · 1877",
+        "body":  [
+                     "Tchaikovsky\u0027s score moves from court dances to haunting lakeside scenes.",
+                     "One ballerina often dances both the gentle Odette and the dazzling Odile.",
+                     "Different productions choose different endings, tragic or hopeful."
+                 ],
+        "start":  "Listen to the main swan theme, then watch the second act.",
+        "together":  "Invent your own ending before seeing one.",
+        "ask":  "Have you ever been fooled by an appearance?"
+    },
+    {
+        "id":  "ent-pick-813",
+        "theme":  "e12",
+        "title":  "Gymnopedie No. 1",
+        "hook":  "A slow, simple piano melody floats over two gently alternating chords.",
+        "medium":  "Piano piece · France · 1888",
+        "body":  [
+                     "Erik Satie wrote three of these pieces, and the first is the best known.",
+                     "Nothing hurries. Small dissonances give the calm a touch of melancholy.",
+                     "It lasts about three minutes and suits quiet moments."
+                 ],
+        "start":  "Listen with no other task.",
+        "together":  "Breathe slowly along with the bass notes.",
+        "ask":  "Where in your day is there room for stillness?"
+    },
+    {
+        "id":  "ent-pick-814",
+        "theme":  "e18",
+        "title":  "Messiah",
+        "hook":  "Choirs and soloists unfold a great story, crowned by the Hallelujah chorus.",
+        "medium":  "Oratorio · Ireland premiere · 1742",
+        "body":  [
+                     "George Frideric Handel composed it in only a few weeks, with a text arranged by Charles Jennens from the Bible.",
+                     "It was first performed in Dublin as a charity concert.",
+                     "Audiences often stand for the Hallelujah chorus, and many places hold sing-along performances."
+                 ],
+        "start":  "Try a few well known numbers before the whole work.",
+        "together":  "Sing the Hallelujah chorus loudly, mistakes included.",
+        "ask":  "What music marks a season for you?"
+    },
+    {
+        "id":  "ent-pick-815",
+        "theme":  "e15",
+        "title":  "Sense and Sensibility",
+        "hook":  "Two sisters, one reserved and one impulsive, face love and money troubles.",
+        "medium":  "Novel · UK · 1811",
+        "body":  [
+                     "Jane Austen follows Elinor and Marianne after their father\u0027s death leaves them with little.",
+                     "Each sister\u0027s way of feeling has strengths and costs.",
+                     "Sharp social comedy sits alongside real heartache. The 1995 film is a fine companion."
+                 ],
+        "start":  "Give the first chapters patience while the family situation is set out.",
+        "together":  "Say which sister each of you resembles, and why.",
+        "ask":  "Do you show your feelings or hold them in?"
+    },
+    {
+        "id":  "ent-pick-816",
+        "theme":  "e2",
+        "title":  "A Room with a View",
+        "hook":  "A young Englishwoman\u0027s trip to Florence unsettles everything she thought was proper.",
+        "medium":  "Novel · UK · 1908",
+        "body":  [
+                     "E. M. Forster\u0027s Lucy Honeychurch meets the unconventional Emersons at her pension.",
+                     "Back home she must choose between a suitable engagement and what she really feels.",
+                     "It is light, witty and romantic, with a much loved film from 1985."
+                 ],
+        "start":  "A good holiday read.",
+        "together":  "Describe the best view you have had from a window.",
+        "ask":  "When did travel change your mind?"
+    },
+    {
+        "id":  "ent-pick-817",
+        "theme":  "e8",
+        "title":  "The Mysterious Benedict Society",
+        "hook":  "Four gifted children pass strange tests and go undercover at a suspicious school.",
+        "medium":  "Novel · US · 2007",
+        "body":  [
+                     "Trenton Lee Stewart assembles Reynie, Sticky, Kate and Constance, each with a different strength.",
+                     "Puzzles and codes invite readers to solve along with them.",
+                     "It is long but lively, and rewards cooperation and honesty."
+                 ],
+        "start":  "Pause at each riddle and guess first.",
+        "together":  "Set each other a short puzzle every evening.",
+        "ask":  "What strength do you bring to a team?"
+    },
+    {
+        "id":  "ent-pick-818",
+        "theme":  "e13",
+        "title":  "Qwirkle",
+        "hook":  "Lay wooden tiles in lines that share a colour or a shape.",
+        "medium":  "Tile game · US · 2006",
+        "body":  [
+                     "Susan McKinley Ross\u0027s game needs no reading, just matching.",
+                     "Completing a line of six scores a satisfying bonus.",
+                     "Simple rules hide real planning, so children and adults compete well. It won the Spiel des Jahres in 2011."
+                 ],
+        "start":  "Play an open-hand round to learn.",
+        "together":  "Shout Qwirkle with style when you complete a line.",
+        "ask":  "Do you block others or build for yourself?"
     }
 ]
