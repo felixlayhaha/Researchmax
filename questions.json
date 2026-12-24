@@ -60836,5 +60836,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  67
+    },
+    {
+        "id":  "k68-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  1,
+        "question":  "Which early Mexican culture carved colossal stone heads?",
+        "options":  [
+                        "Olmec",
+                        "Inca",
+                        "Viking",
+                        "Minoan"
+                    ],
+        "answer":  0,
+        "explanation":  "They lived on the Gulf coast.",
+        "source":  "https://en.wikipedia.org/wiki/Olmecs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What stone were most Olmec colossal heads carved from?",
+        "options":  [
+                        "Basalt",
+                        "Marble",
+                        "Chalk",
+                        "Slate"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from distant mountains.",
+        "source":  "https://en.wikipedia.org/wiki/Olmec_colossal_heads",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "In which modern country did the Moche flourish?",
+        "options":  [
+                        "Peru",
+                        "Chile",
+                        "Mexico",
+                        "Bolivia"
+                    ],
+        "answer":  0,
+        "explanation":  "On the north coast.",
+        "source":  "https://en.wikipedia.org/wiki/Moche_culture",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-004",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  3,
+        "question":  "At which site were rich Moche tombs uncovered from 1987?",
+        "options":  [
+                        "Sipan",
+                        "Chichen Itza",
+                        "Tikal",
+                        "Cahokia"
+                    ],
+        "answer":  0,
+        "explanation":  "They escaped looters.",
+        "source":  "https://en.wikipedia.org/wiki/Sip%C3%A1n",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-005",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which port served the kingdom of Aksum?",
+        "options":  [
+                        "Adulis",
+                        "Ostia",
+                        "Tyre",
+                        "Calicut"
+                    ],
+        "answer":  0,
+        "explanation":  "It was on the Red Sea.",
+        "source":  "https://en.wikipedia.org/wiki/Adulis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-006",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which Aksumite king adopted Christianity in the fourth century?",
+        "options":  [
+                        "Ezana",
+                        "Menelik II",
+                        "Piye",
+                        "Lalibela"
+                    ],
+        "answer":  0,
+        "explanation":  "His coins show the change.",
+        "source":  "https://en.wikipedia.org/wiki/Ezana_of_Axum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-007",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which city was a major Sogdian centre?",
+        "options":  [
+                        "Samarkand",
+                        "Kyoto",
+                        "Cusco",
+                        "Carthage"
+                    ],
+        "answer":  0,
+        "explanation":  "It lies in Uzbekistan.",
+        "source":  "https://en.wikipedia.org/wiki/Sogdia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-008",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "A tornado is a rotating column of what?",
+        "options":  [
+                        "Air",
+                        "Sand only",
+                        "Lava",
+                        "Seawater only"
+                    ],
+        "answer":  0,
+        "explanation":  "It reaches from storm to ground.",
+        "source":  "https://en.wikipedia.org/wiki/Tornado",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-009",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the Cerrado?",
+        "options":  [
+                        "A Brazilian savanna",
+                        "A Spanish mountain",
+                        "A Saharan oasis",
+                        "A Pacific reef"
+                    ],
+        "answer":  0,
+        "explanation":  "It is very rich in species.",
+        "source":  "https://en.wikipedia.org/wiki/Cerrado",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-010",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which researcher helped to popularise and later corrected the alpha wolf idea?",
+        "options":  [
+                        "David Mech",
+                        "Jane Goodall",
+                        "Konrad Lorenz",
+                        "Dian Fossey"
+                    ],
+        "answer":  0,
+        "explanation":  "Wild leaders are usually the parents.",
+        "source":  "https://en.wikipedia.org/wiki/Wolf",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-011",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is the young swimming stage of a frog called?",
+        "options":  [
+                        "Tadpole",
+                        "Larvet",
+                        "Fry",
+                        "Nymph"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a tail and gills.",
+        "source":  "https://en.wikipedia.org/wiki/Tadpole",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-012",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which North American frog can survive partial freezing?",
+        "options":  [
+                        "Wood frog",
+                        "Bullfrog",
+                        "Glass frog",
+                        "Goliath frog"
+                    ],
+        "answer":  0,
+        "explanation":  "Sugars protect its cells.",
+        "source":  "https://en.wikipedia.org/wiki/Wood_frog",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-013",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which cells make antibodies?",
+        "options":  [
+                        "B cells",
+                        "Red blood cells",
+                        "Nerve cells",
+                        "Fat cells"
+                    ],
+        "answer":  0,
+        "explanation":  "They are lymphocytes.",
+        "source":  "https://en.wikipedia.org/wiki/B_cell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-014",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which disease can wipe out immune memory of other infections?",
+        "options":  [
+                        "Measles",
+                        "Hay fever",
+                        "Sunburn",
+                        "Scurvy"
+                    ],
+        "answer":  0,
+        "explanation":  "Vaccination prevents this.",
+        "source":  "https://en.wikipedia.org/wiki/Measles",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-015",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Who coined the word fractal?",
+        "options":  [
+                        "Benoit Mandelbrot",
+                        "Euclid",
+                        "Leonhard Euler",
+                        "John Nash"
+                    ],
+        "answer":  0,
+        "explanation":  "It was in 1975.",
+        "source":  "https://en.wikipedia.org/wiki/Fractal",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-016",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which snowflake shape is a classic fractal?",
+        "options":  [
+                        "Koch snowflake",
+                        "Kepler snowflake",
+                        "Newton star",
+                        "Gauss flake"
+                    ],
+        "answer":  0,
+        "explanation":  "Its outline keeps growing.",
+        "source":  "https://en.wikipedia.org/wiki/Koch_snowflake",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-017",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who built the first working laser in 1960?",
+        "options":  [
+                        "Theodore Maiman",
+                        "Thomas Edison",
+                        "Nikola Tesla",
+                        "Guglielmo Marconi"
+                    ],
+        "answer":  0,
+        "explanation":  "He used a ruby crystal.",
+        "source":  "https://en.wikipedia.org/wiki/Theodore_Maiman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What does the L in laser stand for?",
+        "options":  [
+                        "Light",
+                        "Lens",
+                        "Linear",
+                        "Lattice"
+                    ],
+        "answer":  0,
+        "explanation":  "Light amplification.",
+        "source":  "https://en.wikipedia.org/wiki/Laser",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-019",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "What are the external half arches on Gothic churches called?",
+        "options":  [
+                        "Flying buttresses",
+                        "Minarets",
+                        "Cloisters",
+                        "Gargoyles"
+                    ],
+        "answer":  0,
+        "explanation":  "They support high walls.",
+        "source":  "https://en.wikipedia.org/wiki/Flying_buttress",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-020",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which abbey church near Paris is often seen as the start of Gothic style?",
+        "options":  [
+                        "Saint-Denis",
+                        "Cluny",
+                        "Mont Cassin",
+                        "Iona"
+                    ],
+        "answer":  0,
+        "explanation":  "Abbot Suger rebuilt parts.",
+        "source":  "https://en.wikipedia.org/wiki/Basilica_of_Saint-Denis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-021",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "What usually happens to demand when price rises?",
+        "options":  [
+                        "It falls",
+                        "It always doubles",
+                        "It never changes",
+                        "It becomes supply"
+                    ],
+        "answer":  0,
+        "explanation":  "People buy less.",
+        "source":  "https://en.wikipedia.org/wiki/Law_of_demand",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-022",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What do economists call how strongly quantity responds to price?",
+        "options":  [
+                        "Elasticity",
+                        "Inflation",
+                        "Liquidity",
+                        "Equity"
+                    ],
+        "answer":  0,
+        "explanation":  "Essentials are less elastic.",
+        "source":  "https://en.wikipedia.org/wiki/Elasticity_(economics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-023",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "What is the scale used in the US to rate tornado damage?",
+        "options":  [
+                        "Enhanced Fujita",
+                        "Richter",
+                        "Beaufort",
+                        "Mohs"
+                    ],
+        "answer":  0,
+        "explanation":  "It runs from 0 to 5.",
+        "source":  "https://en.wikipedia.org/wiki/Enhanced_Fujita_scale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "k68-024",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In which year did Notre-Dame in Paris suffer its great fire?",
+        "options":  [
+                        "2019",
+                        "1999",
+                        "2005",
+                        "2023"
+                    ],
+        "answer":  0,
+        "explanation":  "It reopened in 2024.",
+        "source":  "https://en.wikipedia.org/wiki/Notre-Dame_fire",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who owns the factory Charlie visits?",
+        "options":  [
+                        "Willy Wonka",
+                        "Mr Twit",
+                        "Mr Fox",
+                        "Professor Branestawm"
+                    ],
+        "answer":  0,
+        "explanation":  "He gives out golden tickets.",
+        "source":  "https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What giant fruit does James travel in?",
+        "options":  [
+                        "A peach",
+                        "A melon",
+                        "A pumpkin",
+                        "A pear"
+                    ],
+        "answer":  0,
+        "explanation":  "Insects travel with him.",
+        "source":  "https://en.wikipedia.org/wiki/James_and_the_Giant_Peach",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does the Other Mother in Coraline have for eyes?",
+        "options":  [
+                        "Buttons",
+                        "Coins",
+                        "Marbles",
+                        "Pebbles"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a creepy sign.",
+        "source":  "https://en.wikipedia.org/wiki/Coraline",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Coraline?",
+        "options":  [
+                        "Neil Gaiman",
+                        "Terry Pratchett",
+                        "Roald Dahl",
+                        "Diana Wynne Jones"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2002.",
+        "source":  "https://en.wikipedia.org/wiki/Coraline",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Holes?",
+        "options":  [
+                        "Louis Sachar",
+                        "Gary Paulsen",
+                        "Jerry Spinelli",
+                        "Lois Lowry"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Newbery Medal.",
+        "source":  "https://en.wikipedia.org/wiki/Holes_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the heroine\u0027s name in Island of the Blue Dolphins?",
+        "options":  [
+                        "Karana",
+                        "Sadako",
+                        "Julie",
+                        "Kira"
+                    ],
+        "answer":  0,
+        "explanation":  "She survives alone.",
+        "source":  "https://en.wikipedia.org/wiki/Island_of_the_Blue_Dolphins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Of Mice and Men?",
+        "options":  [
+                        "John Steinbeck",
+                        "William Faulkner",
+                        "Ernest Hemingway",
+                        "Sinclair Lewis"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1937.",
+        "source":  "https://en.wikipedia.org/wiki/Of_Mice_and_Men",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What do firemen do in Fahrenheit 451?",
+        "options":  [
+                        "Burn books",
+                        "Put out floods",
+                        "Guard museums",
+                        "Print newspapers"
+                    ],
+        "answer":  0,
+        "explanation":  "Montag begins to doubt.",
+        "source":  "https://en.wikipedia.org/wiki/Fahrenheit_451",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays the teacher John Keating in Dead Poets Society?",
+        "options":  [
+                        "Robin Williams",
+                        "Tom Hanks",
+                        "Kevin Kline",
+                        "Jack Lemmon"
+                    ],
+        "answer":  0,
+        "explanation":  "He urges boys to seize the day.",
+        "source":  "https://en.wikipedia.org/wiki/Dead_Poets_Society",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-010",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Indiana Jones in Raiders of the Lost Ark?",
+        "options":  [
+                        "Harrison Ford",
+                        "Tom Selleck",
+                        "Michael Douglas",
+                        "Kurt Russell"
+                    ],
+        "answer":  0,
+        "explanation":  "The film is from 1981.",
+        "source":  "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Amelie?",
+        "options":  [
+                        "Jean-Pierre Jeunet",
+                        "Luc Besson",
+                        "Francois Truffaut",
+                        "Michel Gondry"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Montmartre.",
+        "source":  "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-012",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed Carmen?",
+        "options":  [
+                        "Georges Bizet",
+                        "Giuseppe Verdi",
+                        "Giacomo Puccini",
+                        "Jules Massenet"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1875.",
+        "source":  "https://en.wikipedia.org/wiki/Carmen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-013",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed the Peer Gynt music?",
+        "options":  [
+                        "Edvard Grieg",
+                        "Jean Sibelius",
+                        "Carl Nielsen",
+                        "Antonin Dvorak"
+                    ],
+        "answer":  0,
+        "explanation":  "It was for Ibsen\u0027s play.",
+        "source":  "https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-014",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do players collect to buy cards in Splendor?",
+        "options":  [
+                        "Gem tokens",
+                        "Wool",
+                        "Dice",
+                        "Stamps"
+                    ],
+        "answer":  0,
+        "explanation":  "Cards give discounts.",
+        "source":  "https://en.wikipedia.org/wiki/Splendor_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-015",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is Stanley\u0027s surname in Holes?",
+        "options":  [
+                        "Yelnats",
+                        "Pirrip",
+                        "Baggins",
+                        "Finch"
+                    ],
+        "answer":  0,
+        "explanation":  "It is Stanley spelled backwards.",
+        "source":  "https://en.wikipedia.org/wiki/Holes_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What are the two friends called in Of Mice and Men?",
+        "options":  [
+                        "George and Lennie",
+                        "Tom and Huck",
+                        "Sam and Frodo",
+                        "Jim and Huck"
+                    ],
+        "answer":  0,
+        "explanation":  "They share a dream.",
+        "source":  "https://en.wikipedia.org/wiki/Of_Mice_and_Men",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Island of the Blue Dolphins?",
+        "options":  [
+                        "Scott O\u0027Dell",
+                        "Jack London",
+                        "Jean Craighead George",
+                        "Elizabeth George Speare"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1960.",
+        "source":  "https://en.wikipedia.org/wiki/Island_of_the_Blue_Dolphins",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote James and the Giant Peach?",
+        "options":  [
+                        "Roald Dahl",
+                        "E. B. White",
+                        "A. A. Milne",
+                        "Dick King-Smith"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1961.",
+        "source":  "https://en.wikipedia.org/wiki/James_and_the_Giant_Peach",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the main character\u0027s name in Fahrenheit 451?",
+        "options":  [
+                        "Guy Montag",
+                        "Winston Smith",
+                        "Bernard Marx",
+                        "Billy Pilgrim"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a fireman.",
+        "source":  "https://en.wikipedia.org/wiki/Fahrenheit_451",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-020",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which song from Carmen is sung by the bullfighter?",
+        "options":  [
+                        "The Toreador Song",
+                        "The Habanera",
+                        "La donna e mobile",
+                        "The Flower Duet"
+                    ],
+        "answer":  0,
+        "explanation":  "It is very familiar.",
+        "source":  "https://en.wikipedia.org/wiki/Carmen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-021",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which Peer Gynt piece grows steadily faster among the trolls?",
+        "options":  [
+                        "In the Hall of the Mountain King",
+                        "Morning Mood",
+                        "Solveig\u0027s Song",
+                        "The Death of Ase"
+                    ],
+        "answer":  0,
+        "explanation":  "It builds to a frenzy.",
+        "source":  "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who designed Splendor?",
+        "options":  [
+                        "Marc Andre",
+                        "Klaus Teuber",
+                        "Alan Moon",
+                        "Matt Leacock"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2014.",
+        "source":  "https://en.wikipedia.org/wiki/Splendor_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What object is sought in Raiders of the Lost Ark?",
+        "options":  [
+                        "The Ark of the Covenant",
+                        "The Holy Grail",
+                        "A crystal skull",
+                        "The Golden Fleece"
+                    ],
+        "answer":  0,
+        "explanation":  "Villains want its power.",
+        "source":  "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
+    {
+        "id":  "e68-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which city is Amelie set?",
+        "options":  [
+                        "Paris",
+                        "Lyon",
+                        "Brussels",
+                        "Marseille"
+                    ],
+        "answer":  0,
+        "explanation":  "She works in a cafe.",
+        "source":  "https://en.wikipedia.org/wiki/Am%C3%A9lie",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
     }
 ]

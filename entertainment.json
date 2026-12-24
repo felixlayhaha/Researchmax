@@ -12330,5 +12330,200 @@
         "start":  "Play an open-hand round to learn.",
         "together":  "Shout Qwirkle with style when you complete a line.",
         "ask":  "Do you block others or build for yourself?"
+    },
+    {
+        "id":  "ent-pick-819",
+        "theme":  "e1",
+        "title":  "Charlie and the Chocolate Factory",
+        "hook":  "A poor boy wins a golden ticket into the strangest sweet works in the world.",
+        "medium":  "Novel · UK · 1964",
+        "body":  [
+                     "Roald Dahl sends Charlie through chocolate rivers and inventing rooms with the eccentric Willy Wonka.",
+                     "One by one, the other children meet the results of their greed or bad manners.",
+                     "It is inventive and wickedly funny, with a warm family at its centre."
+                 ],
+        "start":  "Read aloud and enjoy the made-up words.",
+        "together":  "Each invent a sweet and describe what it does.",
+        "ask":  "What would you do with a golden ticket?"
+    },
+    {
+        "id":  "ent-pick-820",
+        "theme":  "e3",
+        "title":  "James and the Giant Peach",
+        "hook":  "A lonely boy escapes two dreadful aunts inside an enormous fruit.",
+        "medium":  "Novel · UK · 1961",
+        "body":  [
+                     "James finds friends among outsized insects, each with a distinct temper.",
+                     "Their voyage over the ocean brings sharks, clouds and clever rescues.",
+                     "Roald Dahl mixes rhyme, menace and delight in a brisk adventure."
+                 ],
+        "start":  "A good first long book to share.",
+        "together":  "Choose which creature each family member would be.",
+        "ask":  "Who became your family when you needed one?"
+    },
+    {
+        "id":  "ent-pick-821",
+        "theme":  "e8",
+        "title":  "Coraline",
+        "hook":  "Behind a small door is a home just like hers, only more attentive and far more sinister.",
+        "medium":  "Novel · UK · 2002",
+        "body":  [
+                     "Neil Gaiman\u0027s heroine is bored until she meets an Other Mother with button eyes.",
+                     "Coraline must use her wits and courage to free herself and others.",
+                     "It is a creepy, clever fairy tale, also filmed in stop motion in 2009."
+                 ],
+        "start":  "Best for children who enjoy a scare.",
+        "together":  "Talk about what makes a real home better than a perfect one.",
+        "ask":  "When were you brave while frightened?"
+    },
+    {
+        "id":  "ent-pick-822",
+        "theme":  "e9",
+        "title":  "Holes",
+        "hook":  "A boy sent to a desert camp is made to dig, and the reason slowly surfaces.",
+        "medium":  "Novel · US · 1998",
+        "body":  [
+                     "Louis Sachar\u0027s Stanley Yelnats blames his family\u0027s bad luck for his sentence.",
+                     "Present-day friendship and two stories from the past fit together like puzzle pieces.",
+                     "It is funny, tense and very satisfying. It won the Newbery Medal."
+                 ],
+        "start":  "Keep track of the names; they all matter.",
+        "together":  "Tell a family story that still affects you.",
+        "ask":  "Do you believe in family luck?"
+    },
+    {
+        "id":  "ent-pick-823",
+        "theme":  "e16",
+        "title":  "Island of the Blue Dolphins",
+        "hook":  "A girl left alone on a Pacific island learns to survive for years.",
+        "medium":  "Novel · US · 1960",
+        "body":  [
+                     "Scott O\u0027Dell\u0027s Karana makes shelter, weapons and unexpected animal companions.",
+                     "The story is based on a real woman who lived alone on San Nicolas Island.",
+                     "Its plain, steady voice conveys grief, skill and resilience."
+                 ],
+        "start":  "Read with a map of the California coast nearby.",
+        "together":  "List what you would need first if stranded.",
+        "ask":  "What could you make with your own hands?"
+    },
+    {
+        "id":  "ent-pick-824",
+        "theme":  "e15",
+        "title":  "Of Mice and Men",
+        "hook":  "Two travelling farm workers share a dream of a small place of their own.",
+        "medium":  "Novella · US · 1937",
+        "body":  [
+                     "John Steinbeck follows quick-witted George and the strong, childlike Lennie.",
+                     "Loneliness marks almost everyone on the ranch.",
+                     "It is short and powerful, with a painful ending and language reflecting the prejudices of its time."
+                 ],
+        "start":  "Suited to older teens and adults.",
+        "together":  "Describe the small future you dream of.",
+        "ask":  "What do we owe a friend who depends on us?"
+    },
+    {
+        "id":  "ent-pick-825",
+        "theme":  "e2",
+        "title":  "Fahrenheit 451",
+        "hook":  "A fireman whose job is burning books begins to wonder what is in them.",
+        "medium":  "Novel · US · 1953",
+        "body":  [
+                     "Ray Bradbury imagines a society of wall-sized screens and constant noise.",
+                     "A curious neighbour prompts Montag to question whether he is happy.",
+                     "Its warning about distraction and censorship remains lively."
+                 ],
+        "start":  "Read it in a few sittings for momentum.",
+        "together":  "Name a book each of you would memorise to save.",
+        "ask":  "What gets your attention, and did you choose it?"
+    },
+    {
+        "id":  "ent-pick-826",
+        "theme":  "e6",
+        "title":  "Dead Poets Society",
+        "hook":  "A new English teacher urges boys at a strict school to seize the day.",
+        "medium":  "Film · US · 1989",
+        "body":  [
+                     "Robin Williams plays John Keating, who makes poetry feel urgent.",
+                     "His students revive a secret club and test the limits set by families and school.",
+                     "It is stirring and sad, including a death by suicide, so choose your moment."
+                 ],
+        "start":  "Watch with teenagers and talk afterwards.",
+        "together":  "Each read aloud a few lines you like.",
+        "ask":  "Which teacher changed how you saw yourself?"
+    },
+    {
+        "id":  "ent-pick-827",
+        "theme":  "e10",
+        "title":  "Raiders of the Lost Ark",
+        "hook":  "An archaeologist races villains across the world for a sacred chest.",
+        "medium":  "Film · US · 1981",
+        "body":  [
+                     "Steven Spielberg and George Lucas revived the spirit of old adventure serials.",
+                     "Harrison Ford\u0027s Indiana Jones is resourceful and often in over his head.",
+                     "Chases and traps come thick and fast. Real archaeology is far more patient."
+                 ],
+        "start":  "Fine for older children who can handle some violence.",
+        "together":  "Design a treasure hunt with clues around the house.",
+        "ask":  "Who should keep a great find?"
+    },
+    {
+        "id":  "ent-pick-828",
+        "theme":  "e18",
+        "title":  "Amelie",
+        "hook":  "A shy waitress in Paris decides to improve the lives of those around her.",
+        "medium":  "Film · France · 2001",
+        "body":  [
+                     "Jean-Pierre Jeunet paints Montmartre in warm reds and greens.",
+                     "Amelie plays secret matchmaker and prankster while avoiding her own chance at love.",
+                     "It is whimsical and tender, with some adult content."
+                 ],
+        "start":  "For adults; watch with subtitles.",
+        "together":  "Do one small anonymous kindness this week.",
+        "ask":  "What tiny pleasure do you love?"
+    },
+    {
+        "id":  "ent-pick-829",
+        "theme":  "e7",
+        "title":  "Carmen",
+        "hook":  "A free-spirited woman and a jealous soldier move toward disaster to unforgettable tunes.",
+        "medium":  "Opera · France · 1875",
+        "body":  [
+                     "Georges Bizet\u0027s score includes the Habanera and the Toreador Song.",
+                     "Carmen insists on her freedom; Don Jose cannot accept it.",
+                     "Its first audiences were uneasy, but it became one of the most performed operas."
+                 ],
+        "start":  "Listen to the famous numbers before seeing it whole.",
+        "together":  "Discuss where love ends and control begins.",
+        "ask":  "What freedom would you not give up?"
+    },
+    {
+        "id":  "ent-pick-830",
+        "theme":  "e12",
+        "title":  "Peer Gynt",
+        "hook":  "Dawn breaks, trolls stamp and a restless dreamer wanders the world.",
+        "medium":  "Incidental music · Norway · 1876",
+        "body":  [
+                     "Edvard Grieg wrote it for Henrik Ibsen\u0027s play about a boastful young man.",
+                     "Morning Mood and In the Hall of the Mountain King are instantly familiar.",
+                     "The two orchestral suites make a short and vivid introduction."
+                 ],
+        "start":  "Begin with Suite No. 1.",
+        "together":  "Act out the troll piece as it speeds up.",
+        "ask":  "Which daydream do you chase?"
+    },
+    {
+        "id":  "ent-pick-831",
+        "theme":  "e13",
+        "title":  "Splendor",
+        "hook":  "Collect gem tokens to buy cards that make later purchases cheaper.",
+        "medium":  "Board game · France · 2014",
+        "body":  [
+                     "Marc Andre\u0027s players act as Renaissance merchants building a trade in jewels.",
+                     "Turns are very short: take gems, reserve a card or buy one.",
+                     "The engine grows satisfyingly and games finish in about half an hour."
+                 ],
+        "start":  "Explain the discounts with one example.",
+        "together":  "Name your merchant house and its motto.",
+        "ask":  "Do you save for big goals or take small wins?"
     }
 ]
