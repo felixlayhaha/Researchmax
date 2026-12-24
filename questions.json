@@ -63572,5 +63572,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  70
+    },
+    {
+        "id":  "k71-001",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is the meal that breaks the Ramadan fast at sunset called?",
+        "options":  [
+                        "Iftar",
+                        "Suhoor",
+                        "Seder",
+                        "Langar"
+                    ],
+        "answer":  0,
+        "explanation":  "It often begins with dates.",
+        "source":  "https://en.wikipedia.org/wiki/Iftar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-002",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "When does Shabbat begin?",
+        "options":  [
+                        "Friday at sunset",
+                        "Sunday at dawn",
+                        "Monday at noon",
+                        "Saturday at midnight"
+                    ],
+        "answer":  0,
+        "explanation":  "It lasts until Saturday nightfall.",
+        "source":  "https://en.wikipedia.org/wiki/Shabbat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-003",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What is the Korean harvest festival called?",
+        "options":  [
+                        "Chuseok",
+                        "Pongal",
+                        "Sukkot",
+                        "Seollal"
+                    ],
+        "answer":  0,
+        "explanation":  "Families make songpyeon.",
+        "source":  "https://en.wikipedia.org/wiki/Chuseok",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-004",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What does Mardi Gras mean in French?",
+        "options":  [
+                        "Fat Tuesday",
+                        "Holy Friday",
+                        "Masked Ball",
+                        "Spring Feast"
+                    ],
+        "answer":  0,
+        "explanation":  "It precedes Lent.",
+        "source":  "https://en.wikipedia.org/wiki/Mardi_Gras",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-005",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "Which creature was kept in the Cretan labyrinth?",
+        "options":  [
+                        "The Minotaur",
+                        "The Sphinx",
+                        "The Hydra",
+                        "The Cyclops"
+                    ],
+        "answer":  0,
+        "explanation":  "Theseus faced it.",
+        "source":  "https://en.wikipedia.org/wiki/Minotaur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-006",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "How many lines does a sonnet usually have?",
+        "options":  [
+                        "Fourteen",
+                        "Twelve",
+                        "Sixteen",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "There is often a turn.",
+        "source":  "https://en.wikipedia.org/wiki/Sonnet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-007",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Which 1818 novel is often seen as an early landmark of science fiction?",
+        "options":  [
+                        "Frankenstein",
+                        "Dracula",
+                        "Emma",
+                        "Moby-Dick"
+                    ],
+        "answer":  0,
+        "explanation":  "Mary Shelley wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/Frankenstein",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-008",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "What is the melodic framework of Indian classical music called?",
+        "options":  [
+                        "Raga",
+                        "Tala",
+                        "Fugue",
+                        "Motet"
+                    ],
+        "answer":  0,
+        "explanation":  "Tala refers to rhythm cycles.",
+        "source":  "https://en.wikipedia.org/wiki/Raga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-009",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which scientist wrote about the expression of emotions in people and animals?",
+        "options":  [
+                        "Charles Darwin",
+                        "Gregor Mendel",
+                        "Louis Pasteur",
+                        "Michael Faraday"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a pioneering study.",
+        "source":  "https://en.wikipedia.org/wiki/The_Expression_of_the_Emotions_in_Man_and_Animals",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-010",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Who designed the famous Art Nouveau entrances of the Paris Metro?",
+        "options":  [
+                        "Hector Guimard",
+                        "Victor Horta",
+                        "Gustave Eiffel",
+                        "Le Corbusier"
+                    ],
+        "answer":  0,
+        "explanation":  "They resemble plants.",
+        "source":  "https://en.wikipedia.org/wiki/Hector_Guimard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-011",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "What Greek word for flourishing is central to Aristotle\u0027s ethics?",
+        "options":  [
+                        "Eudaimonia",
+                        "Logos",
+                        "Hubris",
+                        "Agora"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often translated as happiness.",
+        "source":  "https://en.wikipedia.org/wiki/Eudaimonia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-012",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is the Jain principle of non-violence called?",
+        "options":  [
+                        "Ahimsa",
+                        "Karma",
+                        "Moksha",
+                        "Dharma"
+                    ],
+        "answer":  0,
+        "explanation":  "It applies to all living beings.",
+        "source":  "https://en.wikipedia.org/wiki/Ahimsa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-013",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "A lack of which vitamin causes scurvy?",
+        "options":  [
+                        "Vitamin C",
+                        "Vitamin D",
+                        "Vitamin A",
+                        "Vitamin K"
+                    ],
+        "answer":  0,
+        "explanation":  "Citrus fruit helps.",
+        "source":  "https://en.wikipedia.org/wiki/Scurvy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-014",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which naval surgeon tested citrus fruit on sick sailors in 1747?",
+        "options":  [
+                        "James Lind",
+                        "Joseph Lister",
+                        "John Hunter",
+                        "William Withering"
+                    ],
+        "answer":  0,
+        "explanation":  "It was an early controlled trial.",
+        "source":  "https://en.wikipedia.org/wiki/James_Lind",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-015",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "What is the turn of thought in a sonnet called?",
+        "options":  [
+                        "Volta",
+                        "Coda",
+                        "Caesura",
+                        "Refrain"
+                    ],
+        "answer":  0,
+        "explanation":  "It means turn in Italian.",
+        "source":  "https://en.wikipedia.org/wiki/Volta_(literature)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-016",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What pair of hand drums often accompanies the sitar?",
+        "options":  [
+                        "Tabla",
+                        "Bongos",
+                        "Djembe",
+                        "Taiko"
+                    ],
+        "answer":  0,
+        "explanation":  "They keep the rhythmic cycle.",
+        "source":  "https://en.wikipedia.org/wiki/Tabla",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-017",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which Czech artist was famous for posters of Sarah Bernhardt?",
+        "options":  [
+                        "Alphonse Mucha",
+                        "Gustav Klimt",
+                        "Toulouse-Lautrec",
+                        "Aubrey Beardsley"
+                    ],
+        "answer":  0,
+        "explanation":  "His style is flowing.",
+        "source":  "https://en.wikipedia.org/wiki/Alphonse_Mucha",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-018",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Who is honoured as the twenty-fourth Tirthankara?",
+        "options":  [
+                        "Mahavira",
+                        "Guru Nanak",
+                        "Siddhartha",
+                        "Shankara"
+                    ],
+        "answer":  0,
+        "explanation":  "He lived around the time of the Buddha.",
+        "source":  "https://en.wikipedia.org/wiki/Mahavira",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-019",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What is the plaited bread eaten on Shabbat called?",
+        "options":  [
+                        "Challah",
+                        "Naan",
+                        "Matzo",
+                        "Pita"
+                    ],
+        "answer":  0,
+        "explanation":  "It is blessed at the meal.",
+        "source":  "https://en.wikipedia.org/wiki/Challah",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-020",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What festival marks the end of Ramadan?",
+        "options":  [
+                        "Eid al-Fitr",
+                        "Diwali",
+                        "Purim",
+                        "Vesak"
+                    ],
+        "answer":  0,
+        "explanation":  "It includes communal prayer.",
+        "source":  "https://en.wikipedia.org/wiki/Eid_al-Fitr",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-021",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "In which month is American Thanksgiving held?",
+        "options":  [
+                        "November",
+                        "October",
+                        "September",
+                        "December"
+                    ],
+        "answer":  0,
+        "explanation":  "On the fourth Thursday.",
+        "source":  "https://en.wikipedia.org/wiki/Thanksgiving_(United_States)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-022",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  3,
+        "question":  "Which author coined the word cyberspace?",
+        "options":  [
+                        "William Gibson",
+                        "Isaac Asimov",
+                        "Arthur C. Clarke",
+                        "Philip K. Dick"
+                    ],
+        "answer":  0,
+        "explanation":  "It came from his fiction.",
+        "source":  "https://en.wikipedia.org/wiki/William_Gibson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  3,
+        "question":  "Who proposed that feeling fear is perceiving our bodily changes?",
+        "options":  [
+                        "William James",
+                        "Carl Rogers",
+                        "Ivan Pavlov",
+                        "Abraham Maslow"
+                    ],
+        "answer":  0,
+        "explanation":  "Often called the James-Lange theory.",
+        "source":  "https://en.wikipedia.org/wiki/James%E2%80%93Lange_theory",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "k71-024",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  3,
+        "question":  "Whose 1958 essay helped to revive virtue ethics?",
+        "options":  [
+                        "Elizabeth Anscombe",
+                        "Ayn Rand",
+                        "Hannah Arendt",
+                        "Martha Nussbaum"
+                    ],
+        "answer":  0,
+        "explanation":  "It criticised modern moral philosophy.",
+        "source":  "https://en.wikipedia.org/wiki/Modern_Moral_Philosophy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-001",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who wrote Good Will Hunting?",
+        "options":  [
+                        "Matt Damon and Ben Affleck",
+                        "The Coen brothers",
+                        "Nora Ephron",
+                        "Aaron Sorkin"
+                    ],
+        "answer":  0,
+        "explanation":  "They also act in it.",
+        "source":  "https://en.wikipedia.org/wiki/Good_Will_Hunting",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-002",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What vehicle does the family drive in Little Miss Sunshine?",
+        "options":  [
+                        "A van",
+                        "A limousine",
+                        "A tractor",
+                        "A motorbike"
+                    ],
+        "answer":  0,
+        "explanation":  "They push to start it.",
+        "source":  "https://en.wikipedia.org/wiki/Little_Miss_Sunshine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-003",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Lady Bird?",
+        "options":  [
+                        "Greta Gerwig",
+                        "Sofia Coppola",
+                        "Chloe Zhao",
+                        "Olivia Wilde"
+                    ],
+        "answer":  0,
+        "explanation":  "It is set in Sacramento.",
+        "source":  "https://en.wikipedia.org/wiki/Lady_Bird_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-004",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed Raise the Red Lantern?",
+        "options":  [
+                        "Zhang Yimou",
+                        "Chen Kaige",
+                        "Ang Lee",
+                        "Wong Kar-wai"
+                    ],
+        "answer":  0,
+        "explanation":  "Gong Li stars.",
+        "source":  "https://en.wikipedia.org/wiki/Raise_the_Red_Lantern",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-005",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What must the dead choose in After Life?",
+        "options":  [
+                        "One memory",
+                        "One object",
+                        "One friend",
+                        "One song"
+                    ],
+        "answer":  0,
+        "explanation":  "They keep it forever.",
+        "source":  "https://en.wikipedia.org/wiki/After_Life_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-006",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Why does Mulan disguise herself?",
+        "options":  [
+                        "To take her father\u0027s place in the army",
+                        "To enter a school",
+                        "To win a race",
+                        "To escape a dragon"
+                    ],
+        "answer":  0,
+        "explanation":  "She protects her family.",
+        "source":  "https://en.wikipedia.org/wiki/Mulan_(1998_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-007",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is the snowman called in Frozen?",
+        "options":  [
+                        "Olaf",
+                        "Sven",
+                        "Kristoff",
+                        "Hans"
+                    ],
+        "answer":  0,
+        "explanation":  "He loves the idea of summer.",
+        "source":  "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-008",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What animal is Judy Hopps in Zootopia?",
+        "options":  [
+                        "A rabbit",
+                        "A fox",
+                        "A sloth",
+                        "A sheep"
+                    ],
+        "answer":  0,
+        "explanation":  "She joins the police.",
+        "source":  "https://en.wikipedia.org/wiki/Zootopia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-009",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Whose unfilmed script does The Illusionist adapt?",
+        "options":  [
+                        "Jacques Tati",
+                        "Charlie Chaplin",
+                        "Jean Cocteau",
+                        "Buster Keaton"
+                    ],
+        "answer":  0,
+        "explanation":  "Sylvain Chomet directed.",
+        "source":  "https://en.wikipedia.org/wiki/The_Illusionist_(2010_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Which studio made Chicken Run?",
+        "options":  [
+                        "Aardman",
+                        "Pixar",
+                        "Disney",
+                        "Ghibli"
+                    ],
+        "answer":  0,
+        "explanation":  "It used clay animation.",
+        "source":  "https://en.wikipedia.org/wiki/Chicken_Run",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed The Incredibles?",
+        "options":  [
+                        "Brad Bird",
+                        "John Lasseter",
+                        "Pete Docter",
+                        "Andrew Stanton"
+                    ],
+        "answer":  0,
+        "explanation":  "It came out in 2004.",
+        "source":  "https://en.wikipedia.org/wiki/The_Incredibles",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What do the monsters collect to power their city at first?",
+        "options":  [
+                        "Screams",
+                        "Snow",
+                        "Coins",
+                        "Feathers"
+                    ],
+        "answer":  0,
+        "explanation":  "They find a better source.",
+        "source":  "https://en.wikipedia.org/wiki/Monsters,_Inc.",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What is the heroine\u0027s name in Disney\u0027s Beauty and the Beast?",
+        "options":  [
+                        "Belle",
+                        "Ariel",
+                        "Aurora",
+                        "Jasmine"
+                    ],
+        "answer":  0,
+        "explanation":  "She loves books.",
+        "source":  "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-014",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who plays the therapist in Good Will Hunting?",
+        "options":  [
+                        "Robin Williams",
+                        "Stellan Skarsgard",
+                        "Al Pacino",
+                        "Jack Nicholson"
+                    ],
+        "answer":  0,
+        "explanation":  "He won an Oscar.",
+        "source":  "https://en.wikipedia.org/wiki/Good_Will_Hunting",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What does the girl want to enter in Little Miss Sunshine?",
+        "options":  [
+                        "A beauty pageant",
+                        "A spelling bee",
+                        "A dog show",
+                        "A marathon"
+                    ],
+        "answer":  0,
+        "explanation":  "The trip is for her.",
+        "source":  "https://en.wikipedia.org/wiki/Little_Miss_Sunshine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who plays the title role in Lady Bird?",
+        "options":  [
+                        "Saoirse Ronan",
+                        "Florence Pugh",
+                        "Emma Stone",
+                        "Elle Fanning"
+                    ],
+        "answer":  0,
+        "explanation":  "Laurie Metcalf plays her mother.",
+        "source":  "https://en.wikipedia.org/wiki/Lady_Bird_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-017",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "What signals the master\u0027s choice of wife in Raise the Red Lantern?",
+        "options":  [
+                        "Lit lanterns",
+                        "A ringing bell",
+                        "A silk scarf",
+                        "A song"
+                    ],
+        "answer":  0,
+        "explanation":  "The wives compete.",
+        "source":  "https://en.wikipedia.org/wiki/Raise_the_Red_Lantern",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-018",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Who directed After Life?",
+        "options":  [
+                        "Hirokazu Kore-eda",
+                        "Akira Kurosawa",
+                        "Takeshi Kitano",
+                        "Yasujiro Ozu"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1998.",
+        "source":  "https://en.wikipedia.org/wiki/After_Life_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What small creature guards Mulan?",
+        "options":  [
+                        "A dragon",
+                        "A cricket only",
+                        "A parrot",
+                        "A monkey"
+                    ],
+        "answer":  0,
+        "explanation":  "Mushu is his name.",
+        "source":  "https://en.wikipedia.org/wiki/Mushu_(Disney)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-020",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "In which city is The Illusionist mainly set?",
+        "options":  [
+                        "Edinburgh",
+                        "Lyon",
+                        "Dublin",
+                        "Prague"
+                    ],
+        "answer":  0,
+        "explanation":  "The magician moves there.",
+        "source":  "https://en.wikipedia.org/wiki/The_Illusionist_(2010_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-021",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which hen leads the escape in Chicken Run?",
+        "options":  [
+                        "Ginger",
+                        "Babs",
+                        "Bunty",
+                        "Mac"
+                    ],
+        "answer":  0,
+        "explanation":  "She is determined.",
+        "source":  "https://en.wikipedia.org/wiki/Chicken_Run",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-022",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "What is the fox\u0027s name in Zootopia?",
+        "options":  [
+                        "Nick Wilde",
+                        "Robin Swift",
+                        "Finn Red",
+                        "Todd Vixen"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a hustler.",
+        "source":  "https://en.wikipedia.org/wiki/Zootopia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-023",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who are the two monster friends in Monsters, Inc.?",
+        "options":  [
+                        "Sulley and Mike",
+                        "Woody and Buzz",
+                        "Marlin and Dory",
+                        "Carl and Russell"
+                    ],
+        "answer":  0,
+        "explanation":  "They care for a toddler.",
+        "source":  "https://en.wikipedia.org/wiki/Monsters,_Inc.",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
+    },
+    {
+        "id":  "e71-024",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Beauty and the Beast was the first animated film nominated for which Oscar?",
+        "options":  [
+                        "Best Picture",
+                        "Best Director",
+                        "Best Actress",
+                        "Best Cinematography"
+                    ],
+        "answer":  0,
+        "explanation":  "It was a landmark.",
+        "source":  "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  71
     }
 ]

@@ -12915,5 +12915,200 @@
         "start":  "Good for older children who love dinosaurs.",
         "together":  "Debate whether the park should have been built.",
         "ask":  "Just because we can, should we?"
+    },
+    {
+        "id":  "ent-pick-858",
+        "theme":  "e6",
+        "title":  "Good Will Hunting",
+        "hook":  "A young cleaner with a gift for mathematics resists everyone who tries to help him.",
+        "medium":  "Film · US · 1997",
+        "body":  [
+                     "Matt Damon and Ben Affleck wrote the script about talent, friendship and fear.",
+                     "Robin Williams plays the therapist who patiently earns Will\u0027s trust.",
+                     "The talk is sharp and the emotional scenes land. It has strong language."
+                 ],
+        "start":  "For adults and older teens.",
+        "together":  "Tell each other about a gift you think the other hides.",
+        "ask":  "What opportunity are you afraid to take?"
+    },
+    {
+        "id":  "ent-pick-859",
+        "theme":  "e4",
+        "title":  "Little Miss Sunshine",
+        "hook":  "A squabbling family drives a failing van across states so a girl can enter a pageant.",
+        "medium":  "Film · US · 2006",
+        "body":  [
+                     "Each passenger is nursing a disappointment.",
+                     "The van must be pushed to start, and everyone has to help.",
+                     "It is very funny and unexpectedly tender, with adult themes."
+                 ],
+        "start":  "A good evening for adults and older teenagers.",
+        "together":  "Recall your family\u0027s worst and best road trip.",
+        "ask":  "What makes a person a winner?"
+    },
+    {
+        "id":  "ent-pick-860",
+        "theme":  "e16",
+        "title":  "Lady Bird",
+        "hook":  "A headstrong girl longs to leave home while arguing fiercely with her mother.",
+        "medium":  "Film · US · 2017",
+        "body":  [
+                     "Greta Gerwig follows a final year of school in Sacramento.",
+                     "Saoirse Ronan and Laurie Metcalf show love and irritation in the same breath.",
+                     "Small moments add up to a generous portrait of growing up."
+                 ],
+        "start":  "Lovely for a parent and older teenager.",
+        "together":  "Each say what you noticed about home only after leaving.",
+        "ask":  "Is paying attention a form of love?"
+    },
+    {
+        "id":  "ent-pick-861",
+        "theme":  "e18",
+        "title":  "Raise the Red Lantern",
+        "hook":  "A young woman becomes the fourth wife in a rigid household ruled by ritual.",
+        "medium":  "Film · China · 1991",
+        "body":  [
+                     "Zhang Yimou uses symmetry and colour to show a world with no way out.",
+                     "The wives compete for the master\u0027s favour, marked by lit lanterns.",
+                     "Gong Li is compelling. It is bleak and beautiful."
+                 ],
+        "start":  "For adults; watch with subtitles.",
+        "together":  "Discuss how rules can turn people against each other.",
+        "ask":  "Which custom serves only those in charge?"
+    },
+    {
+        "id":  "ent-pick-862",
+        "theme":  "e2",
+        "title":  "After Life",
+        "hook":  "The newly dead have one week to choose a single memory to keep forever.",
+        "medium":  "Film · Japan · 1998",
+        "body":  [
+                     "Hirokazu Kore-eda sets the story in a modest way station.",
+                     "Staff help each visitor to select and then film their memory.",
+                     "Quiet and warm, it makes viewers search their own lives."
+                 ],
+        "start":  "Choose a calm evening.",
+        "together":  "Each name the one memory you would take.",
+        "ask":  "Which moment would you keep?"
+    },
+    {
+        "id":  "ent-pick-863",
+        "theme":  "e1",
+        "title":  "Mulan",
+        "hook":  "A daughter disguises herself as a man to take her ailing father\u0027s place in the army.",
+        "medium":  "Animated film · US · 1998",
+        "body":  [
+                     "Disney adapts an old Chinese ballad with songs and comedy.",
+                     "A small dragon offers dubious help.",
+                     "It is a spirited story of courage and family honour, very different from the original poem."
+                 ],
+        "start":  "Watch, then read a translation of the ballad.",
+        "together":  "Compare the film\u0027s Mulan with the poem\u0027s.",
+        "ask":  "What would you do for someone in your family?"
+    },
+    {
+        "id":  "ent-pick-864",
+        "theme":  "e8",
+        "title":  "Frozen",
+        "hook":  "A queen with icy powers flees, and her sister goes after her.",
+        "medium":  "Animated film · US · 2013",
+        "body":  [
+                     "The songs became hugely popular.",
+                     "The central bond is between two sisters who have grown apart.",
+                     "It is bright and funny, with a snowman who dreams of summer."
+                 ],
+        "start":  "A safe family choice.",
+        "together":  "Sing the big song with full drama.",
+        "ask":  "What do you hide from people who love you?"
+    },
+    {
+        "id":  "ent-pick-865",
+        "theme":  "e9",
+        "title":  "Zootopia",
+        "hook":  "A rabbit police officer and a fox hustler investigate missing animals in a city of all species.",
+        "medium":  "Animated film · US · 2016",
+        "body":  [
+                     "Disney builds a detective story with many visual jokes.",
+                     "Prejudice between predator and prey drives the plot.",
+                     "It works as comedy for children and discussion for adults."
+                 ],
+        "start":  "Good for about six and up.",
+        "together":  "Design a district of your own animal city.",
+        "ask":  "What assumption about someone did you get wrong?"
+    },
+    {
+        "id":  "ent-pick-866",
+        "theme":  "e15",
+        "title":  "The Illusionist",
+        "hook":  "An old-fashioned magician and a young woman share lodgings in Edinburgh as tastes change.",
+        "medium":  "Animated film · UK and France · 2010",
+        "body":  [
+                     "Sylvain Chomet works from an unfilmed script by Jacques Tati.",
+                     "Almost without dialogue, it follows a performer the world no longer wants.",
+                     "Beautiful and melancholy, it suits patient viewers."
+                 ],
+        "start":  "Watch for the drawing as much as the story.",
+        "together":  "Learn one simple magic trick each.",
+        "ask":  "What skill in your family is disappearing?"
+    },
+    {
+        "id":  "ent-pick-867",
+        "theme":  "e10",
+        "title":  "Chicken Run",
+        "hook":  "Hens plan a great escape from a farm before they become pies.",
+        "medium":  "Animated film · UK · 2000",
+        "body":  [
+                     "Aardman\u0027s clay birds borrow from prison camp adventures.",
+                     "Ginger organises, and a boastful rooster claims he can teach flying.",
+                     "Inventive, funny and lively for all ages."
+                 ],
+        "start":  "A cheerful family night.",
+        "together":  "Plan an escape from a cardboard coop.",
+        "ask":  "Who is the organiser in your flock?"
+    },
+    {
+        "id":  "ent-pick-868",
+        "theme":  "e14",
+        "title":  "The Incredibles",
+        "hook":  "A family of superheroes tries very hard to seem ordinary.",
+        "medium":  "Animated film · US · 2004",
+        "body":  [
+                     "Brad Bird mixes action with domestic squabbles.",
+                     "Each power suits a family role in a playful way.",
+                     "It asks about talent, work and midlife restlessness."
+                 ],
+        "start":  "Fine for children who enjoy adventure.",
+        "together":  "Give everyone at home a superpower and a weakness.",
+        "ask":  "When did your family work best as a team?"
+    },
+    {
+        "id":  "ent-pick-869",
+        "theme":  "e12",
+        "title":  "Monsters, Inc.",
+        "hook":  "Professional scarers discover that a small child is not dangerous at all.",
+        "medium":  "Animated film · US · 2001",
+        "body":  [
+                     "Pixar\u0027s monsters collect screams to power their city.",
+                     "Sulley and Mike must get a toddler home through a maze of doors.",
+                     "Warm and clever, it can also help with night fears."
+                 ],
+        "start":  "Good for young children.",
+        "together":  "Make a friendly monster to guard the bedroom.",
+        "ask":  "Which fear turned out to be harmless?"
+    },
+    {
+        "id":  "ent-pick-870",
+        "theme":  "e7",
+        "title":  "Beauty and the Beast",
+        "hook":  "A bookish young woman takes her father\u0027s place in an enchanted castle.",
+        "medium":  "Animated film · US · 1991",
+        "body":  [
+                     "Disney gives the old French tale Broadway-style songs.",
+                     "Talking household objects add comedy.",
+                     "It was the first animated film nominated for the Best Picture Oscar."
+                 ],
+        "start":  "Watch, then compare with an older telling.",
+        "together":  "Voice an object from your kitchen.",
+        "ask":  "What did you misjudge at first sight?"
     }
 ]
