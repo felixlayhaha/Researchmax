@@ -50804,5 +50804,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  56
+    },
+    {
+        "id":  "k57-001",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "How many sides or arms does a typical snowflake have?",
+        "options":  [
+                        "Six",
+                        "Four",
+                        "Five",
+                        "Eight"
+                    ],
+        "answer":  0,
+        "explanation":  "It reflects the way water molecules join in ice.",
+        "source":  "https://en.wikipedia.org/wiki/Snowflake",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-002",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which Vermont farmer was one of the first to photograph single snow crystals?",
+        "options":  [
+                        "Wilson Bentley",
+                        "Ukichiro Nakaya",
+                        "Kenneth Libbrecht",
+                        "Ansel Adams"
+                    ],
+        "answer":  0,
+        "explanation":  "He took more than five thousand images.",
+        "source":  "https://en.wikipedia.org/wiki/Wilson_Bentley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-003",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What is unusual about reindeer compared with most deer?",
+        "options":  [
+                        "Females usually grow antlers too",
+                        "They lay eggs",
+                        "They have no fur",
+                        "They cannot swim"
+                    ],
+        "answer":  0,
+        "explanation":  "Many females keep their antlers through winter.",
+        "source":  "https://en.wikipedia.org/wiki/Reindeer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-004",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What food do reindeer rely on heavily in winter?",
+        "options":  [
+                        "Lichens",
+                        "Acorns",
+                        "Fish",
+                        "Cactus"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often called reindeer moss.",
+        "source":  "https://en.wikipedia.org/wiki/Cladonia_rangiferina",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-005",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  1,
+        "question":  "Which of these years was NOT a leap year?",
+        "options":  [
+                        "1900",
+                        "2000",
+                        "2004",
+                        "2024"
+                    ],
+        "answer":  0,
+        "explanation":  "Century years must divide by 400.",
+        "source":  "https://en.wikipedia.org/wiki/Leap_year",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-006",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which pope introduced the calendar reform of 1582?",
+        "options":  [
+                        "Gregory XIII",
+                        "Julius II",
+                        "Leo X",
+                        "Urban VIII"
+                    ],
+        "answer":  0,
+        "explanation":  "Our calendar is named after him.",
+        "source":  "https://en.wikipedia.org/wiki/Gregorian_calendar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  1,
+        "question":  "What happens if you cut a bar magnet in half?",
+        "options":  [
+                        "Each piece has both a north and a south pole",
+                        "You get a separate north and south pole",
+                        "Both pieces stop being magnetic",
+                        "One piece becomes copper"
+                    ],
+        "answer":  0,
+        "explanation":  "Poles come in pairs.",
+        "source":  "https://en.wikipedia.org/wiki/Magnet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Who noticed in 1820 that an electric current moves a compass needle?",
+        "options":  [
+                        "Hans Christian Oersted",
+                        "William Gilbert",
+                        "Isaac Newton",
+                        "Thomas Edison"
+                    ],
+        "answer":  0,
+        "explanation":  "It linked electricity and magnetism.",
+        "source":  "https://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-009",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "On which lake was Tenochtitlan built?",
+        "options":  [
+                        "Lake Texcoco",
+                        "Lake Titicaca",
+                        "Lake Victoria",
+                        "Lake Nicaragua"
+                    ],
+        "answer":  0,
+        "explanation":  "Mexico City stands there today.",
+        "source":  "https://en.wikipedia.org/wiki/Tenochtitlan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-010",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "What were the raised farm plots of the Mexica called?",
+        "options":  [
+                        "Chinampas",
+                        "Terraces of Moray",
+                        "Polders",
+                        "Paddies"
+                    ],
+        "answer":  0,
+        "explanation":  "Some survive at Xochimilco.",
+        "source":  "https://en.wikipedia.org/wiki/Chinampa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-011",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "To which country do the Galapagos Islands belong?",
+        "options":  [
+                        "Ecuador",
+                        "Peru",
+                        "Chile",
+                        "Colombia"
+                    ],
+        "answer":  0,
+        "explanation":  "They lie about a thousand kilometres offshore.",
+        "source":  "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-012",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "On which ship did Charles Darwin visit the Galapagos?",
+        "options":  [
+                        "Beagle",
+                        "Endeavour",
+                        "Victory",
+                        "Challenger"
+                    ],
+        "answer":  0,
+        "explanation":  "He arrived in 1835.",
+        "source":  "https://en.wikipedia.org/wiki/HMS_Beagle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-013",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which composer wrote the famous Wiegenlied published in 1868?",
+        "options":  [
+                        "Johannes Brahms",
+                        "Franz Liszt",
+                        "Richard Wagner",
+                        "Antonio Vivaldi"
+                    ],
+        "answer":  0,
+        "explanation":  "It is often called Brahms\u0027 Lullaby.",
+        "source":  "https://en.wikipedia.org/wiki/Wiegenlied_(Brahms)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-014",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "What is the French word for a cradle song?",
+        "options":  [
+                        "Berceuse",
+                        "Nocturne",
+                        "Chanson",
+                        "Prelude"
+                    ],
+        "answer":  0,
+        "explanation":  "Chopin wrote a piano Berceuse.",
+        "source":  "https://en.wikipedia.org/wiki/Berceuse",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-015",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "In studies of thank-you letters, what did writers tend to underestimate?",
+        "options":  [
+                        "How pleased the recipient would be",
+                        "How long writing would take",
+                        "The cost of postage",
+                        "How awkward recipients would be"
+                    ],
+        "answer":  0,
+        "explanation":  "They expected more awkwardness than there was.",
+        "source":  "https://en.wikipedia.org/wiki/Gratitude",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-016",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "According to Aristotle, which is the fullest kind of friendship?",
+        "options":  [
+                        "Friendship of character",
+                        "Friendship of usefulness",
+                        "Friendship of pleasure",
+                        "Friendship of business"
+                    ],
+        "answer":  0,
+        "explanation":  "Each wishes the other well for their own sake.",
+        "source":  "https://en.wikipedia.org/wiki/Nicomachean_Ethics",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-017",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Who was Aristotle\u0027s teacher?",
+        "options":  [
+                        "Plato",
+                        "Socrates",
+                        "Epicurus",
+                        "Zeno"
+                    ],
+        "answer":  0,
+        "explanation":  "He studied at Plato\u0027s Academy.",
+        "source":  "https://en.wikipedia.org/wiki/Aristotle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-018",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Which painter filled a 1559 canvas with people acting out proverbs?",
+        "options":  [
+                        "Pieter Bruegel the Elder",
+                        "Rembrandt",
+                        "Hieronymus Bosch",
+                        "Jan Vermeer"
+                    ],
+        "answer":  0,
+        "explanation":  "The painting is in Berlin.",
+        "source":  "https://en.wikipedia.org/wiki/Netherlandish_Proverbs",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-019",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  1,
+        "question":  "Which invention made Alfred Nobel famous?",
+        "options":  [
+                        "Dynamite",
+                        "The telephone",
+                        "The light bulb",
+                        "Radio"
+                    ],
+        "answer":  0,
+        "explanation":  "He patented it in 1867.",
+        "source":  "https://en.wikipedia.org/wiki/Alfred_Nobel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-020",
+        "section":  "knowledge",
+        "genre":  "Modern \u0026 Contemporary History",
+        "difficulty":  2,
+        "question":  "In which city is the Nobel Peace Prize presented?",
+        "options":  [
+                        "Oslo",
+                        "Stockholm",
+                        "Geneva",
+                        "Copenhagen"
+                    ],
+        "answer":  0,
+        "explanation":  "The other prizes are presented in Stockholm.",
+        "source":  "https://en.wikipedia.org/wiki/Nobel_Peace_Prize",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-021",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Which part of the tree is cinnamon made from?",
+        "options":  [
+                        "The inner bark",
+                        "The seeds",
+                        "The roots",
+                        "The flowers"
+                    ],
+        "answer":  0,
+        "explanation":  "It curls into quills as it dries.",
+        "source":  "https://en.wikipedia.org/wiki/Cinnamon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-022",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "So-called true cinnamon is also known by the name of which island?",
+        "options":  [
+                        "Ceylon",
+                        "Java",
+                        "Madagascar",
+                        "Zanzibar"
+                    ],
+        "answer":  0,
+        "explanation":  "Ceylon is the old name of Sri Lanka.",
+        "source":  "https://en.wikipedia.org/wiki/Cinnamomum_verum",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-023",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which London merchant is often credited with making umbrellas acceptable for men?",
+        "options":  [
+                        "Jonas Hanway",
+                        "Samuel Fox",
+                        "Samuel Pepys",
+                        "Josiah Wedgwood"
+                    ],
+        "answer":  0,
+        "explanation":  "He was mocked for carrying one.",
+        "source":  "https://en.wikipedia.org/wiki/Jonas_Hanway",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "k57-024",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "The English word umbrella comes from a Latin word meaning what?",
+        "options":  [
+                        "Shade",
+                        "Rain",
+                        "Stick",
+                        "Cloth"
+                    ],
+        "answer":  0,
+        "explanation":  "The early ones gave shelter from the sun.",
+        "source":  "https://en.wikipedia.org/wiki/Umbrella",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the one-legged cook in Treasure Island?",
+        "options":  [
+                        "Long John Silver",
+                        "Captain Flint",
+                        "Billy Bones",
+                        "Ben Gunn"
+                    ],
+        "answer":  0,
+        "explanation":  "He turns out to lead the pirates.",
+        "source":  "https://en.wikipedia.org/wiki/Long_John_Silver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Treasure Island?",
+        "options":  [
+                        "Robert Louis Stevenson",
+                        "Daniel Defoe",
+                        "Jules Verne",
+                        "Jonathan Swift"
+                    ],
+        "answer":  0,
+        "explanation":  "It began with a map drawn for his stepson.",
+        "source":  "https://en.wikipedia.org/wiki/Treasure_Island",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the gloomy donkey in Winnie-the-Pooh called?",
+        "options":  [
+                        "Eeyore",
+                        "Tigger",
+                        "Piglet",
+                        "Kanga"
+                    ],
+        "answer":  0,
+        "explanation":  "His friends include him just as he is.",
+        "source":  "https://en.wikipedia.org/wiki/Eeyore",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who drew the original illustrations for Winnie-the-Pooh?",
+        "options":  [
+                        "E. H. Shepard",
+                        "Beatrix Potter",
+                        "Quentin Blake",
+                        "John Tenniel"
+                    ],
+        "answer":  0,
+        "explanation":  "His pictures are still loved.",
+        "source":  "https://en.wikipedia.org/wiki/E._H._Shepard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "In which English county is The Secret Garden\u0027s great house?",
+        "options":  [
+                        "Yorkshire",
+                        "Cornwall",
+                        "Kent",
+                        "Devon"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands on the moors.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_Garden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Secret Garden?",
+        "options":  [
+                        "Frances Hodgson Burnett",
+                        "Louisa May Alcott",
+                        "E. Nesbit",
+                        "Lucy Maud Montgomery"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in book form in 1911.",
+        "source":  "https://en.wikipedia.org/wiki/The_Secret_Garden",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who narrates The Book Thief?",
+        "options":  [
+                        "Death",
+                        "A dog",
+                        "Liesel\u0027s mother",
+                        "A soldier"
+                    ],
+        "answer":  0,
+        "explanation":  "The narrator is weary and curious.",
+        "source":  "https://en.wikipedia.org/wiki/The_Book_Thief",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Book Thief?",
+        "options":  [
+                        "Markus Zusak",
+                        "John Boyne",
+                        "Anthony Doerr",
+                        "Kazuo Ishiguro"
+                    ],
+        "answer":  0,
+        "explanation":  "He is Australian.",
+        "source":  "https://en.wikipedia.org/wiki/The_Book_Thief",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What kind of beings are Aziraphale and Crowley in Good Omens?",
+        "options":  [
+                        "An angel and a demon",
+                        "Two wizards",
+                        "A vampire and a ghost",
+                        "Two aliens"
+                    ],
+        "answer":  0,
+        "explanation":  "They would rather the world did not end.",
+        "source":  "https://en.wikipedia.org/wiki/Good_Omens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who co-wrote Good Omens with Neil Gaiman?",
+        "options":  [
+                        "Terry Pratchett",
+                        "Douglas Adams",
+                        "Philip Pullman",
+                        "Diana Wynne Jones"
+                    ],
+        "answer":  0,
+        "explanation":  "The novel appeared in 1990.",
+        "source":  "https://en.wikipedia.org/wiki/Good_Omens",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Dorothy in the 1939 film The Wizard of Oz?",
+        "options":  [
+                        "Judy Garland",
+                        "Shirley Temple",
+                        "Julie Andrews",
+                        "Audrey Hepburn"
+                    ],
+        "answer":  0,
+        "explanation":  "She sings Over the Rainbow.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-012",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "What does the Scarecrow want from the Wizard?",
+        "options":  [
+                        "A brain",
+                        "A heart",
+                        "Courage",
+                        "A home"
+                    ],
+        "answer":  0,
+        "explanation":  "The Tin Man wants a heart.",
+        "source":  "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "In which Austrian city is The Sound of Music set?",
+        "options":  [
+                        "Salzburg",
+                        "Vienna",
+                        "Innsbruck",
+                        "Graz"
+                    ],
+        "answer":  0,
+        "explanation":  "Maria leaves a convent there.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-014",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who plays Maria in the 1965 film The Sound of Music?",
+        "options":  [
+                        "Julie Andrews",
+                        "Judy Garland",
+                        "Debbie Reynolds",
+                        "Mary Martin"
+                    ],
+        "answer":  0,
+        "explanation":  "Mary Martin played the role on stage.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-015",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Interstellar?",
+        "options":  [
+                        "Christopher Nolan",
+                        "Ridley Scott",
+                        "Steven Spielberg",
+                        "Denis Villeneuve"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2014.",
+        "source":  "https://en.wikipedia.org/wiki/Interstellar_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-016",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which physicist advised on the science of Interstellar?",
+        "options":  [
+                        "Kip Thorne",
+                        "Stephen Hawking",
+                        "Brian Cox",
+                        "Carl Sagan"
+                    ],
+        "answer":  0,
+        "explanation":  "He later shared a Nobel Prize in Physics.",
+        "source":  "https://en.wikipedia.org/wiki/Kip_Thorne",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-017",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Who directed Ponyo?",
+        "options":  [
+                        "Hayao Miyazaki",
+                        "Isao Takahata",
+                        "Makoto Shinkai",
+                        "Mamoru Hosoda"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Studio Ghibli film.",
+        "source":  "https://en.wikipedia.org/wiki/Ponyo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-018",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What is the dragon befriended by Hiccup called?",
+        "options":  [
+                        "Toothless",
+                        "Smaug",
+                        "Mushu",
+                        "Falkor"
+                    ],
+        "answer":  0,
+        "explanation":  "He is a rare black dragon.",
+        "source":  "https://en.wikipedia.org/wiki/How_to_Train_Your_Dragon_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-019",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who wrote the books that inspired How to Train Your Dragon?",
+        "options":  [
+                        "Cressida Cowell",
+                        "Anne McCaffrey",
+                        "Cornelia Funke",
+                        "Julia Donaldson"
+                    ],
+        "answer":  0,
+        "explanation":  "The films are only loosely based on them.",
+        "source":  "https://en.wikipedia.org/wiki/Cressida_Cowell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-020",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  1,
+        "question":  "How many players does It Takes Two require?",
+        "options":  [
+                        "Two",
+                        "One",
+                        "Three",
+                        "Four"
+                    ],
+        "answer":  0,
+        "explanation":  "It can only be played cooperatively.",
+        "source":  "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-021",
+        "section":  "entertainment",
+        "genre":  "Western Video Games",
+        "difficulty":  2,
+        "question":  "Which studio made It Takes Two?",
+        "options":  [
+                        "Hazelight Studios",
+                        "Mojang",
+                        "Supergiant Games",
+                        "Larian Studios"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based in Sweden.",
+        "source":  "https://en.wikipedia.org/wiki/Hazelight_Studios",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do you mainly do in the game Unpacking?",
+        "options":  [
+                        "Arrange belongings from boxes",
+                        "Race delivery vans",
+                        "Solve murders",
+                        "Grow crops"
+                    ],
+        "answer":  0,
+        "explanation":  "The objects tell a life story.",
+        "source":  "https://en.wikipedia.org/wiki/Unpacking_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-023",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  2,
+        "question":  "Who wrote the story on which Babette\u0027s Feast is based?",
+        "options":  [
+                        "Karen Blixen",
+                        "Hans Christian Andersen",
+                        "Selma Lagerlof",
+                        "Astrid Lindgren"
+                    ],
+        "answer":  0,
+        "explanation":  "She also wrote under the name Isak Dinesen.",
+        "source":  "https://en.wikipedia.org/wiki/Babette%27s_Feast",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
+    },
+    {
+        "id":  "e57-024",
+        "section":  "entertainment",
+        "genre":  "European \u0026 Russian Cinema",
+        "difficulty":  1,
+        "question":  "What does Babette prepare for the villagers?",
+        "options":  [
+                        "A French dinner",
+                        "A wedding dress",
+                        "A puppet show",
+                        "A new chapel"
+                    ],
+        "answer":  0,
+        "explanation":  "She spends her lottery winnings on it.",
+        "source":  "https://en.wikipedia.org/wiki/Babette%27s_Feast",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  57
     }
 ]

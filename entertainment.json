@@ -10185,5 +10185,200 @@
         "start":  "It runs about 1 hour 40 minutes and suits all ages.",
         "together":  "Name a quiet gift you see in each other that does not get enough credit.",
         "ask":  "What is expected of you in your family, and is it fair?"
+    },
+    {
+        "id":  "ent-pick-676",
+        "theme":  "e15",
+        "title":  "Treasure Island",
+        "hook":  "A map, a sea chest and a cook with one leg who is not quite what he seems.",
+        "medium":  "Novel · UK · 1883",
+        "body":  [
+                     "Robert Louis Stevenson\u0027s Treasure Island grew from a map he drew to amuse his stepson on a rainy holiday in Scotland. Young Jim Hawkins finds a chart in a dead sailor\u0027s chest and sets off with a squire and a doctor to recover a pirate\u0027s buried gold. Too late they learn that much of the crew are pirates themselves.",
+                     "The great creation is Long John Silver, the ship\u0027s cook. He is warm, clever, funny and dangerous, and Jim cannot help liking him even after discovering his plans. That mixed feeling gives the adventure its depth: who can be trusted, and what does courage look like when you are young and frightened?",
+                     "Much of the popular image of pirates, including treasure maps marked with a cross and a parrot on the shoulder, was fixed by this book. It moves quickly, in short chapters that often end with a jolt."
+                 ],
+        "start":  "It is around 250 pages and free to read because it is out of copyright. Good audiobook readings are easy to find.",
+        "together":  "Draw a treasure map of your home or neighbourhood and let the other person follow it to a small prize.",
+        "ask":  "Have you ever liked someone you knew you should not trust?"
+    },
+    {
+        "id":  "ent-pick-677",
+        "theme":  "e15",
+        "title":  "Winnie-the-Pooh",
+        "hook":  "A bear of very little brain turns out to know a surprising amount about friendship.",
+        "medium":  "Children\u0027s book · UK · 1926",
+        "body":  [
+                     "A. A. Milne wrote Winnie-the-Pooh for and about his son, Christopher Robin, and the stuffed animals in the nursery. E. H. Shepard drew the pictures that readers still love. Pooh, a honey-loving bear, lives in a forest with timid Piglet, gloomy Eeyore, bossy Rabbit, wordy Owl and, later, Kanga and little Roo.",
+                     "The adventures are tiny: hunting a creature by following one\u0027s own footprints, getting stuck in a doorway after eating too much, remembering a birthday. The fun is in the way the characters talk past one another, and in Milne\u0027s playful spelling and capital letters.",
+                     "Adults often find more in it than they expected. Eeyore\u0027s friends do not try to fix him; they simply include him. The book and its sequel, The House at Pooh Corner, end with a gentle and rather moving farewell to early childhood."
+                 ],
+        "start":  "Each chapter is a complete story of about ten minutes. The original book is better for reading aloud than a shortened version.",
+        "together":  "Read a chapter aloud with different voices, then decide which character each of you is this week.",
+        "ask":  "Who is the Eeyore in your life, and how do you include them?"
+    },
+    {
+        "id":  "ent-pick-678",
+        "theme":  "e15",
+        "title":  "The Secret Garden",
+        "hook":  "A cross, lonely girl finds a locked door in a wall, and behind it something waiting to grow.",
+        "medium":  "Novel · UK and USA · 1911",
+        "body":  [
+                     "Frances Hodgson Burnett\u0027s novel begins with Mary Lennox, a neglected and disagreeable child, orphaned in India and sent to live with an uncle in a great house on the Yorkshire moors. With little to do, she hears of a garden that has been locked for ten years and goes looking for the key.",
+                     "With the help of Dickon, a boy who seems to understand every animal, she starts to bring the garden back. Then she discovers her cousin Colin, shut away indoors and convinced that he is too ill to live. The garden begins to work on all three children.",
+                     "It is a story about recovery through fresh air, useful work and company, told without much sweetness at the start, which makes the change more convincing. Some of its attitudes, particularly towards India, reflect its time and are worth talking about with young readers."
+                 ],
+        "start":  "It is about 300 pages. The early chapters are slow and atmospheric; things quicken once the key is found.",
+        "together":  "Plant something together, even a few herbs in a pot, and check on it each day.",
+        "ask":  "What has made you feel better when you did not expect it to?"
+    },
+    {
+        "id":  "ent-pick-679",
+        "theme":  "e15",
+        "title":  "The Book Thief",
+        "hook":  "Death tells the story of a girl who steals books, and finds that he cannot look away from her.",
+        "medium":  "Novel · Australia · 2005",
+        "body":  [
+                     "Markus Zusak\u0027s novel is set in a small town near Munich during the Second World War. Young Liesel Meminger goes to live with foster parents, Hans and Rosa Hubermann. She cannot yet read, but she has already picked up her first stolen book, a manual for gravediggers.",
+                     "Hans, a gentle painter who plays the accordion, teaches her letters in the middle of the night. Words become precious to her in a country where books are being burned. When the family hides a young Jewish man, Max, in their basement, the risks become very great.",
+                     "The unusual narrator, Death, is weary, curious and often tender. The book interrupts itself with notes and even gives away what is coming, yet it still moves readers deeply. It deals with war and loss, and is suited to teenagers and adults."
+                 ],
+        "start":  "It is long, over 500 pages, but the chapters are very short. There is also a 2013 film.",
+        "together":  "Share a book that mattered to you when you were young, and say when you first read it.",
+        "ask":  "When have words helped you, or hurt you, more than you expected?"
+    },
+    {
+        "id":  "ent-pick-680",
+        "theme":  "e15",
+        "title":  "Good Omens",
+        "hook":  "An angel and a demon have grown rather fond of life on Earth, and would prefer the world not to end.",
+        "medium":  "Novel · UK · 1990",
+        "body":  [
+                     "Good Omens was written together by Terry Pratchett and Neil Gaiman. Aziraphale, an angel who runs a bookshop, and Crowley, a demon who drives a vintage car, have known each other since the Garden of Eden. When the Antichrist is born and the final battle approaches, they decide to interfere.",
+                     "Unfortunately there has been a mix-up at the hospital, and the child has grown up as an ordinary boy in an English village, with a gang of friends and a dog. Meanwhile a young woman follows a book of strangely accurate prophecies written by her ancestor, a witch.",
+                     "It is a comic apocalypse full of footnotes and sharp observations about human nature, with a warm belief that people are not simply good or bad. It was later adapted for television."
+                 ],
+        "start":  "It is around 400 pages. Enjoy the footnotes, which hold some of the best jokes.",
+        "together":  "Each name one small earthly thing you would save if the world were ending.",
+        "ask":  "Do people become who they are because of their nature or their upbringing?"
+    },
+    {
+        "id":  "ent-pick-681",
+        "theme":  "e1",
+        "title":  "The Wizard of Oz",
+        "hook":  "The moment the farmhouse door opens and grey turns into colour is still one of cinema\u0027s great thrills.",
+        "medium":  "Film · USA · 1939",
+        "body":  [
+                     "Based on L. Frank Baum\u0027s 1900 book, The Wizard of Oz stars Judy Garland as Dorothy, a girl from Kansas carried by a tornado to a magical land. To get home she follows the yellow brick road to see the Wizard, gathering a Scarecrow who wants a brain, a Tin Man who wants a heart and a Lion who wants courage.",
+                     "The songs include Over the Rainbow, which won an Academy Award. The sets, costumes and make-up are wonderfully vivid, and the Wicked Witch of the West, played by Margaret Hamilton, has frightened generations of children.",
+                     "The film was not a huge money-maker at first, but television broadcasts made it a shared family memory. Its central idea is simple and lasting: the friends already show the qualities they think they lack."
+                 ],
+        "start":  "It runs about 1 hour 40 minutes. Very young children may want company during the witch\u0027s scenes.",
+        "together":  "Each say which you would ask the Wizard for, and let the others point out where you already have it.",
+        "ask":  "Which quality do others see in you that you do not see yourself?"
+    },
+    {
+        "id":  "ent-pick-682",
+        "theme":  "e1",
+        "title":  "The Sound of Music",
+        "hook":  "A young woman with a guitar arrives in a house where singing has been forbidden by silence.",
+        "medium":  "Film · USA · 1965",
+        "body":  [
+                     "Directed by Robert Wise from the stage musical by Richard Rodgers and Oscar Hammerstein, the film stars Julie Andrews as Maria, who leaves a convent in Salzburg to be governess to the seven children of a strict widowed naval officer, Captain von Trapp, played by Christopher Plummer.",
+                     "Songs such as Do-Re-Mi, My Favourite Things and Edelweiss are known around the world. Maria wins over the children with play and music, and love grows between her and the Captain while Nazi Germany tightens its grip on Austria.",
+                     "It is loosely based on a real family, with many changes; for instance, the real escape was by train rather than a walk over the mountains. It won five Academy Awards, including best picture, and remains a favourite for singing along."
+                 ],
+        "start":  "It is long, nearly three hours. It splits well into two evenings, with the wedding as a natural break.",
+        "together":  "Make your own My Favourite Things list and read each other\u0027s aloud.",
+        "ask":  "When did music change the mood of a whole household for you?"
+    },
+    {
+        "id":  "ent-pick-683",
+        "theme":  "e1",
+        "title":  "Interstellar",
+        "hook":  "A father must leave his daughter to search for a new home, knowing that time will not pass equally for both.",
+        "medium":  "Film · USA and UK · 2014",
+        "body":  [
+                     "Christopher Nolan\u0027s film is set on a near-future Earth where crops are failing and dust storms sweep the land. Cooper, a former pilot played by Matthew McConaughey, joins a mission through a wormhole near Saturn to look for habitable planets, leaving behind his young daughter Murph.",
+                     "The physicist Kip Thorne advised on the film, including the look of the giant black hole. One memorable sequence takes place on a planet where, because of the black hole\u0027s gravity, one hour equals seven years back on Earth.",
+                     "For all the spectacle and Hans Zimmer\u0027s powerful organ score, the heart of the story is a parent and child separated by time. Not all of the science is realistic, especially near the end, but it prompts wonderful conversations."
+                 ],
+        "start":  "It runs nearly three hours. Watch on the biggest screen you can, with good sound.",
+        "together":  "Afterwards, write a short message to open one year from now.",
+        "ask":  "What would you not want to miss, even for something very important?"
+    },
+    {
+        "id":  "ent-pick-684",
+        "theme":  "e11",
+        "title":  "Ponyo",
+        "hook":  "A goldfish with a girl\u0027s face decides that she would like to be human, and the sea rises to object.",
+        "medium":  "Film · Japan · 2008",
+        "body":  [
+                     "Ponyo was written and directed by Hayao Miyazaki of Studio Ghibli. Five-year-old Sosuke, who lives in a house on a cliff by the sea, rescues a little fish stuck in a jar. He names her Ponyo and promises to look after her. Her father, a strange wizard of the ocean, wants her back.",
+                     "Ponyo\u0027s wish to be with Sosuke unleashes magic that upsets the balance of nature. In one glorious sequence she runs along the backs of enormous waves shaped like fish, keeping pace with a car. The animation was drawn by hand, and the sea seems to be alive.",
+                     "It loosely echoes The Little Mermaid, but it is cheerful and child-sized, full of small pleasures such as a warm bowl of noodles during a storm. Behind it lie gentle ideas about care, promises and respect for the ocean."
+                 ],
+        "start":  "It runs about 1 hour 40 minutes and suits all ages.",
+        "together":  "Make a simple bowl of noodles to eat while watching.",
+        "ask":  "What promise did you make as a child that you took very seriously?"
+    },
+    {
+        "id":  "ent-pick-685",
+        "theme":  "e11",
+        "title":  "How to Train Your Dragon",
+        "hook":  "A skinny Viking boy shoots down the most feared dragon of all and then cannot bring himself to harm it.",
+        "medium":  "Film · USA · 2010",
+        "body":  [
+                     "Made by DreamWorks, directed by Chris Sanders and Dean DeBlois and loosely based on books by Cressida Cowell, the film is set on an island where Vikings have fought dragons for generations. Hiccup, the chief\u0027s awkward son, wounds a rare black dragon and secretly befriends him, naming him Toothless.",
+                     "As Hiccup learns how dragons really behave, he discovers that much of what his people believe is wrong. The difficulty is telling his father, who has no patience for a son unlike himself.",
+                     "The flying scenes are exhilarating, and John Powell\u0027s score soars with them. It is a fine story about curiosity overcoming inherited fear, and it was followed by sequels, series and a live-action version."
+                 ],
+        "start":  "It runs about 1 hour 40 minutes. There are some intense battle scenes.",
+        "together":  "Invent a dragon for each other, with a name, a talent and a favourite snack.",
+        "ask":  "What did you change your mind about once you got to know it?"
+    },
+    {
+        "id":  "ent-pick-686",
+        "theme":  "e12",
+        "title":  "It Takes Two",
+        "hook":  "A couple on the edge of separating are turned into dolls and must work together to get back.",
+        "medium":  "Video game · Sweden · 2021",
+        "body":  [
+                     "It Takes Two was made by Hazelight Studios, led by Josef Fares. It can only be played by two people, either side by side or online. You play May and Cody, whose daughter\u0027s wish has trapped them in small handmade bodies, with an over-enthusiastic talking book of love advice leading the way.",
+                     "Each area introduces new tools, and the two players always have different ones, such as a hammer and nails, so neither can succeed alone. The ideas change constantly, from platforming to puzzles to playful mini-games, and you are unlikely to get bored.",
+                     "It won Game of the Year at The Game Awards in 2021. The story is about a troubled marriage and a child\u0027s worry, so parents may want to consider that with young players, but the cooperation it demands is delightful."
+                 ],
+        "start":  "Plan on around a dozen hours. One copy with a friend pass lets a second player join online.",
+        "together":  "Swap characters halfway through a session and see how the other side of the job feels.",
+        "ask":  "What can you only do as a pair?"
+    },
+    {
+        "id":  "ent-pick-687",
+        "theme":  "e14",
+        "title":  "Unpacking",
+        "hook":  "You learn a whole life story just by putting someone\u0027s belongings on shelves.",
+        "medium":  "Video game · Australia · 2021",
+        "body":  [
+                     "Unpacking was made by Witch Beam, a small studio in Brisbane. There are no timers, scores or speeches. In each level you open boxes and arrange the contents of a room, from a childhood bedroom to later homes, deciding where the books, toys, mugs and socks should go.",
+                     "As the years pass, some objects return and others vanish. A soft toy stays through every move. A certificate struggles to find a place on a wall. Without a word, you come to understand study, work, relationships and fresh starts.",
+                     "The soft sounds of objects being set down are a pleasure in themselves; the game recorded thousands of them. It is calm, short and unexpectedly moving, and it works well for people who do not usually play games."
+                 ],
+        "start":  "It takes a few hours, and each level is a comfortable single sitting. It is available on computers, consoles and phones.",
+        "together":  "Play in turns, then each choose one object you own that has moved house with you most often.",
+        "ask":  "What would your boxes say about you?"
+    },
+    {
+        "id":  "ent-pick-688",
+        "theme":  "e2",
+        "title":  "Babette\u0027s Feast",
+        "hook":  "A French refugee spends everything she has on a single dinner for people who have vowed not to enjoy it.",
+        "medium":  "Film · Denmark · 1987",
+        "body":  [
+                     "Directed by Gabriel Axel from a story by Karen Blixen, Babette\u0027s Feast is set in a remote village on the coast of Jutland in the nineteenth century. Two elderly sisters lead their late father\u0027s small and strict religious community. They take in Babette, played by Stephane Audran, who has fled violence in Paris.",
+                     "Years later Babette wins a lottery and asks to cook a true French dinner to mark the father\u0027s hundredth birthday. The villagers, alarmed by the turtle and wine arriving by boat, secretly agree to say nothing about the food. Then the meal works its magic on old quarrels.",
+                     "It is slow, quiet, funny and generous. It won the Academy Award for best foreign language film, and it is often described as a film about art as a gift."
+                 ],
+        "start":  "It runs about 1 hour 40 minutes in Danish and French with subtitles. Eat before or during it.",
+        "together":  "Cook one dish for each other with more care than the occasion requires.",
+        "ask":  "What is the most generous meal anyone has made for you?"
     }
 ]
