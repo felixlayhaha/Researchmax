@@ -10965,5 +10965,200 @@
         "start":  "Use the simplest scoring cards first, then swap them as you grow confident.",
         "together":  "Before counting points, give each landscape a place name.",
         "ask":  "Which wild animal would you most like to see in person?"
+    },
+    {
+        "id":  "ent-pick-728",
+        "theme":  "e7",
+        "title":  "Peter and the Wolf",
+        "hook":  "A boy, a bird, a duck, a cat and a wolf, each with its own instrument.",
+        "medium":  "Orchestral music · Russia · 1936",
+        "body":  [
+                     "Sergei Prokofiev wrote this musical tale to introduce children to the orchestra. A narrator tells the story while the players bring the characters to life.",
+                     "The bird is a flute, the duck an oboe, the cat a clarinet and Grandfather a bassoon. Three horns make the wolf, and the strings carry Peter\u0027s cheerful theme. Hunters\u0027 gunshots come from the drums.",
+                     "It lasts under half an hour and works for listeners of any age, who soon start to predict who is about to appear."
+                 ],
+        "start":  "Play it once with narration, then replay favourite themes and guess the character.",
+        "together":  "Give each person in your home a tune and an instrument.",
+        "ask":  "Which instrument would play you?"
+    },
+    {
+        "id":  "ent-pick-729",
+        "theme":  "e10",
+        "title":  "Local Hero",
+        "hook":  "An American oil man arrives to buy a Scottish village, and the village slowly wins him over.",
+        "medium":  "Film · UK · 1983",
+        "body":  [
+                     "Bill Forsyth\u0027s gentle comedy sends Mac from Texas to the north of Scotland to purchase a stretch of coast for a refinery. The locals turn out to be rather keen to sell.",
+                     "The humour is sly and unhurried. Burt Lancaster plays a company boss more interested in the stars, and the sky, sea and sand do a great deal of work.",
+                     "Mark Knopfler\u0027s music is lovely. It is a film about money and belonging that never raises its voice."
+                 ],
+        "start":  "Give it time; the best jokes are small and easy to miss.",
+        "together":  "Say what price, if any, would make you sell a place you love.",
+        "ask":  "Where have you visited that you did not want to leave?"
+    },
+    {
+        "id":  "ent-pick-730",
+        "theme":  "e19",
+        "title":  "The Straight Story",
+        "hook":  "An elderly man drives a riding lawnmower across two states to see his estranged brother.",
+        "medium":  "Film · US · 1999",
+        "body":  [
+                     "Based on the real journey of Alvin Straight, this film follows him slowly from Iowa to Wisconsin after he learns that his brother has had a stroke.",
+                     "David Lynch, known for strange and dark films, tells this one plainly and tenderly. Richard Farnsworth gives a quiet, moving performance, and each person met along the road brings out another part of Alvin\u0027s past.",
+                     "It is slow by design and suitable for family viewing, with themes of age, regret and forgiveness."
+                 ],
+        "start":  "Watch on an unhurried evening and let the landscape set the pace.",
+        "together":  "Talk about a relative you would like to call, then decide whether to do it.",
+        "ask":  "What would you travel a long way to put right?"
+    },
+    {
+        "id":  "ent-pick-731",
+        "theme":  "e16",
+        "title":  "Only Yesterday",
+        "hook":  "A woman on a country holiday keeps meeting the ten-year-old girl she used to be.",
+        "medium":  "Animated film · Japan · 1991",
+        "body":  [
+                     "Isao Takahata\u0027s Studio Ghibli film follows Taeko, a twenty-seven-year-old office worker who travels to Yamagata to help with the safflower harvest.",
+                     "Memories of school, family and first crushes come back in soft, pale scenes that contrast with the detailed present. Her choices now begin to look different in that light.",
+                     "It is realistic and reflective, with no magic. Adults often get the most from it."
+                 ],
+        "start":  "Stay for the closing credits, which carry an important part of the ending.",
+        "together":  "Each tell one memory from age ten that still pops up.",
+        "ask":  "What would your ten-year-old self think of you now?"
+    },
+    {
+        "id":  "ent-pick-732",
+        "theme":  "e3",
+        "title":  "Hilda",
+        "hook":  "A fearless girl with blue hair moves to the city and finds trolls, elves and spirits next door.",
+        "medium":  "Animated series · UK and Canada · 2018",
+        "body":  [
+                     "Adapted from Luke Pearson\u0027s comics, this series follows Hilda as she swaps a cabin in the wilderness for the walled town of Trolberg, keeping her deer fox Twig close.",
+                     "Problems are usually solved by curiosity and kindness rather than fighting. The colours are warm, the folklore is inventive and the relationship between Hilda and her mum is nicely drawn.",
+                     "Episodes are short enough for a school night, and adults may well keep watching after children have gone to bed."
+                 ],
+        "start":  "Begin with the first episode, since the story builds.",
+        "together":  "Invent a creature that might live in your own street.",
+        "ask":  "When did being curious get you into or out of trouble?"
+    },
+    {
+        "id":  "ent-pick-733",
+        "theme":  "e13",
+        "title":  "Over the Garden Wall",
+        "hook":  "Two brothers wander a strange autumn forest, trying to find their way home.",
+        "medium":  "Animated miniseries · US · 2014",
+        "body":  [
+                     "Patrick McHale\u0027s ten short episodes follow anxious Wirt and cheerful Greg, joined by a sharp-tongued bluebird named Beatrice.",
+                     "The look borrows from old postcards and picture books, and the songs are memorable. It mixes silliness with real eeriness, and later episodes throw new light on earlier ones.",
+                     "The whole series is about as long as a feature film. Some moments may frighten very young viewers."
+                 ],
+        "start":  "Watch it in one or two sittings on a dark evening with something warm to drink.",
+        "together":  "Afterwards, each choose a favourite episode and defend it.",
+        "ask":  "Who would you want beside you if you were lost?"
+    },
+    {
+        "id":  "ent-pick-734",
+        "theme":  "e17",
+        "title":  "The Wild Robot",
+        "hook":  "A robot washes ashore on an island and must learn from the animals how to survive.",
+        "medium":  "Novel · US · 2016",
+        "body":  [
+                     "Peter Brown\u0027s story follows Roz, who wakes among rocks and creatures that see her as a monster. She watches, imitates and slowly learns their ways.",
+                     "Everything changes when she finds herself caring for an orphaned gosling. The short chapters and Brown\u0027s drawings make it an easy read aloud.",
+                     "It raises gentle questions about parenting, belonging and whether kindness can be learned. There is a film adaptation to compare afterwards."
+                 ],
+        "start":  "Read a few chapters each night; expect some sad moments from nature.",
+        "together":  "Teach each other one useful skill the other lacks.",
+        "ask":  "What did you learn only by watching someone else?"
+    },
+    {
+        "id":  "ent-pick-735",
+        "theme":  "e8",
+        "title":  "The Borrowers",
+        "hook":  "Tiny people live under the floorboards, and the worst thing that can happen is to be seen.",
+        "medium":  "Novel · UK · 1952",
+        "body":  [
+                     "Mary Norton\u0027s Arrietty lives with her parents beneath an old house, furnished with things borrowed from the humans upstairs: postage stamps as paintings and cotton reels as seats.",
+                     "Longing to see the outdoors, she makes friends with a boy, which puts her whole family at risk.",
+                     "Children love the inventive details, and adults may notice themes of caution, independence and how small a safe world can become."
+                 ],
+        "start":  "Look around the room as you read and imagine what a Borrower could use.",
+        "together":  "Design a Borrower\u0027s bedroom from things in one drawer.",
+        "ask":  "Which lost object do you suspect someone borrowed?"
+    },
+    {
+        "id":  "ent-pick-736",
+        "theme":  "e15",
+        "title":  "Kon-Tiki",
+        "hook":  "Six men set out across the Pacific on a balsa raft to test a bold idea.",
+        "medium":  "Travel book · Norway · 1948",
+        "body":  [
+                     "Thor Heyerdahl describes building a raft from logs and drifting from Peru to Polynesia in 1947, a voyage of about a hundred days.",
+                     "There are sharks, storms, flying fish for breakfast and a great deal of good cheer. It is a lively adventure told by someone clearly enjoying himself.",
+                     "His theory that Polynesia was settled from South America is not accepted; evidence points mainly to origins in Asia. The voyage showed that a raft could make the trip, not that it had happened that way."
+                 ],
+        "start":  "Read it as an adventure story and keep a map nearby.",
+        "together":  "List what you would take on a raft, with a limit of five things.",
+        "ask":  "Which idea would you go to great lengths to test?"
+    },
+    {
+        "id":  "ent-pick-737",
+        "theme":  "e20",
+        "title":  "Just One",
+        "hook":  "Everyone writes a one-word clue, but identical clues cancel each other out.",
+        "medium":  "Party game · France · 2018",
+        "body":  [
+                     "One player must guess a mystery word. The others each secretly write a single clue, then compare. Any matching clues are wiped before the guesser sees them.",
+                     "That rule forces you to think past the obvious, though going too far afield leaves your friend baffled. The whole group wins or loses together.",
+                     "It takes a minute to explain and suits mixed ages and larger gatherings. It won Germany\u0027s Spiel des Jahres in 2019."
+                 ],
+        "start":  "You can play a homemade version with paper and words chosen from a book.",
+        "together":  "Keep a list of the cleverest clues of the evening.",
+        "ask":  "Who at home thinks most like you?"
+    },
+    {
+        "id":  "ent-pick-738",
+        "theme":  "e11",
+        "title":  "Forbidden Island",
+        "hook":  "An island is sinking, and your team must collect four treasures and fly away in time.",
+        "medium":  "Board game · US · 2010",
+        "body":  [
+                     "Matt Leacock\u0027s cooperative game puts everyone on the same side. Tiles flood and then vanish as the water level rises.",
+                     "Each player has a special role, such as pilot or engineer, and success depends on planning turns together. Games are tense and short.",
+                     "It is a friendly first cooperative game for families, with difficulty that can be raised as you improve."
+                 ],
+        "start":  "Begin on the easiest setting and talk through every move openly.",
+        "together":  "After a defeat, agree on one change and play again.",
+        "ask":  "How do you behave when a shared plan starts to go wrong?"
+    },
+    {
+        "id":  "ent-pick-739",
+        "theme":  "e14",
+        "title":  "Dorfromantik",
+        "hook":  "Place hexagonal tiles one by one and watch a peaceful countryside grow.",
+        "medium":  "Video game · Germany · 2022",
+        "body":  [
+                     "This puzzle game from Toukana Interactive deals you a stack of tiles showing fields, forests, villages, rails and rivers.",
+                     "Matching edges and completing small tasks earns more tiles, so a session lasts as long as you place wisely. There are no timers or enemies.",
+                     "It is soothing to play alone or to share, one person turning the tile while the other points. A board game version also exists."
+                 ],
+        "start":  "Do not chase a high score at first; learn how the tasks work.",
+        "together":  "Take turns placing tiles and name each new village.",
+        "ask":  "What does your ideal countryside look like?"
+    },
+    {
+        "id":  "ent-pick-740",
+        "theme":  "e6",
+        "title":  "Jiro Dreams of Sushi",
+        "hook":  "An elderly chef in a tiny Tokyo restaurant is still trying to make his sushi better.",
+        "medium":  "Documentary film · US · 2011",
+        "body":  [
+                     "David Gelb\u0027s film portrays Jiro Ono, then in his mid eighties, whose counter seated only about ten people yet drew admirers from around the world.",
+                     "We see the fish market, the long training of apprentices and the two sons who grew up in their father\u0027s shadow. The food is filmed beautifully.",
+                     "It celebrates devotion to craft while also letting you wonder what such devotion costs a family."
+                 ],
+        "start":  "Eat before watching, or plan a simple rice dish for afterwards.",
+        "together":  "Each name one everyday task you would like to do really well.",
+        "ask":  "Is perfection worth chasing?"
     }
 ]
