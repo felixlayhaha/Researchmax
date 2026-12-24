@@ -64484,5 +64484,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  71
+    },
+    {
+        "id":  "k72-001",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the highest peak in the Andes?",
+        "options":  [
+                        "Aconcagua",
+                        "Chimborazo",
+                        "Cotopaxi",
+                        "Huascaran"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Argentina.",
+        "source":  "https://en.wikipedia.org/wiki/Aconcagua",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-002",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Istanbul straddles which strait?",
+        "options":  [
+                        "Bosphorus",
+                        "Gibraltar",
+                        "Hormuz",
+                        "Malacca"
+                    ],
+        "answer":  0,
+        "explanation":  "It divides Europe and Asia.",
+        "source":  "https://en.wikipedia.org/wiki/Bosporus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-003",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which banana variety dominates international trade today?",
+        "options":  [
+                        "Cavendish",
+                        "Gros Michel",
+                        "Lady Finger",
+                        "Plantain"
+                    ],
+        "answer":  0,
+        "explanation":  "A new fungus strain threatens it.",
+        "source":  "https://en.wikipedia.org/wiki/Cavendish_banana",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-004",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "What does a camel\u0027s hump mainly store?",
+        "options":  [
+                        "Fat",
+                        "Water",
+                        "Air",
+                        "Milk"
+                    ],
+        "answer":  0,
+        "explanation":  "It is an energy reserve.",
+        "source":  "https://en.wikipedia.org/wiki/Camel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-005",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What geological feature is thought to have built the Hawaiian chain?",
+        "options":  [
+                        "A hot spot",
+                        "A meteor strike",
+                        "A plate collision",
+                        "A glacier"
+                    ],
+        "answer":  0,
+        "explanation":  "The plate moves over it.",
+        "source":  "https://en.wikipedia.org/wiki/Hawaii_hotspot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-006",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "How many permanent members has the UN Security Council?",
+        "options":  [
+                        "Five",
+                        "Three",
+                        "Seven",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "Each has a veto.",
+        "source":  "https://en.wikipedia.org/wiki/Permanent_members_of_the_United_Nations_Security_Council",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-007",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is a tax called when higher earners pay a larger share of income?",
+        "options":  [
+                        "Progressive",
+                        "Regressive",
+                        "Flat",
+                        "Excise"
+                    ],
+        "answer":  0,
+        "explanation":  "Rates rise with income.",
+        "source":  "https://en.wikipedia.org/wiki/Progressive_tax",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-008",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Who co-wrote Metaphors We Live By with Mark Johnson?",
+        "options":  [
+                        "George Lakoff",
+                        "Noam Chomsky",
+                        "Steven Pinker",
+                        "Roman Jakobson"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1980.",
+        "source":  "https://en.wikipedia.org/wiki/Metaphors_We_Live_By",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-009",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What is the blank space between comic panels called?",
+        "options":  [
+                        "The gutter",
+                        "The margin line",
+                        "The bleed",
+                        "The frame gap"
+                    ],
+        "answer":  0,
+        "explanation":  "Readers fill it in.",
+        "source":  "https://en.wikipedia.org/wiki/Gutter_(comics)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-010",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who first swam the English Channel without aids in 1875?",
+        "options":  [
+                        "Matthew Webb",
+                        "Duke Kahanamoku",
+                        "Johnny Weissmuller",
+                        "Mark Spitz"
+                    ],
+        "answer":  0,
+        "explanation":  "It took over twenty-one hours.",
+        "source":  "https://en.wikipedia.org/wiki/Matthew_Webb",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-011",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Who sculpted The Thinker?",
+        "options":  [
+                        "Auguste Rodin",
+                        "Edgar Degas",
+                        "Henry Moore",
+                        "Antonio Canova"
+                    ],
+        "answer":  0,
+        "explanation":  "It grew from The Gates of Hell.",
+        "source":  "https://en.wikipedia.org/wiki/The_Thinker",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-012",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "How many sides does a Mobius strip have?",
+        "options":  [
+                        "One",
+                        "Two",
+                        "Three",
+                        "None"
+                    ],
+        "answer":  0,
+        "explanation":  "It also has one edge.",
+        "source":  "https://en.wikipedia.org/wiki/M%C3%B6bius_strip",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-013",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which company introduced a simple loaded film camera in 1888?",
+        "options":  [
+                        "Kodak",
+                        "Canon",
+                        "Leica",
+                        "Polaroid"
+                    ],
+        "answer":  0,
+        "explanation":  "You press the button.",
+        "source":  "https://en.wikipedia.org/wiki/Kodak",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-014",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In which year did the Ottomans capture Constantinople?",
+        "options":  [
+                        "1453",
+                        "1204",
+                        "1492",
+                        "1571"
+                    ],
+        "answer":  0,
+        "explanation":  "Mehmed II led them.",
+        "source":  "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-015",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Who was the last reigning queen of Hawaii?",
+        "options":  [
+                        "Liliuokalani",
+                        "Kapiolani",
+                        "Kaahumanu",
+                        "Emma"
+                    ],
+        "answer":  0,
+        "explanation":  "She was overthrown in 1893.",
+        "source":  "https://en.wikipedia.org/wiki/Lili%CA%BBuokalani",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-016",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In which city is the International Court of Justice?",
+        "options":  [
+                        "The Hague",
+                        "Geneva",
+                        "New York",
+                        "Vienna"
+                    ],
+        "answer":  0,
+        "explanation":  "It settles state disputes.",
+        "source":  "https://en.wikipedia.org/wiki/International_Court_of_Justice",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which gas helps bananas to ripen?",
+        "options":  [
+                        "Ethylene",
+                        "Helium",
+                        "Methane",
+                        "Nitrogen"
+                    ],
+        "answer":  0,
+        "explanation":  "Fruit produce it naturally.",
+        "source":  "https://en.wikipedia.org/wiki/Ethylene_as_a_plant_hormone",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-018",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "How many humps has a Bactrian camel?",
+        "options":  [
+                        "Two",
+                        "One",
+                        "Three",
+                        "None"
+                    ],
+        "answer":  0,
+        "explanation":  "The dromedary has one.",
+        "source":  "https://en.wikipedia.org/wiki/Bactrian_camel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-019",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Who solved the Poincare conjecture?",
+        "options":  [
+                        "Grigori Perelman",
+                        "Andrew Wiles",
+                        "Terence Tao",
+                        "John Nash"
+                    ],
+        "answer":  0,
+        "explanation":  "He declined the prize.",
+        "source":  "https://en.wikipedia.org/wiki/Grigori_Perelman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What is the name for a darkened box or room that projects an image through a small hole?",
+        "options":  [
+                        "Camera obscura",
+                        "Magic lantern",
+                        "Kaleidoscope",
+                        "Periscope"
+                    ],
+        "answer":  0,
+        "explanation":  "The image is inverted.",
+        "source":  "https://en.wikipedia.org/wiki/Camera_obscura",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-021",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which sculptor and partner of Rodin has been rediscovered as a major artist?",
+        "options":  [
+                        "Camille Claudel",
+                        "Berthe Morisot",
+                        "Mary Cassatt",
+                        "Louise Bourgeois"
+                    ],
+        "answer":  0,
+        "explanation":  "She worked in his studio.",
+        "source":  "https://en.wikipedia.org/wiki/Camille_Claudel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-022",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "Which comic by Art Spiegelman tells of the Holocaust?",
+        "options":  [
+                        "Maus",
+                        "Persepolis",
+                        "Watchmen",
+                        "Blankets"
+                    ],
+        "answer":  0,
+        "explanation":  "It won a special Pulitzer.",
+        "source":  "https://en.wikipedia.org/wiki/Maus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-023",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What upward force helps swimmers float?",
+        "options":  [
+                        "Buoyancy",
+                        "Friction",
+                        "Magnetism",
+                        "Torque"
+                    ],
+        "answer":  0,
+        "explanation":  "It equals the weight of displaced water.",
+        "source":  "https://en.wikipedia.org/wiki/Buoyancy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "k72-024",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  3,
+        "question":  "Which summit is farthest from the centre of the Earth?",
+        "options":  [
+                        "Chimborazo",
+                        "Everest",
+                        "Kilimanjaro",
+                        "Denali"
+                    ],
+        "answer":  0,
+        "explanation":  "The planet bulges at the equator.",
+        "source":  "https://en.wikipedia.org/wiki/Chimborazo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-001",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Which invasion dominates the background of War and Peace?",
+        "options":  [
+                        "Napoleon\u0027s",
+                        "Hitler\u0027s",
+                        "Genghis Khan\u0027s",
+                        "Caesar\u0027s"
+                    ],
+        "answer":  0,
+        "explanation":  "It reaches Moscow.",
+        "source":  "https://en.wikipedia.org/wiki/War_and_Peace",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-002",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Palace Walk?",
+        "options":  [
+                        "Naguib Mahfouz",
+                        "Tayeb Salih",
+                        "Alaa Al Aswany",
+                        "Taha Hussein"
+                    ],
+        "answer":  0,
+        "explanation":  "It begins the Cairo Trilogy.",
+        "source":  "https://en.wikipedia.org/wiki/Palace_Walk",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote A Suitable Boy?",
+        "options":  [
+                        "Vikram Seth",
+                        "Salman Rushdie",
+                        "Rohinton Mistry",
+                        "Amitav Ghosh"
+                    ],
+        "answer":  0,
+        "explanation":  "It is very long.",
+        "source":  "https://en.wikipedia.org/wiki/A_Suitable_Boy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-004",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote The Sound of the Mountain?",
+        "options":  [
+                        "Yasunari Kawabata",
+                        "Yukio Mishima",
+                        "Junichiro Tanizaki",
+                        "Natsume Soseki"
+                    ],
+        "answer":  0,
+        "explanation":  "He won the Nobel Prize.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sound_of_the_Mountain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Jekyll and Hyde?",
+        "options":  [
+                        "Robert Louis Stevenson",
+                        "Arthur Conan Doyle",
+                        "Wilkie Collins",
+                        "Bram Stoker"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1886.",
+        "source":  "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What object gives the right to speak in Lord of the Flies?",
+        "options":  [
+                        "A conch shell",
+                        "A stick",
+                        "A crown",
+                        "A whistle"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands for order.",
+        "source":  "https://en.wikipedia.org/wiki/Lord_of_the_Flies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which city\u0027s bombing is central to Slaughterhouse-Five?",
+        "options":  [
+                        "Dresden",
+                        "Coventry",
+                        "Tokyo",
+                        "Rotterdam"
+                    ],
+        "answer":  0,
+        "explanation":  "Vonnegut survived it.",
+        "source":  "https://en.wikipedia.org/wiki/Slaughterhouse-Five",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-008",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "How do players of The Crew win missions?",
+        "options":  [
+                        "By taking the right tricks together",
+                        "By building roads",
+                        "By bluffing each other",
+                        "By rolling doubles"
+                    ],
+        "answer":  0,
+        "explanation":  "It is cooperative.",
+        "source":  "https://en.wikipedia.org/wiki/The_Crew_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-009",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What do players guess in Wavelength?",
+        "options":  [
+                        "A position on a scale",
+                        "A hidden word grid",
+                        "A drawing",
+                        "A song title"
+                    ],
+        "answer":  0,
+        "explanation":  "One clue is given.",
+        "source":  "https://en.wikipedia.org/wiki/Wavelength_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-010",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What do you explore in Gone Home?",
+        "options":  [
+                        "An empty family house",
+                        "A space station",
+                        "A jungle",
+                        "A castle dungeon"
+                    ],
+        "answer":  0,
+        "explanation":  "Notes tell the story.",
+        "source":  "https://en.wikipedia.org/wiki/Gone_Home",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-011",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What is Yarny made of in Unravel?",
+        "options":  [
+                        "Red yarn",
+                        "Clay",
+                        "Paper",
+                        "Metal"
+                    ],
+        "answer":  0,
+        "explanation":  "Its thread solves puzzles.",
+        "source":  "https://en.wikipedia.org/wiki/Unravel_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-012",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What is the setting of Abbott Elementary?",
+        "options":  [
+                        "A school",
+                        "A hospital",
+                        "A police station",
+                        "A restaurant"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a mockumentary.",
+        "source":  "https://en.wikipedia.org/wiki/Abbott_Elementary",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-013",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "Who plays the vicar in The Vicar of Dibley?",
+        "options":  [
+                        "Dawn French",
+                        "Jennifer Saunders",
+                        "Victoria Wood",
+                        "Julie Walters"
+                    ],
+        "answer":  0,
+        "explanation":  "It began in 1994.",
+        "source":  "https://en.wikipedia.org/wiki/The_Vicar_of_Dibley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-014",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What is the name of the young woman central to War and Peace?",
+        "options":  [
+                        "Natasha",
+                        "Anna",
+                        "Lara",
+                        "Sonya Marmeladova"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a Rostov.",
+        "source":  "https://en.wikipedia.org/wiki/War_and_Peace",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-015",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In which city is Palace Walk set?",
+        "options":  [
+                        "Cairo",
+                        "Damascus",
+                        "Baghdad",
+                        "Beirut"
+                    ],
+        "answer":  0,
+        "explanation":  "A merchant family.",
+        "source":  "https://en.wikipedia.org/wiki/Palace_Walk",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the heroine\u0027s name in A Suitable Boy?",
+        "options":  [
+                        "Lata",
+                        "Meera",
+                        "Anjali",
+                        "Priya"
+                    ],
+        "answer":  0,
+        "explanation":  "She has three suitors.",
+        "source":  "https://en.wikipedia.org/wiki/A_Suitable_Boy",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the profession of Utterson, who investigates Hyde?",
+        "options":  [
+                        "Lawyer",
+                        "Doctor",
+                        "Policeman",
+                        "Clergyman"
+                    ],
+        "answer":  0,
+        "explanation":  "He is cautious.",
+        "source":  "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Lord of the Flies?",
+        "options":  [
+                        "William Golding",
+                        "George Orwell",
+                        "Graham Greene",
+                        "Anthony Burgess"
+                    ],
+        "answer":  0,
+        "explanation":  "He won a Nobel Prize.",
+        "source":  "https://en.wikipedia.org/wiki/William_Golding",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What happens to Billy Pilgrim in time?",
+        "options":  [
+                        "He comes unstuck",
+                        "He freezes it",
+                        "He forgets it",
+                        "He sells it"
+                    ],
+        "answer":  0,
+        "explanation":  "He jumps between moments.",
+        "source":  "https://en.wikipedia.org/wiki/Slaughterhouse-Five",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-020",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  3,
+        "question":  "What is the name of the ageing man in The Sound of the Mountain?",
+        "options":  [
+                        "Shingo",
+                        "Sensei",
+                        "Kafka",
+                        "Toru"
+                    ],
+        "answer":  0,
+        "explanation":  "His memory is fading.",
+        "source":  "https://en.wikipedia.org/wiki/The_Sound_of_the_Mountain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-021",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  3,
+        "question":  "Who created Abbott Elementary?",
+        "options":  [
+                        "Quinta Brunson",
+                        "Mindy Kaling",
+                        "Issa Rae",
+                        "Tina Fey"
+                    ],
+        "answer":  0,
+        "explanation":  "She also stars.",
+        "source":  "https://en.wikipedia.org/wiki/Quinta_Brunson",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "In which country was the card game The Crew published first?",
+        "options":  [
+                        "Germany",
+                        "Japan",
+                        "Italy",
+                        "Brazil"
+                    ],
+        "answer":  0,
+        "explanation":  "Kosmos released it.",
+        "source":  "https://en.wikipedia.org/wiki/The_Crew_(card_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Where are the boys stranded in Lord of the Flies?",
+        "options":  [
+                        "An island",
+                        "A desert",
+                        "A mountain",
+                        "A ship"
+                    ],
+        "answer":  0,
+        "explanation":  "No adults are there.",
+        "source":  "https://en.wikipedia.org/wiki/Lord_of_the_Flies",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
+    },
+    {
+        "id":  "e72-024",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  2,
+        "question":  "What is Dibley?",
+        "options":  [
+                        "A village",
+                        "A city",
+                        "A school",
+                        "A ship"
+                    ],
+        "answer":  0,
+        "explanation":  "It has a lively parish council.",
+        "source":  "https://en.wikipedia.org/wiki/The_Vicar_of_Dibley",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  72
     }
 ]

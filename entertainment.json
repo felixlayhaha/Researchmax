@@ -13110,5 +13110,200 @@
         "start":  "Watch, then compare with an older telling.",
         "together":  "Voice an object from your kitchen.",
         "ask":  "What did you misjudge at first sight?"
+    },
+    {
+        "id":  "ent-pick-871",
+        "theme":  "e3",
+        "title":  "War and Peace",
+        "hook":  "Balls, battles and family life as Napoleon advances on Russia.",
+        "medium":  "Novel · Russia · 1869",
+        "body":  [
+                     "Leo Tolstoy follows several families across years of upheaval.",
+                     "Pierre, Andrei and Natasha change as history sweeps over them.",
+                     "It is very long but surprisingly readable, with short chapters and vivid scenes."
+                 ],
+        "start":  "Read a chapter a day; there are more than three hundred.",
+        "together":  "Read the same chapter and swap notes each evening.",
+        "ask":  "Do people make history or ride it?"
+    },
+    {
+        "id":  "ent-pick-872",
+        "theme":  "e6",
+        "title":  "Palace Walk",
+        "hook":  "A Cairo merchant rules his household strictly while living freely outside it.",
+        "medium":  "Novel · Egypt · 1956",
+        "body":  [
+                     "Naguib Mahfouz opens his Cairo Trilogy during the First World War era.",
+                     "A mother and children live around a father they fear and love.",
+                     "Rich in daily detail, it shows a family and a nation on the edge of change."
+                 ],
+        "start":  "Continue to the second volume if you care for the family.",
+        "together":  "Compare rules across three generations of your own.",
+        "ask":  "What double standards did you grow up with?"
+    },
+    {
+        "id":  "ent-pick-873",
+        "theme":  "e8",
+        "title":  "A Suitable Boy",
+        "hook":  "A mother searches for a husband for her daughter in newly independent India.",
+        "medium":  "Novel · India · 1993",
+        "body":  [
+                     "Vikram Seth weaves four families through love, politics and religion.",
+                     "Lata must choose among three very different suitors.",
+                     "Enormous and gentle, it is full of humour and social observation."
+                 ],
+        "start":  "Use the family trees at the front.",
+        "together":  "Argue for your preferred suitor.",
+        "ask":  "Should family have a say in whom we marry?"
+    },
+    {
+        "id":  "ent-pick-874",
+        "theme":  "e2",
+        "title":  "The Sound of the Mountain",
+        "hook":  "An ageing man notices his memory fading and his family\u0027s troubles growing.",
+        "medium":  "Novel · Japan · 1954",
+        "body":  [
+                     "Yasunari Kawabata writes with great restraint about postwar family life.",
+                     "Shingo grows close to his daughter-in-law while his son behaves badly.",
+                     "Small images from nature carry strong feeling."
+                 ],
+        "start":  "Read slowly, a few short sections at a time.",
+        "together":  "Talk about what growing older notices first.",
+        "ask":  "What do you hear when the house is quiet?"
+    },
+    {
+        "id":  "ent-pick-875",
+        "theme":  "e4",
+        "title":  "Strange Case of Dr Jekyll and Mr Hyde",
+        "hook":  "A respected doctor and a violent stranger share a secret.",
+        "medium":  "Novella · UK · 1886",
+        "body":  [
+                     "Robert Louis Stevenson builds a mystery told largely by a cautious lawyer.",
+                     "The answer is famous, but the atmosphere still works.",
+                     "It is short and dark, asking what we hide behind good manners."
+                 ],
+        "start":  "Try reading it over two evenings.",
+        "together":  "Imagine not knowing the twist, and spot the clues.",
+        "ask":  "Which side of yourself do you keep private?"
+    },
+    {
+        "id":  "ent-pick-876",
+        "theme":  "e16",
+        "title":  "Lord of the Flies",
+        "hook":  "Schoolboys stranded on an island try to govern themselves, and fail.",
+        "medium":  "Novel · UK · 1954",
+        "body":  [
+                     "William Golding shows rules, rivalry and fear reshaping a group.",
+                     "A conch shell stands for order as it slips away.",
+                     "It is violent and pessimistic; real accounts of stranded children have sometimes been more hopeful."
+                 ],
+        "start":  "For teens and adults.",
+        "together":  "Draw up your own island rules.",
+        "ask":  "What keeps a group decent?"
+    },
+    {
+        "id":  "ent-pick-877",
+        "theme":  "e9",
+        "title":  "Slaughterhouse-Five",
+        "hook":  "A soldier comes unstuck in time and keeps returning to the bombing of Dresden.",
+        "medium":  "Novel · US · 1969",
+        "body":  [
+                     "Kurt Vonnegut survived the bombing and took years to write about it.",
+                     "Billy Pilgrim jumps between war, suburbia and another planet.",
+                     "It is strange, darkly funny and deeply against glorifying war."
+                 ],
+        "start":  "Do not worry about the order; that is the design.",
+        "together":  "Ask an older relative what war meant for their family.",
+        "ask":  "How do people speak about what is unbearable?"
+    },
+    {
+        "id":  "ent-pick-878",
+        "theme":  "e11",
+        "title":  "The Crew",
+        "hook":  "Players complete space missions by winning the right tricks, with very little talking.",
+        "medium":  "Card game · Germany · 2019",
+        "body":  [
+                     "Thomas Sing turns a traditional trick-taking game into a cooperative one.",
+                     "Each mission adds a new twist, and only limited hints are allowed.",
+                     "It is small, quick and surprisingly tense."
+                 ],
+        "start":  "Begin with the earliest missions.",
+        "together":  "Keep a log of attempts and celebrate each success.",
+        "ask":  "How well can you read one another without words?"
+    },
+    {
+        "id":  "ent-pick-879",
+        "theme":  "e15",
+        "title":  "Wavelength",
+        "hook":  "Give one clue so that your team can guess where an idea falls on a scale.",
+        "medium":  "Party game · US · 2019",
+        "body":  [
+                     "The scale might run from cold to hot, or useless to useful.",
+                     "The fun lies in arguing about where something belongs.",
+                     "It reveals how differently people judge ordinary things."
+                 ],
+        "start":  "Skip the scoring for a first relaxed round.",
+        "together":  "Invent your own pairs of opposites.",
+        "ask":  "Where did you most disagree, and why?"
+    },
+    {
+        "id":  "ent-pick-880",
+        "theme":  "e18",
+        "title":  "Gone Home",
+        "hook":  "A young woman returns to an empty family house and pieces together what happened.",
+        "medium":  "Video game · US · 2013",
+        "body":  [
+                     "There is no combat; you read notes, open drawers and listen.",
+                     "A quiet story about a younger sister emerges.",
+                     "Short and atmospheric, it rewards curiosity."
+                 ],
+        "start":  "Play with the lights low; it is moody but not a horror game.",
+        "together":  "Take turns choosing which room to search.",
+        "ask":  "What would your drawers say about you?"
+    },
+    {
+        "id":  "ent-pick-881",
+        "theme":  "e10",
+        "title":  "Unravel",
+        "hook":  "A small creature made of red yarn crosses memories of a family\u0027s past.",
+        "medium":  "Video game · Sweden · 2016",
+        "body":  [
+                     "Yarny uses its own thread to swing, climb and solve puzzles.",
+                     "Landscapes are drawn from northern Scandinavia.",
+                     "Gentle and lovely to look at, with some tricky moments."
+                 ],
+        "start":  "Share the controller when a puzzle stalls.",
+        "together":  "Look through old photos afterwards.",
+        "ask":  "What thread connects your family?"
+    },
+    {
+        "id":  "ent-pick-882",
+        "theme":  "e1",
+        "title":  "Abbott Elementary",
+        "hook":  "Teachers in a struggling school keep going with little money and much imagination.",
+        "medium":  "TV series · US · 2021",
+        "body":  [
+                     "Quinta Brunson\u0027s mockumentary follows an eager young teacher and her colleagues.",
+                     "The jokes are warm and the problems real.",
+                     "Episodes are short and easy to enjoy."
+                 ],
+        "start":  "The first few episodes set up the characters well.",
+        "together":  "Tell stories of a teacher who made a difference.",
+        "ask":  "Who keeps things running where you are?"
+    },
+    {
+        "id":  "ent-pick-883",
+        "theme":  "e12",
+        "title":  "The Vicar of Dibley",
+        "hook":  "A cheerful woman priest arrives in a village that was not expecting her.",
+        "medium":  "TV series · UK · 1994",
+        "body":  [
+                     "Dawn French leads a cast of eccentric parish council members.",
+                     "It appeared soon after the Church of England began ordaining women.",
+                     "Broad, kind-hearted comedy, with some adult jokes."
+                 ],
+        "start":  "The Christmas episodes are especially popular.",
+        "together":  "Cast your neighbours as a village council, kindly.",
+        "ask":  "Who changed minds by simply doing the job well?"
     }
 ]
