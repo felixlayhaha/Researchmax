@@ -102,7 +102,7 @@ function draw() {
     '<div><span class="cd">' + T.esc(g.code) + '</span></div><div>' +
     '<button class="btn" data-a="open" data-c="' + g.code + '">' + I.t('g.open') + '</button>' +
     '<button class="btn ghost" data-a="invite" data-c="' + g.code + '">' + I.t('inv.btn') + '</button></div></div>').join('');
-  box.querySelectorAll('button[data-a]').forEach(b => b.onclick = () => act(b.dataset.a, b.dataset.c));
+  box.querySelectorAll('button[data-a]').forEach(b => b.onclick = () => act(b.dataset.a, b.dataset.c, b));
 }
 
 async function refresh() {
@@ -110,14 +110,16 @@ async function refresh() {
   catch (e) { const k = C.errKey(e); $('mine').removeAttribute('data-i18n'); $('mine').textContent = I.t(k) + (k === 'g.err.generic' ? ' (' + ((e && e.message) || e) + ')' : ''); }
 }
 
-async function act(a, code) {
+// show on the button itself that the text was copied
+function copied(b) { if (!b.dataset.label) b.dataset.label = b.textContent; b.textContent = I.t('copy.done'); clearTimeout(b.timer); b.timer = setTimeout(() => { b.textContent = b.dataset.label; delete b.dataset.label; }, 2500); }
+async function act(a, code, btn) {
   say('');
   try {
     if (a === 'invite') {
       const g = groups.find(x => x.code === code);
       const link = new URL('groups.html?join=' + encodeURIComponent(code), window.TOGETHER_SITE || location.href).href;
       const text = I.t('inv.text', { name: g ? g.name : '', link, code });
-      try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); } catch (e) { prompt('', text); }
+      try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); copied(btn); } catch (e) { prompt('', text); }
     }
     else if (a === 'open') { location.href = 'group.html?g=' + encodeURIComponent(code); }
     else if (a === 'wset') { wallTarget = code; $('wfile').click(); }
@@ -168,7 +170,7 @@ $('rShare').onclick = async () => {
   if (!lastRec) return;
   const link = new URL('groups.html?recover=' + encodeURIComponent(lastRec), window.TOGETHER_SITE || location.href).href;
   const text = I.t('rec.text', { link, code: lastRec });
-  try { await navigator.clipboard.writeText(text); say(I.t('rec.copied')); } catch (e) { prompt('', text); }
+  try { await navigator.clipboard.writeText(text); say(I.t('rec.copied')); copied($('rShare')); } catch (e) { prompt('', text); }
 };
 $('rGo').onclick = async () => {
   const c = $('rCode').value.trim().toUpperCase(); if (!c) return;

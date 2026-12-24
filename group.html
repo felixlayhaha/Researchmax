@@ -214,10 +214,12 @@ $('sendForm').onsubmit = async e => {
   try { await C.sendMessage(code, v); say(''); await poll(true); } catch (er) { $('body').value = v; fail(er); }
 };
 
+// show on the button itself that the text was copied
+function copied(b) { if (!b.dataset.label) b.dataset.label = b.textContent; b.textContent = I.t('copy.done'); clearTimeout(b.timer); b.timer = setTimeout(() => { b.textContent = b.dataset.label; delete b.dataset.label; }, 2500); }
 $('invite').onclick = async () => {
   const link = new URL('groups.html?join=' + encodeURIComponent(code), window.TOGETHER_SITE || location.href).href;
   const text = I.t('inv.text', { name: info.name, link, code });
-  try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); }
+  try { await navigator.clipboard.writeText(text); say(I.t('inv.copied')); copied($('invite')); }
   catch (e) { prompt('', text); }
 };
 $('newc').onclick = async () => {
