@@ -17462,5 +17462,369 @@
                          "Independence and access to information make the office effective."
                      ],
         "ask":  "When did a good listener inside an organisation make a difference for you?"
+    },
+    {
+        "id":  "top-754",
+        "title":  "Al-Jazari and his marvellous machines",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "Around the year 1200, an engineer drew water raisers, clocks and mechanical servants, and explained how to build them.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "Ismail al-Jazari was an engineer who served the rulers of a small state in Upper Mesopotamia, in what is now south-eastern Turkey. He worked there for many years in the late twelfth century. In 1206 he completed a large illustrated book describing the devices he had designed and built.",
+                     "Its title is usually translated as The Book of Knowledge of Ingenious Mechanical Devices. It contains around fifty machines, each with drawings and instructions. What sets it apart is the practical detail. He did not merely describe wonders; he wrote so that a skilled reader could make them again.",
+                     "Some designs were for serious work. Raising water was vital for farming and towns, and al-Jazari drew several machines to do it. One used a crank to turn rotary motion into a back-and-forth movement that drove pistons. That kind of linkage later became central to engines and pumps.",
+                     "Clocks were another passion. His elephant clock combined features that he presented as drawing on many cultures: an Indian elephant, Egyptian phoenix, Chinese dragons and figures in Arab dress. Inside, a sinking bowl in a water tank timed regular intervals and set the figures moving.",
+                     "His castle clock was taller than a person and showed the hours with moving images, doors that opened and musicians that played. It could be adjusted for the changing length of days through the year. It has sometimes been called an early programmable machine, though that phrase should be used with care.",
+                     "Other inventions served courtly entertainment and comfort. There were fountains that switched patterns, a device for washing the hands that offered soap and towels, and a boat carrying automaton musicians to amuse guests at a drinking party. Delight was considered a perfectly good purpose.",
+                     "He built on an older tradition. Greek writers such as Hero of Alexandria and ninth-century scholars in Baghdad, the Banu Musa brothers, had described ingenious devices. Al-Jazari acknowledged earlier work, said where he had improved it and stressed that designs never tried in practice could not be trusted.",
+                     "His methods included ideas recognisable to engineers today. He used paper templates to transfer patterns, balanced wheels, described the laminating of timber to stop it warping and lapped valve parts with fine abrasive until they sealed well. These small techniques reveal long experience at the workbench.",
+                     "Several copies of the book survive in museum and library collections, with coloured illustrations that are works of art in themselves. An English translation by the engineer and historian Donald Hill in the 1970s brought the work to a much wider modern readership.",
+                     "Claims about who invented what first are often made too boldly, and al-Jazari\u0027s reputation has sometimes been stretched in popular accounts. The sound achievement is impressive enough: a thoughtful maker recorded complex mechanisms clearly, with an eye both for usefulness and for wonder.",
+                     "Modern museums and schools have rebuilt the elephant clock and other devices. Watching one work, with floats, strings and tipping bowls, is a lovely reminder that clever automation did not begin with electricity. Water, gravity and patience could make a metal bird sing on the half hour.",
+                     "If you enjoy making things, try a simple water timer with two cups and a small hole. Measuring how long it takes to drain, then working out why it slows near the end, puts you briefly among the problems that he had to solve."
+                 ],
+        "pointers":  [
+                         "Al-Jazari\u0027s book of 1206 describes about fifty machines.",
+                         "His water raisers used cranks and pistons.",
+                         "He insisted that designs be tested in practice."
+                     ],
+        "ask":  "If you could build one household helper, what would it do?"
+    },
+    {
+        "id":  "top-755",
+        "title":  "The Hippocratic Oath: a promise for healers",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "Most people have heard of it, fewer know what it actually says, and it does not contain its most famous line.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Hippocrates was a Greek physician from the island of Cos who lived around the fifth century BC. He became a legendary figure, often called the father of medicine. Many medical writings were gathered under his name, but scholars agree that they come from a number of authors over a long period.",
+                     "The oath is the best known of these texts, and we do not know who wrote it. It opens by calling on Apollo and other healing gods as witnesses. The person swearing promises to honour their teacher like a parent and to pass on the art to students who accept the same duties.",
+                     "It then sets out rules of conduct. The doctor will use treatments to help the sick according to their ability and judgment, and will keep them from harm and injustice. They will not give a deadly drug even if asked, and will enter homes only to benefit the patient.",
+                     "One promise still sounds very current: whatever the doctor sees or hears in people\u0027s lives that should not be spread abroad, they will keep to themselves. Confidentiality remains a cornerstone of medical care, since patients speak honestly only when they trust that their secrets are safe.",
+                     "Other parts fit their own time and are now debated or dropped. The oath rules out giving a woman a particular device to cause abortion and says the swearer will not use the knife, leaving surgery for stones to others. Its structure assumed a small circle of male pupils.",
+                     "The phrase first, do no harm does not appear in it. The Latin form, primum non nocere, seems to have become popular much later. A related idea is found elsewhere in the Hippocratic writings, which advise the physician to help, or at least not to harm.",
+                     "Over the centuries the oath was adapted by Christian, Jewish and Muslim physicians, replacing the Greek gods with their own beliefs. It was not always sworn by every doctor. The widespread ceremony at medical schools is largely a development of more recent times.",
+                     "The twentieth century showed that fine words are not enough. Doctors took part in terrible experiments under the Nazi regime. The trials that followed produced the Nuremberg Code, which insisted that people must give voluntary consent to research. Later declarations built upon that principle.",
+                     "In 1948 the World Medical Association adopted the Declaration of Geneva, a modern pledge that has been revised several times. Recent versions speak of respecting patients\u0027 autonomy and dignity, treating people without discrimination and looking after the doctor\u0027s own health in order to care well.",
+                     "Many graduating students now recite a version chosen or even written by their school. Critics say a ceremony cannot settle hard questions about scarce resources or the end of life. Supporters answer that saying promises aloud marks entry into a role with unusual power and trust.",
+                     "The old text invites a wider question. Lots of work gives one person knowledge that another lacks: repairing a car, managing savings, teaching a child. What would a short oath for your own job contain, and which promise in it would be the hardest to keep?",
+                     "Reading the original takes only a few minutes. Some of it will seem remote, and some will seem surprisingly familiar. The lasting core is simple to state: use your skill for the person in front of you, know your limits and guard what you learn about their life."
+                 ],
+        "pointers":  [
+                         "The oath\u0027s authorship is unknown, though it bears Hippocrates\u0027 name.",
+                         "It includes a clear promise of confidentiality.",
+                         "The words first, do no harm are not in the oath."
+                     ],
+        "ask":  "What promise would you write for your own work or role?"
+    },
+    {
+        "id":  "top-756",
+        "title":  "William Harvey and the circle of the blood",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "For well over a thousand years, doctors thought the body used up blood. Simple arithmetic helped to overturn the idea.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "The ancient physician Galen, working in the second century, had explained the body so thoroughly that his views guided medicine for centuries. In his account the liver made blood from food, and the organs consumed it. Some blood was thought to seep through tiny pores in the wall dividing the heart.",
+                     "Cracks appeared gradually. Ibn al-Nafis, a physician working in Cairo in the thirteenth century, argued that the dividing wall had no such pores and that blood passed from one side of the heart to the other through the lungs. His work was little known in Europe.",
+                     "In the sixteenth century European anatomists such as Andreas Vesalius dissected bodies with fresh attention and questioned parts of Galen. Others described the passage through the lungs. In Padua, Fabricius studied little flaps inside the veins, although he did not fully grasp what they were for.",
+                     "William Harvey, an English doctor born in 1578, studied at Padua and later served King James and King Charles. He watched the hearts of many living animals, especially cold-blooded ones whose slower beat could be followed by eye. He concluded that the heart works as a muscular pump.",
+                     "Then he did some counting. He estimated how much blood the heart pushes out with each beat and multiplied by the number of beats. Even with cautious figures, the total in an hour far exceeded anything food could produce. The blood had to be going round and returning.",
+                     "He showed the direction of flow with a demonstration anyone can follow. Tie a band around the arm so that the veins swell. Press along a vein and the valves prevent blood being pushed away from the heart. The flaps allow traffic only one way, back toward the centre.",
+                     "He published his conclusions in 1628 in a short Latin book usually called De Motu Cordis, on the motion of the heart. The circulation ran from the heart through arteries to the body and back through veins, with a second loop through the lungs.",
+                     "One piece was missing. Harvey could not see how blood crossed from the smallest arteries to the smallest veins. In 1661, after his death, the Italian Marcello Malpighi used a microscope on frog lungs and saw capillaries, the fine vessels that close the circle.",
+                     "Not everyone was convinced at first. Some doctors defended Galen, and Harvey reportedly said his medical practice suffered. Nor did the discovery immediately change treatment; bloodletting carried on for a long time. New knowledge often takes years to reach the bedside.",
+                     "His approach mattered as much as his result. He combined observation, experiment and measurement, and he asked what would follow if the accepted account were true. When the numbers were absurd, he was willing to give up what respected books had said for generations.",
+                     "You can feel his discovery at your wrist. Count your pulse for a minute while resting, then after climbing stairs. An adult at rest often has somewhere between sixty and a hundred beats a minute, and the heart moves roughly your whole supply of blood round in about that time.",
+                     "It is a satisfying story about looking for yourself. The evidence was inside every person, and clever people had studied it for centuries. What changed was a willingness to measure, to test a simple case with a band on the arm and to believe what it showed."
+                 ],
+        "pointers":  [
+                         "Harvey showed that blood circulates and the heart pumps it.",
+                         "A rough calculation showed the body could not be making so much new blood.",
+                         "Malpighi later saw the capillaries that complete the loop."
+                     ],
+        "ask":  "Which long-held belief of yours changed after you checked for yourself?"
+    },
+    {
+        "id":  "top-757",
+        "title":  "Cuttlefish: masters of disguise",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "They can change colour and texture in an instant, although their own eyes may see little colour at all.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "Despite the name, cuttlefish are not fish. They are molluscs, related to octopuses and squid and more distantly to snails. There are around a hundred species in seas of Europe, Africa, Asia and Australia, although they are absent from the waters around the Americas.",
+                     "A cuttlefish has eight arms and two longer tentacles that shoot out to seize prey such as shrimps and small fish. A frilly fin runs around the body and ripples gently, allowing it to hover or slip backwards. In a hurry it squirts water for jet propulsion.",
+                     "Inside is the cuttlebone, a light porous plate filled partly with gas and liquid. By adjusting the balance the animal controls its buoyancy. People who keep pet birds may know this object well, since washed-up cuttlebones are hung in cages as a source of calcium.",
+                     "Their skin is extraordinary. It holds huge numbers of small sacs of pigment, each surrounded by tiny muscles. When the muscles pull, a spot of colour expands. Beneath lie cells that reflect light. Because nerves control the muscles directly, patterns can change in less than a second.",
+                     "They can also alter texture, raising little bumps and spikes to resemble weed or rough stone. A cuttlefish over sand looks smooth and pale; over pebbles it may show bold patches. Some stretch out their arms to imitate drifting plants and stay quite still.",
+                     "The puzzle is that they seem to have only one type of light receptor in their eyes, which would usually mean no colour vision. How they match colourful surroundings so well is still being studied. They are, however, very sensitive to contrast and to polarised light.",
+                     "Patterns are also used for communication. A male courting a female may show zebra stripes on the side facing a rival. In some giant Australian cuttlefish, small males have been seen imitating females to slip past larger guards, a trick that sometimes succeeds remarkably well.",
+                     "They are clever. In one study, cuttlefish passed a version of the marshmallow test, waiting for a preferred kind of food when they could have taken a lesser one immediately. Those that waited longer also tended to do better on a learning task.",
+                     "Their lives are short, often only one to two years. Many gather to breed once and die soon afterwards. That makes their abilities all the more striking, since there is little time to learn and no parents around to teach them.",
+                     "When threatened, they release a cloud of dark ink and dart away. That ink, long used for writing and drawing, gave its name to sepia, the warm brown familiar from old photographs and sketches. Sepia is also the scientific name of the best-known group of cuttlefish.",
+                     "Fishing and changing seas affect some populations, and breeding grounds are worth protecting because so many animals gather in one place. In a few locations visitors snorkel to watch the displays, a spectacle best enjoyed without touching or crowding the animals.",
+                     "Watching a video of a cuttlefish crossing different backgrounds is an easy family treat. Pause and ask where the animal is. The delay before anyone answers is a good measure of how well a soft body with a brain can disappear into its world. Afterwards, try drawing the patterns you saw from memory, and compare how different they turn out from one person to the next."
+                 ],
+        "pointers":  [
+                         "Cuttlefish are molluscs related to octopuses and squid.",
+                         "Muscle-controlled pigment sacs let them change pattern instantly.",
+                         "They seem to lack ordinary colour vision, yet camouflage superbly."
+                     ],
+        "ask":  "In which situations do you blend in, and when do you stand out?"
+    },
+    {
+        "id":  "top-758",
+        "title":  "The albatross: a life on the wind",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "It can travel enormous distances over the ocean while hardly flapping its long, narrow wings.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "Albatrosses are large seabirds found mainly over the southern oceans and the North Pacific. The wandering albatross has the longest wingspan of any living bird, often around three metres and sometimes more. On land it can look clumsy. In a strong wind over open water it is transformed.",
+                     "Its secret is called dynamic soaring. Wind moves more slowly close to the waves, because of friction, and faster higher up. The bird climbs into the wind, turns, sweeps down with it and repeats the loop. Each cycle gains energy from the difference in wind speed.",
+                     "A special tendon helps to lock the outstretched wing in place, so holding it open costs little effort. Studies of heart rate suggest that a gliding albatross uses hardly more energy than one sitting on its nest. Taking off and landing are the tiring parts.",
+                     "Journeys are immense. Tracked birds have flown many thousands of kilometres on a single foraging trip while their partner waited on the egg. Some young birds spend years at sea before they return to land, and certain individuals have circled the globe in a matter of weeks.",
+                     "They feed on squid, fish and other food near the surface. Like other tube-nosed seabirds, they have a keen sense of smell, which helps them to find meals across a seemingly empty ocean. Glands above the bill get rid of the extra salt from seawater.",
+                     "Courtship is elaborate. Pairs bow, point their bills to the sky, spread their wings and clatter in a dance that can take seasons to perfect. Once matched, partners often stay together for many years, meeting again at the colony after long months apart, although separations do happen.",
+                     "Raising a chick is slow work. A single egg is laid, and in the largest species parents take turns for many months before the young bird can fly. For that reason many great albatrosses breed only every other year, which makes populations slow to recover from losses.",
+                     "Longevity is remarkable. A Laysan albatross named Wisdom, first banded on Midway Atoll in 1956 as an adult, was still returning and laying eggs in her seventies. She has become a much loved symbol of persistence, and researchers have followed her story closely.",
+                     "Sailors once regarded the bird with superstition. In Coleridge\u0027s poem The Rime of the Ancient Mariner, a sailor shoots an albatross and terrible misfortune follows, and the dead bird is hung about his neck. That is why a heavy burden is still sometimes called an albatross.",
+                     "Modern dangers are more practical. Many species are threatened, partly because birds seize baited hooks on long fishing lines and drown. Introduced mice and other animals attack chicks on some islands, and floating plastic is picked up and fed to the young.",
+                     "There are good solutions. Weighted lines that sink quickly, streamers that scare birds away and setting lines at night have greatly reduced deaths in some fisheries. Removing invasive animals from breeding islands can also help a colony to flourish again.",
+                     "The albatross offers a fine picture of working with conditions rather than against them. It does not beat the wind into submission. It reads the layers of moving air and uses the difference between them, covering huge distances with a patient series of long curves. Children enjoy marking a three metre wingspan on the floor with tape and lying down inside it to compare."
+                 ],
+        "pointers":  [
+                         "Albatrosses gain energy from differences in wind speed above the sea.",
+                         "They breed slowly and can live for many decades.",
+                         "Bycatch on fishing lines is a major threat that can be reduced."
+                     ],
+        "ask":  "Where in your life could you use the wind instead of fighting it?"
+    },
+    {
+        "id":  "top-759",
+        "title":  "Termite mounds: towers that breathe",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "Tiny blind insects build tall structures that manage air, moisture and warmth with no architect in charge.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "In parts of Africa, Australia and South America, tall earthen towers rise from the grasslands. Some stand several metres high, far taller than a person. They are built by termites, soft-bodied insects a few millimetres long. For the builders, it is as if people raised a skyscraper kilometres into the sky.",
+                     "Termites are often mistaken for ants, but they are more closely related to cockroaches. A colony may contain many thousands or millions of individuals, with a queen and king, soldiers that defend it and workers that do the building, foraging and care of the young.",
+                     "The material is soil mixed with saliva and droppings, pressed into place one small pellet at a time. It dries hard. Inside are tunnels, chambers and shafts. The nest itself is usually near or below ground level, and the tall part above is not where most termites live.",
+                     "Some species farm a fungus. Workers bring back dead wood and grass and build it into spongy combs on which the fungus grows. The fungus breaks down tough material that termites struggle to digest, and they then eat both. It is agriculture practised for millions of years.",
+                     "A crowded colony and its fungus need oxygen and produce carbon dioxide and heat. The mound helps with the exchange. Thin porous walls let gases pass, and temperature differences between the outside flanks and the core during day and night drive slow circulating currents of air.",
+                     "Earlier explanations compared mounds to steady chimneys that kept temperature constant. Careful measurements showed that the reality varies between species and that internal temperature often follows the ground around it. The mounds are better understood as organs for breathing and moisture control.",
+                     "No termite holds a plan. Workers respond to what they sense nearby, such as air movement, humidity and the work of others, and add or remove soil. Scientists call this kind of indirect coordination stigmergy: the structure itself tells the next builder what to do.",
+                     "The influence goes well beyond the colony. Termites carry soil and nutrients upward and open channels for water. Around mounds, vegetation is often richer. Some studies suggest that networks of mounds help dry landscapes to withstand drought. Other animals shelter in them or use them as lookouts.",
+                     "Architects have taken inspiration. The Eastgate building in Harare, designed by Mick Pearce and opened in the 1990s, uses thermal mass and controlled air flow to cool itself with much less mechanical air conditioning than usual. It borrowed the idea of passive climate control.",
+                     "Termites have a poor reputation because a small fraction of species damage timber buildings, sometimes seriously. Most of the few thousand known species do no harm to houses at all. In wild places they are among the most important recyclers of dead plant material.",
+                     "Some cultures value them in other ways. Winged termites are eaten as a seasonal food in parts of Africa and Asia, the clay of mounds has been used for bricks and ovens, and mounds appear in stories as places of special importance.",
+                     "It is humbling to stand beside one. A structure with ventilation, gardens and nurseries has been made by creatures that mostly cannot see, following simple local signals. It raises a good question about where design can come from when nobody is in charge. Photographs from different continents show how varied the shapes can be, from slender chimneys to broad, rounded hills."
+                 ],
+        "pointers":  [
+                         "Termite mounds help the colony exchange gases and control moisture.",
+                         "Some termites farm fungus to digest plant material.",
+                         "Building is coordinated through local signals, not a master plan."
+                     ],
+        "ask":  "What has your household built up bit by bit without ever planning it?"
+    },
+    {
+        "id":  "top-760",
+        "title":  "Stained glass: painting with light",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "A great window changes by the hour, because its real medium is the sunshine passing through it.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Stained glass is made from pieces of coloured glass arranged into patterns or pictures and held together, traditionally, by strips of lead. Unlike a painting, it is seen by light coming through it. The same window can glow softly on a grey morning and blaze on a clear afternoon.",
+                     "Coloured glass is much older than the great cathedrals. Ancient Egyptians and Romans produced it, and early medieval monasteries and churches had coloured windows. The craft reached extraordinary heights in Europe in the twelfth and thirteenth centuries, as builders found ways to open up ever larger walls.",
+                     "Colour comes mainly from metal compounds added to the molten glass. Cobalt gives deep blue, copper can give green or red, and manganese can give purple. The recipes were developed by experience. Glass was blown into cylinders or discs and flattened into sheets before cutting.",
+                     "The maker first drew a full-size design. Each piece was cut to shape and details such as faces and folds of cloth were added with a dark paint fused on in a kiln. The pieces were then fitted into H-shaped lead strips and soldered at the joints.",
+                     "The dark lines of lead are part of the art. They separate colours so that each stays crisp when seen from far below, and they outline figures like a drawing. Iron bars set across the opening help large windows to withstand wind and their own weight.",
+                     "Chartres Cathedral in France keeps a remarkable collection from the early thirteenth century, famous for its intense blue. The Sainte-Chapelle in Paris is almost a room made of glass. Visitors often find the effect less like looking at pictures than standing inside coloured air.",
+                     "Windows also told stories. Scenes from the Bible and lives of saints were set out in panels, often with donors such as guilds shown doing their trades. It is common to say they were books for people who could not read, though following them usually needed explanation too.",
+                     "Taste and religious change brought losses. Reformers in some places destroyed images, and later churches preferred clear light. Wars broke many more. During the Second World War, communities removed precious windows piece by piece and stored them for safety until the fighting ended.",
+                     "The nineteenth century saw a revival, with medieval methods studied again and artists such as Edward Burne-Jones designing for William Morris\u0027s firm. In America, Louis Comfort Tiffany developed glass with milky, rippled colour and joined small pieces with copper foil, famously in lamps.",
+                     "Modern artists have kept the form alive. Marc Chagall made glowing windows for synagogues, churches and public buildings, and Gerhard Richter filled a great window in Cologne Cathedral with thousands of coloured squares arranged partly by chance. Not everyone liked it, which is part of the conversation.",
+                     "Looking well takes time. Stand back to see the whole design, then pick one small panel and follow it. Binoculars reveal brushwork and expressions that nobody on the floor could otherwise notice. Return at a different hour if you can and see what has changed.",
+                     "At home, tissue paper and black card make a cheerful version for a sunny window. Children quickly discover the central lesson of the craft: colours that look dull on a table come alive the moment light is allowed to shine through them."
+                 ],
+        "pointers":  [
+                         "Stained glass is seen by transmitted light.",
+                         "Metal compounds give glass its colours.",
+                         "Chartres and the Sainte-Chapelle hold famous medieval windows."
+                     ],
+        "ask":  "What scene from your own life would you put in a window?"
+    },
+    {
+        "id":  "top-761",
+        "title":  "Kamishibai: theatre on a bicycle",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "A man would arrive on a bike, clap two wooden blocks and tell a story one painted card at a time.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "The word kamishibai means paper theatre. It is a Japanese form of storytelling in which a performer shows a series of illustrated cards, sliding each one away to reveal the next while speaking the narration and voices. The cards are often held in a small wooden frame like a stage.",
+                     "Japan has a long history of telling stories with pictures, including scroll paintings explained by monks. The street form that most people mean by kamishibai flourished from around 1930 into the 1950s, when jobs were scarce and a storyteller needed little more than a bicycle and imagination.",
+                     "The performer rode into a neighbourhood with the wooden stage fixed to the back. He announced himself by clapping wooden blocks. Children gathered, and he sold them sweets. That was how he earned his living, so those who bought something often had the best places at the front.",
+                     "Stories came in instalments. There were adventures, ghost tales, melodramas, comedies and quizzes. Each episode stopped at an exciting moment, giving listeners a strong reason to return the next day with another coin. Performers rented the painted cards from agencies that produced new ones continually.",
+                     "One early hero, the Golden Bat, was a skull-faced champion who is sometimes described as one of the first superheroes. Artists who painted for kamishibai, such as Shigeru Mizuki, later became important figures in manga, carrying its sense of pacing and drama to the printed page.",
+                     "The craft lies in the sliding. A card can be pulled out slowly to build suspense or whisked away for surprise. Stopping halfway can reveal part of the next picture. The text for each scene is usually written on the back of the preceding card.",
+                     "During the war, the government used paper theatre to spread its messages to adults and children. After the war, occupying authorities examined its content too. Its reach made it useful for persuasion, which is worth remembering about any medium that people enjoy.",
+                     "Television brought a swift decline in the 1950s. Early sets were even nicknamed electric kamishibai. Children now had moving pictures at home, and many performers found other work. Yet the form did not vanish; it moved into libraries, nurseries and classrooms.",
+                     "Today publishers produce sets of cards for young children in Japan, and teachers in many other countries use them. Because the storyteller faces the audience rather than looking at a book, it is easy to make eye contact, ask what might happen next and join in together.",
+                     "It can also be a creative project. Fold some card, divide a story into eight or ten scenes and draw one for each. Make the pictures simple and bold so they can be seen from across a room. A cereal box with a window cut in it makes a serviceable theatre.",
+                     "The key is to think about what the audience sees and when. Writers discover that a good cliffhanger belongs at the end of a card, and that a surprising image needs no explanation. Those lessons apply to comics, films and even bedtime stories.",
+                     "There is something appealing in a show so small. No screen lights up and nothing moves except a hand. The rest is done by a voice and by listeners leaning forward, filling the gaps between one picture and the next with their own imagination."
+                 ],
+        "pointers":  [
+                         "Kamishibai tells stories with a series of sliding picture cards.",
+                         "Street performers earned money by selling sweets.",
+                         "It influenced manga and survives in schools and libraries."
+                     ],
+        "ask":  "Which story would you tell in ten pictures?"
+    },
+    {
+        "id":  "top-762",
+        "title":  "Tuvan throat singing: two notes from one voice",
+        "genre":  "Music \u0026 Performing Arts",
+        "hook":  "A singer holds a low drone, and high above it a clear whistling melody appears from the same mouth.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "On the grasslands and mountains of Tuva, a republic in southern Siberia bordering Mongolia, singers have developed a startling art. One person seems to produce two or more sounds at once: a steady deep note and, floating over it, a bright melody like a flute. In Tuvan it is called khoomei.",
+                     "The trick rests on something every voice does. When we sing a note, we actually produce a whole series of higher tones along with it, called overtones or harmonics. Normally they blend into the colour of the voice, helping us to tell one vowel or one person from another.",
+                     "A throat singer shapes the mouth, tongue, lips and throat to strengthen one overtone so sharply that the ear hears it as a separate pitch. By gently changing the shape, the singer picks out different overtones and makes them into a tune while the low note continues.",
+                     "Tuvan musicians distinguish several styles. Sygyt has a piercing, whistle-like melody. Khoomei can also name a softer, warmer style in particular. Kargyraa is a very deep, rumbling sound that uses additional vibrating folds in the throat to produce a tone an octave below.",
+                     "The music is closely tied to a herding way of life and to the landscape. Singers describe imitating wind, running water and animals, and performing in places where cliffs or open valleys shape the sound. Some see it as a way of answering the places around them.",
+                     "Related traditions exist among neighbouring peoples, especially in western Mongolia, where UNESCO has recognised the art of khoomei. Other forms of overtone or deep-voiced singing are found elsewhere, including among some Tibetan monks and in parts of Sardinia and South Africa.",
+                     "For a long time the skill was mostly passed from older to younger men, and there were customary ideas that women should not practise it. Those attitudes have been changing. Women singers and groups now perform in Tuva and abroad, and many are highly regarded.",
+                     "The wider world became curious partly through the American physicist Richard Feynman, who in his later years was fascinated by Tuva and tried to travel there. Recordings and tours from the 1990s by ensembles such as Huun-Huur-Tu introduced many listeners to the sound.",
+                     "Instruments often accompany the voice, including the igil, a two-stringed bowed fiddle topped with a carved horse\u0027s head, and a long-necked lute. Rhythms can suggest the steady motion of a horse. The songs may praise home, animals, rivers and people who are far away.",
+                     "Beginners can explore overtones safely by singing a comfortable note and slowly changing from oo to ee while listening for faint high tones. Real throat singing takes training, and forcing the voice can cause strain or injury, so stop if anything hurts.",
+                     "On first hearing, some people assume there is an instrument hidden somewhere. It helps to close your eyes and listen twice, once following the low drone and once following the high line. The two seem independent, although a single breath supports them both.",
+                     "The art reveals how much is already inside an ordinary sound. Every note we speak or sing carries a ladder of higher tones. Tuvan singers have learned to climb that ladder at will, turning something we all produce into music few can forget. Listening to a few different singers in turn also shows how personal each voice remains, even within a named style."
+                 ],
+        "pointers":  [
+                         "Throat singers strengthen one overtone so it sounds like a second note.",
+                         "Tuvan styles include the whistling sygyt and the deep kargyraa.",
+                         "The tradition is closely linked to herding life and landscape."
+                     ],
+        "ask":  "Which natural sound would you most like to be able to imitate?"
+    },
+    {
+        "id":  "top-763",
+        "title":  "Submarine cables: the internet under the sea",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "Messages between continents mostly travel not through space but along slender lines on the ocean floor.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "It is easy to imagine that a video call to another continent bounces off a satellite. In fact the great bulk of international data travels through cables lying on the seabed. Hundreds of them link coasts around the world, with a combined length of well over a million kilometres.",
+                     "The idea is older than the telephone. A telegraph cable was laid across the English Channel in the early 1850s. In 1858 the first transatlantic cable carried a greeting between Britain and America, amid great celebration, but it failed within a few weeks.",
+                     "A more durable link succeeded in 1866, laid by the enormous steamship Great Eastern. News that had taken more than a week by ship could now cross the ocean in minutes, although each word was costly. Traders and newspapers were among the keenest early users.",
+                     "Telephone cables across the Atlantic followed in 1956, carrying only a few dozen conversations at once. The great change came with optical fibre. The first transatlantic fibre system entered service in 1988, sending information as pulses of light through hair-thin strands of glass.",
+                     "A modern deep-sea cable is often no thicker than a garden hose. At its centre are the fibres, protected by layers of steel, copper and plastic. Near shore, where anchors and fishing gear are a hazard, it is given heavier armour and often buried beneath the seabed.",
+                     "Light fades as it travels, so devices called repeaters are placed every several dozen kilometres or so to boost the signal. They draw power sent along the cable from the shore. Many colours of light can share one fibre, which multiplies the amount it can carry.",
+                     "Laying a cable begins with surveying a route that avoids steep slopes, volcanoes and other hazards. A specialised ship then pays it out from huge tanks, carefully controlling speed and tension. A long ocean crossing may require years of planning before the ship ever leaves port.",
+                     "Faults happen fairly often, mostly from fishing and anchors, and sometimes from earthquakes or underwater landslides. A repair ship finds the break, hauls the ends to the surface and splices in a new section. Busy regions have enough alternative routes that users may scarcely notice.",
+                     "Places with few connections are more exposed. In 2022 a huge volcanic eruption near Tonga severed its cable, and the islands were largely cut off for weeks, relying on limited satellite links. Families abroad could not easily learn whether relatives were safe.",
+                     "Ownership has shifted over time. Telegraph companies gave way to consortia of telephone operators, and in recent years large technology firms have funded many new lines. Governments increasingly regard cables as important infrastructure and worry about their protection.",
+                     "Many people ask about sharks. There have been reports of bites, but they are a very minor cause of damage compared with human activity. It makes a good story, though the dragging anchor is a much greater threat than any curious animal.",
+                     "Next time a message arrives from far away, you might picture its route: from a phone to a mast, into land cables, down a beach and across dark plains kilometres deep. The cloud turns out to rest, to a surprising degree, on the bottom of the sea. Public maps online show these routes, and tracing the nearest landing point to your home can be a surprisingly absorbing few minutes."
+                 ],
+        "pointers":  [
+                         "Most international data travels through undersea cables.",
+                         "The first lasting transatlantic telegraph link dates from 1866.",
+                         "Modern cables send light through optical fibres, boosted by repeaters."
+                     ],
+        "ask":  "Who is the farthest person you regularly contact?"
+    },
+    {
+        "id":  "top-764",
+        "title":  "Double-entry bookkeeping: every sum in two places",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "A tidy habit of writing each transaction twice helped merchants to see whether they were really making money.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "Suppose you buy flour with cash to bake bread. One thing has gone down, your money, and another has gone up, your flour. Double-entry bookkeeping records both sides. Every transaction is written in at least two accounts, as a debit in one and an equal credit in another.",
+                     "Because the two sides match, the totals of all debits and all credits should be equal. If they are not, something has been entered wrongly. The check does not catch every mistake, such as an omitted purchase, but it reveals many that a simple list would hide.",
+                     "Keeping accounts is very old, and early writing itself grew partly from recording goods. The full double-entry system developed among Italian merchants in the later Middle Ages. Surviving records from around 1300, and detailed ledgers from Genoa soon afterwards, show the method in use.",
+                     "Trade had become complicated. Merchants had partners, agents in distant cities, goods on ships and debts in several currencies. A diary of money in and out could not tell them what they owned, what they owed or which venture had paid. A structured system could.",
+                     "In 1494 the Franciscan friar and mathematician Luca Pacioli published a large book of mathematics in Venice that included a clear account of the Venetian method. He did not invent it, but printing carried his explanation far, and he is often called the father of accounting.",
+                     "Pacioli advised merchants to be orderly and not to go to bed until the debits equalled the credits, or so the popular retelling goes. He also taught a workflow of rough notes, a journal and a ledger that still resembles the steps behind modern accounting software.",
+                     "Out of the method grew two key summaries. A balance sheet shows at one moment what a business owns and owes, and what is left for its owners. A profit and loss account shows how well it did over a period. Both depend on careful classification.",
+                     "Some historians have argued that double entry helped to create modern capitalism by encouraging people to think of capital and profit as measurable things. Others reply that many successful firms used simpler records for a long time. The influence was real, but its size is debated.",
+                     "Accounts can be made to mislead. Large scandals have involved hiding debts in other entities or recording sales that did not exist. The books may balance perfectly and still be false. Honest records need honest inputs and people willing to check them independently.",
+                     "The same ideas help a household. Knowing that a loan brings both money and a debt stops the money from feeling like income. Seeing that a car is an asset that loses value encourages a fuller picture than glancing at the bank balance.",
+                     "You can try a miniature version with a game of shop. Give a child two columns for each purchase and sale, and watch them discover that every coin comes from somewhere and goes somewhere. It is a small piece of logic that travels well into adult life.",
+                     "Few inventions are as undramatic. There is no engine or gadget, only a disciplined way of writing things down. Yet by making every gain answer to a source, it gave people a tool for understanding ventures too large to hold in their heads. Many small clubs and family projects benefit from the same habit, because it makes handing the books to someone else far less painful."
+                 ],
+        "pointers":  [
+                         "Every transaction is recorded as equal debits and credits.",
+                         "Italian merchants developed the system before Pacioli described it in 1494.",
+                         "Balanced books can still be dishonest."
+                     ],
+        "ask":  "If you listed what you own and owe, what would surprise you?"
+    },
+    {
+        "id":  "top-765",
+        "title":  "Noodles: a long history on a fork",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Flour and water, stretched or cut into strings, have fed people across continents for thousands of years.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "A noodle is dough shaped into strips and usually boiled. That plain description covers an astonishing range: wheat ramen, rice vermicelli, buckwheat soba, glassy strands of mung bean starch and many more. Almost every region that grows a suitable grain or starch has found its own way to make them.",
+                     "In 2005 researchers reported a bowl of long thin noodles about four thousand years old at Lajia in north-western China, apparently made from millet. Some scientists have since questioned how millet dough could have been stretched that way, so the find remains discussed.",
+                     "Written and archaeological evidence shows that wheat noodles were well established in China by the Han dynasty and after. Techniques multiplied: pulling, cutting, shaving from a block with a knife and pressing through holes. A skilled noodle puller can turn one lump into hundreds of fine strands.",
+                     "A popular tale says that Marco Polo brought pasta from China to Italy. It is not true. Dried pasta was already being made in the Mediterranean before he returned in 1295; a twelfth-century geographer described its production in Sicily for export.",
+                     "Drying was a great advance. Hard durum wheat makes a dough that dries well and holds its shape in boiling water. Stored for months and carried on ships, dried pasta became a useful trading good. Tomato sauce, so closely linked with it now, arrived much later.",
+                     "In Japan, noodle styles developed their own character. Thick udon, slender somen and buckwheat soba each have seasons and customs. Many Japanese eat long soba on New Year\u0027s Eve, associating it with long life or with letting go of the past year\u0027s troubles.",
+                     "Long noodles often carry wishes. In China they are served at birthdays as a symbol of longevity, and it is considered better not to cut them. Slurping is perfectly polite in some countries, where it cools the food and shows enjoyment, and less welcome in others.",
+                     "In 1958 Momofuku Ando introduced instant chicken ramen in Japan, pre-cooked and dried by frying so that it needed only hot water. Cup noodles followed in 1971. Today the world eats more than a hundred billion servings of instant noodles each year.",
+                     "Noodles adapt to what is available. Italian migrants carried pasta to the Americas, Chinese cooks created local dishes across Southeast Asia, and Peru developed green and stir-fried noodle favourites. Many national dishes turn out to be records of people moving and mixing.",
+                     "On the health side, they are mainly a source of carbohydrate, and the effect of a bowl depends on what goes with it. Vegetables, beans, fish or meat make a fuller meal. Instant versions can be high in salt, so using less of the flavour sachet helps.",
+                     "Making them at home is easier than it looks. Flour with egg or water, a rolling pin and a sharp knife are enough for broad ribbons. Uneven ones taste just as good, and hanging them over a chair back to dry amuses nearly everyone.",
+                     "Ask around a table and you will probably hear a noodle memory: a soup during an illness, a late-night snack as a student, a grandmother\u0027s particular sauce. Few foods are so cheap and simple while carrying so much feeling about where people come from. Sharing the recipe with a younger person is a good way to keep that memory going, especially if you tell them who taught you."
+                 ],
+        "pointers":  [
+                         "Noodles are made from many grains and starches.",
+                         "Pasta existed in Italy before Marco Polo returned.",
+                         "Momofuku Ando introduced instant ramen in 1958."
+                     ],
+        "ask":  "Which noodle dish would you cook to welcome someone?"
+    },
+    {
+        "id":  "top-766",
+        "title":  "Zhuangzi: the butterfly and the useless tree",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "An ancient Chinese thinker used jokes, talking creatures and dreams to loosen our certainty about what matters.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Zhuangzi was a Chinese philosopher who probably lived in the fourth century BC. A book bearing his name is one of the central works of Daoism, alongside the Daodejing. Scholars think the first seven chapters are closest to him, with later followers adding much of the rest.",
+                     "It is unlike most philosophy books. Instead of long arguments there are stories: a giant fish that turns into a bird, a conversation with a skull, a cook, a gardener and a frog in a well. The tone is playful, and the point is often left for the reader to find.",
+                     "The most famous passage is short. Zhuang Zhou dreamed he was a butterfly, fluttering happily, unaware of being Zhou. Then he woke and was solidly Zhou again. But he did not know whether he was a man who had dreamed of a butterfly or a butterfly now dreaming of a man.",
+                     "The story invites doubt about which viewpoint is the true one, but it does more than that. The text calls this the transformation of things. Identities that feel fixed may be stages in a flow of change, and clinging too hard to one of them brings distress.",
+                     "Another tale concerns a huge tree that carpenters ignore because its wood is twisted and worthless. For that very reason it has grown old and broad, giving shade. What counts as useless from one point of view can be exactly what allows something to flourish.",
+                     "Then there is the cook who carves an ox so smoothly that his knife stays sharp for nineteen years. He does not hack; he follows the natural gaps. His skill has passed beyond conscious rules into an easy attention that many modern readers compare with being absorbed in a task.",
+                     "Zhuangzi pokes fun at confident debaters. Each side calls its own view right and the other wrong, and words shift with where one stands. He does not say that nothing matters. He suggests holding opinions more lightly and seeing from more than one position.",
+                     "He could be strikingly calm about death. When his wife died, a friend found him singing and drumming on a pot. Zhuangzi explained that at first he had grieved, but then saw her passing as one more change, like the turning of the seasons.",
+                     "A story often told says that a king offered him high office. He asked whether a sacred turtle would rather be dead with its shell honoured in a temple or alive, dragging its tail in the mud. Alive, said the messengers. Then leave me in the mud, he replied.",
+                     "His ideas influenced Chinese poetry, painting and later Chan Buddhism, known in Japan as Zen. Modern philosophers still discuss whether he is a sceptic, a relativist or something else. The difficulty of pinning him down seems very much in keeping with the book.",
+                     "You do not need to read it from start to finish. Pick one story and talk about it over a meal. Ask what the carpenter missed, or what the frog cannot imagine from inside the well. Different people often come away with quite different lessons.",
+                     "In a busy life that prizes usefulness, winning and firm positions, Zhuangzi offers breathing space. He asks, with a smile, whether the measure we are using is the only one, and whether we might be happier if we wandered a little more freely."
+                 ],
+        "pointers":  [
+                         "Zhuangzi teaches through stories rather than formal arguments.",
+                         "The butterfly dream questions fixed identity and viewpoint.",
+                         "The useless tree shows that usefulness depends on one\u0027s standpoint."
+                     ],
+        "ask":  "What seemingly useless thing in your life do you treasure?"
     }
 ]

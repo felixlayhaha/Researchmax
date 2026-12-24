@@ -11355,5 +11355,200 @@
         "start":  "Start at a low volume and do not adjust it as the music grows.",
         "together":  "Tap the drum rhythm and see who lasts longest.",
         "ask":  "Do you find repetition soothing or maddening?"
+    },
+    {
+        "id":  "ent-pick-754",
+        "theme":  "e3",
+        "title":  "Number the Stars",
+        "hook":  "A ten-year-old in occupied Copenhagen helps to keep her best friend safe.",
+        "medium":  "Novel · US · 1989",
+        "body":  [
+                     "Lois Lowry\u0027s story is set in Denmark in 1943, when the Nazis began to round up Jewish residents. Annemarie\u0027s family takes in her friend Ellen.",
+                     "Seen through a child\u0027s eyes, ordinary errands become frightening. It draws on the real effort that carried most of Denmark\u0027s Jews to Sweden.",
+                     "It is brief, tense and hopeful, a thoughtful way to begin talking about courage with children."
+                 ],
+        "start":  "Read it with children of about nine and up and leave time for questions.",
+        "together":  "Talk about what a good neighbour does when something is unfair.",
+        "ask":  "What does bravery look like when you are also afraid?"
+    },
+    {
+        "id":  "ent-pick-755",
+        "theme":  "e9",
+        "title":  "All Creatures Great and Small",
+        "hook":  "A young vet arrives in the Yorkshire Dales and learns that animals are only half the job.",
+        "medium":  "Memoir · UK · 1970s",
+        "body":  [
+                     "James Herriot, the pen name of Alf Wight, tells stories of calving in freezing barns, wary farmers and pampered pets in the years before the Second World War.",
+                     "His colleagues, the fiery Siegfried and the carefree Tristan, supply much of the comedy.",
+                     "Each chapter is nearly a story on its own, warm and funny with the occasional sad turn. There are several television versions."
+                 ],
+        "start":  "Dip in anywhere; it suits reading aloud at bedtime.",
+        "together":  "Swap your best stories about an animal you have known.",
+        "ask":  "Which job would you like to shadow for a week?"
+    },
+    {
+        "id":  "ent-pick-756",
+        "theme":  "e12",
+        "title":  "Cyrano de Bergerac",
+        "hook":  "A brilliant poet with an enormous nose writes love letters for a handsome rival.",
+        "medium":  "Play · France · 1897",
+        "body":  [
+                     "Edmond Rostand\u0027s verse drama follows Cyrano, a fearless swordsman who adores Roxane but believes she could never love him.",
+                     "He lends his words to Christian, who has the looks but not the eloquence. The balcony scene is both comic and painful.",
+                     "Swagger, wit and heartbreak are all here. Several films and modern retellings make it easy to approach."
+                 ],
+        "start":  "Try a lively translation or watch a film version first.",
+        "together":  "Each write three lines of praise for the other without using the word love.",
+        "ask":  "Have you ever hidden behind someone else to say what you meant?"
+    },
+    {
+        "id":  "ent-pick-757",
+        "theme":  "e16",
+        "title":  "Our Town",
+        "hook":  "On a nearly bare stage, the everyday life of a small town becomes something precious.",
+        "medium":  "Play · US · 1938",
+        "body":  [
+                     "Thornton Wilder\u0027s play shows Grover\u0027s Corners through a Stage Manager who speaks directly to the audience.",
+                     "We see breakfasts, homework, a courtship, a wedding and finally a funeral, with almost no scenery.",
+                     "Its quiet third act urges us to notice life while we are living it. It won a Pulitzer Prize and is performed constantly."
+                 ],
+        "start":  "Read it aloud with several people taking parts, or catch a local production.",
+        "together":  "Choose one ordinary day you would like to relive and describe it.",
+        "ask":  "What daily moment do you tend to rush past?"
+    },
+    {
+        "id":  "ent-pick-758",
+        "theme":  "e18",
+        "title":  "Minari",
+        "hook":  "A Korean American family moves to rural Arkansas to start a farm.",
+        "medium":  "Film · US · 2020",
+        "body":  [
+                     "Lee Isaac Chung draws on his own childhood. Jacob dreams of growing Korean vegetables, while Monica worries about money and their son\u0027s heart.",
+                     "Then grandmother arrives from Korea and behaves nothing like young David expects. Youn Yuh-jung won an Academy Award for the role.",
+                     "It is tender, funny and honest about the strain that ambition puts on a marriage."
+                 ],
+        "start":  "Watch with subtitles and give the slow opening a chance.",
+        "together":  "Share a story about a grandparent or older relative who surprised you.",
+        "ask":  "What would you risk to build something of your own?"
+    },
+    {
+        "id":  "ent-pick-759",
+        "theme":  "e2",
+        "title":  "The Farewell",
+        "hook":  "A family keeps a diagnosis secret from a beloved grandmother and stages a wedding as an excuse to say goodbye.",
+        "medium":  "Film · US and China · 2019",
+        "body":  [
+                     "Lulu Wang\u0027s film, based on her own family, follows Billi, raised in New York, who returns to China and struggles with the deception.",
+                     "Awkwafina plays Billi with restraint, and Zhao Shuzhen is a joy as the energetic grandmother.",
+                     "It balances comedy and grief while asking who the truth belongs to, without declaring one culture right."
+                 ],
+        "start":  "Good for adults and teenagers; it deals with serious illness.",
+        "together":  "Discuss what you would want to be told in the same situation.",
+        "ask":  "Can keeping a secret be an act of love?"
+    },
+    {
+        "id":  "ent-pick-760",
+        "theme":  "e5",
+        "title":  "Ernest and Celestine",
+        "hook":  "A grumpy bear and a small mouse become friends although their worlds say they should not.",
+        "medium":  "Animated film · France and Belgium · 2012",
+        "body":  [
+                     "Based on Gabrielle Vincent\u0027s picture books, the film looks like watercolour paintings in motion.",
+                     "Celestine would rather draw than collect teeth, and Ernest is a hungry street musician. Together they get into trouble with both bears and mice.",
+                     "It is gentle, funny and short, ideal for young children, with a quiet point about prejudice."
+                 ],
+        "start":  "A lovely choice for a rainy afternoon.",
+        "together":  "Paint a bear and a mouse and give them a new adventure.",
+        "ask":  "Who is your most unexpected friend?"
+    },
+    {
+        "id":  "ent-pick-761",
+        "theme":  "e8",
+        "title":  "Mary and Max",
+        "hook":  "A lonely girl in Australia and a middle-aged man in New York become pen friends for twenty years.",
+        "medium":  "Animated film · Australia · 2009",
+        "body":  [
+                     "Adam Elliot\u0027s clay animation uses muted browns and greys for two people who do not fit in.",
+                     "Their letters discuss chocolate, neighbours, anxiety and what it means to be a friend. Max has Asperger\u0027s syndrome, a term used in the film.",
+                     "It is very funny and very sad, touching on depression and loss. It is for adults and older teenagers."
+                 ],
+        "start":  "Check the themes first and watch when you are in a steady mood.",
+        "together":  "Write a short letter to each other and post it.",
+        "ask":  "Who would you like to write to?"
+    },
+    {
+        "id":  "ent-pick-762",
+        "theme":  "e13",
+        "title":  "Camel Up",
+        "hook":  "Bet on a desert race where camels climb on top of one another and anything can happen.",
+        "medium":  "Board game · Germany · 2014",
+        "body":  [
+                     "Steffen Bogen\u0027s party game has players wagering on which camel will lead a leg and which will win or lose the whole race.",
+                     "Dice tumble from a pyramid, and a camel carries any riding on its back, so fortunes reverse in an instant.",
+                     "Turns are quick, rules are light and laughter is likely. It won the Spiel des Jahres in 2014."
+                 ],
+        "start":  "Explain the stacking rule first; the rest follows quickly.",
+        "together":  "Give every camel a name and a commentator voice.",
+        "ask":  "Are you a cautious bettor or a bold one?"
+    },
+    {
+        "id":  "ent-pick-763",
+        "theme":  "e14",
+        "title":  "Everdell",
+        "hook":  "Woodland creatures build a city beneath a great tree, one card and one worker at a time.",
+        "medium":  "Board game · US · 2018",
+        "body":  [
+                     "In James A. Wilson\u0027s game you gather twigs, resin, pebbles and berries, then play cards for buildings and animal residents.",
+                     "Over four seasons your small village develops combinations that feel very satisfying.",
+                     "The artwork is charming and the strategy substantial. Set aside an hour or more."
+                 ],
+        "start":  "Watch a short how-to-play video and do a two-player practice.",
+        "together":  "Tell the story of one resident of your finished city.",
+        "ask":  "What would your ideal small community include?"
+    },
+    {
+        "id":  "ent-pick-764",
+        "theme":  "e11",
+        "title":  "Braid",
+        "hook":  "Rewind time to undo your mistakes, then discover that some things refuse to rewind.",
+        "medium":  "Video game · US · 2008",
+        "body":  [
+                     "Jonathan Blow\u0027s puzzle platformer follows Tim through painterly worlds, each bending time in a different way.",
+                     "Jumping is simple; working out how to reach each puzzle piece is not.",
+                     "It is short, clever and open to interpretation, with a story that rewards discussion."
+                 ],
+        "start":  "If a puzzle stops you, leave it and return later.",
+        "together":  "Take turns holding the controller while the other thinks aloud.",
+        "ask":  "Which moment would you rewind, and should you?"
+    },
+    {
+        "id":  "ent-pick-765",
+        "theme":  "e7",
+        "title":  "The Blue Danube",
+        "hook":  "A shimmer of strings, a rising call and the most famous waltz in the world begins.",
+        "medium":  "Orchestral music · Austria · 1867",
+        "body":  [
+                     "Johann Strauss the Younger first wrote it with words for a men\u0027s choir; the orchestral version soon became far better known.",
+                     "It is a chain of waltz melodies, each with its own swing, and it lasts about ten minutes.",
+                     "Vienna\u0027s New Year\u0027s Concert traditionally includes it, and films have used it memorably."
+                 ],
+        "start":  "Listen once sitting still, and once on your feet.",
+        "together":  "Learn the basic three-step of a waltz in your living room.",
+        "ask":  "Which music makes you want to move?"
+    },
+    {
+        "id":  "ent-pick-766",
+        "theme":  "e19",
+        "title":  "Gilmore Girls",
+        "hook":  "A fast-talking mother and daughter navigate school, work and family in a quirky small town.",
+        "medium":  "TV series · US · 2000",
+        "body":  [
+                     "Amy Sherman-Palladino\u0027s series follows Lorelai, who had her daughter Rory at sixteen, in the Connecticut town of Stars Hollow.",
+                     "Weekly dinners with Lorelai\u0027s wealthy parents bring old conflicts to the table.",
+                     "The dialogue is rapid and full of references, and the autumn atmosphere is comforting. It runs for seven seasons."
+                 ],
+        "start":  "Give it the first few episodes; the rhythm takes a moment.",
+        "together":  "Start a weekly shared meal and keep it going for a month.",
+        "ask":  "Which family habit would you keep and which would you change?"
     }
 ]

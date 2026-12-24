@@ -56276,5 +56276,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  62
+    },
+    {
+        "id":  "k63-001",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "In what year did al-Jazari complete his book of mechanical devices?",
+        "options":  [
+                        "1206",
+                        "1066",
+                        "1453",
+                        "1610"
+                    ],
+        "answer":  0,
+        "explanation":  "It describes about fifty machines.",
+        "source":  "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-002",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which animal features in al-Jazari\u0027s most famous clock?",
+        "options":  [
+                        "An elephant",
+                        "A camel",
+                        "A horse",
+                        "A lion"
+                    ],
+        "answer":  0,
+        "explanation":  "The elephant clock.",
+        "source":  "https://en.wikipedia.org/wiki/Elephant_clock",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-003",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which of these phrases does NOT appear in the Hippocratic Oath?",
+        "options":  [
+                        "First, do no harm",
+                        "By Apollo the physician",
+                        "I will keep it to myself",
+                        "I will not give a deadly drug"
+                    ],
+        "answer":  0,
+        "explanation":  "The Latin phrase became popular later.",
+        "source":  "https://en.wikipedia.org/wiki/Primum_non_nocere",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-004",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What did William Harvey show that blood does?",
+        "options":  [
+                        "Circulates around the body",
+                        "Is used up by the organs",
+                        "Stays in the liver",
+                        "Turns into air"
+                    ],
+        "answer":  0,
+        "explanation":  "The heart pumps it in a loop.",
+        "source":  "https://en.wikipedia.org/wiki/William_Harvey",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-005",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who first saw capillaries through a microscope, completing Harvey\u0027s circle?",
+        "options":  [
+                        "Marcello Malpighi",
+                        "Robert Hooke",
+                        "Antonie van Leeuwenhoek",
+                        "Galen"
+                    ],
+        "answer":  0,
+        "explanation":  "He studied frog lungs in 1661.",
+        "source":  "https://en.wikipedia.org/wiki/Marcello_Malpighi",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-006",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "To which animal group do cuttlefish belong?",
+        "options":  [
+                        "Molluscs",
+                        "Fish",
+                        "Crustaceans",
+                        "Reptiles"
+                    ],
+        "answer":  0,
+        "explanation":  "They are related to octopuses.",
+        "source":  "https://en.wikipedia.org/wiki/Cuttlefish",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-007",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which warm brown pigment name comes from cuttlefish ink?",
+        "options":  [
+                        "Sepia",
+                        "Ochre",
+                        "Umber",
+                        "Sienna"
+                    ],
+        "answer":  0,
+        "explanation":  "Sepia is also the name of a genus.",
+        "source":  "https://en.wikipedia.org/wiki/Sepia_(color)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-008",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the albatross\u0027s energy-saving flying technique called?",
+        "options":  [
+                        "Dynamic soaring",
+                        "Echolocation",
+                        "Hover feeding",
+                        "Flap bounding"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses differences in wind speed.",
+        "source":  "https://en.wikipedia.org/wiki/Dynamic_soaring",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-009",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the name of the famous long-lived Laysan albatross on Midway?",
+        "options":  [
+                        "Wisdom",
+                        "Grace",
+                        "Pearl",
+                        "Patience"
+                    ],
+        "answer":  0,
+        "explanation":  "She was banded in 1956.",
+        "source":  "https://en.wikipedia.org/wiki/Wisdom_(albatross)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "What do some termites grow inside their nests for food?",
+        "options":  [
+                        "Fungus",
+                        "Moss",
+                        "Ferns",
+                        "Algae"
+                    ],
+        "answer":  0,
+        "explanation":  "It breaks down tough plant matter.",
+        "source":  "https://en.wikipedia.org/wiki/Termitomyces",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-011",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "What metal strips traditionally hold the pieces of a stained glass window?",
+        "options":  [
+                        "Lead",
+                        "Gold",
+                        "Iron wire",
+                        "Aluminium"
+                    ],
+        "answer":  0,
+        "explanation":  "They also outline the design.",
+        "source":  "https://en.wikipedia.org/wiki/Came_glasswork",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-012",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which metal compound typically gives glass a deep blue colour?",
+        "options":  [
+                        "Cobalt",
+                        "Manganese",
+                        "Gold",
+                        "Zinc"
+                    ],
+        "answer":  0,
+        "explanation":  "Manganese can give purple.",
+        "source":  "https://en.wikipedia.org/wiki/Cobalt_glass",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-013",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  1,
+        "question":  "What does the Japanese word kamishibai mean?",
+        "options":  [
+                        "Paper theatre",
+                        "Shadow dance",
+                        "Flower story",
+                        "Night song"
+                    ],
+        "answer":  0,
+        "explanation":  "Stories are told with picture cards.",
+        "source":  "https://en.wikipedia.org/wiki/Kamishibai",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-014",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Tuvan throat singers make a second pitch by strengthening what?",
+        "options":  [
+                        "Overtones",
+                        "Echoes",
+                        "Vibrato",
+                        "Silence"
+                    ],
+        "answer":  0,
+        "explanation":  "Mouth shape selects a harmonic.",
+        "source":  "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "How does most intercontinental internet data travel?",
+        "options":  [
+                        "Through undersea cables",
+                        "By satellite",
+                        "By radio relay balloons",
+                        "By microwave towers"
+                    ],
+        "answer":  0,
+        "explanation":  "Cables carry pulses of light.",
+        "source":  "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which huge steamship laid the successful transatlantic telegraph cable of 1866?",
+        "options":  [
+                        "Great Eastern",
+                        "Titanic",
+                        "Great Britain",
+                        "Mauretania"
+                    ],
+        "answer":  0,
+        "explanation":  "It could carry the whole length.",
+        "source":  "https://en.wikipedia.org/wiki/SS_Great_Eastern",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Who published a famous description of double-entry bookkeeping in 1494?",
+        "options":  [
+                        "Luca Pacioli",
+                        "Adam Smith",
+                        "Leonardo Fibonacci",
+                        "Cosimo de Medici"
+                    ],
+        "answer":  0,
+        "explanation":  "He did not invent it.",
+        "source":  "https://en.wikipedia.org/wiki/Luca_Pacioli",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "In double-entry bookkeeping, total debits should equal what?",
+        "options":  [
+                        "Total credits",
+                        "Total profit",
+                        "Total tax",
+                        "Total cash"
+                    ],
+        "answer":  0,
+        "explanation":  "A mismatch shows an error.",
+        "source":  "https://en.wikipedia.org/wiki/Double-entry_bookkeeping",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-019",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who introduced instant ramen in Japan in 1958?",
+        "options":  [
+                        "Momofuku Ando",
+                        "Kikunae Ikeda",
+                        "Akio Morita",
+                        "Soichiro Honda"
+                    ],
+        "answer":  0,
+        "explanation":  "Cup noodles followed in 1971.",
+        "source":  "https://en.wikipedia.org/wiki/Momofuku_Ando",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-020",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "In Zhuangzi\u0027s famous dream, what did he become?",
+        "options":  [
+                        "A butterfly",
+                        "A fish",
+                        "A tiger",
+                        "A crane"
+                    ],
+        "answer":  0,
+        "explanation":  "He wondered who was dreaming.",
+        "source":  "https://en.wikipedia.org/wiki/Zhuang_Zhou",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-021",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Zhuangzi is a central figure of which tradition?",
+        "options":  [
+                        "Daoism",
+                        "Legalism",
+                        "Mohism",
+                        "Shinto"
+                    ],
+        "answer":  0,
+        "explanation":  "Alongside Laozi.",
+        "source":  "https://en.wikipedia.org/wiki/Zhuangzi_(book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Which Japanese noodle made from buckwheat is often eaten on New Year\u0027s Eve?",
+        "options":  [
+                        "Soba",
+                        "Udon",
+                        "Somen",
+                        "Ramen"
+                    ],
+        "answer":  0,
+        "explanation":  "Long noodles suggest long life.",
+        "source":  "https://en.wikipedia.org/wiki/Toshikoshi_soba",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-023",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  3,
+        "question":  "What is the very deep, rumbling Tuvan singing style called?",
+        "options":  [
+                        "Kargyraa",
+                        "Sygyt",
+                        "Fado",
+                        "Yodel"
+                    ],
+        "answer":  0,
+        "explanation":  "It sounds an octave lower.",
+        "source":  "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "k63-024",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Which skull-faced hero is associated with early kamishibai?",
+        "options":  [
+                        "Golden Bat",
+                        "Astro Boy",
+                        "Ultraman",
+                        "Moonlight Mask"
+                    ],
+        "answer":  0,
+        "explanation":  "He is often called an early superhero.",
+        "source":  "https://en.wikipedia.org/wiki/%C5%8Cgon_Bat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which country is Number the Stars set?",
+        "options":  [
+                        "Denmark",
+                        "Norway",
+                        "Poland",
+                        "France"
+                    ],
+        "answer":  0,
+        "explanation":  "The year is 1943.",
+        "source":  "https://en.wikipedia.org/wiki/Number_the_Stars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What was James Herriot\u0027s real name?",
+        "options":  [
+                        "Alf Wight",
+                        "Gerald Durrell",
+                        "Eric Blair",
+                        "John Le Mesurier"
+                    ],
+        "answer":  0,
+        "explanation":  "Herriot was a pen name.",
+        "source":  "https://en.wikipedia.org/wiki/James_Herriot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What feature is Cyrano de Bergerac famous for?",
+        "options":  [
+                        "His large nose",
+                        "His red beard",
+                        "His glass eye",
+                        "His wooden leg"
+                    ],
+        "answer":  0,
+        "explanation":  "It makes him doubt he can be loved.",
+        "source":  "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(play)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote the play Cyrano de Bergerac?",
+        "options":  [
+                        "Edmond Rostand",
+                        "Moliere",
+                        "Victor Hugo",
+                        "Jean Racine"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1897.",
+        "source":  "https://en.wikipedia.org/wiki/Edmond_Rostand",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Our Town?",
+        "options":  [
+                        "Thornton Wilder",
+                        "Arthur Miller",
+                        "Tennessee Williams",
+                        "Eugene O\u0027Neill"
+                    ],
+        "answer":  0,
+        "explanation":  "It won a Pulitzer Prize.",
+        "source":  "https://en.wikipedia.org/wiki/Our_Town",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-006",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which US state does the family in Minari start a farm?",
+        "options":  [
+                        "Arkansas",
+                        "Kansas",
+                        "Oregon",
+                        "Georgia"
+                    ],
+        "answer":  0,
+        "explanation":  "The director grew up there in part.",
+        "source":  "https://en.wikipedia.org/wiki/Minari_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-007",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who won an Academy Award for playing the grandmother in Minari?",
+        "options":  [
+                        "Youn Yuh-jung",
+                        "Michelle Yeoh",
+                        "Zhao Shuzhen",
+                        "Han Ye-ri"
+                    ],
+        "answer":  0,
+        "explanation":  "It was for supporting actress.",
+        "source":  "https://en.wikipedia.org/wiki/Youn_Yuh-jung",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed The Farewell?",
+        "options":  [
+                        "Lulu Wang",
+                        "Chloe Zhao",
+                        "Ang Lee",
+                        "Alice Wu"
+                    ],
+        "answer":  0,
+        "explanation":  "It draws on her family.",
+        "source":  "https://en.wikipedia.org/wiki/The_Farewell_(2019_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-009",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "What two animals are Ernest and Celestine?",
+        "options":  [
+                        "A bear and a mouse",
+                        "A fox and a hare",
+                        "A dog and a cat",
+                        "A wolf and a lamb"
+                    ],
+        "answer":  0,
+        "explanation":  "Their worlds disapprove.",
+        "source":  "https://en.wikipedia.org/wiki/Ernest_%26_Celestine",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "How do Mary and Max mainly communicate?",
+        "options":  [
+                        "By letter",
+                        "By telephone",
+                        "By radio",
+                        "By email"
+                    ],
+        "answer":  0,
+        "explanation":  "They are pen friends.",
+        "source":  "https://en.wikipedia.org/wiki/Mary_and_Max",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-011",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Who directed Mary and Max?",
+        "options":  [
+                        "Adam Elliot",
+                        "Nick Park",
+                        "Henry Selick",
+                        "Peter Lord"
+                    ],
+        "answer":  0,
+        "explanation":  "He works with clay animation.",
+        "source":  "https://en.wikipedia.org/wiki/Adam_Elliot",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-012",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What animals race in the board game Camel Up?",
+        "options":  [
+                        "Camels",
+                        "Horses",
+                        "Turtles",
+                        "Ostriches"
+                    ],
+        "answer":  0,
+        "explanation":  "They can stack up.",
+        "source":  "https://en.wikipedia.org/wiki/Camel_Up",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-013",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "In which year did Camel Up win the Spiel des Jahres?",
+        "options":  [
+                        "2014",
+                        "2008",
+                        "2018",
+                        "2021"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a lively betting game.",
+        "source":  "https://en.wikipedia.org/wiki/Spiel_des_Jahres",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-014",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In Everdell, what do players build beneath a great tree?",
+        "options":  [
+                        "A city",
+                        "A railway",
+                        "A fleet",
+                        "A castle moat"
+                    ],
+        "answer":  0,
+        "explanation":  "Cards become buildings and residents.",
+        "source":  "https://en.wikipedia.org/wiki/Everdell",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-015",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What special ability does the player have in Braid?",
+        "options":  [
+                        "Rewinding time",
+                        "Flying",
+                        "Becoming invisible",
+                        "Reading minds"
+                    ],
+        "answer":  0,
+        "explanation":  "Each world bends time differently.",
+        "source":  "https://en.wikipedia.org/wiki/Braid_(video_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-016",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who created the game Braid?",
+        "options":  [
+                        "Jonathan Blow",
+                        "Toby Fox",
+                        "Eric Barone",
+                        "Jenova Chen"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 2008.",
+        "source":  "https://en.wikipedia.org/wiki/Jonathan_Blow",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-017",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed The Blue Danube?",
+        "options":  [
+                        "Johann Strauss the Younger",
+                        "Franz Schubert",
+                        "Johann Strauss the Elder",
+                        "Franz Lehar"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1867.",
+        "source":  "https://en.wikipedia.org/wiki/The_Blue_Danube",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-018",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "What kind of dance is The Blue Danube?",
+        "options":  [
+                        "A waltz",
+                        "A tango",
+                        "A polka",
+                        "A minuet"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in triple time.",
+        "source":  "https://en.wikipedia.org/wiki/The_Blue_Danube",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-019",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "In which fictional town is Gilmore Girls set?",
+        "options":  [
+                        "Stars Hollow",
+                        "Twin Peaks",
+                        "Pawnee",
+                        "Cabot Cove"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in Connecticut.",
+        "source":  "https://en.wikipedia.org/wiki/Gilmore_Girls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-020",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What is the name of Lorelai\u0027s daughter in Gilmore Girls?",
+        "options":  [
+                        "Rory",
+                        "Lane",
+                        "Paris",
+                        "Sookie"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a keen reader.",
+        "source":  "https://en.wikipedia.org/wiki/Gilmore_Girls",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-021",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Number the Stars?",
+        "options":  [
+                        "Lois Lowry",
+                        "Judith Kerr",
+                        "Jane Yolen",
+                        "Michael Morpurgo"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1989.",
+        "source":  "https://en.wikipedia.org/wiki/Number_the_Stars",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which region does James Herriot\u0027s vet work?",
+        "options":  [
+                        "The Yorkshire Dales",
+                        "The Cotswolds",
+                        "The Scottish Highlands",
+                        "Cornwall"
+                    ],
+        "answer":  0,
+        "explanation":  "Farmers there keep him busy.",
+        "source":  "https://en.wikipedia.org/wiki/All_Creatures_Great_and_Small",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-023",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Which character in Our Town speaks directly to the audience as narrator?",
+        "options":  [
+                        "The Stage Manager",
+                        "The Mayor",
+                        "The Doctor",
+                        "The Milkman"
+                    ],
+        "answer":  0,
+        "explanation":  "He guides the whole play.",
+        "source":  "https://en.wikipedia.org/wiki/Our_Town",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
+    {
+        "id":  "e63-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What event is staged as a pretext to gather the family in The Farewell?",
+        "options":  [
+                        "A wedding",
+                        "A birthday",
+                        "A funeral",
+                        "A graduation"
+                    ],
+        "answer":  0,
+        "explanation":  "It lets everyone say goodbye.",
+        "source":  "https://en.wikipedia.org/wiki/The_Farewell_(2019_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
     }
 ]
