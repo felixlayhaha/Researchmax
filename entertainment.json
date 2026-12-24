@@ -13305,5 +13305,200 @@
         "start":  "The Christmas episodes are especially popular.",
         "together":  "Cast your neighbours as a village council, kindly.",
         "ask":  "Who changed minds by simply doing the job well?"
+    },
+    {
+        "id":  "ent-pick-884",
+        "theme":  "e2",
+        "title":  "Moonlight Sonata",
+        "hook":  "Soft rolling notes open a piano sonata that ends in a storm.",
+        "medium":  "Piano sonata · Austria · 1801",
+        "body":  [
+                     "Beethoven called it a sonata in the manner of a fantasy; the famous nickname came later from a critic.",
+                     "The hushed first movement gives way to a light dance and a furious finale.",
+                     "Hearing all three changes how the opening sounds."
+                 ],
+        "start":  "Listen to the whole work, about fifteen minutes.",
+        "together":  "Each describe the picture it brings to mind.",
+        "ask":  "What hides beneath your calm moments?"
+    },
+    {
+        "id":  "ent-pick-885",
+        "theme":  "e14",
+        "title":  "Bach: The Brandenburg Concertos",
+        "hook":  "Six lively works in which small groups of instruments chase and answer one another.",
+        "medium":  "Orchestral music · Germany · 1721",
+        "body":  [
+                     "Bach presented the set to the Margrave of Brandenburg.",
+                     "Each concerto uses a different mix, from trumpet and recorder to violas and harpsichord.",
+                     "Bright and intricate, they are easy to enjoy and endlessly detailed."
+                 ],
+        "start":  "Try the third concerto first.",
+        "together":  "Pick one instrument each and follow it.",
+        "ask":  "Where does taking turns work beautifully?"
+    },
+    {
+        "id":  "ent-pick-886",
+        "theme":  "e7",
+        "title":  "The Magic Flute",
+        "hook":  "A prince, a bird-catcher and an enchanted instrument on a quest full of trials.",
+        "medium":  "Opera · Austria · 1791",
+        "body":  [
+                     "Mozart mixes comedy, fairy tale and solemn ceremony.",
+                     "The Queen of the Night sings one of the most dazzling arias of all.",
+                     "Some attitudes in the text are dated, but the music delights all ages."
+                 ],
+        "start":  "A filmed production with subtitles is a good first visit.",
+        "together":  "Try the bird-catcher\u0027s tune on a recorder or by whistling.",
+        "ask":  "Which trial would you find hardest?"
+    },
+    {
+        "id":  "ent-pick-887",
+        "theme":  "e9",
+        "title":  "La Bohème",
+        "hook":  "Young, poor artists in Paris fall in love as winter bites.",
+        "medium":  "Opera · Italy · 1896",
+        "body":  [
+                     "Puccini moves quickly from attic jokes to a tender meeting over a lost key.",
+                     "Mimi\u0027s illness shadows the romance.",
+                     "It is short, melodious and a kind introduction to opera."
+                 ],
+        "start":  "Read the four-act story first.",
+        "together":  "Listen to the first love scene by candlelight.",
+        "ask":  "What did you share when money was short?"
+    },
+    {
+        "id":  "ent-pick-888",
+        "theme":  "e16",
+        "title":  "La Traviata",
+        "hook":  "A celebrated Parisian hostess gives up happiness for the sake of a family\u0027s reputation.",
+        "medium":  "Opera · Italy · 1853",
+        "body":  [
+                     "Verdi adapts a story by Alexandre Dumas the younger.",
+                     "The drinking song is famous, but the quiet confrontations are the heart.",
+                     "It asks who judges and who pays."
+                 ],
+        "start":  "Watch the second act closely.",
+        "together":  "Argue about whether the father was right to ask.",
+        "ask":  "Whose reputation is protected at another\u0027s cost?"
+    },
+    {
+        "id":  "ent-pick-889",
+        "theme":  "e12",
+        "title":  "Eine kleine Nachtmusik",
+        "hook":  "A sparkling serenade whose opening almost everyone knows.",
+        "medium":  "Serenade for strings · Austria · 1787",
+        "body":  [
+                     "Mozart wrote four compact movements for strings.",
+                     "The surviving work is clear, graceful and cheerful.",
+                     "Familiarity hides how neatly each idea is placed."
+                 ],
+        "start":  "Listen beyond the first movement.",
+        "together":  "Make up a dance for the minuet.",
+        "ask":  "What familiar thing deserves a second hearing?"
+    },
+    {
+        "id":  "ent-pick-890",
+        "theme":  "e11",
+        "title":  "Chess",
+        "hook":  "Sixteen pieces each, and a battle of plans on sixty-four squares.",
+        "medium":  "Board game · India to Europe · ancient origins",
+        "body":  [
+                     "It grew from an Indian game and travelled through Persia and the Arab world.",
+                     "The modern powerful queen appeared in Europe around the late fifteenth century.",
+                     "It is free to learn and can be studied for a lifetime."
+                 ],
+        "start":  "Teach a few pieces at a time with mini-games.",
+        "together":  "Play slowly and explain your moves to each other.",
+        "ask":  "Do you plan ahead or react?"
+    },
+    {
+        "id":  "ent-pick-891",
+        "theme":  "e10",
+        "title":  "7 Wonders",
+        "hook":  "Build an ancient city and its wonder by passing cards around the table.",
+        "medium":  "Card game · France and Belgium · 2010",
+        "body":  [
+                     "Antoine Bauza\u0027s players choose a card, then pass the rest to a neighbour.",
+                     "Science, trade, war and monuments offer different routes to victory.",
+                     "Everyone plays at once, so larger groups do not wait long."
+                 ],
+        "start":  "Play one practice age with cards face up.",
+        "together":  "Name your city and its greatest achievement.",
+        "ask":  "What would you build to be remembered?"
+    },
+    {
+        "id":  "ent-pick-892",
+        "theme":  "e8",
+        "title":  "Agricola",
+        "hook":  "Turn a wooden hut and a plot of ground into a working farm before the harvest.",
+        "medium":  "Board game · Germany · 2007",
+        "body":  [
+                     "Uwe Rosenberg\u0027s players place family members to gather, plough, fence and breed.",
+                     "Feeding everyone is a constant worry.",
+                     "It is demanding and satisfying, with a gentler family version."
+                 ],
+        "start":  "Use the family rules first.",
+        "together":  "Compare farms at the end rather than only scores.",
+        "ask":  "What must you secure before you can grow?"
+    },
+    {
+        "id":  "ent-pick-893",
+        "theme":  "e4",
+        "title":  "Sushi Go!",
+        "hook":  "Grab the best combination of dishes before the plate moves on.",
+        "medium":  "Card game · Australia · 2013",
+        "body":  [
+                     "Phil Walker-Harding boils card drafting down to a few minutes.",
+                     "Cute dumplings and rolls score in different ways.",
+                     "Young children can learn it quickly, and adults still scheme."
+                 ],
+        "start":  "One round teaches everything.",
+        "together":  "Invent a new dish card and its scoring rule.",
+        "ask":  "Do you take what you want or block others?"
+    },
+    {
+        "id":  "ent-pick-894",
+        "theme":  "e6",
+        "title":  "Dobble",
+        "hook":  "Any two cards share exactly one picture. Who spots it first?",
+        "medium":  "Card game · France · 2009",
+        "body":  [
+                     "Also sold as Spot It!, it rests on a neat piece of mathematics.",
+                     "Several mini-games keep it lively.",
+                     "Children often beat adults, which delights them."
+                 ],
+        "start":  "Start with the simplest tower game.",
+        "together":  "Try to build a tiny version with four symbols.",
+        "ask":  "What do you overlook that others see at once?"
+    },
+    {
+        "id":  "ent-pick-895",
+        "theme":  "e3",
+        "title":  "Jenga",
+        "hook":  "Pull a block, place it on top and hope the tower holds.",
+        "medium":  "Dexterity game · UK · 1983",
+        "body":  [
+                     "Leslie Scott developed it from a family pastime with wooden blocks.",
+                     "The rules take seconds; the tension lasts.",
+                     "Laughter at the crash is as much fun as winning."
+                 ],
+        "start":  "Play on a sturdy low table.",
+        "together":  "Write a kind question on some blocks to answer when drawn.",
+        "ask":  "Which support in your life should not be pulled?"
+    },
+    {
+        "id":  "ent-pick-896",
+        "theme":  "e18",
+        "title":  "Oxenfree",
+        "hook":  "Teenagers on a night trip to an island tune a radio and hear something they should not.",
+        "medium":  "Video game · US · 2016",
+        "body":  [
+                     "Night School Studio\u0027s story unfolds through natural overlapping talk.",
+                     "Your replies shape friendships and the ending.",
+                     "It is eerie, thoughtful and fairly short."
+                 ],
+        "start":  "For teens and adults who like a mild chill.",
+        "together":  "Decide each reply by discussion.",
+        "ask":  "Which words would you take back if you could?"
     }
 ]

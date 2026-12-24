@@ -65396,5 +65396,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  72
+    },
+    {
+        "id":  "k73-001",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "Which city was Japan\u0027s imperial capital for over a thousand years from 794?",
+        "options":  [
+                        "Kyoto",
+                        "Osaka",
+                        "Nagoya",
+                        "Sapporo"
+                    ],
+        "answer":  0,
+        "explanation":  "It was called Heian-kyo.",
+        "source":  "https://en.wikipedia.org/wiki/Kyoto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-002",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which plant gives green and black tea?",
+        "options":  [
+                        "Camellia sinensis",
+                        "Coffea arabica",
+                        "Mentha spicata",
+                        "Theobroma cacao"
+                    ],
+        "answer":  0,
+        "explanation":  "Processing makes the difference.",
+        "source":  "https://en.wikipedia.org/wiki/Camellia_sinensis",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-003",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What is the chemical name of common salt?",
+        "options":  [
+                        "Sodium chloride",
+                        "Calcium carbonate",
+                        "Potassium nitrate",
+                        "Sodium bicarbonate"
+                    ],
+        "answer":  0,
+        "explanation":  "It forms cubic crystals.",
+        "source":  "https://en.wikipedia.org/wiki/Sodium_chloride",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-004",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "About how far can an owl turn its head?",
+        "options":  [
+                        "270 degrees",
+                        "360 degrees",
+                        "90 degrees",
+                        "450 degrees"
+                    ],
+        "answer":  0,
+        "explanation":  "Not a full circle.",
+        "source":  "https://en.wikipedia.org/wiki/Owl",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What determines whether a sea turtle embryo becomes male or female?",
+        "options":  [
+                        "Sand temperature",
+                        "Moon phase",
+                        "Egg size",
+                        "Water salinity"
+                    ],
+        "answer":  0,
+        "explanation":  "Warmer nests give more females.",
+        "source":  "https://en.wikipedia.org/wiki/Temperature-dependent_sex_determination",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-006",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "What is a developed solo song in an opera called?",
+        "options":  [
+                        "Aria",
+                        "Recitative",
+                        "Overture",
+                        "Libretto"
+                    ],
+        "answer":  0,
+        "explanation":  "It expresses feeling.",
+        "source":  "https://en.wikipedia.org/wiki/Aria",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-007",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which language supplies most ballet terms?",
+        "options":  [
+                        "French",
+                        "Italian",
+                        "Russian",
+                        "German"
+                    ],
+        "answer":  0,
+        "explanation":  "The French court shaped training.",
+        "source":  "https://en.wikipedia.org/wiki/Glossary_of_ballet",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-008",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  2,
+        "question":  "What is the Chinese name for the game of Go?",
+        "options":  [
+                        "Weiqi",
+                        "Xiangqi",
+                        "Mahjong",
+                        "Shogi"
+                    ],
+        "answer":  0,
+        "explanation":  "Baduk is the Korean name.",
+        "source":  "https://en.wikipedia.org/wiki/Go_(game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-009",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Which mapmaker published a famous navigation projection in 1569?",
+        "options":  [
+                        "Gerardus Mercator",
+                        "Abraham Ortelius",
+                        "Ptolemy",
+                        "Martin Waldseemuller"
+                    ],
+        "answer":  0,
+        "explanation":  "It enlarges polar regions.",
+        "source":  "https://en.wikipedia.org/wiki/Mercator_projection",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-010",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Who built the first pendulum clock in 1656?",
+        "options":  [
+                        "Christiaan Huygens",
+                        "Galileo Galilei",
+                        "Isaac Newton",
+                        "Robert Hooke"
+                    ],
+        "answer":  0,
+        "explanation":  "It was much more accurate.",
+        "source":  "https://en.wikipedia.org/wiki/Pendulum_clock",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Who proposed the name Dinosauria in 1842?",
+        "options":  [
+                        "Richard Owen",
+                        "Charles Darwin",
+                        "Georges Cuvier",
+                        "Othniel Marsh"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an anatomist.",
+        "source":  "https://en.wikipedia.org/wiki/Richard_Owen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-012",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which thinker influentially argued for separating government powers?",
+        "options":  [
+                        "Montesquieu",
+                        "Machiavelli",
+                        "Hobbes",
+                        "Bentham"
+                    ],
+        "answer":  0,
+        "explanation":  "Power should check power.",
+        "source":  "https://en.wikipedia.org/wiki/Montesquieu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-013",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What adds a wish to help to feeling for someone?",
+        "options":  [
+                        "Compassion",
+                        "Contagion",
+                        "Mimicry",
+                        "Projection"
+                    ],
+        "answer":  0,
+        "explanation":  "It steadies care.",
+        "source":  "https://en.wikipedia.org/wiki/Compassion",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-014",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which Kyoto temple garden has fifteen stones in raked gravel?",
+        "options":  [
+                        "Ryoan-ji",
+                        "Todai-ji",
+                        "Senso-ji",
+                        "Horyu-ji"
+                    ],
+        "answer":  0,
+        "explanation":  "Not all are visible at once.",
+        "source":  "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-015",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  3,
+        "question":  "Who wrote the eighth-century Classic of Tea?",
+        "options":  [
+                        "Lu Yu",
+                        "Li Bai",
+                        "Du Fu",
+                        "Sima Qian"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a famous treatise.",
+        "source":  "https://en.wikipedia.org/wiki/Lu_Yu",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-016",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which element is often added to salt for public health?",
+        "options":  [
+                        "Iodine",
+                        "Iron",
+                        "Zinc",
+                        "Copper"
+                    ],
+        "answer":  0,
+        "explanation":  "It helps the thyroid.",
+        "source":  "https://en.wikipedia.org/wiki/Iodised_salt",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-017",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What do owls cough up containing bones and fur?",
+        "options":  [
+                        "Pellets",
+                        "Cocoons",
+                        "Casts of sand",
+                        "Galls"
+                    ],
+        "answer":  0,
+        "explanation":  "They reveal diet.",
+        "source":  "https://en.wikipedia.org/wiki/Pellet_(ornithology)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-018",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which is the largest sea turtle?",
+        "options":  [
+                        "Leatherback",
+                        "Hawksbill",
+                        "Green",
+                        "Olive ridley"
+                    ],
+        "answer":  0,
+        "explanation":  "It eats jellyfish.",
+        "source":  "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-019",
+        "section":  "knowledge",
+        "genre":  "Pop Culture \u0026 Media",
+        "difficulty":  3,
+        "question":  "In Go, what are the empty points next to a group called?",
+        "options":  [
+                        "Liberties",
+                        "Eyes only",
+                        "Gates",
+                        "Files"
+                    ],
+        "answer":  0,
+        "explanation":  "Filling them captures.",
+        "source":  "https://en.wikipedia.org/wiki/Rules_of_Go",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-020",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Atomic clocks define the second using which element?",
+        "options":  [
+                        "Caesium",
+                        "Uranium",
+                        "Helium",
+                        "Carbon"
+                    ],
+        "answer":  0,
+        "explanation":  "Since 1967.",
+        "source":  "https://en.wikipedia.org/wiki/Caesium_standard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-021",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which living animals are descended from dinosaurs?",
+        "options":  [
+                        "Birds",
+                        "Crocodiles",
+                        "Lizards",
+                        "Turtles"
+                    ],
+        "answer":  0,
+        "explanation":  "They are living dinosaurs.",
+        "source":  "https://en.wikipedia.org/wiki/Origin_of_birds",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-022",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Which composer wrote Orfeo in 1607?",
+        "options":  [
+                        "Monteverdi",
+                        "Vivaldi",
+                        "Handel",
+                        "Purcell"
+                    ],
+        "answer":  0,
+        "explanation":  "An early opera masterpiece.",
+        "source":  "https://en.wikipedia.org/wiki/L%27Orfeo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-023",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "How many times has the US Constitution been amended?",
+        "options":  [
+                        "27",
+                        "10",
+                        "50",
+                        "100"
+                    ],
+        "answer":  0,
+        "explanation":  "The first ten are the Bill of Rights.",
+        "source":  "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "k73-024",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Compared with Greenland, roughly how much larger is Africa?",
+        "options":  [
+                        "About fourteen times",
+                        "About twice",
+                        "About the same",
+                        "About fifty times"
+                    ],
+        "answer":  0,
+        "explanation":  "Mercator hides this.",
+        "source":  "https://en.wikipedia.org/wiki/Mercator_projection",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-001",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed the Moonlight Sonata?",
+        "options":  [
+                        "Beethoven",
+                        "Chopin",
+                        "Liszt",
+                        "Haydn"
+                    ],
+        "answer":  0,
+        "explanation":  "The nickname came later.",
+        "source":  "https://en.wikipedia.org/wiki/Piano_Sonata_No._14_(Beethoven)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-002",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed the Brandenburg Concertos?",
+        "options":  [
+                        "J. S. Bach",
+                        "Handel",
+                        "Vivaldi",
+                        "Telemann"
+                    ],
+        "answer":  0,
+        "explanation":  "There are six.",
+        "source":  "https://en.wikipedia.org/wiki/Brandenburg_Concertos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-003",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which character sings a dazzling high aria in The Magic Flute?",
+        "options":  [
+                        "The Queen of the Night",
+                        "Pamina",
+                        "Papagena",
+                        "Sarastro"
+                    ],
+        "answer":  0,
+        "explanation":  "Mozart wrote it.",
+        "source":  "https://en.wikipedia.org/wiki/Queen_of_the_Night_(The_Magic_Flute)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-004",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed La Boheme?",
+        "options":  [
+                        "Puccini",
+                        "Verdi",
+                        "Rossini",
+                        "Donizetti"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1896.",
+        "source":  "https://en.wikipedia.org/wiki/La_boh%C3%A8me",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-005",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Who composed La Traviata?",
+        "options":  [
+                        "Verdi",
+                        "Puccini",
+                        "Bellini",
+                        "Wagner"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1853.",
+        "source":  "https://en.wikipedia.org/wiki/La_traviata",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-006",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "What does Eine kleine Nachtmusik mean?",
+        "options":  [
+                        "A little night music",
+                        "A small morning song",
+                        "A short winter tale",
+                        "A quiet dance"
+                    ],
+        "answer":  0,
+        "explanation":  "Mozart wrote it in 1787.",
+        "source":  "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-007",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many squares are on a chessboard?",
+        "options":  [
+                        "64",
+                        "81",
+                        "100",
+                        "49"
+                    ],
+        "answer":  0,
+        "explanation":  "Eight by eight.",
+        "source":  "https://en.wikipedia.org/wiki/Chessboard",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-008",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed 7 Wonders?",
+        "options":  [
+                        "Antoine Bauza",
+                        "Klaus Teuber",
+                        "Reiner Knizia",
+                        "Uwe Rosenberg"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a drafting game.",
+        "source":  "https://en.wikipedia.org/wiki/7_Wonders_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-009",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What do players build in Agricola?",
+        "options":  [
+                        "A farm",
+                        "A railway",
+                        "A space base",
+                        "A cathedral"
+                    ],
+        "answer":  0,
+        "explanation":  "Family members do the work.",
+        "source":  "https://en.wikipedia.org/wiki/Agricola_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-010",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What kind of food is pictured in Sushi Go!?",
+        "options":  [
+                        "Japanese dishes",
+                        "Italian pasta",
+                        "Mexican tacos",
+                        "Indian curries"
+                    ],
+        "answer":  0,
+        "explanation":  "Cards are drafted.",
+        "source":  "https://en.wikipedia.org/wiki/Sushi_Go!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-011",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "How many symbols do any two Dobble cards share?",
+        "options":  [
+                        "Exactly one",
+                        "Two",
+                        "None",
+                        "Three"
+                    ],
+        "answer":  0,
+        "explanation":  "It rests on mathematics.",
+        "source":  "https://en.wikipedia.org/wiki/Dobble",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-012",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do players pull from the tower in Jenga?",
+        "options":  [
+                        "Wooden blocks",
+                        "Cards",
+                        "Marbles",
+                        "Rings"
+                    ],
+        "answer":  0,
+        "explanation":  "They place them on top.",
+        "source":  "https://en.wikipedia.org/wiki/Jenga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-013",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What device do the teenagers tune in Oxenfree?",
+        "options":  [
+                        "A radio",
+                        "A telescope",
+                        "A television",
+                        "A compass"
+                    ],
+        "answer":  0,
+        "explanation":  "Strange signals follow.",
+        "source":  "https://en.wikipedia.org/wiki/Oxenfree",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-014",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  3,
+        "question":  "To whom did Bach present the set of six concertos?",
+        "options":  [
+                        "The Margrave of Brandenburg",
+                        "The King of France",
+                        "The Pope",
+                        "The Tsar"
+                    ],
+        "answer":  0,
+        "explanation":  "Hence the name.",
+        "source":  "https://en.wikipedia.org/wiki/Brandenburg_Concertos",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-015",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which instrument gives The Magic Flute its title, apart from the voice?",
+        "options":  [
+                        "A flute",
+                        "A harp",
+                        "A violin",
+                        "A horn"
+                    ],
+        "answer":  0,
+        "explanation":  "It has magical power.",
+        "source":  "https://en.wikipedia.org/wiki/The_Magic_Flute",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-016",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "In which city is La Boheme set?",
+        "options":  [
+                        "Paris",
+                        "Rome",
+                        "Vienna",
+                        "Milan"
+                    ],
+        "answer":  0,
+        "explanation":  "Artists in a garret.",
+        "source":  "https://en.wikipedia.org/wiki/La_boh%C3%A8me",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-017",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  3,
+        "question":  "Which writer\u0027s story was La Traviata based on?",
+        "options":  [
+                        "Alexandre Dumas the younger",
+                        "Victor Hugo",
+                        "Balzac",
+                        "Flaubert"
+                    ],
+        "answer":  0,
+        "explanation":  "The Lady of the Camellias.",
+        "source":  "https://en.wikipedia.org/wiki/The_Lady_of_the_Camellias",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-018",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "In which country did chess\u0027s ancestor arise?",
+        "options":  [
+                        "India",
+                        "Egypt",
+                        "Mexico",
+                        "Norway"
+                    ],
+        "answer":  0,
+        "explanation":  "It spread through Persia.",
+        "source":  "https://en.wikipedia.org/wiki/History_of_chess",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-019",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "What movement opens the Moonlight Sonata?",
+        "options":  [
+                        "A slow, hushed one",
+                        "A fast march",
+                        "A fugue for voices",
+                        "A waltz"
+                    ],
+        "answer":  0,
+        "explanation":  "The finale is stormy.",
+        "source":  "https://en.wikipedia.org/wiki/Piano_Sonata_No._14_(Beethoven)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who developed Jenga?",
+        "options":  [
+                        "Leslie Scott",
+                        "Elizabeth Magie",
+                        "Alfred Butts",
+                        "Erno Rubik"
+                    ],
+        "answer":  0,
+        "explanation":  "From a family pastime.",
+        "source":  "https://en.wikipedia.org/wiki/Jenga",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who designed Sushi Go!?",
+        "options":  [
+                        "Phil Walker-Harding",
+                        "Matt Leacock",
+                        "Jamey Stegmaier",
+                        "Alan Moon"
+                    ],
+        "answer":  0,
+        "explanation":  "He is Australian.",
+        "source":  "https://en.wikipedia.org/wiki/Sushi_Go!",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is the other English name for Dobble?",
+        "options":  [
+                        "Spot It!",
+                        "Snap Up",
+                        "Match Point",
+                        "Quick Eye"
+                    ],
+        "answer":  0,
+        "explanation":  "Used in some markets.",
+        "source":  "https://en.wikipedia.org/wiki/Dobble",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-023",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "What kind of ensemble is Eine kleine Nachtmusik written for?",
+        "options":  [
+                        "Strings",
+                        "Brass band",
+                        "Solo piano",
+                        "Choir"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a serenade.",
+        "source":  "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
+    },
+    {
+        "id":  "e73-024",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Who designed Agricola?",
+        "options":  [
+                        "Uwe Rosenberg",
+                        "Bruno Cathala",
+                        "Vlaada Chvatil",
+                        "Richard Garfield"
+                    ],
+        "answer":  0,
+        "explanation":  "Also known for Patchwork.",
+        "source":  "https://en.wikipedia.org/wiki/Uwe_Rosenberg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  73
     }
 ]
