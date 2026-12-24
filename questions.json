@@ -55364,5 +55364,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  61
+    },
+    {
+        "id":  "k62-001",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What is the broad central way of Teotihuacan now called?",
+        "options":  [
+                        "The Avenue of the Dead",
+                        "The Sacred Way",
+                        "The Royal Road",
+                        "The Street of Kings"
+                    ],
+        "answer":  0,
+        "explanation":  "The great pyramids stand along it.",
+        "source":  "https://en.wikipedia.org/wiki/Teotihuacan",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-002",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which volcanic glass was central to Teotihuacan\u0027s craft and trade?",
+        "options":  [
+                        "Obsidian",
+                        "Pumice",
+                        "Quartz",
+                        "Jet"
+                    ],
+        "answer":  0,
+        "explanation":  "It made sharp tools.",
+        "source":  "https://en.wikipedia.org/wiki/Obsidian",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-003",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  1,
+        "question":  "What kind of vessel was found buried at Sutton Hoo?",
+        "options":  [
+                        "A ship",
+                        "A chariot",
+                        "A sledge",
+                        "A barge of stone"
+                    ],
+        "answer":  0,
+        "explanation":  "Rivets showed its outline.",
+        "source":  "https://en.wikipedia.org/wiki/Sutton_Hoo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-004",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  2,
+        "question":  "Who began the 1939 excavation of the great mound at Sutton Hoo?",
+        "options":  [
+                        "Basil Brown",
+                        "Howard Carter",
+                        "Arthur Evans",
+                        "Mortimer Wheeler"
+                    ],
+        "answer":  0,
+        "explanation":  "Edith Pretty engaged him.",
+        "source":  "https://en.wikipedia.org/wiki/Basil_Brown",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-005",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Vera Rubin\u0027s galaxy measurements gave strong evidence for what?",
+        "options":  [
+                        "Dark matter",
+                        "Antimatter",
+                        "Gravitational waves",
+                        "Neutron stars"
+                    ],
+        "answer":  0,
+        "explanation":  "Outer stars moved too fast.",
+        "source":  "https://en.wikipedia.org/wiki/Vera_Rubin",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-006",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  2,
+        "question":  "Under which male name did Sophie Germain first correspond?",
+        "options":  [
+                        "Monsieur Le Blanc",
+                        "Monsieur Dupont",
+                        "Monsieur Noir",
+                        "Monsieur Martin"
+                    ],
+        "answer":  0,
+        "explanation":  "She wrote to Lagrange and Gauss.",
+        "source":  "https://en.wikipedia.org/wiki/Sophie_Germain",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-007",
+        "section":  "knowledge",
+        "genre":  "Mathematics \u0026 Logic",
+        "difficulty":  3,
+        "question":  "Which of these is a Sophie Germain prime?",
+        "options":  [
+                        "11",
+                        "7",
+                        "13",
+                        "17"
+                    ],
+        "answer":  0,
+        "explanation":  "Twice 11 plus 1 is 23, also prime.",
+        "source":  "https://en.wikipedia.org/wiki/Safe_and_Sophie_Germain_primes",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-008",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Why do beavers build dams?",
+        "options":  [
+                        "To create deep, safe water",
+                        "To catch fish to eat",
+                        "To keep warm in summer",
+                        "To attract birds"
+                    ],
+        "answer":  0,
+        "explanation":  "They are vegetarians.",
+        "source":  "https://en.wikipedia.org/wiki/Beaver_dam",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-009",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What gives a beaver\u0027s front teeth their orange colour?",
+        "options":  [
+                        "Iron in the enamel",
+                        "Tree sap stains",
+                        "Carrots",
+                        "Rust from water"
+                    ],
+        "answer":  0,
+        "explanation":  "It also strengthens them.",
+        "source":  "https://en.wikipedia.org/wiki/Beaver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-010",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "What shape are ginkgo leaves?",
+        "options":  [
+                        "Like a fan",
+                        "Like a needle",
+                        "Like a star",
+                        "Like a heart"
+                    ],
+        "answer":  0,
+        "explanation":  "The veins fork outward.",
+        "source":  "https://en.wikipedia.org/wiki/Ginkgo_biloba",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-011",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which country is fado from?",
+        "options":  [
+                        "Portugal",
+                        "Spain",
+                        "Italy",
+                        "Brazil"
+                    ],
+        "answer":  0,
+        "explanation":  "It is linked with Lisbon.",
+        "source":  "https://en.wikipedia.org/wiki/Fado",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-012",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  2,
+        "question":  "Who was the most celebrated fado singer of the twentieth century?",
+        "options":  [
+                        "Amalia Rodrigues",
+                        "Cesaria Evora",
+                        "Edith Piaf",
+                        "Mercedes Sosa"
+                    ],
+        "answer":  0,
+        "explanation":  "She carried fado worldwide.",
+        "source":  "https://en.wikipedia.org/wiki/Am%C3%A1lia_Rodrigues",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-013",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "What are the small pieces of a mosaic called?",
+        "options":  [
+                        "Tesserae",
+                        "Frescoes",
+                        "Gargoyles",
+                        "Friezes"
+                    ],
+        "answer":  0,
+        "explanation":  "They are cut from stone or glass.",
+        "source":  "https://en.wikipedia.org/wiki/Tessera",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-014",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "In which buried town was the Alexander Mosaic found?",
+        "options":  [
+                        "Pompeii",
+                        "Ostia",
+                        "Troy",
+                        "Petra"
+                    ],
+        "answer":  0,
+        "explanation":  "It decorated a large house.",
+        "source":  "https://en.wikipedia.org/wiki/Alexander_Mosaic",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-015",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What was the name of the canoe that sailed from Hawaii to Tahiti in 1976 without instruments?",
+        "options":  [
+                        "Hokulea",
+                        "Kon-Tiki",
+                        "Endeavour",
+                        "Ra"
+                    ],
+        "answer":  0,
+        "explanation":  "Mau Piailug navigated.",
+        "source":  "https://en.wikipedia.org/wiki/H%C5%8Dk%C5%ABle%CA%BBa",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-016",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which thinker advised not imposing on others what you yourself do not desire?",
+        "options":  [
+                        "Confucius",
+                        "Machiavelli",
+                        "Nietzsche",
+                        "Hobbes"
+                    ],
+        "answer":  0,
+        "explanation":  "It appears in the Analects.",
+        "source":  "https://en.wikipedia.org/wiki/Golden_Rule",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-017",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "The Zeigarnik effect concerns memory for which kind of task?",
+        "options":  [
+                        "Unfinished tasks",
+                        "Very easy tasks",
+                        "Group tasks",
+                        "Night-time tasks"
+                    ],
+        "answer":  0,
+        "explanation":  "Later studies question how reliable it is.",
+        "source":  "https://en.wikipedia.org/wiki/Zeigarnik_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-018",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "What does Unicode assign to every character?",
+        "options":  [
+                        "A unique number",
+                        "A colour",
+                        "A sound",
+                        "A font"
+                    ],
+        "answer":  0,
+        "explanation":  "Fonts decide the appearance.",
+        "source":  "https://en.wikipedia.org/wiki/Unicode",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-019",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "What is the most widely used Unicode encoding on the web?",
+        "options":  [
+                        "UTF-8",
+                        "ASCII",
+                        "Morse",
+                        "JPEG"
+                    ],
+        "answer":  0,
+        "explanation":  "It keeps old English text valid.",
+        "source":  "https://en.wikipedia.org/wiki/UTF-8",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-020",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "Which country established a parliamentary ombudsman in 1809?",
+        "options":  [
+                        "Sweden",
+                        "France",
+                        "Japan",
+                        "Canada"
+                    ],
+        "answer":  0,
+        "explanation":  "The word is Swedish.",
+        "source":  "https://en.wikipedia.org/wiki/Parliamentary_Ombudsmen_(Sweden)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-021",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  1,
+        "question":  "What does an ombudsman mainly do?",
+        "options":  [
+                        "Investigates complaints",
+                        "Commands the army",
+                        "Prints money",
+                        "Writes school exams"
+                    ],
+        "answer":  0,
+        "explanation":  "Findings often recommend a remedy.",
+        "source":  "https://en.wikipedia.org/wiki/Ombudsman",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-022",
+        "section":  "knowledge",
+        "genre":  "Medieval \u0026 Early Modern History",
+        "difficulty":  3,
+        "question":  "Which king is often thought to be honoured by the great Sutton Hoo burial?",
+        "options":  [
+                        "Raedwald",
+                        "Alfred",
+                        "Offa",
+                        "Canute"
+                    ],
+        "answer":  0,
+        "explanation":  "The identification is not proven.",
+        "source":  "https://en.wikipedia.org/wiki/R%C3%A6dwald_of_East_Anglia",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-023",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Which three places mark the corners of the Polynesian Triangle?",
+        "options":  [
+                        "Hawaii, New Zealand and Rapa Nui",
+                        "Japan, Fiji and Peru",
+                        "Samoa, Guam and Alaska",
+                        "Tahiti, Australia and Chile"
+                    ],
+        "answer":  0,
+        "explanation":  "It spans a huge area of ocean.",
+        "source":  "https://en.wikipedia.org/wiki/Polynesian_Triangle",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "k62-024",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which effect lets astronomers measure whether gas is moving toward or away from us?",
+        "options":  [
+                        "The Doppler effect",
+                        "The greenhouse effect",
+                        "The placebo effect",
+                        "The photoelectric effect"
+                    ],
+        "answer":  0,
+        "explanation":  "Light shifts toward blue or red.",
+        "source":  "https://en.wikipedia.org/wiki/Doppler_effect",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What kind of animal is Charlotte in Charlotte\u0027s Web?",
+        "options":  [
+                        "A spider",
+                        "A pig",
+                        "A goose",
+                        "A rat"
+                    ],
+        "answer":  0,
+        "explanation":  "She saves Wilbur with words.",
+        "source":  "https://en.wikipedia.org/wiki/Charlotte%27s_Web",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The Railway Children?",
+        "options":  [
+                        "E. Nesbit",
+                        "Beatrix Potter",
+                        "Kenneth Grahame",
+                        "L. M. Montgomery"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1906.",
+        "source":  "https://en.wikipedia.org/wiki/The_Railway_Children",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-003",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Which country did Pippi Longstocking\u0027s author come from?",
+        "options":  [
+                        "Sweden",
+                        "Norway",
+                        "Denmark",
+                        "Finland"
+                    ],
+        "answer":  0,
+        "explanation":  "Astrid Lindgren wrote the books.",
+        "source":  "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-004",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote A Wrinkle in Time?",
+        "options":  [
+                        "Madeleine L\u0027Engle",
+                        "Lois Lowry",
+                        "Susan Cooper",
+                        "C. S. Lewis"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Newbery Medal.",
+        "source":  "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-005",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What is the name of the boy stranded in Hatchet?",
+        "options":  [
+                        "Brian",
+                        "Milo",
+                        "Jonas",
+                        "Sam"
+                    ],
+        "answer":  0,
+        "explanation":  "He is thirteen.",
+        "source":  "https://en.wikipedia.org/wiki/Hatchet_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-006",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Braiding Sweetgrass?",
+        "options":  [
+                        "Robin Wall Kimmerer",
+                        "Rachel Carson",
+                        "Annie Dillard",
+                        "Mary Oliver"
+                    ],
+        "answer":  0,
+        "explanation":  "She is a botanist.",
+        "source":  "https://en.wikipedia.org/wiki/Braiding_Sweetgrass",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-007",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which hotel is Count Rostov confined in A Gentleman in Moscow?",
+        "options":  [
+                        "The Metropol",
+                        "The Ritz",
+                        "The Savoy",
+                        "The Astoria"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a real Moscow hotel.",
+        "source":  "https://en.wikipedia.org/wiki/A_Gentleman_in_Moscow",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-008",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "In which city do Jesse and Celine spend the night in Before Sunrise?",
+        "options":  [
+                        "Vienna",
+                        "Paris",
+                        "Prague",
+                        "Venice"
+                    ],
+        "answer":  0,
+        "explanation":  "They leave a train there.",
+        "source":  "https://en.wikipedia.org/wiki/Before_Sunrise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-009",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Before Sunrise?",
+        "options":  [
+                        "Richard Linklater",
+                        "Sofia Coppola",
+                        "Noah Baumbach",
+                        "Nora Ephron"
+                    ],
+        "answer":  0,
+        "explanation":  "Two sequels followed.",
+        "source":  "https://en.wikipedia.org/wiki/Before_Sunrise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-010",
+        "section":  "entertainment",
+        "genre":  "East Asian Film",
+        "difficulty":  2,
+        "question":  "Which country produced the 2018 film Little Forest about Hye-won?",
+        "options":  [
+                        "South Korea",
+                        "Japan",
+                        "China",
+                        "Thailand"
+                    ],
+        "answer":  0,
+        "explanation":  "Yim Soon-rye directed it.",
+        "source":  "https://en.wikipedia.org/wiki/Little_Forest_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "What do the teenagers build in October Sky?",
+        "options":  [
+                        "Rockets",
+                        "Radios",
+                        "Boats",
+                        "Gliders"
+                    ],
+        "answer":  0,
+        "explanation":  "It is based on Homer Hickam\u0027s memoir.",
+        "source":  "https://en.wikipedia.org/wiki/October_Sky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  1,
+        "question":  "Whose painting style is used in Loving Vincent?",
+        "options":  [
+                        "Vincent van Gogh",
+                        "Claude Monet",
+                        "Paul Cezanne",
+                        "Gustav Klimt"
+                    ],
+        "answer":  0,
+        "explanation":  "Every frame is painted.",
+        "source":  "https://en.wikipedia.org/wiki/Loving_Vincent",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-013",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What must players decipher in Chants of Sennaar?",
+        "options":  [
+                        "Unknown languages",
+                        "Star maps",
+                        "Musical scores",
+                        "Chess puzzles"
+                    ],
+        "answer":  0,
+        "explanation":  "A notebook records guesses.",
+        "source":  "https://en.wikipedia.org/wiki/Chants_of_Sennaar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-014",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed Bolero?",
+        "options":  [
+                        "Maurice Ravel",
+                        "Claude Debussy",
+                        "Erik Satie",
+                        "Georges Bizet"
+                    ],
+        "answer":  0,
+        "explanation":  "It premiered in 1928.",
+        "source":  "https://en.wikipedia.org/wiki/Bol%C3%A9ro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-015",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which instrument keeps the unchanging rhythm in Bolero?",
+        "options":  [
+                        "Snare drum",
+                        "Triangle",
+                        "Timpani",
+                        "Cymbals"
+                    ],
+        "answer":  0,
+        "explanation":  "It plays from start to finish.",
+        "source":  "https://en.wikipedia.org/wiki/Bol%C3%A9ro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-016",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the pig in Charlotte\u0027s Web?",
+        "options":  [
+                        "Wilbur",
+                        "Babe",
+                        "Napoleon",
+                        "Toby"
+                    ],
+        "answer":  0,
+        "explanation":  "He lives in a barn.",
+        "source":  "https://en.wikipedia.org/wiki/Charlotte%27s_Web",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-017",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the rat in Charlotte\u0027s Web?",
+        "options":  [
+                        "Templeton",
+                        "Scabbers",
+                        "Ratty",
+                        "Remy"
+                    ],
+        "answer":  0,
+        "explanation":  "He is greedy but useful.",
+        "source":  "https://en.wikipedia.org/wiki/Charlotte%27s_Web",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-018",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of Pippi\u0027s monkey?",
+        "options":  [
+                        "Mr. Nilsson",
+                        "Abu",
+                        "Jack",
+                        "George"
+                    ],
+        "answer":  0,
+        "explanation":  "He lives with her and her horse.",
+        "source":  "https://en.wikipedia.org/wiki/Pippi_Longstocking",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-019",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the heroine of A Wrinkle in Time?",
+        "options":  [
+                        "Meg Murry",
+                        "Lucy Pevensie",
+                        "Jo March",
+                        "Mary Lennox"
+                    ],
+        "answer":  0,
+        "explanation":  "She searches for her father.",
+        "source":  "https://en.wikipedia.org/wiki/A_Wrinkle_in_Time",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-020",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actor plays Homer in October Sky?",
+        "options":  [
+                        "Jake Gyllenhaal",
+                        "Matt Damon",
+                        "Elijah Wood",
+                        "Shia LaBeouf"
+                    ],
+        "answer":  0,
+        "explanation":  "Chris Cooper plays his father.",
+        "source":  "https://en.wikipedia.org/wiki/October_Sky",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-021",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Which actress stars opposite Ethan Hawke in Before Sunrise?",
+        "options":  [
+                        "Julie Delpy",
+                        "Juliette Binoche",
+                        "Audrey Tautou",
+                        "Uma Thurman"
+                    ],
+        "answer":  0,
+        "explanation":  "She plays Celine.",
+        "source":  "https://en.wikipedia.org/wiki/Before_Sunrise",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-022",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Which studio made Chants of Sennaar?",
+        "options":  [
+                        "Rundisc",
+                        "Supergiant",
+                        "Team Cherry",
+                        "Thatgamecompany"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a French studio.",
+        "source":  "https://en.wikipedia.org/wiki/Chants_of_Sennaar",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-023",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  3,
+        "question":  "For which dancer did Ravel write Bolero?",
+        "options":  [
+                        "Ida Rubinstein",
+                        "Anna Pavlova",
+                        "Isadora Duncan",
+                        "Martha Graham"
+                    ],
+        "answer":  0,
+        "explanation":  "She commissioned the ballet.",
+        "source":  "https://en.wikipedia.org/wiki/Bol%C3%A9ro",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
+    {
+        "id":  "e62-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which decade does Count Rostov\u0027s house arrest begin?",
+        "options":  [
+                        "The 1920s",
+                        "The 1890s",
+                        "The 1950s",
+                        "The 1970s"
+                    ],
+        "answer":  0,
+        "explanation":  "It starts in 1922.",
+        "source":  "https://en.wikipedia.org/wiki/A_Gentleman_in_Moscow",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
     }
 ]

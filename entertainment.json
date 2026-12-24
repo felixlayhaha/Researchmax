@@ -11160,5 +11160,200 @@
         "start":  "Eat before watching, or plan a simple rice dish for afterwards.",
         "together":  "Each name one everyday task you would like to do really well.",
         "ask":  "Is perfection worth chasing?"
+    },
+    {
+        "id":  "ent-pick-741",
+        "theme":  "e1",
+        "title":  "Charlotte\u0027s Web",
+        "hook":  "A small pig learns he may not survive the winter, and a spider sets out to save him with words.",
+        "medium":  "Novel · US · 1952",
+        "body":  [
+                     "E. B. White\u0027s story takes place mostly in a barn, where Wilbur the pig meets Charlotte, a calm and clever spider.",
+                     "Her plan is to weave messages into her web. Around them are a greedy rat, gossiping farm animals and a girl named Fern who can follow their talk.",
+                     "It is warm and funny, and it speaks honestly about friendship and death. Many adults find the ending moves them more than they expected."
+                 ],
+        "start":  "Read a chapter or two a night and be ready to talk about the sad part.",
+        "together":  "Each choose one word you would weave about the other.",
+        "ask":  "Who has stood up for you when you could not do it yourself?"
+    },
+    {
+        "id":  "ent-pick-742",
+        "theme":  "e9",
+        "title":  "The Railway Children",
+        "hook":  "Three children move to the countryside after their father is mysteriously taken away.",
+        "medium":  "Novel · UK · 1906",
+        "body":  [
+                     "E. Nesbit follows Roberta, Peter and Phyllis as their comfortable life in London gives way to a cottage near a railway line.",
+                     "They wave at trains, befriend the porter, prevent an accident and gradually learn the truth about their father.",
+                     "The language is of its time, yet the sibling squabbles feel fresh. Kindness from strangers runs right through it."
+                 ],
+        "start":  "Try the first three chapters aloud; a film version makes a nice follow-up.",
+        "together":  "Think of one neighbour you could do a small good turn for.",
+        "ask":  "When did a stranger help your family?"
+    },
+    {
+        "id":  "ent-pick-743",
+        "theme":  "e18",
+        "title":  "Pippi Longstocking",
+        "hook":  "A nine-year-old lives alone with a horse and a monkey and is strong enough to lift them.",
+        "medium":  "Novel · Sweden · 1945",
+        "body":  [
+                     "Astrid Lindgren\u0027s heroine arrived with red plaits, mismatched stockings and no wish to behave as adults expect.",
+                     "She tells tall tales, outwits busybodies and shares everything with her neighbours Tommy and Annika.",
+                     "The chapters are self-contained and very funny, and beneath the chaos is a generous heart. Some older wording has been revised in recent editions."
+                 ],
+        "start":  "Any early chapter works; choose a recent edition.",
+        "together":  "Make up the most unbelievable story you can about your day.",
+        "ask":  "Which rule would you abolish for one day?"
+    },
+    {
+        "id":  "ent-pick-744",
+        "theme":  "e16",
+        "title":  "A Wrinkle in Time",
+        "hook":  "A stubborn girl travels across the universe to find her missing father.",
+        "medium":  "Novel · US · 1962",
+        "body":  [
+                     "Madeleine L\u0027Engle sends Meg Murry, her little brother Charles Wallace and a friend called Calvin on a journey guided by three very odd women.",
+                     "The tesseract lets them leap through space. They reach a world where everyone moves in perfect, frightening unison.",
+                     "It blends science fiction and fantasy and suggests that faults can also be strengths. It won the Newbery Medal."
+                 ],
+        "start":  "Accept the strangeness of the first chapters; things become clearer.",
+        "together":  "Each name a fault in yourself that has sometimes helped.",
+        "ask":  "Where would you go if you could fold space?"
+    },
+    {
+        "id":  "ent-pick-745",
+        "theme":  "e2",
+        "title":  "Hatchet",
+        "hook":  "After a plane crash, a thirteen-year-old is alone in the northern forest with one small axe.",
+        "medium":  "Novel · US · 1987",
+        "body":  [
+                     "Gary Paulsen\u0027s Brian must find water, food and fire while dealing with fear and with worries about his parents\u0027 divorce.",
+                     "His mistakes are painful and believable. Each small success, such as making a flame, feels enormous.",
+                     "The short, direct sentences draw readers in quickly. It suits older children and adults who like survival stories."
+                 ],
+        "start":  "It reads fast; a weekend is plenty.",
+        "together":  "Choose one tool each for a day in the woods and explain why.",
+        "ask":  "What skill would you want to have before you needed it?"
+    },
+    {
+        "id":  "ent-pick-746",
+        "theme":  "e12",
+        "title":  "Braiding Sweetgrass",
+        "hook":  "A botanist who is also a member of the Potawatomi Nation asks what we owe the living world.",
+        "medium":  "Essays · US · 2013",
+        "body":  [
+                     "Robin Wall Kimmerer brings together scientific training, Indigenous teaching and her own life as a mother and teacher.",
+                     "Essays about maple syrup, ponds, strawberries and sweetgrass explore gratitude and giving back as well as taking.",
+                     "It is gentle and thoughtful, best read slowly, one essay at a time."
+                 ],
+        "start":  "Open with the story of Skywoman, then dip in where a title appeals.",
+        "together":  "Read one essay aloud outdoors and notice three things around you.",
+        "ask":  "What gift from nature do you take for granted?"
+    },
+    {
+        "id":  "ent-pick-747",
+        "theme":  "e4",
+        "title":  "A Gentleman in Moscow",
+        "hook":  "A count is sentenced to spend the rest of his life inside a grand hotel.",
+        "medium":  "Novel · US · 2016",
+        "body":  [
+                     "Amor Towles places Count Alexander Rostov under house arrest in the Metropol in 1922, while Russia changes outside its windows.",
+                     "Deprived of his old life, he builds a new one through manners, meals, friendships and a child who needs him.",
+                     "It is witty and elegant, spanning decades. The hotel is real, though the story is invented."
+                 ],
+        "start":  "Relax into the leisurely pace; the threads come together near the end.",
+        "together":  "Say how you would fill your days if you could not leave one building.",
+        "ask":  "What small ritual keeps you feeling like yourself?"
+    },
+    {
+        "id":  "ent-pick-748",
+        "theme":  "e7",
+        "title":  "Before Sunrise",
+        "hook":  "Two strangers step off a train in Vienna and talk until morning.",
+        "medium":  "Film · US and Austria · 1995",
+        "body":  [
+                     "Richard Linklater\u0027s film stars Ethan Hawke and Julie Delpy as Jesse and Celine, who have only one night before they must part.",
+                     "Very little happens beyond walking and talking, yet the conversation about love, fears and family is absorbing.",
+                     "Two later films revisit the pair at nine-year intervals. It is a good date-night choice for grown-ups."
+                 ],
+        "start":  "Put phones away and watch in one sitting.",
+        "together":  "Afterwards take a walk and ask each other one question from the film\u0027s spirit.",
+        "ask":  "What would you say if you had only one evening with a stranger?"
+    },
+    {
+        "id":  "ent-pick-749",
+        "theme":  "e14",
+        "title":  "Little Forest",
+        "hook":  "A young woman returns to her village and cooks her way through the seasons.",
+        "medium":  "Film · South Korea · 2018",
+        "body":  [
+                     "Yim Soon-rye\u0027s film follows Hye-won, tired of city life and failed exams, who goes back to the empty house where she grew up.",
+                     "She plants, harvests and prepares dishes her mother once made, while old friends drop by.",
+                     "It is soft, sunny and unhurried, and likely to make you hungry. A Japanese adaptation of the same comic also exists."
+                 ],
+        "start":  "Have a simple snack ready.",
+        "together":  "Cook one seasonal dish that someone taught you.",
+        "ask":  "Which meal tastes like home?"
+    },
+    {
+        "id":  "ent-pick-750",
+        "theme":  "e10",
+        "title":  "October Sky",
+        "hook":  "A coal-town teenager sees a satellite cross the sky and decides to build rockets.",
+        "medium":  "Film · US · 1999",
+        "body":  [
+                     "Based on Homer Hickam\u0027s memoir, the film follows a boy in West Virginia in 1957 and the friends who join his experiments.",
+                     "His father expects him to work in the mine. A devoted teacher thinks otherwise. Jake Gyllenhaal plays Homer.",
+                     "It is an uplifting family film about curiosity, failure and the difficulty of being proud of a child who chooses differently."
+                 ],
+        "start":  "Good for a family evening with children of about ten and up.",
+        "together":  "Build and launch paper rockets with a straw.",
+        "ask":  "Who believed in your idea before it worked?"
+    },
+    {
+        "id":  "ent-pick-751",
+        "theme":  "e5",
+        "title":  "Loving Vincent",
+        "hook":  "A film in which every frame is an oil painting investigates the last weeks of Van Gogh.",
+        "medium":  "Animated film · Poland and UK · 2017",
+        "body":  [
+                     "Dorota Kobiela and Hugh Welchman had many painters render the footage by hand in the style of Vincent van Gogh.",
+                     "A young man sets out to deliver the artist\u0027s final letter and questions the people who knew him.",
+                     "The swirling images are astonishing. The theme includes his death, so it is better for adults and teenagers."
+                 ],
+        "start":  "Watch on the largest screen you have.",
+        "together":  "Each paint the same view from a window and compare.",
+        "ask":  "How should we remember someone whose life was hard?"
+    },
+    {
+        "id":  "ent-pick-752",
+        "theme":  "e11",
+        "title":  "Chants of Sennaar",
+        "hook":  "Climb a tower where each people speaks its own language, and work out what they are saying.",
+        "medium":  "Video game · France · 2023",
+        "body":  [
+                     "In this puzzle adventure from Rundisc you observe signs, gestures and situations to guess the meaning of unknown symbols.",
+                     "You keep a notebook of your guesses and slowly translate between groups who have stopped understanding one another.",
+                     "It rewards careful thinking and is great for two people puzzling over one screen. There are some gentle stealth sections."
+                 ],
+        "start":  "Do not look up solutions; write your own guesses first.",
+        "together":  "Invent three symbols that only your household understands.",
+        "ask":  "When has a misunderstanding cleared up with one new word?"
+    },
+    {
+        "id":  "ent-pick-753",
+        "theme":  "e8",
+        "title":  "Bolero",
+        "hook":  "One melody, one rhythm and a steady climb from a whisper to a roar.",
+        "medium":  "Orchestral music · France · 1928",
+        "body":  [
+                     "Maurice Ravel wrote this piece for the dancer Ida Rubinstein. A snare drum keeps the same pattern from beginning to end.",
+                     "The tune passes between instruments, changing colour each time, while the sound grows ever larger until a sudden shift near the close.",
+                     "It lasts about a quarter of an hour and shows clearly how an orchestra is put together."
+                 ],
+        "start":  "Start at a low volume and do not adjust it as the music grows.",
+        "together":  "Tap the drum rhythm and see who lasts longest.",
+        "ask":  "Do you find repetition soothing or maddening?"
     }
 ]
