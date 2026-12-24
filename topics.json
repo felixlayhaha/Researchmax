@@ -17716,63 +17716,63 @@
         "ask":  "Which natural sound would you most like to be able to imitate?"
     },
     {
-    "id":  "top-763",
-    "title":  "Refrigeration: keeping food cold",
-    "genre":  "Technology \u0026 Computing",
-    "hook":  "The humming box in the kitchen changed what people eat, where they shop and how far food can travel.",
-    "theme":  "k1",
-    "minutes":  4,
-    "body":  [
-                 "For most of history, keeping food from spoiling meant drying, salting, smoking, pickling or eating it quickly. Cold helped where nature supplied it. People stored winter ice in pits and insulated houses, and in some desert regions built clever domed structures that made and held ice.",
-                 "In the nineteenth century harvested ice became an international business. The American merchant Frederic Tudor shipped blocks cut from New England ponds as far as the Caribbean and India, packed in sawdust. Many people thought the idea absurd until the cargo arrived.",
-                 "Mechanical cooling rests on a simple fact: evaporation takes in heat. You feel it when sweat dries on your skin. A refrigerator circulates a special fluid that evaporates inside the cabinet, absorbing warmth, then is compressed and condenses outside, releasing that warmth into the room.",
-                 "So a fridge does not create cold. It moves heat from inside to outside. That is why the back or sides feel warm, and why leaving the door open will not cool a kitchen. The motor adds energy, and the room ends up slightly warmer.",
-                 "Inventors including Jacob Perkins, James Harrison and Carl von Linde developed practical machines during the nineteenth century. Early uses were industrial: brewing, ice making and meat. Refrigerated ships soon carried meat from Australia, New Zealand and South America to Europe.",
-                 "Home refrigerators spread during the twentieth century, first among wealthier households and later widely. Shopping could move from daily trips to a weekly visit. Frozen foods became convenient, helped by methods for freezing quickly so that large damaging ice crystals did not form.",
-                 "The chain matters from end to end. Vaccines, many medicines and fresh foods must be kept within set temperatures through trucks, warehouses, shops and homes. Where electricity is unreliable, a great deal of food is lost and clinics can struggle to store supplies.",
-                 "Early refrigerant gases could be toxic or flammable. Later chemicals called CFCs seemed safe but were found to damage the ozone layer, and an international agreement phased them out. Some replacements are strong greenhouse gases, so the search for better ones continues.",
-                 "Cold slows the growth of most microbes but does not kill them all. A home fridge is usually kept at about four or five degrees Celsius or below. Raw meat belongs low down, where drips cannot reach food that will be eaten uncooked.",
-                 "Not everything likes it. Bananas darken, tomatoes can lose flavour and bread goes stale faster. A little knowledge of storage reduces waste. So does a quick look inside before shopping and a habit of moving older items to the front.",
-                 "Where mains power is lacking, people use solar fridges or a simple arrangement of one clay pot inside another with wet sand between. As water evaporates from the sand, the inner pot cools, helping vegetables to last longer in hot dry weather.",
-                 "Older relatives may remember larders, cool stone shelves and daily milk deliveries, and asking about them is a quick way to see how much ordinary routines have changed within a single lifetime.",
-                 "We rarely think about the appliance until it stops. Then its quiet work becomes obvious, along with all it has made possible: ice on a hot day, milk that lasts the week and last night\u0027s dinner waiting safely to be enjoyed again."
-             ],
-    "pointers":  [
-                     "Refrigerators move heat rather than creating cold.",
-                     "Cold chains protect food and medicines.",
-                     "Refrigerant choices affect the environment."
+        "id":  "top-763",
+        "title":  "Refrigeration: keeping food cold",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "The humming box in the kitchen changed what people eat, where they shop and how far food can travel.",
+        "theme":  "k1",
+        "minutes":  4,
+        "body":  [
+                     "For most of history, keeping food from spoiling meant drying, salting, smoking, pickling or eating it quickly. Cold helped where nature supplied it. People stored winter ice in pits and insulated houses, and in some desert regions built clever domed structures that made and held ice.",
+                     "In the nineteenth century harvested ice became an international business. The American merchant Frederic Tudor shipped blocks cut from New England ponds as far as the Caribbean and India, packed in sawdust. Many people thought the idea absurd until the cargo arrived.",
+                     "Mechanical cooling rests on a simple fact: evaporation takes in heat. You feel it when sweat dries on your skin. A refrigerator circulates a special fluid that evaporates inside the cabinet, absorbing warmth, then is compressed and condenses outside, releasing that warmth into the room.",
+                     "So a fridge does not create cold. It moves heat from inside to outside. That is why the back or sides feel warm, and why leaving the door open will not cool a kitchen. The motor adds energy, and the room ends up slightly warmer.",
+                     "Inventors including Jacob Perkins, James Harrison and Carl von Linde developed practical machines during the nineteenth century. Early uses were industrial: brewing, ice making and meat. Refrigerated ships soon carried meat from Australia, New Zealand and South America to Europe.",
+                     "Home refrigerators spread during the twentieth century, first among wealthier households and later widely. Shopping could move from daily trips to a weekly visit. Frozen foods became convenient, helped by methods for freezing quickly so that large damaging ice crystals did not form.",
+                     "The chain matters from end to end. Vaccines, many medicines and fresh foods must be kept within set temperatures through trucks, warehouses, shops and homes. Where electricity is unreliable, a great deal of food is lost and clinics can struggle to store supplies.",
+                     "Early refrigerant gases could be toxic or flammable. Later chemicals called CFCs seemed safe but were found to damage the ozone layer, and an international agreement phased them out. Some replacements are strong greenhouse gases, so the search for better ones continues.",
+                     "Cold slows the growth of most microbes but does not kill them all. A home fridge is usually kept at about four or five degrees Celsius or below. Raw meat belongs low down, where drips cannot reach food that will be eaten uncooked.",
+                     "Not everything likes it. Bananas darken, tomatoes can lose flavour and bread goes stale faster. A little knowledge of storage reduces waste. So does a quick look inside before shopping and a habit of moving older items to the front.",
+                     "Where mains power is lacking, people use solar fridges or a simple arrangement of one clay pot inside another with wet sand between. As water evaporates from the sand, the inner pot cools, helping vegetables to last longer in hot dry weather.",
+                     "Older relatives may remember larders, cool stone shelves and daily milk deliveries, and asking about them is a quick way to see how much ordinary routines have changed within a single lifetime.",
+                     "We rarely think about the appliance until it stops. Then its quiet work becomes obvious, along with all it has made possible: ice on a hot day, milk that lasts the week and last night\u0027s dinner waiting safely to be enjoyed again."
                  ],
-    "ask":  "Which food in your home would be hardest to keep without cold?"
-},
+        "pointers":  [
+                         "Refrigerators move heat rather than creating cold.",
+                         "Cold chains protect food and medicines.",
+                         "Refrigerant choices affect the environment."
+                     ],
+        "ask":  "Which food in your home would be hardest to keep without cold?"
+    },
     {
-    "id":  "top-764",
-    "title":  "Compound interest: growth that feeds on itself",
-    "genre":  "Economics \u0026 Business",
-    "hook":  "When interest earns interest, small amounts left alone can grow surprisingly large, and so can debts.",
-    "theme":  "k8",
-    "minutes":  4,
-    "body":  [
-                 "Put a hundred coins somewhere that pays ten per cent a year. After one year there are a hundred and ten. If the ten stays in, the next year\u0027s ten per cent is calculated on a hundred and ten, giving a hundred and twenty-one. That extra one is compounding.",
-                 "Simple interest would pay the same ten coins every year on the original sum. Compound interest pays on everything accumulated. At first the difference looks tiny. Over decades it becomes enormous, because the amount being multiplied keeps getting bigger.",
-                 "At ten per cent the hundred coins pass two hundred in a little over seven years, four hundred in about fifteen and exceed one thousand seven hundred in thirty. The growth is not a straight line but a curve that steepens.",
-                 "A handy estimate is the rule of seventy-two. Divide seventy-two by the yearly percentage to find roughly how many years it takes to double. At six per cent that is about twelve years. It is an approximation, but very useful for mental arithmetic.",
-                 "The same arithmetic works against borrowers. An unpaid credit card balance charged at a high rate can grow quickly, especially if only the minimum is paid. A purchase made on a whim may end up costing far more than the price on the label.",
-                 "Time is often the most powerful ingredient. Someone who saves modestly from early adulthood can end up with more than someone who saves larger sums but starts much later. This is an illustration of arithmetic, not a promise, since real returns vary and can be negative.",
-                 "Fees compound too. A charge of one or two per cent a year sounds small, yet over several decades it can remove a large share of the final amount. It is worth finding out what you pay and comparing before committing to any product.",
-                 "Inflation works in a similar way on prices. If they rise three per cent a year, money loses about half its buying power in roughly twenty-four years. The real gain on savings is what remains after inflation, and taxes where they apply.",
-                 "Old writings show that interest, and concern about it, go back thousands of years, to Mesopotamia. Several religious traditions have restricted or forbidden lending at interest, partly because debts that multiply can trap the poor. Those concerns remain understandable today.",
-                 "The mathematician Jacob Bernoulli asked what happens if interest is added more and more often. The total does not grow without limit but approaches a particular value. That investigation led to the number e, which appears throughout science.",
-                 "Children can see compounding with a jar of beans. Start with ten and add one tenth of the jar\u0027s contents at each round, rounding as needed. Draw the totals. The bend in the line is easier to believe once they have counted it themselves.",
-                 "Before signing any agreement, it is reasonable to ask the lender to show the total amount that will be repaid over the whole period, and to take time to read it calmly at home.",
-                 "The broader lesson is patience and caution together. Good habits, skills and friendships can also build on themselves. So can neglected problems. Noticing which way something is compounding, and acting early, often matters more than a dramatic effort later."
-             ],
-    "pointers":  [
-                     "Compound interest is earned on earlier interest as well as the original sum.",
-                     "The rule of 72 estimates doubling time.",
-                     "Debts and fees compound too."
+        "id":  "top-764",
+        "title":  "Compound interest: growth that feeds on itself",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "When interest earns interest, small amounts left alone can grow surprisingly large, and so can debts.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "Put a hundred coins somewhere that pays ten per cent a year. After one year there are a hundred and ten. If the ten stays in, the next year\u0027s ten per cent is calculated on a hundred and ten, giving a hundred and twenty-one. That extra one is compounding.",
+                     "Simple interest would pay the same ten coins every year on the original sum. Compound interest pays on everything accumulated. At first the difference looks tiny. Over decades it becomes enormous, because the amount being multiplied keeps getting bigger.",
+                     "At ten per cent the hundred coins pass two hundred in a little over seven years, four hundred in about fifteen and exceed one thousand seven hundred in thirty. The growth is not a straight line but a curve that steepens.",
+                     "A handy estimate is the rule of seventy-two. Divide seventy-two by the yearly percentage to find roughly how many years it takes to double. At six per cent that is about twelve years. It is an approximation, but very useful for mental arithmetic.",
+                     "The same arithmetic works against borrowers. An unpaid credit card balance charged at a high rate can grow quickly, especially if only the minimum is paid. A purchase made on a whim may end up costing far more than the price on the label.",
+                     "Time is often the most powerful ingredient. Someone who saves modestly from early adulthood can end up with more than someone who saves larger sums but starts much later. This is an illustration of arithmetic, not a promise, since real returns vary and can be negative.",
+                     "Fees compound too. A charge of one or two per cent a year sounds small, yet over several decades it can remove a large share of the final amount. It is worth finding out what you pay and comparing before committing to any product.",
+                     "Inflation works in a similar way on prices. If they rise three per cent a year, money loses about half its buying power in roughly twenty-four years. The real gain on savings is what remains after inflation, and taxes where they apply.",
+                     "Old writings show that interest, and concern about it, go back thousands of years, to Mesopotamia. Several religious traditions have restricted or forbidden lending at interest, partly because debts that multiply can trap the poor. Those concerns remain understandable today.",
+                     "The mathematician Jacob Bernoulli asked what happens if interest is added more and more often. The total does not grow without limit but approaches a particular value. That investigation led to the number e, which appears throughout science.",
+                     "Children can see compounding with a jar of beans. Start with ten and add one tenth of the jar\u0027s contents at each round, rounding as needed. Draw the totals. The bend in the line is easier to believe once they have counted it themselves.",
+                     "Before signing any agreement, it is reasonable to ask the lender to show the total amount that will be repaid over the whole period, and to take time to read it calmly at home.",
+                     "The broader lesson is patience and caution together. Good habits, skills and friendships can also build on themselves. So can neglected problems. Noticing which way something is compounding, and acting early, often matters more than a dramatic effort later."
                  ],
-    "ask":  "What in your life is quietly compounding, for better or worse?"
-},
+        "pointers":  [
+                         "Compound interest is earned on earlier interest as well as the original sum.",
+                         "The rule of 72 estimates doubling time.",
+                         "Debts and fees compound too."
+                     ],
+        "ask":  "What in your life is quietly compounding, for better or worse?"
+    },
     {
         "id":  "top-765",
         "title":  "Noodles: a long history on a fork",
@@ -18467,63 +18467,63 @@
         "ask":  "Which building near you do people argue about?"
     },
     {
-    "id":  "top-789",
-    "title":  "Lunar New Year: sweeping in fresh luck",
-    "genre":  "Religion, Myth \u0026 Folklore",
-    "hook":  "Red paper, reunion dinners and firecrackers welcome a new year for hundreds of millions of families.",
-    "theme":  "k17",
-    "minutes":  4,
-    "body":  [
-                 "Sometime between late January and late February, a great wave of travel begins as people head home. The Lunar New Year, known in China as the Spring Festival, is celebrated in many forms in East and Southeast Asia and by communities across the world.",
-                 "The date moves on the Western calendar because it follows a lunisolar system. Months track the Moon, and an extra month is added in some years to stay in step with the seasons. The new year usually begins at the second new moon after the winter solstice.",
-                 "Preparation matters. Homes are cleaned to sweep away the old year\u0027s misfortune, debts may be settled and new clothes bought. Red paper decorations with wishes for happiness and prosperity are pasted around doors. Cleaning on the first day is often avoided, so that luck is not swept out.",
-                 "The reunion dinner on New Year\u0027s Eve is the heart of it for many. Dishes carry meanings. The word for fish sounds like the word for surplus, and dumplings recall old silver ingots. In the south, sticky rice cake suggests rising higher each year.",
-                 "Children and unmarried young people often receive red envelopes containing money from elders, with good wishes exchanged. Today many are sent by phone, and family chat groups erupt in a cheerful scramble to grab digital envelopes.",
-                 "Stories explain the noise and colour. One popular legend tells of a beast called Nian that attacked villages until people discovered that it feared red, fire and loud sounds. Lion and dragon dances, drums and firecrackers keep up the spirit of chasing trouble away.",
-                 "A cycle of twelve animals names the years: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. People speak of their birth animal and its supposed traits, mostly as a pleasant topic of conversation.",
-                 "Korea celebrates Seollal with ancestral rites, bows to elders and a bowl of rice cake soup. Vietnam\u0027s Tet brings peach or apricot blossom and square sticky rice cakes. Each has its own history and should not be treated as simply a copy of another.",
-                 "Festivities may continue for days, traditionally ending in China with the Lantern Festival on the fifteenth. Streets and parks glow, people solve riddles written on lanterns and eat round sweet dumplings that suggest family togetherness.",
-                 "Not every experience is easy. Some people cannot get home, or face pointed questions from relatives about jobs and marriage. Others work through the holiday so that shops and transport continue. A kind message can mean much to someone celebrating alone.",
-                 "Anyone can share in the spirit respectfully. Learn a greeting used by your friends or neighbours, ask which food matters to them and why, and attend a public celebration. Questions asked with real interest are usually welcomed.",
-                 "Older family members are often the best guides, since each household keeps its own small rules about which dishes must appear, who is greeted first and what should never be said on the first morning.",
-                 "The customs make a shared moment out of an ordinary turn of the calendar. Clean the room, call the people you miss, cook something with a wish attached. Beginning again is easier when others are doing it beside you."
-             ],
-    "pointers":  [
-                     "The date follows a lunisolar calendar.",
-                     "Reunion meals and red envelopes are widespread customs.",
-                     "China, Korea and Vietnam each have distinct traditions."
+        "id":  "top-789",
+        "title":  "Lunar New Year: sweeping in fresh luck",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "Red paper, reunion dinners and firecrackers welcome a new year for hundreds of millions of families.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Sometime between late January and late February, a great wave of travel begins as people head home. The Lunar New Year, known in China as the Spring Festival, is celebrated in many forms in East and Southeast Asia and by communities across the world.",
+                     "The date moves on the Western calendar because it follows a lunisolar system. Months track the Moon, and an extra month is added in some years to stay in step with the seasons. The new year usually begins at the second new moon after the winter solstice.",
+                     "Preparation matters. Homes are cleaned to sweep away the old year\u0027s misfortune, debts may be settled and new clothes bought. Red paper decorations with wishes for happiness and prosperity are pasted around doors. Cleaning on the first day is often avoided, so that luck is not swept out.",
+                     "The reunion dinner on New Year\u0027s Eve is the heart of it for many. Dishes carry meanings. The word for fish sounds like the word for surplus, and dumplings recall old silver ingots. In the south, sticky rice cake suggests rising higher each year.",
+                     "Children and unmarried young people often receive red envelopes containing money from elders, with good wishes exchanged. Today many are sent by phone, and family chat groups erupt in a cheerful scramble to grab digital envelopes.",
+                     "Stories explain the noise and colour. One popular legend tells of a beast called Nian that attacked villages until people discovered that it feared red, fire and loud sounds. Lion and dragon dances, drums and firecrackers keep up the spirit of chasing trouble away.",
+                     "A cycle of twelve animals names the years: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. People speak of their birth animal and its supposed traits, mostly as a pleasant topic of conversation.",
+                     "Korea celebrates Seollal with ancestral rites, bows to elders and a bowl of rice cake soup. Vietnam\u0027s Tet brings peach or apricot blossom and square sticky rice cakes. Each has its own history and should not be treated as simply a copy of another.",
+                     "Festivities may continue for days, traditionally ending in China with the Lantern Festival on the fifteenth. Streets and parks glow, people solve riddles written on lanterns and eat round sweet dumplings that suggest family togetherness.",
+                     "Not every experience is easy. Some people cannot get home, or face pointed questions from relatives about jobs and marriage. Others work through the holiday so that shops and transport continue. A kind message can mean much to someone celebrating alone.",
+                     "Anyone can share in the spirit respectfully. Learn a greeting used by your friends or neighbours, ask which food matters to them and why, and attend a public celebration. Questions asked with real interest are usually welcomed.",
+                     "Older family members are often the best guides, since each household keeps its own small rules about which dishes must appear, who is greeted first and what should never be said on the first morning.",
+                     "The customs make a shared moment out of an ordinary turn of the calendar. Clean the room, call the people you miss, cook something with a wish attached. Beginning again is easier when others are doing it beside you."
                  ],
-    "ask":  "How does your household mark a fresh start?"
-},
+        "pointers":  [
+                         "The date follows a lunisolar calendar.",
+                         "Reunion meals and red envelopes are widespread customs.",
+                         "China, Korea and Vietnam each have distinct traditions."
+                     ],
+        "ask":  "How does your household mark a fresh start?"
+    },
     {
-    "id":  "top-790",
-    "title":  "Cooperatives: businesses owned by their members",
-    "genre":  "Economics \u0026 Business",
-    "hook":  "What if the people who shop at, work for or supply a business also owned it and had a vote?",
-    "theme":  "k9",
-    "minutes":  4,
-    "body":  [
-                 "A cooperative is an enterprise owned and controlled by the people who use it or work in it. Members usually have one vote each, however much money they have put in. Surpluses can be reinvested, used for the community or shared according to each member\u0027s dealings.",
-                 "In 1844 a group of working people in Rochdale, in northern England, opened a small shop selling basic goods such as flour, butter and oatmeal. Food was often expensive and sometimes adulterated. They wanted honest measures and a fair share for those who bought there.",
-                 "The Rochdale Pioneers were not the first to try cooperation, but their rules proved durable. Open membership, democratic control, limited return on capital and education of members inspired later principles adopted by the international cooperative movement.",
-                 "There are several kinds. Consumer cooperatives run shops. Farmers form them to buy supplies, process milk or market crops. Workers own some firms together. Credit unions provide savings and loans, and housing cooperatives let residents manage their buildings.",
-                 "They are larger than many people suppose. Hundreds of millions of people belong to at least one. Well known examples include the Indian dairy brand Amul, built on village milk societies, and the Mondragon group in Spain\u0027s Basque Country.",
-                 "Advantages can include loyalty, local roots and a longer view, since outside owners are not pressing for quick returns. Some studies find that worker owned firms are as durable as conventional ones or more so, though results depend on sector and country.",
-                 "There are difficulties too. Raising large sums can be harder without selling ordinary shares. Democratic decisions take time, and members may not all attend meetings. As a cooperative grows, managers can come to seem as distant as those of any company.",
-                 "Good governance therefore matters. Clear information, elections that are real contests and training for new board members keep ownership meaningful. A name alone does not guarantee fairness to staff or suppliers, so it is reasonable to ask how things are run.",
-                 "Cooperation also appears informally. Neighbours share a lawnmower, parents rotate school runs and friends buy rice in bulk and divide it. These arrangements work when expectations are spoken, contributions are reasonably fair and disagreements have a way to be settled.",
-                 "Children can practise with a lemonade stall where everyone who helps has one vote on the price and on what to do with the takings. They quickly meet the classic questions about effort, reward and what happens if someone leaves early.",
-                 "Economists sometimes ask why cooperatives are common in some fields and rare in others. Part of the answer lies in the costs of making decisions together when members want different things. Where interests are similar, shared ownership tends to be easier.",
-                 "Shops and banks that are owned this way usually say so on their websites or signs, and members are often invited to an annual meeting where they can put questions directly to the people in charge.",
-                 "The idea offers a reminder that a business is a set of choices about who decides and who benefits. There is more than one possible answer. Looking at the label in a shop or the rules of a club can show which has been chosen."
-             ],
-    "pointers":  [
-                     "Cooperatives are owned and democratically controlled by members.",
-                     "The Rochdale Pioneers of 1844 were highly influential.",
-                     "They face real challenges of capital and participation."
+        "id":  "top-790",
+        "title":  "Cooperatives: businesses owned by their members",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "What if the people who shop at, work for or supply a business also owned it and had a vote?",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "A cooperative is an enterprise owned and controlled by the people who use it or work in it. Members usually have one vote each, however much money they have put in. Surpluses can be reinvested, used for the community or shared according to each member\u0027s dealings.",
+                     "In 1844 a group of working people in Rochdale, in northern England, opened a small shop selling basic goods such as flour, butter and oatmeal. Food was often expensive and sometimes adulterated. They wanted honest measures and a fair share for those who bought there.",
+                     "The Rochdale Pioneers were not the first to try cooperation, but their rules proved durable. Open membership, democratic control, limited return on capital and education of members inspired later principles adopted by the international cooperative movement.",
+                     "There are several kinds. Consumer cooperatives run shops. Farmers form them to buy supplies, process milk or market crops. Workers own some firms together. Credit unions provide savings and loans, and housing cooperatives let residents manage their buildings.",
+                     "They are larger than many people suppose. Hundreds of millions of people belong to at least one. Well known examples include the Indian dairy brand Amul, built on village milk societies, and the Mondragon group in Spain\u0027s Basque Country.",
+                     "Advantages can include loyalty, local roots and a longer view, since outside owners are not pressing for quick returns. Some studies find that worker owned firms are as durable as conventional ones or more so, though results depend on sector and country.",
+                     "There are difficulties too. Raising large sums can be harder without selling ordinary shares. Democratic decisions take time, and members may not all attend meetings. As a cooperative grows, managers can come to seem as distant as those of any company.",
+                     "Good governance therefore matters. Clear information, elections that are real contests and training for new board members keep ownership meaningful. A name alone does not guarantee fairness to staff or suppliers, so it is reasonable to ask how things are run.",
+                     "Cooperation also appears informally. Neighbours share a lawnmower, parents rotate school runs and friends buy rice in bulk and divide it. These arrangements work when expectations are spoken, contributions are reasonably fair and disagreements have a way to be settled.",
+                     "Children can practise with a lemonade stall where everyone who helps has one vote on the price and on what to do with the takings. They quickly meet the classic questions about effort, reward and what happens if someone leaves early.",
+                     "Economists sometimes ask why cooperatives are common in some fields and rare in others. Part of the answer lies in the costs of making decisions together when members want different things. Where interests are similar, shared ownership tends to be easier.",
+                     "Shops and banks that are owned this way usually say so on their websites or signs, and members are often invited to an annual meeting where they can put questions directly to the people in charge.",
+                     "The idea offers a reminder that a business is a set of choices about who decides and who benefits. There is more than one possible answer. Looking at the label in a shop or the rules of a club can show which has been chosen."
                  ],
-    "ask":  "What would you like to own jointly with your neighbours?"
-},
+        "pointers":  [
+                         "Cooperatives are owned and democratically controlled by members.",
+                         "The Rochdale Pioneers of 1844 were highly influential.",
+                         "They face real challenges of capital and participation."
+                     ],
+        "ask":  "What would you like to own jointly with your neighbours?"
+    },
     {
         "id":  "top-791",
         "title":  "Palindromes: words that read both ways",
@@ -18611,34 +18611,34 @@
         "ask":  "What message would you leave for whoever repairs your home in a hundred years?"
     },
     {
-    "id":  "top-794",
-    "title":  "The Monkey King: rebel and pilgrim",
-    "genre":  "Literature \u0026 Storytelling",
-    "hook":  "Born from a stone, he stole immortality, fought the armies of heaven and then had to learn patience.",
-    "theme":  "k19",
-    "minutes":  4,
-    "body":  [
-                 "Few characters are as irrepressible as Sun Wukong, the Monkey King. He is the star of Journey to the West, a long Chinese novel published in the sixteenth century and usually attributed to Wu Cheng\u0027en, though the authorship is not certain.",
-                 "The story grew from history. In the seventh century the monk Xuanzang travelled overland to India to seek Buddhist scriptures, returning after many years with a large collection. Over the following centuries storytellers surrounded his real journey with marvels, demons and a monkey companion.",
-                 "Wukong hatches from a stone egg and becomes king of the monkeys. Seeking to escape death, he studies with a master and learns to transform into many shapes and to cross vast distances in one somersault. His weapon is an iron staff that changes size.",
-                 "Then pride takes over. He demands grand titles, gatecrashes a banquet, eats the peaches and pills of immortality and defies the heavenly army. At last the Buddha wagers that he cannot leap out of the Buddha\u0027s palm, and he fails.",
-                 "Imprisoned under a mountain for five hundred years, he is released to protect the pilgrim monk. A golden band is placed on his head, which tightens painfully when certain words are recited. Freedom now comes with responsibility, and not always willingly.",
-                 "His companions include Zhu Bajie, a greedy and lazy pig spirit, and Sha Wujing, a steady river dweller. A dragon prince becomes the monk\u0027s horse. Their squabbles provide much of the comedy, and they need one another more than they admit.",
-                 "On the road they meet a long series of obstacles: monsters who want to eat the monk, fiery mountains, a kingdom of women and tricksters in disguise. Wukong often sees through a false appearance that fools his kind but stubborn master.",
-                 "Readers have found many meanings. It can be read as a comic adventure, a satire of bureaucracy, with heaven run like a fussy government office, or an allegory of spiritual discipline in which the restless mind, likened to a monkey, is gradually trained.",
-                 "The character has leapt into opera, puppet theatre, animation, television, comics and video games across East Asia and beyond. Performers in Beijing opera are admired for the quick, itchy movements and acrobatics that bring him to life.",
-                 "Children usually love him at once. He is cheeky, brave and frequently wrong. That mixture invites good conversations: when was he clever, when was he merely showing off and what did the monk understand that his powerful protector did not?",
-                 "A complete translation runs to several volumes, such as the one by Anthony Yu. Arthur Waley\u0027s shorter version, called Monkey, gives a brisk taste. Picture book retellings of single episodes make an easy starting point for reading aloud.",
-                 "Comparing how different adaptations draw him is entertaining too: some make him a fierce warrior, others a mischievous child, and each choice tells us something about the audience that the makers had in mind.",
-                 "By the end the travellers reach their goal and receive rewards suited to their efforts. The greatest change is in Wukong himself. He keeps his spark, but learns to use it for something beyond his own glory."
-             ],
-    "pointers":  [
-                     "Journey to the West is a classic Chinese novel.",
-                     "It grew from the real pilgrimage of the monk Xuanzang.",
-                     "Sun Wukong moves from rebel to protector."
+        "id":  "top-794",
+        "title":  "The Monkey King: rebel and pilgrim",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "Born from a stone, he stole immortality, fought the armies of heaven and then had to learn patience.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "Few characters are as irrepressible as Sun Wukong, the Monkey King. He is the star of Journey to the West, a long Chinese novel published in the sixteenth century and usually attributed to Wu Cheng\u0027en, though the authorship is not certain.",
+                     "The story grew from history. In the seventh century the monk Xuanzang travelled overland to India to seek Buddhist scriptures, returning after many years with a large collection. Over the following centuries storytellers surrounded his real journey with marvels, demons and a monkey companion.",
+                     "Wukong hatches from a stone egg and becomes king of the monkeys. Seeking to escape death, he studies with a master and learns to transform into many shapes and to cross vast distances in one somersault. His weapon is an iron staff that changes size.",
+                     "Then pride takes over. He demands grand titles, gatecrashes a banquet, eats the peaches and pills of immortality and defies the heavenly army. At last the Buddha wagers that he cannot leap out of the Buddha\u0027s palm, and he fails.",
+                     "Imprisoned under a mountain for five hundred years, he is released to protect the pilgrim monk. A golden band is placed on his head, which tightens painfully when certain words are recited. Freedom now comes with responsibility, and not always willingly.",
+                     "His companions include Zhu Bajie, a greedy and lazy pig spirit, and Sha Wujing, a steady river dweller. A dragon prince becomes the monk\u0027s horse. Their squabbles provide much of the comedy, and they need one another more than they admit.",
+                     "On the road they meet a long series of obstacles: monsters who want to eat the monk, fiery mountains, a kingdom of women and tricksters in disguise. Wukong often sees through a false appearance that fools his kind but stubborn master.",
+                     "Readers have found many meanings. It can be read as a comic adventure, a satire of bureaucracy, with heaven run like a fussy government office, or an allegory of spiritual discipline in which the restless mind, likened to a monkey, is gradually trained.",
+                     "The character has leapt into opera, puppet theatre, animation, television, comics and video games across East Asia and beyond. Performers in Beijing opera are admired for the quick, itchy movements and acrobatics that bring him to life.",
+                     "Children usually love him at once. He is cheeky, brave and frequently wrong. That mixture invites good conversations: when was he clever, when was he merely showing off and what did the monk understand that his powerful protector did not?",
+                     "A complete translation runs to several volumes, such as the one by Anthony Yu. Arthur Waley\u0027s shorter version, called Monkey, gives a brisk taste. Picture book retellings of single episodes make an easy starting point for reading aloud.",
+                     "Comparing how different adaptations draw him is entertaining too: some make him a fierce warrior, others a mischievous child, and each choice tells us something about the audience that the makers had in mind.",
+                     "By the end the travellers reach their goal and receive rewards suited to their efforts. The greatest change is in Wukong himself. He keeps his spark, but learns to use it for something beyond his own glory."
                  ],
-    "ask":  "Which of your energies needs a golden band, and which needs freedom?"
-},
+        "pointers":  [
+                         "Journey to the West is a classic Chinese novel.",
+                         "It grew from the real pilgrimage of the monk Xuanzang.",
+                         "Sun Wukong moves from rebel to protector."
+                     ],
+        "ask":  "Which of your energies needs a golden band, and which needs freedom?"
+    },
     {
         "id":  "top-795",
         "title":  "Parthia: the empire that stood up to Rome",
@@ -19220,34 +19220,34 @@
         "ask":  "Who taught you a skill, and what was your first test piece?"
     },
     {
-    "id":  "top-815",
-    "title":  "Langar: the Sikh community kitchen",
-    "genre":  "Religion, Myth \u0026 Folklore",
-    "hook":  "In every Sikh place of worship, a free meal is served to anyone, and all sit together to eat it.",
-    "theme":  "k6",
-    "minutes":  4,
-    "body":  [
-                 "Walk into a gurdwara at mealtime and you may be offered lentils, flatbread, vegetables and rice pudding. There is no bill and no questioning about your faith or income. This community kitchen and the meal it serves are called langar.",
-                 "Sikhism began in the Punjab region with Guru Nanak, born in 1469. He taught devotion to one God, honest work and sharing with others. Nine Gurus followed him, and the scripture, the Guru Granth Sahib, is now honoured as the continuing Guru.",
-                 "The practice of a shared kitchen is linked with Guru Nanak and was strongly developed by his successors. At a time when caste rules often governed who might eat with whom, asking everyone to sit in the same rows made a direct statement about equality.",
-                 "A famous story says that the Mughal emperor Akbar came to meet the third Guru, Amar Das, and was asked first to eat in the langar like everyone else. Whatever the exact details, it expresses the idea that rank stops at the dining floor.",
-                 "The food is normally vegetarian, so that people with many different dietary rules can share it. Diners traditionally sit on the floor in lines, with heads covered in the gurdwara. Some places also provide seating for those who cannot manage the floor.",
-                 "Volunteers do the work: washing, chopping, kneading, cooking, serving and cleaning. This selfless service is called seva. A successful business owner may be scrubbing pots beside a student. Children often help by carrying water or offering bread.",
-                 "At the Golden Temple in Amritsar the kitchen feeds tens of thousands of people on an ordinary day, and more at festivals. Large griddles, huge pans and machines for making flatbread work alongside many pairs of hands.",
-                 "The spirit travels beyond temple walls. Sikh volunteers and organisations have taken meals to people affected by floods, earthquakes and other crises, and to those stranded or isolated during the pandemic. Help is offered without asking about belief.",
-                 "Visitors are generally welcome. Remove shoes, cover your head with a scarf, avoid bringing tobacco or alcohol and accept food with both hands where that is the custom. Take only what you can eat, and ask if you are unsure.",
-                 "The idea that service can be spiritual practice appears in many traditions. Christian soup kitchens, Muslim meals during Ramadan and offerings at Hindu and Buddhist sites also feed strangers. Each has its own meaning and deserves to be understood in its own terms.",
-                 "A household might borrow something modest: cook an extra portion for a neighbour, or volunteer together at a local food project. It is worth asking what the project needs, since turning up reliably is more useful than one grand gesture.",
-                 "Many gurdwaras publish their times and welcome school groups, and a short visit often clears up misunderstandings far better than reading about the custom, because guests experience the welcome for themselves.",
-                 "Langar turns a principle into a daily routine. It is easy to say that people are equal. Arranging for them to sit side by side and receive the same food from the same ladle, day after day, is a way of practising it."
-             ],
-    "pointers":  [
-                     "Langar is the free community kitchen of Sikh gurdwaras.",
-                     "Sitting together expresses equality.",
-                     "Volunteer service, or seva, keeps it running."
+        "id":  "top-815",
+        "title":  "Langar: the Sikh community kitchen",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "In every Sikh place of worship, a free meal is served to anyone, and all sit together to eat it.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Walk into a gurdwara at mealtime and you may be offered lentils, flatbread, vegetables and rice pudding. There is no bill and no questioning about your faith or income. This community kitchen and the meal it serves are called langar.",
+                     "Sikhism began in the Punjab region with Guru Nanak, born in 1469. He taught devotion to one God, honest work and sharing with others. Nine Gurus followed him, and the scripture, the Guru Granth Sahib, is now honoured as the continuing Guru.",
+                     "The practice of a shared kitchen is linked with Guru Nanak and was strongly developed by his successors. At a time when caste rules often governed who might eat with whom, asking everyone to sit in the same rows made a direct statement about equality.",
+                     "A famous story says that the Mughal emperor Akbar came to meet the third Guru, Amar Das, and was asked first to eat in the langar like everyone else. Whatever the exact details, it expresses the idea that rank stops at the dining floor.",
+                     "The food is normally vegetarian, so that people with many different dietary rules can share it. Diners traditionally sit on the floor in lines, with heads covered in the gurdwara. Some places also provide seating for those who cannot manage the floor.",
+                     "Volunteers do the work: washing, chopping, kneading, cooking, serving and cleaning. This selfless service is called seva. A successful business owner may be scrubbing pots beside a student. Children often help by carrying water or offering bread.",
+                     "At the Golden Temple in Amritsar the kitchen feeds tens of thousands of people on an ordinary day, and more at festivals. Large griddles, huge pans and machines for making flatbread work alongside many pairs of hands.",
+                     "The spirit travels beyond temple walls. Sikh volunteers and organisations have taken meals to people affected by floods, earthquakes and other crises, and to those stranded or isolated during the pandemic. Help is offered without asking about belief.",
+                     "Visitors are generally welcome. Remove shoes, cover your head with a scarf, avoid bringing tobacco or alcohol and accept food with both hands where that is the custom. Take only what you can eat, and ask if you are unsure.",
+                     "The idea that service can be spiritual practice appears in many traditions. Christian soup kitchens, Muslim meals during Ramadan and offerings at Hindu and Buddhist sites also feed strangers. Each has its own meaning and deserves to be understood in its own terms.",
+                     "A household might borrow something modest: cook an extra portion for a neighbour, or volunteer together at a local food project. It is worth asking what the project needs, since turning up reliably is more useful than one grand gesture.",
+                     "Many gurdwaras publish their times and welcome school groups, and a short visit often clears up misunderstandings far better than reading about the custom, because guests experience the welcome for themselves.",
+                     "Langar turns a principle into a daily routine. It is easy to say that people are equal. Arranging for them to sit side by side and receive the same food from the same ladle, day after day, is a way of practising it."
                  ],
-    "ask":  "Who would you like to invite to share a simple meal?"
-},
+        "pointers":  [
+                         "Langar is the free community kitchen of Sikh gurdwaras.",
+                         "Sitting together expresses equality.",
+                         "Volunteer service, or seva, keeps it running."
+                     ],
+        "ask":  "Who would you like to invite to share a simple meal?"
+    },
     {
         "id":  "top-816",
         "title":  "Yodelling: leaping between two voices",
@@ -19509,34 +19509,34 @@
         "ask":  "Which landscape do you feel most at home in?"
     },
     {
-    "id":  "top-825",
-    "title":  "Sloths: the art of going slowly",
-    "genre":  "Nature \u0026 Animals",
-    "hook":  "Hanging upside down and barely moving, the sloth is not failing at life. It is running a very thrifty one.",
-    "theme":  "k7",
-    "minutes":  4,
-    "body":  [
-                 "High in the forests of Central and South America lives an animal that seems to do everything in slow motion. Sloths spend most of their time in trees, hooked to branches by long curved claws, eating, sleeping and even giving birth while suspended.",
-                 "There are two main groups, commonly called two-toed and three-toed sloths. The names refer to the claws on the front limbs; both have three on each hind foot. Despite appearances, the two groups are not especially close relatives within the sloth family tree.",
-                 "Leaves make up much of the diet, especially for three-toed species. They are tough and low in energy. A large stomach with several chambers houses microbes that break them down, and a single meal may take many days to pass through.",
-                 "To live on so little, sloths save. They have less muscle than most mammals of their size, move sparingly and allow their body temperature to vary more than ours does. Basking in the sun warms them without spending precious fuel.",
-                 "Slowness also helps them avoid notice. Eagles and big cats often hunt by detecting movement. A still, shaggy shape among leaves is easy to miss. The coat may take on a greenish tinge from algae, adding to the disguise.",
-                 "That fur is a small world of its own, with algae, fungi and moths living in it. About once a week a three-toed sloth typically climbs down to the ground to relieve itself. The trip is risky, and scientists are still debating why it makes it.",
-                 "Surprisingly, they swim well, moving through flooded forest much faster than they travel on land. On the ground they are awkward, dragging themselves forward, because their limbs are built for hanging rather than for supporting weight from below.",
-                 "Three-toed sloths have extra vertebrae in the neck, which lets them turn their heads a remarkably long way. Without shifting the body, they can look around for danger or reach another leaf, an energy saving trick in itself.",
-                 "Their relatives once included giant ground sloths, some as large as elephants, which walked the Americas until around ten thousand years ago or a little later. Fossils and footprints show how varied this family used to be.",
-                 "Today roads and clearing break up their forests, and sloths crossing on power lines or the ground can be injured. Rope bridges between treetops and protected corridors help. Posing with captive sloths for photographs often harms them and encourages capture.",
-                 "The old name reflects the sin of laziness, which is unfair. An animal that has persisted for so long is doing something right. Its way of life suits its food, its climate and its enemies very well indeed.",
-                 "Rescue centres in the region care for orphaned and injured animals, teaching young ones to climb before release, a process that can take many months of patient work and careful observation by their keepers.",
-                 "Families might try moving like a sloth for one minute, reaching very slowly from chair to table. It is harder than expected and surprisingly calming. Then ask which parts of the day could happily be done at a gentler pace."
-             ],
-    "pointers":  [
-                     "Sloths save energy to live on a low-nutrient diet.",
-                     "Stillness helps them to avoid predators.",
-                     "Forest fragmentation is a growing threat."
+        "id":  "top-825",
+        "title":  "Sloths: the art of going slowly",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "Hanging upside down and barely moving, the sloth is not failing at life. It is running a very thrifty one.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "High in the forests of Central and South America lives an animal that seems to do everything in slow motion. Sloths spend most of their time in trees, hooked to branches by long curved claws, eating, sleeping and even giving birth while suspended.",
+                     "There are two main groups, commonly called two-toed and three-toed sloths. The names refer to the claws on the front limbs; both have three on each hind foot. Despite appearances, the two groups are not especially close relatives within the sloth family tree.",
+                     "Leaves make up much of the diet, especially for three-toed species. They are tough and low in energy. A large stomach with several chambers houses microbes that break them down, and a single meal may take many days to pass through.",
+                     "To live on so little, sloths save. They have less muscle than most mammals of their size, move sparingly and allow their body temperature to vary more than ours does. Basking in the sun warms them without spending precious fuel.",
+                     "Slowness also helps them avoid notice. Eagles and big cats often hunt by detecting movement. A still, shaggy shape among leaves is easy to miss. The coat may take on a greenish tinge from algae, adding to the disguise.",
+                     "That fur is a small world of its own, with algae, fungi and moths living in it. About once a week a three-toed sloth typically climbs down to the ground to relieve itself. The trip is risky, and scientists are still debating why it makes it.",
+                     "Surprisingly, they swim well, moving through flooded forest much faster than they travel on land. On the ground they are awkward, dragging themselves forward, because their limbs are built for hanging rather than for supporting weight from below.",
+                     "Three-toed sloths have extra vertebrae in the neck, which lets them turn their heads a remarkably long way. Without shifting the body, they can look around for danger or reach another leaf, an energy saving trick in itself.",
+                     "Their relatives once included giant ground sloths, some as large as elephants, which walked the Americas until around ten thousand years ago or a little later. Fossils and footprints show how varied this family used to be.",
+                     "Today roads and clearing break up their forests, and sloths crossing on power lines or the ground can be injured. Rope bridges between treetops and protected corridors help. Posing with captive sloths for photographs often harms them and encourages capture.",
+                     "The old name reflects the sin of laziness, which is unfair. An animal that has persisted for so long is doing something right. Its way of life suits its food, its climate and its enemies very well indeed.",
+                     "Rescue centres in the region care for orphaned and injured animals, teaching young ones to climb before release, a process that can take many months of patient work and careful observation by their keepers.",
+                     "Families might try moving like a sloth for one minute, reaching very slowly from chair to table. It is harder than expected and surprisingly calming. Then ask which parts of the day could happily be done at a gentler pace."
                  ],
-    "ask":  "Where would going more slowly actually work better for you?"
-},
+        "pointers":  [
+                         "Sloths save energy to live on a low-nutrient diet.",
+                         "Stillness helps them to avoid predators.",
+                         "Forest fragmentation is a growing threat."
+                     ],
+        "ask":  "Where would going more slowly actually work better for you?"
+    },
     {
         "id":  "top-826",
         "title":  "Frogs: lives that change shape",
@@ -19828,34 +19828,34 @@
         "ask":  "What would be hardest for your family to manage in a floating house?"
     },
     {
-    "id":  "top-836",
-    "title":  "Perfect pitch: naming a note from thin air",
-    "genre":  "Psychology \u0026 the Mind",
-    "hook":  "Some people can hear a doorbell and tell you the notes, without comparing them with anything.",
-    "theme":  "k4",
-    "minutes":  4,
-    "body":  [
-                 "Play a single note on a piano out of sight, and most listeners, even skilled musicians, cannot say which it is. A few answer instantly: that is an F sharp. This ability to identify a pitch without a reference is usually called absolute or perfect pitch.",
-                 "Most of us have relative pitch instead. We recognise intervals, the distances between notes. That is why you can sing Happy Birthday starting on almost any note and everyone joins in. The relationships carry the tune, and they are what matter most in music.",
-                 "Absolute pitch is rare, often estimated at fewer than one person in several thousand in some Western populations, though estimates vary with how it is tested. It is more frequent among musicians, especially those who began training very young.",
-                 "Early experience appears to be important. There may be a window in childhood, roughly before about six, when linking names with pitches is easier. Starting early does not guarantee it, however, and family studies suggest that genes may also contribute.",
-                 "Language may play a part. In tonal languages such as Mandarin or Vietnamese, pitch changes the meaning of a word. Studies of music students have found higher rates of absolute pitch among fluent speakers of tonal languages, though other factors are hard to separate.",
-                 "Perfect does not mean infallible. Many possessors make occasional mistakes, often by a semitone, and accuracy can drift with age. Some are more reliable on the piano than on other sounds, showing that tone colour can help or hinder.",
-                 "It is not necessary for musical greatness. Some celebrated composers are reported to have had it, while others seemingly did not. Rhythm, expression, listening to other players, imagination and persistence matter enormously and are not supplied by naming notes.",
-                 "It can even be a nuisance. A choir that gradually sinks in pitch may trouble a singer who hears every note as slightly wrong. Music performed at a different tuning standard, as some early music is, can also be disorienting.",
-                 "Ordinary listeners have more pitch memory than they think. In experiments, many people sing a favourite recording close to its original key. The memory is there, even if they cannot attach a letter name to what they are singing.",
-                 "Adults can improve at recognising pitches with practice, and some recent studies report encouraging gains. Whether this produces the same effortless skill as early acquisition is still debated. Training relative pitch is generally more useful for making music.",
-                 "Try a family game. Each person sings the first note of a well known song from memory, then play the recording and compare. Do not worry about being wrong. The closeness of some guesses is often a pleasant surprise.",
-                 "Musicians who have it describe it in different ways, some saying each note has its own character, much as colours do, while others simply know the name without being able to explain how they know.",
-                 "The subject shows how differently people can experience the same sound. To one listener a kettle is just a noise, to another it is a slightly flat B. Both can love music; they simply arrive by somewhat different doors."
-             ],
-    "pointers":  [
-                     "Absolute pitch means naming notes without a reference.",
-                     "Early musical experience seems important.",
-                     "Relative pitch is more common and very useful."
+        "id":  "top-836",
+        "title":  "Perfect pitch: naming a note from thin air",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "Some people can hear a doorbell and tell you the notes, without comparing them with anything.",
+        "theme":  "k4",
+        "minutes":  4,
+        "body":  [
+                     "Play a single note on a piano out of sight, and most listeners, even skilled musicians, cannot say which it is. A few answer instantly: that is an F sharp. This ability to identify a pitch without a reference is usually called absolute or perfect pitch.",
+                     "Most of us have relative pitch instead. We recognise intervals, the distances between notes. That is why you can sing Happy Birthday starting on almost any note and everyone joins in. The relationships carry the tune, and they are what matter most in music.",
+                     "Absolute pitch is rare, often estimated at fewer than one person in several thousand in some Western populations, though estimates vary with how it is tested. It is more frequent among musicians, especially those who began training very young.",
+                     "Early experience appears to be important. There may be a window in childhood, roughly before about six, when linking names with pitches is easier. Starting early does not guarantee it, however, and family studies suggest that genes may also contribute.",
+                     "Language may play a part. In tonal languages such as Mandarin or Vietnamese, pitch changes the meaning of a word. Studies of music students have found higher rates of absolute pitch among fluent speakers of tonal languages, though other factors are hard to separate.",
+                     "Perfect does not mean infallible. Many possessors make occasional mistakes, often by a semitone, and accuracy can drift with age. Some are more reliable on the piano than on other sounds, showing that tone colour can help or hinder.",
+                     "It is not necessary for musical greatness. Some celebrated composers are reported to have had it, while others seemingly did not. Rhythm, expression, listening to other players, imagination and persistence matter enormously and are not supplied by naming notes.",
+                     "It can even be a nuisance. A choir that gradually sinks in pitch may trouble a singer who hears every note as slightly wrong. Music performed at a different tuning standard, as some early music is, can also be disorienting.",
+                     "Ordinary listeners have more pitch memory than they think. In experiments, many people sing a favourite recording close to its original key. The memory is there, even if they cannot attach a letter name to what they are singing.",
+                     "Adults can improve at recognising pitches with practice, and some recent studies report encouraging gains. Whether this produces the same effortless skill as early acquisition is still debated. Training relative pitch is generally more useful for making music.",
+                     "Try a family game. Each person sings the first note of a well known song from memory, then play the recording and compare. Do not worry about being wrong. The closeness of some guesses is often a pleasant surprise.",
+                     "Musicians who have it describe it in different ways, some saying each note has its own character, much as colours do, while others simply know the name without being able to explain how they know.",
+                     "The subject shows how differently people can experience the same sound. To one listener a kettle is just a noise, to another it is a slightly flat B. Both can love music; they simply arrive by somewhat different doors."
                  ],
-    "ask":  "Which sound in your home has a tune of its own?"
-},
+        "pointers":  [
+                         "Absolute pitch means naming notes without a reference.",
+                         "Early musical experience seems important.",
+                         "Relative pitch is more common and very useful."
+                     ],
+        "ask":  "Which sound in your home has a tune of its own?"
+    },
     {
         "id":  "top-837",
         "title":  "Introverts and extraverts",
@@ -20088,5 +20088,396 @@
                          "Broad nibs and brushes create varied strokes."
                      ],
         "ask":  "Which sentence would you write out by hand and give to someone?"
+    },
+    {
+        "id":  "top-845",
+        "title":  "Hurricanes: engines powered by warm seas",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "A storm hundreds of kilometres wide, with a strangely calm eye at its centre, draws its strength from the ocean.",
+        "theme":  "k20",
+        "minutes":  4,
+        "body":  [
+                     "Hurricane, typhoon and cyclone are regional names for the same kind of weather system. Hurricane is used in the Atlantic and eastern Pacific, typhoon in the western Pacific and cyclone around the Indian Ocean and South Pacific. All are large rotating storms born over tropical seas.",
+                     "They need warm water, usually around twenty-six degrees Celsius or more to a fair depth. Water evaporates into the air, and when that vapour rises and condenses into cloud it releases heat. The warmed air rises faster, drawing in more moist air beneath.",
+                     "The Earth\u0027s rotation makes the incoming air curve, so the system spins: anticlockwise north of the equator and clockwise south of it. Very close to the equator this effect is too weak, which explains why such storms rarely form within a few degrees of it.",
+                     "At the centre lies the eye, often a few tens of kilometres across, where winds are light and skies may even clear. Around it is the eyewall, a ring of towering cloud that holds the fiercest winds and heaviest rain.",
+                     "People who do not understand this can be caught out. When the eye passes over, the calm may suggest that the storm has ended. Soon the other side of the eyewall arrives, with violent winds blowing from the opposite direction.",
+                     "Strength in the Atlantic is often described by five categories based on sustained wind speed. The scale is useful but incomplete. Much of the danger comes from water: a storm surge pushed onto the coast, and torrential rain causing floods far inland.",
+                     "A large slow storm of modest category can therefore do more harm than a compact fierce one. Forecasts and warnings increasingly stress surge height and rainfall. Evacuation advice depends heavily on where you live and how low the ground is.",
+                     "Over land or cold water a storm loses its supply of energy and weakens, though its rain may continue for days. Hills can squeeze out extraordinary amounts. Landslides in mountain areas are sometimes the deadliest consequence of all.",
+                     "Satellites, aircraft that fly into storms and computer models have greatly improved forecasts of where they will travel. Predicting sudden strengthening remains harder. Several recent storms intensified rapidly over very warm water, leaving little time to prepare.",
+                     "Scientists expect a warmer climate to bring heavier rain from these systems and a higher share of very intense ones, while the total number may not rise. Higher sea levels also mean that a given surge reaches further.",
+                     "Preparation is practical and unglamorous. Know your evacuation route, keep water, medicine, a torch and copies of documents ready and secure loose objects outside. Check on neighbours who may not drive or cannot easily follow the news.",
+                     "Storms are given names from prepared lists so that warnings are clear when more than one is active. Names of especially destructive ones are retired. For those who lived through them, a single name can bring back a whole season.",
+                     "Older residents of storm coasts often hold useful memories of which streets flooded first and which buildings stood firm. Recording those accounts, and marking past high water lines on a wall or post, helps newcomers to take warnings seriously before they have seen such a thing for themselves.",
+                     "Communities rebuild together. Shared meals, borrowed tools and information passed door to door matter in the days before help arrives. A household plan made on a calm evening is one of the kindest things anyone can prepare."
+                 ],
+        "pointers":  [
+                         "Hurricanes, typhoons and cyclones are the same kind of storm.",
+                         "Warm ocean water supplies their energy.",
+                         "Water often causes more harm than wind."
+                     ],
+        "ask":  "Whom would you check on first after a big storm?"
+    },
+    {
+        "id":  "top-846",
+        "title":  "The tundra: life on frozen ground",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "No trees, a short summer and soil that stays frozen below the surface, yet the land is full of life.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "Around the Arctic Ocean stretches a wide treeless landscape of mosses, lichens, sedges and low shrubs. This is the tundra. Similar conditions occur high on mountains, where it is called alpine tundra. The word is often traced to a Sami term for treeless upland.",
+                     "Winters are long, dark and bitterly cold. Summers are brief, but in the far north the sun may barely set. Precipitation is often low, comparable with some deserts, yet the ground can be boggy because water cannot drain downward.",
+                     "The reason is permafrost, ground that remains frozen for at least two years in a row, and often for many thousands. Only a shallow upper layer thaws each summer. Roots must make do with that thin active layer.",
+                     "Plants stay low, where the air is calmer and warmer and snow can cover them. Many grow in dense cushions, have hairy stems or dark leaves and flower very quickly. Some can begin photosynthesis while patches of snow still surround them.",
+                     "Summer brings a rush of life. Clouds of mosquitoes and other insects emerge from pools, and huge numbers of birds arrive from far to the south to nest and feed their chicks while food is abundant and daylight long.",
+                     "Residents have their own strategies. Musk oxen wear a remarkably warm undercoat. Arctic foxes and hares turn white in winter. Lemmings tunnel beneath the snow, and their numbers can boom and crash, affecting the owls and foxes that hunt them.",
+                     "Caribou, known as reindeer in Europe and Asia, make long seasonal journeys between calving grounds and winter feeding areas. Lichens are an important winter food. Because lichens grow very slowly, overgrazed or trampled ground can take decades to recover.",
+                     "People have lived here for thousands of years, including Inuit, Sami, Nenets and many others. Their knowledge of ice, animals and weather is detailed and practical. Modern life combines traditional skills with snowmobiles, schools, jobs and the internet.",
+                     "Frozen soil holds an immense store of carbon from plants that never fully decayed. As the climate warms, faster in the Arctic than elsewhere, thawing allows microbes to break it down, releasing carbon dioxide and methane that add to warming.",
+                     "Thaw also damages roads, buildings and pipelines built on ground that was assumed to be solid. Coasts erode when protective sea ice forms later. Some villages are planning to move, a difficult and expensive decision involving land, memory and livelihood.",
+                     "Permafrost preserves remarkable things. Remains of mammoths, ancient horses and plants have emerged with soft tissue or seeds. Scientists handle such finds carefully, both for what they can teach and because thawing ground can also release old contaminants.",
+                     "Vehicle tracks can remain visible for many years, so travellers are asked to keep to established routes. A landscape that survives brutal cold can be surprisingly easy to scar, because repair happens only during a few weeks each year.",
+                     "Scientists measure these changes with boreholes, temperature sensors and satellite images, and they rely heavily on local residents who notice that a familiar route has become unsafe or that a lake has suddenly drained. Combining the two kinds of observation gives a much fuller account than either could provide alone, and helps communities to plan.",
+                     "To picture permafrost at home, freeze damp soil in a container and let only the top thaw, then pour water on. It puddles instead of draining. That small mud pool explains a great deal about the northern summer landscape."
+                 ],
+        "pointers":  [
+                         "Tundra is a cold, largely treeless biome.",
+                         "Permafrost keeps water near the surface and stores carbon.",
+                         "Warming affects both ecosystems and communities."
+                     ],
+        "ask":  "What thrives in your life during only a short season?"
+    },
+    {
+        "id":  "top-847",
+        "title":  "Koalas: living on leaves few will eat",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "A diet of tough, mildly poisonous eucalyptus explains why this Australian favourite spends most of the day asleep.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "Perched in the fork of a tree with round furry ears, a koala looks like a toy bear. It is not a bear at all. Koalas are marsupials, related to wombats, and their young finish developing in a pouch.",
+                     "A newborn is about the size of a jellybean, blind and hairless. It crawls into the pouch and attaches to a teat, where it stays for around six months. Later it rides on its mother\u0027s back until it can manage alone.",
+                     "Eucalyptus leaves make up nearly all the diet. They are fibrous, low in nutrients and contain compounds that would harm many animals. Koalas have a very long pouch of gut, the caecum, where microbes help to deal with them.",
+                     "Young koalas acquire some of these helpful microbes by eating a special soft substance produced by the mother, called pap. It is not glamorous, but it is an effective way to pass a digestive toolkit from one generation to the next.",
+                     "They are choosy. Of hundreds of kinds of eucalyptus, only some are regularly eaten, and individuals have preferences. A koala may sniff a leaf before accepting it, judging its freshness and chemical content.",
+                     "Sleeping or resting for eighteen to twenty hours a day saves energy. The popular claim that they are drunk on eucalyptus oil is not supported. Their slow life is a sensible response to a meagre diet.",
+                     "Hugging tree trunks helps them to stay cool on hot days, since the trunk can be colder than the air. Their thick rear end fur cushions the hard branches, and two thumbs on each front paw give a strong grip.",
+                     "Males produce surprisingly deep bellows during the breeding season, using an extra pair of vocal folds outside the voice box. The sound, rather like a snoring pig crossed with a motorbike, carries a long way through the forest.",
+                     "Koala fingerprints are remarkably like human ones, with ridges and loops. The resemblance evolved independently and probably helps with grip and touch. It is a favourite example of different lineages arriving at a similar solution.",
+                     "Populations in several eastern states have declined badly through land clearing, disease, especially chlamydia, road deaths, dog attacks, drought and heat. The severe bushfires of 2019 and 2020 killed or displaced many animals and drew worldwide concern.",
+                     "In some southern areas, by contrast, crowded populations have stripped local trees. Management therefore differs from place to place. Protecting connected forest matters most, since koalas need to move between food trees without crossing dangerous ground.",
+                     "Wild koalas should be watched without being touched. An animal on the ground that appears ill, injured or confused needs a wildlife rescue service. Holding one for a photograph may be stressful, and rules about it differ.",
+                     "Land owners and councils increasingly map where koalas live before approving roads or houses. Simple measures such as underpasses, fences that guide animals to safe crossings, slower night speeds and keeping dogs indoors after dark can all help. Planting suitable food trees is worthwhile too, although young trees need several years before they can support a hungry animal.",
+                     "The koala teaches a small lesson in specialisation. Doing one difficult thing that others avoid can provide a secure niche, until the surroundings change. Then the same narrow skill can become a vulnerability that needs our care."
+                 ],
+        "pointers":  [
+                         "Koalas are marsupials, not bears.",
+                         "A low-energy eucalyptus diet explains their long rest.",
+                         "Habitat loss, disease and fire threaten many populations."
+                     ],
+        "ask":  "What do you manage to do that others find hard to stomach?"
+    },
+    {
+        "id":  "top-848",
+        "title":  "Parrots: clever birds with something to say",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "They copy our words, crack nuts with precision and in some cases seem to use language with a purpose.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "Bright feathers, a hooked beak and two toes forward with two back: parrots are easy to recognise. There are around four hundred species, mostly in warm regions, including macaws, cockatoos, lorikeets and the tiny budgerigar of the Australian outback.",
+                     "Their feet work almost like hands, holding food and turning it while the strong beak does the cutting. The upper part of the beak moves more freely than in many birds, giving extra leverage for climbing and for opening hard seeds.",
+                     "Vocal learning is unusual in the animal world. Parrots share it with songbirds, hummingbirds, humans and a few other mammals. Young birds learn calls from those around them, and some wild populations have local dialects.",
+                     "Researchers in Venezuela filmed small parrotlets and found that each chick develops its own signature call, apparently learned from its parents\u0027 versions. It functions rather like a name, helping family members to find one another in a noisy group.",
+                     "An African grey named Alex, studied for about thirty years by Irene Pepperberg, could label objects, colours, shapes and small quantities. He could answer which was bigger or what was different, suggesting more than simple mimicry.",
+                     "Care is needed in interpreting such results, since one trained bird is not the whole species, and its abilities are not the same as human language. The work nonetheless changed many scientists\u0027 expectations of what a bird\u0027s brain could do.",
+                     "Though small, parrot brains pack neurons densely, especially in the front regions used for complex behaviour. That helps to explain how creatures with heads the size of a walnut can solve puzzles and plan several steps ahead.",
+                     "The kea of New Zealand\u0027s mountains is famous for curiosity, pulling at rubber seals on cars and investigating rucksacks. Goffin\u0027s cockatoos have been observed making and using simple tools, shaping pieces of wood to extract seeds.",
+                     "Many live a long time, larger species often several decades, and form strong pair bonds. A pet parrot therefore needs company, space, mental activity and a plan for the future. Bored or isolated birds may scream or pluck their feathers.",
+                     "A large share of parrot species are threatened. Forest clearing removes nesting holes, and trapping for the pet trade has emptied some areas. Buying only responsibly bred birds, or giving a home to a rescued one, avoids adding to the pressure.",
+                     "There are hopeful stories. The kakapo, a heavy flightless parrot of New Zealand, fell to around fifty birds in the 1990s. Intensive protection on predator-free islands, with each bird individually monitored, has increased their numbers considerably.",
+                     "In several cities escaped or released parrots have established noisy colonies, including ring-necked parakeets in London. People are divided between delight and concern about competition with native birds, a reminder that moving animals can have long consequences.",
+                     "Watching wild parrots can be a delight even in unexpected places. Note how flock members call as they fly, how partners sit close and preen one another and how one bird may keep watch while others feed. Such ordinary behaviour shows a social intelligence that no talking trick fully captures, and it costs the observer nothing but patience.",
+                     "Next time a parrot says hello, consider what it has done: listened to a sound made by a very different throat, stored it and rebuilt it. Whatever it means to the bird, it is an invitation to reply."
+                 ],
+        "pointers":  [
+                         "Parrots are vocal learners with densely packed brains.",
+                         "Some can use learned labels meaningfully.",
+                         "Many species are threatened by habitat loss and trade."
+                     ],
+        "ask":  "Which phrase would a parrot learn first in your home?"
+    },
+    {
+        "id":  "top-849",
+        "title":  "Wheat: the grass that feeds the world",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Bread, pasta and pastry all begin with a wild grass that people slowly changed, and were changed by.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "A field of wheat is a field of grass. Each plant carries a head of seeds packed with starch and some protein. Humans now grow it on more land than any other food crop, from Canada and Argentina to India and China.",
+                     "Its story begins in western Asia, in the arc of land often called the Fertile Crescent. Around ten thousand years ago or somewhat earlier, people there were cultivating wild relatives such as einkorn and emmer alongside barley and pulses.",
+                     "Wild grasses scatter their seeds when ripe, which is good for the plant and awkward for a harvester. Some plants had heads that held on. By gathering and resowing, people gradually favoured those, until the crop depended on humans to spread it.",
+                     "Bread wheat arose later through a natural cross between a cultivated wheat and a wild goat grass. It carries three sets of ancestral chromosomes, which gives it a very large genome and helps it to adapt to many climates.",
+                     "Its special gift is gluten. When flour meets water and is kneaded, certain proteins link into a stretchy network. It traps the gas made by yeast, so that dough rises into a light loaf. Few other grains can do this so well.",
+                     "For some people gluten is harmful. In coeliac disease it triggers an immune reaction that damages the small intestine, and strict avoidance is necessary. Others report discomfort for different reasons. Diagnosis by a doctor is sensible before cutting out foods.",
+                     "A kernel has three main parts. The bran is the fibrous coat, the germ is the young plant and the endosperm is the starchy store. White flour uses mainly the last, while wholemeal keeps all three with more fibre and nutrients.",
+                     "Farming changed societies. Stored grain could support towns, specialists and tax collectors. It also tied people to fields and could worsen inequality. Early farmers often worked harder and had poorer health than one might assume from the idea of progress.",
+                     "In the twentieth century breeders developed shorter, sturdier varieties that could bear heavy heads without falling over. With fertiliser and irrigation, harvests in countries such as Mexico, India and Pakistan rose dramatically, helping to avert hunger.",
+                     "Those gains brought demands for water and chemicals and reduced reliance on many local varieties. Seed banks keep older types whose genes may help resist disease, drought or heat. Diversity is a form of insurance for future harvests.",
+                     "Because a few regions export a large share, war, drought or blocked ports can raise bread prices far away. In several periods of history, expensive bread has been followed by unrest, though it is seldom the only cause.",
+                     "Baking connects us to all of this with four simple ingredients: flour, water, salt and yeast or a sourdough culture. Kneading, waiting and smelling the loaf turn an ancient agricultural bargain into something a child can do with sticky hands.",
+                     "Farmers today still face old enemies, including fungal rusts that can spread across continents on the wind. Breeders keep searching for resistance, sometimes in wild relatives of the crop. It is slow work, since a new variety must be tested across several seasons and places before anyone can trust a whole harvest to it.",
+                     "Next time you pass a field, look at the heads bending in the wind. They are the result of countless harvests and choices. We have shaped this plant, and it has shaped our villages, calendars and tables in return."
+                 ],
+        "pointers":  [
+                         "Wheat was first domesticated in western Asia.",
+                         "Gluten allows leavened dough to rise.",
+                         "Crop diversity helps protect future harvests."
+                     ],
+        "ask":  "Which bread tastes of home to you?"
+    },
+    {
+        "id":  "top-850",
+        "title":  "Surrealism: dreams on canvas",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Melting clocks and a pipe that is not a pipe invited people to question what their waking minds took for granted.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "A train steams out of a fireplace. A telephone wears a lobster. Surrealist art places ordinary things together in impossible ways, painted or assembled so convincingly that the mind cannot easily dismiss them. It began as a movement in Paris in the 1920s.",
+                     "The poet Andre Breton published the first Surrealist manifesto in 1924. He wanted to free imagination from the control of reason and convention. The group drew on Sigmund Freud\u0027s ideas about dreams and the unconscious, although Freud himself was rather puzzled by them.",
+                     "It followed Dada, an anti-art protest born during the First World War. Many young people felt that a supposedly rational civilisation had produced senseless slaughter. Surrealists kept the spirit of revolt but hoped to discover something positive beneath ordinary thought.",
+                     "They invented games and techniques to surprise themselves. In automatic writing one writes without stopping to judge. In exquisite corpse, each person adds a part of a drawing or sentence without seeing what came before, producing delightful monsters.",
+                     "Salvador Dali painted The Persistence of Memory in 1931, with soft watches draped over a branch and a strange form. Its precise technique makes the dream seem solid. It is small, which surprises many people who have seen only reproductions.",
+                     "Rene Magritte preferred calm, plain images that unsettle. His painting of a pipe carries the words This is not a pipe. Quite right: it is a picture of one. The joke opens serious questions about words, images and things.",
+                     "Women were often cast by male Surrealists as muses, yet many were powerful artists themselves. Leonora Carrington, Remedios Varo, Dorothea Tanning, Meret Oppenheim and others created their own mysterious worlds. Oppenheim famously covered a cup and saucer in fur.",
+                     "The movement spread far beyond France. Artists and writers in Belgium, Spain, the Caribbean, Egypt, Japan and Latin America took it up and changed it. The Martinican writer Aime Cesaire found in it a means to challenge colonial assumptions.",
+                     "Frida Kahlo is frequently labelled a Surrealist, but she resisted the description, saying that she painted her own reality rather than dreams. It is a useful warning against fitting every unusual image into one convenient category.",
+                     "Film offered another playground. Luis Bunuel and Dali made short films with startling jumps of logic, and later directors, advertisers and music videos borrowed freely. The adjective surreal is now applied to almost any strange queue or meeting.",
+                     "Looking at these works, try asking what happened just before and what will happen next. There is no answer at the back. Each person\u0027s explanation reveals a little of their own associations, which is part of the point.",
+                     "Play exquisite corpse at the table. Fold paper in three, draw a head, fold it over, pass it on for the body and then the legs. Unfolding the result nearly always produces laughter, and no drawing skill is required.",
+                     "Museums often display these works with documents, photographs and odd objects that the artists collected, from masks to found pieces of wood. The collecting shows how seriously they took chance encounters. Some of that borrowing from other cultures is questioned today, since objects were removed from their settings and reinterpreted without asking the people who made them.",
+                     "A century on, the movement still asks whether the sensible daytime mind sees everything. A dream may be nonsense, but it can also join feelings that we had kept apart, showing something that a careful argument would never reach."
+                 ],
+        "pointers":  [
+                         "Surrealism began in 1920s Paris.",
+                         "It explored dreams and unexpected combinations.",
+                         "Many important women artists contributed."
+                     ],
+        "ask":  "Which dream would make the strangest painting?"
+    },
+    {
+        "id":  "top-851",
+        "title":  "Baroque: the art of drama",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "hook":  "Swirling ceilings, strong light and deep shadow were designed to stir the feelings as well as please the eye.",
+        "theme":  "k13",
+        "minutes":  4,
+        "body":  [
+                     "Walk into a Roman church of the seventeenth century and movement is everywhere. Columns twist, marble figures gesture, gilded rays burst from above and painted ceilings seem to open into the sky. This is Baroque, a style that flourished from about 1600 into the eighteenth century.",
+                     "It arose in Italy at a time of religious conflict. The Catholic Church, responding to the Protestant Reformation, encouraged art that was clear, emotional and persuasive. Viewers were not only to understand a sacred story but to feel present within it.",
+                     "Caravaggio painted saints as ordinary people with dirty feet and lined faces, lit by a strong beam against darkness. The effect is like a stage spotlight. His life was turbulent, including violence and flight, and his influence spread rapidly.",
+                     "Artemisia Gentileschi learned from that approach and made it her own, painting forceful heroines with great authority. She became the first woman admitted to the academy of art in Florence, building a career in a field that was largely closed to women.",
+                     "Gian Lorenzo Bernini made stone seem like flesh, cloth and leaves. In his Apollo and Daphne, the nymph turns into a laurel tree before your eyes. Walking round it, the viewer watches the transformation unfold from different angles.",
+                     "Architects played with curves and surprises. They arranged squares, stairways and facades as settings for processions and ceremony. Bernini\u0027s colonnades before Saint Peter\u0027s reach out like embracing arms, a gesture that visitors still feel when they arrive.",
+                     "Rulers saw the value of splendour. The palace of Versailles under Louis the Fourteenth used painting, mirrors, gardens and ritual to present the king as the centre of everything. Magnificence was a form of political argument.",
+                     "Northern Europe developed its own versions. Peter Paul Rubens filled large canvases with vigorous bodies, while in the Protestant Dutch Republic painters often chose portraits, interiors and landscapes for private homes, sharing the interest in light and drama.",
+                     "The style travelled with empires and missionaries. In Latin America, Indigenous and African craftspeople brought local plants, faces and skills into church decoration, creating rich mixtures that are something new and not merely copies of European models.",
+                     "Music of the same period shares the label, with composers such as Monteverdi, Vivaldi, Bach and Handel. Contrasts between soloist and group, elaborate ornament and a strong sense of emotion offer a way of hearing what the eyes see.",
+                     "The word Baroque was once used mockingly, to mean overcomplicated or odd, possibly from a term for an irregular pearl. Later historians took it seriously. Styles are often named by people who did not admire them.",
+                     "To look well, find where the light comes from and follow the diagonals. Ask which instant the artist has chosen: often it is the very moment of change, a hand raised or a head turning, before the outcome is settled.",
+                     "Seeing such work in the place it was made changes the experience. Many paintings were planned for a particular chapel, with a real window supplying the direction of the painted light. Visitors who stand where the first worshippers stood often understand at once why a figure leans outward or looks down, a detail lost on a gallery wall.",
+                     "You can try the lighting at home with one lamp in a dark room. Photograph a family member holding an apple or a letter. The ordinary scene suddenly gains suspense, showing how much feeling shadow can supply."
+                 ],
+        "pointers":  [
+                         "Baroque art emphasises movement, contrast and emotion.",
+                         "It served religious and royal persuasion.",
+                         "It took distinctive forms in different regions."
+                     ],
+        "ask":  "Which moment of your week deserved a spotlight?"
+    },
+    {
+        "id":  "top-852",
+        "title":  "Diplomacy: talking instead of fighting",
+        "genre":  "Politics, Law \u0026 Governance",
+        "hook":  "Envoys, treaties and patient meetings are how states settle much that would otherwise be decided by force.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "When two neighbours disagree about a fence, they can shout, sue or talk. States face a similar choice on a larger scale. Diplomacy is the management of relations between them through representatives, negotiation and agreements. Much of it is quiet and routine.",
+                     "It is very old. Clay tablets found at Amarna in Egypt preserve letters between pharaohs and other rulers more than three thousand years ago. They discuss marriages, gifts, complaints about delayed gold and the proper way to address one another.",
+                     "Sending a messenger only works if the messenger survives. Many societies developed rules protecting envoys. Today the Vienna Convention of 1961 sets out diplomatic privileges, including the protection of embassy premises and immunity for accredited diplomats from arrest.",
+                     "Immunity does not mean that anything is permitted. A host state can declare a diplomat unwelcome and require them to leave, and the home state may waive protection. The arrangement exists so that officials cannot be harassed to pressure their government.",
+                     "Resident embassies became established among Italian states in the fifteenth century and spread across Europe. A permanent representative could build contacts, report news and notice changes before they became crises. Modern missions also help citizens who run into trouble abroad.",
+                     "Negotiation rarely means one side persuading the other that it was entirely wrong. It looks for arrangements that each can accept and explain at home. Separating stated positions from underlying interests often reveals room for a bargain.",
+                     "Trust is built through details: how an agreement will be checked, what happens if someone breaks it and how disputes are settled. Arms control has depended heavily on inspections and data, since goodwill alone is hard to verify.",
+                     "Language matters. Negotiators sometimes choose deliberately flexible wording that each side can read in its own way, allowing progress now at the risk of quarrels later. Translation between languages adds another layer of careful work.",
+                     "Meetings among many countries add complexity but also opportunities to trade concessions across issues. Coalitions form, small states combine their voices and chairs draft compromise texts late into the night. Climate and ocean agreements are built in this way.",
+                     "Secrecy and publicity each have value. Private talks let participants explore ideas without losing face, while public accountability guards against bargains that betray others. Deals made over the heads of those affected have often proved unjust or unstable.",
+                     "Not every conflict can be talked away, and negotiating with a harmful government raises hard moral questions. Still, even enemies often need channels for prisoner exchanges, humanitarian access or avoiding accidents. Communication is not the same as approval.",
+                     "Families use similar skills. Listen until you can state the other view fairly, find out what matters most to each person and agree how you will know the plan is working. A face-saving option helps someone change their mind.",
+                     "Ordinary people also conduct a kind of diplomacy when towns form partnerships, students go on exchanges or scientists from rival countries work on a shared problem. These links do not replace official talks, but they keep contact alive when politics freezes, and they remind each side that the other is made up of individual people with familiar concerns.",
+                     "The successes of diplomacy can be hard to see, because a war that did not happen makes no headlines. It is worth remembering that behind many calm borders lie long, dull and valuable conversations."
+                 ],
+        "pointers":  [
+                         "Diplomacy manages relations between states by negotiation.",
+                         "Diplomatic protection is set out in the Vienna Convention of 1961.",
+                         "Good agreements plan for checking and disputes."
+                     ],
+        "ask":  "Which family disagreement would benefit from a calm negotiator?"
+    },
+    {
+        "id":  "top-853",
+        "title":  "Existentialism: free and responsible",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "If there is no ready-made script for a human life, how should you choose who to be?",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "Existentialism is a label for a cluster of thinkers concerned with freedom, choice, anxiety and the meaning of an individual life. It became fashionable in Paris after the Second World War, when occupation had made questions of responsibility painfully concrete.",
+                     "Its roots reach further back. In the nineteenth century the Danish writer Soren Kierkegaard insisted that faith and commitment could not be settled by abstract systems; each person had to stake themselves. Nietzsche challenged inherited moral certainties from a very different direction.",
+                     "Jean-Paul Sartre summed up one version with the phrase existence precedes essence. A paper knife is designed for a purpose before it is made. Humans, he argued, first exist and then define themselves through what they do.",
+                     "That freedom is heavy. We cannot escape choosing, since refusing to decide is also a choice. Sartre used the term bad faith for the ways we deceive ourselves, pretending that our role, temperament or circumstances leave us no option at all.",
+                     "His example was a waiter whose movements are a little too precise, as if he were nothing but a waiter. People do need roles. The problem arises when we hide behind them and deny that we are answerable for how we play them.",
+                     "Simone de Beauvoir gave the ideas greater social depth. Freedom is exercised in real situations shaped by others, and some people are systematically denied room to act. Willing my own freedom, she argued, involves willing the freedom of others.",
+                     "In The Second Sex she examined how women had been treated as the Other, defined in relation to men. Her famous line that one is not born, but rather becomes, a woman drew attention to the force of upbringing and expectation.",
+                     "Gabriel Marcel and Karl Jaspers explored religious or open-ended forms of these concerns, stressing relationship and presence. Albert Camus is often grouped with them, though he rejected the label and focused on the absurd clash between our longing for meaning and a silent world.",
+                     "Critics say that Sartre\u0027s early view exaggerates how free we are, neglecting poverty, illness, trauma and unconscious habit. He himself gave more weight to social conditions later. A sensible reading asks what room for choice exists, however small or large.",
+                     "Literature and film carried the themes widely, showing characters who must act without guarantees. Psychotherapists have also drawn on them, helping people to face loss, mortality and decisions without expecting a formula to remove all uncertainty.",
+                     "For daily life the challenge can be encouraging. Saying this is just how I am may sometimes be true, and sometimes a shelter. Looking again at a habit and asking whether I am choosing it can open a modest possibility.",
+                     "Try replacing one I have to with I choose to, because. I choose to cook tonight because I want us to eat together. Some sentences will not fit, which is informative too. It shows where constraints are real.",
+                     "The setting mattered as well. Paris cafes became famous as places where these writers worked, argued and received admirers, and the style of black clothes and late conversations was imitated widely. Fashion tends to flatten ideas, however. The actual books ask for patience and contain far more careful argument than the popular picture of gloomy young people suggests.",
+                     "Existentialism does not hand out a meaning. It returns the question to the person holding it, along with other people who are asking the same thing. What we make of that freedom shows in small acts repeated over time."
+                 ],
+        "pointers":  [
+                         "Existentialists emphasise freedom, choice and responsibility.",
+                         "Sartre held that existence precedes essence.",
+                         "De Beauvoir stressed how situations shape freedom."
+                     ],
+        "ask":  "Which of your have-tos is really a choice?"
+    },
+    {
+        "id":  "top-854",
+        "title":  "Translation: carrying meaning across",
+        "genre":  "Language \u0026 Linguistics",
+        "hook":  "No two languages divide the world in quite the same way, so every translator has decisions to make.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "A recipe, a love poem and a safety notice all cross languages every day. Translation seems like swapping one word for another, but languages differ in grammar, idiom and the things they insist on saying. The task is to rebuild meaning with different materials.",
+                     "Consider the word you. Many languages have separate forms for a friend and for a respected stranger. English mostly does not. A translator must find another way to show the moment when two characters move from formality to intimacy.",
+                     "Idioms are obvious traps. A literal version of it is raining cats and dogs may baffle or amuse. The translator usually looks for an expression with a similar effect, even though no animal appears in it.",
+                     "There is a long debate between staying close to the original form and reading naturally in the new language. Neither goal can be perfectly met at once. A legal contract, a children\u0027s book and a sacred text may call for different balances.",
+                     "Translation has shaped whole cultures. Scholars in Baghdad from the eighth century rendered Greek, Persian and Indian works into Arabic. Later, translators working in places such as Toledo carried learning into Latin. Ideas travelled through many patient hands.",
+                     "In China, Buddhist texts from India were translated over centuries, forcing translators to invent terms for unfamiliar concepts. Some borrowed Daoist words, which helped readers but also bent the meaning. Every new vocabulary carries old associations.",
+                     "Religious translation could be dangerous. William Tyndale, who translated much of the Bible into English in the sixteenth century, was executed for heresy. Phrases that he chose later passed into the King James Version and into everyday speech.",
+                     "Interpreters work with speech, often in real time. Simultaneous interpreting at large scale became prominent at the Nuremberg trials after the Second World War, using headsets so that proceedings could be followed in several languages.",
+                     "Sign language interpreters perform equally demanding work, moving between languages that differ in structure and use space and facial expression as grammar. Their presence in hospitals, courts and classrooms can decide whether someone is truly able to take part.",
+                     "Machine translation has improved greatly and is useful for gist, travel and quick messages. It can still miss tone, ambiguity and cultural reference, sometimes producing confident mistakes. Important medical or legal matters deserve a qualified human.",
+                     "Children in migrant families often translate for their parents. This can build skill and pride, but it may place adult worries on young shoulders. Services that provide interpreters protect both the information and the family relationship.",
+                     "Compare two translations of the same short poem and ask which you prefer and why. Differences reveal choices that are usually invisible: rhythm over rhyme, plainness over ornament, an old word over a new one.",
+                     "Some writers translate their own work, and many find that they are tempted to change it, adding an explanation here or dropping a joke there. That freedom shows how closely a text is tied to the audience it first imagined. A good translator has to honour the author while also remembering the new reader, who does not share the same childhood references.",
+                     "Some say that poetry is what gets lost in translation. Much is also found. A reader meets a voice that would otherwise be silent to them, and a language stretches to say something it had not quite said before."
+                 ],
+        "pointers":  [
+                         "Translation requires choices about meaning, form and effect.",
+                         "It has spread knowledge across civilisations.",
+                         "Machine translation still needs care for important matters."
+                     ],
+        "ask":  "Which word in your family\u0027s speech would be hardest to translate?"
+    },
+    {
+        "id":  "top-855",
+        "title":  "Shinto: shrines, kami and festivals",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "A red gateway marks the step into a space where Japan\u0027s many spirits and deities are honoured.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Across Japan, in forests, on mountains and tucked between city buildings, stand shrines. Their entrances are often marked by a torii, a gate of two posts and two crosspieces. These places belong to Shinto, a set of traditions closely woven into Japanese life.",
+                     "Central to it are kami. The word is often translated as gods, but it is broader: it can include deities of myth, spirits of places and natural features, ancestors and notable people. A great tree or waterfall may be honoured as sacred.",
+                     "There is no single founder and no one scripture that defines belief. Early books such as the Kojiki, compiled in 712, record myths about the creation of the islands and the sun goddess Amaterasu, from whom the imperial line was said to descend.",
+                     "Visitors commonly purify themselves by rinsing hands and mouth at a basin. At the main hall they may offer a coin, ring a bell, bow twice, clap twice, pray and bow once more, though customs differ between shrines.",
+                     "Small practices surround the visit. People write wishes on wooden plaques called ema, buy protective amulets or draw fortune slips. An unlucky slip is often tied to a rack at the shrine and left behind.",
+                     "Life stages are marked there. Babies are presented, children aged three, five and seven visit in fine clothes and many people go at New Year to ask for good fortune. Weddings in Shinto style are also held.",
+                     "Festivals, called matsuri, can be noisy and joyful. Teams carry portable shrines through the streets, rocking and chanting, so that the kami visit the neighbourhood. Food stalls, drums and summer clothing make the occasion for believers and others alike.",
+                     "Buddhism arrived in Japan in the sixth century, and for much of history the two were intertwined, with shrines and temples sharing grounds and ideas. Many families still turn to Shinto for celebrations and to Buddhism for funerals.",
+                     "In the later nineteenth century the government separated them and promoted a state form of Shinto tied to loyalty to the emperor. It supported nationalism up to the Second World War and was dismantled during the occupation that followed.",
+                     "This history explains why some shrines remain politically sensitive, especially Yasukuni, where war dead, including convicted war criminals, are enshrined. Official visits can cause strong objections from neighbouring countries. Everyday local worship is a different matter.",
+                     "The great shrine at Ise is famously rebuilt at intervals of twenty years on an adjacent plot. Carpentry skills pass between generations, and the building is at once new and ancient, an unusual answer to the question of preservation.",
+                     "Visitors are usually welcome if they are respectful: walk to the side of the central path, keep voices low, follow signs about photography and remember that this is a living place of prayer rather than simply a picturesque backdrop.",
+                     "Small neighbourhood shrines are often cared for by local residents who sweep the paths, organise the annual festival and raise money for repairs. In areas where young people have moved away, keeping these duties going has become difficult, and some festivals now welcome outsiders to help carry the portable shrine that older shoulders can no longer manage.",
+                     "Whatever one believes, there is something in the habit of pausing at a threshold, rinsing one\u0027s hands and giving attention to a tree or a season. It asks a person to notice where they are."
+                 ],
+        "pointers":  [
+                         "Shinto centres on honouring kami at shrines.",
+                         "It has no single founder or defining scripture.",
+                         "Its history includes long mingling with Buddhism and a period of state control."
+                     ],
+        "ask":  "Which place near you feels as if it deserves a pause?"
+    },
+    {
+        "id":  "top-856",
+        "title":  "The phoenix: rising again",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "A marvellous bird that returns from its own ashes has stood for hope, emperors, resurrection and renewal.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "Few images are as cheering as a bird rising from flames. The phoenix of Western tradition lives a very long life, dies and is reborn. It appears on flags, city arms and company signs wherever people wish to say that they have recovered.",
+                     "The Greek historian Herodotus wrote of a red and gold bird said to visit Egypt only once in five hundred years, carrying its parent\u0027s body in a ball of myrrh. He added, sensibly, that he had not seen it himself except in pictures.",
+                     "Scholars often link the story with the Egyptian bennu, a heron-like bird connected with the sun and creation. The two are not identical, but ideas of daily solar renewal may have contributed to the later legend.",
+                     "The familiar fire came with later writers. In various Roman accounts the bird builds a nest of spices, and a new phoenix arises from the remains. Details differ: sometimes there are flames, sometimes decay and a small worm.",
+                     "Early Christians adopted it as a symbol of resurrection. It appears in writings and art as a natural sign, so it was thought, that life could follow death. Medieval bestiaries repeated the tale with moral lessons attached.",
+                     "China has the fenghuang, often translated as phoenix though it is a different creature. It does not typically burn and revive. Composed of features from several birds, it stands for virtue and harmony and was long associated with the empress.",
+                     "Paired with the dragon, the fenghuang appears at Chinese weddings, suggesting a balanced and fortunate union. Translating both birds with one word is convenient but can blur distinct stories, each with its own meaning.",
+                     "Elsewhere there are other wondrous birds: the Persian simurgh, wise helper of heroes, and the Russian firebird, whose single glowing feather sets a quest in motion. Stravinsky\u0027s ballet made the latter famous far beyond Russian folklore.",
+                     "Cities have found the image irresistible after disasters. The American city of Phoenix took the name partly because it was built where earlier canal builders had lived. Others placed the bird on seals after great fires.",
+                     "Modern novels and films give it healing tears, loyalty and spectacular feathers. Each age adds what it needs. A myth survives not by staying fixed but by offering a shape that new tellers can fill.",
+                     "The idea can comfort someone after a loss or failure, but it should be used gently. Not everything burned returns, and a person need not be grateful for suffering. Renewal may be partial, slow and helped by others.",
+                     "Children can make their own bird from coloured paper feathers, writing on each something they would like to begin again: a friendship, an instrument, a tidier desk. It turns a grand legend into a practical fresh start.",
+                     "Astronomers, engineers and gardeners have all borrowed the name too, for a constellation of the southern sky, spacecraft and hardy plants. Once you start looking, the bird turns up in surprising places. Asking why a school, a business or a sports club chose it often uncovers a story about a difficult year that members were determined to put behind them.",
+                     "Behind the flames lies a plain observation that endings and beginnings often touch. A garden returns after winter, and a household finds new habits after change. The bird gives that hope wings."
+                 ],
+        "pointers":  [
+                         "The Western phoenix is associated with rebirth.",
+                         "The Chinese fenghuang is a distinct symbol of harmony.",
+                         "The legend changed as different peoples retold it."
+                     ],
+        "ask":  "What in your life has begun again?"
+    },
+    {
+        "id":  "top-857",
+        "title":  "Yoga: from meditation to the mat",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "A word from ancient India now names everything from deep contemplation to a lunchtime stretching class.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "The Sanskrit word yoga is related to the English word yoke and suggests joining or harnessing. In Indian religious and philosophical traditions it has referred to disciplines for steadying the mind and seeking liberation, practised in Hindu, Buddhist and Jain contexts.",
+                     "A key text is the Yoga Sutras associated with Patanjali, compiled around the early centuries AD. Near the beginning it describes yoga as the stilling of the fluctuations of the mind. Very little of it concerns physical poses.",
+                     "Patanjali sets out eight limbs, including ethical restraints such as non-violence and truthfulness, observances, posture, control of breath, withdrawal of the senses, concentration, meditation and absorption. Posture meant mainly a steady and comfortable seat for meditation.",
+                     "Medieval traditions of hatha yoga gave much more attention to the body, developing postures, breathing methods and cleansing practices. Their manuals aimed at spiritual transformation, not only at fitness or relaxation as these are understood today.",
+                     "The flowing classes familiar now owe much to teachers in twentieth century India, such as Tirumalai Krishnamacharya and his students, who combined older practices with the physical culture of their time. B. K. S. Iyengar stressed careful alignment and props.",
+                     "Swami Vivekananda had already introduced Indian philosophy to large Western audiences in the 1890s. Later interest, including from popular musicians and film stars, helped posture classes to spread widely. The United Nations now marks an International Day of Yoga in June.",
+                     "Research suggests that regular practice can improve flexibility, balance and strength and may ease some low back pain and stress. It is not a cure for serious illness, and claims about removing toxins go well beyond the evidence.",
+                     "Injuries can happen, especially when people force a shape or compare themselves with others. Tell the teacher about health conditions or pregnancy, use supports and stop if something is painful. Looking graceful is not the measure of success.",
+                     "Breathing deserves the same gentleness. Simply noticing a slow breath can be calming, while vigorous breathing techniques or long breath holding may cause dizziness and are best learned with guidance, if at all.",
+                     "Questions of respect arise when a tradition becomes a product. Learning where terms come from, not treating sacred symbols as decoration and acknowledging that many practitioners regard it as spiritual are simple courtesies.",
+                     "It is also fine to take part purely for physical comfort or a quiet hour. Choose a beginner class or a reliable guided session, and notice how you feel afterwards. A few minutes done regularly is enough to begin.",
+                     "Children often enjoy animal shapes such as cat, cobra and tree. Falling out of the tree pose is normal and funny. It teaches that balance is not holding perfectly still but making small corrections continually.",
+                     "Teachers vary as much as the styles do. A good one offers choices, explains why a movement is done and watches the people in the room rather than performing for them. It is perfectly reasonable to try several classes before settling on one, or to practise quietly at home with advice from someone qualified when a condition calls for extra care.",
+                     "Even five quiet minutes before breakfast is enough to find out.",
+                     "That may be the most portable idea. Steadiness is something one returns to, again and again, with patience. Whether on a mat, a cushion or a crowded bus, the returning is itself the practice."
+                 ],
+        "pointers":  [
+                         "Yoga has deep roots in Indian spiritual traditions.",
+                         "Modern posture classes developed largely in the twentieth century.",
+                         "Practice should be adapted to the body and not forced."
+                     ],
+        "ask":  "What helps your mind to settle?"
     }
 ]

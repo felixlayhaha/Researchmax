@@ -12467,20 +12467,20 @@
         "ask":  "Who should keep a great find?"
     },
     {
-    "id":  "ent-pick-828",
-    "theme":  "e18",
-    "title":  "Monsoon Wedding",
-    "hook":  "A big family gathers in Delhi for an arranged marriage, and the rain is on its way.",
-    "medium":  "Film · India · 2001",
-    "body":  [
-                 "Mira Nair follows the Verma family through the hectic days before a wedding.",
-                 "Romance blooms in unexpected corners while an old and painful family secret comes to light.",
-                 "It is colourful, musical and funny, but also deals seriously with child abuse."
-             ],
-    "start":  "For adults; be aware of the difficult thread before watching.",
-    "together":  "Share the most chaotic family gathering you remember.",
-    "ask":  "When does loyalty to family mean speaking up?"
-},
+        "id":  "ent-pick-828",
+        "theme":  "e18",
+        "title":  "Monsoon Wedding",
+        "hook":  "A big family gathers in Delhi for an arranged marriage, and the rain is on its way.",
+        "medium":  "Film · India · 2001",
+        "body":  [
+                     "Mira Nair follows the Verma family through the hectic days before a wedding.",
+                     "Romance blooms in unexpected corners while an old and painful family secret comes to light.",
+                     "It is colourful, musical and funny, but also deals seriously with child abuse."
+                 ],
+        "start":  "For adults; be aware of the difficult thread before watching.",
+        "together":  "Share the most chaotic family gathering you remember.",
+        "ask":  "When does loyalty to family mean speaking up?"
+    },
     {
         "id":  "ent-pick-829",
         "theme":  "e7",
@@ -12720,5 +12720,200 @@
         "start":  "Give the family histories time to connect.",
         "together":  "Discuss whether character is inherited or chosen.",
         "ask":  "Which family pattern have you decided not to repeat?"
+    },
+    {
+        "id":  "ent-pick-845",
+        "theme":  "e16",
+        "title":  "Madame Bovary",
+        "hook":  "A doctor\u0027s wife longs for the passion she has read about in novels.",
+        "medium":  "Novel · France · 1856",
+        "body":  [
+                     "Gustave Flaubert follows Emma from a dull marriage into affairs and debt.",
+                     "His exact, cool style shows both her folly and the smallness around her.",
+                     "It was tried for offending morals and acquitted, and remains a landmark of realism."
+                 ],
+        "start":  "Choose a recent translation and savour the detail.",
+        "together":  "Discuss how screens shape expectations as novels shaped Emma\u0027s.",
+        "ask":  "Where did your picture of romance come from?"
+    },
+    {
+        "id":  "ent-pick-846",
+        "theme":  "e2",
+        "title":  "Anna Karenina",
+        "hook":  "A married woman\u0027s love affair runs beside a landowner\u0027s search for meaning.",
+        "medium":  "Novel · Russia · 1878",
+        "body":  [
+                     "Leo Tolstoy moves between glittering salons and hay fields.",
+                     "Anna\u0027s passion costs her dearly, while Levin fumbles toward a family life.",
+                     "It is long, humane and full of exact observations about feeling; it includes suicide."
+                 ],
+        "start":  "Read in short daily portions.",
+        "together":  "Compare the two couples and what each needs.",
+        "ask":  "What makes a home happy?"
+    },
+    {
+        "id":  "ent-pick-847",
+        "theme":  "e3",
+        "title":  "The Brothers Karamazov",
+        "hook":  "A hated father, three very different sons and a murder.",
+        "medium":  "Novel · Russia · 1880",
+        "body":  [
+                     "Fyodor Dostoevsky mixes courtroom suspense with fierce debates about faith and guilt.",
+                     "Dmitri is impulsive, Ivan intellectual and Alyosha gentle.",
+                     "It is demanding and often very funny, rewarding a patient reader."
+                 ],
+        "start":  "Keep a list of names and nicknames.",
+        "together":  "Debate one question the brothers raise.",
+        "ask":  "Are we responsible for one another?"
+    },
+    {
+        "id":  "ent-pick-848",
+        "theme":  "e8",
+        "title":  "The Plague",
+        "hook":  "An Algerian city is sealed off as disease spreads.",
+        "medium":  "Novel · France · 1947",
+        "body":  [
+                     "Albert Camus follows Doctor Rieux and others as each decides how to respond.",
+                     "Exhaustion, separation and quiet decency fill the months.",
+                     "It is often read as an image of occupation, and felt newly relevant during the pandemic."
+                 ],
+        "start":  "Read slowly; it is sober rather than sensational.",
+        "together":  "Remember who helped during a hard period.",
+        "ask":  "What does ordinary decency require?"
+    },
+    {
+        "id":  "ent-pick-849",
+        "theme":  "e9",
+        "title":  "Love in the Time of Cholera",
+        "hook":  "A man waits more than half a century for the woman who turned him away.",
+        "medium":  "Novel · Colombia · 1985",
+        "body":  [
+                     "Gabriel Garcia Marquez traces Florentino and Fermina from youth into old age.",
+                     "A long marriage and many affairs complicate any simple idea of devotion.",
+                     "Lush and ironic, it is for adults and contains troubling relationships."
+                 ],
+        "start":  "Enjoy the long sentences without rushing.",
+        "together":  "Ask an older couple how love has changed for them.",
+        "ask":  "Is waiting romantic, or something else?"
+    },
+    {
+        "id":  "ent-pick-850",
+        "theme":  "e15",
+        "title":  "Invisible Cities",
+        "hook":  "Marco Polo describes to an emperor cities that could not exist.",
+        "medium":  "Fiction · Italy · 1972",
+        "body":  [
+                     "Italo Calvino offers short, dreamlike portraits of places built of memory, desire and signs.",
+                     "Each takes a page or two and can be read in any order.",
+                     "Together they become a meditation on one city and on how we see."
+                 ],
+        "start":  "Read one city aloud each evening.",
+        "together":  "Invent and name a city of your own.",
+        "ask":  "How would you describe your town to someone who will never see it?"
+    },
+    {
+        "id":  "ent-pick-851",
+        "theme":  "e1",
+        "title":  "My Brilliant Friend",
+        "hook":  "Two girls in a poor Naples neighbourhood compete, help and shape each other.",
+        "medium":  "Novel · Italy · 2011",
+        "body":  [
+                     "Elena Ferrante begins a four-book story of Lenu and Lila.",
+                     "School, family violence and ambition push them along different paths.",
+                     "Its honesty about envy within friendship is remarkable. A television series followed."
+                 ],
+        "start":  "Use the list of families at the front.",
+        "together":  "Talk about a friend who pushed you to do better.",
+        "ask":  "Can admiration and envy live together?"
+    },
+    {
+        "id":  "ent-pick-852",
+        "theme":  "e6",
+        "title":  "The God of Small Things",
+        "hook":  "Twins in Kerala live through events that break their family.",
+        "medium":  "Novel · India · 1997",
+        "body":  [
+                     "Arundhati Roy moves between childhood and adulthood in playful, vivid language.",
+                     "Caste and family pride set limits on who may be loved.",
+                     "Beautiful and devastating, it won the Booker Prize and deals with abuse."
+                 ],
+        "start":  "Let the shifts in time settle; they come together.",
+        "together":  "Recall a phrase from your childhood that only siblings understand.",
+        "ask":  "Which small thing carries a large memory?"
+    },
+    {
+        "id":  "ent-pick-853",
+        "theme":  "e18",
+        "title":  "The Vegetarian",
+        "hook":  "A woman\u0027s decision to stop eating meat unsettles everyone around her.",
+        "medium":  "Novel · South Korea · 2007",
+        "body":  [
+                     "Han Kang tells it in three parts, through her husband, brother-in-law and sister.",
+                     "The refusal becomes a much deeper withdrawal.",
+                     "Brief and disturbing, it involves violence and mental illness. Deborah Smith translated it."
+                 ],
+        "start":  "For adults ready for unsettling material.",
+        "together":  "Discuss how families react to a choice they dislike.",
+        "ask":  "Who gets to decide what is done with a body?"
+    },
+    {
+        "id":  "ent-pick-854",
+        "theme":  "e10",
+        "title":  "Project Hail Mary",
+        "hook":  "A man wakes alone on a spacecraft with no memory and a world to save.",
+        "medium":  "Novel · US · 2021",
+        "body":  [
+                     "Andy Weir\u0027s hero solves one scientific problem after another with cheerful persistence.",
+                     "An unexpected friendship becomes the heart of the book.",
+                     "It is funny, fast and hopeful, with plenty of physics explained along the way."
+                 ],
+        "start":  "Avoid spoilers; the surprises matter.",
+        "together":  "Invent a way to communicate without shared words.",
+        "ask":  "Whom would you trust with a problem too big for you?"
+    },
+    {
+        "id":  "ent-pick-855",
+        "theme":  "e11",
+        "title":  "Klara and the Sun",
+        "hook":  "An artificial friend watches a family from a shop window and then from their home.",
+        "medium":  "Novel · UK · 2021",
+        "body":  [
+                     "Kazuo Ishiguro lets Klara describe what she sees with careful innocence.",
+                     "She devotes herself to a sickly girl and places her faith in the Sun.",
+                     "Gentle and sad, it asks what love is and whether a person can be replaced."
+                 ],
+        "start":  "Accept that the world is explained slowly.",
+        "together":  "Describe one another as Klara might.",
+        "ask":  "What could never be copied about someone you love?"
+    },
+    {
+        "id":  "ent-pick-856",
+        "theme":  "e4",
+        "title":  "Flowers for Algernon",
+        "hook":  "An experiment raises a man\u0027s intelligence, and a laboratory mouse shows what may follow.",
+        "medium":  "Novel · US · 1966",
+        "body":  [
+                     "Daniel Keyes tells it through Charlie\u0027s own progress reports.",
+                     "Spelling and insight change as he discovers how others have treated him.",
+                     "It is deeply moving and raises questions about dignity; some terms are dated."
+                 ],
+        "start":  "Do not be put off by the early spelling.",
+        "together":  "Talk about how people are judged by cleverness.",
+        "ask":  "What matters about a person besides intelligence?"
+    },
+    {
+        "id":  "ent-pick-857",
+        "theme":  "e14",
+        "title":  "Jurassic Park",
+        "hook":  "A theme park of revived dinosaurs works perfectly until it does not.",
+        "medium":  "Film · US · 1993",
+        "body":  [
+                     "Steven Spielberg builds wonder first and terror second.",
+                     "Practical models and computer effects combined to astonishing effect.",
+                     "The kitchen scene still grips. It is frightening for young children."
+                 ],
+        "start":  "Good for older children who love dinosaurs.",
+        "together":  "Debate whether the park should have been built.",
+        "ask":  "Just because we can, should we?"
     }
 ]

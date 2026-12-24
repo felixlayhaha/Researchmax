@@ -53770,24 +53770,24 @@
         "batch":  60
     },
     {
-    "id":  "k60-013",
-    "section":  "knowledge",
-    "genre":  "Society, Food, Health \u0026 Sport",
-    "difficulty":  1,
-    "question":  "Which microorganism is used to make ordinary bread dough rise?",
-    "options":  [
-                    "Yeast",
-                    "Plankton",
-                    "Algae",
-                    "Mould from cheese"
-                ],
-    "answer":  0,
-    "explanation":  "It is a tiny fungus.",
-    "source":  "https://en.wikipedia.org/wiki/Baker%27s_yeast",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  60
-},
+        "id":  "k60-013",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which microorganism is used to make ordinary bread dough rise?",
+        "options":  [
+                        "Yeast",
+                        "Plankton",
+                        "Algae",
+                        "Mould from cheese"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a tiny fungus.",
+        "source":  "https://en.wikipedia.org/wiki/Baker%27s_yeast",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
     {
         "id":  "k60-014",
         "section":  "knowledge",
@@ -55556,24 +55556,24 @@
         "batch":  62
     },
     {
-    "id":  "k62-011",
-    "section":  "knowledge",
-    "genre":  "Music \u0026 Performing Arts",
-    "difficulty":  1,
-    "question":  "Which city is most closely associated with the birth of fado?",
-    "options":  [
-                    "Lisbon",
-                    "Madrid",
-                    "Naples",
-                    "Seville"
-                ],
-    "answer":  0,
-    "explanation":  "Coimbra has its own style too.",
-    "source":  "https://en.wikipedia.org/wiki/Fado",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  62
-},
+        "id":  "k62-011",
+        "section":  "knowledge",
+        "genre":  "Music \u0026 Performing Arts",
+        "difficulty":  1,
+        "question":  "Which city is most closely associated with the birth of fado?",
+        "options":  [
+                        "Lisbon",
+                        "Madrid",
+                        "Naples",
+                        "Seville"
+                    ],
+        "answer":  0,
+        "explanation":  "Coimbra has its own style too.",
+        "source":  "https://en.wikipedia.org/wiki/Fado",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  62
+    },
     {
         "id":  "k62-012",
         "section":  "knowledge",
@@ -56544,81 +56544,81 @@
         "batch":  63
     },
     {
-    "id":  "k63-015",
-    "section":  "knowledge",
-    "genre":  "Technology \u0026 Computing",
-    "difficulty":  1,
-    "question":  "How does a refrigerator keep food cold?",
-    "options":  [
-                    "Moving heat from inside to outside",
-                    "Creating cold from nothing",
-                    "Blowing in outside air",
-                    "Using ice made at the factory"
-                ],
-    "answer":  0,
-    "explanation":  "Evaporation absorbs heat.",
-    "source":  "https://en.wikipedia.org/wiki/Refrigerator",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  63
-},
+        "id":  "k63-015",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "How does a refrigerator keep food cold?",
+        "options":  [
+                        "Moving heat from inside to outside",
+                        "Creating cold from nothing",
+                        "Blowing in outside air",
+                        "Using ice made at the factory"
+                    ],
+        "answer":  0,
+        "explanation":  "Evaporation absorbs heat.",
+        "source":  "https://en.wikipedia.org/wiki/Refrigerator",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
     {
-    "id":  "k63-016",
-    "section":  "knowledge",
-    "genre":  "Technology \u0026 Computing",
-    "difficulty":  2,
-    "question":  "Which American merchant shipped New England ice to the Caribbean and India?",
-    "options":  [
-                    "Frederic Tudor",
-                    "Andrew Carnegie",
-                    "John Jacob Astor",
-                    "Cyrus Field"
-                ],
-    "answer":  0,
-    "explanation":  "It was packed in sawdust.",
-    "source":  "https://en.wikipedia.org/wiki/Frederic_Tudor",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  63
-},
+        "id":  "k63-016",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  2,
+        "question":  "Which American merchant shipped New England ice to the Caribbean and India?",
+        "options":  [
+                        "Frederic Tudor",
+                        "Andrew Carnegie",
+                        "John Jacob Astor",
+                        "Cyrus Field"
+                    ],
+        "answer":  0,
+        "explanation":  "It was packed in sawdust.",
+        "source":  "https://en.wikipedia.org/wiki/Frederic_Tudor",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
     {
-    "id":  "k63-017",
-    "section":  "knowledge",
-    "genre":  "Economics \u0026 Business",
-    "difficulty":  2,
-    "question":  "What is interest earned on earlier interest called?",
-    "options":  [
-                    "Compound interest",
-                    "Simple interest",
-                    "Negative interest",
-                    "Fixed interest"
-                ],
-    "answer":  0,
-    "explanation":  "The total grows in a curve.",
-    "source":  "https://en.wikipedia.org/wiki/Compound_interest",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  63
-},
+        "id":  "k63-017",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is interest earned on earlier interest called?",
+        "options":  [
+                        "Compound interest",
+                        "Simple interest",
+                        "Negative interest",
+                        "Fixed interest"
+                    ],
+        "answer":  0,
+        "explanation":  "The total grows in a curve.",
+        "source":  "https://en.wikipedia.org/wiki/Compound_interest",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
     {
-    "id":  "k63-018",
-    "section":  "knowledge",
-    "genre":  "Economics \u0026 Business",
-    "difficulty":  1,
-    "question":  "Using the rule of 72, about how long does money take to double at 6 per cent a year?",
-    "options":  [
-                    "12 years",
-                    "6 years",
-                    "36 years",
-                    "72 years"
-                ],
-    "answer":  0,
-    "explanation":  "Divide 72 by the rate.",
-    "source":  "https://en.wikipedia.org/wiki/Rule_of_72",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  63
-},
+        "id":  "k63-018",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  1,
+        "question":  "Using the rule of 72, about how long does money take to double at 6 per cent a year?",
+        "options":  [
+                        "12 years",
+                        "6 years",
+                        "36 years",
+                        "72 years"
+                    ],
+        "answer":  0,
+        "explanation":  "Divide 72 by the rate.",
+        "source":  "https://en.wikipedia.org/wiki/Rule_of_72",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  63
+    },
     {
         "id":  "k63-019",
         "section":  "knowledge",
@@ -58406,81 +58406,81 @@
         "batch":  65
     },
     {
-    "id":  "k65-017",
-    "section":  "knowledge",
-    "genre":  "Society, Food, Health \u0026 Sport",
-    "difficulty":  1,
-    "question":  "What is another name in China for the Lunar New Year?",
-    "options":  [
-                    "Spring Festival",
-                    "Moon Festival",
-                    "Dragon Boat Festival",
-                    "Lantern Night"
-                ],
-    "answer":  0,
-    "explanation":  "It follows a lunisolar calendar.",
-    "source":  "https://en.wikipedia.org/wiki/Chinese_New_Year",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  65
-},
+        "id":  "k65-017",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What is another name in China for the Lunar New Year?",
+        "options":  [
+                        "Spring Festival",
+                        "Moon Festival",
+                        "Dragon Boat Festival",
+                        "Lantern Night"
+                    ],
+        "answer":  0,
+        "explanation":  "It follows a lunisolar calendar.",
+        "source":  "https://en.wikipedia.org/wiki/Chinese_New_Year",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
     {
-    "id":  "k65-018",
-    "section":  "knowledge",
-    "genre":  "Society, Food, Health \u0026 Sport",
-    "difficulty":  2,
-    "question":  "What are money gifts at Lunar New Year usually placed in?",
-    "options":  [
-                    "Red envelopes",
-                    "White boxes",
-                    "Blue pouches",
-                    "Green bottles"
-                ],
-    "answer":  0,
-    "explanation":  "Elders give them with good wishes.",
-    "source":  "https://en.wikipedia.org/wiki/Red_envelope",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  65
-},
+        "id":  "k65-018",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "What are money gifts at Lunar New Year usually placed in?",
+        "options":  [
+                        "Red envelopes",
+                        "White boxes",
+                        "Blue pouches",
+                        "Green bottles"
+                    ],
+        "answer":  0,
+        "explanation":  "Elders give them with good wishes.",
+        "source":  "https://en.wikipedia.org/wiki/Red_envelope",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
     {
-    "id":  "k65-019",
-    "section":  "knowledge",
-    "genre":  "Economics \u0026 Business",
-    "difficulty":  2,
-    "question":  "In which English town did the cooperative Pioneers open a shop in 1844?",
-    "options":  [
-                    "Rochdale",
-                    "Rugby",
-                    "Ripon",
-                    "Reading"
-                ],
-    "answer":  0,
-    "explanation":  "Their rules proved influential.",
-    "source":  "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  65
-},
+        "id":  "k65-019",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "In which English town did the cooperative Pioneers open a shop in 1844?",
+        "options":  [
+                        "Rochdale",
+                        "Rugby",
+                        "Ripon",
+                        "Reading"
+                    ],
+        "answer":  0,
+        "explanation":  "Their rules proved influential.",
+        "source":  "https://en.wikipedia.org/wiki/Rochdale_Society_of_Equitable_Pioneers",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
     {
-    "id":  "k65-020",
-    "section":  "knowledge",
-    "genre":  "Economics \u0026 Business",
-    "difficulty":  3,
-    "question":  "In a typical cooperative, how many votes does each member have?",
-    "options":  [
-                    "One",
-                    "One per coin invested",
-                    "None",
-                    "Ten"
-                ],
-    "answer":  0,
-    "explanation":  "It is democratic control.",
-    "source":  "https://en.wikipedia.org/wiki/Cooperative",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  65
-},
+        "id":  "k65-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  3,
+        "question":  "In a typical cooperative, how many votes does each member have?",
+        "options":  [
+                        "One",
+                        "One per coin invested",
+                        "None",
+                        "Ten"
+                    ],
+        "answer":  0,
+        "explanation":  "It is democratic control.",
+        "source":  "https://en.wikipedia.org/wiki/Cooperative",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  65
+    },
     {
         "id":  "k65-021",
         "section":  "knowledge",
@@ -59052,43 +59052,43 @@
         "batch":  66
     },
     {
-    "id":  "k66-003",
-    "section":  "knowledge",
-    "genre":  "Ancient \u0026 Classical History",
-    "difficulty":  2,
-    "question":  "Which monk\u0027s real journey to India inspired Journey to the West?",
-    "options":  [
-                    "Xuanzang",
-                    "Bodhidharma",
-                    "Faxian",
-                    "Kukai"
-                ],
-    "answer":  0,
-    "explanation":  "He sought scriptures.",
-    "source":  "https://en.wikipedia.org/wiki/Xuanzang",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  66
-},
+        "id":  "k66-003",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "Which monk\u0027s real journey to India inspired Journey to the West?",
+        "options":  [
+                        "Xuanzang",
+                        "Bodhidharma",
+                        "Faxian",
+                        "Kukai"
+                    ],
+        "answer":  0,
+        "explanation":  "He sought scriptures.",
+        "source":  "https://en.wikipedia.org/wiki/Xuanzang",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
     {
-    "id":  "k66-004",
-    "section":  "knowledge",
-    "genre":  "Ancient \u0026 Classical History",
-    "difficulty":  2,
-    "question":  "What is the name of the Monkey King?",
-    "options":  [
-                    "Sun Wukong",
-                    "Zhu Bajie",
-                    "Sha Wujing",
-                    "Nezha"
-                ],
-    "answer":  0,
-    "explanation":  "He hatched from a stone.",
-    "source":  "https://en.wikipedia.org/wiki/Sun_Wukong",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  66
-},
+        "id":  "k66-004",
+        "section":  "knowledge",
+        "genre":  "Ancient \u0026 Classical History",
+        "difficulty":  2,
+        "question":  "What is the name of the Monkey King?",
+        "options":  [
+                        "Sun Wukong",
+                        "Zhu Bajie",
+                        "Sha Wujing",
+                        "Nezha"
+                    ],
+        "answer":  0,
+        "explanation":  "He hatched from a stone.",
+        "source":  "https://en.wikipedia.org/wiki/Sun_Wukong",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  66
+    },
     {
         "id":  "k66-005",
         "section":  "knowledge",
@@ -60116,24 +60116,24 @@
         "batch":  67
     },
     {
-    "id":  "k67-011",
-    "section":  "knowledge",
-    "genre":  "Economics \u0026 Business",
-    "difficulty":  2,
-    "question":  "What is the free community kitchen of a Sikh gurdwara called?",
-    "options":  [
-                    "Langar",
-                    "Ashram",
-                    "Iftar",
-                    "Seder"
-                ],
-    "answer":  0,
-    "explanation":  "Everyone may eat there.",
-    "source":  "https://en.wikipedia.org/wiki/Langar_(Sikhism)",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  67
-},
+        "id":  "k67-011",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "What is the free community kitchen of a Sikh gurdwara called?",
+        "options":  [
+                        "Langar",
+                        "Ashram",
+                        "Iftar",
+                        "Seder"
+                    ],
+        "answer":  0,
+        "explanation":  "Everyone may eat there.",
+        "source":  "https://en.wikipedia.org/wiki/Langar_(Sikhism)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  67
+    },
     {
         "id":  "k67-012",
         "section":  "knowledge",
@@ -61009,24 +61009,24 @@
         "batch":  68
     },
     {
-    "id":  "k68-010",
-    "section":  "knowledge",
-    "genre":  "Nature \u0026 Animals",
-    "difficulty":  1,
-    "question":  "In which parts of the world do sloths live?",
-    "options":  [
-                    "Central and South America",
-                    "Central Africa",
-                    "Southeast Asia",
-                    "Australia"
-                ],
-    "answer":  0,
-    "explanation":  "They hang in forest trees.",
-    "source":  "https://en.wikipedia.org/wiki/Sloth",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  68
-},
+        "id":  "k68-010",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "In which parts of the world do sloths live?",
+        "options":  [
+                        "Central and South America",
+                        "Central Africa",
+                        "Southeast Asia",
+                        "Australia"
+                    ],
+        "answer":  0,
+        "explanation":  "They hang in forest trees.",
+        "source":  "https://en.wikipedia.org/wiki/Sloth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
     {
         "id":  "k68-011",
         "section":  "knowledge",
@@ -61484,24 +61484,24 @@
         "batch":  68
     },
     {
-    "id":  "e68-011",
-    "section":  "entertainment",
-    "genre":  "Hollywood \u0026 Anglophone Film",
-    "difficulty":  2,
-    "question":  "Who directed Monsoon Wedding?",
-    "options":  [
-                    "Mira Nair",
-                    "Deepa Mehta",
-                    "Zoya Akhtar",
-                    "Gurinder Chadha"
-                ],
-    "answer":  0,
-    "explanation":  "It was released in 2001.",
-    "source":  "https://en.wikipedia.org/wiki/Monsoon_Wedding",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  68
-},
+        "id":  "e68-011",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who directed Monsoon Wedding?",
+        "options":  [
+                        "Mira Nair",
+                        "Deepa Mehta",
+                        "Zoya Akhtar",
+                        "Gurinder Chadha"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 2001.",
+        "source":  "https://en.wikipedia.org/wiki/Monsoon_Wedding",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
     {
         "id":  "e68-012",
         "section":  "entertainment",
@@ -61731,24 +61731,24 @@
         "batch":  68
     },
     {
-    "id":  "e68-024",
-    "section":  "entertainment",
-    "genre":  "Hollywood \u0026 Anglophone Film",
-    "difficulty":  2,
-    "question":  "In which city is Monsoon Wedding set?",
-    "options":  [
-                    "Delhi",
-                    "Mumbai",
-                    "Kolkata",
-                    "Chennai"
-                ],
-    "answer":  0,
-    "explanation":  "A family gathers there.",
-    "source":  "https://en.wikipedia.org/wiki/Monsoon_Wedding",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  68
-},
+        "id":  "e68-024",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which city is Monsoon Wedding set?",
+        "options":  [
+                        "Delhi",
+                        "Mumbai",
+                        "Kolkata",
+                        "Chennai"
+                    ],
+        "answer":  0,
+        "explanation":  "A family gathers there.",
+        "source":  "https://en.wikipedia.org/wiki/Monsoon_Wedding",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  68
+    },
     {
         "id":  "k69-001",
         "section":  "knowledge",
@@ -61902,24 +61902,24 @@
         "batch":  69
     },
     {
-    "id":  "k69-009",
-    "section":  "knowledge",
-    "genre":  "Psychology \u0026 the Mind",
-    "difficulty":  2,
-    "question":  "What is the ability to name a note without a reference called?",
-    "options":  [
-                    "Absolute pitch",
-                    "Relative pitch",
-                    "Vibrato",
-                    "Counterpoint"
-                ],
-    "answer":  0,
-    "explanation":  "It is rare.",
-    "source":  "https://en.wikipedia.org/wiki/Absolute_pitch",
-    "type":  "evergreen",
-    "checked":  true,
-    "batch":  69
-},
+        "id":  "k69-009",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "What is the ability to name a note without a reference called?",
+        "options":  [
+                        "Absolute pitch",
+                        "Relative pitch",
+                        "Vibrato",
+                        "Counterpoint"
+                    ],
+        "answer":  0,
+        "explanation":  "It is rare.",
+        "source":  "https://en.wikipedia.org/wiki/Absolute_pitch",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  69
+    },
     {
         "id":  "k69-010",
         "section":  "knowledge",
@@ -62660,5 +62660,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  69
+    },
+    {
+        "id":  "k70-001",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the calm centre of a hurricane called?",
+        "options":  [
+                        "The eye",
+                        "The core wall",
+                        "The funnel",
+                        "The crown"
+                    ],
+        "answer":  0,
+        "explanation":  "The eyewall surrounds it.",
+        "source":  "https://en.wikipedia.org/wiki/Eye_(cyclone)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-002",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  1,
+        "question":  "What is the name for permanently frozen ground?",
+        "options":  [
+                        "Permafrost",
+                        "Pack ice",
+                        "Hoarfrost",
+                        "Glacier"
+                    ],
+        "answer":  0,
+        "explanation":  "It stores much carbon.",
+        "source":  "https://en.wikipedia.org/wiki/Permafrost",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-003",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which tree\u0027s leaves make up most of a koala\u0027s diet?",
+        "options":  [
+                        "Eucalyptus",
+                        "Oak",
+                        "Willow",
+                        "Pine"
+                    ],
+        "answer":  0,
+        "explanation":  "They are low in nutrients.",
+        "source":  "https://en.wikipedia.org/wiki/Koala",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-004",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What was the name of the African grey studied by Irene Pepperberg?",
+        "options":  [
+                        "Alex",
+                        "Polly",
+                        "Einstein",
+                        "Chico"
+                    ],
+        "answer":  0,
+        "explanation":  "He could label objects.",
+        "source":  "https://en.wikipedia.org/wiki/Alex_(parrot)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-005",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "Which heavy flightless parrot lives in New Zealand?",
+        "options":  [
+                        "Kakapo",
+                        "Kookaburra",
+                        "Kiwi",
+                        "Cockatiel"
+                    ],
+        "answer":  0,
+        "explanation":  "Intensive protection has helped it.",
+        "source":  "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-006",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "What protein network lets wheat dough stretch and rise?",
+        "options":  [
+                        "Gluten",
+                        "Casein",
+                        "Collagen",
+                        "Keratin"
+                    ],
+        "answer":  0,
+        "explanation":  "Kneading develops it.",
+        "source":  "https://en.wikipedia.org/wiki/Gluten",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-007",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  1,
+        "question":  "Who painted The Persistence of Memory, with its soft watches?",
+        "options":  [
+                        "Salvador Dali",
+                        "Rene Magritte",
+                        "Joan Miro",
+                        "Max Ernst"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1931.",
+        "source":  "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-008",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which poet published the first Surrealist manifesto in 1924?",
+        "options":  [
+                        "Andre Breton",
+                        "Paul Valery",
+                        "Jean Cocteau",
+                        "T. S. Eliot"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in Paris.",
+        "source":  "https://en.wikipedia.org/wiki/Surrealist_Manifesto",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-009",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which sculptor made Apollo and Daphne?",
+        "options":  [
+                        "Bernini",
+                        "Donatello",
+                        "Rodin",
+                        "Canova"
+                    ],
+        "answer":  0,
+        "explanation":  "A Baroque masterpiece.",
+        "source":  "https://en.wikipedia.org/wiki/Apollo_and_Daphne_(Bernini)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-010",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  2,
+        "question":  "In which year was the Vienna Convention on Diplomatic Relations adopted?",
+        "options":  [
+                        "1961",
+                        "1919",
+                        "1945",
+                        "1989"
+                    ],
+        "answer":  0,
+        "explanation":  "It protects embassies and diplomats.",
+        "source":  "https://en.wikipedia.org/wiki/Vienna_Convention_on_Diplomatic_Relations",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-011",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Which phrase sums up Sartre\u0027s view of human beings?",
+        "options":  [
+                        "Existence precedes essence",
+                        "Know thyself",
+                        "I think, therefore I am",
+                        "Might makes right"
+                    ],
+        "answer":  0,
+        "explanation":  "We define ourselves by acting.",
+        "source":  "https://en.wikipedia.org/wiki/Existence_precedes_essence",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-012",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "Who was executed after translating much of the Bible into English?",
+        "options":  [
+                        "William Tyndale",
+                        "John Wycliffe",
+                        "Thomas More",
+                        "Geoffrey Chaucer"
+                    ],
+        "answer":  0,
+        "explanation":  "His phrases live on.",
+        "source":  "https://en.wikipedia.org/wiki/William_Tyndale",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-013",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What is the gate at the entrance to a Shinto shrine called?",
+        "options":  [
+                        "Torii",
+                        "Pagoda",
+                        "Tatami",
+                        "Shoji"
+                    ],
+        "answer":  0,
+        "explanation":  "It marks sacred space.",
+        "source":  "https://en.wikipedia.org/wiki/Torii",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-014",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "What word refers to the spirits and deities of Shinto?",
+        "options":  [
+                        "Kami",
+                        "Zen",
+                        "Haiku",
+                        "Bushido"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a broad term.",
+        "source":  "https://en.wikipedia.org/wiki/Kami",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-015",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "What is the Chinese bird often translated as phoenix?",
+        "options":  [
+                        "Fenghuang",
+                        "Qilin",
+                        "Pixiu",
+                        "Peng"
+                    ],
+        "answer":  0,
+        "explanation":  "It stands for harmony.",
+        "source":  "https://en.wikipedia.org/wiki/Fenghuang",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-016",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Who is associated with the compiling of the Yoga Sutras?",
+        "options":  [
+                        "Patanjali",
+                        "Panini",
+                        "Kautilya",
+                        "Valmiki"
+                    ],
+        "answer":  0,
+        "explanation":  "It says little about poses.",
+        "source":  "https://en.wikipedia.org/wiki/Yoga_Sutras_of_Patanjali",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-017",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What are hurricanes called in the western Pacific?",
+        "options":  [
+                        "Typhoons",
+                        "Monsoons",
+                        "Tornadoes",
+                        "Mistrals"
+                    ],
+        "answer":  0,
+        "explanation":  "Same kind of storm.",
+        "source":  "https://en.wikipedia.org/wiki/Typhoon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-018",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What kind of mammal is a koala?",
+        "options":  [
+                        "A marsupial",
+                        "A bear",
+                        "A rodent",
+                        "A primate"
+                    ],
+        "answer":  0,
+        "explanation":  "The young grow in a pouch.",
+        "source":  "https://en.wikipedia.org/wiki/Marsupial",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-019",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "What is the tundra largely lacking?",
+        "options":  [
+                        "Trees",
+                        "Water",
+                        "Insects",
+                        "Birds"
+                    ],
+        "answer":  0,
+        "explanation":  "Plants stay low.",
+        "source":  "https://en.wikipedia.org/wiki/Tundra",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-020",
+        "section":  "knowledge",
+        "genre":  "Visual Arts, Architecture \u0026 Design",
+        "difficulty":  2,
+        "question":  "Which painter used strong light against darkness and ordinary people as saints?",
+        "options":  [
+                        "Caravaggio",
+                        "Botticelli",
+                        "Monet",
+                        "Vermeer"
+                    ],
+        "answer":  0,
+        "explanation":  "His style spread fast.",
+        "source":  "https://en.wikipedia.org/wiki/Caravaggio",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-021",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "Who wrote The Second Sex?",
+        "options":  [
+                        "Simone de Beauvoir",
+                        "Hannah Arendt",
+                        "Simone Weil",
+                        "Iris Murdoch"
+                    ],
+        "answer":  0,
+        "explanation":  "One becomes a woman.",
+        "source":  "https://en.wikipedia.org/wiki/The_Second_Sex",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-022",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "Where was wheat first domesticated?",
+        "options":  [
+                        "Western Asia",
+                        "South America",
+                        "Australia",
+                        "Scandinavia"
+                    ],
+        "answer":  0,
+        "explanation":  "In the Fertile Crescent.",
+        "source":  "https://en.wikipedia.org/wiki/Wheat",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-023",
+        "section":  "knowledge",
+        "genre":  "Politics, Law \u0026 Governance",
+        "difficulty":  3,
+        "question":  "Where were ancient diplomatic letters on clay found in Egypt?",
+        "options":  [
+                        "Amarna",
+                        "Giza",
+                        "Luxor",
+                        "Rosetta"
+                    ],
+        "answer":  0,
+        "explanation":  "They are over three thousand years old.",
+        "source":  "https://en.wikipedia.org/wiki/Amarna_letters",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "k70-024",
+        "section":  "knowledge",
+        "genre":  "Language \u0026 Linguistics",
+        "difficulty":  2,
+        "question":  "In which city did scholars translate many Greek works into Arabic from the eighth century?",
+        "options":  [
+                        "Baghdad",
+                        "Rome",
+                        "Athens",
+                        "Kyoto"
+                    ],
+        "answer":  0,
+        "explanation":  "Learning travelled through them.",
+        "source":  "https://en.wikipedia.org/wiki/Graeco-Arabic_translation_movement",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote Madame Bovary?",
+        "options":  [
+                        "Gustave Flaubert",
+                        "Emile Zola",
+                        "Stendhal",
+                        "Balzac"
+                    ],
+        "answer":  0,
+        "explanation":  "It dates from 1856.",
+        "source":  "https://en.wikipedia.org/wiki/Madame_Bovary",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-002",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  1,
+        "question":  "Who wrote Anna Karenina?",
+        "options":  [
+                        "Leo Tolstoy",
+                        "Anton Chekhov",
+                        "Ivan Turgenev",
+                        "Nikolai Gogol"
+                    ],
+        "answer":  0,
+        "explanation":  "It follows two stories.",
+        "source":  "https://en.wikipedia.org/wiki/Anna_Karenina",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-003",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which of the Karamazov brothers is the gentle youngest of the three?",
+        "options":  [
+                        "Alyosha",
+                        "Ivan",
+                        "Dmitri",
+                        "Raskolnikov"
+                    ],
+        "answer":  0,
+        "explanation":  "He is often seen as the hero.",
+        "source":  "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-004",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In which country is Camus\u0027s The Plague set?",
+        "options":  [
+                        "Algeria",
+                        "Italy",
+                        "Spain",
+                        "Morocco"
+                    ],
+        "answer":  0,
+        "explanation":  "The city of Oran.",
+        "source":  "https://en.wikipedia.org/wiki/The_Plague_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-005",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Love in the Time of Cholera?",
+        "options":  [
+                        "Gabriel Garcia Marquez",
+                        "Mario Vargas Llosa",
+                        "Isabel Allende",
+                        "Carlos Fuentes"
+                    ],
+        "answer":  0,
+        "explanation":  "He was Colombian.",
+        "source":  "https://en.wikipedia.org/wiki/Love_in_the_Time_of_Cholera",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-006",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote Invisible Cities?",
+        "options":  [
+                        "Italo Calvino",
+                        "Umberto Eco",
+                        "Primo Levi",
+                        "Alberto Moravia"
+                    ],
+        "answer":  0,
+        "explanation":  "Marco Polo narrates.",
+        "source":  "https://en.wikipedia.org/wiki/Invisible_Cities",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-007",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "In which city does My Brilliant Friend begin?",
+        "options":  [
+                        "Naples",
+                        "Rome",
+                        "Milan",
+                        "Palermo"
+                    ],
+        "answer":  0,
+        "explanation":  "A poor neighbourhood.",
+        "source":  "https://en.wikipedia.org/wiki/My_Brilliant_Friend",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote The God of Small Things?",
+        "options":  [
+                        "Arundhati Roy",
+                        "Jhumpa Lahiri",
+                        "Kiran Desai",
+                        "Anita Desai"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the Booker Prize.",
+        "source":  "https://en.wikipedia.org/wiki/The_God_of_Small_Things",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-009",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Who wrote The Vegetarian?",
+        "options":  [
+                        "Han Kang",
+                        "Min Jin Lee",
+                        "Bae Suah",
+                        "Shin Kyung-sook"
+                    ],
+        "answer":  0,
+        "explanation":  "A South Korean author.",
+        "source":  "https://en.wikipedia.org/wiki/The_Vegetarian",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-010",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who wrote Project Hail Mary?",
+        "options":  [
+                        "Andy Weir",
+                        "Kim Stanley Robinson",
+                        "Blake Crouch",
+                        "Becky Chambers"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote The Martian.",
+        "source":  "https://en.wikipedia.org/wiki/Project_Hail_Mary",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is Klara in Klara and the Sun?",
+        "options":  [
+                        "An artificial friend",
+                        "A nurse",
+                        "A ghost",
+                        "A painter"
+                    ],
+        "answer":  0,
+        "explanation":  "She observes a family.",
+        "source":  "https://en.wikipedia.org/wiki/Klara_and_the_Sun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-012",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What kind of animal is Algernon?",
+        "options":  [
+                        "A mouse",
+                        "A dog",
+                        "A monkey",
+                        "A parrot"
+                    ],
+        "answer":  0,
+        "explanation":  "He underwent the same experiment.",
+        "source":  "https://en.wikipedia.org/wiki/Flowers_for_Algernon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-013",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Who directed Jurassic Park?",
+        "options":  [
+                        "Steven Spielberg",
+                        "James Cameron",
+                        "Robert Zemeckis",
+                        "Joe Dante"
+                    ],
+        "answer":  0,
+        "explanation":  "It appeared in 1993.",
+        "source":  "https://en.wikipedia.org/wiki/Jurassic_Park_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-014",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the first name of Madame Bovary?",
+        "options":  [
+                        "Emma",
+                        "Anna",
+                        "Tess",
+                        "Nora"
+                    ],
+        "answer":  0,
+        "explanation":  "She longs for romance.",
+        "source":  "https://en.wikipedia.org/wiki/Madame_Bovary",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-015",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Which landowner\u0027s story runs beside Anna\u0027s?",
+        "options":  [
+                        "Levin",
+                        "Vronsky",
+                        "Bezukhov",
+                        "Oblomov"
+                    ],
+        "answer":  0,
+        "explanation":  "He searches for meaning.",
+        "source":  "https://en.wikipedia.org/wiki/Anna_Karenina",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-016",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What is the doctor\u0027s name in The Plague?",
+        "options":  [
+                        "Rieux",
+                        "Meursault",
+                        "Zhivago",
+                        "Lydgate"
+                    ],
+        "answer":  0,
+        "explanation":  "He keeps working.",
+        "source":  "https://en.wikipedia.org/wiki/The_Plague_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-017",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  3,
+        "question":  "What is the name of the man who waits decades in Love in the Time of Cholera?",
+        "options":  [
+                        "Florentino",
+                        "Aureliano",
+                        "Juvenal",
+                        "Santiago"
+                    ],
+        "answer":  0,
+        "explanation":  "Fermina rejected him.",
+        "source":  "https://en.wikipedia.org/wiki/Love_in_the_Time_of_Cholera",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-018",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "What emperor listens to Marco Polo in Invisible Cities?",
+        "options":  [
+                        "Kublai Khan",
+                        "Augustus",
+                        "Akbar",
+                        "Charlemagne"
+                    ],
+        "answer":  0,
+        "explanation":  "The cities are imagined.",
+        "source":  "https://en.wikipedia.org/wiki/Invisible_Cities",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-019",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  2,
+        "question":  "Under what pen name is My Brilliant Friend published?",
+        "options":  [
+                        "Elena Ferrante",
+                        "Natalia Ginzburg",
+                        "Elsa Morante",
+                        "Dacia Maraini"
+                    ],
+        "answer":  0,
+        "explanation":  "The author stays private.",
+        "source":  "https://en.wikipedia.org/wiki/Elena_Ferrante",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-020",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "In which Indian state is The God of Small Things set?",
+        "options":  [
+                        "Kerala",
+                        "Punjab",
+                        "Bengal",
+                        "Rajasthan"
+                    ],
+        "answer":  0,
+        "explanation":  "Twins grow up there.",
+        "source":  "https://en.wikipedia.org/wiki/The_God_of_Small_Things",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-021",
+        "section":  "entertainment",
+        "genre":  "World Literature in Translation",
+        "difficulty":  3,
+        "question":  "Who translated The Vegetarian into English?",
+        "options":  [
+                        "Deborah Smith",
+                        "Ann Goldstein",
+                        "Edith Grossman",
+                        "Jay Rubin"
+                    ],
+        "answer":  0,
+        "explanation":  "It won the International Booker.",
+        "source":  "https://en.wikipedia.org/wiki/The_Vegetarian",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What form does Flowers for Algernon take?",
+        "options":  [
+                        "Progress reports",
+                        "Letters from war",
+                        "A court transcript",
+                        "A play script"
+                    ],
+        "answer":  0,
+        "explanation":  "Charlie writes them.",
+        "source":  "https://en.wikipedia.org/wiki/Flowers_for_Algernon",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who wrote the novel Jurassic Park?",
+        "options":  [
+                        "Michael Crichton",
+                        "Peter Benchley",
+                        "Stephen King",
+                        "Robin Cook"
+                    ],
+        "answer":  0,
+        "explanation":  "The film adapted it.",
+        "source":  "https://en.wikipedia.org/wiki/Jurassic_Park_(novel)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
+    },
+    {
+        "id":  "e70-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What does Klara place her faith in?",
+        "options":  [
+                        "The Sun",
+                        "The Moon",
+                        "A statue",
+                        "The sea"
+                    ],
+        "answer":  0,
+        "explanation":  "It powers her.",
+        "source":  "https://en.wikipedia.org/wiki/Klara_and_the_Sun",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  70
     }
 ]
