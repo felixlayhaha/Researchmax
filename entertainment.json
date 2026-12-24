@@ -10770,5 +10770,200 @@
         "start":  "It works best with three or four players. Keep the card summary on the table for the first few rounds.",
         "together":  "Play until someone has four tokens, then write the winner a real short note.",
         "ask":  "When did you last write something affectionate by hand?"
+    },
+    {
+        "id":  "ent-pick-715",
+        "theme":  "e3",
+        "title":  "Watership Down",
+        "hook":  "A nervous rabbit senses disaster, and a small band sets out across the countryside to find a new home.",
+        "medium":  "Novel · UK · 1972",
+        "body":  [
+                     "Richard Adams began this story while telling tales to his two daughters on car journeys. It follows Hazel, his visionary brother Fiver and a handful of companions who flee their warren after Fiver feels that something terrible is coming.",
+                     "These are not cosy bunnies. They have their own words, myths and ideas of leadership, and the dangers they face are real. The clash with the harsh warren ruled by General Woundwort is genuinely tense.",
+                     "At heart it is about what makes a community worth living in: courage, cleverness, fairness and friends who bring different strengths to the same problem."
+                 ],
+        "start":  "Give it a few chapters to settle into the rabbit world. It is better for older children and adults than for very young ones.",
+        "together":  "Decide which rabbit each of you would be on the journey, and why.",
+        "ask":  "What makes a place feel safe enough to call home?"
+    },
+    {
+        "id":  "ent-pick-716",
+        "theme":  "e9",
+        "title":  "The Phantom Tollbooth",
+        "hook":  "A bored boy drives a toy car through a toy tollbooth and arrives in a land where words and numbers quarrel.",
+        "medium":  "Novel · US · 1961",
+        "body":  [
+                     "Norton Juster\u0027s Milo finds everything dull until a mysterious package arrives. Soon he is travelling with Tock, a watchdog with an alarm clock in his side, and a boastful insect called the Humbug.",
+                     "The book is packed with wordplay made literal. Characters jump to conclusions and end up on an island, and two rival cities argue over whether letters or numbers matter more. Jules Feiffer\u0027s drawings add to the fun.",
+                     "Children enjoy the silliness while adults catch extra jokes. Without any lecture, it makes the case that learning and curiosity turn a flat world into an interesting one."
+                 ],
+        "start":  "Read it aloud, one or two chapters at a time, so there is room to puzzle over the puns.",
+        "together":  "Invent a new place in Milo\u0027s world based on an everyday saying.",
+        "ask":  "What did you once find boring that now fascinates you?"
+    },
+    {
+        "id":  "ent-pick-717",
+        "theme":  "e11",
+        "title":  "Spiritfarer",
+        "hook":  "You captain a boat that carries spirits toward their farewell, cooking and building for them along the way.",
+        "medium":  "Video game · Canada · 2020",
+        "body":  [
+                     "In this hand-drawn game from Thunder Lotus, you play Stella, the new ferrymaster. You sail between islands, gather materials, expand your boat and care for passengers who each have their own tastes and memories.",
+                     "Much of it is gentle: growing vegetables, fishing and giving hugs. In time each friend is ready to leave, and saying goodbye can be surprisingly moving. The game treats death with warmth and patience.",
+                     "A second player can join as Daffodil the cat, which makes it a natural choice for a pair who like to share tasks without competing."
+                 ],
+        "start":  "Play in relaxed sessions and do not rush the errands. Because it deals with loss, check that the timing feels right for you both.",
+        "together":  "Split the chores, one cooking and one gardening, then swap.",
+        "ask":  "What small act of care means the most to you?"
+    },
+    {
+        "id":  "ent-pick-718",
+        "theme":  "e13",
+        "title":  "Patchwork",
+        "hook":  "Two quilters compete to stitch odd-shaped scraps into the neatest blanket, paying in buttons and time.",
+        "medium":  "Board game · Germany · 2014",
+        "body":  [
+                     "Uwe Rosenberg\u0027s game for two is quick to learn. On your turn you either buy a fabric piece and fit it onto your own board, or move ahead on the time track to collect buttons.",
+                     "The clever twist is that time is a currency. Whoever is further behind goes next, so a player may take several turns in a row. Every large, tempting patch has a price in both buttons and time.",
+                     "Gaps left at the end cost points, while pieces that earn buttons pay off again and again. It is competitive but calm, and a game usually takes about half an hour."
+                 ],
+        "start":  "Play one practice round to see how the time track works, then start again for real.",
+        "together":  "After scoring, compare quilts and give each other\u0027s a name.",
+        "ask":  "Which would you rather have more of this week, time or money?"
+    },
+    {
+        "id":  "ent-pick-719",
+        "theme":  "e2",
+        "title":  "Charade",
+        "hook":  "A widow in Paris discovers that everyone wants the fortune her husband hid, and nobody is who they claim to be.",
+        "medium":  "Film · US · 1963",
+        "body":  [
+                     "Audrey Hepburn plays Regina, whose husband has been killed and whose flat has been emptied. Cary Grant appears as a charming stranger who offers help, although his name and story keep changing.",
+                     "Director Stanley Donen mixes romance, comedy and suspense with a light hand. Henry Mancini\u0027s music and the Paris settings give it great style, and the banter between the leads is a pleasure.",
+                     "It is often described as the best Hitchcock film that Hitchcock never made. There is peril and some violence, but the tone stays playful."
+                 ],
+        "start":  "Watch without reading the plot first, and pay attention to small objects.",
+        "together":  "Pause halfway and each name who you trust, then see who was right.",
+        "ask":  "How do you decide whether someone is trustworthy?"
+    },
+    {
+        "id":  "ent-pick-720",
+        "theme":  "e6",
+        "title":  "Sense and Sensibility",
+        "hook":  "Two sisters lose their home and face love with opposite temperaments.",
+        "medium":  "Novel · UK · 1811",
+        "body":  [
+                     "Jane Austen\u0027s first published novel follows Elinor and Marianne Dashwood. After their father dies, the family\u0027s income shrinks and they move to a cottage, where new neighbours and suitors soon arrive.",
+                     "Elinor keeps her feelings in check and attends to practical matters. Marianne feels everything intensely and says so. Each suffers, and each has something to learn from the other.",
+                     "Under the courtship lies a sharp look at money and the limited choices open to women. The humour is dry, and the minor characters are wonderfully tiresome."
+                 ],
+        "start":  "Keep a short list of who is related to whom for the first few chapters. A good screen adaptation can help afterwards.",
+        "together":  "Say which sister you resemble more, then let your partner disagree.",
+        "ask":  "Is it wiser to show your feelings or to keep them quiet?"
+    },
+    {
+        "id":  "ent-pick-721",
+        "theme":  "e8",
+        "title":  "The Giver",
+        "hook":  "A boy in a calm, orderly community is chosen to hold the memories everyone else has given up.",
+        "medium":  "Novel · US · 1993",
+        "body":  [
+                     "Lois Lowry\u0027s Jonas lives where jobs and family units are assigned and discomfort has been smoothed away. At twelve he is selected to train with an old man called the Giver.",
+                     "As memories pass to him, Jonas discovers colour, joy, pain and love, and begins to see what safety has cost. The revelations are delivered simply, which makes them powerful.",
+                     "It is short, readable and unsettling in places, with a famously open ending that invites argument. It has been both widely taught and often challenged."
+                 ],
+        "start":  "Read it yourself before sharing with a younger reader, since some scenes are upsetting.",
+        "together":  "Each name one memory you would keep for a whole community.",
+        "ask":  "Would you give up strong feelings in exchange for a life without pain?"
+    },
+    {
+        "id":  "ent-pick-722",
+        "theme":  "e1",
+        "title":  "Fantastic Mr. Fox",
+        "hook":  "A fox promises to give up raiding farms, then finds the temptation too great.",
+        "medium":  "Animated film · US and UK · 2009",
+        "body":  [
+                     "Wes Anderson adapted Roald Dahl\u0027s story using stop-motion puppets with real-looking fur that ripples as they move. George Clooney and Meryl Streep voice Mr. and Mrs. Fox.",
+                     "When three nasty farmers strike back, the whole animal neighbourhood is in trouble, and Mr. Fox must plan his way out. There is also a touching thread about a son who feels he does not measure up.",
+                     "The dialogue is dry and quick, the colours are autumnal and the details reward a second viewing. It suits children and adults in different ways."
+                 ],
+        "start":  "Watch with good sound and do not worry about catching every joke.",
+        "together":  "Plan a harmless heist for the last biscuit, giving everyone a role.",
+        "ask":  "Which habit have you promised to give up more than once?"
+    },
+    {
+        "id":  "ent-pick-723",
+        "theme":  "e4",
+        "title":  "Whisper of the Heart",
+        "hook":  "A girl notices that every library book she borrows has been checked out before by the same name.",
+        "medium":  "Animated film · Japan · 1995",
+        "body":  [
+                     "This Studio Ghibli film, directed by Yoshifumi Kondo and written by Hayao Miyazaki from a manga, follows Shizuku, a bookish student in suburban Tokyo.",
+                     "Following a cat leads her to an antique shop and to Seiji, a boy determined to become a violin maker. His sense of purpose makes her wonder what she herself is capable of.",
+                     "There is no magic kingdom, only warm summer streets, family dinners and the hard work of a first creative attempt. The song Take Me Home, Country Roads runs through it."
+                 ],
+        "start":  "Settle in for a gentle pace; the small moments are the point.",
+        "together":  "Each try writing four new lines to a song you both know.",
+        "ask":  "What did you want to make when you were fourteen?"
+    },
+    {
+        "id":  "ent-pick-724",
+        "theme":  "e18",
+        "title":  "The Arrival by Shaun Tan",
+        "hook":  "A man leaves his family for a strange new country, and the whole story is told without a single readable word.",
+        "medium":  "Graphic novel · Australia · 2006",
+        "body":  [
+                     "Shaun Tan\u0027s book looks like an old photograph album. In soft brown and grey drawings, a father packs his case, crosses the sea and tries to make sense of a city full of odd creatures and unfamiliar signs.",
+                     "Because there is no text, you feel his confusion directly. Finding a room, food and work becomes a puzzle. Strangers help him, and some share stories of what they left behind.",
+                     "It speaks to anyone who has moved somewhere new, and readers of almost any age or language can enjoy it side by side."
+                 ],
+        "start":  "Go slowly. Let one person turn the pages and both describe what you notice.",
+        "together":  "Share a time when someone helped you find your way somewhere unfamiliar.",
+        "ask":  "What would you pack if you could take only one suitcase?"
+    },
+    {
+        "id":  "ent-pick-725",
+        "theme":  "e12",
+        "title":  "The Planets by Gustav Holst",
+        "hook":  "Seven pieces of music, seven very different characters, from marching menace to a voice fading into silence.",
+        "medium":  "Orchestral music · UK · 1918",
+        "body":  [
+                     "Holst composed this suite between 1914 and 1917, drawing more on astrology than astronomy. Each movement takes a planet and a mood. Earth is not included.",
+                     "Mars pounds with an uneven beat, Venus brings calm, Mercury darts about and Jupiter offers a broad tune that many people know as a hymn. Neptune ends with a hidden women\u0027s chorus that gradually disappears.",
+                     "Film composers have borrowed from it so often that parts may sound familiar at once. The whole work lasts about fifty minutes."
+                 ],
+        "start":  "Begin with Mars and Jupiter, then listen to the full suite in order.",
+        "together":  "Close your eyes and each describe the scene one movement suggests.",
+        "ask":  "Which planet\u0027s mood matches your week?"
+    },
+    {
+        "id":  "ent-pick-726",
+        "theme":  "e5",
+        "title":  "Detectorists",
+        "hook":  "Two friends sweep muddy fields with metal detectors, hoping for treasure and mostly finding ring pulls.",
+        "medium":  "TV comedy · UK · 2014",
+        "body":  [
+                     "Mackenzie Crook wrote and directed this quiet series and stars with Toby Jones as Andy and Lance, members of a tiny detecting club in the English countryside.",
+                     "Very little happens in a rush. There are rival detectorists, relationship troubles and long chats in the sunshine. The jokes grow out of character, and nobody is mocked for loving an odd hobby.",
+                     "Its beautiful landscapes and gentle theme song by Johnny Flynn make it restful, while the friendship at its centre gives it real weight."
+                 ],
+        "start":  "Give it two or three episodes; its charm builds slowly.",
+        "together":  "Take a short walk afterwards and see who spots the most interesting thing on the ground.",
+        "ask":  "Which hobby makes you lose track of time?"
+    },
+    {
+        "id":  "ent-pick-727",
+        "theme":  "e14",
+        "title":  "Cascadia",
+        "hook":  "Lay habitat tiles and place wildlife to build the happiest corner of the Pacific Northwest.",
+        "medium":  "Board game · US · 2021",
+        "body":  [
+                     "In Randy Flynn\u0027s game, each turn you choose a paired tile and animal token. Forests, rivers and mountains grow before you, while bears, elk, salmon, hawks and foxes look for the right neighbours.",
+                     "Every animal scores in its own way, and the scoring cards change between games. The rules are short, yet fitting everything together makes a satisfying puzzle.",
+                     "There is little direct conflict, so it suits mixed ages. It won Germany\u0027s Spiel des Jahres in 2022 and also offers a solo mode."
+                 ],
+        "start":  "Use the simplest scoring cards first, then swap them as you grow confident.",
+        "together":  "Before counting points, give each landscape a place name.",
+        "ask":  "Which wild animal would you most like to see in person?"
     }
 ]

@@ -16409,5 +16409,356 @@
                          "China Daily and museum features on ancient dumplings found in Xinjiang"
                      ],
         "ask":  "Who taught you to make something with your hands?"
+    },
+    {
+        "id":  "top-715",
+        "title":  "John Harrison and the problem of longitude",
+        "genre":  "Technology \u0026 Computing",
+        "hook":  "Sailors could find how far north they were, but not how far east. A self-taught carpenter set out to fix that with a clock.",
+        "theme":  "k3",
+        "minutes":  4,
+        "body":  [
+                     "For centuries a ship far out at sea could work out its latitude fairly well by measuring the height of the Sun at noon or of the Pole Star at night. Longitude, the position east or west, was far harder. Captains had to guess from their speed, heading and time elapsed, and small errors piled up day after day.",
+                     "The cost could be terrible. In 1707 a British fleet under Sir Cloudesley Shovell ran onto rocks near the Isles of Scilly, and well over a thousand sailors died. Navigational error was a large part of the cause. In 1714 Parliament passed the Longitude Act, offering rewards of up to twenty thousand pounds for a practical solution.",
+                     "In principle the answer was simple. The Earth turns fifteen degrees every hour. If a navigator knew the time at a home port and compared it with local time on board, the difference gave the longitude. The catch was keeping home time. Pendulum clocks failed on a rolling deck, and heat, cold and damp upset every mechanism.",
+                     "Many astronomers expected the solution to come from the sky. One approach measured the angle between the Moon and chosen stars, then used printed tables to find the time at Greenwich. It could work, but it needed clear weather, skill and long calculations. The idea that a mechanical clock could be trusted for months seemed unlikely.",
+                     "John Harrison, born in 1693, was a carpenter from the north of England who taught himself clockmaking. His early long-case clocks used wooden parts that needed little or no oil, and he found clever ways to stop temperature changes from altering a pendulum. These habits of removing sources of error guided everything that followed.",
+                     "His first sea clock, now called H1, was finished in the 1730s. It was a large brass machine with swinging balances in place of a pendulum, and it performed well on a voyage to Lisbon. Harrison, however, was more critical than anyone else. He asked for more time and money, and spent years on improved versions.",
+                     "The breakthrough looked nothing like the earlier machines. H4, completed in 1759, resembled an oversized pocket watch about thirteen centimetres across. Its small balance beat quickly, which made it far less disturbed by the motion of a ship. Harrison had realised that a good watch could outperform his great clocks at sea.",
+                     "In 1761 his son William carried H4 to Jamaica. After more than two months at sea the watch was only a few seconds out, well within what the prize required. The Board of Longitude was not satisfied. Members suspected luck, demanded further trials and asked Harrison to explain the design so that others could copy it.",
+                     "The quarrel lasted for years and became bitter. Harrison, by then an old man, eventually appealed to King George the Third, who took an interest and had a later watch tested. In 1773 Parliament awarded him a large further sum. He never received the prize in the formal way he had expected, but his case was won.",
+                     "Copies mattered as much as the original. The watchmaker Larcum Kendall made a version of H4 that travelled with James Cook on his second great voyage, and Cook praised it warmly. Other makers then simplified the design. As marine chronometers became cheaper over the following decades, they turned into standard equipment on ocean-going ships.",
+                     "Today satellite navigation gives a position within metres, yet it rests on the same idea: compare times very precisely and you learn where you are. Harrison\u0027s clocks can be seen at the Royal Observatory in Greenwich, where several are still kept running. They are a fine example of patience meeting an apparently impossible problem."
+                 ],
+        "pointers":  [
+                         "Longitude can be found by comparing local time with the time at a known place.",
+                         "Harrison\u0027s watch H4 lost only seconds on a voyage to Jamaica.",
+                         "Satellite navigation still depends on very accurate timekeeping."
+                     ],
+        "ask":  "What problem would you happily spend years getting right?"
+    },
+    {
+        "id":  "top-716",
+        "title":  "Borobudur: a mountain you walk to understand",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "hook":  "In the middle of Java stands a vast Buddhist monument designed to be climbed slowly, one story at a time.",
+        "theme":  "k9",
+        "minutes":  4,
+        "body":  [
+                     "Borobudur rises from a green plain in central Java, ringed by hills and volcanoes. It was built around the late eighth and early ninth centuries, during the time of the Sailendra dynasty, who favoured Mahayana Buddhism. Rather than a temple with rooms to enter, it is a solid stepped structure wrapped around a natural rise in the ground.",
+                     "The scale is remarkable. Builders set something like two million blocks of dark volcanic stone without mortar in the usual sense, cutting them to lock together. A hidden drainage system, with carved spouts, carried away heavy tropical rain. All of this was done with human and animal labour, over several decades and more than one change of plan.",
+                     "Seen from above, the monument resembles a mandala, a sacred diagram used in meditation. Square terraces sit at the bottom and three circular platforms crown them, with one large central stupa at the top. A pilgrim moves from the edge toward the centre and from the ground toward the sky at the same time.",
+                     "The lower galleries are lined with carved panels, thousands in all. Pilgrims walk clockwise, keeping the wall on their right, and read the stories as they go. The carvings show the life of the Buddha, tales of his earlier births and the long search of a young seeker named Sudhana for wisdom from many teachers.",
+                     "Those reliefs are also a window on daily life. They include ships with outriggers, houses raised on posts, musicians, market scenes, animals and royal courts. Historians study them for clues about clothing, boats and instruments of the period. One carved ship even inspired a modern replica that sailed from Indonesia to Africa in the early 2000s.",
+                     "Higher up, the walls fall away. The square, crowded galleries give way to open round terraces and a wide view. Here stand seventy-two small bell-shaped stupas, pierced with openings, each sheltering a seated Buddha. Many people read this change as a passage from a world full of forms toward something quieter and harder to picture.",
+                     "For reasons that are still debated, the centre of power in Java moved east within a century or two, and Borobudur gradually lost its importance. Volcanic ash, soil and vegetation covered parts of it. Local people never entirely forgot the place, but outside the region it was little known for hundreds of years.",
+                     "In 1814, during a brief period of British rule, Thomas Stamford Raffles heard of a great monument and sent a team to clear it. Early attention brought damage as well as protection, and some carvings and statue heads were carried off. A Dutch-led restoration in the early twentieth century stabilised parts of the structure.",
+                     "The largest rescue came between the 1970s and early 1980s. With help from UNESCO, workers dismantled the lower terraces, cleaned and catalogued the stones, improved the drainage and put everything back. The monument joined the World Heritage List in 1991. Ash from nearby Mount Merapi has since required further careful cleaning.",
+                     "Borobudur is also a living sacred site. Each year at Vesak, the festival marking the birth, awakening and passing of the Buddha, monks and worshippers walk in procession from a nearby temple. Indonesia is mostly Muslim, and the monument is widely treasured there as part of a shared national inheritance.",
+                     "Visitor numbers now bring their own problem, since countless feet wear down ancient steps. Managers have limited access to the upper levels and asked climbers to wear soft sandals. The aim is to let people experience the slow walk its makers intended, while leaving the stones for those who come later."
+                 ],
+        "pointers":  [
+                         "Borobudur was built in central Java around the year 800.",
+                         "Its carved galleries are read while walking clockwise toward the summit.",
+                         "A major restoration supported by UNESCO rescued it in the late twentieth century."
+                     ],
+        "ask":  "Which place made you slow down and look properly?"
+    },
+    {
+        "id":  "top-717",
+        "title":  "The Dewey Decimal System: giving every book an address",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Those numbers on library spines are a map of knowledge, drawn by a man with strong opinions about efficiency.",
+        "theme":  "k14",
+        "minutes":  4,
+        "body":  [
+                     "Walk into many public or school libraries and you will find a small number on the spine of each non-fiction book. A title on spiders might sit in the five hundreds, one on cooking in the six hundreds. These numbers come from the Dewey Decimal Classification, first published by an American librarian named Melvil Dewey in 1876.",
+                     "Before such schemes, many libraries gave each book a fixed place on a particular shelf. When the collection grew, books had to be renumbered or squeezed in awkwardly. Dewey\u0027s approach described the subject instead of the shelf. A new book on spiders could slip in beside the other spider books, and everything else simply shuffled along.",
+                     "The system splits knowledge into ten main classes. The first gathers general works and now computing. Then come philosophy and psychology, religion, social sciences, language, science, technology, the arts, literature, and finally history and geography. Each class divides into ten, and each of those divides into ten again, narrowing the subject at every step.",
+                     "The decimal point allows almost endless detail. A library can stop at three digits for a small collection or add more for a large one. Longer numbers mean narrower subjects. Because the arrangement follows numerical order, a visitor who understands counting can find a shelf without knowing how the whole scheme was designed.",
+                     "Part of the fun is that neighbouring subjects become visible. Someone looking for one book on gardening will notice others nearby on pets, farming and household skills. This browsing effect is something a search box does not quite copy. Many readers have found a new interest simply because it happened to live next door.",
+                     "The scheme also carries the views of its time. The religion class originally gave most of its space to Christianity, leaving other faiths crowded into a small corner. Some topics about women and minority groups were placed in ways that now seem odd or unfair. Editors have revised many of these, though some imbalances are hard to remove.",
+                     "Dewey himself is a complicated figure. He was an energetic reformer who helped organise the library profession and even simplified the spelling of his own name. He was also accused of sexual harassment and was known for prejudice. In 2019 the American Library Association removed his name from one of its most prominent honours.",
+                     "Keeping the system current is steady work. Whole areas that did not exist in 1876, such as computing, space travel and the internet, had to be given room. Editions have been revised many times, and updates are now maintained online by a library cooperative called OCLC, with advice from librarians in various countries.",
+                     "It is not the only choice. Many university libraries use the Library of Congress scheme, which mixes letters and numbers and suits very large research collections. Some school and public libraries have experimented with bookshop-style signs. Others adapt Dewey locally, moving popular topics together so that readers can find them more easily.",
+                     "Fiction is often left out altogether and shelved by the author\u0027s surname, sometimes with coloured labels for genre. That is a reminder that any classification is a tool, not a law of nature. The best arrangement depends on who is searching, what they want and how much time librarians have to maintain it.",
+                     "Sorting knowledge is something everyone does, whether with kitchen drawers, photo folders or a music collection. Each choice decides what sits together and what gets separated. The next time you pull a book from a numbered shelf, it is worth glancing sideways to see which subjects somebody decided should be its neighbours."
+                 ],
+        "pointers":  [
+                         "Dewey numbers describe a book\u0027s subject, not a fixed shelf position.",
+                         "Ten main classes divide again and again using decimals.",
+                         "Every classification reflects choices and biases that can be revised."
+                     ],
+        "ask":  "How would you sort your own shelves if you had to explain it?"
+    },
+    {
+        "id":  "top-718",
+        "title":  "Caroline Herschel: from housekeeper to comet hunter",
+        "genre":  "Physics \u0026 Space",
+        "hook":  "She was expected to keep house. Instead she swept the night sky and became a paid astronomer.",
+        "theme":  "k5",
+        "minutes":  4,
+        "body":  [
+                     "Caroline Herschel was born in Hanover in 1750 into a family of musicians. A serious childhood illness, usually said to be typhus, stunted her growth and left marks on her face. Her mother seems to have expected her to remain at home doing chores, with little education and small prospect of marriage or independence.",
+                     "Her brother William, who had moved to England, offered an escape. In 1772 she joined him in the city of Bath, where he worked as a musician. She took singing lessons and performed successfully in concerts, while also running the household and learning English and some mathematics. It looked as though music would be her future.",
+                     "William had another passion. He built telescopes and spent his nights observing, and he wanted them larger and better than anything on sale. Caroline found herself helping to shape and polish mirrors. According to her own accounts, she sometimes fed him by hand so that he did not have to stop grinding.",
+                     "In 1781 William discovered a new planet, later named Uranus. The find made him famous and brought support from King George the Third. The family moved near Windsor, and astronomy became a full-time occupation. Caroline gave up her singing career, not entirely happily, to become her brother\u0027s assistant.",
+                     "Assistant hardly describes the work. As William watched through his telescope and called out what he saw, she wrote it down, noted positions and timings, and later turned the rough notes into clean, usable records. Careful calculation was essential, because an object that could not be found again was of little value to anyone.",
+                     "He also gave her a small telescope for searching on her own. She proved to be a patient and sharp observer. In 1786 she spotted a comet, and over the following years she was credited with finding several more, eight in all. She also recorded nebulae and star clusters that had not been noted before.",
+                     "In 1787 the king granted her a salary of fifty pounds a year for her work as William\u0027s assistant. It was modest, but it mattered greatly. She is often described as the first woman in Britain to be paid for scientific work, and she wrote of the pleasure of having money that was truly hers.",
+                     "She also tackled a major star catalogue prepared by an earlier Astronomer Royal, John Flamsteed. She checked it, listed errors and added hundreds of stars that had been observed but left out. The result was published by the Royal Society. It was unglamorous work of exactly the kind that makes later discoveries possible.",
+                     "After William died in 1822 she returned to Hanover. There, in her seventies, she reorganised their catalogue of thousands of nebulae and clusters so that his son John could use it in his own observing. John Herschel went on to become one of the leading scientists of his generation.",
+                     "Recognition arrived late but steadily. The Royal Astronomical Society awarded her its Gold Medal in 1828 and made her an honorary member in 1835, together with the mathematician Mary Somerville. She died in 1848 at the age of ninety-seven, having outlived most of the people who had once underestimated her.",
+                     "Her story shows how much discovery depends on people who record, check and organise. It also shows talent finding room in narrow circumstances. A minor planet and a crater on the Moon carry names in her honour, small reminders overhead of someone who spent countless cold nights looking up."
+                 ],
+        "pointers":  [
+                         "Caroline Herschel discovered several comets with her own telescope.",
+                         "A royal salary made her one of the first women paid for science.",
+                         "Her careful cataloguing supported discoveries long after her own observing."
+                     ],
+        "ask":  "Whose behind-the-scenes work has made your own success possible?"
+    },
+    {
+        "id":  "top-719",
+        "title":  "The Coriolis effect: why winds take a curve",
+        "genre":  "Geography \u0026 Places",
+        "hook":  "Air heading straight for a destination seems to swerve. The reason is that the ground is turning underneath it.",
+        "theme":  "k2",
+        "minutes":  4,
+        "body":  [
+                     "Imagine two children on opposite sides of a spinning roundabout, throwing a ball to each other. The thrower aims straight, yet to both of them the ball appears to bend away. Seen from the ground beside the playground, it travelled in a straight line. The curve comes from watching it while riding on something that rotates.",
+                     "The Earth is a much slower roundabout, turning once a day. Anything moving freely over long distances, such as air or ocean water, appears to us to be deflected. In the Northern Hemisphere the drift is to the right of the direction of travel. In the Southern Hemisphere it is to the left.",
+                     "The effect carries the name of Gaspard-Gustave de Coriolis, a French engineer who analysed forces in rotating machinery in the 1830s. Others had considered related ideas earlier, including scientists thinking about falling objects and cannon fire. Meteorologists later found that his mathematics helped explain the behaviour of winds around the globe.",
+                     "One useful way to picture it involves speed. A point on the equator travels eastward much faster than a point near a pole, because it has a bigger circle to cover in the same day. Air leaving the equator keeps some of that extra eastward motion, and so runs ahead of the slower ground.",
+                     "That picture explains north and south travel, but the deflection also acts on air moving east or west. It vanishes for horizontal motion at the equator and grows stronger toward the poles. This is why it shapes weather very differently in tropical and temperate regions of the planet.",
+                     "Consider a region of low pressure. Surrounding air rushes inward to fill it. As it goes, each stream is nudged sideways, so instead of meeting in the middle the air circles around. North of the equator these great systems spin anticlockwise, and south of it they spin clockwise, as satellite pictures show.",
+                     "Hurricanes and typhoons need this twist to organise themselves. For that reason they very rarely form within a few degrees of the equator, where the effect is too weak, even though the water there is warm. Once formed, their paths are steered by larger wind patterns that the planet\u0027s rotation also helps to shape.",
+                     "Trade winds offer another example. Warm air rises near the equator, spreads out high above and sinks in the subtropics. The surface air flowing back toward the equator is turned westward, giving the steady easterly winds that sailing ships relied on. Ocean currents form large loops for related reasons.",
+                     "A popular story says that water in a sink always drains in one direction in the north and the other in the south. In everyday basins this is not true. The effect is tiny over such short distances and times, and the shape of the bowl or leftover swirls easily overpower it.",
+                     "Scientists have shown it can be detected in a tank if the water is left completely still for many hours and drained with great care. Performers near the equator who seem to demonstrate the change within a few steps are using a skilful pour, which makes for good entertainment but poor evidence.",
+                     "Scale is the key lesson. Forces that are unnoticeable in a bathroom can rule a storm hundreds of kilometres wide. Long-range projectiles and weather forecasts both have to take rotation into account. Every time a swirling cloud appears on the forecast map, you are watching evidence that the ground beneath you is turning."
+                 ],
+        "pointers":  [
+                         "Rotation makes moving air appear to veer right in the north and left in the south.",
+                         "It helps large storms spin and is weakest near the equator.",
+                         "It does not decide which way an ordinary sink drains."
+                     ],
+        "ask":  "Which popular fact did you believe until you checked it?"
+    },
+    {
+        "id":  "top-720",
+        "title":  "Lichens: two or more lives in one",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "hook":  "That crusty patch on a wall is not a plant at all, but a partnership that can survive almost anywhere.",
+        "theme":  "k11",
+        "minutes":  4,
+        "body":  [
+                     "Lichens are easy to overlook. They appear as grey crusts on gravestones, orange splashes on coastal rocks or pale green beards hanging from branches. Many people take them for moss. In fact they are not plants, and each one is a close partnership between very different kinds of living things that act almost like a single organism.",
+                     "The main partner is a fungus, which builds most of the body and gives it shape. Living inside are tiny green algae or cyanobacteria that capture sunlight and make sugars. The fungus takes a share of that food. In return the captive partner receives shelter, moisture and protection from strong light.",
+                     "The idea was surprising when a Swiss botanist, Simon Schwendener, argued for it in the 1860s. Many specialists rejected the thought that one apparent species could be two. Over time the evidence became clear. The word symbiosis, meaning living together, came into biological use in the same period, partly with lichens in mind.",
+                     "The story has grown more complicated since. In 2016 researchers reported that a number of lichens also contain a second kind of fungus, a yeast, tucked into their outer layer. Bacteria are common passengers too. Some scientists now describe a lichen as a small ecosystem rather than a simple pair.",
+                     "Together the partners manage what neither could easily do alone. Lichens grow on bare rock, desert soil, Antarctic ground and high mountains. Many can dry out completely, stop almost all activity and then revive within minutes of getting water. Some have even survived experimental exposure to the conditions of outer space.",
+                     "Their patience is extraordinary. Certain crust-like lichens spread outward by less than a millimetre a year. Because that growth can be fairly steady, researchers sometimes measure lichen patches to estimate how long rock surfaces have been exposed, for instance after a glacier has retreated. The method needs care, but it can be very useful.",
+                     "Lichens also help to make new ground. They release acids that slowly weather stone, and their remains mix with dust to begin forming soil. Where cyanobacteria are involved, they can capture nitrogen from the air. That gives a valuable boost to poor environments where few other living things have yet arrived.",
+                     "Animals depend on them as well. In the far north, reindeer and caribou eat large amounts of lichen through winter, digging down through snow to reach it. One common food is called reindeer moss, a misleading name for a branching lichen. Birds and insects use lichens for camouflage and nesting material.",
+                     "People have found many uses for them. Traditional dyes for wool came from various lichens, producing browns, yellows and purples. Litmus, the substance that turns red with acid and blue with alkali in school experiments, was originally obtained from certain lichens. Some species have also served as emergency food after careful preparation.",
+                     "Because they take much of their nourishment from the air and rain, lichens react to pollution. In nineteenth-century industrial cities many disappeared under clouds of sulphur dioxide. As the air grew cleaner, a number returned. Scientists and volunteers still survey which species grow on tree trunks as a simple guide to air quality.",
+                     "Next time you pass an old wall, look closely, perhaps with a magnifying glass. You may see tiny cups, frills and coloured discs that make a miniature landscape. It has probably been growing there quietly for years, a reminder that cooperation can carry life into places that look entirely unwelcoming."
+                 ],
+        "pointers":  [
+                         "A lichen is a partnership between a fungus and a light-capturing partner.",
+                         "Lichens can dry out, pause and revive, so they survive harsh places.",
+                         "Which lichens grow nearby can hint at how clean the air is."
+                     ],
+        "ask":  "Which partnership in your life achieves what neither person could alone?"
+    },
+    {
+        "id":  "top-721",
+        "title":  "Fermentation: the helpful spoilage",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "hook":  "Bread, yoghurt, soy sauce and kimchi all rely on invisible workers that humans used long before anyone knew they existed.",
+        "theme":  "k17",
+        "minutes":  4,
+        "body":  [
+                     "Leave fresh food alone and something will start to change it. Often the result is rot. Under the right conditions, however, the change produces something pleasant, safe and longer lasting. That helpful kind of transformation is fermentation, carried out by yeasts, bacteria and moulds as they feed on sugars and other substances.",
+                     "People used it long before they could explain it. Chemical traces in pottery from the site of Jiahu in China suggest that a drink made with rice, honey and fruit was being fermented about nine thousand years ago. Many cultures independently discovered that milk, grain, fruit and vegetables could be changed in useful ways.",
+                     "Preservation was a major reward. Before refrigeration, a harvest or a good milking had to be used quickly. Bacteria that produce lactic acid make their surroundings sour, which discourages many harmful microbes. Cabbage becomes sauerkraut or kimchi, and milk becomes yoghurt or cheese that can be kept for much longer.",
+                     "Flavour was another. Cocoa beans need to ferment before they taste of chocolate. Coffee, vanilla, fish sauce and many cured sausages involve microbial activity too. In East Asia a mould called koji breaks down proteins and starches, laying the foundation for soy sauce, miso and rice wine with their rich savoury depth.",
+                     "Bread shows fermentation at work in an ordinary kitchen. Yeast consumes sugars in the dough and releases carbon dioxide and a little alcohol. Stretchy gluten traps the gas, so the loaf rises. The alcohol mostly evaporates during baking. A sourdough starter adds wild yeasts and bacteria, which give a tangy taste.",
+                     "For a long time many chemists thought fermentation was a purely chemical process, with living things as a side effect. In the mid nineteenth century Louis Pasteur showed that particular microbes caused particular ferments, and that unwanted ones could spoil wine or beer. Gentle heating to control them became known as pasteurisation.",
+                     "Then came a twist. In 1897 the German chemist Eduard Buchner ground up yeast and found that the liquid, containing no living cells, could still turn sugar into alcohol. The work was done by molecules now called enzymes. His discovery helped to found modern biochemistry and earned him a Nobel Prize.",
+                     "Today fermentation reaches far beyond food. Huge steel tanks of microbes make vitamins, food additives and many medicines, including antibiotics. Engineered bacteria and yeasts produce human insulin for people with diabetes. Researchers are also using similar methods to make new ingredients and materials with less land than traditional farming requires.",
+                     "There is much interest in fermented foods and health. Some, such as live yoghurt, carry bacteria that survive to the gut, while others are baked, filtered or heated so that little remains alive. Early studies are promising in places, but claims on packaging often run ahead of the evidence, so a little caution is wise.",
+                     "Home fermenting can be rewarding, but it needs clean equipment and reliable recipes. Salt levels, temperature and keeping vegetables under their brine all help the right organisms win. Anything with a strange colour, fuzzy growth or an unpleasant smell should be thrown out, especially while you are still learning.",
+                     "It is pleasing to think that so many favourite foods are collaborations. Somebody, long ago, noticed that a forgotten jar had turned into something good and tried to make it happen again. Each loaf or bowl of yoghurt carries forward that experiment, with billions of tiny helpers doing the patient work."
+                 ],
+        "pointers":  [
+                         "Fermentation is microbes or their enzymes transforming food.",
+                         "Souring with lactic acid bacteria helped preserve food before refrigeration.",
+                         "Pasteur and Buchner revealed the living and chemical sides of the process."
+                     ],
+        "ask":  "Which sour or savoury food reminds you of home?"
+    },
+    {
+        "id":  "top-722",
+        "title":  "Hummingbirds: life in the fast lane",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "Some weigh less than a small coin, yet they can hover, fly backwards and cross great stretches of sea.",
+        "theme":  "k7",
+        "minutes":  4,
+        "body":  [
+                     "Hummingbirds live only in the Americas, from Alaska to the southern tip of South America, with the greatest variety in the tropics and the Andes. There are more than three hundred species. Many glitter with green, blue or ruby patches that flash and vanish as the bird turns its head toward the light.",
+                     "The smallest of all is the bee hummingbird of Cuba. A male is only about five or six centimetres long, including bill and tail, and weighs around two grams. Its nest is roughly the size of a thimble, and the eggs are about as small as coffee beans.",
+                     "Their flight is unlike that of most birds. The wings swivel at the shoulder and trace a figure of eight, producing lift on the backstroke as well as the downstroke. This lets a hummingbird hang motionless in front of a flower, shift sideways, move straight up and even reverse out again.",
+                     "The speed is hard to follow. Many smaller species beat their wings dozens of times each second, which creates the hum that gives the family its name. During courtship some males climb high and dive steeply, and in certain species their tail feathers make a sharp chirp as air rushes past.",
+                     "Such a life burns a great deal of energy. A hummingbird\u0027s heart can beat more than a thousand times a minute in flight. It drinks sugary nectar many times an hour, and in a day may take in more than its own weight. Insects and spiders supply the protein that nectar lacks.",
+                     "The tongue is a small marvel. It splits into two at the tip and has grooves along its length. Scientists once thought nectar simply rose by capillary action. High-speed video showed that the tongue is flattened by the bill and then springs open in the liquid, drawing it in like a tiny pump.",
+                     "Nights are a challenge, since a sleeping bird cannot feed. On cold evenings many hummingbirds enter a state called torpor. Body temperature falls sharply and the heart slows, saving precious fuel. In the morning they warm up again, sometimes taking a while before they are ready to fly.",
+                     "Small size does not mean short journeys. The rufous hummingbird travels thousands of kilometres between Mexico and breeding grounds as far north as Alaska. The ruby-throated hummingbird can cross the Gulf of Mexico in one non-stop flight, after fattening up until it carries far more weight than usual.",
+                     "Flowers and hummingbirds have shaped one another. Many blooms they visit are red or orange tubes with plenty of thin nectar. As the bird feeds, pollen sticks to its bill or forehead and travels to the next plant. Some bills are long or curved in ways that fit particular flowers closely.",
+                     "Those shimmering colours come largely from structure rather than pigment. Microscopic layers in the feathers reflect certain wavelengths strongly in particular directions, which is why a throat can look black one moment and blazing the next. Their eyes can also pick up ultraviolet light, so they see shades that we cannot.",
+                     "Several species are now threatened by loss of habitat, and changing seasons may upset the timing between flowers and migrations. Planting native flowers and limiting pesticides can help where they live. If you keep a feeder, plain sugar water without dye, changed often and cleaned well, is the usual advice."
+                 ],
+        "pointers":  [
+                         "Hummingbirds can hover and fly backwards using a figure-eight wing stroke.",
+                         "They need to feed often and may enter torpor to survive the night.",
+                         "Many flower shapes and hummingbird bills have evolved to suit each other."
+                     ],
+        "ask":  "When do you feel you are running on almost no fuel, and how do you recover?"
+    },
+    {
+        "id":  "top-723",
+        "title":  "The mantis shrimp: small animal, mighty punch",
+        "genre":  "Nature \u0026 Animals",
+        "hook":  "It is neither a mantis nor a true shrimp, but it has one of the fastest strikes and strangest sets of eyes in the sea.",
+        "theme":  "k12",
+        "minutes":  4,
+        "body":  [
+                     "Mantis shrimps are marine crustaceans with a group of their own, called stomatopods. There are several hundred species, mostly in warm shallow seas. Many are only the length of a finger, some much larger. They live in burrows or crevices, from which they watch their surroundings with eyes that stick up on movable stalks.",
+                     "Their name comes from the folded front limbs, held rather like those of a praying mantis. Hunters fall into two broad types. Spearers have sharp, barbed tips for seizing fish and other soft, quick prey. Smashers carry hardened clubs and attack animals with shells, such as snails and crabs.",
+                     "The strike of a smasher is astonishing. The colourful peacock mantis shrimp swings its club at around twenty metres per second, starting from rest, through water. It does not rely on muscle alone at that moment. A spring-like saddle and latch store energy slowly and release it all at once, much like a crossbow.",
+                     "The blow is so fast that it creates cavitation: tiny bubbles form as water pressure drops, then collapse violently. That collapse delivers a second jolt to the target and can produce a brief flash of light. A snail shell that resists many predators may crack after a series of these double hits.",
+                     "How does the club survive its own violence? Under a hard outer surface lie layers of fibres, each rotated slightly from the one below, in a twisted pattern. Cracks have difficulty running straight through. Engineers have studied this design while developing tougher composite materials for helmets, vehicles and aircraft parts.",
+                     "Their eyes are just as remarkable. Humans rely on three types of colour receptor. Some mantis shrimps have a dozen used for colour, plus others that respond to polarised light. Each eye is divided by a middle band, and can judge distance on its own because different parts view the same point.",
+                     "It would be natural to assume they see countless more shades than we do. Experiments published in 2014 suggested otherwise: at telling similar colours apart, they did rather poorly. One idea is that their many receptors allow quick recognition of colours without much processing in the brain, although research continues.",
+                     "They can also detect circularly polarised light, in which the direction of the light wave rotates as it travels. Very few animals are known to do this. Some species have body patches that reflect such light, which may serve as a private signal to others of their kind.",
+                     "Many are territorial and will fight over good burrows. Contests often follow rules of a sort, with rivals displaying coloured limbs or striking each other\u0027s armoured tail plates, which act as shields. Some species form long partnerships, sharing a burrow while the pair care for eggs and divide the work.",
+                     "Aquarium keepers treat them with respect. A large smasher kept by accident among rocks and coral may eat tank mates, and there are accounts of glass being cracked. Fishers who handle them carelessly can receive a painful cut, which explains some of their fierce local nicknames in different places.",
+                     "The mantis shrimp is a reminder that extraordinary engineering can be tucked into a modest body in a hole on the sea floor. Springs, shock-resistant layers and unusual vision all evolved long before people thought of them. There is still plenty to learn by simply watching what it does."
+                 ],
+        "pointers":  [
+                         "A stored spring releases the mantis shrimp\u0027s extremely fast strike.",
+                         "Collapsing bubbles add a second blow to its prey.",
+                         "Its many light receptors do not mean it separates colours better than we do."
+                     ],
+        "ask":  "Which animal ability would you most like to have for a day?"
+    },
+    {
+        "id":  "top-724",
+        "title":  "Occam\u0027s razor: prefer no more than you need",
+        "genre":  "Philosophy \u0026 Ethics",
+        "hook":  "If two explanations fit the facts, which should you try first? A medieval friar is credited with a useful answer.",
+        "theme":  "k6",
+        "minutes":  4,
+        "body":  [
+                     "You come home to find the biscuit tin empty. Perhaps a family member ate them. Perhaps a burglar broke in, took only biscuits and locked the door on leaving. Both could account for the empty tin, yet almost everyone starts with the first. The habit behind that choice is often called Occam\u0027s razor.",
+                     "The name refers to William of Ockham, an English Franciscan thinker born in the late thirteenth century. He worked in logic, theology and political thought, and argued firmly against assuming more kinds of things than an explanation requires. The word razor suggests shaving away whatever does no useful work.",
+                     "The most quoted form says that entities should not be multiplied beyond necessity. That exact sentence does not appear in Ockham\u0027s surviving works, and it seems to have been phrased by later writers. The underlying idea was also older than him, with versions found in Aristotle and in other medieval scholars.",
+                     "It is important to notice what the principle does not say. It does not claim that the simplest explanation is always true. It advises that extra assumptions should earn their place. If new evidence shows a broken window and muddy footprints, the burglar theory becomes reasonable, and the razor has no objection.",
+                     "Why prefer fewer assumptions? One reason is practical: a lean explanation is easier to test. Another is that each added claim is one more chance to be wrong. A theory with many adjustable parts can be bent to fit almost anything, which means that fitting the facts tells us very little.",
+                     "Scientists often use this kind of judgment. When two models predict the observations equally well, the one with fewer special adjustments is usually the more attractive starting point. In the history of astronomy, however, the simpler-looking idea did not always fit better at first, so evidence still had to settle the matter.",
+                     "Statisticians have given the idea a mathematical shape. A curve with enough bends can pass through every data point, including random noise, yet predict new measurements badly. Methods for comparing models therefore reward accuracy while adding a penalty for extra complexity, striking a balance between too little and too much.",
+                     "Doctors are taught a similar rule and also its limit. One illness that explains all the symptoms is a sensible first guess. But patients, especially older ones, can easily have two or three conditions at once. A well-known medical counter-saying reminds them that a person may have as many diseases as they please.",
+                     "Deciding what counts as simple can itself be tricky. An explanation may be short to say but rely on something mysterious. Saying that a wizard did it uses few words, yet introduces a whole new being with unknown powers. Simplicity is better judged by how much must be newly assumed.",
+                     "The razor helps in daily life too. A friend has not replied to a message. It could mean they are angry and have been planning their silence, or their phone battery died. Starting with the ordinary possibility saves worry, while staying open to other information if it appears.",
+                     "Think of it as advice about where to begin, not a machine that produces truth. Start with what needs the fewest leaps, test it, and be ready to add complexity when the facts demand it. A sharp tool is helpful, so long as it is not used to cut away inconvenient evidence."
+                 ],
+        "pointers":  [
+                         "The razor advises against assumptions that an explanation does not need.",
+                         "It suggests a starting point but does not prove anything true.",
+                         "Evidence can rightly push us toward a more complex explanation."
+                     ],
+        "ask":  "When did you imagine a dramatic reason for something that turned out to be ordinary?"
+    },
+    {
+        "id":  "top-725",
+        "title":  "Indigo: the blue that appears in the air",
+        "genre":  "Economics \u0026 Business",
+        "hook":  "A green leaf, a murky vat and a sudden change of colour: this dye built fortunes and caused great hardship.",
+        "theme":  "k8",
+        "minutes":  4,
+        "body":  [
+                     "Blue is common in the sky and sea but awkward to get onto cloth. For thousands of years one of the best answers came from indigo, obtained from the leaves of certain plants. The leaves look ordinary and green. Turning them into a lasting deep blue takes knowledge that people developed in several parts of the world.",
+                     "The age of the craft is impressive. Scraps of cotton fabric found at Huaca Prieta on the coast of Peru show traces of indigo dyeing from about six thousand years ago. Dyers in South Asia, Africa, East Asia and Central America built their own traditions, using whichever indigo-bearing plants grew nearby.",
+                     "The chemistry seems like a trick. Indigo will not simply dissolve in water. In the dye vat it is changed, often with the help of fermenting bacteria, into a soluble form that looks yellowish green. Cloth soaks it up. When lifted into the air, oxygen turns it blue again, now trapped in the fibres.",
+                     "Because the colour sits mainly near the surface of each thread, repeated dipping builds darker shades and wear gradually reveals paler cloth underneath. That is why blue jeans fade so characteristically along creases and knees. In Japan, indigo dyers developed many named shades, and the cloth was widely used for everyday clothing.",
+                     "Europe long relied on woad, a plant containing the same blue substance in smaller amounts. When sea trade brought larger quantities of Asian indigo, woad growers protested, and some governments tried to restrict the newcomer. In the end its strength and price won, and imports became a valuable business.",
+                     "Profit often rested on coercion. In colonial plantations in the Americas, including South Carolina and parts of the Caribbean, enslaved people grew and processed the crop. The fermentation vats were foul smelling and the labour was harsh. The blue of fine coats and uniforms carried a heavy human cost.",
+                     "In Bengal under British rule, planters pressed farmers to grow indigo on terms that trapped them in debt, when they would rather have grown food. In 1859 many refused, in what became known as the Indigo Revolt. A play about their suffering helped to draw wider public attention to the abuses.",
+                     "Grievances returned in the district of Champaran in Bihar. In 1917 Mohandas Gandhi went there to investigate complaints from tenant farmers. His campaign, one of his first major actions in India, led to an official inquiry and reforms. It helped to shape the methods he would later use on a national scale.",
+                     "Then chemistry changed the trade. The German scientist Adolf von Baeyer worked out how to make indigo and determined its structure. Turning laboratory success into affordable production took years of industrial research. By 1897 the company BASF was selling synthetic indigo, and demand for plantation indigo collapsed within a generation.",
+                     "Nearly all indigo used on denim today is synthetic, identical in its key molecule to the plant version. The scale raises environmental questions, since dyeing can use much water and chemicals. Engineers and designers are testing cleaner methods, including microbes that produce the colour and new ways of applying it.",
+                     "Natural indigo has not disappeared. Craft dyers in India, Japan, West Africa and elsewhere keep vats alive, tending them almost like pets so that the bacteria stay healthy. Watching a cloth come out green and darken into blue still delights beginners, and connects an afternoon\u0027s hobby with a very long history."
+                 ],
+        "pointers":  [
+                         "Indigo turns blue when the dyed cloth meets oxygen in the air.",
+                         "The trade involved slavery and exploitative farming contracts.",
+                         "Synthetic indigo from the late nineteenth century transformed the market."
+                     ],
+        "ask":  "Which colour do you associate with a particular person, and why?"
+    },
+    {
+        "id":  "top-726",
+        "title":  "The Kalevala: songs that helped build a nation",
+        "genre":  "Literature \u0026 Storytelling",
+        "hook":  "A country doctor collected old sung poems and wove them into an epic that changed how Finns saw themselves.",
+        "theme":  "k19",
+        "minutes":  4,
+        "body":  [
+                     "For centuries, people in Finland and the neighbouring region of Karelia passed on poems by singing them. Singers performed tales of the world\u0027s creation, of heroes and of magic, along with charms, laments and wedding songs. Much of this was carried in memory, handed from older to younger people without any need for writing.",
+                     "In the early nineteenth century Finland was part of the Russian Empire, after long rule by Sweden. Swedish dominated education and government, while Finnish was mostly the everyday speech of country people. Some scholars, influenced by European interest in folk culture, began to wonder what treasures that language and its songs might hold.",
+                     "Elias Lönnrot, a physician with a passion for languages, made a series of long collecting journeys, often on foot. He listened to singers and wrote down their lines. Then he did something more ambitious: he selected, ordered and linked the material into one large work, adding some connecting verses of his own.",
+                     "The first version of the Kalevala appeared in 1835. A greatly expanded edition followed in 1849, with fifty poems and more than twenty thousand lines. Finland now marks Kalevala Day on the twenty-eighth of February, the date Lönnrot signed the foreword to the first edition, and celebrates national culture with it.",
+                     "The stories are vivid. Väinämöinen is an old, wise singer whose words have power. Ilmarinen is a matchless smith. Lemminkäinen is a reckless adventurer whose mother rescues him after disaster. Louhi, mistress of the northern land, is a formidable opponent. Their rivalries often turn on courtship, craft and knowledge.",
+                     "At the centre of several episodes is the Sampo, a mysterious object forged by Ilmarinen that produces prosperity without end. Its exact nature is never clear, and readers have argued about it ever since. It is made, fought over and finally broken, with fragments that still bring some good fortune to the land.",
+                     "The verse has a distinctive beat, with four stressed pulses in each line, frequent repetition of sounds and ideas said twice in different words. This helped singers remember and improvise. The American poet Longfellow borrowed a similar rhythm for The Song of Hiawatha, after reading the epic in German.",
+                     "The book gave Finnish speakers something powerful: evidence that their language could hold literature of great scope. It fed a growing sense of national identity that contributed to the road toward independence in 1917. Painters such as Akseli Gallen-Kallela and the composer Jean Sibelius drew deeply on its scenes.",
+                     "Its influence travelled further. J. R. R. Tolkien was captivated by it as a young man. The tragic tale of Kullervo inspired one of his earliest prose experiments and fed into the story of Túrin. Finnish sounds also left their mark on the Elvish language he later developed.",
+                     "Scholars stress that the Kalevala is not a simple recording of an ancient book. It is Lönnrot\u0027s arrangement of living traditions, many from Karelian singers, including women whose laments and lyrics were a vital part. Knowing this does not spoil it. Instead it raises good questions about who shapes a heritage.",
+                     "You can sample it through modern translations or illustrated retellings, ideally by reading a passage aloud. The repetition that looks odd on the page comes alive in the voice. It is a pleasant way to imagine a winter evening where two singers sat facing each other and traded lines."
+                 ],
+        "pointers":  [
+                         "Elias Lönnrot shaped the Kalevala from sung folk poetry.",
+                         "The expanded 1849 edition has fifty poems.",
+                         "It influenced Finnish identity, music, art and Tolkien\u0027s writing."
+                     ],
+        "ask":  "Which family story or song should be written down before it is lost?"
+    },
+    {
+        "id":  "top-727",
+        "title":  "Nudges: small changes that steer choices",
+        "genre":  "Psychology \u0026 the Mind",
+        "hook":  "Why does the thing already ticked on a form so often stay ticked? Designers of choices have noticed.",
+        "theme":  "k15",
+        "minutes":  4,
+        "body":  [
+                     "A school canteen puts fruit at eye level and cakes further back. Nothing is banned and prices stay the same, yet more children may pick an apple. Economist Richard Thaler and legal scholar Cass Sunstein popularised the word nudge for changes like this, in a book published in 2008.",
+                     "Their starting point was that people are not tireless calculators. We are busy, distracted and influenced by how options are presented. Someone has to decide the order of a menu or the wording of a form, so there is often no perfectly neutral design. The question becomes how to arrange choices thoughtfully.",
+                     "The most powerful tool is often the default, the thing that happens if you do nothing. In Britain, workplace pensions began enrolling eligible employees automatically from 2012. Anyone could opt out, but most stayed in. The number of people saving for retirement through work rose by millions.",
+                     "Why do defaults stick? Changing them takes effort, and people often put effort off. A preset option can also look like a recommendation. There is a reluctance to lose what one already seems to have. None of these mean that people are foolish; they are reasonable shortcuts that sometimes work against us.",
+                     "Other nudges use information and timing. A text message reminder can reduce missed appointments. A letter saying that most neighbours have paid their tax on time may encourage others to pay. Feedback showing household energy use beside that of similar homes can prompt small reductions, though results vary.",
+                     "One famous example comes from Amsterdam\u0027s Schiphol airport, where a small image of a fly was placed inside urinals. Men tended to aim at it, and managers reported less mess. It became a favourite illustration because it is cheap, playful and leaves everyone free to ignore it.",
+                     "Governments took interest. Britain set up a Behavioural Insights Team in 2010, soon nicknamed the Nudge Unit, to test such ideas. Similar groups appeared in other countries. A good habit that spread with them was running trials, comparing one version of a letter or form with another before adopting it widely.",
+                     "Effects should not be exaggerated. Many nudges produce modest changes, and some studies that looked impressive have not held up. Researchers reviewing large collections of experiments have disagreed about how big the average effect really is once unpublished or disappointing results are taken into account.",
+                     "There are ethical questions too. Steering people without their noticing can feel manipulative, and those doing the steering have biases of their own. Supporters reply that a fair nudge should be open about its purpose, easy to refuse and aimed at what people would choose on reflection.",
+                     "The same knowledge can be used against us. Subscriptions that are simple to start and maddening to cancel, or boxes already ticked for extra charges, exploit the very habits described above. Thaler has used the word sludge for friction that makes it hard to do what is good for you.",
+                     "You can turn the idea on yourself. Put a book on the pillow and the phone charger in another room. Set up an automatic transfer to savings. These small arrangements make the better choice the easy one, without relying on fresh willpower each evening when it is running low. If it helps, keep the change and try another; if not, drop it without guilt."
+                 ],
+        "pointers":  [
+                         "A nudge changes how choices are presented without removing any.",
+                         "Defaults are especially powerful because many people leave them unchanged.",
+                         "Good nudges are open and easy to refuse, and their effects are often modest."
+                     ],
+        "ask":  "What small change at home would make a good habit easier?"
     }
 ]

@@ -53540,5 +53540,917 @@
         "type":  "evergreen",
         "checked":  true,
         "batch":  59
+    },
+    {
+        "id":  "k60-001",
+        "section":  "knowledge",
+        "genre":  "Technology \u0026 Computing",
+        "difficulty":  1,
+        "question":  "Which clockmaker built the H4 sea watch to solve the longitude problem?",
+        "options":  [
+                        "John Harrison",
+                        "Thomas Tompion",
+                        "George Graham",
+                        "Larcum Kendall"
+                    ],
+        "answer":  0,
+        "explanation":  "H4 was completed in 1759.",
+        "source":  "https://en.wikipedia.org/wiki/John_Harrison",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-002",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "How many degrees of longitude does the Earth turn through in one hour?",
+        "options":  [
+                        "Fifteen",
+                        "Ten",
+                        "Twenty-four",
+                        "Thirty"
+                    ],
+        "answer":  0,
+        "explanation":  "360 degrees divided by 24 hours.",
+        "source":  "https://en.wikipedia.org/wiki/Longitude",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-003",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  1,
+        "question":  "On which Indonesian island does Borobudur stand?",
+        "options":  [
+                        "Java",
+                        "Bali",
+                        "Sumatra",
+                        "Sulawesi"
+                    ],
+        "answer":  0,
+        "explanation":  "It is in central Java.",
+        "source":  "https://en.wikipedia.org/wiki/Borobudur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-004",
+        "section":  "knowledge",
+        "genre":  "Religion, Myth \u0026 Folklore",
+        "difficulty":  2,
+        "question":  "Which religion is Borobudur dedicated to?",
+        "options":  [
+                        "Buddhism",
+                        "Hinduism",
+                        "Jainism",
+                        "Confucianism"
+                    ],
+        "answer":  0,
+        "explanation":  "It is a Mahayana Buddhist monument.",
+        "source":  "https://en.wikipedia.org/wiki/Borobudur",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-005",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "In the Dewey Decimal System, how many main classes are there?",
+        "options":  [
+                        "Ten",
+                        "Seven",
+                        "Twelve",
+                        "Twenty-six"
+                    ],
+        "answer":  0,
+        "explanation":  "They run from 000 to 900.",
+        "source":  "https://en.wikipedia.org/wiki/Dewey_Decimal_Classification",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-006",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  2,
+        "question":  "In what year was the Dewey Decimal Classification first published?",
+        "options":  [
+                        "1876",
+                        "1776",
+                        "1926",
+                        "1950"
+                    ],
+        "answer":  0,
+        "explanation":  "Melvil Dewey published it in 1876.",
+        "source":  "https://en.wikipedia.org/wiki/Dewey_Decimal_Classification",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-007",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "Which planet had William Herschel discovered in 1781, shortly before Caroline became his full-time assistant?",
+        "options":  [
+                        "Uranus",
+                        "Neptune",
+                        "Saturn",
+                        "Mercury"
+                    ],
+        "answer":  0,
+        "explanation":  "The find brought royal support.",
+        "source":  "https://en.wikipedia.org/wiki/Uranus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-008",
+        "section":  "knowledge",
+        "genre":  "Physics \u0026 Space",
+        "difficulty":  2,
+        "question":  "What did Caroline Herschel become famous for finding?",
+        "options":  [
+                        "Comets",
+                        "Planets",
+                        "Black holes",
+                        "Pulsars"
+                    ],
+        "answer":  0,
+        "explanation":  "She was credited with several comets.",
+        "source":  "https://en.wikipedia.org/wiki/Caroline_Herschel",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-009",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "In the Northern Hemisphere, the Coriolis effect deflects moving air toward which side?",
+        "options":  [
+                        "The right",
+                        "The left",
+                        "Upward only",
+                        "Neither side"
+                    ],
+        "answer":  0,
+        "explanation":  "It is to the left in the south.",
+        "source":  "https://en.wikipedia.org/wiki/Coriolis_force",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-010",
+        "section":  "knowledge",
+        "genre":  "Geography \u0026 Places",
+        "difficulty":  2,
+        "question":  "Where is the horizontal Coriolis deflection zero?",
+        "options":  [
+                        "At the equator",
+                        "At the North Pole",
+                        "At the South Pole",
+                        "At 45 degrees north"
+                    ],
+        "answer":  0,
+        "explanation":  "It strengthens toward the poles.",
+        "source":  "https://en.wikipedia.org/wiki/Coriolis_force",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-011",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  1,
+        "question":  "A lichen is a partnership built mainly around which kind of organism?",
+        "options":  [
+                        "A fungus",
+                        "A fern",
+                        "A sponge",
+                        "A moss"
+                    ],
+        "answer":  0,
+        "explanation":  "It lives with algae or cyanobacteria.",
+        "source":  "https://en.wikipedia.org/wiki/Lichen",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-012",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  2,
+        "question":  "Which school laboratory indicator was originally obtained from lichens?",
+        "options":  [
+                        "Litmus",
+                        "Phenolphthalein",
+                        "Methyl orange",
+                        "Iodine"
+                    ],
+        "answer":  0,
+        "explanation":  "It turns red in acid.",
+        "source":  "https://en.wikipedia.org/wiki/Litmus",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-013",
+        "section":  "knowledge",
+        "genre":  "Society, Food, Health \u0026 Sport",
+        "difficulty":  1,
+        "question":  "Which gas produced by yeast makes bread dough rise?",
+        "options":  [
+                        "Carbon dioxide",
+                        "Oxygen",
+                        "Nitrogen",
+                        "Hydrogen"
+                    ],
+        "answer":  0,
+        "explanation":  "Gluten traps the bubbles.",
+        "source":  "https://en.wikipedia.org/wiki/Fermentation_in_food_processing",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-014",
+        "section":  "knowledge",
+        "genre":  "Chemistry, Earth \u0026 Life Science",
+        "difficulty":  3,
+        "question":  "Who showed in 1897 that a cell-free yeast extract could ferment sugar?",
+        "options":  [
+                        "Eduard Buchner",
+                        "Louis Pasteur",
+                        "Robert Koch",
+                        "Justus von Liebig"
+                    ],
+        "answer":  0,
+        "explanation":  "He received a Nobel Prize in 1907.",
+        "source":  "https://en.wikipedia.org/wiki/Eduard_Buchner",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-015",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  1,
+        "question":  "Which hummingbird species is the smallest bird in the world?",
+        "options":  [
+                        "Bee hummingbird",
+                        "Ruby-throated hummingbird",
+                        "Sword-billed hummingbird",
+                        "Giant hummingbird"
+                    ],
+        "answer":  0,
+        "explanation":  "It lives in Cuba.",
+        "source":  "https://en.wikipedia.org/wiki/Bee_hummingbird",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-016",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What is the energy-saving night-time state of hummingbirds called?",
+        "options":  [
+                        "Torpor",
+                        "Moulting",
+                        "Migration",
+                        "Brooding"
+                    ],
+        "answer":  0,
+        "explanation":  "Body temperature and heart rate fall.",
+        "source":  "https://en.wikipedia.org/wiki/Hummingbird",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-017",
+        "section":  "knowledge",
+        "genre":  "Nature \u0026 Animals",
+        "difficulty":  2,
+        "question":  "What forms and collapses when a mantis shrimp strikes very fast through water?",
+        "options":  [
+                        "Cavitation bubbles",
+                        "Ice crystals",
+                        "Ink clouds",
+                        "Electric arcs"
+                    ],
+        "answer":  0,
+        "explanation":  "The collapse delivers a second blow.",
+        "source":  "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-018",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  1,
+        "question":  "Occam\u0027s razor advises against what?",
+        "options":  [
+                        "Unnecessary assumptions",
+                        "Testing theories",
+                        "Using mathematics",
+                        "Changing your mind"
+                    ],
+        "answer":  0,
+        "explanation":  "Extra assumptions should earn their place.",
+        "source":  "https://en.wikipedia.org/wiki/Occam%27s_razor",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-019",
+        "section":  "knowledge",
+        "genre":  "Philosophy \u0026 Ethics",
+        "difficulty":  2,
+        "question":  "William of Ockham belonged to which religious order?",
+        "options":  [
+                        "Franciscans",
+                        "Dominicans",
+                        "Jesuits",
+                        "Benedictines"
+                    ],
+        "answer":  0,
+        "explanation":  "He was an English friar.",
+        "source":  "https://en.wikipedia.org/wiki/William_of_Ockham",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-020",
+        "section":  "knowledge",
+        "genre":  "Economics \u0026 Business",
+        "difficulty":  2,
+        "question":  "Which company began selling synthetic indigo in 1897?",
+        "options":  [
+                        "BASF",
+                        "DuPont",
+                        "Bayer",
+                        "Unilever"
+                    ],
+        "answer":  0,
+        "explanation":  "Plantation indigo declined sharply afterwards.",
+        "source":  "https://en.wikipedia.org/wiki/Indigo_dye",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-021",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "Who compiled the Finnish epic Kalevala?",
+        "options":  [
+                        "Elias Lonnrot",
+                        "Jean Sibelius",
+                        "Aleksis Kivi",
+                        "Hans Christian Andersen"
+                    ],
+        "answer":  0,
+        "explanation":  "He collected sung poetry.",
+        "source":  "https://en.wikipedia.org/wiki/Kalevala",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-022",
+        "section":  "knowledge",
+        "genre":  "Literature \u0026 Storytelling",
+        "difficulty":  2,
+        "question":  "What is the name of the magical object forged by Ilmarinen in the Kalevala?",
+        "options":  [
+                        "The Sampo",
+                        "The Grail",
+                        "Mjolnir",
+                        "The Golden Fleece"
+                    ],
+        "answer":  0,
+        "explanation":  "It brings prosperity.",
+        "source":  "https://en.wikipedia.org/wiki/Sampo",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-023",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  2,
+        "question":  "Which economist co-wrote the 2008 book Nudge with Cass Sunstein?",
+        "options":  [
+                        "Richard Thaler",
+                        "Daniel Kahneman",
+                        "Paul Krugman",
+                        "Amartya Sen"
+                    ],
+        "answer":  0,
+        "explanation":  "Thaler won a Nobel Prize in 2017.",
+        "source":  "https://en.wikipedia.org/wiki/Nudge_(book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "k60-024",
+        "section":  "knowledge",
+        "genre":  "Psychology \u0026 the Mind",
+        "difficulty":  1,
+        "question":  "What is the option that applies if a person does nothing called?",
+        "options":  [
+                        "The default",
+                        "The variable",
+                        "The quorum",
+                        "The premium"
+                    ],
+        "answer":  0,
+        "explanation":  "Defaults are very powerful nudges.",
+        "source":  "https://en.wikipedia.org/wiki/Nudge_theory",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-001",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "What kind of animals are the heroes of Watership Down?",
+        "options":  [
+                        "Rabbits",
+                        "Badgers",
+                        "Mice",
+                        "Otters"
+                    ],
+        "answer":  0,
+        "explanation":  "Hazel and Fiver lead the story.",
+        "source":  "https://en.wikipedia.org/wiki/Watership_Down",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-002",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is the name of the watchdog in The Phantom Tollbooth?",
+        "options":  [
+                        "Tock",
+                        "Toto",
+                        "Nana",
+                        "Argos"
+                    ],
+        "answer":  0,
+        "explanation":  "He has an alarm clock in his side.",
+        "source":  "https://en.wikipedia.org/wiki/The_Phantom_Tollbooth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-003",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "What is the name of the ferrymaster you play in Spiritfarer?",
+        "options":  [
+                        "Stella",
+                        "Ellie",
+                        "Madeline",
+                        "Hazel"
+                    ],
+        "answer":  0,
+        "explanation":  "Her cat is Daffodil.",
+        "source":  "https://en.wikipedia.org/wiki/Spiritfarer",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-004",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  1,
+        "question":  "What do players use as money in Patchwork?",
+        "options":  [
+                        "Buttons",
+                        "Gold coins",
+                        "Seashells",
+                        "Thread spools"
+                    ],
+        "answer":  0,
+        "explanation":  "Buttons buy fabric pieces.",
+        "source":  "https://en.wikipedia.org/wiki/Patchwork_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-005",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Who designed the two-player game Patchwork?",
+        "options":  [
+                        "Uwe Rosenberg",
+                        "Klaus Teuber",
+                        "Reiner Knizia",
+                        "Alan R. Moon"
+                    ],
+        "answer":  0,
+        "explanation":  "He also designed Agricola.",
+        "source":  "https://en.wikipedia.org/wiki/Uwe_Rosenberg",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-006",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  1,
+        "question":  "Which actress stars opposite Cary Grant in Charade?",
+        "options":  [
+                        "Audrey Hepburn",
+                        "Grace Kelly",
+                        "Ingrid Bergman",
+                        "Doris Day"
+                    ],
+        "answer":  0,
+        "explanation":  "She plays Regina Lampert.",
+        "source":  "https://en.wikipedia.org/wiki/Charade_(1963_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-007",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "In which city is most of Charade set?",
+        "options":  [
+                        "Paris",
+                        "Rome",
+                        "London",
+                        "Vienna"
+                    ],
+        "answer":  0,
+        "explanation":  "The settings add to its style.",
+        "source":  "https://en.wikipedia.org/wiki/Charade_(1963_film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-008",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Elinor and Marianne are sisters in which Jane Austen novel?",
+        "options":  [
+                        "Sense and Sensibility",
+                        "Pride and Prejudice",
+                        "Emma",
+                        "Persuasion"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1811.",
+        "source":  "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-009",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote The Giver?",
+        "options":  [
+                        "Lois Lowry",
+                        "Ursula K. Le Guin",
+                        "Madeleine L\u0027Engle",
+                        "Judy Blume"
+                    ],
+        "answer":  0,
+        "explanation":  "It was published in 1993.",
+        "source":  "https://en.wikipedia.org/wiki/The_Giver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-010",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Who directed the 2009 film Fantastic Mr. Fox?",
+        "options":  [
+                        "Wes Anderson",
+                        "Tim Burton",
+                        "Nick Park",
+                        "Henry Selick"
+                    ],
+        "answer":  0,
+        "explanation":  "It uses stop-motion puppets.",
+        "source":  "https://en.wikipedia.org/wiki/Fantastic_Mr._Fox_(film)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-011",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  1,
+        "question":  "Who wrote the book that the film Fantastic Mr. Fox is based on?",
+        "options":  [
+                        "Roald Dahl",
+                        "Dr. Seuss",
+                        "E. B. White",
+                        "A. A. Milne"
+                    ],
+        "answer":  0,
+        "explanation":  "The book appeared in 1970.",
+        "source":  "https://en.wikipedia.org/wiki/Fantastic_Mr_Fox",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-012",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  2,
+        "question":  "Which studio made Whisper of the Heart?",
+        "options":  [
+                        "Studio Ghibli",
+                        "Toei Animation",
+                        "Kyoto Animation",
+                        "Madhouse"
+                    ],
+        "answer":  0,
+        "explanation":  "It was released in 1995.",
+        "source":  "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-013",
+        "section":  "entertainment",
+        "genre":  "Animation \u0026 Documentary",
+        "difficulty":  3,
+        "question":  "Which instrument does Seiji want to make in Whisper of the Heart?",
+        "options":  [
+                        "Violin",
+                        "Piano",
+                        "Flute",
+                        "Harp"
+                    ],
+        "answer":  0,
+        "explanation":  "He hopes to train as a violin maker.",
+        "source":  "https://en.wikipedia.org/wiki/Whisper_of_the_Heart",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-014",
+        "section":  "entertainment",
+        "genre":  "Comics, Manga, Manhwa \u0026 Webtoons",
+        "difficulty":  2,
+        "question":  "What is unusual about the text of Shaun Tan\u0027s The Arrival?",
+        "options":  [
+                        "It has no readable words",
+                        "It is written backwards",
+                        "It is all in rhyme",
+                        "It is only letters between friends"
+                    ],
+        "answer":  0,
+        "explanation":  "The story is told in pictures.",
+        "source":  "https://en.wikipedia.org/wiki/The_Arrival_(Tan_book)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-015",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  1,
+        "question":  "Who composed The Planets?",
+        "options":  [
+                        "Gustav Holst",
+                        "Edward Elgar",
+                        "Benjamin Britten",
+                        "Claude Debussy"
+                    ],
+        "answer":  0,
+        "explanation":  "He wrote it between 1914 and 1917.",
+        "source":  "https://en.wikipedia.org/wiki/The_Planets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-016",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  2,
+        "question":  "Which planet is left out of Holst\u0027s suite The Planets, apart from the then unknown Pluto?",
+        "options":  [
+                        "Earth",
+                        "Mars",
+                        "Venus",
+                        "Neptune"
+                    ],
+        "answer":  0,
+        "explanation":  "There are seven movements.",
+        "source":  "https://en.wikipedia.org/wiki/The_Planets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-017",
+        "section":  "entertainment",
+        "genre":  "Western Music",
+        "difficulty":  3,
+        "question":  "Which movement of The Planets ends with a fading women\u0027s chorus?",
+        "options":  [
+                        "Neptune",
+                        "Jupiter",
+                        "Saturn",
+                        "Mars"
+                    ],
+        "answer":  0,
+        "explanation":  "The voices are heard from offstage.",
+        "source":  "https://en.wikipedia.org/wiki/The_Planets",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-018",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  1,
+        "question":  "What do the friends in Detectorists use to search fields?",
+        "options":  [
+                        "Metal detectors",
+                        "Divining rods",
+                        "Drones",
+                        "Telescopes"
+                    ],
+        "answer":  0,
+        "explanation":  "They hope to find treasure.",
+        "source":  "https://en.wikipedia.org/wiki/Detectorists",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-019",
+        "section":  "entertainment",
+        "genre":  "Western TV Series",
+        "difficulty":  3,
+        "question":  "Who wrote and directed Detectorists?",
+        "options":  [
+                        "Mackenzie Crook",
+                        "Ricky Gervais",
+                        "Steve Coogan",
+                        "Richard Curtis"
+                    ],
+        "answer":  0,
+        "explanation":  "He also plays Andy.",
+        "source":  "https://en.wikipedia.org/wiki/Detectorists",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-020",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  2,
+        "question":  "Which region inspired the board game Cascadia?",
+        "options":  [
+                        "The Pacific Northwest",
+                        "The Sahara",
+                        "The Alps",
+                        "The Amazon"
+                    ],
+        "answer":  0,
+        "explanation":  "Players build habitats for wildlife.",
+        "source":  "https://en.wikipedia.org/wiki/Cascadia_(board_game)",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-021",
+        "section":  "entertainment",
+        "genre":  "Indie, Global, Mobile \u0026 Tabletop Games",
+        "difficulty":  3,
+        "question":  "Which major German prize did Cascadia win in 2022?",
+        "options":  [
+                        "Spiel des Jahres",
+                        "Goethe Prize",
+                        "Golden Bear",
+                        "Adolf Grimme Prize"
+                    ],
+        "answer":  0,
+        "explanation":  "It is the game of the year award.",
+        "source":  "https://en.wikipedia.org/wiki/Spiel_des_Jahres",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-022",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "Who illustrated the original edition of The Phantom Tollbooth?",
+        "options":  [
+                        "Jules Feiffer",
+                        "Quentin Blake",
+                        "Maurice Sendak",
+                        "E. H. Shepard"
+                    ],
+        "answer":  0,
+        "explanation":  "His drawings suit the wordplay.",
+        "source":  "https://en.wikipedia.org/wiki/The_Phantom_Tollbooth",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-023",
+        "section":  "entertainment",
+        "genre":  "Hollywood \u0026 Anglophone Film",
+        "difficulty":  2,
+        "question":  "Who composed the music for Charade?",
+        "options":  [
+                        "Henry Mancini",
+                        "John Williams",
+                        "Bernard Herrmann",
+                        "Ennio Morricone"
+                    ],
+        "answer":  0,
+        "explanation":  "He also wrote Moon River.",
+        "source":  "https://en.wikipedia.org/wiki/Henry_Mancini",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
+    },
+    {
+        "id":  "e60-024",
+        "section":  "entertainment",
+        "genre":  "Western Literature",
+        "difficulty":  2,
+        "question":  "What is Jonas chosen to receive in The Giver?",
+        "options":  [
+                        "Memories",
+                        "A crown",
+                        "A map",
+                        "A sword"
+                    ],
+        "answer":  0,
+        "explanation":  "He trains with the Giver.",
+        "source":  "https://en.wikipedia.org/wiki/The_Giver",
+        "type":  "evergreen",
+        "checked":  true,
+        "batch":  60
     }
 ]
