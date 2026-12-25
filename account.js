@@ -86,7 +86,8 @@
     busy = true;
     try {
       const cl = await C.client();
-      const user = (await cl.auth.getSession()).data.session;
+      const got = await cl.auth.getSession(), user = got.data.session;
+      if (!user && got.error) return;   // offline for a moment: stay signed in
       if (!user || !user.user.email) { put(FLAG, null); draw(); return; }   // signed out elsewhere or expired
       stampChanges();
       const remote = await rpc(cl, 'get_state');
@@ -118,8 +119,10 @@
     // bring what this device already has into the account
     const cur = (await main.auth.getSession()).data.session;
     if (cur && !cur.user.email) {
-      const code = await rpc(main, 'make_recovery');
-      await rpc(acct, 'recover', { p_code: code });
+      let code;
+      try { code = await rpc(main, 'my_code'); } catch (e) { code = await rpc(main, 'make_recovery'); }   // older database
+      try { await rpc(acct, 'recover', { p_code: code, p_keep: false }); }
+      catch (e) { if (!/could not find/i.test(e.message)) throw e; await rpc(acct, 'recover', { p_code: code }); }
     }
     const set = await main.auth.setSession({ access_token: res.data.session.access_token, refresh_token: res.data.session.refresh_token });
     if (set.error) throw set.error;
@@ -158,6 +161,7 @@
     setup: ['Accounts are not switched on yet. Ask the site owner to finish the setup.', 'Gli account non sono ancora attivi. Chiedi al proprietario del sito.', '账号功能尚未开启，请联系网站管理员完成设置。', 'Las cuentas aún no están activadas. Pide al dueño del sitio que termine la configuración.', 'Akaun belum diaktifkan. Minta pemilik laman menyelesaikan persediaan.', 'Les comptes ne sont pas encore activés. Demandez au propriétaire du site.'],
     fail: ['That did not work. Try again in a moment.', 'Non ha funzionato. Riprova tra poco.', '没有成功，请稍后再试。', 'No ha funcionado. Inténtalo en un momento.', 'Tidak berjaya. Cuba lagi sebentar.', 'Cela n’a pas marché. Réessayez dans un instant.']
   };
+  L.home = ['You are using the Home Screen app. It keeps its own sign-in, separate from Safari, so sign in here once.', 'Stai usando l’app sulla schermata Home. Ha un accesso separato da Safari: accedi qui una volta.', '你正在使用主屏幕应用。它的登录与 Safari 分开，请在这里登录一次。', 'Estás usando la app de la pantalla de inicio. Tiene su propia sesión, distinta de Safari: inicia sesión aquí una vez.', 'Anda menggunakan aplikasi Skrin Utama. Log masuknya berasingan daripada Safari, jadi log masuk di sini sekali.', 'Vous utilisez l’application de l’écran d’accueil. Sa connexion est séparée de Safari : connectez-vous ici une fois.'];
   const CODES = ['en', 'it', 'zh', 'es', 'ms', 'fr'];
   const t = (k, name) => { const i = window.TogetherI18n ? Math.max(0, CODES.indexOf(window.TogetherI18n.lang)) : 0; return L[k][i].replace('{name}', name || ''); };
   const errKey = e => {
@@ -181,6 +185,7 @@
       return;
     }
     add('p', t('intro'));
+    if (window.navigator.standalone) add('p', t('home'), { className: 'meta' });
     add('label', t('user'), { htmlFor: 'aName' });
     const n = add('input', '', { type: 'text', id: 'aName', maxLength: 20, autocomplete: 'username' });
     n.setAttribute('autocapitalize', 'none');

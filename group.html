@@ -192,8 +192,9 @@ async function poll(force) {
 
 // one button per other member, to open a private chat (hidden until supabase-dm.sql has been run)
 function drawPick(waiting) {
-  const box = $('dmPick'); if (peer || !people.length) return;
-  box.hidden = false;
+  const box = $('dmPick'); if (peer) return;
+  box.hidden = !people.length;
+  if (!people.length) { box.innerHTML = ''; return; }
   box.innerHTML = '<span class="small" style="margin:0;align-self:center">' + T.esc(I.t('dm.pick')) + '</span>' + people.map((n, i) => '<button type="button" data-i="' + i + '">' + T.esc(n) + (waiting[n] ? ' (' + waiting[n] + ')' : '') + '</button>').join('');
   box.querySelectorAll('button').forEach(b => b.onclick = () => { location.href = 'group.html?g=' + encodeURIComponent(code) + '&dm=' + encodeURIComponent(people[Number(b.dataset.i)]); });
 }
@@ -209,7 +210,14 @@ async function loadPick() {
 
 function drawBoard() {
   const all = rows.map(r => ({ name: r.nickname, you: r.is_me, pts: Number(r.pts) })).sort((a, b) => a.name.localeCompare(b.name));
-  $('mem').innerHTML = all.map(p => '<li>' + T.esc(p.name) + (p.you ? ' (' + T.esc(I.t('lb.you')) + ')' : '') + '</li>').join('');
+  const owner = info && info.is_owner;
+  $('mem').innerHTML = all.map((p, i) => '<li>' + T.esc(p.name) + (p.you ? ' (' + T.esc(I.t('lb.you')) + ')' : '') +
+    (owner && !p.you ? ' <button type="button" class="btn danger rm" data-i="' + i + '" style="float:right;margin:-4px 0 0;padding:4px 12px;font-size:.8rem">' + T.esc(I.t('mem.remove')) + '</button>' : '') + '</li>').join('');
+  $('mem').querySelectorAll('.rm').forEach(b => b.onclick = async () => {
+    const name = all[Number(b.dataset.i)].name;
+    if (!confirm(I.t('mem.removeConfirm', { name }))) return;
+    try { await C.removeMember(code, name); await reloadInfo(); await loadBoard(); await loadPick(); say(I.t('mem.removed', { name })); } catch (e) { fail(e); }
+  });
 }
 
 async function loadBoard() {

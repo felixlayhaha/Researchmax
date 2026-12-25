@@ -3,6 +3,7 @@
   const cfg = window.TOGETHER_CONFIG || {};
   const configured = !!(cfg.url && cfg.anonKey);
   let client = null, ready = null;
+  const retry = () => { ready = null; };   // try again on the next call instead of staying broken until reload
 
   function load() {
     if (ready) return ready;
@@ -13,15 +14,17 @@
       s.onload = async () => {
         try {
           client = window.supabase.createClient(cfg.url, cfg.anonKey, { auth: { persistSession: true, autoRefreshToken: true, storageKey: 'together.auth' } });
-          const { data } = await client.auth.getSession();
+          const { data, error } = await client.auth.getSession();
           if (!data.session) {
+            // A saved login that could not be refreshed (weak signal as the phone wakes) must not be replaced by a new blank one
+            if (error) throw new Error('offline');
             const r = await client.auth.signInAnonymously();
             if (r.error) throw r.error;
           }
           resolve(client);
-        } catch (e) { reject(e); }
+        } catch (e) { retry(); reject(e); }
       };
-      s.onerror = () => reject(new Error('offline'));
+      s.onerror = () => { retry(); reject(new Error('offline')); };
       document.head.appendChild(s);
     });
     return ready;
@@ -86,6 +89,7 @@
     joinGroup: (code, nick) => rpc('join_group', { p_code: code, p_nick: nick }),
     leaveGroup: code => rpc('leave_group', { p_code: code }),
     newCode: code => rpc('new_code', { p_code: code }),
+    removeMember: (code, nick) => rpc('remove_member', { p_code: code, p_nick: nick }),
     board: code => rpc('group_board', { p_code: code }),
     setWallpaper: (code, data) => rpc('set_wallpaper', { p_code: code, p_data: data }),
     getWallpaper: code => rpc('get_wallpaper', { p_code: code }),
